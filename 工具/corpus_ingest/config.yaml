@@ -1,0 +1,55 @@
+# corpus-ingest 运行配置（与代码解耦；改路径/规则不必动代码）
+version: 1
+
+repo:
+  # 入库目标仓库根目录（绝对路径或相对本配置文件）
+  root: "C:/claude/研究_完整仓库/研究"
+  # 书籍入库子目录：每本书 → <root>/<books_subdir>/<书名>/
+  books_subdir: "书籍"
+
+input:
+  # 方式一：固定 jobs（cron 可直接跑）。每项见 schemas/input.schema.json
+  jobs: []
+  #  - source: "C:/path/to/某书.epub"
+  #    name: "某书"          # 省略则取文件名（去扩展名）
+  #    prefix: "ch"
+  #    ocr_note: false
+
+  # 方式二：扫描目录，自动入库新增文件（cron 友好）
+  scan_dirs: []
+  #  - "C:/Users/lida/Desktop/桌面-root/命理"
+  include_ext: [".epub", ".txt", ".md", ".pdf"]
+  # 扫描时跳过文件名匹配（正则）
+  skip_name_regex: "(^_|^\\.|样板|目录导航)"
+
+convert:
+  prefix: "ch"
+  # 编码探测候选顺序（纯文本/伪 epub 用）；首个能干净解码的胜出
+  encodings: ["utf-8-sig", "utf-8", "gb18030", "big5"]
+  # 章节切分
+  split:
+    # markdown/纯文本：一级标题正则（捕获组1=标题）
+    heading_regex: "^#\\s+(.+)$"
+    min_chapter_chars: 20      # 小于此字数的"章"丢弃（跳过简介/版权空壳）
+    fallback: "whole"          # 无标题时：whole=整篇一章 | by_size=按字数分块
+    by_size_chars: 8000
+  ocr_note:
+    enabled: false
+    text: "<!-- OCR 校订提醒：本书文本层可能有误识字，引原文前须人工校订，不可直接复制本文件作引文。 -->"
+  pdf:
+    mode: "heading"            # heading=按标题正则切 | page=按页切
+    heading_regex: "^(卷[上下].*|第[一二三四五六七八九十百]+[卷章回篇].*)$"
+
+output:
+  naming: "{prefix}{index:03d}.txt"   # 章节文件命名
+  write_toc: true
+  toc_name: "_目录.md"
+
+state:
+  ledger_path: ".ingest_state/ledger.jsonl"   # 断点续跑账本（相对仓库 root）
+  force: false                                 # true=忽略账本强制重做
+
+logging:
+  level: "INFO"                # DEBUG | INFO | WARNING | ERROR
+  dir: ".ingest_state/logs"    # 相对仓库 root
+  keep_runs: 50                # 保留最近 N 次运行日志

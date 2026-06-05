@@ -1,0 +1,12 @@
+# 硬依赖（必装）
+PyYAML>=6.0
+
+# 可选依赖（按需安装；缺失时对应文件类型会优雅报错并跳过）
+# epub 真二进制解析：
+ebooklib>=0.18
+beautifulsoup4>=4.11
+lxml>=4.9
+# PDF 文本层提取：
+pdfminer.six>=20221105
+# 编码探测增强（缺失时回退到内置候选列表逐个尝试）：
+charset-normalizer>=3.0

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "corpus-ingest/input",
+  "title": "corpus-ingest input",
+  "description": "通过 --json-input - (stdin) 或 config.input.jobs 传入的入库任务集合",
+  "type": "object",
+  "properties": {
+    "jobs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/job" }
+    }
+  },
+  "required": ["jobs"],
+  "additionalProperties": false,
+  "$defs": {
+    "job": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "description": "源文件绝对路径或相对仓库 root 的路径（epub/txt/md/pdf）"
+        },
+        "name": {
+          "type": "string",
+          "description": "入库书名（输出目录名）。省略则取源文件名去扩展名"
+        },
+        "prefix": {
+          "type": "string",
+          "default": "ch",
+          "description": "章节文件名前缀"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["auto", "epub", "markdown_text", "plain_text", "pdf"],
+          "default": "auto",
+          "description": "强制指定类型；auto=自动探测"
+        },
+        "ocr_note": {
+          "type": "boolean",
+          "default": false,
+          "description": "是否在每章顶部插入 OCR 校订提醒"
+        },
+        "preset": {
+          "type": "string",
+          "description": "套用 manifest.yaml -> spec.presets 中的预设（yi_research / pre_qin_classics / symbol_layer）。命中后自动插入对应标注头并开启 ocr_note。省略则按书名经 preset_routing_hint 自动路由"
+        }
+      },
+      "required": ["source"],
+      "additionalProperties": false
+    }
+  },
+  "examples": [
+    {
+      "jobs": [
+        { "source": "C:/books/某书.epub", "name": "某书", "prefix": "ch", "ocr_note": false },
+        { "source": "C:/books/白虎通义.txt", "name": "白虎通义", "type": "plain_text" }
+      ]
+    }
+  ]
+}

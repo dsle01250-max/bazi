@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "corpus-ingest/output",
+  "title": "corpus-ingest run report",
+  "description": "一次运行的结构化结果（--json-output - 写到 stdout）",
+  "type": "object",
+  "properties": {
+    "run_id": { "type": "string", "description": "运行唯一 id（时间戳+短hash）" },
+    "started_at": { "type": "string", "format": "date-time" },
+    "finished_at": { "type": "string", "format": "date-time" },
+    "config_path": { "type": "string" },
+    "exit_code": { "type": "integer" },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total": { "type": "integer" },
+        "done": { "type": "integer" },
+        "skipped": { "type": "integer" },
+        "failed": { "type": "integer" }
+      },
+      "required": ["total", "done", "skipped", "failed"]
+    },
+    "jobs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/jobResult" }
+    }
+  },
+  "required": ["run_id", "started_at", "finished_at", "summary", "jobs"],
+  "$defs": {
+    "jobResult": {
+      "type": "object",
+      "properties": {
+        "source": { "type": "string" },
+        "name": { "type": "string" },
+        "status": { "type": "string", "enum": ["done", "skipped", "failed"] },
+        "kind": { "type": "string", "description": "探测到的文件类型" },
+        "encoding": { "type": ["string", "null"], "description": "纯文本探测到的编码" },
+        "chapters": { "type": "integer" },
+        "output_dir": { "type": ["string", "null"] },
+        "toc_path": { "type": ["string", "null"] },
+        "duration_s": { "type": "number" },
+        "error": { "type": ["string", "null"] }
+      },
+      "required": ["source", "name", "status", "chapters"]
+    }
+  }
+}

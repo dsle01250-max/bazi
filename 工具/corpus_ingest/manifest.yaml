@@ -1,0 +1,115 @@
+# corpus-ingest skill 自描述清单
+# 供 OpenClaw / cron / 调度器 发现与调用；供 Codex 理解结构后维护。
+apiVersion: skill/v1
+kind: Skill
+
+metadata:
+  name: corpus-ingest
+  version: 1.0.0
+  description: >
+    批量将异构文献（真 epub / 被误名为 epub 的 markdown / GBK 或 UTF-8 纯文本 /
+    带文本层的 PDF）转换为「分章纯文本」并入库到研究仓库，自动探测编码、
+    按规则切分章节、生成 _目录.md 导航、可选插入 OCR 校订提醒。
+    支持断点续跑、结构化日志、标准化 JSON 输入输出。
+  authors:
+    - "研究仓库维护者"
+  license: "internal"
+  tags: [corpus, ingest, epub, pdf, ocr, encoding, sinology, pipeline]
+  origin: "由《彝族天文学史》研究仓库的文献入库 workflow 提炼"
+
+spec:
+  entrypoint: "python main.py"
+  runtime:
+    language: python
+    python: ">=3.9"
+    # 硬依赖见 requirements.txt；epub/pdf 为可选依赖，缺失时该类型优雅报错跳过
+    optional_features:
+      epub: ["ebooklib", "beautifulsoup4", "lxml"]
+      pdf:  ["pdfminer.six"]
+      detect: ["charset-normalizer"]
+
+  commands:
+    - name: run
+      description: 执行入库（CLI 单文件 / config 固定 jobs / 扫描目录 / stdin JSON）
+      usage: "python main.py run --config config.yaml [--input FILE --name 书名] [--json-input -] [--json-output -] [--force]"
+    - name: validate
+      description: 校验 config.yaml 与运行时依赖，不做实际转换
+      usage: "python main.py validate --config config.yaml"
+    - name: list
+      description: 列出 ledger 中已入库记录
+      usage: "python main.py list --config config.yaml [--json-output -]"
+
+  io:
+    input_schema: "schemas/input.schema.json"
+    output_schema: "schemas/output.schema.json"
+
+  invocation:
+    cli: true            # 命令行可调
+    stdin_json: true     # OpenClaw / 程序化：--json-input - 从 stdin 读 jobs
+    stdout_json: true    # --json-output - 把 run report 写 stdout
+    idempotent: true     # 重复运行只处理新增/变更（断点续跑保证）
+    exit_codes:
+      "0": "success（全部成功或全部 skip）"
+      "1": "partial_failure（部分 job 失败）"
+      "2": "config_error（配置/参数错误）"
+      "3": "dependency_error（缺少可选依赖且被需要）"
+
+  scheduling:
+    cron_safe: true
+    lock_file: ".ingest_state/lock"   # 防并发重入
+    recommended_cron: "*/30 * * * *"  # 示例：每 30 分钟扫描一次 scan_dirs
+
+  maintenance:
+    modular: true
+    package: "corpus_ingest"
+    tests: "tests/"
+    notes: "新增文件类型：在 corpus_ingest/converters/ 加一个 Converter 子类并在 registry 注册即可。"
+
+  # ---- 预设（本研究仓库专用）----
+  # 启用方式：把所选预设的 ocr_note.text 拷到 config.yaml -> convert.ocr_note.text，
+  #          并设 convert.ocr_note.enabled: true；再在 job 里设 ocr_note: true。
+  # 或在 job 里直接写 "preset": "<name>"（pipeline 已支持，见 README 第9节扩展点）。
+  presets:
+    # 《彝族天文学史》OCR 校订：文本层"彝"字常被误识，引原文前须人工校订
+    yi_research:
+      description: >
+        彝族天文学史/阴阳五行八卦起源新说 等扫描-OCR 文献专用。
+        "彝"字常被误识为 拓/舞/醚/珊/二/状/反/莱/葬/磊 等；
+        引原文前必须人工校订，不可直接复制本文件作引文（CLAUDE.md §4）。
+      apply_to: ["epub", "markdown_text", "plain_text", "pdf"]
+      ocr_note:
+        enabled: true
+        text: >-
+          <!-- OCR 校订提醒：本书文本层中『彝』字常误识为 拓/舞/醚/珊/二/状/反/莱/葬/磊 等；
+          引原文前须人工校订，不可直接复制本文件作引文。（CLAUDE.md §4 引用规范）-->
+
+    # 先秦汉一手原典：无 OCR 噪声，但提醒"先秦原文为最高引用优先级"
+    pre_qin_classics:
+      description: 洪范/管子/淮南子/春秋繁露/白虎通义/吕氏春秋等先秦汉一手原典。
+      apply_to: ["plain_text", "markdown_text"]
+      ocr_note:
+        enabled: true
+        text: >-
+          <!-- 一手原典：先秦/汉原文为本研究最高引用优先级（陈久金1984/1986+先秦原文 > 刘明武2017）。
+          引用须标版本/篇章。-->
+
+    # 符号层占星命理文献：隔离区史料，仅作查证地图，不得当活动结论
+    symbol_layer:
+      description: 七政四余/子平/紫微/六壬/择吉等符号层文献（CLAUDE.md §2 红线#6 隔离区）。
+      apply_to: ["epub", "markdown_text", "plain_text", "pdf"]
+      ocr_note:
+        enabled: true
+        text: >-
+          <!-- ⚠ 隔离区史料（CLAUDE.md §2 红线#6）：本书属符号层占星/命理文献，
+          仅作"某技法在哪本书"的查证地图，不得提取命理吉凶判断作为活动结论。-->
+
+  # 预设默认路由建议（pipeline 可按 books_subdir 子目录或书名匹配自动套用；
+  # 当前版本需在 job/config 手动指定，下方为推荐对应关系，便于 Codex 后续做自动路由）
+  preset_routing_hint:
+    yi_research: ["彝族天文学史", "阴阳五行八卦起源新说"]
+    pre_qin_classics: ["先秦汉原典", "淮南子", "春秋繁露", "吕氏春秋"]
+    symbol_layer:
+      ["星学大成", "张果星宗", "星命总括", "灵台经", "宿曜经", "西天聿斯经",
+       "渊海子平", "子平真诠", "滴天髓", "神峰通考", "三命", "五行精纪",
+       "李虚中命书", "玉照神应真经", "穷通宝鉴", "命理约言", "命理探原",
+       "紫微斗数", "六壬", "御定星历考原", "兰台妙选", "正体五行择日"]
