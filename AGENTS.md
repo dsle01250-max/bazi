@@ -21,8 +21,9 @@
 
 ## 2. 落盘协议（与 Claude 一致）
 - 重要发现即时落盘到 `备忘/增量备忘_YYYYMMDD_<主题>_codex.md`（**文件名带 `_codex` 后缀**，见 §4 防撞车）。
-- **★收工三件套（每次收工，缺一不可）：① 在 `research-log.md` 末尾追加一行（行首打 `[Codex]` 署名）；② 覆写/更新 `状态.md`（当前位置）；③ `git` 检查点 commit。**
-  - **③ commit 规约**：`git add -A` → `git commit`，message 用 **`[Codex]` 前缀**；直接提 `master`；`.claude/` 已在 `.gitignore` 排除。多实例并发时先 `git pull --rebase` 再提（见 §6）。〔持久化三轨=research-log + 状态.md + git；三者合起来项目才"记住且可回溯"。教训：2026-06 曾两周未 commit，git 与磁盘脱节。〕
+- **★收工三件套（每次收工，缺一不可）：① 在 `research-log.md` 末尾追加一行（行首打 `[Codex]` 署名）；② 覆写/更新 `状态.md`（当前位置）；③ `git` 检查点 commit【到 Codex 自己的分支 `codex/work`】。**
+  - **★★git 分支铁律（2026-06-18 用户定·防垃圾AI混乱）**：**`master` 是用户掌控的主干，Codex【不直接提交/合并 master】**；开工 `git checkout -B codex/work` 切到自己分支，所有 commit 提到 `codex/work`（message 用 `[Codex]` 前缀）；**merge 到 master 只由用户决定**（用户 review 后 merge/cherry-pick/弃）。收工告知用户"提交在 `codex/work`，待你 review 合并"。`.claude/` 已 `.gitignore` 排除。
+  - 〔持久化三轨=research-log + 状态.md + git；分支铁律=每个 AI 自己分支(分支名+`[标签]`前缀双重可分清)、用户独掌合并权(防垃圾 AI 污染主干)。教训：2026-06 曾两周未 commit。〕
 - 落盘必须真写文件、含原始引文不只摘要、版本页码齐全。
 
 ## 3. 协作纪律（核心：不与 Claude 撞车 + 互相可参考）

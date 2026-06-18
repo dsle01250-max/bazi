@@ -90,11 +90,12 @@
 **持久化三轨原则(删任何对话都不丢)**：对话易失、会损坏(命理研究1/2/4 转录已死循环不可恢复)，**仓库才是真相源**。
 - **`research-log.md` = append-only 历史轨迹**(只追加，不覆写)；
 - **`状态.md` = 单一覆写文件 = 当前位置**(每次收工覆写，永远只反映"推到哪/下一步/最新接续凭证哪份")；
-- **`git` = 检查点/可回溯快照**(仓库在 `C:\claude\研究_完整仓库\研究\`，branch `master`)。
+- **`git` = 检查点/可回溯快照**(仓库在 `C:\claude\研究_完整仓库\研究\`)。
 三者合起来即"项目记住所有推导且可回溯"。
+> **★★git 分支铁律(2026-06-18,用户定·防垃圾AI混乱)**:**`master` = 用户掌控的主干,任何 AI 都【不直接提交/合并 master】。每个 AI 只提到【自己命名的分支】 `<实例标签>/...`(如 `claude-a/...`、`claude-b/...`、`codex/...`、不信任的 AI 用其专属标签)。统一权(merge 到 master)【只在用户】——用户 review 各分支后决定 merge / cherry-pick / 丢弃。** 这样:① 每个 AI 写入都【能分清】(分支名 + commit `[标签]` 前缀双重标识);② 主干只由用户合并,垃圾 AI 的提交只留在它自己分支,删分支即清除,master 永不被污染、永远可回退。
 > **★收工三件套(每次收工执行，缺一不可)**：
-> **① `research-log.md` 追一行** + **② 覆写 `状态.md`**(否则新对话入口过期) + **③ `git` 检查点 commit**(否则 git 落后于磁盘真相源、回溯断档)。
-> **③ commit 规约**：`git add -A` → `git commit`，message 用 **`[Claude-A]`(本实例标签)前缀**，末行加 `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>`；直接提 `master`(项目惯例)；`.claude/` 已在 `.gitignore` 排除。**多实例并发**时按 §6 多智能体规则(各用自己标签、共享文件只追加、冲突 `git pull --rebase` 或分支 `claude-a/*`)。
+> **① `research-log.md` 追一行** + **② 覆写 `状态.md`**(否则新对话入口过期) + **③ `git` 检查点 commit【到本实例自己的分支】**(否则 git 落后于磁盘真相源、回溯断档)。
+> **③ commit 规约**:开工先 `git checkout -B <标签>/work`(切到/建本实例分支,如 `claude-a/work`);收工 `git add -A` → `git commit`,message 用 **`[Claude-A]`(本实例标签)前缀**,末行加 `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>`;`.claude/` 已 `.gitignore` 排除。**绝不 `git checkout master` 去提交,绝不 `git merge` 进 master**(merge 是用户的事)。收工时**告知用户"本会话提交在 `<标签>/work` 分支,待你 review 合并"**。共享文件(research-log/状态.md/看板)仍只追加不改他人行;真并发用各自分支,用户统一时处理冲突。
 > 〔教训:2026-06-06~06-18 曾积压 ~129 改动两周未 commit;现立此规防 git 与磁盘脱节。〕
 
 **即时落盘（我主动建议、用户确认后执行）** —— 触发情形（来自 `02` 第 7.3 节）：
