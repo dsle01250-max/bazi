@@ -17,8 +17,9 @@
   → 两者在同一支环上【反向】，镜像于子午轴；差约15°(节/中气前半月窗六合不成立)。
   - 北斗斗柄昏指 ≈ 太阳的对点(anti-sun)：北斗=anti-solar 绕极钟，给的是 circumpolar 指向，
     不在黄道上、给不出黄道宫位与上升 → 占星只能挂在太阳/月将侧(见备忘 20260621)。
-  - 实测斗柄方位因岁差逐代漂移；canonical 月建今以节气定义(本脚本节-based 列)，
-    斗柄方位列=观测祖先+漂移见证，二者非逐代恒等。
+  - ★实测斗柄昏指在【固定节气】下 ≈ 岁差稳定(4500年漂<1°,见 beidou_precession_drift.py 实算反证):
+    斗建=季节钟(锚太阳),岁差在固定季节的时角里基本抵消 → 这正是斗建能给历法当稳定月标几千年的原因。
+    (订正旧注"斗柄随岁差漂移"。)真正的岁差漂移住在【恒星背景】=冬至点退行过28宿(虚→女→牛→斗→箕→尾)。
 
 依赖：pip install ephem
 """
@@ -89,7 +90,7 @@ def zhankai(Y, Mo, D, h, mi, lat, lon, tz):
         L.append(f"   实测斗柄(摇光η UMa)昏指 = 方位{azh:6.1f}° → 辰[{ch_h}]   "
                  f"(昏 {ephem.localtime(dusk).strftime('%H:%M')})")
         L.append(f"   太阳方位{azs:6.1f}° → 其对点 anti-sun → 辰[{ch_anti}]   "
-                 f"※北斗≈anti-solar绕极钟; 斗柄实测随岁差漂移, 与节-based 非逐代恒等")
+                 f"※北斗≈anti-solar绕极钟; 斗柄昏指在固定节气下≈季节稳定(非随岁差漂,见 beidou_precession_drift.py)")
     else:
         L.append(f"   实测斗柄: 该纬该夜北斗不没/无昏 → 略")
     L.append("")
