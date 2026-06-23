@@ -32,6 +32,18 @@ def de_lon(name, jd):
     lat, lon, dist = app.ecliptic_latlon(epoch=t)
     return lon.degrees % 360
 
+# 命宫=真实地平上升点(需地点+时刻);默认唐都长安,of-date黄赤交角(古代正确)
+CHANGAN = (34.27, 108.95)   # 长安 lat,lon
+def asc_lon(jd, lat=CHANGAN[0], lon=CHANGAN[1]):
+    obs = ephem.Observer(); obs.lat = str(lat); obs.lon = str(lon)
+    obs.date = ephem.Date(jd - 2415020.0)
+    lst = float(obs.sidereal_time())                       # of-date 视恒星时(rad)
+    T = (jd - 2451545.0) / 36525.0
+    eps = math.radians(23.439291 - 0.0130042 * T)          # of-date 黄赤交角(660≈23.61°)
+    phi = math.radians(lat)
+    return math.degrees(math.atan2(math.cos(lst),
+            -(math.sin(lst)*math.cos(eps) + math.tan(phi)*math.sin(eps)))) % 360
+
 def siyu(jd):  # 罗(降交)计(升交)孛(远地) 平根, of-date
     d = jd - 2451545.0
     node = (125.04452 - 0.0529537648*d) % 360
@@ -49,6 +61,7 @@ def gen(start_jd, days, step):
             x = de_lon(dn, jd); cells.append((p, x, Q.xiu(x, dl)))
         for p, v in siyu(jd):
             cells.append((p, v, Q.xiu(v, dl)))
+        a = asc_lon(jd); cells.append(('命', a, Q.xiu(a, dl)))   # 命宫(上升)·长安·该日同一时刻
         rows.append((jd, greg, cells))
         jd += step
     return rows
@@ -59,12 +72,13 @@ if __name__ == '__main__':
     step  = int(sys.argv[3]) if len(sys.argv) > 3 else 10
     rows = gen(start, days, step)
 
-    out_csv = '立成_七政四余_DE422.csv'
+    out_csv = f'立成_七政四余_DE422_起JD{int(start)}_逐{step}日_{len(rows)}行.csv'
     with open(out_csv, 'w', newline='', encoding='utf-8-sig') as f:
         w = csv.writer(f)
         hdr = ['JD', '公历(proleptic)']
         for p, _ in BODIES: hdr += [f'{p}黄经', f'{p}宿']
         for p in ('计','罗','孛'): hdr += [f'{p}黄经', f'{p}宿']
+        hdr += ['命宫黄经', '命宫宿']
         w.writerow(hdr)
         for jd, greg, cells in rows:
             r = [f'{jd:.0f}', greg]
@@ -72,10 +86,10 @@ if __name__ == '__main__':
             w.writerow(r)
 
     print(f"=== 七政四余 现代立成表(DE422·of-date·宿度)  起JD{start:.0f} {rows[0][1]} 逐{step}日×{len(rows)}行 ===")
-    print(f"(紫炁=无天体缺;罗计孛=平根;七政=DE422真值≤1.4′。CSV全精度→ {out_csv})\n")
-    print(f"{'公历':<12}" + "".join(f"{p:>8}" for p,_ in BODIES) + "  四余(宿)")
-    for jd, greg, cells in rows[:8]:   # 预览前8旬
+    print(f"(紫炁=无天体缺;罗计孛=平根;七政=DE422真值≤1.4′;命宫=上升·长安·该日同一时刻·of-dateε·随时辰变。CSV全精度→ {out_csv})\n")
+    print(f"{'公历':<12}" + "".join(f"{p:>8}" for p,_ in BODIES) + "  四余+命宫(宿)")
+    for jd, greg, cells in rows[:8]:   # 预览前8行
         line = f"{greg:<12}" + "".join(f"{c[2]:>8}" for c in cells[:7])
-        siyu_s = " ".join(f"{c[0]}{c[2]}" for c in cells[7:])
-        print(line + "  " + siyu_s)
+        tail = " ".join(f"{c[0]}{c[2]}" for c in cells[7:])
+        print(line + "  " + tail)
     print(f"... 共{len(rows)}行(余见CSV)")
