@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-当代七政四余 天文复原引擎 (v0.2.1, 2026-06-03)
+当代七政四余 天文复原引擎 (v0.2.2, 2026-06-23)
 =================================================
 用途：用现代星历，把"七政四余"的【天文层】复原为可计算的盘——
       实测七政(日月五星)+四余(罗计孛)位置 + 宫 + 庙旺(dignity) + 宿 + 命宫(真实上升)。
@@ -58,8 +58,9 @@ def dignity(p,s):
     if s==(EXA[p]+6)%12: return '落'
     return '平'
 def distar_lons(ut):  # 28距星 of-date黄经(=J2000黄经+累积岁差),按黄经升序
-    # 注:ephem.Ecliptic(FixedBody)返J2000固定黄经、不进动;而七政(ephem.Sun等)是of-date。
-    # 故距星须手动加累积岁差ψ(IAU2006近似)使其与of-date七政同框,宿指派才对任意历元正确。
+    # 注:ephem.Ecliptic(body)默认返【J2000框架】黄经,不进动——对FixedBody和七政(ephem.Sun等)皆然
+    #   (七政的RA/Dec是of-date,但Ecliptic转换默认落J2000)。距星这里手动加累积岁差ψ(IAU2006近似)
+    #   放到of-date;七政侧在 chart() 的 L(b) 用 epoch=ut 取of-date,两者同框,宿指派才对任意历元正确。
     T=(ephem.julian_date(ut)-2451545.0)/36525.0      # 儒略世纪(自J2000)
     psi=(5028.796195*T+1.1054348*T*T)/3600.0          # 累积赤经岁差ψ(°),J2000→盘历元
     r=[]
@@ -92,7 +93,7 @@ def ziqi(ut, epoch):  # epoch=(jd0, lon0°) 或 None
 def chart(Y,Mo,D,h,mi,lat,lon,tz,ziqi_epoch=None):
     ut=datetime.datetime(Y,Mo,D,h,mi)-datetime.timedelta(hours=tz)
     dl=distar_lons(ut)   # 28距星盘历元黄经(岁差精确),供度级定宿
-    def L(b): return math.degrees(ephem.Ecliptic(b(ut)).lon)%360
+    def L(b): return math.degrees(ephem.Ecliptic(b(ut), epoch=ut).lon)%360  # epoch=ut取of-date(回归)黄经:默认ephem.Ecliptic落J2000框架,古代历元差累积岁差(660≈18.7°/1094≈13°)。距星已用J2000+ψ放到of-date,故同框。
     out=[f"=== 当代七政四余复原盘(天文层) {Y}-{Mo:02d}-{D:02d} {h:02d}:{mi:02d} lat{lat} lon{lon} tz{tz:+d} ==="]
     out.append(f"{'曜':<3}{'黄经°':>8} {'宫':<5}{'地支':<3}{'庙旺':<3} 宿(度级·入宿度)")
     for p,b in [('日',ephem.Sun),('月',ephem.Moon),('水',ephem.Mercury),('金',ephem.Venus),
@@ -129,3 +130,11 @@ if __name__=='__main__':
 #   今改为 J2000黄经+累积岁差ψ(IAU2006)，距星与of-date七政同框，任意历元宿指派正确。
 #   验证:2000冬至太阳=入尾13.8°(与律历志大衍历冬至入斗12度经岁差17.8°西移一致)；
 #         1990样例入宿度较v0.2微移~0.14°(岁差),锚(J2000黄经)与庙旺不变。
+# ===== v0.2.2 修订(2026-06-23) =====
+# [七政of-date框架修复] L(b) 原用 ephem.Ecliptic(b(ut)) 取黄经,但ephem.Ecliptic默认返【J2000框架】
+#   ——七政body的RA/Dec是of-date,Ecliptic转换却落J2000;距星(distar_lons)却已J2000+ψ放到of-date,
+#   两侧错框。近2000年J2000≈of-date(1990样例<0.15°,故旧版未暴露),古代历元差累积岁差(660≈18.7°/
+#   1094≈13°),宿度指派全错。今 L(b) 加 epoch=ut 取of-date,与距星同框,任意历元宿指派正确。
+#   line 61 旧注"七政是of-date"误导(body是of-date但Ecliptic默认落J2000)一并订正。
+#   验证:① 1990样例位移<0.15°、庙旺/宿不变(现代输出未破坏);
+#         ② 660-02-15太阳of-date黄经=329.26°(符天历气首=雨水锚),与fuchanli_zhenpan.py修正lon()一致。
