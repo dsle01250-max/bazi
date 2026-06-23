@@ -55,7 +55,8 @@ def gen(start_jd, days, step):
     while jd <= start_jd + days:
         ut = ephem.Date(jd - 2415020.0)
         dl = Q.distar_lons(ut)
-        greg = TS.tt_jd(jd).utc_strftime('%Y-%m-%d')  # 前儒略历区=proleptic Gregorian标注
+        c = TS.tt_jd(jd).utc                          # 手动格式化(支持公元前·strftime不支持负年)
+        greg = f"{int(c[0]):+05d}-{int(c[1]):02d}-{int(c[2]):02d}"  # proleptic Gregorian
         cells = []
         for p, dn in BODIES:
             x = de_lon(dn, jd); cells.append((p, x, Q.xiu(x, dl)))
