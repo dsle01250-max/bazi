@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="822" height="616" viewBox="0 0 822 616" font-family="system-ui,'Microsoft YaHei',sans-serif">
+<text x="34" y="28" font-size="17" font-weight="600" fill="#2C2C2A">命学二分轴总表 — 横轴〔河图侧 黄道·时间·体 / 洛书侧 赤道·空间·用〕× 纵轴〔真位锚定谱〕</text>
+
+<!-- column headers -->
+<rect x="150" y="42" width="324" height="30" rx="5" fill="#FBF3E4" stroke="#B98C2E" stroke-width="0.6"/>
+<text x="312" y="62" font-size="13.5" font-weight="600" fill="#7A5410" text-anchor="middle">河图侧 — 黄道·时间·体 (生成数/五行/阴阳)</text>
+<rect x="482" y="42" width="318" height="30" rx="5" fill="#E7EEF3" stroke="#3F6076" stroke-width="0.6"/>
+<text x="641" y="62" font-size="13.5" font-weight="600" fill="#274a5e" text-anchor="middle">洛书侧 — 赤道·空间·用 (九宫/幻方/方位)</text>
+<text x="90" y="62" font-size="11.5" font-weight="600" fill="#5F5E5A" text-anchor="middle">真位锚定谱 ↓</text>
+
+<!-- ===== Band 1 锚定真天文 (green) ===== -->
+<rect x="34" y="80" width="112" height="132" rx="7" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="90" y="140" font-size="13" font-weight="600" fill="#085041" text-anchor="middle">锚定真天文</text>
+<text x="90" y="160" font-size="10.5" fill="#0F6E56" text-anchor="middle">吃真位·可复原</text>
+<rect x="150" y="80" width="650" height="132" rx="7" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<!-- 六合 bridge pill across divider -->
+<rect x="250" y="86" width="452" height="26" rx="13" fill="#F6E7BE" stroke="#C69A2E" stroke-width="1"/>
+<text x="476" y="103" font-size="12" font-weight="600" fill="#7A5410" text-anchor="middle">六合 = 月将(真太阳·河图侧) × 斗建(月建·洛书侧) — 唯一黄赤桥 (锚⑨)</text>
+<!-- 河图侧 items -->
+<text x="162" y="136" font-size="12.5" fill="#085041">七政四余 — 真行星黄经 ≤1.4′ (物理黄道)</text>
+<text x="162" y="158" font-size="12.5" fill="#085041">命宫 — 真实地平上升点</text>
+<text x="162" y="180" font-size="12.5" fill="#085041">六壬 月将 — 真太阳所躔次</text>
+<text x="162" y="202" font-size="12.5" fill="#085041">八字 月支/时支 — 真太阳采样(节气/时辰)</text>
+<!-- 洛书侧 items -->
+<text x="490" y="150" font-size="12" fill="#0F6E56" font-style="italic">— 赤道·空间层近乎无真位锚定</text>
+<text x="490" y="172" font-size="12" fill="#0F6E56" font-style="italic">北斗真位命学不直取;月建=schematic季节代理</text>
+
+<!-- ===== Band 2 半锚 (tan) ===== -->
+<rect x="34" y="216" width="112" height="58" rx="7" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="90" y="242" font-size="13" font-weight="600" fill="#633806" text-anchor="middle">半锚</text>
+<text x="90" y="261" font-size="10.5" fill="#854F0B" text-anchor="middle">太阳真·符号虚</text>
+<rect x="150" y="216" width="650" height="58" rx="7" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="162" y="240" font-size="12.5" fill="#633806">八字整盘 — 子平=纯河图侧</text>
+<text x="162" y="261" font-size="12" fill="#854F0B">太阳采样(年/月/时) + 干支计数器</text>
+<text x="490" y="240" font-size="12" fill="#854F0B" font-style="italic">紫微农历输入=真锚但 lossy</text>
+<text x="490" y="261" font-size="12" fill="#854F0B" font-style="italic">(农历日→朔 / 农历月→粗太阳) ↓ 降 schematic</text>
+
+<!-- ===== Band 3 schematic (red) ===== -->
+<rect x="34" y="278" width="112" height="152" rx="7" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/>
+<text x="90" y="352" font-size="13" font-weight="600" fill="#712B13" text-anchor="middle">schematic</text>
+<text x="90" y="371" font-size="10.5" fill="#993C1D" text-anchor="middle">不吃真位·不可复原</text>
+<rect x="150" y="278" width="650" height="152" rx="7" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/>
+<!-- 河图侧 -->
+<text x="162" y="312" font-size="12.5" fill="#712B13">子平 地支黄道几何:</text>
+<text x="162" y="334" font-size="12" fill="#993C1D">三合120°/冲180°/三会象限</text>
+<text x="162" y="356" font-size="12" fill="#993C1D">(与相位同构·static) → 归五行局</text>
+<text x="162" y="392" font-size="11.5" fill="#993C1D" font-style="italic">※ 同构≠借用;输出全是五行=回流河图侧</text>
+<!-- 洛书侧 -->
+<text x="490" y="304" font-size="12.5" fill="#712B13">紫微 十四主星 — 农历rule虚星(0/4·名借日月)</text>
+<text x="490" y="326" font-size="12.5" fill="#712B13">紫微 五行局 — 纳音·零真位(仅模数选择器)</text>
+<text x="490" y="348" font-size="12.5" fill="#712B13">九宫行年 — 洛书9循环</text>
+<text x="490" y="370" font-size="12.5" fill="#712B13">玄空风水 / 奇门 — 九宫飞星(赤道方位)</text>
+<text x="490" y="392" font-size="12.5" fill="#712B13">七元甲子值日宿(28循环) · 六壬贵人/神将</text>
+<text x="490" y="414" font-size="11.5" fill="#993C1D" font-style="italic">※ 紫微=双侧schematic合成(河图五行局+洛书虚星盘)</text>
+
+<!-- ===== Band 4 虚点 (gray) ===== -->
+<rect x="34" y="434" width="112" height="44" rx="7" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="90" y="454" font-size="13" font-weight="600" fill="#444441" text-anchor="middle">虚点</text>
+<text x="90" y="471" font-size="10.5" fill="#5F5E5A" text-anchor="middle">无天体·必失传</text>
+<rect x="150" y="434" width="650" height="44" rx="7" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="162" y="461" font-size="12.5" fill="#444441">紫炁 — 黄道四余·无对应天体·照抄立成漂即失传</text>
+<text x="490" y="461" font-size="12.5" fill="#8a8984">—</text>
+
+<!-- vertical divider through the 4 bands -->
+<line x1="478" y1="80" x2="478" y2="478" stroke="#9a9a95" stroke-width="1" stroke-dasharray="4 3"/>
+
+<!-- ===== off-axis: 化曜/十神 significator key ===== -->
+<rect x="34" y="488" width="766" height="48" rx="7" fill="#ECE7F3" stroke="#5B4A7A" stroke-width="0.7" stroke-dasharray="6 3"/>
+<text x="48" y="509" font-size="12.5" font-weight="600" fill="#3E3159">外来 / 京房 significator 键 — 不落河图/洛书轴 (schematic):</text>
+<text x="48" y="528" font-size="12" fill="#4a3d63">化曜(年干→曜·真位免疫·符天历进口·仅戊土1/10合河图五行=非河图) · 十神(日干→五行生克) — 共享京房 significator-DNA</text>
+
+<!-- footnotes -->
+<text x="34" y="560" font-size="11" fill="#5F5E5A">纵轴=真位锚定谱(安位吃真天体位置的程度);横轴=河图侧(黄道·时间)/洛书侧(赤道·空间)二分轴。同一系统可分层、可跨侧。</text>
+<text x="34" y="578" font-size="11" fill="#5F5E5A">子平=纯河图侧(整盘半锚) · 紫微=双侧schematic合成(真位0/4) · 六合=唯一跨侧黄赤榫 · 化曜=外来京房significator键(不落轴)。</text>
+<text x="34" y="596" font-size="11" fill="#8a5a2a">判级:锚定层/紫炁失传=A · 五行局零真位=A(ziwei_gen代码) · 二分轴定位=B+。守§5(同构≠同源) · 守§2#2(不复活12/12六合D级·此处仅机制/源流)。</text>
+</svg>
