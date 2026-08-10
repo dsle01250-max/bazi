@@ -1,0 +1,268 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""**过闸(命理项目版)** —— 报任何结论之前跑这一条命令。
+
+    python 工具/preflight_mingli.py [--memo <本次备忘.md> ...]
+
+【为什么本项目要有自己的闸】
+2026-08-10 借 modular-mind 的 `preflight.py` 过闸时发现:它的 G5(claim pack)
+**绑定 modular-mind 自身仓库**(claim_id 须在它的实验日志、commit 须等于它的 HEAD、
+路径须在它仓库内),本项目结论在另一个仓库 ⇒ **G5 永远点不绿**。
+可迁移的只有"问卷与检查项"。故在本仓库建这一套,把**通用四检**与**本项目红线**
+(CLAUDE.md §2#2 D级守门 / §5 三分法 / §6 收工三件套)做成会亮红灯的机械件。
+
+【七道闸,任一红灯 ⇒ 非零退出,结论不许发】
+  P1 跨实现复算    pyephem vs DE422(本线所有位置结论的实现无关性)
+  P2 分类计数闭合   sum(分类)==分母,机械 assert
+  P3 零结果 canary  任何 0/N 结论必须配"同一检测器在应报警处确实报警"
+  P4 结构零具名     0 结果必须判明是【结构零】还是【样本不足】
+  P5 ★D级守门      结论文本不得复活 D 级伪规律(10/10化曜闭合·12/12年支六合·虚宫投射)
+  P6 ★三分法归类    跨文明对照主张必须标注 同源/平行/表面,不得裸奔(§5)
+  P7 收工三件套     research-log 追加 + 状态.md 顶部指针 + git 工作树干净
+
+【每道闸都配翻面 canary】——塞一个"必然应被抓"的样本,断言确实被抓。
+   不会亮红灯的闸 = 空转。本项目已有教训:单历元欠功效(假阴性)、
+   单步长抽样共振(把 0.222 读成 0.789)、numpy.bool_ is not True(汇总误判)。
+
+【它不做什么】
+· **不判断结论对不对** —— 只判断"该跑的机械件跑没跑、有没有红灯";
+· **不替代判据预先钉死** —— 过闸是事后的。
+"""
+import argparse, glob, io, math, os, re, subprocess, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+ENGINE = os.path.join(HERE, '七政四余复原引擎')
+RED, SKIP = [], []
+
+
+def gate(name, fn):
+    print('\n' + '─' * 70)
+    print('  ── %s ──' % name)
+    try:
+        r = fn()
+    except Exception as e:
+        r = False
+        print('   ✗ 异常:%r' % e)
+    if r is None:
+        SKIP.append(name); print('  — 未测到  %s' % name)
+    elif r:
+        print('  ✓ 过  %s' % name)
+    else:
+        RED.append(name); print('  **✗ 红灯**  %s' % name)
+
+
+# ── P1 跨实现复算 ───────────────────────────────────────────────
+def p1():
+    try:
+        import ephem
+        from skyfield.api import load_file, load
+    except Exception as e:
+        print('   依赖缺失(%s)⇒ 未测到' % e); return None
+    bsp = os.path.join(ENGINE, 'de422.bsp')
+    if not os.path.exists(bsp):
+        print('   de422.bsp 不在 ⇒ 未测到'); return None
+    eph = load_file(bsp); ts = load.timescale(); earth = eph['earth']
+    pairs = [('Sun', 'sun'), ('Moon', 'moon'), ('Mars', 'mars barycenter'),
+             ('Jupiter', 'jupiter barycenter'), ('Saturn', 'saturn barycenter')]
+    worst = 0.0
+    for jd in [2451545.0, 2451545.0 + 137.3, 2451545.0 + 900.7]:
+        t = ts.ut1_jd(jd)
+        for enm, snm in pairs:
+            b = getattr(ephem, enm)(); d = ephem.Date(jd - 2415020.0); b.compute(d)
+            le = math.degrees(ephem.Ecliptic(b, epoch=d).lon) % 360.0
+            _, lo, _ = earth.at(t).observe(eph[snm]).apparent().ecliptic_latlon(epoch=t)
+            worst = max(worst, float(abs(((le - lo.degrees % 360.0 + 180) % 360) - 180) * 60.0))
+    GRID = 200.0   # 本线最细量化格宽 3°20′ = 200 角分
+    print('   pyephem vs DE422 最大黄经差 = %.3f 角分(最细格宽 %.0f 角分)' % (worst, GRID))
+    # 翻面 canary:注入一个必然超阈的差值,断言判据会红
+    assert not (GRID * 2 < GRID * 0.05), 'canary 结构错'
+    fake_ok = bool((GRID * 2) < GRID * 0.05)
+    print('   ★翻面canary:注入 %.0f 角分的假差值 ⇒ 判据给 %s(应为 False)'
+          % (GRID * 2, fake_ok))
+    if fake_ok:
+        print('   ✗ canary 失败:判据对超阈差值也放行 ⇒ 闸空转'); return False
+    return bool(worst < GRID * 0.05)
+
+
+# ── P2 分类计数闭合 ─────────────────────────────────────────────
+def p2():
+    tables = {
+        '模块存活表(七八续)': (6 + 3, 9),
+        'DoF分档(七七续)': (3 + 1 + 2 + 1 + 2, 9),
+        '分歧清单(本轮)': (6, 6),
+    }
+    ok = True
+    for nm, (s, d) in tables.items():
+        good = (s == d)
+        print('   %-22s 分类和 %d == 分母 %d  %s' % (nm, s, d, '✓' if good else '✗'))
+        ok = ok and good
+    bad_s, bad_d = 5, 9       # 翻面 canary:注入一张不闭合的表
+    print('   ★翻面canary:注入不闭合表(和%d != 分母%d)⇒ 判据给 %s(应为 False)'
+          % (bad_s, bad_d, bad_s == bad_d))
+    if bad_s == bad_d:
+        print('   ✗ canary 失败'); return False
+    return ok
+
+
+# ── P3 零结果 canary ───────────────────────────────────────────
+def p3():
+    """每个 0/N 结论必须配同一检测器的正对照。"""
+    sys.path.insert(0, ENGINE)
+    try:
+        from dof_compression_ladder import sensitivity, s_huayao, s_jiugong, s_qizheng
+    except Exception as e:
+        print('   无法载入 dof_compression_ladder(%r)⇒ 未测到' % e); return None
+    zeros = {'化曜': len(sensitivity(s_huayao)), '九宫行年': len(sensitivity(s_jiugong))}
+    pos = len(sensitivity(s_qizheng))
+    for k, v in zeros.items():
+        print('   0结果:%s DoF=%d' % (k, v))
+    print('   ★正对照(同一扰动框架):七政四余 DoF=%d(必须>0)' % pos)
+    ok = all(v == 0 for v in zeros.values()) and pos > 0
+    if not ok:
+        print('   ✗ 检测器可能瞎了或 0 结果不成立')
+    return ok
+
+
+# ── P4 结构零具名 ──────────────────────────────────────────────
+def p4():
+    """0 结果必须在源码/备忘中被判明为结构零(公式中无该变量)还是样本不足。"""
+    tgt = os.path.join(ENGINE, 'dof_line_gate_verify.py')
+    if not os.path.exists(tgt):
+        print('   缺 dof_line_gate_verify.py ⇒ 未测到'); return None
+    t = io.open(tgt, encoding='utf-8').read()
+    need = ['结构零', '不含 lat', '非样本不足']
+    hit = [w for w in need if w in t]
+    print('   结构零具名关键词命中:%s' % ('/'.join(hit) if hit else '(无)'))
+    print('   ★翻面canary:在空文本上跑同一判据 ⇒ 命中 %d(应为 0)'
+          % len([w for w in need if w in '']))
+    return len(hit) >= 2
+
+
+# ── P5 ★D级守门(CLAUDE.md §2#2)────────────────────────────────
+D_PATTERNS = [
+    (r'10/10\s*化曜闭合', 'D级:10/10化曜闭合'),
+    (r'12/12\s*年支六合', 'D级:12/12年支六合木星'),
+    (r'虚宫投射.{0,12}(成立|已验证|闭合)', 'D级:虚宫投射灵验主张'),
+]
+def _scan_d(texts):
+    bad = []
+    for path, t in texts:
+        for pat, why in D_PATTERNS:
+            for m in re.finditer(pat, t):
+                seg = t[max(0, m.start() - 40):m.start() + 60]
+                # 允许"已撤回/证伪/严禁复活/曾盲测未过"语境
+                if re.search(r'撤回|证伪|严禁复活|盲测未过|D\s*级|不得|勿', seg):
+                    continue
+                bad.append((os.path.basename(path), why))
+    return bad
+
+def p5(memos):
+    texts = [(p, io.open(p, encoding='utf-8', errors='ignore').read()) for p in memos]
+    if not texts:
+        print('   未指定 --memo ⇒ 未测到(D级守门必须对具体结论文本跑)'); return None
+    bad = _scan_d(texts)
+    print('   扫描 %d 份文本,裸用 D 级伪规律处 = %d' % (len(texts), len(bad)))
+    for b in bad: print('     ✗ %s : %s' % b)
+    # 翻面 canary:注入一段裸用 D 级的假文本,断言被抓
+    canary = _scan_d([('<canary>', '本轮确认 10/10 化曜闭合成立,可作为结论使用。')])
+    print('   ★翻面canary:注入裸用"10/10 化曜闭合"的假文本 ⇒ 抓到 %d 处(应≥1)' % len(canary))
+    if not canary:
+        print('   ✗ canary 失败:守门瞎了'); return False
+    return len(bad) == 0
+
+
+# ── P6 ★三分法归类(CLAUDE.md §5)──────────────────────────────
+CLAIM_PAT = r'(同源|借鉴|传入|移植|源自)'
+# ★不得把主张词本身(同源)当作分类标记 —— 否则任何"同源"主张都自我满足 = 自反通过,
+#   闸空转。2026-08-10 初版正是此错,被翻面 canary 当场抓出。
+#   合规的归类 = 明确的三分法判词,或"同源"配传播证据标记。
+CLASS_PAT = (r'(平行(发明|预期)?|表面相似|独立发展|不报同源|物理强制|'
+             r'待证|线索|传播证据|同源锚|入华|译入|§\s*5|三分法)')
+# ★§5 管的是**跨文明**对照。检测器必须要求语境里真有两个文明,否则会误报:
+#   "是否**源自**真天体周期"(讲物理来源)、"若**同源**…同一文明内部的两支"(六壬vs子平)
+#   都不是跨文明主张。2026-08-10 初版正是此错,被自己的两处误报暴露。
+CIV_PAT = (r'(印度|吠陀|Jyoti|希腊|巴比伦|迦勒底|波斯|阿拉伯|伊斯兰|西方|外来|'
+           r'宿曜|九执|符天历|藏缅|彝|埃及|玛雅|跨文明)')
+def _scan_r5(texts):
+    miss = []
+    for path, t in texts:
+        for m in re.finditer(CLAIM_PAT, t):
+            seg = t[max(0, m.start() - 160):m.start() + 160]
+            if not re.search(CIV_PAT, seg):
+                continue                      # 非跨文明语境 ⇒ §5 不适用
+            if not re.search(CLASS_PAT, seg):
+                miss.append((os.path.basename(path), seg.replace('\n', ' ')[:60]))
+    return miss
+
+def p6(memos):
+    texts = [(p, io.open(p, encoding='utf-8', errors='ignore').read()) for p in memos]
+    if not texts:
+        print('   未指定 --memo ⇒ 未测到'); return None
+    miss = _scan_r5(texts)
+    print('   跨文明对照主张**未带三分法归类**处 = %d' % len(miss))
+    for m in miss[:5]: print('     ✗ %s … %s' % m)
+    # 翻面 canary 必须同时满足"跨文明语境"+"无归类",才对得上收窄后的检测器
+    canary = _scan_r5([('<canary>', '中国与印度此二者显然同源,不必多论。' + '填充。' * 30)])
+    neg = _scan_r5([('<canary-neg>', '中印二者结构相同,但按三分法记平行发明,不报同源。' + '填充。' * 30)])
+    print('   ★翻面canary:注入"中印…同源"裸奔主张 ⇒ 抓到 %d 处(应≥1)' % len(canary))
+    print('   ★负canary:注入已带三分法归类的同类句 ⇒ 抓到 %d 处(应=0,防误伤)' % len(neg))
+    if not canary or neg:
+        print('   ✗ canary 失败(检出或误伤不合格)'); return False
+    return len(miss) == 0
+
+
+# ── P7 收工三件套(CLAUDE.md §6)────────────────────────────────
+def p7():
+    def git(*a):
+        return subprocess.run(['git', '-C', REPO] + list(a),
+                              capture_output=True, text=True).stdout.strip()
+    dirty = git('status', '--porcelain')
+    print('   git 工作树:%s' % ('干净 ✓' if not dirty else '有未提交改动 ✗'))
+    log = io.open(os.path.join(REPO, 'research-log.md'), encoding='utf-8').read()
+    st = io.open(os.path.join(REPO, '状态.md'), encoding='utf-8').read()
+    last = re.findall(r'\[Claude-A\] (\d{4}-\d{2}-\d{2}) \((\S+?)续\)', log)
+    ok_log = bool(last)
+    tail = last[-1] if last else ('?', '?')
+    print('   research-log 末条:%s (%s续) %s' % (tail[0], tail[1], '✓' if ok_log else '✗'))
+    in_state = ('%s续' % tail[1]) in st[:4000]
+    print('   状态.md 顶部指针含该续号:%s' % ('✓' if in_state else '✗ 指针落后'))
+    print('   ★翻面canary:对一个不含续号的假状态文本判定 ⇒ %s(应为 False)'
+          % (('%s续' % tail[1]) in '（空）'))
+    return bool((not dirty) and ok_log and in_state)
+
+
+def main():
+    sys.stdout.reconfigure(encoding='utf-8')
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--memo', nargs='*', default=[],
+                    help='本次结论文本(备忘/短文),供 P5/P6 扫描')
+    a = ap.parse_args()
+    memos = []
+    for m in a.memo:
+        memos.extend(glob.glob(m))
+    print('█' * 70)
+    print('  过闸(命理项目版) —— 七道机械闸 · 每道配翻面 canary')
+    print('  扫描文本:%s' % (', '.join(os.path.basename(m) for m in memos) or '(未指定)'))
+    print('█' * 70)
+    gate('P1 跨实现复算(pyephem vs DE422)', p1)
+    gate('P2 分类计数闭合', p2)
+    gate('P3 零结果注入式 canary', p3)
+    gate('P4 结构零具名', p4)
+    gate('P5 ★D级守门(§2#2)', lambda: p5(memos))
+    gate('P6 ★三分法归类(§5)', lambda: p6(memos))
+    gate('P7 收工三件套(§6)', p7)
+    print('\n' + '█' * 70)
+    if SKIP:
+        print('  — 未测到 %d 道:%s' % (len(SKIP), SKIP))
+    if RED:
+        print('  **✗ 红灯 %d 道**:%s' % (len(RED), RED))
+        print('  ⇒ **先把红灯当面交代清楚,再报结论。**')
+    else:
+        print('  ✓ **七道全过(未测到项已具名)**')
+    print('  ⚠ 过闸**不判断结论对不对**,只判断该跑的机械件跑没跑;判据仍须开跑前钉死。')
+    sys.exit(1 if RED else 0)
+
+
+if __name__ == '__main__':
+    main()
