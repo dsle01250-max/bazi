@@ -223,7 +223,7 @@ def _scan_d(texts):
     return bad
 
 def p5(memos):
-    texts = [(p, io.open(p, encoding='utf-8', errors='ignore').read()) for p in memos]
+    texts = [(p, io.open(p, encoding='utf-8', errors='strict').read()) for p in memos]
     if not texts:
         print('   未指定 --memo ⇒ 未测到(D级守门必须对具体结论文本跑)'); return None
     bad = _scan_d(texts)
@@ -266,7 +266,7 @@ def _scan_r5(texts):
     return miss
 
 def p6(memos):
-    texts = [(p, io.open(p, encoding='utf-8', errors='ignore').read()) for p in memos]
+    texts = [(p, io.open(p, encoding='utf-8', errors='strict').read()) for p in memos]
     if not texts:
         print('   未指定 --memo ⇒ 未测到'); return None
     miss = _scan_r5(texts)
@@ -303,7 +303,7 @@ def p7():
     log = io.open(os.path.join(REPO, 'research-log.md'), encoding='utf-8').read()
     st = io.open(os.path.join(REPO, '状态.md'), encoding='utf-8').read()
     def latest_log_entry(text):
-        entries = re.findall(r'\[(Claude-A|Claude-B|Codex)\]\s+(\d{4}-\d{2}-\d{2})\s+\((\S+?)续\)', text)
+        entries = re.findall(r'^\[(Claude-A|Claude-B|Codex)\]\s+(\d{4}-\d{2}-\d{2})\s+\((\S+?)续\)', text, re.M)
         return entries[-1] if entries else None
     last = latest_log_entry(log)
     ok_log = bool(last)
@@ -346,6 +346,13 @@ def p7():
           (str(log_canary),))
     if log_canary != ('Codex', '2026-08-11', '八三'):
         print('   ✗ 多智能体日志选择 canary 失败'); return False
+    quoted_canary = latest_log_entry(
+        '[Codex] 2026-08-11 (八三续)真实记录\n'
+        '正文引用 [Claude-B] 2099-01-01 (九百续) 假记录')
+    print('   ★行首canary:正文内嵌伪日志 ⇒ 最新=%s(应 Codex/八三)' %
+          (str(quoted_canary),))
+    if quoted_canary != ('Codex', '2026-08-11', '八三'):
+        print('   ✗ 日志行首 canary 失败'); return False
     return bool(judge_git(status_result) and ok_log and in_state)
 
 
