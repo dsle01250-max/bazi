@@ -75,33 +75,42 @@ def p1():
             worst = max(worst, float(abs(((le - lo.degrees % 360.0 + 180) % 360) - 180) * 60.0))
     GRID = 200.0   # 本线最细量化格宽 3°20′ = 200 角分
     print('   pyephem vs DE422 最大黄经差 = %.3f 角分(最细格宽 %.0f 角分)' % (worst, GRID))
-    # 翻面 canary:注入一个必然超阈的差值,断言判据会红
-    assert not (GRID * 2 < GRID * 0.05), 'canary 结构错'
-    fake_ok = bool((GRID * 2) < GRID * 0.05)
-    print('   ★翻面canary:注入 %.0f 角分的假差值 ⇒ 判据给 %s(应为 False)'
-          % (GRID * 2, fake_ok))
-    if fake_ok:
-        print('   ✗ canary 失败:判据对超阈差值也放行 ⇒ 闸空转'); return False
-    return bool(worst < GRID * 0.05)
+    # ★判定必须抽成函数,canary 走**同一条**判定路径;
+    #   2026-08-10 初版 canary 比较的是硬编码字面量,没走判定函数 = 空转,已修。
+    def judge(w):
+        return bool(w < GRID * 0.05)
+    hi, lo_ = judge(GRID * 2), judge(0.0)
+    print('   ★翻面canary(走同一判定函数 judge):judge(%.0f 角分)=%s(应 False)· judge(0)=%s(应 True)'
+          % (GRID * 2, hi, lo_))
+    if hi or not lo_:
+        print('   ✗ canary 失败:判定函数分辨力不合格 ⇒ 闸空转'); return False
+    return judge(worst)
 
 
 # ── P2 分类计数闭合 ─────────────────────────────────────────────
 def p2():
-    tables = {
+    # ★判定抽成函数,canary 把不闭合的表喂进**同一个** check(),而非比较字面量。
+    #   初版 canary 只比较硬编码 5==9 = 空转,已修。
+    def check(tables, verbose=False):
+        ok = True
+        for nm, (s, d) in tables.items():
+            good = (s == d)
+            if verbose:
+                print('   %-22s 分类和 %d == 分母 %d  %s' % (nm, s, d, '✓' if good else '✗'))
+            ok = ok and good
+        return ok
+    real = {
         '模块存活表(七八续)': (6 + 3, 9),
         'DoF分档(七七续)': (3 + 1 + 2 + 1 + 2, 9),
         '分歧清单(本轮)': (6, 6),
     }
-    ok = True
-    for nm, (s, d) in tables.items():
-        good = (s == d)
-        print('   %-22s 分类和 %d == 分母 %d  %s' % (nm, s, d, '✓' if good else '✗'))
-        ok = ok and good
-    bad_s, bad_d = 5, 9       # 翻面 canary:注入一张不闭合的表
-    print('   ★翻面canary:注入不闭合表(和%d != 分母%d)⇒ 判据给 %s(应为 False)'
-          % (bad_s, bad_d, bad_s == bad_d))
-    if bad_s == bad_d:
-        print('   ✗ canary 失败'); return False
+    ok = check(real, verbose=True)
+    bad = check({'注入的不闭合表': (5, 9)})
+    good = check({'注入的闭合表': (9, 9)})
+    print('   ★翻面canary(走同一 check):不闭合表 ⇒ %s(应 False)· 闭合表 ⇒ %s(应 True)'
+          % (bad, good))
+    if bad or not good:
+        print('   ✗ canary 失败:check() 分辨力不合格'); return False
     return ok
 
 
@@ -132,11 +141,17 @@ def p4():
         print('   缺 dof_line_gate_verify.py ⇒ 未测到'); return None
     t = io.open(tgt, encoding='utf-8').read()
     need = ['结构零', '不含 lat', '非样本不足']
+    def judge(text):                       # ★判定抽成函数,canary 走同一条
+        return len([w for w in need if w in text]) >= 2
     hit = [w for w in need if w in t]
     print('   结构零具名关键词命中:%s' % ('/'.join(hit) if hit else '(无)'))
-    print('   ★翻面canary:在空文本上跑同一判据 ⇒ 命中 %d(应为 0)'
-          % len([w for w in need if w in '']))
-    return len(hit) >= 2
+    neg = judge('')                        # 空文本必须不过
+    pos = judge('本项为结构零,公式中不含 lat 变量,非样本不足。')   # 合格文本必须过
+    print('   ★翻面canary(走同一 judge):空文本 ⇒ %s(应 False)· 合格文本 ⇒ %s(应 True)'
+          % (neg, pos))
+    if neg or not pos:
+        print('   ✗ canary 失败'); return False
+    return judge(t)
 
 
 # ── P5 ★D级守门(CLAUDE.md §2#2)────────────────────────────────
@@ -164,11 +179,13 @@ def p5(memos):
     bad = _scan_d(texts)
     print('   扫描 %d 份文本,裸用 D 级伪规律处 = %d' % (len(texts), len(bad)))
     for b in bad: print('     ✗ %s : %s' % b)
-    # 翻面 canary:注入一段裸用 D 级的假文本,断言被抓
+    # 翻面 canary:正=裸用必须抓;负=已标"已撤回/证伪"的引用必须不误伤(测豁免逻辑)
     canary = _scan_d([('<canary>', '本轮确认 10/10 化曜闭合成立,可作为结论使用。')])
+    neg = _scan_d([('<canary-neg>', '注意「10/10 化曜闭合」已被 v3 证伪,属 D 级永久撤回,不得复活。')])
     print('   ★翻面canary:注入裸用"10/10 化曜闭合"的假文本 ⇒ 抓到 %d 处(应≥1)' % len(canary))
-    if not canary:
-        print('   ✗ canary 失败:守门瞎了'); return False
+    print('   ★负canary:注入已标"证伪/撤回"的合规引用 ⇒ 抓到 %d 处(应=0,防误伤)' % len(neg))
+    if not canary or neg:
+        print('   ✗ canary 失败(检出或误伤不合格)'); return False
     return len(bad) == 0
 
 
@@ -225,10 +242,16 @@ def p7():
     ok_log = bool(last)
     tail = last[-1] if last else ('?', '?')
     print('   research-log 末条:%s (%s续) %s' % (tail[0], tail[1], '✓' if ok_log else '✗'))
-    in_state = ('%s续' % tail[1]) in st[:4000]
+    def judge_state(state_text):           # ★判定抽成函数,canary 走同一条
+        return ('%s续' % tail[1]) in state_text[:4000]
+    in_state = judge_state(st)
     print('   状态.md 顶部指针含该续号:%s' % ('✓' if in_state else '✗ 指针落后'))
-    print('   ★翻面canary:对一个不含续号的假状态文本判定 ⇒ %s(应为 False)'
-          % (('%s续' % tail[1]) in '（空）'))
+    neg = judge_state('（空的假状态文本）')
+    pos = judge_state('顶部指针:%s续 ……' % tail[1])
+    print('   ★翻面canary(走同一 judge_state):假空文本 ⇒ %s(应 False)· 含续号文本 ⇒ %s(应 True)'
+          % (neg, pos))
+    if neg or not pos:
+        print('   ✗ canary 失败'); return False
     return bool((not dirty) and ok_log and in_state)
 
 
