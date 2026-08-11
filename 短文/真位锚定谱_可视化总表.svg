@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="700" viewBox="0 0 880 700" font-family="system-ui,'Microsoft YaHei',sans-serif">
+<text x="34" y="28" font-size="17" font-weight="600" fill="#2C2C2A">真位锚定谱 — 中国侧 × 吠陀侧,按「安位是否吃真天体位置」分档(DE422 / pyephem 实测)</text>
+<text x="34" y="48" font-size="12" fill="#5F5E5A">判别器:该件安位是否【吃真天体位置】作输入。二因子律:锚定级 = min(键的天文含量, 机器保真度)。同一系统可分层。</text>
+
+<!-- column headers -->
+<rect x="150" y="60" width="352" height="28" rx="5" fill="#F3EFE6" stroke="#8A7B5C" stroke-width="0.6"/>
+<text x="326" y="79" font-size="13.5" font-weight="600" fill="#5C4F35" text-anchor="middle">中国侧</text>
+<rect x="510" y="60" width="336" height="28" rx="5" fill="#EDEFF5" stroke="#5C6785" stroke-width="0.6"/>
+<text x="678" y="79" font-size="13.5" font-weight="600" fill="#3D4761" text-anchor="middle">吠陀侧 (Jyotiṣa)</text>
+
+<!-- ===== Band 1 锚定真天文 ===== -->
+<rect x="34" y="96" width="112" height="150" rx="7" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="90" y="160" font-size="13" font-weight="600" fill="#085041" text-anchor="middle">锚定真天文</text>
+<text x="90" y="180" font-size="10.5" fill="#0F6E56" text-anchor="middle">吃真位·可复原</text>
+<rect x="150" y="96" width="352" height="150" rx="7" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="162" y="120" font-size="12.5" fill="#085041">七政四余 — 真行星黄经 (≤1.4′)</text>
+<text x="162" y="142" font-size="11.5" fill="#0F6E56">　　　　　　　　　　　　　〔机器=推步〕</text>
+<text x="162" y="166" font-size="12.5" fill="#085041">命宫 — 真实地平上升点</text>
+<text x="162" y="190" font-size="12.5" fill="#085041">六壬 月将 — 真太阳所躔次</text>
+<text x="162" y="214" font-size="12.5" fill="#085041">八字 月支/时支 — 真太阳采样</text>
+<text x="162" y="236" font-size="11.5" fill="#0F6E56">　　　　　　　　　〔机器=保序直读〕</text>
+<rect x="510" y="96" width="336" height="150" rx="7" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="522" y="120" font-size="12.5" fill="#085041">Rāśi / 行星落宫 — 真黄经(sidereal)</text>
+<text x="522" y="144" font-size="12.5" fill="#085041">Nakṣatra 月宿 — 真月黄经</text>
+<text x="522" y="166" font-size="11.5" fill="#0F6E56">　　〔中印各自独立编码同一真量=A〕</text>
+<text x="522" y="190" font-size="12.5" fill="#085041">Lagna — 真地平上升</text>
+<text x="522" y="214" font-size="12.5" fill="#085041">★Navāmśa (D9) 等 Varga — 真黄经</text>
+<text x="522" y="236" font-size="11.5" fill="#0F6E56">　〔机器=9等分量化·残差±1°40′·可逆〕</text>
+
+<!-- ===== Band 2 半锚 / 高度可复原 ===== -->
+<rect x="34" y="252" width="112" height="86" rx="7" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="90" y="288" font-size="13" font-weight="600" fill="#633806" text-anchor="middle">半锚</text>
+<text x="90" y="307" font-size="10.5" fill="#854F0B" text-anchor="middle">真量+符号混合</text>
+<text x="90" y="326" font-size="10.5" fill="#854F0B" text-anchor="middle">或量化可复原</text>
+<rect x="150" y="252" width="352" height="86" rx="7" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="162" y="278" font-size="12.5" fill="#633806">八字整盘 — 子平 = 纯河图侧</text>
+<text x="162" y="300" font-size="11.5" fill="#854F0B">太阳采样(年/月/时) + 干支计数器</text>
+<text x="162" y="324" font-size="11.5" fill="#854F0B">〔月支=K2采样键 / 日柱=K3计数键〕</text>
+<rect x="510" y="252" width="336" height="86" rx="7" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="522" y="278" font-size="12.5" font-weight="600" fill="#633806">★Vimśottarī 起运 — 月宿+宿内比例</text>
+<text x="522" y="300" font-size="11.5" fill="#854F0B">反演误差 0.000000°(3候选相隔120°)</text>
+<text x="522" y="324" font-size="11.5" fill="#854F0B">〔机器=量化+连续余量·信息几乎无损〕</text>
+
+<!-- ===== Band 3 schematic ===== -->
+<rect x="34" y="344" width="112" height="160" rx="7" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/>
+<text x="90" y="414" font-size="13" font-weight="600" fill="#712B13" text-anchor="middle">schematic</text>
+<text x="90" y="433" font-size="10.5" fill="#993C1D" text-anchor="middle">不吃真位</text>
+<text x="90" y="452" font-size="10.5" fill="#993C1D" text-anchor="middle">或机器销毁信息</text>
+<rect x="150" y="344" width="352" height="160" rx="7" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/>
+<text x="162" y="368" font-size="12.5" fill="#712B13">化曜 — 年干→曜 (对真位免疫)</text>
+<text x="162" y="390" font-size="12.5" fill="#712B13">七元甲子 值日宿 — 28日循环 (0/9)</text>
+<text x="162" y="412" font-size="12.5" fill="#712B13">九宫行年 — 洛书 9 循环</text>
+<text x="162" y="434" font-size="12.5" fill="#712B13">★紫微 十四主星 — 农历rule虚星 (0/4)</text>
+<text x="162" y="456" font-size="11.5" fill="#993C1D">〔an_ziwei=scrambler·解集跨月25-29天〕</text>
+<text x="162" y="478" font-size="12.5" fill="#712B13">紫微 五行局(纳音·零真位) · 八字日柱</text>
+<text x="162" y="498" font-size="12.5" fill="#712B13">六壬 贵人/神将 · 择吉神煞</text>
+<rect x="510" y="344" width="336" height="160" rx="7" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/>
+<text x="522" y="368" font-size="12.5" fill="#712B13">Vāra 曜日 — 日计数 mod 7</text>
+<text x="522" y="390" font-size="11.5" fill="#993C1D">〔真月黄经散布 356.1°/360° = 免疫〕</text>
+<text x="522" y="414" font-size="12.5" fill="#712B13">Horā 主星 — 时计数(迦勒底序 mod 24)</text>
+<text x="522" y="438" font-size="12.5" fill="#712B13">Vimśottarī 序列参数 — 固定120年九段</text>
+<text x="522" y="460" font-size="11.5" fill="#993C1D">〔无周期起源:随机对照 p=0.68;</text>
+<text x="522" y="480" font-size="11.5" fill="#993C1D">　Rahu/Ketu 同一交点周期却 18 vs 7〕</text>
+<text x="522" y="500" font-size="11.5" fill="#993C1D">※ 参数无天文起源 ≠ 机器销毁信息</text>
+
+<!-- ===== Band 4 虚点 ===== -->
+<rect x="34" y="510" width="112" height="52" rx="7" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="90" y="534" font-size="13" font-weight="600" fill="#444441" text-anchor="middle">虚点</text>
+<text x="90" y="553" font-size="10.5" fill="#5F5E5A" text-anchor="middle">无天体·必失传</text>
+<rect x="150" y="510" width="352" height="52" rx="7" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="162" y="533" font-size="12.5" fill="#444441">紫炁 — 无对应天体</text>
+<text x="162" y="553" font-size="11.5" fill="#5F5E5A">照抄立成·漂即无锚可回 ⇒ 必失传</text>
+<rect x="510" y="510" width="336" height="52" rx="7" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="522" y="533" font-size="12.5" fill="#8a8984">— (吠陀侧罗计=真交点,无纯虚点对应物)</text>
+
+<!-- ===== 机器保真度阶梯 ===== -->
+<rect x="34" y="576" width="812" height="60" rx="7" fill="#EFF2F1" stroke="#4A6B62" stroke-width="0.7"/>
+<text x="48" y="597" font-size="12.5" font-weight="600" fill="#2F4A43">★第二因子:机器保真度五级阶梯(决定同一真键落在哪一档)</text>
+<text x="48" y="617" font-size="12" fill="#3C574F">恒等/推步(七政) &gt; 保序直读(月将·月支) &gt; <tspan font-weight="600">量化</tspan>(D9 ±1°40′ / Vimśottarī起运 0°) &gt; 多对一scramble(紫微an_ziwei·纳音链) &gt; 无输入照抄(紫炁)</text>
+<text x="48" y="632" font-size="11.5" fill="#4A6B62">必需性证据:紫微(K2真键×scrambler) vs Vimśottarī起运(K2真键×quantizer) — <tspan font-weight="600">键同·机器异·结果相反</tspan>。</text>
+
+<text x="34" y="660" font-size="11" fill="#5F5E5A">工件:huayao_de_test / liuren_ziwei_de_test / ziwei_gen(an_ziwei反演) / jyotisa_anchor_test.py。判别落到「层」不落到「系统」。</text>
+<text x="34" y="678" font-size="11" fill="#8a5a2a">两个互不蕴含的问题:Q1 参数的天文起源(Vimśottarī=无 / 12=木=有) ‖ Q2 机器对输入的保真(Vimśottarī起运=保真)。混淆二者会犯两种反向错误。</text>
+</svg>
