@@ -63,18 +63,22 @@ def p1():
     if not os.path.exists(bsp):
         print('   de422.bsp 不在 ⇒ 未测到'); return None
     eph = load_file(bsp); ts = load.timescale(); earth = eph['earth']
-    pairs = [('Sun', 'sun'), ('Moon', 'moon'), ('Mars', 'mars barycenter'),
+    pairs = [('Sun', 'sun'), ('Moon', 'moon'), ('Mercury', 'mercury'),
+             ('Venus', 'venus'), ('Mars', 'mars'),
              ('Jupiter', 'jupiter barycenter'), ('Saturn', 'saturn barycenter')]
-    worst = 0.0
-    for jd in [2451545.0, 2451545.0 + 137.3, 2451545.0 + 900.7]:
+    worst = 0.0; n = 0
+    jds = [2451545.0, 2451545.0 + 137.3, 2451545.0 + 900.7]
+    for jd in jds:
         t = ts.ut1_jd(jd)
         for enm, snm in pairs:
             b = getattr(ephem, enm)(); d = ephem.Date(jd - 2415020.0); b.compute(d)
             le = math.degrees(ephem.Ecliptic(b, epoch=d).lon) % 360.0
             _, lo, _ = earth.at(t).observe(eph[snm]).apparent().ecliptic_latlon(epoch=t)
             worst = max(worst, float(abs(((le - lo.degrees % 360.0 + 180) % 360) - 180) * 60.0))
+            n += 1
     GRID = 200.0   # 本线最细量化格宽 3°20′ = 200 角分
-    print('   pyephem vs DE422 最大黄经差 = %.3f 角分(最细格宽 %.0f 角分)' % (worst, GRID))
+    print('   pyephem vs DE422 对账%d组(七政×%d历元),最大黄经差 = %.3f 角分(最细格宽 %.0f 角分)'
+          % (n, len(jds), worst, GRID))
     # ★判定必须抽成函数,canary 走**同一条**判定路径;
     #   2026-08-10 初版 canary 比较的是硬编码字面量,没走判定函数 = 空转,已修。
     def judge(w):

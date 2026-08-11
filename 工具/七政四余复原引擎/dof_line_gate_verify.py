@@ -35,7 +35,8 @@ def c1_cross_env():
         print('   ✗ de422.bsp 不在 ⇒ 【未测到】'); return None
     eph = load_file(bsp); ts = load.timescale()
     earth = eph['earth']
-    pairs = [('Sun','sun'), ('Moon','moon'), ('Mars','mars barycenter'),
+    pairs = [('Sun','sun'), ('Moon','moon'), ('Mercury','mercury'),
+             ('Venus','venus'), ('Mars','mars'),
              ('Jupiter','jupiter barycenter'), ('Saturn','saturn barycenter')]
     jds = [2451545.0, 2451545.0+137.3, 2451545.0+400.1, 2451545.0+900.7]
     worst = 0.0; n = 0
@@ -48,7 +49,7 @@ def c1_cross_env():
             lam_s = lon_.degrees % 360.0
             diff = float(abs(((lam_e - lam_s + 180) % 360) - 180) * 60.0)   # 角分(★float():skyfield返numpy标量)
             worst = max(worst, diff); n += 1
-    print('   对账 %d 组(5天体×4历元):最大黄经差 = %.3f 角分' % (n, worst))
+    print('   对账 %d 组(七政×%d历元):最大黄经差 = %.3f 角分' % (n, len(jds), worst))
     ok = bool(worst < 5.0)  # ★bool():numpy.bool_ is not True ⇒ 汇总会误判红灯(本脚本自身曾中此招)
     print('   判据:本线所有结论的量化格宽 ≥ 3°20′(=200角分);最大差 %.3f 角分 ⇒ %s'
           % (worst, '✓ 跨实现一致,不影响任何分档' if ok else '✗ 超阈值'))
