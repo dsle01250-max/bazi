@@ -28,7 +28,7 @@
 · **不判断结论对不对** —— 只判断"该跑的机械件跑没跑、有没有红灯";
 · **不替代判据预先钉死** —— 过闸是事后的。
 """
-import argparse, glob, io, math, os, re, subprocess, sys
+import argparse, ast, glob, inspect, io, math, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -99,11 +99,32 @@ def p2():
                 print('   %-22s 分类和 %d == 分母 %d  %s' % (nm, s, d, '✓' if good else '✗'))
             ok = ok and good
         return ok
+    sys.path.insert(0, ENGINE)
+    try:
+        from dof_compression_ladder import SYSTEMS, sensitivity
+        from jyotisa_ablation_to_dof2 import MODULES
+    except Exception as e:
+        print('   无法载入分类源数据(%r)⇒ 未测到' % e); return None
+    alive = sum('DoF2' in levels for _, _, levels in MODULES)
+    dead = len(MODULES) - alive
+    dof_counts = {}
+    for _, fn in SYSTEMS:
+        n = len(sensitivity(fn))
+        dof_counts[n] = dof_counts.get(n, 0) + 1
+    divergence = os.path.join(REPO, '短文', '分歧清单表_八字与占星在可比层级上的六处不同选择.md')
+    if not os.path.exists(divergence):
+        print('   缺分歧清单正文 ⇒ 未测到'); return None
+    ids = [int(x) for x in re.findall(r'^###\s+D(\d+)\b', io.open(divergence, encoding='utf-8').read(), re.M)]
+    contiguous = ids == list(range(1, len(ids) + 1))
     real = {
-        '模块存活表(七八续)': (6 + 3, 9),
-        'DoF分档(七七续)': (3 + 1 + 2 + 1 + 2, 9),
-        '分歧清单(本轮)': (6, 6),
+        '模块存活表(源数据)': (dead + alive, 9),
+        'DoF分档(实测)': (sum(dof_counts.values()), 9),
+        '分歧清单(正文D编号)': (len(set(ids)) if contiguous else -1, 6),
     }
+    expected_dof = {0: 3, 1: 1, 2: 2, 3: 1, 8: 2}
+    distribution_ok = alive == 3 and dead == 6 and dof_counts == expected_dof
+    print('   来源:MODULES=%d(死%d/活%d), SYSTEMS=%d, DoF=%s, D编号=%s'
+          % (len(MODULES), dead, alive, len(SYSTEMS), dof_counts, ids))
     ok = check(real, verbose=True)
     bad = check({'注入的不闭合表': (5, 9)})
     good = check({'注入的闭合表': (9, 9)})
@@ -111,7 +132,9 @@ def p2():
           % (bad, good))
     if bad or not good:
         print('   ✗ canary 失败:check() 分辨力不合格'); return False
-    return ok
+    if not distribution_ok:
+        print('   ✗ 分类分布漂移:期望模块死6/活3且DoF=%s' % expected_dof)
+    return ok and distribution_ok
 
 
 # ── P3 零结果 canary ───────────────────────────────────────────
@@ -135,23 +158,33 @@ def p3():
 
 # ── P4 结构零具名 ──────────────────────────────────────────────
 def p4():
-    """0 结果必须在源码/备忘中被判明为结构零(公式中无该变量)还是样本不足。"""
-    tgt = os.path.join(ENGINE, 'dof_line_gate_verify.py')
-    if not os.path.exists(tgt):
-        print('   缺 dof_line_gate_verify.py ⇒ 未测到'); return None
-    t = io.open(tgt, encoding='utf-8').read()
-    need = ['结构零', '不含 lat', '非样本不足']
-    def judge(text):                       # ★判定抽成函数,canary 走同一条
-        return len([w for w in need if w in text]) >= 2
-    hit = [w for w in need if w in t]
-    print('   结构零具名关键词命中:%s' % ('/'.join(hit) if hit else '(无)'))
-    neg = judge('')                        # 空文本必须不过
-    pos = judge('本项为结构零,公式中不含 lat 变量,非样本不足。')   # 合格文本必须过
-    print('   ★翻面canary(走同一 judge):空文本 ⇒ %s(应 False)· 合格文本 ⇒ %s(应 True)'
+    """Verify structural zeros from executable dependencies, not prose keywords."""
+    sys.path.insert(0, ENGINE)
+    try:
+        from dof_compression_ladder import ASTRO_KEYS, s_huayao, s_jiugong
+        from jyotisa_ablation_to_dof2 import shizhi
+    except Exception as e:
+        print('   无法载入结构零源码(%r)⇒ 未测到' % e); return None
+    def loaded_names(fn):
+        tree = ast.parse(inspect.getsource(fn))
+        return {n.id for n in ast.walk(tree) if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load)}
+    def string_keys(fn):
+        tree = ast.parse(inspect.getsource(fn))
+        return {n.value for n in ast.walk(tree) if isinstance(n, ast.Constant) and isinstance(n.value, str)}
+    def judge(lat_names, astro_refs):
+        return 'lat' not in lat_names and not astro_refs
+    lat_names = loaded_names(shizhi)
+    astro_refs = (string_keys(s_huayao) | string_keys(s_jiugong)) & set(ASTRO_KEYS)
+    ok = judge(lat_names, astro_refs)
+    print('   AST依赖:shizhi读取lat=%s; 化曜/九宫引用天文键=%s'
+          % ('lat' in lat_names, sorted(astro_refs)))
+    neg = judge({'lat'}, {'lam_sun'})
+    pos = judge(set(), set())
+    print('   ★翻面canary(走同一 judge):注入依赖 ⇒ %s(应 False)· 空依赖 ⇒ %s(应 True)'
           % (neg, pos))
     if neg or not pos:
         print('   ✗ canary 失败'); return False
-    return judge(t)
+    return ok
 
 
 # ── P5 ★D级守门(CLAUDE.md §2#2)────────────────────────────────
@@ -313,10 +346,12 @@ def main():
     if RED:
         print('  **✗ 红灯 %d 道**:%s' % (len(RED), RED))
         print('  ⇒ **先把红灯当面交代清楚,再报结论。**')
+    elif SKIP:
+        print('  **— 未全测:没有红灯不等于七道全过。**')
     else:
-        print('  ✓ **七道全过(未测到项已具名)**')
+        print('  ✓ **七道全过**')
     print('  ⚠ 过闸**不判断结论对不对**,只判断该跑的机械件跑没跑;判据仍须开跑前钉死。')
-    sys.exit(1 if RED else 0)
+    sys.exit(1 if RED else (2 if SKIP else 0))
 
 
 if __name__ == '__main__':

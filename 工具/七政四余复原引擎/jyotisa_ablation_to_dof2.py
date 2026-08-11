@@ -26,9 +26,10 @@ def sid_lon(name, jd):
     d = ephem.Date(jd-2415020.0); b=getattr(ephem,name)(); b.compute(d)
     return (math.degrees(ephem.Ecliptic(b, epoch=d).lon) - ayanamsa(jd)) % 360.0
 
-def hour_angle_deg(jd, lat, lon):
-    o=ephem.Observer(); o.lat=str(lat); o.lon=str(lon); o.date=ephem.Date(jd-2415020.0)
-    s=ephem.Sun(o); s.compute(o)
+def hour_angle_deg(jd, lon):
+    """Geocentric solar hour angle; local longitude matters, latitude does not."""
+    o=ephem.Observer(); o.lon=str(lon); o.date=ephem.Date(jd-2415020.0)
+    s=ephem.Sun(); s.compute(o.date)
     lst=float(o.sidereal_time())
     return (math.degrees(lst - float(s.ra))) % 360.0
 
@@ -41,7 +42,7 @@ def lagna_sid(jd, lat, lon):
 
 def shizhi(jd, lat, lon):
     """八字时支:由地方太阳时(时角)十二等分。★不依赖纬度。"""
-    ha = hour_angle_deg(jd, lat, lon)
+    ha = hour_angle_deg(jd, lon)
     return int(((ha+180.0) % 360.0)//30)
 
 # ---------------- 各消融档的签名 ----------------
@@ -65,6 +66,16 @@ def sig_dof2_bazi(jd, lat, lon):
 
 def sig_dof1(jd, lat, lon):
     return (int(sid_lon('Sun',jd)//30),)
+
+MODULES = [('太阳Rāśi/月令','λ☉',  ['DoF8','DoF3','DoF2','DoF1']),
+           ('Lagna/命宫','时角+纬度',['DoF8','DoF3','DoF2']),
+           ('昼夜Natonnata','时角',  ['DoF8','DoF3','DoF2']),
+           ('Pakṣa月相/农历日','ψ',  ['DoF8','DoF3']),
+           ('Nakṣatra月宿','λ☾',    ['DoF8']),
+           ('Vimśottarī起运','λ☾',  ['DoF8']),
+           ('五星Rāśi/庙旺','五星λ',  ['DoF8']),
+           ('Dispositor网络','五星λ', ['DoF8']),
+           ('Drishti/Yoga','五星λ',  ['DoF8'])]
 
 def main():
     import sys; sys.stdout.reconfigure(encoding='utf-8')
@@ -92,17 +103,8 @@ def main():
 
     # ---- 2. 模块存活表 ----
     print('\n【2】模块存活(× = 该档已无输入可算)')
-    mods=[('太阳Rāśi/月令','λ☉',  ['DoF8','DoF3','DoF2','DoF1']),
-          ('Lagna/命宫','时角+纬度',['DoF8','DoF3','DoF2']),
-          ('昼夜Natonnata','时角',  ['DoF8','DoF3','DoF2']),
-          ('Pakṣa月相/农历日','ψ',  ['DoF8','DoF3']),
-          ('Nakṣatra月宿','λ☾',    ['DoF8']),
-          ('Vimśottarī起运','λ☾',  ['DoF8']),
-          ('五星Rāśi/庙旺','五星λ',  ['DoF8']),
-          ('Dispositor网络','五星λ', ['DoF8']),
-          ('Drishti/Yoga','五星λ',  ['DoF8'])]
     print('   %-18s %-10s %-6s %-6s %-6s %-6s' % ('模块','所需输入','DoF8','DoF3','DoF2','DoF1'))
-    for nm,inp,alive in mods:
+    for nm,inp,alive in MODULES:
         row=''.join('  %-6s'%('✓' if L in alive else '×') for L in ['DoF8','DoF3','DoF2','DoF1'])
         print('   %-18s %-10s%s' % (nm,inp,row))
 
