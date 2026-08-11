@@ -233,26 +233,58 @@ def p6(memos):
 def p7():
     def git(*a):
         return subprocess.run(['git', '-C', REPO] + list(a),
-                              capture_output=True, text=True).stdout.strip()
-    dirty = git('status', '--porcelain')
-    print('   git 工作树:%s' % ('干净 ✓' if not dirty else '有未提交改动 ✗'))
+                              capture_output=True, text=True)
+    def judge_git(result):
+        """Only a successful git command with empty porcelain output is clean."""
+        return bool(result.returncode == 0 and not result.stdout.strip())
+    status_result = git('status', '--porcelain')
+    git_ok = status_result.returncode == 0
+    dirty = status_result.stdout.strip()
+    if not git_ok:
+        err = status_result.stderr.strip() or '(无错误文本)'
+        print('   git status 执行失败(exit=%d):%s' % (status_result.returncode, err[:240]))
+    print('   git 工作树:%s' % ('干净 ✓' if judge_git(status_result)
+                               else '无法确认或有未提交改动 ✗'))
     log = io.open(os.path.join(REPO, 'research-log.md'), encoding='utf-8').read()
     st = io.open(os.path.join(REPO, '状态.md'), encoding='utf-8').read()
-    last = re.findall(r'\[Claude-A\] (\d{4}-\d{2}-\d{2}) \((\S+?)续\)', log)
+    def latest_log_entry(text):
+        entries = re.findall(r'\[(Claude-A|Claude-B|Codex)\]\s+(\d{4}-\d{2}-\d{2})\s+\((\S+?)续\)', text)
+        return entries[-1] if entries else None
+    last = latest_log_entry(log)
     ok_log = bool(last)
-    tail = last[-1] if last else ('?', '?')
-    print('   research-log 末条:%s (%s续) %s' % (tail[0], tail[1], '✓' if ok_log else '✗'))
+    actor, log_date, seq = last if last else ('?', '?', '?')
+    print('   research-log 末条:%s %s (%s续) %s' %
+          (actor, log_date, seq, '✓' if ok_log else '✗'))
     def judge_state(state_text):           # ★判定抽成函数,canary 走同一条
-        return ('%s续' % tail[1]) in state_text[:4000]
+        return ('%s续' % seq) in state_text[:4000]
     in_state = judge_state(st)
     print('   状态.md 顶部指针含该续号:%s' % ('✓' if in_state else '✗ 指针落后'))
     neg = judge_state('（空的假状态文本）')
-    pos = judge_state('顶部指针:%s续 ……' % tail[1])
+    pos = judge_state('顶部指针:%s续 ……' % seq)
     print('   ★翻面canary(走同一 judge_state):假空文本 ⇒ %s(应 False)· 含续号文本 ⇒ %s(应 True)'
           % (neg, pos))
     if neg or not pos:
         print('   ✗ canary 失败'); return False
-    return bool((not dirty) and ok_log and in_state)
+    # Git canary must exercise the same judge_git path. An execution failure with
+    # empty stdout is NOT a clean tree; this was previously a vacuous green.
+    failed_git = subprocess.CompletedProcess(['git'], 128, stdout='', stderr='injected failure')
+    clean_git = subprocess.CompletedProcess(['git'], 0, stdout='', stderr='')
+    fail_seen, clean_seen = judge_git(failed_git), judge_git(clean_git)
+    print('   ★Git负canary(命令失败+空stdout) ⇒ %s(应 False)· 正canary(成功+空stdout) ⇒ %s(应 True)'
+          % (fail_seen, clean_seen))
+    if fail_seen or not clean_seen:
+        print('   ✗ Git canary 失败'); return False
+    # Multi-agent log canary: the newest supported actor must win. Restricting
+    # the parser to Claude-A previously let a stale Claude-A entry mask a newer
+    # Codex/Claude-B handoff.
+    log_canary = latest_log_entry(
+        '[Claude-A] 2026-08-10 (八二续)旧记录\n'
+        '[Codex] 2026-08-11 (八三续)新记录')
+    print('   ★多智能体canary:旧Claude-A+新Codex ⇒ 最新=%s(应 Codex/八三)' %
+          (str(log_canary),))
+    if log_canary != ('Codex', '2026-08-11', '八三'):
+        print('   ✗ 多智能体日志选择 canary 失败'); return False
+    return bool(judge_git(status_result) and ok_log and in_state)
 
 
 def main():
