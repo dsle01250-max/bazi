@@ -193,14 +193,31 @@ D_PATTERNS = [
     (r'12/12\s*年支六合', 'D级:12/12年支六合木星'),
     (r'虚宫投射.{0,12}(成立|已验证|闭合)', 'D级:虚宫投射灵验主张'),
 ]
+def _sentence_span(text, start, end):
+    """Return bounds of the sentence containing a match."""
+    left = max(text.rfind(mark, 0, start) for mark in ('。', '！', '？', '\n'))
+    rights = [text.find(mark, end) for mark in ('。', '！', '？', '\n')]
+    rights = [pos for pos in rights if pos >= 0]
+    right = min(rights) + 1 if rights else len(text)
+    return left + 1, right
+
+def _d_retracted(seg, match_end):
+    """A later affirmative use overrides a retraction marker in the same sentence."""
+    tail = seg[match_end:]
+    affirmative = re.search(r'成立|有效|可用|可以采用|可作为?结论|确认|证明|支持|采用', tail)
+    retracted = re.search(r'撤回|证伪|严禁复活|盲测未过|D\s*级|不得|勿', seg)
+    return bool(retracted and not affirmative)
+
 def _scan_d(texts):
     bad = []
     for path, t in texts:
         for pat, why in D_PATTERNS:
             for m in re.finditer(pat, t):
-                seg = t[max(0, m.start() - 40):m.start() + 60]
+                left, right = _sentence_span(t, m.start(), m.end())
+                seg = t[left:right]
                 # 允许"已撤回/证伪/严禁复活/曾盲测未过"语境
-                if re.search(r'撤回|证伪|严禁复活|盲测未过|D\s*级|不得|勿', seg):
+                local_end = m.end() - left
+                if _d_retracted(seg, local_end):
                     continue
                 bad.append((os.path.basename(path), why))
     return bad
@@ -215,9 +232,11 @@ def p5(memos):
     # 翻面 canary:正=裸用必须抓;负=已标"已撤回/证伪"的引用必须不误伤(测豁免逻辑)
     canary = _scan_d([('<canary>', '本轮确认 10/10 化曜闭合成立,可作为结论使用。')])
     neg = _scan_d([('<canary-neg>', '注意「10/10 化曜闭合」已被 v3 证伪,属 D 级永久撤回,不得复活。')])
+    mixed = _scan_d([('<canary-mixed>', '旧说虽标D级并已证伪,但本轮再次确认10/10 化曜闭合成立,可以采用。')])
     print('   ★翻面canary:注入裸用"10/10 化曜闭合"的假文本 ⇒ 抓到 %d 处(应≥1)' % len(canary))
     print('   ★负canary:注入已标"证伪/撤回"的合规引用 ⇒ 抓到 %d 处(应=0,防误伤)' % len(neg))
-    if not canary or neg:
+    print('   ★混合语境canary:先称证伪后复活 ⇒ 抓到 %d 处(应≥1)' % len(mixed))
+    if not canary or neg or not mixed:
         print('   ✗ canary 失败(检出或误伤不合格)'); return False
     return len(bad) == 0
 
@@ -238,7 +257,8 @@ def _scan_r5(texts):
     miss = []
     for path, t in texts:
         for m in re.finditer(CLAIM_PAT, t):
-            seg = t[max(0, m.start() - 160):m.start() + 160]
+            left, right = _sentence_span(t, m.start(), m.end())
+            seg = t[left:right]
             if not re.search(CIV_PAT, seg):
                 continue                      # 非跨文明语境 ⇒ §5 不适用
             if not re.search(CLASS_PAT, seg):
@@ -254,10 +274,12 @@ def p6(memos):
     for m in miss[:5]: print('     ✗ %s … %s' % m)
     # 翻面 canary 必须同时满足"跨文明语境"+"无归类",才对得上收窄后的检测器
     canary = _scan_r5([('<canary>', '中国与印度此二者显然同源,不必多论。' + '填充。' * 30)])
-    neg = _scan_r5([('<canary-neg>', '中印二者结构相同,但按三分法记平行发明,不报同源。' + '填充。' * 30)])
+    neg = _scan_r5([('<canary-neg>', '中国与印度二者结构相同,但按三分法记平行发明,不报同源。' + '填充。' * 30)])
+    mixed = _scan_r5([('<canary-mixed>', '中国与印度此处记平行发明。另中国与希腊显然同源。')])
     print('   ★翻面canary:注入"中印…同源"裸奔主张 ⇒ 抓到 %d 处(应≥1)' % len(canary))
     print('   ★负canary:注入已带三分法归类的同类句 ⇒ 抓到 %d 处(应=0,防误伤)' % len(neg))
-    if not canary or neg:
+    print('   ★跨句借标签canary:前句已归类、后句裸同源 ⇒ 抓到 %d 处(应≥1)' % len(mixed))
+    if not canary or neg or not mixed:
         print('   ✗ canary 失败(检出或误伤不合格)'); return False
     return len(miss) == 0
 
@@ -288,15 +310,22 @@ def p7():
     actor, log_date, seq = last if last else ('?', '?', '?')
     print('   research-log 末条:%s %s (%s续) %s' %
           (actor, log_date, seq, '✓' if ok_log else '✗'))
-    def judge_state(state_text):           # ★判定抽成函数,canary 走同一条
-        return ('%s续' % seq) in state_text[:4000]
+    def judge_state(state_text):           # ★续号、日期、作者必须共同进入顶部交接块
+        top = state_text[:4000]
+        marker = '%s续' % seq
+        at = top.find(marker)
+        if at < 0:
+            return False
+        block = top[max(0, at - 240):at + len(marker) + 240]
+        return log_date in block and actor in block
     in_state = judge_state(st)
     print('   状态.md 顶部指针含该续号:%s' % ('✓' if in_state else '✗ 指针落后'))
     neg = judge_state('（空的假状态文本）')
-    pos = judge_state('顶部指针:%s续 ……' % seq)
-    print('   ★翻面canary(走同一 judge_state):假空文本 ⇒ %s(应 False)· 含续号文本 ⇒ %s(应 True)'
-          % (neg, pos))
-    if neg or not pos:
+    partial = judge_state('顶部指针:%s续,但作者日期缺失。' % seq)
+    pos = judge_state('顶部指针:%s续 %s %s。' % (seq, log_date, actor))
+    print('   ★翻面canary(走同一 judge_state):假空 ⇒ %s·仅续号 ⇒ %s(均应 False)·完整身份 ⇒ %s(应 True)'
+          % (neg, partial, pos))
+    if neg or partial or not pos:
         print('   ✗ canary 失败'); return False
     # Git canary must exercise the same judge_git path. An execution failure with
     # empty stdout is NOT a clean tree; this was previously a vacuous green.
