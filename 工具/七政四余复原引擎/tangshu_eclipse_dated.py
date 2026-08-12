@@ -398,10 +398,15 @@ def resampling_null(n_trials=120):
         null.append(h/nn if nn else 0.0)
     import statistics as st
     obs=real_h/real_n
-    p=sum(1 for x in null if x>=obs)/len(null)
+    exceed=sum(1 for x in null if x>=obs)
+    # Monte Carlo randomization p-value with the standard plus-one correction.
+    # Zero exceedances is not p=0 and does not justify p<1/B.
+    p=(exceed+1)/(len(null)+1)
     print('  零分布(打乱干支·%d 次·同流水线):均值 %.1f%%  最大 %.1f%%'
           %(n_trials,100*st.mean(null),100*max(null)))
-    print('  ★重采样 p = %.4f  (对比:原解析二项 p = 4.01e-45)'%p)
+    print('  超越实测 = %d/%d;★Monte Carlo p_hat=(b+1)/(B+1)=%.4f'
+          %(exceed,len(null),p))
+    print('  (原解析二项 p=4.01e-45 已撤回:独立性假设未验)')
     if p < 0.05:
         print('  ⇒ ★**结论在不假设独立性的重采样检验下依然成立**;')
         print('     原二项 p 的绝对数值不可信(独立性假设未验),但**方向与显著性成立**。')

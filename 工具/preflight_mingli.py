@@ -11,7 +11,7 @@
 可迁移的只有"问卷与检查项"。故在本仓库建这一套,把**通用四检**与**本项目红线**
 (CLAUDE.md §2#2 D级守门 / §5 三分法 / §6 收工三件套)做成会亮红灯的机械件。
 
-【七道闸,任一红灯 ⇒ 非零退出,结论不许发】
+【八道闸,任一红灯 ⇒ 非零退出,结论不许发】
   P1 跨实现复算    pyephem vs DE422(本线所有位置结论的实现无关性)
   P2 分类计数闭合   sum(分类)==分母,机械 assert
   P3 零结果 canary  任何 0/N 结论必须配"同一检测器在应报警处确实报警"
@@ -19,6 +19,7 @@
   P5 ★D级守门      结论文本不得复活 D 级伪规律(10/10化曜闭合·12/12年支六合·虚宫投射)
   P6 ★三分法归类    跨文明对照主张必须标注 同源/平行/表面,不得裸奔(§5)
   P7 收工三件套     research-log 追加 + 状态.md 顶部指针 + git 工作树干净
+  P8 统计与容量       p值声明单位/检验/依赖;分辨率不得冒充功效
 
 【每道闸都配翻面 canary】——塞一个"必然应被抓"的样本,断言确实被抓。
    不会亮红灯的闸 = 空转。本项目已有教训:单历元欠功效(假阴性)、
@@ -360,6 +361,39 @@ def p7():
     return bool(judge_git(status_result) and ok_log and in_state)
 
 
+# ── P8 统计声明与设计容量 ─────────────────────────────────────
+def p8():
+    ledger = os.path.join(REPO, '凭证', '结论台账.md')
+    if not os.path.exists(ledger):
+        print('   缺凭证/结论台账.md ⇒ 未测到'); return None
+    text_ = io.open(ledger, encoding='utf-8', errors='strict').read()
+
+    def mc_floor(trials):
+        return 1.0 / (trials + 1)
+    def sign_floor(n, two_sided=True):
+        return min(1.0, (2.0 if two_sided else 1.0) * (0.5 ** n))
+    def judge(text):
+        required = ['独立单位/随机化单位', '依赖处理与假设', '设计容量',
+                    '(b+1)/(B+1)', '设计答不了', '功效分析']
+        rows = re.findall(r'^\|\s*((?:STAT|NEG|RET)-\d+)\s*\|(.+)$', text, re.M)
+        ids = [row[0] for row in rows]
+        complete = all(len([c for c in rest.split('|')]) >= 8 for _, rest in rows)
+        return (len(rows) >= 5 and len(ids) == len(set(ids)) and complete and
+                all(token in text for token in required))
+
+    ok = judge(text_)
+    print('   台账结构:%s;符号检验n=4双侧下界=%.3f;Monte Carlo B=120下界=%.5f'
+          % ('✓' if ok else '✗', sign_floor(4), mc_floor(120)))
+    neg = judge('| STAT-001 | 现行 | 只有结论 |')
+    pos = judge(text_)
+    floors_ok = abs(sign_floor(4) - 0.125) < 1e-12 and abs(mc_floor(120) - 1/121) < 1e-12
+    print('   ★翻面canary:残缺台账 ⇒ %s(应False)·真实台账 ⇒ %s(应True)·容量公式 ⇒ %s'
+          % (neg, pos, floors_ok))
+    if neg or not pos or not floors_ok:
+        print('   ✗ P8 canary或容量公式失败'); return False
+    return ok
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser()
@@ -370,7 +404,7 @@ def main():
     for m in a.memo:
         memos.extend(glob.glob(m))
     print('█' * 70)
-    print('  过闸(命理项目版) —— 七道机械闸 · 每道配翻面 canary')
+    print('  过闸(命理项目版) —— 八道机械闸 · 每道配翻面 canary')
     print('  扫描文本:%s' % (', '.join(os.path.basename(m) for m in memos) or '(未指定)'))
     print('█' * 70)
     gate('P1 跨实现复算(pyephem vs DE422)', p1)
@@ -380,6 +414,7 @@ def main():
     gate('P5 ★D级守门(§2#2)', lambda: p5(memos))
     gate('P6 ★三分法归类(§5)', lambda: p6(memos))
     gate('P7 收工三件套(§6)', p7)
+    gate('P8 统计声明与设计容量', p8)
     print('\n' + '█' * 70)
     if SKIP:
         print('  — 未测到 %d 道:%s' % (len(SKIP), SKIP))
@@ -387,9 +422,9 @@ def main():
         print('  **✗ 红灯 %d 道**:%s' % (len(RED), RED))
         print('  ⇒ **先把红灯当面交代清楚,再报结论。**')
     elif SKIP:
-        print('  **— 未全测:没有红灯不等于七道全过。**')
+        print('  **— 未全测:没有红灯不等于八道全过。**')
     else:
-        print('  ✓ **七道全过**')
+        print('  ✓ **八道全过**')
     print('  ⚠ 过闸**不判断结论对不对**,只判断该跑的机械件跑没跑;判据仍须开跑前钉死。')
     sys.exit(1 if RED else (2 if SKIP else 0))
 
