@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="system-ui,'Microsoft YaHei',sans-serif">
+<text x="26" y="26" font-size="15" font-weight="600" fill="#2C2C2A">DoF × 机器保真度 —— 压缩沿两根轴发生</text>
+<text x="26" y="45" font-size="11" fill="#5F5E5A">横轴=消耗的天文自由度;纵轴=联合保真度(互异签名 / 输入态数)。1.0=单射无损。</text>
+<rect x="90" y="60" width="630" height="340" fill="#FAFAF7" stroke="#C9C7BE"/>
+<line x1="90" y1="400.0" x2="720" y2="400.0" stroke="#E3E1D8"/>
+<text x="82" y="403.0" font-size="10" fill="#8A8880" text-anchor="end">0.00</text>
+<line x1="90" y1="315.0" x2="720" y2="315.0" stroke="#E3E1D8"/>
+<text x="82" y="318.0" font-size="10" fill="#8A8880" text-anchor="end">0.25</text>
+<line x1="90" y1="230.0" x2="720" y2="230.0" stroke="#E3E1D8"/>
+<text x="82" y="233.0" font-size="10" fill="#8A8880" text-anchor="end">0.50</text>
+<line x1="90" y1="145.0" x2="720" y2="145.0" stroke="#E3E1D8"/>
+<text x="82" y="148.0" font-size="10" fill="#8A8880" text-anchor="end">0.75</text>
+<line x1="90" y1="60.0" x2="720" y2="60.0" stroke="#E3E1D8"/>
+<text x="82" y="63.0" font-size="10" fill="#8A8880" text-anchor="end">1.00</text>
+<line x1="90.0" y1="60" x2="90.0" y2="400" stroke="#E3E1D8"/>
+<text x="90.0" y="416" font-size="10" fill="#8A8880" text-anchor="middle">0</text>
+<line x1="236.5" y1="60" x2="236.5" y2="400" stroke="#E3E1D8"/>
+<text x="236.5" y="416" font-size="10" fill="#8A8880" text-anchor="middle">2</text>
+<line x1="383.0" y1="60" x2="383.0" y2="400" stroke="#E3E1D8"/>
+<text x="383.0" y="416" font-size="10" fill="#8A8880" text-anchor="middle">4</text>
+<line x1="529.5" y1="60" x2="529.5" y2="400" stroke="#E3E1D8"/>
+<text x="529.5" y="416" font-size="10" fill="#8A8880" text-anchor="middle">6</text>
+<line x1="676.0" y1="60" x2="676.0" y2="400" stroke="#E3E1D8"/>
+<text x="676.0" y="416" font-size="10" fill="#8A8880" text-anchor="middle">8</text>
+<text x="405.0" y="446" font-size="11" fill="#5F5E5A" text-anchor="middle">天文自由度 DoF →</text>
+<text x="20" y="230.0" font-size="11" fill="#5F5E5A" transform="rotate(-90 20 230.0)" text-anchor="middle">联合保真度 →</text>
+<circle cx="163.3" cy="60.0" r="6" fill="#0F6E56" fill-opacity="0.85"/>
+<text x="173.3" y="64.0" font-size="10.5" fill="#3A3A36">李虚中三柱</text>
+<circle cx="236.5" cy="60.0" r="6" fill="#0F6E56" fill-opacity="0.85"/>
+<text x="246.5" y="64.0" font-size="10.5" fill="#3A3A36">子平四柱</text>
+<circle cx="236.5" cy="371.7" r="6" fill="#993C1D" fill-opacity="0.85"/>
+<text x="246.5" y="375.7" font-size="10.5" fill="#3A3A36">六壬月将加时</text>
+<circle cx="309.8" cy="379.5" r="6" fill="#993C1D" fill-opacity="0.85"/>
+<text x="319.8" y="383.5" font-size="10.5" fill="#3A3A36">紫微(命宫+紫微)</text>
+<circle cx="676.0" cy="60.0" r="6" fill="#0F6E56" fill-opacity="0.85"/>
+<text x="686.0" y="64.0" font-size="10.5" fill="#3A3A36">七政四余</text>
+<circle cx="676.0" cy="60.0" r="6" fill="#0F6E56" fill-opacity="0.85"/>
+<text x="686.0" y="64.0" font-size="10.5" fill="#3A3A36">Jyotiṣa全盘</text>
+<text x="100" y="388" font-size="10.5" fill="#993C1D">★六壬:逐轴全保真,联合只剩 0.083 —— 做差算子在联合层吃掉一维</text>
+</svg>
