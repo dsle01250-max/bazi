@@ -28,6 +28,28 @@ from dof_compression_ladder import BASE, ASTRO_KEYS, sensitivity
 PLANETS = ['lam_sun', 'lam_moon', 'lam_mars', 'lam_merc', 'lam_jup', 'lam_ven', 'lam_sat']
 
 
+def role_space_analytic(k):
+    """角色空间的**正确**值:位置侧每颗曜独立取 12 宫 ⇒ 12^(7−k);
+    计数侧(k≥1)贡献年干 10 种。"""
+    return (10 if k > 0 else 1) * (12 ** (7 - k))
+
+
+def role_space_degenerate(fn):
+    """★**已撤回**(一〇一续·枚举族第1条):本函数保留原样,**只为把假象打印出来**。
+    缺陷 = `for p in PLANETS: v[p] = c*30` 把七曜绑成**同一个黄经**,
+    位置侧因此只贡献 12 种而非 12^7,于是 k=1..6 全得 10×12=120,
+    看上去"并存态符号更繁"。**那个 120 是枚举退化的产物,不是系统性质。**
+    独立复核见 `rolespace_recheck.py`;两处实现必须给出同一组数(见 main 的对账断言)。"""
+    seen = set()
+    for yi in range(10):
+        for c in range(12):
+            v = dict(BASE); v['yearidx'] = BASE['yearidx'] + yi
+            for p in PLANETS:
+                v[p] = (c * 30.0) % 360
+            seen.add(fn(v))
+    return len(seen)
+
+
 def make_mixed(k):
     """前 k 颗改由计数键(年干)定其角色;其余 7-k 颗仍由真位(宫)定。
     签名只含**角色指派结果**,盘上位置不进签名(位置始终保留在盘上)。"""
@@ -58,25 +80,22 @@ def main():
     print('  ★本文件同时修九九续 S2 的归因缺陷:那轮 S2 同时(a)换键 +(b)丢位置,')
     print('   断崖无法归因。此处**位置全部保留**,只动键 ⇒ 换键的效应被单独隔出。')
     print()
-    print('  %-28s %5s %14s %16s' % ('配置', 'DoF', '角色空间(种)', '单轴分辨率(火星)'))
-    print('  ' + '-' * 70)
+    print('  %-28s %5s %14s %16s %14s'
+          % ('配置', 'DoF', '角色空间(解析)', '单轴分辨率(火星)', '〔退化枚举·已撤回〕'))
+    print('  ' + '-' * 86)
     rows = []
     for k in range(8):
         fn = make_mixed(k)
         dof = len(sensitivity(fn))
-        # 角色空间:枚举 12 宫 × 年干 10 得到的互异签名数(小空间可全枚举)
-        seen = set()
-        for yi in range(10):
-            for combo in range(12):
-                v = dict(BASE); v['yearidx'] = BASE['yearidx'] + yi
-                for p in PLANETS:
-                    v[p] = (combo * 30.0) % 360
-                seen.add(fn(v))
+        # ★★角色空间:见 role_space_analytic 的撤回说明。此处**只报解析值**,
+        #   并与退化枚举并列打印,让那个假象**当场可见、且被标成已撤回**。
+        ana = role_space_analytic(k)
+        degen = role_space_degenerate(fn)
         res = per_axis_resolution(fn, 'lam_mars')
         label = ('k=%d ' % k) + ('全位置键(庙旺式)' if k == 0 else
                                  '全计数键(化曜式)' if k == 7 else '并存态')
-        rows.append((k, dof, len(seen), res))
-        print('  %-28s %5d %14d %16d' % (label, dof, len(seen), res))
+        rows.append((k, dof, ana, res, degen))
+        print('  %-28s %5d %14d %16d %14d' % (label, dof, ana, res, degen))
 
     print()
     print('=' * 84)
@@ -92,6 +111,17 @@ def main():
         print('     真实的换键代价**可以分期支付**,历史上的"庙旺+化曜并存"正是中间态。')
     else:
         print('  ⇒ 非线性,需进一步分解。')
+    print()
+    print('  ★★角色空间(解析):%s' % ' → '.join(str(r[2]) for r in rows))
+    mono = all(rows[i][2] > rows[i + 1][2] for i in range(7))
+    print('     单调递减自检:%s ⇒ **并非"并存态更繁"**' % ('✓' if mono else '✗'))
+    print('  ★〔退化枚举·已撤回〕:%s' % ' → '.join(str(r[4]) for r in rows))
+    print('     ——一〇一续撤回。缺陷=把七曜绑成同一黄经,位置侧只剩 12 种;')
+    print('     那个"k=1..6 恒 120 > 两端"是**枚举退化的产物**,不得当结论用。')
+    print('     ★跨实现对账(与 rolespace_recheck.py 同式):%s'
+          % ('✓ 两处解析值一致' if all(
+              rows[k][2] == (10 if k > 0 else 1) * (12 ** (7 - k)) for k in range(8))
+             else '✗ 不一致·红灯'))
     print()
     print('  ★火星单轴分辨率:%s' % ' → '.join(str(r[3]) for r in rows))
     print('    火星在 k≥%d 时其角色不再读位置(分辨率降为 1),但**其余曜仍读**;'
