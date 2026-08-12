@@ -388,6 +388,29 @@ def resampling_null(n_trials=120):
     for seg,recs in segs.items():
         h,nn=run_pipeline(recs); real_h+=h; real_n+=nn
     print('  实测(真实记录):指派 %d 条,命中 %d = **%.1f%%**'%(real_n,real_h,100*real_h/real_n))
+    import statistics as st
+    obs=real_h/real_n
+    # Primary null: apply one global sexagenary offset. This preserves every
+    # within-sequence ganzhi interval and the DP ordering difficulty while
+    # breaking only the absolute calendar phase. Enumerate all 59 non-identity
+    # offsets, so this is an exact finite randomization test, not Monte Carlo.
+    gz_index={g:i for i,g in enumerate(GZ60)}
+    shifted_null=[]
+    for shift in range(1,60):
+        h=nn=0
+        for seg,recs in segs.items():
+            shifted=[(m,GZ60[(gz_index[g]+shift)%60]) for m,g in recs]
+            a,b=run_pipeline(shifted); h+=a; nn+=b
+        shifted_null.append(h/nn if nn else 0.0)
+    shifted_exceed=sum(1 for x in shifted_null if x>=obs)
+    shifted_p=(shifted_exceed+1)/60.0  # identity permutation is the observation
+    print('  主零模型(统一干支偏移1..59,保留序列间隔):均值 %.1f%%  最大 %.1f%%'
+          %(100*st.mean(shifted_null),100*max(shifted_null)))
+    print('  超越实测=%d/59;★精确随机化 p=(b+1)/60=%.4f'
+          %(shifted_exceed,shifted_p))
+
+    # Sensitivity analysis only: arbitrary label shuffling destroys chronology,
+    # so it must not be the primary null for a monotone-DP statistic.
     rng=random.Random(0); null=[]
     for _ in range(n_trials):
         h=nn=0
@@ -396,19 +419,17 @@ def resampling_null(n_trials=120):
             gz=[g for _,g in recs]; rng.shuffle(gz)      # ★只打乱干支,月份不动
             a,b=run_pipeline(list(zip(months,gz))); h+=a; nn+=b
         null.append(h/nn if nn else 0.0)
-    import statistics as st
-    obs=real_h/real_n
     exceed=sum(1 for x in null if x>=obs)
     # Monte Carlo randomization p-value with the standard plus-one correction.
     # Zero exceedances is not p=0 and does not justify p<1/B.
     p=(exceed+1)/(len(null)+1)
-    print('  零分布(打乱干支·%d 次·同流水线):均值 %.1f%%  最大 %.1f%%'
+    print('  敏感性零分布(逐条shuffle·破坏时间结构·%d 次):均值 %.1f%%  最大 %.1f%%'
           %(n_trials,100*st.mean(null),100*max(null)))
-    print('  超越实测 = %d/%d;★Monte Carlo p_hat=(b+1)/(B+1)=%.4f'
+    print('  超越实测 = %d/%d;敏感性 Monte Carlo p_hat=(b+1)/(B+1)=%.4f'
           %(exceed,len(null),p))
     print('  (原解析二项 p=4.01e-45 已撤回:独立性假设未验)')
-    if p < 0.05:
-        print('  ⇒ ★**结论在不假设独立性的重采样检验下依然成立**;')
-        print('     原二项 p 的绝对数值不可信(独立性假设未验),但**方向与显著性成立**。')
+    if shifted_p < 0.05:
+        print('  ⇒ ★**结论在保留序列结构的精确偏移检验下依然成立**;')
+        print('     原二项 p 的绝对数值不可信;逐条shuffle仅作敏感性分析。')
     else:
-        print('  ⇒ ★**重采样下不显著** ⇒ 原结论须降级(二项 p 系独立性假设产物)。')
+        print('  ⇒ ★**保留序列结构的主零模型下不显著** ⇒ 原结论须降级。')
