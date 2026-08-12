@@ -325,3 +325,85 @@ def dated_by_dp():
           % (n, hit, 100*hit/n, 100*base, p))
     if p < 0.05 and hit/n > base:
         print('  ⇒ ★显著:史书所记之日真有日食的比例远高于随机朔日。')
+
+
+# ═══════════════════════════════════════════════════════════════════════
+# ★独立性自查(引自 modular-mind 增益台账 2026-08-09 全表降级警告的教训:
+#   "把题×遍当独立样本 ⇒ p 虚高;正确单位是题")
+#   本文件 main/dated_by_dp 用的是**解析二项检验**,它假设 84 条记录独立;
+#   但 DP 单调指派把它们**链式耦合**(前一条的年份限制后一条)。
+#   ⇒ 换**重采样零分布**:保持月份不动、只打乱干支(破坏与真实天象的对应),
+#     跑**同一条 DP+日食流水线**,得到零分布,再看实测落在哪。
+# ═══════════════════════════════════════════════════════════════════════
+def resampling_null(n_trials=120):
+    sys.stdout.reconfigure(encoding='utf-8')
+    shuo, _ = parse_table(TABLE)
+    t = io.open(XTS, encoding='utf-8').read()
+    vols = [(m.start(), m.group(0)) for m in re.finditer(r'卷[一二三四五六七八九十百]+', t)]
+    def vol_of(p):
+        last='?'
+        for vp,vn in vols:
+            if vp<=p: last=vn
+            else: break
+        return last
+    pat = re.compile(r'(正|二|三|四|五|六|七|八|九|十一|十二|十)月([%s][%s])朔，日有食之'%(GAN,ZHI))
+    segs={}
+    for m in pat.finditer(t):
+        k='天文志' if vol_of(m.start())=='卷三十二' else '本纪'
+        segs.setdefault(k,[]).append((CN2M[m.group(1)], m.group(2)))
+    TANG=sorted({y for y,_ in shuo if 618<=y<=907})
+    ecl_cache={}
+    def ecl(y,m):
+        key=(y,m)
+        if key not in ecl_cache:
+            mo,d,_=shuo[(y,m)]; ecl_cache[key]=is_eclipse(y,mo,d)[0]
+        return ecl_cache[key]
+
+    def run_pipeline(recs):
+        """同一条 DP 最大单调指派 + 日食命中(与主结果完全同一流水线)"""
+        cand=[[y for y in TANG if shuo.get((y,m),(0,0,''))[2]==g] for m,g in recs]
+        n=len(recs); prev={617:(0,None)}; trace=[]
+        for i in range(n):
+            cur=dict(prev)
+            for y in cand[i]:
+                ok=[(c,py) for py,(c,_) in prev.items() if py<=y]
+                if not ok: continue
+                c,py=max(ok)
+                if y not in cur or cur[y][0]<c+1: cur[y]=(c+1,(i,py))
+            trace.append(cur); prev=cur
+        endy,_=max(prev.items(), key=lambda kv: kv[1][0])
+        assign={}; i=n-1; y=endy
+        while i>=0:
+            cur=trace[i]
+            if y in cur and cur[y][1] is not None and cur[y][1][0]==i:
+                assign[i]=y; y=cur[y][1][1]
+            i-=1
+        hits=sum(1 for i,yy in assign.items() if ecl(yy, recs[i][0]))
+        return hits, len(assign)
+
+    print('\n'+'='*84)
+    print('  ★独立性自查:把解析二项检验换成**同流水线重采样零分布**')
+    print('='*84)
+    real_h=real_n=0
+    for seg,recs in segs.items():
+        h,nn=run_pipeline(recs); real_h+=h; real_n+=nn
+    print('  实测(真实记录):指派 %d 条,命中 %d = **%.1f%%**'%(real_n,real_h,100*real_h/real_n))
+    rng=random.Random(0); null=[]
+    for _ in range(n_trials):
+        h=nn=0
+        for seg,recs in segs.items():
+            months=[m for m,_ in recs]
+            gz=[g for _,g in recs]; rng.shuffle(gz)      # ★只打乱干支,月份不动
+            a,b=run_pipeline(list(zip(months,gz))); h+=a; nn+=b
+        null.append(h/nn if nn else 0.0)
+    import statistics as st
+    obs=real_h/real_n
+    p=sum(1 for x in null if x>=obs)/len(null)
+    print('  零分布(打乱干支·%d 次·同流水线):均值 %.1f%%  最大 %.1f%%'
+          %(n_trials,100*st.mean(null),100*max(null)))
+    print('  ★重采样 p = %.4f  (对比:原解析二项 p = 4.01e-45)'%p)
+    if p < 0.05:
+        print('  ⇒ ★**结论在不假设独立性的重采样检验下依然成立**;')
+        print('     原二项 p 的绝对数值不可信(独立性假设未验),但**方向与显著性成立**。')
+    else:
+        print('  ⇒ ★**重采样下不显著** ⇒ 原结论须降级(二项 p 系独立性假设产物)。')
