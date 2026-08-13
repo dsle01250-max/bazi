@@ -107,6 +107,14 @@ def hits(rows: list[Segment], point: int) -> list[str]:
     return found
 
 
+def month_general(rows: list[Segment], xiu: str, degree: int) -> str:
+    """按原书宿名+入宿古度返回唯一月将；非唯一时拒绝给值。"""
+    found = hits(rows, coordinate(norm_xiu(xiu), degree))
+    if len(found) != 1:
+        raise ValueError(f'{xiu}{degree}命中{found}，宿度表不闭合')
+    return found[0]
+
+
 def judge(rows: list[Segment]):
     errors = []
     if len(rows) != 12:
@@ -150,7 +158,11 @@ def main() -> int:
     print('canary 边界前后:', boundary_ok, '（应 True）')
     print('canary 删除一段:', deleted_ok, '（应 False）')
     print('canary 制造重叠:', overlap_ok, '（应 False）')
-    result = passed and boundary_ok and not deleted_ok and not overlap_ok
+    # 原书 ch003:123 的独立逐例复算：斗6仍用功曹，斗12改用大吉。
+    source_example_ok = (month_general(rows, '斗', 6) == '功曹'
+                         and month_general(rows, '斗', 12) == '大吉')
+    print('原书冬至例 斗6→功曹、斗12→大吉:', source_example_ok)
+    result = passed and boundary_ok and not deleted_ok and not overlap_ok and source_example_ok
     print('RESULT:', 'PASS' if result else 'FAIL')
     return 0 if result else 1
 
