@@ -11,7 +11,8 @@
 2. 每个气点必须且仅命中一个月将区间；
 3. 原书实例斗6→功曹、斗12→大吉必须成立；
 4. 节点月将沿气序只能保持或前进一将，不得逆行或跨越两将以上；
-5. canary：交换小寒/大寒的宿度后必须破坏单调序；删除一个月将边界必须失败。
+5. canary：交换小寒/大寒的宿度后必须使宿序绕天超过一周；删除一个月将边界
+   必须失败。首跑只检查月将序，小寒/大寒同属大吉导致canary空转；现补宿序周回判据。
 
 结果边界：节点级拓扑复原，不是《崇天历》逐日复原。
 """
@@ -52,6 +53,13 @@ def judge(points, segments):
     errors = []
     if len(points) != 24:
         errors.append(f'气点数={len(points)}')
+    else:
+        positions = [ordinal(point.xiu, point.degree + point.fraction / 100.0)
+                     for point in points]
+        topology_steps = [(positions[(i + 1) % 24] - positions[i]) % CYCLE for i in range(24)]
+        turns = sum(topology_steps) / CYCLE
+        if abs(turns - 1.0) > 1e-9:
+            errors.append(f'气点宿序绕天={turns:.0f}周，应为1周')
     if len(segments) != 12:
         errors.append(f'月将边界数={len(segments)}')
     assigned = assign(points, segments) if segments else []
