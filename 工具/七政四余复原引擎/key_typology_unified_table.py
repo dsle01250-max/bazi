@@ -55,6 +55,11 @@ def c_yuezhi(s, c, g, r, n=12):
 def c_jieqi24(s, c, g, r):   return c_yuezhi(s, c, g, r, 24)
 
 
+def c_liuren_yuejiang(s, c, g, r):
+    """六壬月将：真太阳宿度定将；历法只在上游用于求该宿度。"""
+    return int(((s['lam_sun'] - 315.0) % 360) // 30.0)
+
+
 def c_shizhi(s, c, g, r):
     """时支:时角分 12 辰。★平/真太阳时差(时差最大±16分≈4°)与夜子时归属都是**约定**。"""
     h = s['H_sun'] + (4.0 if c['hour_mode'] % 2 else 0.0)
@@ -98,7 +103,7 @@ SYSTEMS = {
     '李虚中三柱': [('年柱', c_yearzhu), ('月支', c_yuezhi), ('日柱', c_dayzhu)],
     '子平四柱': [('年柱', c_yearzhu), ('月支', c_yuezhi), ('日柱', c_dayzhu), ('时支', c_shizhi)],
     '紫微斗数': [('农历月', c_nlyue), ('农历日', c_nongliri), ('时支', c_shizhi), ('五行局', c_juju)],
-    '六壬': [('月将', c_yuezhi), ('时支', c_shizhi), ('日干支', c_dayzhu)],
+    '六壬': [('月将', c_liuren_yuejiang), ('时支', c_shizhi), ('日干支', c_dayzhu)],
     '奇门(时家)': [('节气', c_jieqi24), ('时支', c_shizhi), ('局数', c_qimenju)],
     '七政四余': [(k, _gong(k)) for k in
                  ['lam_sun', 'lam_moon', 'lam_mars', 'lam_merc',

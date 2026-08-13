@@ -39,11 +39,11 @@ EXPECTED_RND = set()
 
 def changed_by_sky(field: str) -> bool:
     for state in model.GRID:
-        base = model.c_yuezhi(state, model.CAL, model.GEO, model.RND)
+        base = model.c_liuren_yuejiang(state, model.CAL, model.GEO, model.RND)
         for delta in (7.0, 31.0, 97.0, 151.0):
             moved = dict(state)
             moved[field] = (moved[field] + delta) % 360
-            if model.c_yuezhi(moved, model.CAL, model.GEO, model.RND) != base:
+            if model.c_liuren_yuejiang(moved, model.CAL, model.GEO, model.RND) != base:
                 return True
     return False
 
@@ -51,14 +51,14 @@ def changed_by_sky(field: str) -> bool:
 def changed_by_mapping(kind: str, key: str) -> bool:
     baseline = {'cal': model.CAL, 'geo': model.GEO, 'rnd': model.RND}[kind]
     for state in model.GRID:
-        base = model.c_yuezhi(state, model.CAL, model.GEO, model.RND)
+        base = model.c_liuren_yuejiang(state, model.CAL, model.GEO, model.RND)
         for delta in (1, 2, 3):
             changed = dict(baseline)
             changed[key] = changed[key] + delta
             cal = changed if kind == 'cal' else model.CAL
             geo = changed if kind == 'geo' else model.GEO
             rnd = changed if kind == 'rnd' else model.RND
-            if model.c_yuezhi(state, cal, geo, rnd) != base:
+            if model.c_liuren_yuejiang(state, cal, geo, rnd) != base:
                 return True
     return False
 

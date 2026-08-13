@@ -52,7 +52,7 @@ OBSERVED = {
     '李虚中三柱': Observation(frozenset({'K2', 'K3'}), '半锚', '两者皆吃', '节气月箱+干支年日'),
     '子平四柱': Observation(frozenset({'K2', 'K3'}), '半锚', '两者皆吃', '节气月/时辰箱+干支年日'),
     '紫微斗数': Observation(frozenset({'K2', 'K3'}), '半锚', '两者皆吃', '朔望月日/时辰箱+五行局'),
-    '六壬': Observation(frozenset({'K2', 'K3'}), '半锚', '两者皆吃', '太阳月将/时辰箱+日干支'),
+    '六壬': Observation(frozenset({'K1', 'K2', 'K3'}), '真位锚定', '两者皆吃', '真太阳月将+时辰箱+日干支'),
     '奇门(时家)': Observation(frozenset({'K2', 'K3'}), '半锚', '两者皆吃', '节气/时辰箱+局数'),
     '七政四余': Observation(frozenset({'K1', 'K5'}), '真位锚定', '历法仅换算', '七政交点真位+地理命宫'),
     'Jyotiṣa本命': Observation(frozenset({'K1', 'K5'}), '真位锚定', '历法仅换算', '七政/月宿真位+地理上升'),
@@ -66,6 +66,7 @@ OBSERVED = {
 # 预测规则在结果前冻结。与 OBSERVED 分开，是为了让标签可被翻面并产生反例。
 PREDICT = {
     frozenset({'K2', 'K3'}): ('半锚', '两者皆吃'),
+    frozenset({'K1', 'K2', 'K3'}): ('真位锚定', '两者皆吃'),
     frozenset({'K1', 'K5'}): ('真位锚定', '历法仅换算'),
     frozenset({'K1', 'K3'}): ('真位锚定', '两者皆吃'),
     frozenset({'K3'}): ('纯计数', '历法为输入'),
