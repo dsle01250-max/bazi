@@ -60,8 +60,7 @@ def p1():
         from skyfield.api import load_file, load
     except Exception as e:
         print('   依赖缺失(%s)⇒ 未测到' % e); return None
-    # ★2026-08-26:JPL 已下架 de422.bsp(404);按宿主授权补跑口径改用现行 de440.bsp
-    #   (段名与 de4xx 家族一致:jupiter barycenter 等,skyfield 取段名不变)。
+    # ★候选回退=惰性保险:de422.bsp 在宿主机器;本候选列表 2026-08-27 宿主追认保留。
     bsp = None
     for cand in ('de422.bsp', 'de440.bsp'):
         p = os.path.join(ENGINE, cand)
@@ -73,10 +72,8 @@ def p1():
     print('   使用星历核:%s' % os.path.basename(bsp))
     eph = load_file(bsp); ts = load.timescale(); earth = eph['earth']
     pairs = [('Sun', 'sun'), ('Moon', 'moon'), ('Mercury', 'mercury'),
-             ('Venus', 'venus'), ('Mars', 'mars barycenter'),
+             ('Venus', 'venus'), ('Mars', 'mars'),
              ('Jupiter', 'jupiter barycenter'), ('Saturn', 'saturn barycenter')]
-    # 注(de440):火=火星系质心段(Mars 与 Mars barycenter 差亚角秒级,≤1.4′ 档无感);
-    #           木土按八八续口径用 barycenter。de422 同段名兼容。
     worst = 0.0; n = 0
     jds = [2451545.0, 2451545.0 + 137.3, 2451545.0 + 900.7]
     for jd in jds:
