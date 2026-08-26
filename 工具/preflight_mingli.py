@@ -318,26 +318,20 @@ def p7():
     log = io.open(os.path.join(REPO, 'research-log.md'), encoding='utf-8').read()
     st = io.open(os.path.join(REPO, '状态.md'), encoding='utf-8').read()
     def latest_log_entry(text):
-        # ★2026-08-26 宿主授权:Hermes 实例接入,actor 集加入 Hermes;
-        #   Hermes 的收工行按接入规约用日期签、无(X续)续号,故续号组设为可选。
-        entries = re.findall(r'^\[(Claude-A|Claude-B|Codex|Hermes)\]\s+(\d{4}-\d{2}-\d{2})\s+(?:\((\S+?)续\))?', text, re.M)
+        entries = re.findall(r'^\[(Claude-A|Claude-B|Codex|Hermes)\]\s+(\d{4}-\d{2}-\d{2})\s+\((\S+?)续\)', text, re.M)
         return entries[-1] if entries else None
     last = latest_log_entry(log)
     ok_log = bool(last)
     actor, log_date, seq = last if last else ('?', '?', '?')
-    seq_disp = '(%s续)' % seq if seq else '(无续号·Hermes式)'
-    print('   research-log 末条:%s %s %s %s' %
-          (actor, log_date, seq_disp, '✓' if ok_log else '✗'))
+    print('   research-log 末条:%s %s (%s续) %s' %
+          (actor, log_date, seq, '✓' if ok_log else '✗'))
     def judge_state(state_text):           # ★续号、日期、作者必须共同进入顶部交接块
         top = state_text[:4000]
-        if seq:                            # 有续号(Claude/Codex式):查续号标记的邻域
-            marker = '%s续' % seq
-            at = top.find(marker)
-            if at < 0:
-                return False
-            block = top[max(0, at - 240):at + len(marker) + 240]
-        else:                              # 无续号(Hermes式):顶部窗口内须有作者+日期
-            block = top
+        marker = '%s续' % seq
+        at = top.find(marker)
+        if at < 0:
+            return False
+        block = top[max(0, at - 240):at + len(marker) + 240]
         return log_date in block and actor in block
     in_state = judge_state(st)
     print('   状态.md 顶部指针含该续号:%s' % ('✓' if in_state else '✗ 指针落后'))
