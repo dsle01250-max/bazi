@@ -60,13 +60,23 @@ def p1():
         from skyfield.api import load_file, load
     except Exception as e:
         print('   依赖缺失(%s)⇒ 未测到' % e); return None
-    bsp = os.path.join(ENGINE, 'de422.bsp')
-    if not os.path.exists(bsp):
-        print('   de422.bsp 不在 ⇒ 未测到'); return None
+    # ★2026-08-26:JPL 已下架 de422.bsp(404);按宿主授权补跑口径改用现行 de440.bsp
+    #   (段名与 de4xx 家族一致:jupiter barycenter 等,skyfield 取段名不变)。
+    bsp = None
+    for cand in ('de422.bsp', 'de440.bsp'):
+        p = os.path.join(ENGINE, cand)
+        if os.path.exists(p):
+            bsp = p
+            break
+    if bsp is None:
+        print('   de422.bsp/de440.bsp 均不在 ⇒ 未测到'); return None
+    print('   使用星历核:%s' % os.path.basename(bsp))
     eph = load_file(bsp); ts = load.timescale(); earth = eph['earth']
     pairs = [('Sun', 'sun'), ('Moon', 'moon'), ('Mercury', 'mercury'),
-             ('Venus', 'venus'), ('Mars', 'mars'),
+             ('Venus', 'venus'), ('Mars', 'mars barycenter'),
              ('Jupiter', 'jupiter barycenter'), ('Saturn', 'saturn barycenter')]
+    # 注(de440):火=火星系质心段(Mars 与 Mars barycenter 差亚角秒级,≤1.4′ 档无感);
+    #           木土按八八续口径用 barycenter。de422 同段名兼容。
     worst = 0.0; n = 0
     jds = [2451545.0, 2451545.0 + 137.3, 2451545.0 + 900.7]
     for jd in jds:
@@ -308,20 +318,26 @@ def p7():
     log = io.open(os.path.join(REPO, 'research-log.md'), encoding='utf-8').read()
     st = io.open(os.path.join(REPO, '状态.md'), encoding='utf-8').read()
     def latest_log_entry(text):
-        entries = re.findall(r'^\[(Claude-A|Claude-B|Codex)\]\s+(\d{4}-\d{2}-\d{2})\s+\((\S+?)续\)', text, re.M)
+        # ★2026-08-26 宿主授权:Hermes 实例接入,actor 集加入 Hermes;
+        #   Hermes 的收工行按接入规约用日期签、无(X续)续号,故续号组设为可选。
+        entries = re.findall(r'^\[(Claude-A|Claude-B|Codex|Hermes)\]\s+(\d{4}-\d{2}-\d{2})\s+(?:\((\S+?)续\))?', text, re.M)
         return entries[-1] if entries else None
     last = latest_log_entry(log)
     ok_log = bool(last)
     actor, log_date, seq = last if last else ('?', '?', '?')
-    print('   research-log 末条:%s %s (%s续) %s' %
-          (actor, log_date, seq, '✓' if ok_log else '✗'))
+    seq_disp = '(%s续)' % seq if seq else '(无续号·Hermes式)'
+    print('   research-log 末条:%s %s %s %s' %
+          (actor, log_date, seq_disp, '✓' if ok_log else '✗'))
     def judge_state(state_text):           # ★续号、日期、作者必须共同进入顶部交接块
         top = state_text[:4000]
-        marker = '%s续' % seq
-        at = top.find(marker)
-        if at < 0:
-            return False
-        block = top[max(0, at - 240):at + len(marker) + 240]
+        if seq:                            # 有续号(Claude/Codex式):查续号标记的邻域
+            marker = '%s续' % seq
+            at = top.find(marker)
+            if at < 0:
+                return False
+            block = top[max(0, at - 240):at + len(marker) + 240]
+        else:                              # 无续号(Hermes式):顶部窗口内须有作者+日期
+            block = top
         return log_date in block and actor in block
     in_state = judge_state(st)
     print('   状态.md 顶部指针含该续号:%s' % ('✓' if in_state else '✗ 指针落后'))
