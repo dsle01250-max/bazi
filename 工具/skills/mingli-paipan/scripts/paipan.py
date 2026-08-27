@@ -26,13 +26,20 @@ import unicodedata
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-HERE = os.path.dirname(os.path.abspath(__file__))        # …/工具/skills/mingli-paipan/scripts
+# realpath 而非 abspath:用户级 ~/.claude/skills/mingli-paipan 是指向仓库的 junction,
+# 必须先解开联接才能算出仓库根,否则 REPO 会落到 .claude/skills 下。
+HERE = os.path.dirname(os.path.realpath(__file__))       # …/工具/skills/mingli-paipan/scripts
 SKILL = os.path.dirname(HERE)                            # …/mingli-paipan
 TOOLS = os.path.dirname(os.path.dirname(SKILL))          # …/工具
 REPO = os.environ.get('MINGLI_REPO') or os.path.dirname(TOOLS)
 ENGINE = os.path.join(REPO, '工具', '传承引擎')
 QZDIR = os.path.join(REPO, '工具', '七政四余复原引擎')
 TSV = os.path.join(SKILL, 'references', '技法蒸馏表.tsv')
+
+if not os.path.isdir(ENGINE):
+    sys.exit('找不到传承引擎:{}\n'
+             '本脚本须留在仓库的 工具/skills/mingli-paipan/scripts/ 下;'
+             '若仓库搬家,设环境变量 MINGLI_REPO 指向 研究/ 目录。'.format(ENGINE))
 
 sys.path.insert(0, ENGINE)
 sys.path.insert(0, QZDIR)
