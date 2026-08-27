@@ -171,7 +171,7 @@ def priority(row: BookRow) -> tuple[int, str]:
     return score, "、".join(reasons)
 
 
-def inspect_book(book_dir: Path) -> BookRow:
+def inspect_book(book_dir: Path, distill_root: Path | None = None) -> BookRow:
     source_files = [
         path for path in book_dir.rglob("*")
         if path.is_file() and path.suffix.lower() in SOURCE_SUFFIXES and "蒸馏_" not in path.name
@@ -179,7 +179,12 @@ def inspect_book(book_dir: Path) -> BookRow:
     chapter_paths = [path for path in source_files if chapter_number(path) is not None]
     textual = [path for path in source_files if path.suffix.lower() in TEXT_SUFFIXES]
     source_chars = sum(len(read_text(path)) for path in textual)
-    distills = sorted(book_dir.glob("蒸馏_*.md"))
+    distill_dirs = [book_dir]
+    if distill_root is not None:
+        supplemental = distill_root / "书籍" / book_dir.name
+        if supplemental != book_dir and supplemental.is_dir():
+            distill_dirs.append(supplemental)
+    distills = sorted({path.resolve() for directory in distill_dirs for path in directory.glob("蒸馏_*.md")})
     distill_texts = [read_text(path) for path in distills]
     combined = "\n".join(distill_texts)
     status, argument_gap, gap = classify_distill(distills, combined)
@@ -291,12 +296,13 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--source-root", type=Path, default=Path.cwd())
     parser.add_argument("--output-root", type=Path, default=Path.cwd())
+    parser.add_argument("--distill-root", type=Path, default=None)
     parser.add_argument("--date", default="20260827")
     args = parser.parse_args()
     books = args.source_root / "书籍"
     if not books.is_dir():
         raise SystemExit(f"missing books directory: {books}")
-    rows = [inspect_book(path) for path in sorted(books.iterdir()) if path.is_dir()]
+    rows = [inspect_book(path, args.distill_root) for path in sorted(books.iterdir()) if path.is_dir()]
     if not rows:
         raise SystemExit("no book directories found")
     rows.sort(key=lambda row: row.book)
