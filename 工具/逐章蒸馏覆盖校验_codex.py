@@ -5,8 +5,10 @@ import re
 from pathlib import Path
 
 
-UNIT_RE = re.compile(r"(?:ch|vol|p)(\d+)", re.IGNORECASE)
-RANGE_RE = re.compile(r"(?:ch|vol|p)(\d+)\s*[-~–—]\s*(?:(?:ch|vol|p))?(\d+)", re.IGNORECASE)
+# Repository source units use lowercase prefixes. Keeping this case-sensitive
+# prevents prose priority labels such as P0/P1 from becoming fake chapters.
+UNIT_RE = re.compile(r"(?:ch|vol|p)(\d+)")
+RANGE_RE = re.compile(r"(?:ch|vol|p)(\d+)\s*[-~–—]\s*(?:(?:ch|vol|p))?(\d+)")
 
 
 def collect_source_units(source_dir: Path) -> set[int]:
@@ -57,6 +59,7 @@ def main() -> None:
     negative_units.remove(max(negative_units))
     negative_passed, _, _ = judge(source_units, negative_units)
     assert not negative_passed, "negative canary did not flip"
+    assert extract_referenced_units("P0 P1 priority labels") == set(), "priority-label canary failed"
 
     print(
         f"{'PASS' if passed else 'FAIL'} units={len(source_units)} "

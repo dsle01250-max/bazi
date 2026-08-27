@@ -184,7 +184,13 @@ def inspect_book(book_dir: Path, distill_root: Path | None = None) -> BookRow:
         supplemental = distill_root / "书籍" / book_dir.name
         if supplemental != book_dir and supplemental.is_dir():
             distill_dirs.append(supplemental)
-    distills = sorted({path.resolve() for directory in distill_dirs for path in directory.glob("蒸馏_*.md")})
+    # The source checkout and an agent worktree can contain the same distillation.
+    # Merge by filename, letting the supplemental worktree override its base copy.
+    distill_by_name: dict[str, Path] = {}
+    for directory in distill_dirs:
+        for path in directory.glob("蒸馏_*.md"):
+            distill_by_name[path.name] = path.resolve()
+    distills = sorted(distill_by_name.values())
     distill_texts = [read_text(path) for path in distills]
     combined = "\n".join(distill_texts)
     status, argument_gap, gap = classify_distill(distills, combined)
@@ -239,7 +245,7 @@ def write_markdown(path: Path, rows: list[BookRow], source_root: Path) -> None:
         "",
         "作者：Codex  ",
         "日期：2026-08-27  ",
-        f"扫描源：`{source_root}`  ",
+        f"扫描源：`{source_root}`",
         "性质：文件与蒸馏覆盖审计，不是研究结论，也不是实际精读完成率。",
         "",
         "## 一、总览",
