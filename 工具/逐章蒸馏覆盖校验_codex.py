@@ -5,13 +5,13 @@ import re
 from pathlib import Path
 
 
-UNIT_RE = re.compile(r"ch(\d+)", re.IGNORECASE)
-RANGE_RE = re.compile(r"ch(\d+)\s*[-~–—]\s*(?:ch)?(\d+)", re.IGNORECASE)
+UNIT_RE = re.compile(r"(?:ch|vol)(\d+)", re.IGNORECASE)
+RANGE_RE = re.compile(r"(?:ch|vol)(\d+)\s*[-~–—]\s*(?:(?:ch|vol))?(\d+)", re.IGNORECASE)
 
 
 def collect_source_units(source_dir: Path) -> set[int]:
     units: set[int] = set()
-    for path in source_dir.glob("ch*.txt"):
+    for path in list(source_dir.glob("ch*.txt")) + list(source_dir.glob("vol*.txt")):
         match = UNIT_RE.fullmatch(path.stem)
         if match:
             units.add(int(match.group(1)))

@@ -55,7 +55,7 @@ def read_text(path: Path) -> str:
 
 
 def chapter_number(path: Path) -> int | None:
-    match = re.fullmatch(r"ch(\d+)\.txt", path.name, re.I)
+    match = re.fullmatch(r"(?:ch|vol)(\d+)\.txt", path.name, re.I)
     return int(match.group(1)) if match else None
 
 
