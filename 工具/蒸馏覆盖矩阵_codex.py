@@ -55,7 +55,7 @@ def read_text(path: Path) -> str:
 
 
 def chapter_number(path: Path) -> int | None:
-    match = re.fullmatch(r"(?:ch|vol)(\d+)\.txt", path.name, re.I)
+    match = re.fullmatch(r"(?:ch|vol|p)(\d+)\.txt", path.name, re.I)
     return int(match.group(1)) if match else None
 
 
@@ -213,7 +213,7 @@ def inspect_book(book_dir: Path, distill_root: Path | None = None) -> BookRow:
         mainline=mainline,
         priority_score=0,
         priority_reason="",
-        distill_names=";".join(path.name for path in distills),
+        distill_names=";".join(path.name for path in distills) or "-",
     )
     row.priority_score, row.priority_reason = priority(row)
     return row
