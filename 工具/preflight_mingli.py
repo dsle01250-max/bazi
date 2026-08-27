@@ -85,8 +85,11 @@ def p1():
             worst = max(worst, float(abs(((le - lo.degrees % 360.0 + 180) % 360) - 180) * 60.0))
             n += 1
     GRID = 200.0   # 本线最细量化格宽 3°20′ = 200 角分
-    print('   pyephem vs DE422 对账%d组(七政×%d历元),最大黄经差 = %.3f 角分(最细格宽 %.0f 角分)'
-          % (n, len(jds), worst, GRID))
+    # ★标签必须跟着【实际用的核】走:Hermes 2026-08-27 给 P1 加了 de440 惰性回退,
+    #   但本行原先把 "DE422" 写死 ⇒ 只有 de440 的机器上会一边用 DE440、一边报 DE422。
+    kern = os.path.basename(bsp).replace('.bsp', '').upper()
+    print('   pyephem vs %s 对账%d组(七政×%d历元),最大黄经差 = %.3f 角分(最细格宽 %.0f 角分)'
+          % (kern, n, len(jds), worst, GRID))
     # ★判定必须抽成函数,canary 走**同一条**判定路径;
     #   2026-08-10 初版 canary 比较的是硬编码字面量,没走判定函数 = 空转,已修。
     def judge(w):
