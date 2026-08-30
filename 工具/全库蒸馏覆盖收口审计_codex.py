@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BOOKS = ROOT / "书籍"
 OUT = BOOKS / "_蒸馏覆盖矩阵_20260830_codex.tsv"
-SOURCE_EXTS = {".txt", ".pdf", ".epub", ".html"}
+SOURCE_EXTS = {".txt", ".pdf", ".epub", ".html", ".djvu"}
 LIMIT_TERMS = ["缺章", "缺卷", "不完整", "残卷", "混编", "OCR", "粗文本", "图表", "现存卷", "当前版本", "当前电子本"]
 
 ROOT_MAP = {
