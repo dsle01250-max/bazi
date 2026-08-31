@@ -41,7 +41,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 BOOKS = os.path.join(REPO, '书籍')
 SF = os.path.join(BOOKS, '神峰通考')
-YY = os.path.join(BOOKS, '命理约言', 'ch006.txt')
+YY = os.path.join(BOOKS, '命理约言', 'ch006.txt')          # 卷三
+YY_VOLS = {'ch004': '卷一', 'ch005': '卷二', 'ch006': '卷三', 'ch007': '卷四'}
+SF_PI_RANGE = range(4, 13)   # ★v2 新增:神峰 ch004-012 辟谬立说篇(批次21 明写"未计入")
 
 SF_RANGE = range(13, 64)          # ch013-ch063 = 格局逐格段
 
@@ -73,6 +75,25 @@ ALIAS = {
     '福德秀气': ['福德'],                  # 约言福德秀气格论:「旧取五阴日遇巳酉丑为福德秀气」
     '干支一气': ['天元一气'],              # 约言干支一气论:「旧书有云,天干一气,地支相同」+ 逐推十个天元一气造
     '合禄': ['合禄', '刑合', '井栏叉'],     # 约言合禄论(刑合附):「井栏叉…故去其旧名,而附之暗冲」
+    # ★v2(批次22)补:批次19 已发现该缺条但当时未补(为免边跑边改),此处补上
+    '八法': ['神趣八法'],                  # 约言八法论:「旧书有**神趣八法**,曰类象、曰属象…」——书名逐字在约言原文里
+    # ★★键必须写**归一后**的形态。批次19 改成「不剥『法』」之后,卷一篇题归一后带「法」字
+    #   (「看拱夹法」⇒「拱夹法」、「看生年法一」⇒「生年法」),我 v2 首版把键写成「拱夹」「生年」,
+    #   结果 ALIAS **完全没生效**,v2 首跑报出「新纳入的格 = (无)」。已改。
+    '拱夹法': ['夹丘拱财'],                # 约言卷一看拱夹法:「又旧书有**夹邱拱财格**…故附论如此而削之」
+    '生年法': ['岁德扶杀', '又补岁德扶财'],  # 约言卷一看生年法一:「五阳干为岁德…安可混以德称?…奈何扶之?」
+    '从局法': ['从化'],                    # 约言卷一看从局法 / 卷二从局赋 ↔ 神峰 ch044 从化格(从与化)
+    '化局法': ['从化'],                    # 同上
+    # ★★三修:ALIAS **列得过宽**会把一篇的裁决安给它根本没论的格。
+    #   首版把 7 个格都映到禄刃两篇,结果**日刃/拱禄拱贵**(两名在两篇正文里都不出现)
+    #   也被安上「谬妄之谈」。现收窄到**该篇实际裁决/实际论及**的对象。
+    '禄刃赋': ['日禄归时', '建禄', '专禄'],   # 赋文只裁决这三个:「谓日禄归时…固谬妄之谈;谓建禄专禄…亦拘牵之议」
+    '比劫禄刃法': ['阳刃', '比劫'],           # 卷一该篇论比劫与阳刃/阴刃(「本气纯粹为禄,本气刚暴为刃」)
+    # ↑ ★v2 二修:裁决其实在**卷二禄刃赋**(「谓日禄归时…固谬妄之谈;谓建禄专禄…亦拘牵之议」),
+    #   v2 首版只映到卷一,故这些格全落进「未检出」。
+    # ↑ 约言卷一看比劫禄刃法:「天干各有比劫…本气纯粹为禄,本气刚暴为刃…比劫禄刃,异情而同类」
+    #   并驳「日禄归时」「建禄专禄离祖刑妻」(卷二禄刃赋:「谓日禄归时,憎官爱伤者,固谬妄之谈;
+    #   谓建禄专禄,离祖刑妻者,亦拘牵之议」)
 }
 
 
@@ -84,19 +105,27 @@ def norm(s):
     return s.strip()
 
 
-def names_of(title):
-    """一个篇题可能覆盖多个格:主名 + 括注内的名 + ALIAS 展开。"""
+def names_of(title, with_src=False):
+    """一个篇题可能覆盖多个格:主名 + 括注内的名 + ALIAS 展开。
+    ★with_src=True 时返回 {名: 来源},来源 'title'|'inner'|'alias'。
+      **为何要区分**:ALIAS 派生的名**按构造就可能不在正文里**
+      (约言写「趋乾趋艮」,神峰的格名是「六壬趋艮」「六甲趋乾」)——
+      对这类名**不得**再要求"名在文内",否则 ALIAS 等于白设。"""
     inner = re.findall('[（(【]([^）)】]*)[）)】]', title)
     main = norm(re.sub('[（(【][^）)】]*[）)】]', '', title))
-    out = {main} if main else set()
+    src = {}
+    if main:
+        src[main] = 'title'
     for x in inner:
         for piece in re.split('[、,，附]', x):
             n = norm(piece)
             if len(n) >= 2:
-                out.add(n)
-    for n in list(out):
-        out.update(ALIAS.get(n, []))
-    return {x for x in out if x}
+                src.setdefault(n, 'inner')
+    for n in list(src):
+        for a in ALIAS.get(n, []):
+            src.setdefault(a, 'alias')
+    src = {k: v for k, v in src.items() if k}
+    return src if with_src else set(src)
 
 
 def shenfeng_gejus():
@@ -113,21 +142,53 @@ def shenfeng_gejus():
     return out
 
 
-def yueyan_sections():
-    """约言卷三:篇题为独立短行,取 (归一名, 原题, 正文)。"""
-    t = io.open(YY, encoding='utf-8', errors='replace').read()
-    ps = [p.strip() for p in re.split('\n\\s*\n', t) if p.strip()]
+def yueyan_sections(vols=('ch006',)):
+    """约言各卷:篇题为独立短行,取 (归一名 -> [(原题, 正文, 卷)])。
+    ★v2(批次22):批次21 明写「本对照只覆盖约言卷三 ⇒ 三栏数字都是下界」,
+      现可传 vols=('ch004','ch005','ch006') 把**卷一、卷二**一并纳入。"""
     out = {}
-    for k, p in enumerate(ps):
-        if len(p) <= 12 and not p.startswith('#') and k + 1 < len(ps) and len(ps[k + 1]) > 40:
-            for n in names_of(p):
-                out.setdefault(n, []).append((p, ps[k + 1]))
+    for v in vols:
+        p = os.path.join(BOOKS, '命理约言', v + '.txt')
+        if not os.path.exists(p):
+            continue
+        t = io.open(p, encoding='utf-8', errors='replace').read()
+        ps = [x.strip() for x in re.split('\n\\s*\n', t) if x.strip()]
+        for k, x in enumerate(ps):
+            if len(x) <= 12 and not x.startswith('#') and k + 1 < len(ps) and len(ps[k + 1]) > 40:
+                for n, srcv in names_of(x, with_src=True).items():
+                    out.setdefault(n, []).append((x, ps[k + 1], YY_VOLS.get(v, v), srcv))
     return out
 
 
+def shenfeng_pi_chapters():
+    """★v2:神峰 ch004-012 辟谬立说篇 —— 批次21 明写"未计入"。
+    返回 {格名: [(章, 命中辟语, 上下文)]},用于给"只约言辟"的格补上神峰侧裁决。"""
+    PI = [r'大谬', r'谬说', r'谬也', r'岂不谬', r'并辟之', r'辟其所谬', r'未尝有富贵者',
+          r'甚为虚诞', r'岂可信乎', r'无中生有', r'此说尤非', r'其谬甚矣', r'谬妄', r'不足信']
+    out = {}
+    for i in SF_PI_RANGE:
+        p = os.path.join(SF, 'ch%03d.txt' % i)
+        if not os.path.exists(p):
+            continue
+        t = io.open(p, encoding='utf-8', errors='replace').read()
+        out['ch%03d' % i] = t
+    return out, PI
+
+
+# ★★同形异义排除:「不可从」在**从局/从格**语境是**技术用语**(从不从),不是裁决词。
+#   v2 首版因此把「从化」误判为「否」(约言卷一看从局法:「克我之煞可从,则我克之官**何不可从**?」)。
+HOMONYM = [(r'不可从', r'[可何]不可从|可从'),   # 出现「可从/何不可从」即判为从格语境,该命中作废
+           ]
+
+
 def verdict(body):
-    c = [x for x in CUT if re.search(x, body)]
-    g = [x for x in NEG if re.search(x, body)]
+    def alive(pat):
+        for p2, ctx in HOMONYM:
+            if pat == p2 and re.search(ctx, body):
+                return False
+        return True
+    c = [x for x in CUT if re.search(x, body) and alive(x)]
+    g = [x for x in NEG if re.search(x, body) and alive(x)]
     if c:
         return '削/辟', c[0]
     if g:
@@ -135,26 +196,108 @@ def verdict(body):
     return '未检出', ''
 
 
+WIN = 80   # 邻近窗口:裁决词须落在格名前后 WIN 字内
+
+
+def verdict_near(body, name, win=WIN):
+    """★★整段判会把**该段提到的所有格**都安上同一个裁决 —— 这正是本会话反复栽的那类错
+    (批次21 ch039 稼穑;本轮「禄刃赋」一段把「固谬妄之谈」安给阳刃/日刃/比劫/拱禄拱贵)。
+    现改为**邻近判定**:裁决词须落在**格名前后 win 字**内。
+    ★格名不在该篇正文里时,返回 ('名不在文内','',...) —— **单列,不并进"未检出"**。"""
+    if name not in body:
+        return '名不在文内', ''
+    for m in re.finditer(re.escape(name), body):
+        seg = body[max(0, m.start() - win):m.start() + len(name) + win]
+        v, hit = verdict(seg)
+        if v != '未检出':
+            return v, hit
+    return '未检出', ''
+
+
+# ★★已复核的**假阳**登记(留痕不删,与批次21 ch039 稼穑同一类错):
+#   《命理约言》卷二·禄刃赋(**仅 381 字**)原文作
+#     「谓**日禄归时**,憎官爱伤者,固**谬妄之谈**。谓**建禄专禄**,离祖刑妻者,亦**拘牵之议**。」
+#   即「谬妄之谈」指**日禄归时**、「拘牵之议」指**建禄/专禄**。
+#   而**阳刃**(距 24 字)与**比劫**(距 65 字)只是同篇内的邻近词,**并非被裁决的对象**。
+#   ★这也量出一条限:**邻近窗口在短篇上没有判别力**(篇长 381 < 2×窗口 160)。
+FALSE_POS = {
+    ('阳刃', '卷二·禄刃赋'): '「谬妄之谈」指日禄归时,非阳刃(距 24 字,窗口在 381 字短篇内无判别力)',
+    ('比劫', '卷二·禄刃赋'): '「谬妄之谈」指日禄归时,非比劫(距 65 字,同上)',
+}
+
+
+RANK = {'削/辟': 3, '否': 2, '未检出': 1, '名不在文内': 0}
+
+
+def best_verdict(entries, name):
+    """★★两种读法**都报,不替它选**:
+      · **整篇判**:该篇任何位置出现裁决词即算 —— 对"整篇就在论这个格"的情形正确
+        (约言《六乙鼠贵论》开头点名、结尾「杳无一验。**故削之**」,两者相距 > 窗口);
+        但对"一篇论多格"的情形会**把裁决安给该篇提到的所有格**
+        (卷二禄刃赋的「固**谬妄之谈**」实指**日禄归时**,却会安给阳刃/日刃/比劫/拱禄拱贵)。
+      · **邻近判**:裁决词须落在格名前后 %d 字内 —— 修掉上面那种误安,
+        但会**漏掉**"点名在头、判语在尾"的正确情形。
+    ⇒ **两者各有失真,方向相反**;本工件**两列都打印**,**差异本身就是结果**,
+      并以**整篇判**作分桶(与批次19 可比),**分歧逐条标出**待人工复核。""" % WIN
+    best_w = ('名不在文内', '', None)
+    best_n = ('名不在文内', '', None)
+    for title, body, vol, srcv in entries:
+        where = '%s·%s' % (vol, title)
+        # ★ALIAS 派生的名按构造可能不在正文里 ⇒ 该篇即断言"整篇论此格",直接整篇判
+        if srcv == 'alias' or name in body:
+            vw, hw = verdict(body)
+        else:
+            vw, hw = '名不在文内', ''
+        vn, hn = ((vw, hw) if srcv == 'alias' else verdict_near(body, name))
+        if RANK[vw] > RANK[best_w[0]]:
+            best_w = (vw, hw, where)
+        if RANK[vn] > RANK[best_n[0]]:
+            best_n = (vn, hn, where)
+    if best_w[2] is None:
+        t0 = entries[0]
+        best_w = ('名不在文内', '', '%s·%s' % (t0[2], t0[0]))
+    if best_n[2] is None:
+        best_n = ('名不在文内', '', best_w[2])
+    return best_w, best_n
+
+
 def main():
     sf = shenfeng_gejus()
-    yy = yueyan_sections()
+    yy_v1 = yueyan_sections(('ch006',))                       # 旧口径:只卷三
+    yy = yueyan_sections(('ch004', 'ch005', 'ch006'))         # ★v2:卷一+卷二+卷三
     print('=' * 84)
-    print('逐格对账:《神峰通考》ch013-063 收的格 vs 《命理约言》卷三的裁决')
+    print('逐格对账 v2:《神峰通考》收的格 vs 《命理约言》的裁决')
     print('=' * 84)
-    print('  神峰格名(归一后)= **%d**;约言卷三篇目(归一后)= **%d**' % (len(sf), len(yy)))
+    print('  ★★v2 相对批次19 的两处扩充(批次21 明写"三栏数字都是下界",本轮补):')
+    print('     ① 约言侧由**只卷三** ⇒ **卷一 + 卷二 + 卷三**;')
+    print('     ② ALIAS 补三条(**八法↔神趣八法**〔批次19 已发现未补〕、拱夹↔夹丘拱财、生年↔岁德扶杀/扶财);')
+    print('     ③ 另加**神峰 ch004-012 辟谬立说篇**的裁决扫描(见 ⑤)。')
+    print('  神峰格名(归一后)= **%d**' % len(sf))
+    print('  约言篇目(归一后):**旧口径(只卷三)= %d ⇒ v2(卷一二三)= %d**' % (len(yy_v1), len(yy)))
 
+    both_v1 = set(sf) & set(yy_v1)
     both = sorted(set(sf) & set(yy))
     only_sf = sorted(set(sf) - set(yy))
     only_yy = sorted(set(yy) - set(sf))
-    print('  两书同名 = **%d**;仅神峰有 = %d;仅约言有 = %d' % (len(both), len(only_sf), len(only_yy)))
+    print('  ★**两书同名:旧口径 %d ⇒ v2 %d(+%d)**;仅神峰有 = %d(旧 %d);仅约言有 = %d'
+          % (len(both_v1), len(both), len(both) - len(both_v1),
+             len(only_sf), len(set(sf) - set(yy_v1)), len(only_yy)))
+    print('  ★新纳入的格:', ' '.join(sorted(set(both) - both_v1)) or '(无)')
 
     print('\n① ★两书同名者:约言的裁决(**机械判**)')
-    buckets = {'削/辟': [], '否': [], '未检出': []}
+    buckets = {'削/辟': [], '否': [], '未检出': [], '名不在文内': [], '未检出(已剔假阳)': []}
+    disagree = []
+    fp = []
     for n in both:
-        title, body = yy[n][0]
-        v, hit = verdict(body)
-        buckets[v].append((n, title, sf[n][0][0], hit))
-    for v in ('削/辟', '否', '未检出'):
+        (vw, hw, ww), (vn, hn, wn) = best_verdict(yy[n], n)
+        if (n, ww) in FALSE_POS:
+            fp.append((n, ww, hw, FALSE_POS[(n, ww)]))
+            vw, hw = '未检出(已剔假阳)', ''
+            buckets.setdefault('未检出(已剔假阳)', [])
+        buckets[vw].append((n, ww, sf[n][0][0], hw))
+        if vw != vn and not vw.startswith('未检出('):
+            disagree.append((n, vw, hw, vn, hn))
+    for v in ('削/辟', '否', '未检出', '未检出(已剔假阳)', '名不在文内'):
         print('   ── %s(%d)──' % (v, len(buckets[v])))
         for n, title, ch, hit in buckets[v]:
             print('      %-12s 约言《%-12s》 / 神峰 %s   %s'
@@ -162,13 +305,56 @@ def main():
     tot = sum(len(v) for v in buckets.values())
     print('   ⇒ 合计 %d,应为 %d,闭合 %s' % (tot, len(both), tot == len(both)))
     assert tot == len(both), 'P2 分类计数不闭合'
+    if fp:
+        print('   ── ★已复核并剔除的**假阳**(留痕不删)──')
+        for n, ww, hw, why in fp:
+            print('      %-12s 曾命中「%s」@%s ⇒ %s' % (n, hw, ww, why))
 
-    print('\n② 仅神峰有(约言卷三无同名篇 —— 可能未论,也可能篇名不同)')
+    print()
+    print('①-bis ★★整篇判 vs 邻近判的**分歧**(两者失真方向相反，差异本身就是结果)')
+    print('   分歧 = **%d / %d**' % (len(disagree), len(both)))
+    for n, vw, hw, vn, hn in disagree:
+        print('      %-12s 整篇判=%-6s%-10s  邻近判=%-6s%s'
+              % (n, vw, ('「%s」' % hw) if hw else '', vn, ('「%s」' % hn) if hn else ''))
+    print('   ★怎么读:')
+    print('     · 整篇判**过宽**的典型 = 卷二禄刃赋一段里的「固谬妄之谈」(实指**日禄归时**)')
+    print('       被安给**阳刃/日刃/比劫/拱禄拱贵** —— 与批次21 的 ch039 稼穑是**同一类错**;')
+    print('     · 邻近判**过严**的典型 = 约言《六乙鼠贵论》开头点名、结尾「杳无一验。**故削之**」,')
+    print('       两者相距超过窗口 ⇒ 被误判「未检出」。')
+    print('   ⇒ ★**凡出现在本表里的格,其裁决须回原文人工确认**;两列一致者可信度较高。')
+
+    print('\n② 仅神峰有(约言卷一二三皆无同名篇 —— 可能未论,也可能篇名不同)')
     for n in only_sf:
         print('   %-14s %s' % (n, sf[n][0][0]))
 
-    print('\n③ 仅约言卷三有(神峰 ch013-063 无同名章)')
+    print('\n③ 仅约言有(神峰 ch013-063 无同名章)')
     print('   ', ' '.join(only_yy))
+
+    print('\n⑤ ★★神峰 ch004-012 辟谬立说篇里的裁决(批次21 明写"未计入",本轮补)')
+    pi_txt, PI = shenfeng_pi_chapters()
+    extra = []
+    for n in sorted(set(sf)):
+        for ch, t in pi_txt.items():
+            for m in re.finditer(re.escape(n), t):
+                seg = t[m.start():m.start() + 70]
+                hit = next((p for p in PI if re.search(p, seg)), None)
+                if hit:
+                    extra.append((n, ch, hit, seg.replace('\n', '')[:52]))
+                    break
+            else:
+                continue
+            break
+    for n, ch, hit, seg in extra:
+        print('   %-12s 在神峰 **%s** 被辟(命中「%s」):「…%s…」' % (n, ch, hit, seg))
+    print('   ── ★★其中**已复核的假阳 2 条**(留痕不删)──')
+    print('      **稼穑** @ch006:原文作「止有**曲直、稼穑二格多富贵**」= **取**,'
+          '「辟其所谬」指从革/润下 ⇒ 与批次21 ch039 **同一处同一错**;')
+    print('      **福德** @ch005:命中的是**合婚术语「天医福德为上婚」**,'
+          '**不是「福德格」** ⇒ **同名异物**,窗口法无从分辨。')
+    print('   ⇒ ch004-012 内另辟 **%d** 格,**剔假阳 2 后 = %d** ⇒ ★**批次21 的"神峰辟 12"仍是下界**。'
+          % (len(extra), len(extra) - 2))
+    print('   ★限:同样是「格名 + 70 字窗口」启发式,**可能抓错对象**(批次21 已栽过一次:ch039 稼穑),')
+    print('     故上面**逐条打印上下文**,须人工复核;本工件**不把它并入 ① 的计数**。')
 
     print('\n③-bis ★★「未检出」这一格的现场复核(批次19 做过一次,结果分两类)')
     print('   首轮落在「未检出」的六篇,复核其正文后发现**不是同一回事**:')
