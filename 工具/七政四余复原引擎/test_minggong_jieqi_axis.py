@@ -13,6 +13,9 @@
 公式(04纪要):命宫寅起序 = 14 − 月支寅起序 − 时支寅起序 (越界mod12)。
 """
 import ephem, math, datetime
+import sys
+sys.stdout.reconfigure(encoding='utf-8')   # 2026-08-28 Claude-A 修:
+# 末尾打印 ✓ 在 GBK 控制台下抛 UnicodeEncodeError 致 exit 1,数字其实已全部算出。
 
 ZHI=['子','丑','寅','丑'.replace('丑','卯'),'辰','巳','午','未','申','酉','戌','亥']
 ZHI=['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥']  # 子起
