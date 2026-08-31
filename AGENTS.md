@@ -1,7 +1,12 @@
 # AGENTS.md —— Codex / 多智能体入口协议
 
-> 本文件是 **Codex（及任何非-Claude 智能体）进入本仓库的常驻入口**，等价于 Claude 读的 `CLAUDE.md`。
+> 本文件是 **Codex 与 Hermes（及任何非-Claude 智能体）进入本仓库的常驻入口**，等价于 Claude 读的 `CLAUDE.md`。
 > Codex CLI 会自动加载本文件。**第一件事：读 `状态.md`（当前位置）+ `research-log.md` 末尾（最近进度）+ `协作看板_多智能体.md`（谁在做什么）。**
+>
+> ★★**2026-08-27 起本仓库为三方协作**（Claude / Codex / Hermes）。开工先看看板 **§二**：
+> **A 段 = Codex**（数值/机械，现挂 A5-A8）、**D 段 = Hermes**（逐书蒸馏/影印对校，现挂 D1-D6）、
+> **B 段 = Claude**、**C 段 = 任一方**。**§二 E = 三方共同边界，全体必读**
+> （含 `工具/skills/mingli-paipan/` 归 Claude-A 维护、他人可引不可改）。
 
 ---
 
@@ -35,12 +40,14 @@
 5. **冲突即停**：若你的结论与 Claude 已落盘结论矛盾，**不要直接改 Claude 的文件**；在你自己的备忘里写明分歧 + 证据，并在看板"分歧待裁"区登记，交用户裁决。
 
 ## 4. 防文件撞车的命名约定
-| 类型 | Claude | Codex |
-|---|---|---|
-| 备忘 | `增量备忘_YYYYMMDD_主题.md` | `增量备忘_YYYYMMDD_主题_codex.md` |
-| 短文 | `主题.md` | `主题_codex.md` |
-| 代码/工具 | `工具/<名>.py` | 同目录，但新文件加 `_codex` 或在看板认领后接管既有文件 |
-| research-log | 行首 `[Claude-A]`/`[Claude-B]`… | 行首 `[Codex]` |
+| 类型 | Claude | Codex | **Hermes** |
+|---|---|---|---|
+| 备忘 | `增量备忘_YYYYMMDD_主题.md` | `增量备忘_YYYYMMDD_主题_codex.md` | `增量备忘_YYYYMMDD_主题_hermes.md` |
+| 短文 | `主题.md` | `主题_codex.md` | `主题_hermes.md` |
+| 蒸馏 | —— | —— | `书籍/<书>/蒸馏_YYYYMMDD_<书>_hermes.md` |
+| 代码/工具 | `工具/<名>.py` | 同目录，但新文件加 `_codex` 或在看板认领后接管既有文件 | 同左，后缀 `_hermes` |
+| research-log | 行首 `[Claude-A]`/`[Claude-B]`… | 行首 `[Codex]` | 行首 `[Hermes]` |
+| git 分支 | `claude-a/work` | `codex/work` | `hermes/mingli` |
 共享只追加文件（`research-log.md`）：**只在末尾追加，绝不改写他人行**。`状态.md` 改"当前位置"时只更新与自己工作相关的小节。
 ★**多实例**：可能有多个 Claude 同类实例并行——**每实例开工先在 `协作看板_多智能体.md §〇` 认领唯一标签**（`Claude-A`/`Claude-B`…）并全程用它署名；Codex 用 `[Codex]`。开新系列前在看板登记编号归属（防 `梳理一`vs`梳理2` 撞车）。详见看板 §〇。
 
