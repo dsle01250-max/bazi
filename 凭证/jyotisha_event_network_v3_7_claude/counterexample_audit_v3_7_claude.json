@@ -1,0 +1,41 @@
+{
+  "audit": "v3.7-counterexample-shortcuts-1",
+  "training_only": 15,
+  "blind_holdout": 0,
+  "shortcut_failures": {
+    "hard_6_8_12_negative": {
+      "count": 1,
+      "sample_ids": [
+        "ld_jupiter_saturn_2016"
+      ],
+      "interpretation": "positive outcome inside 6/8/12 disproves hard-negative shortcut"
+    },
+    "activation_equals_positive": {
+      "count": 5,
+      "sample_ids": [
+        "ld_rahu_mercury",
+        "ld_rahu_mars",
+        "ld_jupiter_mars",
+        "lx_mercury_rahu_2010",
+        "lx_venus_venus"
+      ],
+      "interpretation": "up participation with non-positive outcome disproves shortcut"
+    },
+    "native_only_agency": {
+      "count": 5,
+      "sample_ids": [
+        "lx_mercury_rahu_2010",
+        "lx_mercury_jupiter_2013",
+        "lx_mercury_mars_2009_birth_uncertain",
+        "lx_ketu_mars_2020_birth_uncertain",
+        "lx_ketu_mercury_2024"
+      ],
+      "interpretation": "non-Native agency rows must not be reassigned to Native"
+    },
+    "aspect_reverse_route": {
+      "count": 0,
+      "sample_ids": [],
+      "interpretation": "modifier-only aspects must not create reverse routes"
+    }
+  }
+}
