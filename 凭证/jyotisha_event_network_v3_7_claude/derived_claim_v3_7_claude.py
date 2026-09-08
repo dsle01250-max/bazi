@@ -178,6 +178,40 @@ def derived_claim(chart, md, ad, ablate=()):
             "min_evidence_grade": worst}
 
 
+def chart_self_consistent(chart):
+    """★盘面自洽性检查（2026-09-08 加）：返回违规清单，空表示自洽。
+
+    【为什么要有】「旋转 asc 却不同步移 lorded_houses」这个 bug，本会话我栽了**三次**
+    （`工具/jyotisha_v36_stage_capacity_prereg.py` 的 rot_asc、临时验证脚本的
+    rotate_all；`rotate_asc` 侥幸写对）。它产出「宫位按新 asc 算、宫主还按旧 asc」的
+    盘，读数看着正常、结论却是假的。靠"下次记得"防不住，做成可检的不变量。
+
+    检查的不变量：一颗行星的 `lorded_houses` 必须等于它的自有星座相对当前 asc 的宫号。
+    〔只对 `OWN_SIGNS` 里有登记的曜生效；Rāhu/Ketu 无主宫，恒自洽。〕
+    """
+    out = []
+    ai = v37.sign_index(chart.get("asc_sign"))
+    if ai is None:
+        return ["asc_sign 不可解析: %r" % chart.get("asc_sign")]
+    for name, raw in (chart.get("planets") or {}).items():
+        own = OWN_SIGNS.get(name)
+        if not own:
+            continue
+        expect = sorted((v37.sign_index(s) - ai) % 12 + 1 for s in own)
+        got = sorted(raw.get("lorded_houses") or [])
+        if got != expect:
+            out.append("%s: lorded_houses=%s 但按 asc=%s 应为 %s"
+                       % (name, got, chart.get("asc_sign"), expect))
+        # house 必须等于 (sign − asc)
+        si = v37.sign_index(raw.get("sign"))
+        if si is not None and raw.get("house") is not None:
+            eh = (si - ai) % 12 + 1
+            if raw["house"] != eh:
+                out.append("%s: house=%s 但按 sign=%s/asc=%s 应为 %s"
+                           % (name, raw["house"], raw.get("sign"), chart.get("asc_sign"), eh))
+    return out
+
+
 def null_claim(chart, md, ad, ablate=()):
     """★对照臂：完全忽略盘面，回常量。必须塌到 1 个互异主张。"""
     return {"determinate": True, "md": md, "ad": ad,

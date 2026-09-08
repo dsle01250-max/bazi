@@ -38,6 +38,9 @@
       吸收。⇒ 若存在 rel 不同却主张相同的碰撞，C3 证伪，说明我对算子的读解有误。
 
 【★注入式 canary（两侧）】
+  ★自洽：本表用到的每一张盘（含扰动后的）都必须通过 `dc.chart_self_consistent()`
+      ——「旋转 asc 却不同步移 lorded_houses」这个 bug 本会话已犯三次，产出的盘
+      宫位按新 asc、宫主按旧 asc，读数看着正常而结论是假的。现做成硬闸。
   正：构造两张 `(asc, ad_sign, md_sign)` 完全相同、但其余行星不同的盘
       ⇒ **必须**判为碰撞（证明检测识别得出碰撞，且证实"其余一切不可见"）。
   负：构造两张只有 `md_sign` 不同（故 rel 不同）的盘
@@ -135,9 +138,19 @@ def run():
     other = copy.deepcopy(charts[0])
     si = dc.v37.sign_index(other["planets"][md]["sign"])
     other["planets"][md]["sign"] = dc.v37.SIGNS[(si + 4) % 12]
+    # ★自洽闸首次运行就抓到这里:改了星座却没更新 house(同一 bug 类,第四次)。
+    other["planets"][md]["house"] = ((si + 4) - dc.v37.sign_index(other["asc_sign"])) % 12 + 1
     neg_ok = dc.key(dc.derived_claim(base, md, ad)) != dc.key(dc.derived_claim(other, md, ad))
 
-    return {"n_charts": len(charts), "total": same_triple + len(diff_triple),
+    # ★自洽闸：本表用到的每张盘都必须自洽，否则读数作废
+    inconsistent = []
+    for i, ch in enumerate(charts + [base, twin, other]):
+        v = dc.chart_self_consistent(ch)
+        if v:
+            inconsistent.append((i, v[:2]))
+
+    return {"inconsistent": inconsistent,
+            "n_charts": len(charts), "total": same_triple + len(diff_triple),
             "same_triple": same_triple, "diff_triple": len(diff_triple),
             "rel_mismatch": rel_mismatch, "diff_where": dict(diff_where),
             "canary_pos": pos_ok, "canary_neg": neg_ok,
@@ -145,7 +158,8 @@ def run():
 
 
 def verdict(o):
-    return {"canary_pos": o["canary_pos"], "canary_neg": o["canary_neg"],
+    return {"self_consistent": not o["inconsistent"],
+            "canary_pos": o["canary_pos"], "canary_neg": o["canary_neg"],
             "C1": o["same_triple"] > 0,
             "C2": o["diff_triple"] > 0,
             "C3": o["rel_mismatch"] == 0}
@@ -174,6 +188,8 @@ def main():
     print("\n" + "=" * 84)
     print("  ★逐条机械比对")
     print("=" * 84)
+    print("   ★盘面自洽（lorded_houses 与 asc 一致）?      %s"
+          % ("✓" if v["self_consistent"] else "✗ 全表作废：%s" % o["inconsistent"][:2]))
     print("   正canary 三元组相同+其余不同 ⇒ 必碰撞 ? %s" % ("✓" if v["canary_pos"] else "✗ 全表作废"))
     print("   负canary 只改 md_sign ⇒ 必不碰撞 ?      %s" % ("✓" if v["canary_neg"] else "✗ 全表作废"))
     for k, d in (("C1", "存在三元组相同的碰撞（采样重复）"),
@@ -181,7 +197,7 @@ def main():
                  ("C3", "真信息损失的碰撞 rel 必定相同")):
         print("   %s %-44s %s" % (k, d, "✓ 命中" if v[k] else "✗ 证伪"))
 
-    if not (v["canary_pos"] and v["canary_neg"]):
+    if not (v["self_consistent"] and v["canary_pos"] and v["canary_neg"]):
         print("\n  ⇒ ★canary 失败，本表读数作废。")
         return 2
     print("\n  ⇒ 三条预言命中 %d/3。" % sum(1 for k in ("C1", "C2", "C3") if v[k]))
