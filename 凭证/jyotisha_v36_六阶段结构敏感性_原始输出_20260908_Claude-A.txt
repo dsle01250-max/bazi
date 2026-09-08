@@ -1,0 +1,42 @@
+==============================================================================
+  v3.6 六阶段结构敏感性（★预注册判据见本文件 docstring）
+  口径：测【容量上限】不测【效力】；容量=0 决定性，容量>0 什么都不证明
+==============================================================================
+
+  事件数 = 15 ; md_transmission_required 声明数 = 0
+  relative_house 互异值数 = 8 ; stage_ok['PairProcess'] 互异值数 = 1
+  stage_ok 六元组互异模式数 = 2
+
+  ── 阶段【门】翻动的事件数（分母 15） ──
+  扰动              NatalTopolog ADModule     PairProcess  MDTransmissi DomainConfir Outcome      
+  rot_asc         0            0            0            0            0            0            
+  reassign_signs  0            0            0            0            0            0            
+  drop_sambandha  0            0            0            0            0            0            
+  drop_vargas     0            0            0            0            0            0            
+  drop_chart_sign  15           0            0            0            0            0            
+  drop_ad_planet ★0            15           0            0            0            0            
+  touch_prose ★   0            0            0            0            0            0            
+
+  ── 阶段【输出】变化的事件数（分母 15） ──
+  扰动              NatalTopolog ADModule     PairProcess  MDTransmissi DomainConfir Outcome      
+  rot_asc         15           15           0            0            0            0            
+  reassign_signs  15           15           0            0            0            0            
+  drop_sambandha  8            0            0            0            0            0            
+  drop_vargas     0            0            0            0            2            0            
+  drop_chart_sign  15           15           0            0            0            0            
+  drop_ad_planet ★14           15           0            0            0            0            
+  touch_prose ★   0            0            0            0            0            0            
+
+==============================================================================
+  ★逐条机械比对
+==============================================================================
+   正canary drop_ad_planet 让 ADModule 门翻 ≥1 ? ✓
+   负canary touch_prose 六位与输出 15/15 不变 ? ✓
+   P1 盘面扰动下只有 DomainConfirmation 可能翻             ✗ 证伪
+   P2 MDTransmission 门结构性恒真                      ✓ 命中
+   P3 PairProcess 不吃盘面(drop_chart_sign 输出不变)     ✓ 命中
+   P4 信息在阶段输出里不在阶段门里                             ✓ 命中
+
+  ⇒ 四条预言命中 3/4。
+  ⚠ 再说一次口径：以上全是【容量】读数。容量=0 说明该位不可能承载判别力；
+     容量>0 **不**说明它判别得对——那需要预测函数与独立留出集，本包两者皆无。
