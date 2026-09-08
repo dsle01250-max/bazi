@@ -1,0 +1,2 @@
+claim_id	claim	probe_module	field	cardinality	metric	grid	n_random	expected_class	verdict_ref	note
+derivedclaim_process_v37	DerivedClaim 里由 RelativeHouse 派生的 process/risk_prior 两项，对主张互异数有实质贡献	工具/jyotisha_v37_process_randomlabel_control.py	process(+risk_prior)	12	distinct_claims	24	10	OUTSIDE_RANDOM_RANGE	一八八续	real 落在随机范围**之外且偏低**（real≈565 vs 随机≈928–959）。★解释（不是判据）：互异数低＝压缩，不等于信息多；真实 process 与 target_houses 共享底层量（AD 星座、asc），是**相关**不是**独立**，所以它的新增分辨力远低于同基数的独立随机标签。故「relative_house 是唯一有实质分辨率的算子」已在一八八续改口为「主要分辨维度，但独立贡献被高估」

@@ -11,7 +11,7 @@
 可迁移的只有"问卷与检查项"。故在本仓库建这一套,把**通用四检**与**本项目红线**
 (CLAUDE.md §2#2 D级守门 / §5 三分法 / §6 收工三件套)做成会亮红灯的机械件。
 
-【九道闸,任一红灯 ⇒ 非零退出,结论不许发】
+【十道闸,任一红灯 ⇒ 非零退出,结论不许发】
   P1 跨实现复算    pyephem vs DE422(本线所有位置结论的实现无关性)
   P2 分类计数闭合   sum(分类)==分母,机械 assert
   P3 零结果 canary  **DoF 线专用(覆盖 3/3 个函数)**;通用扫描见 P9
@@ -25,6 +25,8 @@
   P8 统计与容量       p值声明单位/检验/依赖;分辨率不得冒充功效
   P9 零结果登记表     **通用**:凭证/*.json 里每个 0 必须登记,且分
                     LIVE(真零)/NOT_RUN(缺件)/DEAD(死检测器)三类分开报
+  P10 信息贡献对照    说"字段 F 有信息"必须比**同基数随机标签**,不能只比
+                    消融前后(那是构造性必然);登记类别与当场重算不符=结论漂移
 
 【每道闸都配翻面 canary】——塞一个"必然应被抓"的样本,断言确实被抓。
    不会亮红灯的闸 = 空转。本项目已有教训:单历元欠功效(假阴性)、
@@ -440,6 +442,36 @@ def p9():
     return not red
 
 
+def p10():
+    """信息贡献闸:要说"某字段有信息",必须比【同基数随机标签】。
+
+    一八八续的教训:我用"消融前后互异数下降"去说 relative_house 有贡献,
+    但去掉一个 12 值字段本来就几乎必然减少元组互异数——那是构造性必然。
+    一八九续记为待办,本闸把它做成机械件。
+    ★分类名只描述判据本身(NO_GAIN_OVER_ABLATION / INSIDE_RANDOM_RANGE /
+    OUTSIDE_RANDOM_RANGE),解释写在登记表 note 里,不写进类名。
+    """
+    import importlib.util
+    mod_path = os.path.join(HERE, 'information_contribution_gate.py')
+    if not os.path.exists(mod_path):
+        print('   information_contribution_gate.py 缺失 ⇒ 未测到'); return None
+    spec = importlib.util.spec_from_file_location('icg', mod_path)
+    g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
+    try:
+        g.self_test()
+    except AssertionError as e:
+        print('   ✗ canary 失败:%s ⇒ 闸空转' % e); return False
+    from pathlib import Path as _P
+    rows = g.load_registry(_P(HERE) / '信息贡献登记表.tsv')
+    if not rows:
+        print('   登记表为空 ⇒ 未测到(不是通过)'); return None
+    print('   登记的信息贡献主张 = %d 条' % len(rows))
+    red, _ = g.run_registry(rows, _P(REPO))
+    for r in red:
+        print('   ✗ ' + r)
+    return not red
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser()
@@ -450,7 +482,7 @@ def main():
     for m in a.memo:
         memos.extend(glob.glob(m))
     print('█' * 70)
-    print('  过闸(命理项目版) —— 九道机械闸 · 每道配翻面 canary')
+    print('  过闸(命理项目版) —— 十道机械闸 · 每道配翻面 canary')
     print('  扫描文本:%s' % (', '.join(os.path.basename(m) for m in memos) or '(未指定)'))
     print('█' * 70)
     gate('P1 跨实现复算(pyephem vs DE422)', p1)
@@ -462,6 +494,7 @@ def main():
     gate('P7 收工三件套(§6)', p7)
     gate('P8 统计声明与设计容量', p8)
     gate('P9 零结果登记表(通用)', p9)
+    gate('P10 信息贡献对照(同基数随机标签)', p10)
     print('\n' + '█' * 70)
     if SKIP:
         print('  — 未测到 %d 道:%s' % (len(SKIP), SKIP))
@@ -469,9 +502,9 @@ def main():
         print('  **✗ 红灯 %d 道**:%s' % (len(RED), RED))
         print('  ⇒ **先把红灯当面交代清楚,再报结论。**')
     elif SKIP:
-        print('  **— 未全测:没有红灯不等于九道全过。**')
+        print('  **— 未全测:没有红灯不等于十道全过。**')
     else:
-        print('  ✓ **九道全过**')
+        print('  ✓ **十道全过**')
     print('  ⚠ 过闸**不判断结论对不对**,只判断该跑的机械件跑没跑;判据仍须开跑前钉死。')
     sys.exit(1 if RED else (2 if SKIP else 0))
 
