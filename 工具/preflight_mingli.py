@@ -11,15 +11,20 @@
 可迁移的只有"问卷与检查项"。故在本仓库建这一套,把**通用四检**与**本项目红线**
 (CLAUDE.md §2#2 D级守门 / §5 三分法 / §6 收工三件套)做成会亮红灯的机械件。
 
-【八道闸,任一红灯 ⇒ 非零退出,结论不许发】
+【九道闸,任一红灯 ⇒ 非零退出,结论不许发】
   P1 跨实现复算    pyephem vs DE422(本线所有位置结论的实现无关性)
   P2 分类计数闭合   sum(分类)==分母,机械 assert
-  P3 零结果 canary  任何 0/N 结论必须配"同一检测器在应报警处确实报警"
+  P3 零结果 canary  **DoF 线专用(覆盖 3/3 个函数)**;通用扫描见 P9
+                    〔2026-09-08 修口径:此前 docstring 写"任何 0/N 结论",
+                      实现只硬编码覆盖 s_huayao/s_jiugong/s_qizheng 三个,
+                      属作用域超发(范围词须打印覆盖数/总数)〕
   P4 结构零具名     0 结果必须判明是【结构零】还是【样本不足】
   P5 ★D级守门      结论文本不得复活 D 级伪规律(10/10化曜闭合·12/12年支六合·虚宫投射)
   P6 ★三分法归类    跨文明对照主张必须标注 同源/平行/表面,不得裸奔(§5)
   P7 收工三件套     research-log 追加 + 状态.md 顶部指针 + git 工作树干净
   P8 统计与容量       p值声明单位/检验/依赖;分辨率不得冒充功效
+  P9 零结果登记表     **通用**:凭证/*.json 里每个 0 必须登记,且分
+                    LIVE(真零)/NOT_RUN(缺件)/DEAD(死检测器)三类分开报
 
 【每道闸都配翻面 canary】——塞一个"必然应被抓"的样本,断言确实被抓。
    不会亮红灯的闸 = 空转。本项目已有教训:单历元欠功效(假阴性)、
@@ -165,6 +170,7 @@ def p3():
     for k, v in zeros.items():
         print('   0结果:%s DoF=%d' % (k, v))
     print('   ★正对照(同一扰动框架):七政四余 DoF=%d(必须>0)' % pos)
+    print('   〔作用域〕本闸覆盖 DoF 线 %d/%d 个函数;凭证 JSON 全域由 P9 扫' % (len(zeros) + 1, 3))
     ok = all(v == 0 for v in zeros.values()) and pos > 0
     if not ok:
         print('   ✗ 检测器可能瞎了或 0 结果不成立')
@@ -404,6 +410,36 @@ def p8():
     return ok
 
 
+def p9():
+    """通用零结果登记闸:凭证/*.json 里每个 0 都要登记,三类分开报。
+
+    补 P3 的作用域缺口(一八五续查出的超发)。本闸自身带 5 条翻面 canary,
+    且已在真实扫描路径上验过:注入未登记的零 ⇒ 退出码 2,删除 ⇒ 0。
+    """
+    import importlib.util
+    mod_path = os.path.join(HERE, 'zero_result_gate.py')
+    if not os.path.exists(mod_path):
+        print('   zero_result_gate.py 缺失 ⇒ 未测到'); return None
+    spec = importlib.util.spec_from_file_location('zrg', mod_path)
+    z = importlib.util.module_from_spec(spec); spec.loader.exec_module(z)
+    try:
+        z.self_test()
+    except AssertionError as e:
+        print('   ✗ canary 失败:%s ⇒ 闸空转' % e); return False
+    from pathlib import Path as _P
+    zeros = z.scan_zeros(_P(REPO))
+    reg = z.load_registry(_P(HERE) / '零结果登记表.tsv')
+    red, counts, covered = z.check(zeros, reg, _P(REPO))
+    print('   扫到零结果 %d ;登记覆盖 %d/%d' % (len(zeros), covered, len(zeros)))
+    print('   LIVE(真零)=%d ｜ NOT_RUN(缺件)=%d ｜ DEAD(死检测器)=%d'
+          % (counts['LIVE'], counts['NOT_RUN'], counts['DEAD']))
+    if counts['NOT_RUN'] or counts['DEAD']:
+        print('   ⚠ 缺件与死检测器单列,**不计入绿**(裁决引用见登记表)')
+    for r in red:
+        print('   ✗ ' + r)
+    return not red
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser()
@@ -414,7 +450,7 @@ def main():
     for m in a.memo:
         memos.extend(glob.glob(m))
     print('█' * 70)
-    print('  过闸(命理项目版) —— 八道机械闸 · 每道配翻面 canary')
+    print('  过闸(命理项目版) —— 九道机械闸 · 每道配翻面 canary')
     print('  扫描文本:%s' % (', '.join(os.path.basename(m) for m in memos) or '(未指定)'))
     print('█' * 70)
     gate('P1 跨实现复算(pyephem vs DE422)', p1)
@@ -425,6 +461,7 @@ def main():
     gate('P6 ★三分法归类(§5)', lambda: p6(memos))
     gate('P7 收工三件套(§6)', p7)
     gate('P8 统计声明与设计容量', p8)
+    gate('P9 零结果登记表(通用)', p9)
     print('\n' + '█' * 70)
     if SKIP:
         print('  — 未测到 %d 道:%s' % (len(SKIP), SKIP))
@@ -432,9 +469,9 @@ def main():
         print('  **✗ 红灯 %d 道**:%s' % (len(RED), RED))
         print('  ⇒ **先把红灯当面交代清楚,再报结论。**')
     elif SKIP:
-        print('  **— 未全测:没有红灯不等于八道全过。**')
+        print('  **— 未全测:没有红灯不等于九道全过。**')
     else:
-        print('  ✓ **八道全过**')
+        print('  ✓ **九道全过**')
     print('  ⚠ 过闸**不判断结论对不对**,只判断该跑的机械件跑没跑;判据仍须开跑前钉死。')
     sys.exit(1 if RED else (2 if SKIP else 0))
 

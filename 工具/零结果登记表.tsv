@@ -1,0 +1,7 @@
+artifact	json_path	class	positive_control	verdict_ref	note
+凭证/jyotisha_event_network_v3_6_codex/blind_gate_report_v3_6_codex.json	holdout_count	NOT_RUN	NONE:nothing_was_tested	一八五续	holdout 为 0＝什么都没测；v3.6 却对同一份 manifest 报 status=PASS 且退出码 0，已判建议撤回改 NOT_RUN/EMPTY
+凭证/jyotisha_event_network_v3_6_codex/counterexample_audit_v3_6_codex.json	shortcut_failures.aspect_reverse_route.count	DEAD	NONE:structurally_impossible	一八五续	生产者造该 edge_type 时硬写 route_capable=True，而检测器查的正是该 edge_type 上 route_capable is not True ⇒ 恒零；且是 v3.6 self_test 唯一未覆盖项（PASS 3 覆盖 4 项中的 3 项）。v3.7 已改为对 modifiers 求证
+凭证/jyotisha_event_network_v3_6_codex/validation_report_v3_6_codex.json	blind_holdout_count	NOT_RUN	NONE:nothing_was_tested	一八五续	15 行全 training_fit，无 blind 行；是数据事实不是检测结果
+凭证/jyotisha_event_network_v3_7_claude/blind_gate_report_v3_7_claude.json	holdout_count	NOT_RUN	python 凭证/jyotisha_event_network_v3_7_claude/blind_test_gate_v3_7_claude.py --self-test	一八七续	仍是 0，但 v3.7 已把状态改 NOT_RUN、退出码 3；自检断言"空 holdout 不得读作 PASS"
+凭证/jyotisha_event_network_v3_7_claude/counterexample_audit_v3_7_claude.json	shortcut_failures.aspect_reverse_route.count	LIVE	python 凭证/jyotisha_event_network_v3_7_claude/counterexample_audit_v3_7_claude.py --self-test	一八七续	检测器已证能翻：自检里 unbacked 边⇒1、backed 边⇒0（正负双向）。这个 0 是真零
+凭证/jyotisha_event_network_v3_7_claude/validation_report_v3_7_claude.json	blind_holdout_count	NOT_RUN	NONE:nothing_was_tested	一八七续	同 v3.6：数据事实，不是检测结果
