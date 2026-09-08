@@ -154,6 +154,8 @@
       "failure_type": null,
       "declared_failure_type": null,
       "failures": [],
+      "error_count": 0,
+      "warning_count": 0,
       "observed_text": "创造/经营/规则建立；现实结果非常好"
     },
     {
@@ -307,6 +309,8 @@
       "failure_type": null,
       "declared_failure_type": null,
       "failures": [],
+      "error_count": 0,
+      "warning_count": 0,
       "observed_text": "辞掉原工厂工作，建立现在的事业，主观上满意"
     },
     {
@@ -472,6 +476,8 @@
           "severity": "error"
         }
       ],
+      "error_count": 1,
+      "warning_count": 0,
       "observed_text": "痛苦、认知瓦解与重建"
     },
     {
@@ -647,6 +653,8 @@
           "severity": "error"
         }
       ],
+      "error_count": 2,
+      "warning_count": 0,
       "observed_text": "学习扩张、知识变现"
     },
     {
@@ -800,6 +808,8 @@
       "failure_type": null,
       "declared_failure_type": null,
       "failures": [],
+      "error_count": 0,
+      "warning_count": 0,
       "observed_text": "苦闷、恋爱、事业无明显收益"
     },
     {
@@ -953,6 +963,8 @@
       "failure_type": null,
       "declared_failure_type": null,
       "failures": [],
+      "error_count": 0,
+      "warning_count": 0,
       "observed_text": "事业提高、比较享受"
     },
     {
@@ -1106,6 +1118,8 @@
       "failure_type": null,
       "declared_failure_type": null,
       "failures": [],
+      "error_count": 0,
+      "warning_count": 0,
       "observed_text": "事业提高，同时分手"
     },
     {
@@ -1259,6 +1273,8 @@
       "failure_type": null,
       "declared_failure_type": null,
       "failures": [],
+      "error_count": 0,
+      "warning_count": 0,
       "observed_text": "名声增加，但精神消耗很大"
     },
     {
@@ -1412,6 +1428,8 @@
       "failure_type": null,
       "declared_failure_type": null,
       "failures": [],
+      "error_count": 0,
+      "warning_count": 0,
       "observed_text": "恋爱上学，有我庇护；资源支持"
     },
     {
@@ -1584,6 +1602,8 @@
           "severity": "error"
         }
       ],
+      "error_count": 2,
+      "warning_count": 0,
       "observed_text": "生育/养育；丈夫一度失业"
     },
     {
@@ -1749,6 +1769,8 @@
           "severity": "error"
         }
       ],
+      "error_count": 1,
+      "warning_count": 0,
       "observed_text": "离婚"
     },
     {
@@ -1945,6 +1967,8 @@
           "severity": "warning"
         }
       ],
+      "error_count": 1,
+      "warning_count": 3,
       "observed_text": "第一胎出生期：用户标为 suspected，待精确日期确认"
     },
     {
@@ -2141,6 +2165,8 @@
           "severity": "warning"
         }
       ],
+      "error_count": 1,
+      "warning_count": 3,
       "observed_text": "第二胎出生期：用户标为 suspected，待精确日期确认"
     },
     {
@@ -2326,6 +2352,8 @@
           "severity": "error"
         }
       ],
+      "error_count": 3,
+      "warning_count": 0,
       "observed_text": "丈夫入狱，生意受阻，负债，但既有资金仍在"
     },
     {
@@ -2491,10 +2519,14 @@
           "severity": "error"
         }
       ],
+      "error_count": 1,
+      "warning_count": 0,
       "observed_text": "本人事业参与度上升，但收入、客户、社交活动均下降"
     }
   ],
   "blind_holdout_count": 0,
   "training_only_count": 15,
-  "incomplete_count": 8
+  "incomplete_count": 8,
+  "error_total": 12,
+  "warning_total": 6
 }

@@ -310,7 +310,13 @@ def evaluate_event(event: Dict[str, Any], chart: Dict[str, Any]) -> Dict[str, An
             "DomainConfirmation": domain, "Outcome": obs,
             "failure_type": event.get("failure_type"),
             "declared_failure_type": event.get("failure_type"),
-            "failures": failures, "observed_text": event.get("observed_text", "")}
+            "failures": failures,
+            # ★2026-09-08 修(code-review 抓出):v3.7 引入 severity=warning 后,
+            # 顶层 failures 混装 error 与 warning,下游按 len(failures)>0 判"这行有错"
+            # 会把诚实标注 unknown 的行读成有错。分列计数。
+            "error_count": sum(1 for f in failures if f.get("severity", "error") == "error"),
+            "warning_count": sum(1 for f in failures if f.get("severity") == "warning"),
+            "observed_text": event.get("observed_text", "")}
 
 
 def evaluate_dataset(data: Dict[str, Any]) -> Dict[str, Any]:
@@ -325,7 +331,9 @@ def evaluate_dataset(data: Dict[str, Any]) -> Dict[str, Any]:
             "event_count": len(results), "results": results,
             "blind_holdout_count": sum(r["evidence_scope"] == "blind_holdout" for r in results),
             "training_only_count": sum(r["evidence_scope"] == "training_fit" for r in results),
-            "incomplete_count": sum(not all(r["stage_ok"].values()) for r in results)}
+            "incomplete_count": sum(not all(r["stage_ok"].values()) for r in results),
+            "error_total": sum(r["error_count"] for r in results),
+            "warning_total": sum(r["warning_count"] for r in results)}
 
 
 def self_test() -> int:

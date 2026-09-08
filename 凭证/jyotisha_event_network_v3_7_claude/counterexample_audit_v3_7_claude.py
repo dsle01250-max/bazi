@@ -40,16 +40,22 @@ def audit(report: Dict[str, Any]) -> Dict[str, Any]:
         if agency and agency != "Native" and row.get("domain"):
             agency_misattributed.append(sid)
         topo = row.get("natal_topology") or {}
-        registered = {(m.get("planet_a"), m.get("planet_b"), m.get("from_house"), m.get("to_house"))
-                      for m in (topo.get("modifiers") or []) if m.get("route_capable") is True}
-        reg_planets = {m.get("planet") for m in (topo.get("modifiers") or [])
-                       if m.get("route_capable") is True}
-        reg_planets |= {p for tup in registered for p in tup[:2]}
+        # ★2026-09-08 修(code-review 抓出):初版只按 planet 匹配,于是"该曜出现在任一
+        # 登记项里"就放行,一条指向【从未登记过的 house 对】的边也会过。现在按
+        # (planet, from_house, to_house) 整体匹配,并允许 planet 落在 planet_a/planet_b 上。
+        registered = set()
+        for m in (topo.get("modifiers") or []):
+            if m.get("route_capable") is not True:
+                continue
+            fh, th = m.get("from_house"), m.get("to_house")
+            for p in (m.get("planet"), m.get("planet_a"), m.get("planet_b")):
+                if p is not None:
+                    registered.add((p, fh, th))
         for edge in topo.get("edges", []):
             if edge.get("edge_type") != "explicit_sambandha_route":
                 continue
-            # 该边必须有一条 route_capable=true 的登记项背书；没有 => 越权造路由。
-            if edge.get("planet") not in reg_planets:
+            # 该边必须有一条 route_capable=true 且【house 对一致】的登记项背书。
+            if (edge.get("planet"), edge.get("from_house"), edge.get("to_house")) not in registered:
                 reverse_routes.append(sid)
     return {
         "audit": "v3.7-counterexample-shortcuts-1",
@@ -85,7 +91,8 @@ def self_test() -> int:
         "PairProcess": {"relative_house": 3},
         "Outcome": {"participation": "flat", "outcome_sign": "flat"},
         "natal_topology": {"edges": [{"edge_type": "explicit_sambandha_route",
-                                      "planet": "Venus", "route_capable": True}],
+                                      "planet": "Venus", "from_house": 8, "to_house": 2,
+                                      "route_capable": True}],
                            "modifiers": []}}]}
     assert audit(unbacked)["shortcut_failures"]["aspect_reverse_route"]["count"] == 1, \
         "无登记项背书的 sambandha 路由必须被抓（v3.6 恒零）"
@@ -94,12 +101,27 @@ def self_test() -> int:
         "PairProcess": {"relative_house": 3},
         "Outcome": {"participation": "flat", "outcome_sign": "flat"},
         "natal_topology": {"edges": [{"edge_type": "explicit_sambandha_route",
-                                      "planet": "Venus", "route_capable": True}],
+                                      "planet": "Venus", "from_house": 8, "to_house": 2,
+                                      "route_capable": True}],
                            "modifiers": [{"planet_a": "Venus", "planet_b": "Mars",
+                                          "from_house": 8, "to_house": 2,
                                           "route_capable": True}]}}]}
     assert audit(backed)["shortcut_failures"]["aspect_reverse_route"]["count"] == 0, \
         "有登记项背书的不得误伤"
-    print("COUNTEREXAMPLE_AUDIT_SELF_TEST_PASS 5")
+    # ★正canary(2026-09-08 补):house 对不一致的登记项【不得】背书
+    wrong_house = {"training_only_count": 1, "blind_holdout_count": 0, "results": [{
+        "sample_id": "wrong_house", "domain": "d", "agency": "Native",
+        "PairProcess": {"relative_house": 3},
+        "Outcome": {"participation": "flat", "outcome_sign": "flat"},
+        "natal_topology": {"edges": [{"edge_type": "explicit_sambandha_route",
+                                      "planet": "Venus", "from_house": 8, "to_house": 2,
+                                      "route_capable": True}],
+                           "modifiers": [{"planet_a": "Venus", "planet_b": "Mars",
+                                          "from_house": 5, "to_house": 11,
+                                          "route_capable": True}]}}]}
+    assert audit(wrong_house)["shortcut_failures"]["aspect_reverse_route"]["count"] == 1, \
+        "house 对不一致的登记项不得背书"
+    print("COUNTEREXAMPLE_AUDIT_SELF_TEST_PASS 6")
     return 0
 
 

@@ -52,9 +52,33 @@ v3.7 修完 error 阻断之后，**盘面信息进得了输出层，仍然进不
         「relative_house 是包里唯一有分辨率的算子」这句要改口。
 
 【★注入式 canary】
-  正：null 臂（P2）必须塌到 1 —— 塌不下去 ⇒ 测度没在测盘面。
-  负：只改 **MD/AD 之外**的一颗行星（不参与本主张推导），主张必须 **0% 改变**
-      —— 若变了 ⇒ 主张在读不该读的东西，全表作废。
+  正①：null 臂（P2）必须塌到 1 —— 塌不下去 ⇒ 测度没在测盘面。
+  正②：直接改 **AD 的星座** ⇒ 主张改变率必须 >0，且**所有不变的案例必须
+      可归因于一个已具名的结构原因**（见下 UNEXPLAINED 判据）。
+  负 ：改一颗 **与 AD 同星座但不是 AD** 的行星 + 污染 sambandha ⇒ 主张必须 **0% 改变**。
+
+  〔★2026-09-08 修正（code-review 抓出）：**原负 canary 是恒真式，不是对照。**
+    原版跳过 MD/AD 后改任意一颗行星，而 `derived_claim()` 只读 `topo.nodes[md]`、
+    `topo.nodes[ad]` 与 `chart.planets[ad].dignity` —— 被改动的行星对主张**没有
+    任何可能的影响路径**，所以「0.0% 改变」是构造性必然、不是测量结果。这与
+    一八五续把 v3.6 的 `aspect_reverse_route` 判为 DEAD 的形态完全相同。
+    修正后：① 优先改**与 AD 同星座**的行星（按星座索引的实现 bug 会在这里现形），
+    ② 同时污染 `sambandha`（DerivedClaim 不该读它），
+    ③ **扰动必须非空操作**——空操作的次数单独上报，非空率不足则本 canary 作废，
+    ④ 增配一条正 canary②（改 AD 星座必须 100% 改变），两侧夹住。
+    原「负canary 0.0%」读数**作废**，不得再引用。〕
+
+  〔★2026-09-08 第二处修正（**先写 100% 阈值、实测 99.6% 证伪**，故改判据）：
+    1944 例里有 **8 例**改了 AD 星座而主张不变。逐例查明机制，**全部**是：
+      **md == ad**（⇒ RelativeHouse 恒为 1，process/risk_prior 不动）
+      **且新旧星座同为 AD 的两个自有星座**（Venus: Taurus↔Libra，Mars: Scorpio↔Aries）
+      ⇒ 自有星座必在自己的 lorded_houses 里，故 `target_houses` 亦不动；dignity 同为 own。
+    这**不是仪器坏了，是被测算子的一个真实盲点**：当 MD=AD 且该曜在自己两个
+    宫之间移动时，DerivedClaim 读的每一个字段都相同，因而**分辨不出这两张盘**。
+    ⇒ 判据从「必须 100% 改变」改为「**不变的案例必须 100% 可归因于该机制**」
+      （`unexplained_ad_noop == 0`）。这是**事后判据，不是预注册的**，如实标注。
+    ⇒ 同时修一处真缺陷：`move_ad_sign` 原先改了星座却**不重算 dignity**，
+      产出「星座已变、庙旺仍是旧值」的不一致盘。已改为按自有星座重算。〕
 
 【★口径（第三次重复，不许省）】
   测的是**容量**不是**效力**。容量>0 只说明这个算子能分辨不同的盘，
@@ -102,6 +126,15 @@ RULE_REFS = {
 }
 _GRADE_ORDER = ["A", "A-", "B", "B/C", "C"]
 
+# 古典主星表（BPHS-BHAVA-01 体系内的标准 rāśi 主星）。用于扰动后重算 dignity，
+# 以及给正 canary② 的「已具名结构原因」提供机械判据。
+OWN_SIGNS = {
+    "Sun": {"Leo"}, "Moon": {"Cancer"},
+    "Mars": {"Aries", "Scorpio"}, "Mercury": {"Gemini", "Virgo"},
+    "Jupiter": {"Sagittarius", "Pisces"}, "Venus": {"Taurus", "Libra"},
+    "Saturn": {"Capricorn", "Aquarius"}, "Rahu": set(), "Ketu": set(),
+}
+
 
 def derived_claim(chart, md, ad, ablate=()):
     """从盘面推出确定的结构主张。**不读任何结果标签。**"""
@@ -110,6 +143,12 @@ def derived_claim(chart, md, ad, ablate=()):
     md_node = topo["nodes"].get(md)
     if ad_node is None or md_node is None:
         return {"determinate": False, "reason": "MD/AD not in chart"}
+
+    # ★2026-09-08 修(code-review 抓出):原先只在需要 process/risk_prior 时才检查
+    # MD/AD sign 可用性,于是同一张缺 sign 的盘在 real 模式判 indeterminate、在
+    # ablate 模式判 determinate ⇒ 两臂在不同总体上计数。现无条件先检查。
+    if v37.sign_index(md_node.get("sign")) is None or v37.sign_index(ad_node.get("sign")) is None:
+        return {"determinate": False, "reason": "MD/AD sign unavailable"}
 
     fields = {}
     if "target_houses" not in ablate:
@@ -174,19 +213,72 @@ def rotate_asc(chart, step=5):
 
 
 def move_unrelated(chart, md, ad, step=4):
-    """★负 canary：只动一颗不参与本主张推导的行星。主张必须 0% 改变。"""
+    """★负 canary（2026-09-08 修正版）：改一颗**与 AD 同星座**的行星 + 污染 sambandha。
+
+    返回 (chart, changed)。`changed=False` 表示这次扰动是**空操作**——调用方必须
+    把它排除在分母外并单独上报，否则又是一次「不能撼动被测量的对照」。
+    """
     import copy
     c = copy.deepcopy(chart)
-    for name, raw in c["planets"].items():
-        if name in (md, ad):
-            continue
+    ad_sign = v37.sign_index((c.get("planets", {}).get(ad) or {}).get("sign"))
+    changed = False
+
+    # ① 优先挑与 AD 同星座的行星；没有就退回任一非 MD/AD 行星
+    cands = [n for n, raw in c["planets"].items()
+             if n not in (md, ad) and v37.sign_index(raw.get("sign")) == ad_sign]
+    if not cands:
+        cands = [n for n in c["planets"] if n not in (md, ad)]
+    for name in cands:
+        raw = c["planets"][name]
         si = v37.sign_index(raw.get("sign"))
         if si is None:
             continue
         raw["sign"] = v37.SIGNS[(si + step) % 12]
         raw["house"] = ((si + step) - v37.sign_index(c["asc_sign"])) % 12 + 1
+        raw["lorded_houses"] = [(h - 1 + step) % 12 + 1 for h in (raw.get("lorded_houses") or [])]
+        changed = True
         break
-    return c
+
+    # ② 污染 sambandha：DerivedClaim 不该读它
+    c["sambandha"] = list(c.get("sambandha") or []) + [
+        {"planet_a": md, "planet_b": ad, "type": "mutual_aspect", "route_capable": False}]
+    changed = True
+    return c, changed
+
+
+def move_ad_sign(chart, md, ad, step=5):
+    """★正 canary②（负 canary 的配对项）：直接改 AD 的星座。
+
+    ★2026-09-08 修：原版改了星座却**不重算 dignity**，产出「星座已变、庙旺仍是
+    旧值」的不一致盘。现按 OWN_SIGNS 重算（exalted 依赖度数，扰动后不再成立，清掉）。
+    """
+    import copy
+    c = copy.deepcopy(chart)
+    raw = (c.get("planets") or {}).get(ad)
+    if not raw:
+        return c, False
+    si = v37.sign_index(raw.get("sign"))
+    if si is None:
+        return c, False
+    new_sign = v37.SIGNS[(si + step) % 12]
+    raw["sign"] = new_sign
+    raw["house"] = ((si + step) - v37.sign_index(c["asc_sign"])) % 12 + 1
+    raw["dignity"] = "own" if new_sign in OWN_SIGNS.get(ad, set()) else None
+    return c, True
+
+
+def ad_noop_is_explained(chart, chart2, md, ad):
+    """正 canary② 的「已具名结构原因」判据（**事后判据**，见 docstring 第二处修正）。
+
+    唯一被接受的解释：MD==AD（⇒ RelativeHouse 恒 1）且新旧星座同为 AD 的自有星座
+    （⇒ 必在其 lorded_houses 内，target_houses 与 dignity 亦不动）。
+    """
+    if md != ad:
+        return False
+    own = OWN_SIGNS.get(ad, set())
+    s1 = (chart.get("planets", {}).get(ad) or {}).get("sign")
+    s2 = (chart2.get("planets", {}).get(ad) or {}).get("sign")
+    return bool(own) and s1 in own and s2 in own
 
 
 def run():
@@ -210,15 +302,34 @@ def run():
                 changed += 1
     p3_rate = changed / total if total else 0.0
 
-    # ★负 canary：只动无关行星
-    ncg = ntot = 0
+    # ★负 canary（修正版）：改与 AD 同星座的行星 + 污染 sambandha
+    ncg = ntot = noop = 0
     for ch in charts:
         for m, a in pairs:
-            ch2 = move_unrelated(ch, m, a)
+            ch2, ok = move_unrelated(ch, m, a)
+            if not ok:
+                noop += 1
+                continue
             ntot += 1
             if key(derived_claim(ch, m, a)) != key(derived_claim(ch2, m, a)):
                 ncg += 1
     neg_rate = ncg / ntot if ntot else 0.0
+
+    # ★正 canary②（配对项）：改 AD 星座应改变主张；不变的必须可归因
+    pcg = ptot = unexplained = explained = 0
+    for ch in charts:
+        for m, a in pairs:
+            ch2, ok = move_ad_sign(ch, m, a)
+            if not ok:
+                continue
+            ptot += 1
+            if key(derived_claim(ch, m, a)) != key(derived_claim(ch2, m, a)):
+                pcg += 1
+            elif ad_noop_is_explained(ch, ch2, m, a):
+                explained += 1
+            else:
+                unexplained += 1
+    ad_change_rate = pcg / ptot if ptot else 0.0
 
     # P4：消融 relative_house 派生的两项
     ablated = set()
@@ -229,11 +340,20 @@ def run():
     return {"n_charts": len(charts), "n_pairs": len(pairs),
             "distinct_real": len(real), "distinct_null": len(null),
             "p3_change_rate": p3_rate, "neg_canary_rate": neg_rate,
+            "neg_canary_noop": noop, "neg_canary_n": ntot,
+            "ad_change_rate": ad_change_rate, "ad_canary_n": ptot,
+            "ad_noop_explained": explained, "ad_noop_unexplained": unexplained,
             "distinct_ablated": len(ablated)}
 
 
 def verdict(o):
     return {"canary_pos": o["distinct_null"] == 1,
+            # ★配对正 canary：改 AD 星座必须 100% 改变主张（证明扰动能撼动被测量）
+            # ★事后判据(非预注册):改变率>0 且所有不变案例可归因
+            "canary_pos_ad": (o["ad_canary_n"] > 0 and o["ad_change_rate"] > 0.0
+                              and o["ad_noop_unexplained"] == 0),
+            # ★负 canary：非空操作率必须 100%（空操作的对照等于没有对照）
+            "canary_neg_nontrivial": o["neg_canary_noop"] == 0 and o["neg_canary_n"] > 0,
             "canary_neg": o["neg_canary_rate"] == 0.0,
             "P1": o["distinct_real"] > 50,
             "P2": o["distinct_null"] == 1,
@@ -254,21 +374,28 @@ def main():
     print("  互异主张数（★null 对照臂）  = %d" % o["distinct_null"])
     print("  互异主张数（消融 relative_house 派生项） = %d" % o["distinct_ablated"])
     print("  asc 旋转 5 宫后主张改变率   = %.1f%%" % (100 * o["p3_change_rate"]))
-    print("  ★负canary（只动无关行星）改变率 = %.1f%%（应 0.0%%）" % (100 * o["neg_canary_rate"]))
+    print("  ★正canary②（改 AD 星座）改变率 = %.1f%%（n=%d）；不变案例：可归因 %d、**未归因 %d**（须为 0）"
+          % (100 * o["ad_change_rate"], o["ad_canary_n"],
+             o["ad_noop_explained"], o["ad_noop_unexplained"]))
+    print("  ★负canary（改与 AD 同星座的行星＋污染 sambandha）改变率 = %.1f%%（应 0.0%%，n=%d，空操作=%d）"
+          % (100 * o["neg_canary_rate"], o["neg_canary_n"], o["neg_canary_noop"]))
 
     v = verdict(o)
     print("\n" + "=" * 84)
     print("  ★逐条机械比对")
     print("=" * 84)
-    print("   正canary null 臂塌到 1 ?            %s" % ("✓" if v["canary_pos"] else "✗ 全表作废"))
-    print("   负canary 无关行星 0%% 改变 ?         %s" % ("✓" if v["canary_neg"] else "✗ 全表作废"))
+    print("   正canary① null 臂塌到 1 ?          %s" % ("✓" if v["canary_pos"] else "✗ 全表作废"))
+    print("   正canary② 改 AD 星座:不变案例全可归因 ? %s" % ("✓" if v["canary_pos_ad"] else "✗ 全表作废"))
+    print("   负canary 扰动非空操作 ?             %s" % ("✓" if v["canary_neg_nontrivial"] else "✗ 空操作=对照无效"))
+    print("   负canary 同星座行星 0%% 改变 ?       %s" % ("✓" if v["canary_neg"] else "✗ 全表作废"))
     for k, d in (("P1", "DerivedClaim 互异数 > 50"),
                  ("P2", "null 对照臂互异数 = 1"),
                  ("P3", "盘面扰动 100% 改变主张"),
                  ("P4", "消融 relative_house 派生项后互异数严格下降")):
         print("   %s %-42s %s" % (k, d, "✓ 命中" if v[k] else "✗ 证伪"))
 
-    if not (v["canary_pos"] and v["canary_neg"]):
+    if not (v["canary_pos"] and v["canary_pos_ad"]
+            and v["canary_neg_nontrivial"] and v["canary_neg"]):
         print("\n  ⇒ ★canary 失败，本表读数作废。")
         return 2
     print("\n  ⇒ 四条预言命中 %d/4。" % sum(1 for k in ("P1", "P2", "P3", "P4") if v[k]))

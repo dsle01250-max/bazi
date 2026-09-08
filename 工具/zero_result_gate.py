@@ -15,7 +15,13 @@
     DEAD      检测器结构上不可能非零        ⇒ **红灯**（除非是已裁决的历史快照）
 
 【机械判据】
-  1. 扫 `凭证/**/*.json` 里所有零值计数字段（leaf 名为 count / *_count / n / hits）。
+  1. 扫 `凭证/**/*.json` 里的**全部零值整数字段**（bool 除外）。
+     〔★2026-09-08 修（code-review 抓出）：初版只认 leaf 名为 count/*_count/n/hits
+       的零，而头部却写「每个 0」——**又一次范围词超发，和它要修的 P3 同型**。
+       实测那个命名过滤只覆盖 6/13＝**46%**，逃掉的里面包含 `blind_holdout` 与
+       `checks_run`（后者正是「该行一条域证据都没查」那个数）。现已去掉过滤。〕
+     登记表的 `json_path` 支持 `[*]` 通配（列表下标归一化），
+     所以 `results[*].DomainConfirmation.checks_run` 一条即可覆盖整列。
   2. 逐条比对 `工具/零结果登记表.tsv`。
   3. **未登记的零 ⇒ 红灯**（这是本闸的主判据）。
   4. 登记为 DEAD 而**没有裁决引用**（verdict_ref 空）⇒ 红灯。
@@ -38,6 +44,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Dict, List, Tuple
@@ -63,10 +70,19 @@ def walk(obj, path=""):
         yield path, obj
 
 
+def is_zero_int(val) -> bool:
+    """任何零值整数（不含 bool）——用于算命名覆盖率的分母。"""
+    return isinstance(val, int) and not isinstance(val, bool) and val == 0
+
+
+def normalize_path(path: str) -> str:
+    """列表下标归一化：results[4].x -> results[*].x，让登记表一条覆盖整列。"""
+    return re.sub(r"\[\d+\]", "[*]", path)
+
+
 def is_zero_claim(path, val) -> bool:
-    leaf = path.split(".")[-1].split("[")[0].lower()
-    return (isinstance(val, int) and not isinstance(val, bool) and val == 0
-            and (leaf in ZERO_LEAVES or leaf.endswith("_count")))
+    """★不再做命名过滤：任何零值整数都要登记。"""
+    return is_zero_int(val)
 
 
 def scan_zeros(root: Path) -> List[Tuple[str, str]]:
@@ -90,17 +106,37 @@ def load_registry(path: Path) -> Dict[Tuple[str, str], Dict[str, str]]:
     with path.open(encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
             key = (row["artifact"].strip(), row["json_path"].strip())
+            # 登记表里写 [*] 的条目原样存；查表时两种键都试
+
             reg[key] = {k: (v or "").strip() for k, v in row.items()}
     return reg
 
 
-def check(zeros, registry, root: Path):
-    """返回 (红灯列表, 分类计数, 覆盖数)。"""
+def _run_control(cmd: str, root: Path):
+    """真跑正对照命令，返回 (是否退出码 0, 说明)。"""
+    import shlex
+    import subprocess
+    try:
+        argv = shlex.split(cmd)
+        if argv and argv[0] in ("python", "python3"):
+            argv[0] = sys.executable
+        r = subprocess.run(argv, cwd=str(root), capture_output=True,
+                           timeout=180, text=True, encoding="utf-8", errors="replace")
+        if r.returncode != 0:
+            tail = (r.stderr or r.stdout or "").strip().splitlines()
+            return False, "退出码 %d: %s" % (r.returncode, tail[-1][:120] if tail else "")
+        return True, "退出码 0"
+    except Exception as e:
+        return False, repr(e)[:140]
+
+
+def check(zeros, registry, root: Path, run_controls: bool = True):
+    """返回 (红灯列表, 分类计数, 覆盖数)。run_controls=False 仅供 self_test 用。"""
     red: List[str] = []
     counts = {c: 0 for c in CLASSES}
     covered = 0
     for key in zeros:
-        entry = registry.get(key)
+        entry = registry.get(key) or registry.get((key[0], normalize_path(key[1])))
         if entry is None:
             red.append("未登记的零结果：%s :: %s" % key)
             continue
@@ -118,9 +154,16 @@ def check(zeros, registry, root: Path):
                 red.append("LIVE 但无正对照命令：%s :: %s" % key)
             else:
                 tokens = [t for t in pc.split() if t.endswith(".py")]
-                for t in tokens:
-                    if not (root / t).exists():
-                        red.append("正对照命令指向不存在的文件（%s）：%s :: %s" % (t, key[0], key[1]))
+                missing = [t for t in tokens if not (root / t).exists()]
+                if missing:
+                    red.append("正对照命令指向不存在的文件（%s）：%s :: %s"
+                               % (",".join(missing), key[0], key[1]))
+                elif run_controls:
+                    # ★2026-09-08:原先只查文件存在、从不运行 => 一个已经失效的正对照
+                    # 仍会被判 LIVE("真零")。这正是本闸声称要防的"闸看起来在、其实没守"。
+                    ok, detail = _run_control(pc, root)
+                    if not ok:
+                        red.append("正对照**运行失败**（%s）：%s :: %s" % (detail, key[0], key[1]))
     return red, counts, covered
 
 
@@ -132,12 +175,12 @@ def self_test() -> int:
     }
     root = REPO
     # 负 canary：已登记 LIVE 的零，不得被抓
-    red, counts, cov = check([("a.json", "x.count")], base_reg, root)
+    red, counts, cov = check([("a.json", "x.count")], base_reg, root, run_controls=False)
     assert red == [], "负canary 失败：已登记 LIVE 的零被误伤 -> %s" % red
     assert counts["LIVE"] == 1 and cov == 1
 
     # 正 canary ①：未登记的零必须被抓
-    red, _, _ = check([("b.json", "y.count")], base_reg, root)
+    red, _, _ = check([("b.json", "y.count")], base_reg, root, run_controls=False)
     assert any("未登记" in r for r in red), "正canary① 失败：未登记的零没被抓"
 
     # 正 canary ②：DEAD 但无裁决引用必须被抓
@@ -145,7 +188,7 @@ def self_test() -> int:
     reg2[("c.json", "z.count")] = {"artifact": "c.json", "json_path": "z.count",
                                    "class": "DEAD", "positive_control": "NONE:structurally_impossible",
                                    "verdict_ref": "", "note": ""}
-    red, _, _ = check([("c.json", "z.count")], reg2, root)
+    red, _, _ = check([("c.json", "z.count")], reg2, root, run_controls=False)
     assert any("DEAD 但无裁决引用" in r for r in red), "正canary② 失败"
 
     # 正 canary ③：LIVE 但正对照指向不存在的文件必须被抓
@@ -153,17 +196,27 @@ def self_test() -> int:
     reg3[("d.json", "w.count")] = {"artifact": "d.json", "json_path": "w.count",
                                    "class": "LIVE", "positive_control": "python 工具/不存在的东西.py --self-test",
                                    "verdict_ref": "test", "note": ""}
-    red, _, _ = check([("d.json", "w.count")], reg3, root)
+    red, _, _ = check([("d.json", "w.count")], reg3, root, run_controls=False)
     assert any("不存在的文件" in r for r in red), "正canary③ 失败"
 
     # 正 canary ④：类别非法必须被抓
     reg4 = dict(base_reg)
     reg4[("e.json", "v.count")] = {"artifact": "e.json", "json_path": "v.count",
                                    "class": "MAYBE", "positive_control": "", "verdict_ref": "", "note": ""}
-    red, _, _ = check([("e.json", "v.count")], reg4, root)
+    red, _, _ = check([("e.json", "v.count")], reg4, root, run_controls=False)
     assert any("类别非法" in r for r in red), "正canary④ 失败"
 
-    print("ZERO_RESULT_GATE_SELF_TEST_PASS 5")
+    # ★正canary⑤(2026-09-08 补):正对照命令**真跑失败**必须被抓。
+    reg5 = dict(base_reg)
+    reg5[("f.json", "u.count")] = {
+        "artifact": "f.json", "json_path": "u.count", "class": "LIVE",
+        # 这条命令文件存在但必定非零退出(未知参数)
+        "positive_control": "python 工具/zero_result_gate.py --this-flag-does-not-exist",
+        "verdict_ref": "test", "note": ""}
+    red, _, _ = check([("f.json", "u.count")], reg5, root, run_controls=True)
+    assert any("运行失败" in r for r in red), "正canary⑤ 失败:坏掉的正对照没被抓 -> %s" % red
+
+    print("ZERO_RESULT_GATE_SELF_TEST_PASS 6")
     return 0
 
 
@@ -179,7 +232,8 @@ def main(argv=None) -> int:
     registry = load_registry(REGISTRY)
     red, counts, covered = check(zeros, registry, args.root)
 
-    print("   扫到零结果字段 = %d ；登记覆盖 = %d/%d" % (len(zeros), covered, len(zeros)))
+    print("   零值整数字段（全扫，无命名过滤）= %d ；登记覆盖 = %d/%d"
+          % (len(zeros), covered, len(zeros)))
     print("   分类：LIVE(真零，检测器已证能翻)=%d ｜ NOT_RUN(分母为 0，缺件)=%d ｜ DEAD(结构性死检测器)=%d"
           % (counts["LIVE"], counts["NOT_RUN"], counts["DEAD"]))
     if counts["NOT_RUN"] or counts["DEAD"]:

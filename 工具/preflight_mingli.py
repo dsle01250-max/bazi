@@ -23,8 +23,9 @@
   P6 ★三分法归类    跨文明对照主张必须标注 同源/平行/表面,不得裸奔(§5)
   P7 收工三件套     research-log 追加 + 状态.md 顶部指针 + git 工作树干净
   P8 统计与容量       p值声明单位/检验/依赖;分辨率不得冒充功效
-  P9 零结果登记表     **通用**:凭证/*.json 里每个 0 必须登记,且分
-                    LIVE(真零)/NOT_RUN(缺件)/DEAD(死检测器)三类分开报
+  P9 零结果登记表     凭证/*.json 里**全部零值整数**必须登记(无命名过滤;登记表
+                    支持 [*] 通配),且分 LIVE(真零)/NOT_RUN(缺件)/DEAD(死检测器)
+                    三类分开报
   P10 信息贡献对照    说"字段 F 有信息"必须比**同基数随机标签**,不能只比
                     消融前后(那是构造性必然);登记类别与当场重算不符=结论漂移
 
@@ -413,7 +414,7 @@ def p8():
 
 
 def p9():
-    """通用零结果登记闸:凭证/*.json 里每个 0 都要登记,三类分开报。
+    """零结果登记闸:凭证/*.json 里**全部零值整数**都要登记,三类分开报。
 
     补 P3 的作用域缺口(一八五续查出的超发)。本闸自身带 5 条翻面 canary,
     且已在真实扫描路径上验过:注入未登记的零 ⇒ 退出码 2,删除 ⇒ 0。
@@ -432,7 +433,8 @@ def p9():
     zeros = z.scan_zeros(_P(REPO))
     reg = z.load_registry(_P(HERE) / '零结果登记表.tsv')
     red, counts, covered = z.check(zeros, reg, _P(REPO))
-    print('   扫到零结果 %d ;登记覆盖 %d/%d' % (len(zeros), covered, len(zeros)))
+    print('   零值整数(全扫,无命名过滤) %d ;登记覆盖 %d/%d'
+          % (len(zeros), covered, len(zeros)))
     print('   LIVE(真零)=%d ｜ NOT_RUN(缺件)=%d ｜ DEAD(死检测器)=%d'
           % (counts['LIVE'], counts['NOT_RUN'], counts['DEAD']))
     if counts['NOT_RUN'] or counts['DEAD']:

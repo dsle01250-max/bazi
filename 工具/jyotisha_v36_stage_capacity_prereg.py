@@ -27,7 +27,8 @@
   ② 各阶段输出签名（阶段输出层）
 
 扰动集：
-  rot_asc          asc_sign 旋转 +5（盘面）
+  rot_asc          asc_sign 旋转 +5，并**同步移动 lorded_houses**（真旋转，盘面自洽）
+                   〔2026-09-08 修：初版不移 lorded_houses，产出不自洽的盘〕
   reassign_signs   每颗行星按固定 seed 重指派星座（盘面）
   drop_sambandha   sambandha 清空（盘面）
   drop_vargas      chart.vargas 清空（盘面）
@@ -114,9 +115,16 @@ def perturb(kind, event, chart, seed_offset=5):
     idx = {s.lower(): i for i, s in enumerate(signs)}
 
     if kind == "rot_asc":
+        # ★2026-09-08 修(code-review 抓出):初版只改 asc_sign,不同步移动 lorded_houses,
+        # 得到的是一张【宫位与宫主不自洽】的盘;而 derived_claim.rotate_asc 会移。
+        # 同名扰动两个语义 ⇒ 一八六续与一八八续的读数不可并置。现统一为"真旋转"。
         cur = idx.get(str(ch.get("asc_sign", "")).lower())
         if cur is not None:
             ch["asc_sign"] = signs[(cur + seed_offset) % 12]
+            for _n, _raw in (ch.get("planets") or {}).items():
+                _raw.pop("house", None)          # 迫使 house 由新 asc 重算
+                _raw["lorded_houses"] = [(h - 1 - seed_offset) % 12 + 1
+                                         for h in (_raw.get("lorded_houses") or [])]
 
     elif kind == "reassign_signs":
         for n, (name, raw) in enumerate(sorted((ch.get("planets") or {}).items())):

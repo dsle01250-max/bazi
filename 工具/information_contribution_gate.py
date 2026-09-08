@@ -15,8 +15,16 @@
 这是一八八续立的纪律（我连续两次给读数起了比它支持的更强的名字）。所以三类叫：
 
     NO_GAIN_OVER_ABLATION   real <= ablate            —— 加上该字段没有增加度量
-    INSIDE_RANDOM_RANGE     min(rand) <= real <= max(rand)
-    OUTSIDE_RANDOM_RANGE    real < min(rand) 或 real > max(rand)
+    INSIDE_RANDOM_RANGE     经验 p > alpha              —— 与随机标签不可区分
+    OUTSIDE_RANDOM_RANGE    经验 p <= alpha             —— 与随机标签可区分
+
+〔★2026-09-08 修（code-review 抓出）：初版直接拿 **10 次抽样的 min/max** 当硬边界，
+  没有零假设、没有 p、没有不确定性处理——极端统计量在 n=10 下极不稳定，边界情形
+  会随 seed 翻分类，而闸会把这种翻转报成「结论漂移」红灯。且与项目 P8「报 p 须
+  声明检验类型」冲突。现改为**单侧经验 Monte Carlo p（加一校正）**：
+      p = (#{随机臂至少与 real 同样极端} + 1) / (n_random + 1)
+  并配**设计容量闸**：若 1/(n_random+1) > alpha，该设计在最理想情况下也到不了
+  显著，直接判 UNDERPOWERED 红灯，而**不是**悄悄判 INSIDE（这正是 P8 的规矩）。〕
 
 **解释写在登记表的 note 与备忘里，不写在类名里。**
 （例：`OUTSIDE_RANDOM_RANGE` 且 real 偏低 = 该字段与其余字段共享底层量、是相关
@@ -56,7 +64,8 @@ import importlib.util
 import random
 import sys
 from pathlib import Path
-from typing import Callable, Dict, List
+from types import ModuleType  # noqa: F401
+from typing import Callable, Dict, List, Tuple
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -69,14 +78,32 @@ NO_GAIN = "NO_GAIN_OVER_ABLATION"
 INSIDE = "INSIDE_RANDOM_RANGE"
 OUTSIDE = "OUTSIDE_RANDOM_RANGE"
 CLASSES = {NO_GAIN, INSIDE, OUTSIDE}
+ALPHA = 0.05
+
+
+def empirical_p(real: float, randoms: List[float]) -> float:
+    """单侧经验 Monte Carlo p（加一校正）。方向由 real 落在随机分布哪一侧决定。"""
+    n = len(randoms)
+    if n == 0:
+        return 1.0
+    mid = sorted(randoms)[n // 2]
+    if real <= mid:
+        extreme = sum(1 for r in randoms if r <= real)
+    else:
+        extreme = sum(1 for r in randoms if r >= real)
+    return (extreme + 1) / (n + 1)
+
+
+def design_floor(n_random: int) -> float:
+    """该设计在最理想情况下能到的最小 p。"""
+    return 1.0 / (n_random + 1)
 
 
 def classify(real: float, ablate: float, randoms: List[float]) -> str:
     """判据表达式即分类名，不做解释。"""
     if real <= ablate:
         return NO_GAIN
-    lo, hi = min(randoms), max(randoms)
-    return INSIDE if lo <= real <= hi else OUTSIDE
+    return OUTSIDE if empirical_p(real, randoms) <= ALPHA else INSIDE
 
 
 def measure(probe: Callable, grid: int, n_random: int):
@@ -86,7 +113,7 @@ def measure(probe: Callable, grid: int, n_random: int):
     return real, ablate, randoms
 
 
-def load_probe(module_rel: str, root: Path) -> Callable:
+def load_probe(module_rel: str, root: Path) -> Tuple[Callable, "ModuleType"]:
     path = root / module_rel
     if not path.exists():
         raise FileNotFoundError(module_rel)
@@ -129,19 +156,28 @@ def run_registry(rows, root: Path, verbose=True):
         except Exception as e:
             red.append("%s：探针运行失败（%r）" % (cid, e))
             continue
+        # ★设计容量闸(P8 规矩):到不了显著的设计,直接红灯,不许悄悄判 INSIDE
+        floor = design_floor(n_random)
+        if floor > ALPHA:
+            red.append("%s：**设计欠功效** n_random=%d ⇒ 最小可达 p=%.4f > alpha=%.2f，"
+                       "该设计答不了这个问题（不是 INSIDE，是测不了）" % (cid, n_random, floor, ALPHA))
+            continue
         got = classify(real, ablate, randoms)
+        pval = empirical_p(real, randoms)
         exp = row.get("expected_class", "")
         if exp not in CLASSES:
             red.append("%s：登记类别非法（%r）" % (cid, exp))
             continue
         if got != exp:
-            red.append("%s：**结论漂移** 登记=%s 重算=%s（real=%.0f ablate=%.0f rand=[%.0f..%.0f]）"
-                       % (cid, exp, got, real, ablate, min(randoms), max(randoms)))
+            red.append("%s：**结论漂移** 登记=%s 重算=%s（real=%.0f ablate=%.0f "
+                       "rand=[%.0f..%.0f] p=%.4f）"
+                       % (cid, exp, got, real, ablate, min(randoms), max(randoms), pval))
         results.append((cid, row.get("field", ""), real, ablate, randoms, got, exp))
         if verbose:
-            print("   %-28s field=%-10s real=%.0f ablate=%.0f rand=[%.0f..%.0f] ⇒ %s%s"
+            print("   %-28s field=%-10s real=%.0f ablate=%.0f rand=[%.0f..%.0f] "
+                  "p=%.4f(单侧MC加一, n=%d, 下界%.4f) ⇒ %s%s"
                   % (cid, row.get("field", ""), real, ablate, min(randoms), max(randoms),
-                     got, "" if got == exp else "  ✗与登记不符"))
+                     pval, n_random, floor, got, "" if got == exp else "  ✗与登记不符"))
     return red, results
 
 
@@ -155,15 +191,19 @@ def _synthetic(kind: str):
       deterministic 字段 = rest 的函数   ⇒ 一点新分辨力都不加，real=ablate ⇒ NO_GAIN
       constant      字段恒定             ⇒ 同上 ⇒ NO_GAIN
     """
-    BASE_N, CARD = 40, 12
+    # ★2026-09-08 修(code-review 抓出):初版 BASE_N 恒为 40、完全忽略 grid,
+    # 于是四条 canary 都没验过契约里 grid 的语义。现让规模随 grid 变。
+    CARD = 12
 
     def probe(mode="real", seed=0, grid=8):
+        BASE_N = 5 * grid
         rng_field = random.Random(7)          # 字段本身固定，不随 seed 变
         rng_rand = random.Random(1000 + seed)  # 随机标签臂
+        half = BASE_N // 2
         seen = set()
         for i in range(BASE_N):
-            rest = i % 20                      # 其余部分：20 个互异值
-            dup = i // 20                      # 0/1：同一 rest 的两个副本
+            rest = i % half                    # 其余部分：half 个互异值
+            dup = i // half                    # 0/1：同一 rest 的两个副本
             if mode == "ablate":
                 seen.add(("rest", rest))
                 continue
@@ -173,7 +213,7 @@ def _synthetic(kind: str):
             if kind == "noise":                # 与其余部分独立的噪声
                 f = rng_field.randrange(CARD)
             elif kind == "partial":            # 只切开一部分组（部分相关）
-                f = dup if rest < 5 else 0
+                f = dup if rest < max(1, half // 4) else 0
             elif kind == "deterministic":      # 其余部分的确定性函数
                 f = rest % CARD
             elif kind == "constant":           # 常量
@@ -214,6 +254,13 @@ def self_test() -> int:
     assert got == NO_GAIN, "正canary④ 失败:常量字段判成 %s(应 %s)" % (got, NO_GAIN)
 
     # 正④ 登记类别与重算不符 ⇒ 必须红灯；负 相符 ⇒ 不得红灯
+    # ★正canary⑦(2026-09-08 补):欠功效的设计必须红灯,不得悄悄判 INSIDE
+    under = {"claim_id": "syn_underpowered", "probe_module": "工具/information_contribution_gate.py",
+             "field": "f", "cardinality": "12", "grid": "8", "n_random": "5",
+             "expected_class": INSIDE, "verdict_ref": "test", "note": ""}
+    red, _ = run_registry([under], REPO, verbose=False)
+    assert any("设计欠功效" in r for r in red), "正canary⑦ 失败:欠功效设计没红灯"
+
     row_ok = {"claim_id": "syn_ok", "probe_module": "工具/information_contribution_gate.py",
               "field": "f", "cardinality": "12", "grid": "8", "n_random": "20",
               "expected_class": INSIDE, "verdict_ref": "test", "note": ""}
@@ -224,7 +271,11 @@ def self_test() -> int:
     red, _ = run_registry([row_bad], REPO, verbose=False)
     assert any("结论漂移" in r for r in red), "正canary⑤ 失败:不符却没红灯"
 
-    print("INFO_CONTRIB_GATE_SELF_TEST_PASS 6")
+    # ★正canary⑥(2026-09-08 补):grid 必须真的影响测量,否则契约形同虚设
+    p = _synthetic("noise")
+    assert p("ablate", grid=8) != p("ablate", grid=24), "grid 未影响测量 ⇒ 契约形同虚设"
+
+    print("INFO_CONTRIB_GATE_SELF_TEST_PASS 8")
     return 0
 
 

@@ -104,6 +104,36 @@ def profile(mod):
     return base, flips
 
 
+def _flip_sources(mod, kinds):
+    """把盘面内容扰动下的门翻动，按触发的 failure 类型分解。"""
+    from collections import Counter
+    data = json.loads(SAMPLES.read_text(encoding="utf-8"))
+    charts, events = data["charts"], data["events"]
+    src = Counter()
+    for kind in kinds:
+        for ev in events:
+            ch = charts[ev["chart_id"]]
+            base = mod.evaluate_event(ev, ch)["stage_ok"]
+            ev2, ch2 = prereg.perturb(kind, ev, ch)
+            r2 = mod.evaluate_event(ev2, ch2)
+            if r2["stage_ok"] == base:
+                continue
+            # ★2026-09-08 二修:初版把【基线本来就有的】failure 也算进归因,于是
+            # domain_varga_missing 混进来、来源看起来有两个,强制限定分支就不触发。
+            # 现只算【翻动了的阶段】里【新出现】的 error。
+            flipped = [s for s in base if r2["stage_ok"][s] != base[s]]
+            r0 = mod.evaluate_event(ev, ch)
+            for s in flipped:
+                b0 = set()
+                if isinstance(r0.get(s), dict):
+                    b0 = {(f["type"], f["detail"]) for f in (r0[s].get("failures") or [])}
+                cur = (r2[s].get("failures") or []) if isinstance(r2.get(s), dict) else []
+                for f in cur:
+                    if f.get("severity", "error") == "error" and (f["type"], f["detail"]) not in b0:
+                        src[f["type"]] += 1
+    return dict(src)
+
+
 def main():
     m36, m37 = load(V36, "v36"), load(V37, "v37")
     b36, f36 = profile(m36)
@@ -141,11 +171,20 @@ def main():
     l37 = sum(f37[k][s] for k in LABEL_PERTURBATIONS for s in STAGES)
     print("     盘面【内容】扰动下的总翻动数：v3.6 = %d ，v3.7 = %d" % (c36, c37))
     print("     结果【标签】扰动下的总翻动数：v3.6 = %d ，v3.7 = %d" % (l36, l37))
+    # ★2026-09-08 修(code-review 抓出):初版只在 c36==c37==0 时才打印限定,
+    # 而实际发生的是 0->15,于是【它要防的那次误读恰好不触发】,靠我事后手工追查才拦下。
+    # 现改为:总是分解翻动的 failure 来源,来源单一时强制打印限定。
+    src = _flip_sources(m37, chart_content)
+    if c37 > 0:
+        print("     ⇒ ★v3.7 在盘面内容扰动下的翻动，按 failure 类型分解：%s" % (src or "(无)"))
+        if len(src) == 1:
+            only = next(iter(src))
+            print("       **翻动来源单一（全部是 %s）——这不是『模型能分辨不同的盘』**。" % only)
+            if only == "contradictory_evidence":
+                print("       它只说明检测到【盘面与事件自报不一致】。把事件自带的 md_sign/ad_sign")
+                print("       删掉后，同样扰动下门翻动应回落到 0。属模型结构问题，不是实现 bug。")
     if c36 == 0 and c37 == 0:
         print("     ⇒ ★**v3.7 没有改善盘面敏感性**——门对盘面内容仍然零敏感。")
-        print("       这条修的是【错误进不进门】，不是【盘面进不进门】。后者要改的是")
-        print("       PairProcess 之后没有任何算子把盘面差异变成可翻的判定位，属于模型")
-        print("       结构问题，不是实现 bug。**别把这次修复读成'模型变得能分辨盘面了'。**")
     if l37 > l36:
         print("     ⇒ 标签错误现在真的能阻断（v3.6 %d → v3.7 %d）。" % (l36, l37))
     return 0
