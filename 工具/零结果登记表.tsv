@@ -8,3 +8,5 @@ artifact	json_path	class	positive_control	verdict_ref	note
 凭证/jyotisha_event_network_v3_6_codex/counterexample_audit_v3_6_codex.json	blind_holdout	NOT_RUN	NONE:nothing_was_tested	一八五续	审计报告里的 blind_holdout=0：数据事实（无 blind 行），不是检测结果
 凭证/jyotisha_event_network_v3_7_claude/counterexample_audit_v3_7_claude.json	blind_holdout	NOT_RUN	NONE:nothing_was_tested	一八七续	同上
 凭证/jyotisha_event_network_v3_7_claude/validation_report_v3_7_claude.json	results[*].DomainConfirmation.checks_run	NOT_RUN	NONE:nothing_was_tested	一八五续	checks_run=0 表示该行【一条域证据都没被检查】——正是一八五续报的「7 个完整行里 5 行靠没有要求过门」那个数。用 [*] 通配覆盖整列
+凭证/jyotisha_event_network_v3_7_claude/validation_report_v3_7_claude.json	results[*].error_count	LIVE	python 凭证/jyotisha_event_network_v3_7_claude/jyotisha_event_network_v37_claude.py --self-test	一九一续	某行 error_count=0＝该行确实没有 error。检测器已证能翻:同一份报告里 error_total=12(其他行非零),且 v3.7 自检断言非法标签/缺标签/拼错键/flow 矛盾必须产生 error。这是真零
+凭证/jyotisha_event_network_v3_7_claude/validation_report_v3_7_claude.json	results[*].warning_count	LIVE	python 凭证/jyotisha_event_network_v3_7_claude/jyotisha_event_network_v37_claude.py --self-test	一九一续	同上;同一份报告里 warning_total=6(两行 birth_uncertain 各 3 条显式 unknown)
