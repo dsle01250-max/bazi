@@ -1,0 +1,2030 @@
+{
+  "evaluation_kind": "development_fixtures_not_blind",
+  "cases": [
+    {
+      "id": "C01",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "原文杀重食轻",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_heavy_shi_light",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "原文杀轻食重",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_light_shi_heavy",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "原文均而根轻",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_shi_balanced",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "root_light",
+          "args": [
+            "D1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "原文杀旺食强身健",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_vigorous",
+          "args": [
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "shi_strong",
+          "args": [
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f4",
+          "predicate": "day_healthy",
+          "args": [
+            "D1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "印克食，明确食并非太旺",
+      "case_kind": "controlled_hypothetical",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f2",
+          "predicate": "seal_restrains_food",
+          "args": [
+            "I1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f3",
+          "predicate": "shi_excess",
+          "args": [
+            "S1"
+          ],
+          "value": false,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "同样印克食，食太旺且印先食后",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "seal_restrains_food",
+          "args": [
+            "I1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "shi_excess",
+          "args": [
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f4",
+          "predicate": "before",
+          "args": [
+            "I1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "身不能当食，另有可用印路",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_heavy",
+          "args": [
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "day_light",
+          "args": [
+            "D1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f4",
+          "predicate": "can_bear_food_control",
+          "args": [
+            "D1",
+            "K1",
+            "S1"
+          ],
+          "value": false,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f5",
+          "predicate": "seal_can_support_day",
+          "args": [
+            "I1",
+            "D1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "财救食制的具名条件",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "seal_restrains_food",
+          "args": [
+            "I1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "wealth_removes_seal",
+          "args": [
+            "C1",
+            "I1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f4",
+          "predicate": "shi_can_control_sha",
+          "args": [
+            "S1",
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f5",
+          "predicate": "sha_insufficient",
+          "args": [
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "官混而取清尚未成功",
+      "case_kind": "controlled_hypothetical",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f2",
+          "predicate": "mixed_officer_sha",
+          "args": [
+            "O1",
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f3",
+          "predicate": "sha_month_focus",
+          "args": [
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f4",
+          "predicate": "remove_officer_keep_sha",
+          "args": [
+            "O1",
+            "K1"
+          ],
+          "value": false,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "去官留杀",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "mixed_officer_sha",
+          "args": [
+            "O1",
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "sha_month_focus",
+          "args": [
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f4",
+          "predicate": "remove_officer_keep_sha",
+          "args": [
+            "O1",
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "限定己卯例，财先食后",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "ji_mao_example_context",
+          "args": [],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "wealth_visible",
+          "args": [
+            "C1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f4",
+          "predicate": "food_visible",
+          "args": [
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f5",
+          "predicate": "before",
+          "args": [
+            "C1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "限定同例，食先财后",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "ji_mao_example_context",
+          "args": [],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "wealth_visible",
+          "args": [
+            "C1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f4",
+          "predicate": "food_visible",
+          "args": [
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f5",
+          "predicate": "before",
+          "args": [
+            "S1",
+            "C1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "印有情复合前提由原文直接给定",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_seal_route",
+          "args": [
+            "K1",
+            "I1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "seal_youqing",
+          "args": [
+            "I1",
+            "K1",
+            "D1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "财损印路",
+      "case_kind": "controlled_hypothetical",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_seal_route",
+          "args": [
+            "K1",
+            "I1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f2",
+          "predicate": "wealth_harms_seal",
+          "args": [
+            "C1",
+            "I1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "只保留转录复合术语，不改食泄",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_strong_shi_xie",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f3",
+          "predicate": "seal_visible",
+          "args": [
+            "I1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "取清后留官的另一途径",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "mixed_officer_sha",
+          "args": [
+            "O1",
+            "K1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "remove_sha_keep_officer",
+          "args": [
+            "K1",
+            "O1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "刃路杀轻刃重",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_blade_route",
+          "args": [
+            "K1",
+            "B1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_light_blade_heavy",
+          "args": [
+            "K1",
+            "B1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "刃路刃轻杀重",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_blade_route",
+          "args": [
+            "K1",
+            "B1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_heavy_blade_light",
+          "args": [
+            "K1",
+            "B1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "没有可夺之食不等于印运一律吉",
+      "case_kind": "text_fragment",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_blade_route",
+          "args": [
+            "K1",
+            "B1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        },
+        {
+          "id": "f2",
+          "predicate": "food_present",
+          "args": [
+            "S1"
+          ],
+          "value": false,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "text_premise"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "轻重材料缺失",
+      "case_kind": "controlled_hypothetical",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "两份判断相反，不能强行择一",
+      "case_kind": "controlled_hypothetical",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_heavy_shi_light",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f3",
+          "predicate": "sha_light_shi_heavy",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "有印制食但例外条件未知",
+      "case_kind": "controlled_hypothetical",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f2",
+          "predicate": "seal_restrains_food",
+          "args": [
+            "I1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "version": "ziping-pianguan-fragments-v0.1",
+      "mode": "qualitative_premises",
+      "note": "岁运重判接口：撤回旧轻重证据后再评估",
+      "case_kind": "controlled_hypothetical",
+      "occurrences": [
+        {
+          "id": "D1",
+          "role": "d",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "K1",
+          "role": "k",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "S1",
+          "role": "s",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "I1",
+          "role": "i",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "C1",
+          "role": "c",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "O1",
+          "role": "o",
+          "location": "片段中的角色占位，非完整命盘"
+        },
+        {
+          "id": "B1",
+          "role": "b",
+          "location": "片段中的角色占位，非完整命盘"
+        }
+      ],
+      "bindings": {
+        "d": "D1",
+        "k": "K1",
+        "s": "S1",
+        "i": "I1",
+        "c": "C1",
+        "o": "O1",
+        "b": "B1"
+      },
+      "facts": [
+        {
+          "id": "f1",
+          "predicate": "uses_food_control",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        },
+        {
+          "id": "f2",
+          "predicate": "sha_heavy_shi_light",
+          "args": [
+            "K1",
+            "S1"
+          ],
+          "value": true,
+          "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+          "evidence_kind": "hypothetical"
+        }
+      ],
+      "updates": [
+        {
+          "id": "C23/yun",
+          "basis": "外部已重判的岁运条件快照；非生辰预测",
+          "remove_fact_ids": [
+            "f2"
+          ],
+          "add_facts": [
+            {
+              "id": "yun-f1",
+              "predicate": "sha_light_shi_heavy",
+              "args": [
+                "K1",
+                "S1"
+              ],
+              "value": true,
+              "basis": "假设某运后由外部重新判断为杀轻食重；引擎没有从运干自动推得",
+              "evidence_kind": "hypothetical"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
