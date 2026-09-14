@@ -1,0 +1,276 @@
+{
+  "question": "补土规则能否重现指定的全部成员，且是否保持四季旋转对称？",
+  "evidence": "已知表内的一致性核对；无独立留出，不证明起源、唯一性或预测有效",
+  "target_source": "书籍/渊海子平（全本）/ch062.txt",
+  "target_mode": "人工按歌诀录入成员；字序不作为本中余气或权重",
+  "rule_source": "书籍/命理探原/ch024.txt",
+  "records": [
+    {
+      "branch": "子",
+      "season": "水",
+      "triple": "水",
+      "non_earth": [
+        "癸"
+      ],
+      "earth": [],
+      "target": [
+        "癸"
+      ],
+      "result": [
+        "癸"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "丑",
+      "season": "水",
+      "triple": "金",
+      "non_earth": [
+        "癸",
+        "辛"
+      ],
+      "earth": [
+        "己"
+      ],
+      "target": [
+        "己",
+        "癸",
+        "辛"
+      ],
+      "result": [
+        "己",
+        "癸",
+        "辛"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "寅",
+      "season": "木",
+      "triple": "火",
+      "non_earth": [
+        "丙",
+        "甲"
+      ],
+      "earth": [
+        "戊"
+      ],
+      "target": [
+        "丙",
+        "戊",
+        "甲"
+      ],
+      "result": [
+        "丙",
+        "戊",
+        "甲"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "卯",
+      "season": "木",
+      "triple": "木",
+      "non_earth": [
+        "乙"
+      ],
+      "earth": [],
+      "target": [
+        "乙"
+      ],
+      "result": [
+        "乙"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "辰",
+      "season": "木",
+      "triple": "水",
+      "non_earth": [
+        "乙",
+        "癸"
+      ],
+      "earth": [
+        "戊"
+      ],
+      "target": [
+        "乙",
+        "戊",
+        "癸"
+      ],
+      "result": [
+        "乙",
+        "戊",
+        "癸"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "巳",
+      "season": "火",
+      "triple": "金",
+      "non_earth": [
+        "丙",
+        "庚"
+      ],
+      "earth": [
+        "戊"
+      ],
+      "target": [
+        "丙",
+        "庚",
+        "戊"
+      ],
+      "result": [
+        "丙",
+        "庚",
+        "戊"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "午",
+      "season": "火",
+      "triple": "火",
+      "non_earth": [
+        "丁"
+      ],
+      "earth": [
+        "己"
+      ],
+      "target": [
+        "丁",
+        "己"
+      ],
+      "result": [
+        "丁",
+        "己"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "未",
+      "season": "火",
+      "triple": "木",
+      "non_earth": [
+        "丁",
+        "乙"
+      ],
+      "earth": [
+        "己"
+      ],
+      "target": [
+        "丁",
+        "乙",
+        "己"
+      ],
+      "result": [
+        "丁",
+        "乙",
+        "己"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "申",
+      "season": "金",
+      "triple": "水",
+      "non_earth": [
+        "壬",
+        "庚"
+      ],
+      "earth": [
+        "戊"
+      ],
+      "target": [
+        "壬",
+        "庚",
+        "戊"
+      ],
+      "result": [
+        "壬",
+        "庚",
+        "戊"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "酉",
+      "season": "金",
+      "triple": "金",
+      "non_earth": [
+        "辛"
+      ],
+      "earth": [],
+      "target": [
+        "辛"
+      ],
+      "result": [
+        "辛"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "戌",
+      "season": "金",
+      "triple": "火",
+      "non_earth": [
+        "丁",
+        "辛"
+      ],
+      "earth": [
+        "戊"
+      ],
+      "target": [
+        "丁",
+        "戊",
+        "辛"
+      ],
+      "result": [
+        "丁",
+        "戊",
+        "辛"
+      ],
+      "matches": true
+    },
+    {
+      "branch": "亥",
+      "season": "水",
+      "triple": "木",
+      "non_earth": [
+        "壬",
+        "甲"
+      ],
+      "earth": [],
+      "target": [
+        "壬",
+        "甲"
+      ],
+      "result": [
+        "壬",
+        "甲"
+      ],
+      "matches": true
+    }
+  ],
+  "earth_support_c4_invariant": false,
+  "c4_counterexamples": [
+    {
+      "branch": "卯",
+      "rotated": "午"
+    },
+    {
+      "branch": "午",
+      "rotated": "酉"
+    },
+    {
+      "branch": "申",
+      "rotated": "亥"
+    },
+    {
+      "branch": "亥",
+      "rotated": "寅"
+    }
+  ]
+}
