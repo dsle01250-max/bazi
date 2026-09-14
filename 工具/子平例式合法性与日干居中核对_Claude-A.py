@@ -8,6 +8,9 @@
     沈氏正文例与徐注例式是手工录入的清单(徐注取自网页转录,仓库无本地文本,见备忘 §八)。
 二、扫描: 读本地 书籍/子平真诠/ch0*.txt 全部四柱，筛「月干与时干之间有克、日干克行动方」。
     判语是否算隔须人工读原文，本脚本只负责不漏检。
+三、(2026-09-15 一九五续)合煞／合官两域中，合者类别、日主阴阳与「印对合者生克」的对应表，
+    验证「同为阳日，合煞时印生合者、合官时印克合者」⇒ 印运判语的翻转不能只归因于日主阴阳。
+    配套备忘: 备忘/增量备忘_20260915_合是由取清之物维持的状态_沈氏取运通论与印运翻转_Claude-A.md
 
 运行: python 工具/子平例式合法性与日干居中核对_Claude-A.py   （计数与备忘记录不符则非零退出）
 """
@@ -95,11 +98,46 @@ def section2(root):
     print('正文「日干居中且克行动方」出现处(按章去重) %d；不同四柱 %d' % (len(uniq), len({x[1] for x in uniq})))
     return len(uniq) == 9 and len({x[1] for x in uniq}) == 8
 
+# ---- 三、(一九五续)合官／合煞两域：合者类别、日主阴阳、印对合者的生克 ----
+SHISHEN = {0: ('比肩', '劫财'), 1: ('食神', '伤官'), 2: ('偏财', '正财'), 3: ('七煞', '正官'), 4: ('偏印', '正印')}
+
+def shishen(d, x):
+    same = (G.index(d) % 2) == (G.index(x) % 2)
+    return SHISHEN[(E(x) - E(d)) % 5][0 if same else 1]
+
+def partner(x):
+    return G[(G.index(x) + 5) % 10]
+
+assert shishen('甲', '乙') == '劫财' and shishen('甲', '庚') == '七煞' and shishen('乙', '庚') == '正官'
+assert partner('庚') == '乙' and shishen('乙', partner('辛')) == '伤官' and shishen('庚', partner('丁')) == '食神'
+
+def section3():
+    rows = {}
+    for d in G:
+        yin = G.index(d) % 2
+        for role in ('七煞', '正官'):
+            x = [s for s in G if shishen(d, s) == role][0]
+            y = partner(x)
+            yin_e = (E(d) - 1) % 5                      # 印的五行
+            rel = '生' if (yin_e + 1) % 5 == E(y) else ('克' if (yin_e + 2) % 5 == E(y) else '其他')
+            rows.setdefault((role, '阴日' if yin else '阳日'), set()).add((shishen(d, y)[:2], rel))
+    for k in sorted(rows):
+        print('  %s·%s → 合者 %s' % (k[0], k[1], sorted(rows[k])))
+    expect = {('七煞', '阳日'): {('劫财', '生')}, ('七煞', '阴日'): {('伤官', '克')},
+              ('正官', '阳日'): {('食神', '克')}, ('正官', '阴日'): {('比肩', '生')}}
+    ok = rows == expect
+    print('阳日内印对合者: 合煞=%s 合官=%s ⇒ 仅凭日主阴阳定不了印对合者的生克' %
+          (sorted(rows[('七煞', '阳日')])[0][1], sorted(rows[('正官', '阳日')])[0][1]))
+    return ok
+
 if __name__ == '__main__':
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     ok1 = section1()
     print('----')
     ok2 = section2(root)
+    print('----')
+    ok3 = section3()
+    ok2 = ok2 and ok3
     if not (ok1 and ok2):
         print('✗ 计数与备忘记录不符'); sys.exit(1)
     print('✓ 计数与备忘记录一致')
