@@ -1,0 +1,1153 @@
+{
+  "version": "ziping-pianguan-fragments-v0.1",
+  "roles": {
+    "d": "日主",
+    "k": "杀",
+    "s": "食",
+    "i": "印",
+    "c": "财",
+    "o": "官",
+    "b": "刃"
+  },
+  "predicates": {
+    "uses_food_control": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "s"
+      ],
+      "meaning": "本次考察的是杀用食制途径，不代表已成格",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_heavy_shi_light": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "s"
+      ],
+      "meaning": "原文语境的杀重食轻；没有统一数值定义",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_light_shi_heavy": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "s"
+      ],
+      "meaning": "原文语境的杀轻食重",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_shi_balanced": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "s"
+      ],
+      "meaning": "明确有依据的杀食均；缺信息不能填均",
+      "derivation": "explicit_premise_only"
+    },
+    "root_light": {
+      "arity": 1,
+      "roles": [
+        "d"
+      ],
+      "meaning": "日主根轻",
+      "derivation": "explicit_premise_only"
+    },
+    "root_absent": {
+      "arity": 1,
+      "roles": [
+        "d"
+      ],
+      "meaning": "日主无根，不能与根轻互换",
+      "derivation": "explicit_premise_only"
+    },
+    "root_strong": {
+      "arity": 1,
+      "roles": [
+        "d"
+      ],
+      "meaning": "日主根强",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_vigorous": {
+      "arity": 1,
+      "roles": [
+        "k"
+      ],
+      "meaning": "杀旺",
+      "derivation": "explicit_premise_only"
+    },
+    "shi_strong": {
+      "arity": 1,
+      "roles": [
+        "s"
+      ],
+      "meaning": "食强",
+      "derivation": "explicit_premise_only"
+    },
+    "day_healthy": {
+      "arity": 1,
+      "roles": [
+        "d"
+      ],
+      "meaning": "身健",
+      "derivation": "explicit_premise_only"
+    },
+    "shi_excess": {
+      "arity": 1,
+      "roles": [
+        "s"
+      ],
+      "meaning": "食太旺",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_heavy": {
+      "arity": 1,
+      "roles": [
+        "k"
+      ],
+      "meaning": "杀重",
+      "derivation": "explicit_premise_only"
+    },
+    "day_light": {
+      "arity": 1,
+      "roles": [
+        "d"
+      ],
+      "meaning": "身轻",
+      "derivation": "explicit_premise_only"
+    },
+    "can_bear_food_control": {
+      "arity": 3,
+      "roles": [
+        "d",
+        "k",
+        "s"
+      ],
+      "meaning": "能否承受本食制途径；非全局容量分数",
+      "derivation": "explicit_premise_only"
+    },
+    "seal_restrains_food": {
+      "arity": 2,
+      "roles": [
+        "i",
+        "s"
+      ],
+      "meaning": "这个印对这个食发生克制；尚未判断喜忌",
+      "derivation": "explicit_premise_only"
+    },
+    "seal_can_support_day": {
+      "arity": 2,
+      "roles": [
+        "i",
+        "d"
+      ],
+      "meaning": "这个印具备转用印路所需的生身条件；外部裁定",
+      "derivation": "explicit_premise_only"
+    },
+    "wealth_removes_seal": {
+      "arity": 2,
+      "roles": [
+        "c",
+        "i"
+      ],
+      "meaning": "财去印已具备作用条件，不只存在生克边",
+      "derivation": "explicit_premise_only"
+    },
+    "shi_can_control_sha": {
+      "arity": 2,
+      "roles": [
+        "s",
+        "k"
+      ],
+      "meaning": "食对杀具备制约条件，外部裁定",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_insufficient": {
+      "arity": 1,
+      "roles": [
+        "k"
+      ],
+      "meaning": "此救应段所谓不足之杀",
+      "derivation": "explicit_premise_only"
+    },
+    "mixed_officer_sha": {
+      "arity": 2,
+      "roles": [
+        "o",
+        "k"
+      ],
+      "meaning": "官杀混杂已被判定；非仅见官杀字",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_month_focus": {
+      "arity": 1,
+      "roles": [
+        "k"
+      ],
+      "meaning": "月令以偏官为讨论主体",
+      "derivation": "explicit_premise_only"
+    },
+    "remove_officer_keep_sha": {
+      "arity": 2,
+      "roles": [
+        "o",
+        "k"
+      ],
+      "meaning": "具备去官留杀的作用条件",
+      "derivation": "explicit_premise_only"
+    },
+    "remove_sha_keep_officer": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "o"
+      ],
+      "meaning": "具备去杀留官的作用条件",
+      "derivation": "explicit_premise_only"
+    },
+    "ji_mao_example_context": {
+      "arity": 0,
+      "roles": [],
+      "meaning": "限定己日卯月财食并透例，不泛化所有位置",
+      "derivation": "explicit_premise_only"
+    },
+    "wealth_visible": {
+      "arity": 1,
+      "roles": [
+        "c"
+      ],
+      "meaning": "财透",
+      "derivation": "explicit_premise_only"
+    },
+    "food_visible": {
+      "arity": 1,
+      "roles": [
+        "s"
+      ],
+      "meaning": "食透",
+      "derivation": "explicit_premise_only"
+    },
+    "before": {
+      "arity": 2,
+      "roles": [
+        "*",
+        "*"
+      ],
+      "meaning": "该出处承认的位置先后，不自动由年月日时推出",
+      "derivation": "explicit_premise_only"
+    },
+    "uses_seal_route": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "i"
+      ],
+      "meaning": "本次考察杀用印途径",
+      "derivation": "explicit_premise_only"
+    },
+    "seal_youqing": {
+      "arity": 3,
+      "roles": [
+        "i",
+        "k",
+        "d"
+      ],
+      "meaning": "原文印有情的复合前提，仍待上游解释",
+      "derivation": "explicit_premise_only"
+    },
+    "wealth_harms_seal": {
+      "arity": 2,
+      "roles": [
+        "c",
+        "i"
+      ],
+      "meaning": "财损害正在使用的印路，已由上游裁定",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_strong_shi_xie": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "s"
+      ],
+      "meaning": "保留转录原词煞强食泄；不静默改食浅/食弱",
+      "derivation": "explicit_premise_only"
+    },
+    "seal_visible": {
+      "arity": 1,
+      "roles": [
+        "i"
+      ],
+      "meaning": "印露",
+      "derivation": "explicit_premise_only"
+    },
+    "uses_blade_route": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "b"
+      ],
+      "meaning": "以刃当杀途径",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_light_blade_heavy": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "b"
+      ],
+      "meaning": "杀轻刃重",
+      "derivation": "explicit_premise_only"
+    },
+    "sha_heavy_blade_light": {
+      "arity": 2,
+      "roles": [
+        "k",
+        "b"
+      ],
+      "meaning": "刃轻杀重",
+      "derivation": "explicit_premise_only"
+    },
+    "food_present": {
+      "arity": 1,
+      "roles": [
+        "s"
+      ],
+      "meaning": "有无可夺之食，负值需明确证据",
+      "derivation": "explicit_premise_only"
+    }
+  },
+  "sources": {
+    "Z43_LIGHT": {
+      "path": "书籍/子平真诠/ch043.txt",
+      "line": 5,
+      "quote": "煞重食轻则助食，煞轻食重则助煞，煞食均而日主根轻则助身。",
+      "sha256": "9af3a77c51114cbb72483026a036fbc28b948f62fa11d790996b09e6b331a1b8",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "取运方向，非任意具体运字的无条件吉凶"
+    },
+    "Z42_FOOD": {
+      "path": "书籍/子平真诠/ch042.txt",
+      "line": 7,
+      "quote": "煞旺食强而身健，极为贵格。",
+      "sha256": "f8ed42e97e1ba24fb47db87c8804d75c170a472442223a006cde4d0e858f330d",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "所选成格分支，不声明所有必要充分条件已穷尽"
+    },
+    "Z42_SEAL": {
+      "path": "书籍/子平真诠/ch042.txt",
+      "line": 9,
+      "quote": "以财能转食生煞，而印能去食护煞也。",
+      "sha256": "f8ed42e97e1ba24fb47db87c8804d75c170a472442223a006cde4d0e858f330d",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "一般影响，后接特定例外"
+    },
+    "Z42_EXCEPTION": {
+      "path": "书籍/子平真诠/ch042.txt",
+      "line": 9,
+      "quote": "或印先食后，食太旺而印制，则格成大贵。",
+      "sha256": "f8ed42e97e1ba24fb47db87c8804d75c170a472442223a006cde4d0e858f330d",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "同段具体例外；先后与太旺必须有据"
+    },
+    "Z42_SWITCH": {
+      "path": "书籍/子平真诠/ch042.txt",
+      "line": 13,
+      "quote": "亦有煞重身轻，用食则身不能当，不若转而就印",
+      "sha256": "f8ed42e97e1ba24fb47db87c8804d75c170a472442223a006cde4d0e858f330d",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "换途径，不算原食制途径成立"
+    },
+    "Z42_RESCUE": {
+      "path": "书籍/子平真诠/ch042.txt",
+      "line": 15,
+      "quote": "时透庚财，即以清食者，生不足之煞。生煞即以制煞，两得其用",
+      "sha256": "f8ed42e97e1ba24fb47db87c8804d75c170a472442223a006cde4d0e858f330d",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "限定财去印存食及不足之杀的复合条件"
+    },
+    "Z43_MIX": {
+      "path": "书籍/子平真诠/ch043.txt",
+      "line": 5,
+      "quote": "忌正官之混杂，畏印绶之夺食。",
+      "sha256": "9af3a77c51114cbb72483026a036fbc28b948f62fa11d790996b09e6b331a1b8",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "食制语境，不能泛化所有路径"
+    },
+    "Z42_CLEAR": {
+      "path": "书籍/子平真诠/ch042.txt",
+      "line": 21,
+      "quote": "有煞而杂官者，或去官，或去煞，取清则贵。",
+      "sha256": "f8ed42e97e1ba24fb47db87c8804d75c170a472442223a006cde4d0e858f330d",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "后文月令偏官语境；取清只是一项条件"
+    },
+    "Z23_ORDER": {
+      "path": "书籍/子平真诠/ch023.txt",
+      "line": 13,
+      "quote": "如己生卯月，癸先辛后，则为财以助用，而后煞用食制",
+      "sha256": "d08f53a9858a84834328e68c9239e01cd9c7f191e24a241f7914ea2378b3a815",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "固定己卯例；位置输入不自动推广为全局有向轴"
+    },
+    "Z23_REVERSE": {
+      "path": "书籍/子平真诠/ch023.txt",
+      "line": 13,
+      "quote": "若辛先而癸在时，则煞逢食制，而财转食党煞",
+      "sha256": "d08f53a9858a84834328e68c9239e01cd9c7f191e24a241f7914ea2378b3a815",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "同例的反向位置"
+    },
+    "Z42_YOUQING": {
+      "path": "书籍/子平真诠/ch042.txt",
+      "line": 11,
+      "quote": "有七煞用印者，印能护煞，本非所宜，而印有情，便为贵格。",
+      "sha256": "f8ed42e97e1ba24fb47db87c8804d75c170a472442223a006cde4d0e858f330d",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "有情是显式待上游裁定的复合前提"
+    },
+    "Z43_SEAL": {
+      "path": "书籍/子平真诠/ch043.txt",
+      "line": 7,
+      "quote": "煞用印绶，不利财乡",
+      "sha256": "9af3a77c51114cbb72483026a036fbc28b948f62fa11d790996b09e6b331a1b8",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "印路受财影响；原文非一般见财就坏"
+    },
+    "Z42_XIE": {
+      "path": "书籍/子平真诠/ch042.txt",
+      "line": 9,
+      "quote": "若煞强食泄而印露，则破局矣。",
+      "sha256": "f8ed42e97e1ba24fb47db87c8804d75c170a472442223a006cde4d0e858f330d",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "食泄转录有异文疑点，仅接收原词复合前提"
+    },
+    "Z43_BLADE": {
+      "path": "书籍/子平真诠/ch043.txt",
+      "line": 15,
+      "quote": "煞无食制而用刃当煞，煞轻刃重则喜助煞，刃轻煞重，则宜制伏，无食可夺，印运何伤？",
+      "sha256": "9af3a77c51114cbb72483026a036fbc28b948f62fa11d790996b09e6b331a1b8",
+      "base_commit": "1d06bb156d3bd424303e16a23849d3d6263f4694",
+      "witness": "当前电子转录本 A−；无影印叶码校勘",
+      "limit": "另一路径，印无食可夺不等于所有印运皆吉"
+    }
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "label": "杀重食轻",
+      "route": "food_control",
+      "kind": "direction",
+      "output": "助食",
+      "source": "Z43_LIGHT",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_heavy_shi_light",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R02",
+      "label": "杀轻食重",
+      "route": "food_control",
+      "kind": "direction",
+      "output": "助杀",
+      "source": "Z43_LIGHT",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_light_shi_heavy",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R03",
+      "label": "杀食均而根轻",
+      "route": "food_control",
+      "kind": "direction",
+      "output": "助身",
+      "source": "Z43_LIGHT",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_shi_balanced",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "root_light",
+          "args": [
+            "$d"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R04",
+      "label": "杀旺食强身健",
+      "route": "food_control",
+      "kind": "text_support",
+      "output": "命中原文食制支持分支",
+      "source": "Z42_FOOD",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_vigorous",
+          "args": [
+            "$k"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "shi_strong",
+          "args": [
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "day_healthy",
+          "args": [
+            "$d"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R05",
+      "label": "印制食的一般阻碍",
+      "route": "food_control",
+      "kind": "path_impediment",
+      "output": "印制食可能阻碍食制杀",
+      "source": "Z42_SEAL",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "seal_restrains_food",
+          "args": [
+            "$i",
+            "$s"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R06",
+      "label": "印先食后且食太旺",
+      "route": "food_control",
+      "kind": "text_support",
+      "output": "命中印制食过量的例外",
+      "source": "Z42_EXCEPTION",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "seal_restrains_food",
+          "args": [
+            "$i",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "before",
+          "args": [
+            "$i",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "shi_excess",
+          "args": [
+            "$s"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [
+        "R05"
+      ],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R07",
+      "label": "身不能当食而转印",
+      "route": "seal_route",
+      "kind": "route_proposal",
+      "output": "提议转用印；原食制途径未被证明成立",
+      "source": "Z42_SWITCH",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_heavy",
+          "args": [
+            "$k"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "day_light",
+          "args": [
+            "$d"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "can_bear_food_control",
+          "args": [
+            "$d",
+            "$k",
+            "$s"
+          ],
+          "value": false
+        },
+        {
+          "predicate": "seal_can_support_day",
+          "args": [
+            "$i",
+            "$d"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R08",
+      "label": "财去印存食且杀不足",
+      "route": "food_control",
+      "kind": "rescue_proposal",
+      "output": "财救食制候选；须按更新后条件重算",
+      "source": "Z42_RESCUE",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "seal_restrains_food",
+          "args": [
+            "$i",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "wealth_removes_seal",
+          "args": [
+            "$c",
+            "$i"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "shi_can_control_sha",
+          "args": [
+            "$s",
+            "$k"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_insufficient",
+          "args": [
+            "$k"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R09",
+      "label": "食制遇官杀混杂",
+      "route": "food_control",
+      "kind": "path_impediment",
+      "output": "官杀混杂构成待处理障碍",
+      "source": "Z43_MIX",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "mixed_officer_sha",
+          "args": [
+            "$o",
+            "$k"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_month_focus",
+          "args": [
+            "$k"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R10",
+      "label": "去官留杀",
+      "route": "food_control",
+      "kind": "text_support",
+      "output": "命中去官留杀的取清分支",
+      "source": "Z42_CLEAR",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "mixed_officer_sha",
+          "args": [
+            "$o",
+            "$k"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_month_focus",
+          "args": [
+            "$k"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "remove_officer_keep_sha",
+          "args": [
+            "$o",
+            "$k"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [
+        "R09"
+      ],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R11",
+      "label": "己卯例财先食后",
+      "route": "food_control",
+      "kind": "text_support",
+      "output": "命中先财后食的原文支持分支",
+      "source": "Z23_ORDER",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "ji_mao_example_context",
+          "args": [],
+          "value": true
+        },
+        {
+          "predicate": "wealth_visible",
+          "args": [
+            "$c"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "food_visible",
+          "args": [
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "before",
+          "args": [
+            "$c",
+            "$s"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R12",
+      "label": "己卯例食先财后",
+      "route": "food_control",
+      "kind": "path_impediment",
+      "output": "命中财转食党杀的原文分支",
+      "source": "Z23_REVERSE",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "ji_mao_example_context",
+          "args": [],
+          "value": true
+        },
+        {
+          "predicate": "wealth_visible",
+          "args": [
+            "$c"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "food_visible",
+          "args": [
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "before",
+          "args": [
+            "$s",
+            "$c"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R13",
+      "label": "杀用印而印有情",
+      "route": "seal_route",
+      "kind": "text_support",
+      "output": "命中原文印有情支持分支",
+      "source": "Z42_YOUQING",
+      "when": [
+        {
+          "predicate": "uses_seal_route",
+          "args": [
+            "$k",
+            "$i"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "seal_youqing",
+          "args": [
+            "$i",
+            "$k",
+            "$d"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R14",
+      "label": "印路遇财损印",
+      "route": "seal_route",
+      "kind": "path_impediment",
+      "output": "财损正在使用的印路",
+      "source": "Z43_SEAL",
+      "when": [
+        {
+          "predicate": "uses_seal_route",
+          "args": [
+            "$k",
+            "$i"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "wealth_harms_seal",
+          "args": [
+            "$c",
+            "$i"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R15",
+      "label": "杀强食泄而印露",
+      "route": "food_control",
+      "kind": "path_impediment",
+      "output": "命中该转录原词所述破局分支",
+      "source": "Z42_XIE",
+      "when": [
+        {
+          "predicate": "uses_food_control",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_strong_shi_xie",
+          "args": [
+            "$k",
+            "$s"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "seal_visible",
+          "args": [
+            "$i"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R16",
+      "label": "混杂而去杀留官",
+      "route": "officer_route",
+      "kind": "route_proposal",
+      "output": "转向留官途径；不归作原食制成功",
+      "source": "Z42_CLEAR",
+      "when": [
+        {
+          "predicate": "mixed_officer_sha",
+          "args": [
+            "$o",
+            "$k"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "remove_sha_keep_officer",
+          "args": [
+            "$k",
+            "$o"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R17",
+      "label": "刃路杀轻刃重",
+      "route": "blade_route",
+      "kind": "direction",
+      "output": "助杀",
+      "source": "Z43_BLADE",
+      "when": [
+        {
+          "predicate": "uses_blade_route",
+          "args": [
+            "$k",
+            "$b"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_light_blade_heavy",
+          "args": [
+            "$k",
+            "$b"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R18",
+      "label": "刃路刃轻杀重",
+      "route": "blade_route",
+      "kind": "direction",
+      "output": "制伏",
+      "source": "Z43_BLADE",
+      "when": [
+        {
+          "predicate": "uses_blade_route",
+          "args": [
+            "$k",
+            "$b"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "sha_heavy_blade_light",
+          "args": [
+            "$k",
+            "$b"
+          ],
+          "value": true
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    },
+    {
+      "id": "R19",
+      "label": "刃路无食可夺",
+      "route": "blade_route",
+      "kind": "limited_exception",
+      "output": "不能仅以夺食为由拒绝印运；非印运全吉",
+      "source": "Z43_BLADE",
+      "when": [
+        {
+          "predicate": "uses_blade_route",
+          "args": [
+            "$k",
+            "$b"
+          ],
+          "value": true
+        },
+        {
+          "predicate": "food_present",
+          "args": [
+            "$s"
+          ],
+          "value": false
+        }
+      ],
+      "defeats": [],
+      "claim_level": "versioned_text_fragment_not_global_geju"
+    }
+  ],
+  "exclusive_groups": [
+    [
+      "sha_heavy_shi_light",
+      "sha_light_shi_heavy",
+      "sha_shi_balanced"
+    ],
+    [
+      "root_light",
+      "root_absent",
+      "root_strong"
+    ],
+    [
+      "sha_light_blade_heavy",
+      "sha_heavy_blade_light"
+    ]
+  ],
+  "semantics": "互斥组是单一具名语境的工程约束；不假定所有强弱可比，不补传递律；冲突保留"
+}

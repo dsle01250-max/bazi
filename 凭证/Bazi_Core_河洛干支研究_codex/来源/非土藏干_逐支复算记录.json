@@ -1,0 +1,154 @@
+{
+  "scope": "仅查固定藏遁歌的非土集合及阴阳编码；不是独立留出或预测检验。",
+  "source": "书籍/渊海子平（全本）/ch062.txt:5–15",
+  "formula": "n=(b+10)%12; S=[0,1,3,4][floor(n/3)]; T=[4,3,1,0][b%4]; P=n%3==0?0:1; stem=2*E+P",
+  "initial_probe_error": "首次短复算误用冬起季节数组配寅起月序，12项全错；按原文规定春木夏火秋金冬水纠正数组，没有更改目标表或研究公式。",
+  "initial": [
+    {
+      "branch": "子",
+      "generated": "癸辛",
+      "target": "癸",
+      "equal": false
+    },
+    {
+      "branch": "丑",
+      "generated": "辛",
+      "target": "癸辛",
+      "equal": false
+    },
+    {
+      "branch": "寅",
+      "generated": "丙壬",
+      "target": "丙甲",
+      "equal": false
+    },
+    {
+      "branch": "卯",
+      "generated": "乙癸",
+      "target": "乙",
+      "equal": false
+    },
+    {
+      "branch": "辰",
+      "generated": "癸",
+      "target": "乙癸",
+      "equal": false
+    },
+    {
+      "branch": "巳",
+      "generated": "庚甲",
+      "target": "丙庚",
+      "equal": false
+    },
+    {
+      "branch": "午",
+      "generated": "丁乙",
+      "target": "丁",
+      "equal": false
+    },
+    {
+      "branch": "未",
+      "generated": "乙",
+      "target": "丁乙",
+      "equal": false
+    },
+    {
+      "branch": "申",
+      "generated": "丙壬",
+      "target": "壬庚",
+      "equal": false
+    },
+    {
+      "branch": "酉",
+      "generated": "丁辛",
+      "target": "辛",
+      "equal": false
+    },
+    {
+      "branch": "戌",
+      "generated": "丁",
+      "target": "丁辛",
+      "equal": false
+    },
+    {
+      "branch": "亥",
+      "generated": "庚甲",
+      "target": "壬甲",
+      "equal": false
+    }
+  ],
+  "corrected": [
+    {
+      "branch": "子",
+      "generated": "癸",
+      "target": "癸",
+      "equal": true
+    },
+    {
+      "branch": "丑",
+      "generated": "癸辛",
+      "target": "癸辛",
+      "equal": true
+    },
+    {
+      "branch": "寅",
+      "generated": "丙甲",
+      "target": "丙甲",
+      "equal": true
+    },
+    {
+      "branch": "卯",
+      "generated": "乙",
+      "target": "乙",
+      "equal": true
+    },
+    {
+      "branch": "辰",
+      "generated": "乙癸",
+      "target": "乙癸",
+      "equal": true
+    },
+    {
+      "branch": "巳",
+      "generated": "丙庚",
+      "target": "丙庚",
+      "equal": true
+    },
+    {
+      "branch": "午",
+      "generated": "丁",
+      "target": "丁",
+      "equal": true
+    },
+    {
+      "branch": "未",
+      "generated": "丁乙",
+      "target": "丁乙",
+      "equal": true
+    },
+    {
+      "branch": "申",
+      "generated": "壬庚",
+      "target": "壬庚",
+      "equal": true
+    },
+    {
+      "branch": "酉",
+      "generated": "辛",
+      "target": "辛",
+      "equal": true
+    },
+    {
+      "branch": "戌",
+      "generated": "丁辛",
+      "target": "丁辛",
+      "equal": true
+    },
+    {
+      "branch": "亥",
+      "generated": "壬甲",
+      "target": "壬甲",
+      "equal": true
+    }
+  ]
+}
