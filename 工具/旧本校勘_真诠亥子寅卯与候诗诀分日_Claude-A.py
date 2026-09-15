@@ -89,8 +89,33 @@ def section2():
             and roles['S']['未'] == (10, None) and roles['S']['戌'] == roles['K']['戌'] == (7, ('丙', 5))
             and gua == {'K': ['寅艮土', '亥乾金'], 'S': ['申坤土', '亥乾金']} and meng == {'K': [], 'S': []})
 
+# ── 三(二〇七续补) ──  C=CADAL《增補星平會海命學全書》册五(卷六)第24–28页,北大藏古籍扫描(SHA256前缀296770FFCC4F)
+# 与 S(据甘肃省图书馆藏本的现代排印)逐月比对;巳宫第三字「生/主」漫漶不计,只比成员与日数
+C = dict(S)
+C['未'] = {'己': 18, '丁': 11, '癸库': 5}                  # 「己土旺十八日丁火十一日癸庫五日」(S 作「一十日」)
+
+def section3():
+    diff = [b for b in Z if C[b] != S[b]]
+    ku_c = (C['丑']['癸'], C['丑']['辛'])
+    same_as_s = [b for b in ('巳', '申', '酉', '亥', '丑', '寅') if C[b] == S[b]]
+    print('三、CADAL 与现代排印 S 相异之月:', diff, '| C 丑月(癸,辛库):', ku_c, '| 巳申酉亥丑寅与 S 同:', same_as_s,
+          '| C 未合计:', sum(C['未'].values()))
+    return diff == ['未'] and ku_c == (7, 5) and len(same_as_s) == 6 and sum(C['未'].values()) == 34
+
+# ── 四(二〇七续补) ──  《評註淵海子平》卷一(上海文明书局,NLC416-15jh007754-99036,PDF第38–39页)对仓库电子本 ch019/ch020
+OLD = {'起月': '其法假如甲己年生寅上起丙寅以正月爲丙寅二月爲丁卯一順數去',
+       '起时': '其法以甲己日從子上起甲子至人本生時止'}
+NEW = {'起月': '其法假如甲己生，于月上起丙寅，以正月为丙寅、二月丁卯，一顺数去',
+       '起时': '其法以甲己日从时上起甲子，至本人生时'}
+
+def section4():
+    old_origin = {k: ('寅上' in v) if k == '起月' else ('子上' in v) for k, v in OLD.items()}
+    new_origin = {k: ('寅上' in v) if k == '起月' else ('子上' in v) for k, v in NEW.items()}
+    print('四、旧本明写原点:', old_origin, '| 电子本明写原点:', new_origin)
+    return all(old_origin.values()) and not any(new_origin.values())
+
 if __name__ == '__main__':
-    ok = [section1(), section2()]
+    ok = [section1(), section2(), section3(), section4()]
     if not all(ok):
         print('✗ 与备忘记录不符', ok); sys.exit(1)
     print('✓ 与备忘记录一致')
