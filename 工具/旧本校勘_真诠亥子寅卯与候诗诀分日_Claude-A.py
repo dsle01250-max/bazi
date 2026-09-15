@@ -114,8 +114,54 @@ def section4():
     print('四、旧本明写原点:', old_origin, '| 电子本明写原点:', new_origin)
     return all(old_origin.values()) and not any(new_origin.values())
 
+# ── 五(二〇八续补) ──  《子平真诠》ch009 两件民国印本对徐注系与探原
+# W4=世界書局《秘本子平真詮》(NLC416-11jh010455-35296,PDF22–23,印刷页十三–十四;卷首乾隆四十一年胡焜倬序)
+# W5=《淵海子平 子平真詮》合刊之真詮(NLC416-13jh002326-46443,PDF21–22,印刷页八–九)
+LOCI = ('主语', '总论', '墓库', '长生禄刃例', '阴长生根', '比劫句')
+WIT = {
+    'W1徐注系': ('十干', '长生禄旺', '得支中一墓库', '亥子寅卯', '明根', '盖比劫如朋友'),
+    'W3探原': ('日干', '长生禄刃', '支中一墓库', '亥寅卯', '有根', '盖得一余气如朋友'),
+    'W4世界书局': ('十干', '长生禄刃', '得支中一墓库', '亥寅卯', '有根', '盖比如朋友'),
+    'W5合刊本': ('日干', '长生禄刃', '支中一墓库', '亥寅卯', '有根', '盖得一余气如朋友'),
+}
+
+def section5():
+    no_zi = sorted(k for k, v in WIT.items() if '子' not in v[3])
+    w3_eq_w5 = WIT['W3探原'] == WIT['W5合刊本']
+    agree_w1 = {k: [LOCI[i] for i in range(len(LOCI)) if v[i] == WIT['W1徐注系'][i]] for k, v in WIT.items() if k != 'W1徐注系'}
+    print('五、无「子」见证:', no_zi, '| 探原与合刊本六处全同:', w3_eq_w5, '| 与徐注系相同之处:', agree_w1)
+    return no_zi == ['W3探原', 'W4世界书局', 'W5合刊本'] and w3_eq_w5 and agree_w1['W4世界书局'] == ['主语', '墓库']
+
+# ── 六(二〇八续补) ──  O=《評註淵海子平》卷四眉批(NLC416-13jh002326-46442,PDF37–42),与仓库电子本 K、星平会海 S 比对
+O = {'寅': {'甲': 22, '艮土': 3, '丁丙火': 5},   # 「正月甲木旺二十二日艮土生三日丁丙火生主五日戊土寄生于寅」
+     '卯': None,
+     '辰': {'戊': 18, '癸': 5, '乙': 7},          # 「三月水土墓庫之宮戊土十八日癸水五日乙木七日」
+     '巳': {'丙': 22, '庚': 5, '巽木': 3},        # 「巳宮丙火旺二十二日庚金生五日巽木三日」
+     '午': {'丁': 22, '丙': 7},                   # 「五月丁火旺二十二日丙火旺七日」
+     '未': {'己': 18, '丁': 7, '癸': 5},          # 「未宮己土十八日丁火七日癸水五日」
+     '申': {'庚': 22, '壬': 5, '坤土': 2},        # 「申宮庚金旺二十二日壬水生五日坤土二日」
+     '酉': {'辛': 22, '庚': 7, '丁己生': 1},      # 「八月辛金二十二日辛[庚]金七日丁己生一日」,第二「辛」疑庚之讹
+     '戌': {'戊': 18, '辛': 7, '丙': 5},          # 「戊土十八日辛金七日丙火庫五日」
+     '亥': {'乾金': 3, '甲': 5, '壬': 22},        # 「十月乾金三日甲木生五日壬水旺二十二日」
+     '子': {'壬': 7, '癸': 23},                   # 「壬水七日癸水二十三日」
+     '丑': {'癸': 7, '辛': 5, '己': 18}}          # 「丑宮癸水七日辛金庫五日己土十八日」
+MENG_GUA = {'寅': '艮', '巳': '巽', '申': '坤', '亥': '乾'}   # 二十四山:丑艮寅、辰巽巳、未坤申、戌乾亥
+
+def section6():
+    diff_k = [b for b in Z if O[b] != K[b]]
+    sums = {b: (sum(O[b].values()) if O[b] else None) for b in Z}
+    ji = {b: (O[b][next(g for g in O[b] if elem(g) == YU[b])], O[b][next(g for g in O[b] if len(g) == 1 and g not in (next(x for x in O[b] if elem(x) == YU[b]),) and elem(g) != '土')]) for b in '辰未戌丑'}
+    gua = {b: [g for g in O[b] if g[0] in '乾坤艮巽'] for b in '寅巳申亥'}
+    gua_ok = all(len(gua[b]) == 1 and gua[b][0][0] == MENG_GUA[b] for b in gua)
+    benqi22 = all(max(O[b].values()) == 22 for b in '寅巳申亥')
+    same_s = [b for b in Z if O[b] == S[b]]
+    print('六、O 与电子本 K 相异:', diff_k, '| O 合计:', sums)
+    print('   O 季月(余气,库)日数:', ji, '| 四孟卦名:', gua, '合二十四山:', gua_ok, '| 四孟本气皆22:', benqi22, '| O 与 S 全同:', same_s)
+    return (diff_k == ['丑', '巳', '未', '申', '酉', '亥'] and all(v == (7, 5) for v in ji.values()) and gua_ok and benqi22
+            and [b for b, s in sums.items() if s is not None and s != 30] == ['午', '申'] and same_s == ['子', '丑', '卯', '午', '申', '戌', '亥'])
+
 if __name__ == '__main__':
-    ok = [section1(), section2(), section3(), section4()]
+    ok = [section1(), section2(), section3(), section4(), section5(), section6()]
     if not all(ok):
         print('✗ 与备忘记录不符', ok); sys.exit(1)
     print('✓ 与备忘记录一致')
