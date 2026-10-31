@@ -159,6 +159,29 @@ def dawn_test():
     return rows
 
 
+
+
+def shifted_sunrise_anchor_control():
+    """两个连续角度模型对照，检查改成每天日出锚是否能恢复全天ASC。
+    固定06:00锚: λ_pred=λ_sun+15(t−6)
+    日出锚: λ_pred=λ_sun+15(t−t_rise(λ,φ))
+    两者都错误假设上升点沿黄道恒定15°/小时。
+    """
+    result = []
+    for phi in LATITUDES:
+        base_err, shifted_err = [], []
+        for i in range(N_LONGITUDE):
+            lam = (i + .5) * 360 / N_LONGITUDE
+            rise = sunrise_time(lam, phi)
+            for h in range(N_HOUR):
+                t = h * 2.0
+                actual = ascendant(lam, t, phi)
+                base_err.append(short_angle(lam + 15 * (t - 6), actual))
+                shifted_err.append(short_angle(lam + 15 * (t - rise), actual))
+        result.append((phi, mean(base_err), mean(shifted_err)))
+    return result
+
+
 def main():
     print("条件：太阳真时；固定黄赤交角23.7°；地平无折射；")
     print("每个纬度720个黄经位置×12个时辰中心=8640样本。")
@@ -188,6 +211,9 @@ def main():
     print("纬度 | 实太阳宫命中率% | 月约法命中率% | 紫微太阳月代理命中率% | 日出时支计数")
     for phi, exact, month, proxy, counts in dawn_test():
         print(f"{phi:6.3f} | {exact:6.2f} | {month:6.2f} | {proxy:6.2f} | {counts}")
+    print("连续15°/时模型：固定06:00锚 vs 每天真实日出锚（单位：角度MAE）")
+    for phi, e0, e1 in shifted_sunrise_anchor_control():
+        print(f"纬度{phi:.3f}°: 固定06时锚 {e0:.3f}°, 日出锚 {e1:.3f}°")
     print("PASS: 此几何模拟尚非历史太阳历算，也不能证明任何术数谱系。")
 
 
