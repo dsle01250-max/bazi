@@ -131,6 +131,34 @@ def run():
     return results
 
 
+
+
+def dawn_test():
+    """各黄经按真实几何日出，而不是所有日期强设06:00。
+    在日出时真Asc应恰等于太阳黄经；检查只因h=时支的离散化错宫。
+    """
+    rows = []
+    for phi in LATITUDES:
+        hit_exact = hit_month = hit_ziwei = 0
+        branch_counts = {}
+        for i in range(N_LONGITUDE):
+            lam = (i + 0.5) * 360.0 / N_LONGITUDE
+            t = sunrise_time(lam, phi)
+            h = hour_branch(t)
+            branch_counts[BRANCHES[h]] = branch_counts.get(BRANCHES[h], 0) + 1
+            P = branch_of_sun_or_asc(lam)
+            m = solar_month(lam)
+            true_b = branch_of_sun_or_asc(ascendant(lam, t, phi))
+            assert true_b == P
+            hit_exact += ((P + 3 - h) % 12 == true_b)
+            hit_month += ((4 - m - h) % 12 == true_b)
+            hit_ziwei += ((m + 1 - h) % 12 == true_b)
+        rows.append((phi, 100 * hit_exact / N_LONGITUDE,
+                     100 * hit_month / N_LONGITUDE,
+                     100 * hit_ziwei / N_LONGITUDE, branch_counts))
+    return rows
+
+
 def main():
     print("条件：太阳真时；固定黄赤交角23.7°；地平无折射；")
     print("每个纬度720个黄经位置×12个时辰中心=8640样本。")
@@ -156,6 +184,10 @@ def main():
         print(f"{season}: 太阳黄经={lam:3d}°, 日出真太阳时={t:5.2f}h, "
               f"时支={BRANCHES[h]}, 真实上升太阳支={BRANCHES[P]}, "
               f"实太阳宫时支公式={BRANCHES[Q]}")
+    print("逐日真实日出（各纬度720样本）：")
+    print("纬度 | 实太阳宫命中率% | 月约法命中率% | 紫微太阳月代理命中率% | 日出时支计数")
+    for phi, exact, month, proxy, counts in dawn_test():
+        print(f"{phi:6.3f} | {exact:6.2f} | {month:6.2f} | {proxy:6.2f} | {counts}")
     print("PASS: 此几何模拟尚非历史太阳历算，也不能证明任何术数谱系。")
 
 
