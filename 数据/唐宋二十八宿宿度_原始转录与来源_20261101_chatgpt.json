@@ -1,0 +1,572 @@
+{
+  "schema": "historical_chinese_mansion_widths_v1",
+  "mansion_order": [
+    "角",
+    "亢",
+    "氐",
+    "房",
+    "心",
+    "尾",
+    "箕",
+    "斗",
+    "牛",
+    "女",
+    "虚",
+    "危",
+    "室",
+    "壁",
+    "奎",
+    "娄",
+    "胃",
+    "昴",
+    "毕",
+    "觜",
+    "参",
+    "井",
+    "鬼",
+    "柳",
+    "星",
+    "张",
+    "翼",
+    "轸"
+  ],
+  "unit_note": "古代周天度以太阳一昼夜平行一度的年周度制计，不等同现代360°角度。跨表比较先用各表自身周天总度归一化到360°。太=0.75，半=0.5，少=0.25；崇宁纪元历所记秒72按其内部百分分制记为0.0072度，非现代角秒。",
+  "sources": [
+    {
+      "id": "tang_kaiyuan_juan106",
+      "title": "《唐开元占经》卷106《二十八宿星座古今同异》",
+      "url": "https://zh.wikisource.org/zh-hans/唐開元占經_(四庫全書本)/卷106",
+      "scope": "唐代编纂文本保存的28宿距度及部分距星名称、去极度；卷中明确混有旧测/今测说明。本文不把所有条目强行赋予一个精确观测年。"
+    },
+    {
+      "id": "song_chongning_juan79",
+      "title": "《宋史》卷79《律历志·崇宁纪元历》",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷079",
+      "scope": "崇宁五年丙戌历法资料；分别列赤道宿度和黄道宿度，并给出岁差、冬至赤道日度和赤黄道转换算法。"
+    },
+    {
+      "id": "song_two_dynasties_catalog",
+      "title": "《文献通考》卷279所引《宋两朝天文志》",
+      "url": "https://zh.wikisource.org/zh-hans/文獻通考_(四庫全書本)/卷279",
+      "scope": "保存另一组宋代星官参考星及去极度。它与《宋史》崇宁纪元历宿度表不预设为同一观测批次，不直接拼接。"
+    },
+    {
+      "id": "huainanzi",
+      "title": "《淮南子·天文训》二十八宿星分度",
+      "url": "https://dudianji.com/book/淮南子/天文训",
+      "scope": "汉代文本中的早期二十八宿分度对照；用于后续版本比较，不在本轮量化拟合中混入。"
+    },
+    {
+      "id": "wu_liu_1985",
+      "title": "吴守贤、刘次沅《二十八宿距星三千年来的平位置及其与古代观测的比较》",
+      "url": "https://sxtt.cbpt.cnki.net/portal/journal/portal/client/paper/acee373a31e9a0c7dda24d7fdab44fa8",
+      "scope": "现代天文学史研究，刊载28宿距星三千年平位置表，并用古代观测核验奎、参距星；本轮仅使用其摘要与书目信息，未获得全文表格，故未转录其现代星号数据。"
+    }
+  ],
+  "tables": {
+    "tang_kaiyuan": {
+      "source_id": "tang_kaiyuan_juan106",
+      "circle_total_historical_du": 365.25,
+      "widths_historical_du": {
+        "角": 12,
+        "亢": 9,
+        "氐": 15,
+        "房": 5,
+        "心": 5,
+        "尾": 18,
+        "箕": 11,
+        "斗": 26.25,
+        "牛": 8,
+        "女": 12,
+        "虚": 10,
+        "危": 17,
+        "室": 16,
+        "壁": 9,
+        "奎": 16,
+        "娄": 12,
+        "胃": 14,
+        "昴": 11,
+        "毕": 16,
+        "觜": 2,
+        "参": 9,
+        "井": 33,
+        "鬼": 4,
+        "柳": 15,
+        "星": 7,
+        "张": 18,
+        "翼": 18,
+        "轸": 17
+      },
+      "source_raw_values": {
+        "角": "十二",
+        "亢": "九",
+        "氐": "十五",
+        "房": "五",
+        "心": "五",
+        "尾": "十八",
+        "箕": "十一",
+        "斗": "二十六度四分度之一",
+        "牛": "八",
+        "女": "十二",
+        "虚": "十",
+        "危": "十七",
+        "室": "十六",
+        "壁": "九",
+        "奎": "十六",
+        "娄": "十二",
+        "胃": "十四",
+        "昴": "十一",
+        "毕": "十六",
+        "觜": "二",
+        "参": "九",
+        "井": "三十三",
+        "鬼": "四",
+        "柳": "十五",
+        "星": "七",
+        "张": "十八",
+        "翼": "十八",
+        "轸": "十七"
+      },
+      "distance_star_notes": [
+        {
+          "mansion": "角",
+          "distance_star_text": "左角星",
+          "polar_distance_historical_du": 91,
+          "note": ""
+        },
+        {
+          "mansion": "亢",
+          "distance_star_text": "西第二星",
+          "polar_distance_historical_du": 80,
+          "note": ""
+        },
+        {
+          "mansion": "氐",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 94,
+          "note": ""
+        },
+        {
+          "mansion": "房",
+          "distance_star_text": "西南第二星",
+          "polar_distance_historical_du": 108,
+          "note": ""
+        },
+        {
+          "mansion": "心",
+          "distance_star_text": "前第一星",
+          "polar_distance_historical_du": 108.5,
+          "note": ""
+        },
+        {
+          "mansion": "尾",
+          "distance_star_text": "本第二星",
+          "polar_distance_historical_du": 124,
+          "note": ""
+        },
+        {
+          "mansion": "箕",
+          "distance_star_text": "西北星",
+          "polar_distance_historical_du": 124,
+          "note": ""
+        },
+        {
+          "mansion": "斗",
+          "distance_star_text": "魁南第四星",
+          "polar_distance_historical_du": 116,
+          "note": ""
+        },
+        {
+          "mansion": "牛",
+          "distance_star_text": "中央大星",
+          "polar_distance_historical_du": 110,
+          "note": ""
+        },
+        {
+          "mansion": "女",
+          "distance_star_text": null,
+          "polar_distance_historical_du": 106,
+          "note": "原文只记该宿星数与去极，未明确距星名称"
+        },
+        {
+          "mansion": "虚",
+          "distance_star_text": "南星",
+          "polar_distance_historical_du": 104,
+          "note": ""
+        },
+        {
+          "mansion": "危",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 99,
+          "note": ""
+        },
+        {
+          "mansion": "室",
+          "distance_star_text": "南星",
+          "polar_distance_historical_du": 85,
+          "note": ""
+        },
+        {
+          "mansion": "壁",
+          "distance_star_text": "南星",
+          "polar_distance_historical_du": 86,
+          "note": ""
+        },
+        {
+          "mansion": "奎",
+          "distance_star_text": "西南大星",
+          "polar_distance_historical_du": 70,
+          "note": ""
+        },
+        {
+          "mansion": "娄",
+          "distance_star_text": "中央大星",
+          "polar_distance_historical_du": 80,
+          "note": ""
+        },
+        {
+          "mansion": "胃",
+          "distance_star_text": "西南第一星",
+          "polar_distance_historical_du": 74,
+          "note": ""
+        },
+        {
+          "mansion": "昴",
+          "distance_star_text": "左股第一星",
+          "polar_distance_historical_du": 78,
+          "note": ""
+        },
+        {
+          "mansion": "毕",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 84,
+          "note": ""
+        },
+        {
+          "mansion": "觜",
+          "distance_star_text": "中央西星",
+          "polar_distance_historical_du": 94,
+          "note": ""
+        },
+        {
+          "mansion": "参",
+          "distance_star_text": "南辕西头",
+          "polar_distance_historical_du": 70,
+          "note": ""
+        },
+        {
+          "mansion": "井",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 68,
+          "note": ""
+        },
+        {
+          "mansion": "鬼",
+          "distance_star_text": "西头第三星",
+          "polar_distance_historical_du": 77,
+          "note": ""
+        },
+        {
+          "mansion": "柳",
+          "distance_star_text": "中央大星",
+          "polar_distance_historical_du": 91,
+          "note": ""
+        },
+        {
+          "mansion": "星",
+          "distance_star_text": "前第一星",
+          "polar_distance_historical_du": 97,
+          "note": ""
+        },
+        {
+          "mansion": "张",
+          "distance_star_text": "中央西星",
+          "polar_distance_historical_du": 99,
+          "note": ""
+        },
+        {
+          "mansion": "翼",
+          "distance_star_text": "西北星",
+          "polar_distance_historical_du": 98,
+          "note": ""
+        }
+      ]
+    },
+    "song_chongning_equatorial": {
+      "source_id": "song_chongning_juan79",
+      "calendar_epoch_label": "崇宁五年丙戌（1106）",
+      "circle_total_historical_du": 365.2572,
+      "widths_historical_du": {
+        "角": 12,
+        "亢": 9.25,
+        "氐": 16,
+        "房": 5.75,
+        "心": 6.25,
+        "尾": 19.25,
+        "箕": 10.5,
+        "斗": 25,
+        "牛": 7.25,
+        "女": 11.25,
+        "虚": 9.2572,
+        "危": 15.5,
+        "室": 17,
+        "壁": 8.75,
+        "奎": 16.5,
+        "娄": 12,
+        "胃": 15,
+        "昴": 11.25,
+        "毕": 17.25,
+        "觜": 0.5,
+        "参": 10.5,
+        "井": 33.25,
+        "鬼": 2.5,
+        "柳": 13.75,
+        "星": 6.75,
+        "张": 17.25,
+        "翼": 18.75,
+        "轸": 17
+      },
+      "source_raw_values": {
+        "角": "十二",
+        "亢": "九少",
+        "氐": "十六",
+        "房": "五太",
+        "心": "六少",
+        "尾": "十九少",
+        "箕": "十半",
+        "斗": "二十五",
+        "牛": "七少",
+        "女": "十一少",
+        "虚": "九少、秒七十二",
+        "危": "十五半",
+        "室": "十七",
+        "壁": "八太",
+        "奎": "十六半",
+        "娄": "十二",
+        "胃": "十五",
+        "昴": "十一少",
+        "毕": "十七少",
+        "觜": "半",
+        "参": "十半",
+        "井": "三十三少",
+        "鬼": "二半",
+        "柳": "十三太",
+        "星": "六太",
+        "张": "十七少",
+        "翼": "十八太",
+        "轸": "十七"
+      }
+    },
+    "song_chongning_ecliptic": {
+      "source_id": "song_chongning_juan79",
+      "calendar_epoch_label": "崇宁五年丙戌（1106）",
+      "circle_total_historical_du": 365.2572,
+      "widths_historical_du": {
+        "角": 12.75,
+        "亢": 9.75,
+        "氐": 16.25,
+        "房": 5.75,
+        "心": 6,
+        "尾": 18.25,
+        "箕": 9.5,
+        "斗": 23,
+        "牛": 7,
+        "女": 11,
+        "虚": 9.2572,
+        "危": 16,
+        "室": 18,
+        "壁": 9.5,
+        "奎": 18,
+        "娄": 12.75,
+        "胃": 15.5,
+        "昴": 11,
+        "毕": 16.5,
+        "觜": 0.5,
+        "参": 9.75,
+        "井": 30.5,
+        "鬼": 2.5,
+        "柳": 13.25,
+        "星": 6.75,
+        "张": 17.75,
+        "翼": 20,
+        "轸": 18.5
+      },
+      "source_raw_values": {
+        "角": "十二太",
+        "亢": "九太",
+        "氐": "十六少",
+        "房": "五太",
+        "心": "六",
+        "尾": "十八少",
+        "箕": "九半",
+        "斗": "二十三",
+        "牛": "七",
+        "女": "十一",
+        "虚": "九少、秒七十二",
+        "危": "十六",
+        "室": "十八",
+        "壁": "九半",
+        "奎": "十八",
+        "娄": "十二太",
+        "胃": "十五半",
+        "昴": "十一",
+        "毕": "十六半",
+        "觜": "半",
+        "参": "九太",
+        "井": "三十半",
+        "鬼": "二半",
+        "柳": "十三少",
+        "星": "六太",
+        "张": "十七太",
+        "翼": "二十",
+        "轸": "十八半"
+      }
+    },
+    "song_two_dynasties_distance_star_catalog": {
+      "source_id": "song_two_dynasties_catalog",
+      "observation_epoch": "未能从当前转录页唯一确定；不与崇宁历宿度表合并",
+      "polar_distance_notes": [
+        {
+          "mansion": "角",
+          "distance_star_text": "南星",
+          "polar_distance_historical_du": 97.5
+        },
+        {
+          "mansion": "亢",
+          "distance_star_text": "南第二星",
+          "polar_distance_historical_du": 96
+        },
+        {
+          "mansion": "氐",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 104.5
+        },
+        {
+          "mansion": "房",
+          "distance_star_text": "南第二星",
+          "polar_distance_historical_du": 114.5
+        },
+        {
+          "mansion": "心",
+          "distance_star_text": "西前星",
+          "polar_distance_historical_du": 114.5
+        },
+        {
+          "mansion": "尾",
+          "distance_star_text": "未明确（尾九星）",
+          "polar_distance_historical_du": 127.5
+        },
+        {
+          "mansion": "箕",
+          "distance_star_text": "西北星",
+          "polar_distance_historical_du": 121.5
+        },
+        {
+          "mansion": "斗",
+          "distance_star_text": "西第三星",
+          "polar_distance_historical_du": 119
+        },
+        {
+          "mansion": "牛",
+          "distance_star_text": "中央大星",
+          "polar_distance_historical_du": 108.5
+        },
+        {
+          "mansion": "女",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 104.5
+        },
+        {
+          "mansion": "虚",
+          "distance_star_text": "南星",
+          "polar_distance_historical_du": 100.5
+        },
+        {
+          "mansion": "危",
+          "distance_star_text": "南星",
+          "polar_distance_historical_du": 96
+        },
+        {
+          "mansion": "室",
+          "distance_star_text": "南星",
+          "polar_distance_historical_du": 80.5
+        },
+        {
+          "mansion": "壁",
+          "distance_star_text": "南星",
+          "polar_distance_historical_du": 80.5
+        },
+        {
+          "mansion": "奎",
+          "distance_star_text": "西南大星",
+          "polar_distance_historical_du": 72
+        },
+        {
+          "mansion": "娄",
+          "distance_star_text": "中星",
+          "polar_distance_historical_du": 75.5
+        },
+        {
+          "mansion": "胃",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 67.5
+        },
+        {
+          "mansion": "昴",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 70
+        },
+        {
+          "mansion": "毕",
+          "distance_star_text": "右股第一星",
+          "polar_distance_historical_du": 75
+        },
+        {
+          "mansion": "觜",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 82.5
+        },
+        {
+          "mansion": "参",
+          "distance_star_text": "中星西第一星",
+          "polar_distance_historical_du": 92.5
+        },
+        {
+          "mansion": "井",
+          "distance_star_text": "西扇北第一星",
+          "polar_distance_historical_du": 69
+        },
+        {
+          "mansion": "鬼",
+          "distance_star_text": "西南星",
+          "polar_distance_historical_du": 69.5
+        },
+        {
+          "mansion": "柳",
+          "distance_star_text": "西第三星",
+          "polar_distance_historical_du": 82.5
+        },
+        {
+          "mansion": "星",
+          "distance_star_text": "大星",
+          "polar_distance_historical_du": 96
+        },
+        {
+          "mansion": "张",
+          "distance_star_text": "西第二星",
+          "polar_distance_historical_du": 102.5
+        },
+        {
+          "mansion": "翼",
+          "distance_star_text": "中央西第二星",
+          "polar_distance_historical_du": 104
+        },
+        {
+          "mansion": "轸",
+          "distance_star_text": "西北星",
+          "polar_distance_historical_du": 103.5
+        }
+      ]
+    }
+  }
+}
