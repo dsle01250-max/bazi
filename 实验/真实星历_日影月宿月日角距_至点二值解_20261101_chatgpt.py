@@ -128,6 +128,63 @@ def run(rows,decl_sigma=0,moon_sigma=3,elong_sigma=5,mode="numeric",
          round(float(np.mean(errors[k])),3) if errors[k] else None)
         for k in OFFSETS]
 
+
+
+def nearest_full_moon(solstice_jd):
+    """真实星历搜索朔望定义Delta(lambdaMoon-lambdaSun)=180°的最近时刻。
+    根搜索窗口±17天，避免把新月360°跳变误认为望月交点。
+    """
+    def phase_error(jd):
+        moon=longitude(jd,swe.MOON)[0]
+        sun=longitude(jd,swe.SUN)[0]
+        return signed_angle((moon-sun)-180.)
+    candidates=[]
+    for i in range(-17,17):
+        left=solstice_jd+i
+        right=left+1
+        a,b=phase_error(left),phase_error(right)
+        if not (a<=0<=b and abs(b-a)<100):
+            continue
+        for _ in range(45):
+            mid=(left+right)/2
+            if phase_error(mid)<0:
+                left=mid
+            else:
+                right=mid
+        candidates.append((left+right)/2)
+    assert candidates, "No full moon found in +/-17d"
+    return min(candidates,key=lambda jd:abs(jd-solstice_jd))
+
+
+def full_moon_annual_anchor_control():
+    """独立月亮望月反推太阳黄经（假设精确望月瞬时和月球绝对位置）。
+    用平均周年太阳速度外推至真实至点；报告模型误差而非仪器误差。
+    真实至点仅用于定义对照目标，估算式无真实太阳黄经输入。
+    """
+    omega=360./365.2422
+    rows=[]
+    for year in YEARS:
+        for target in SOLS:
+            solstice=root_solstice(year,target)
+            full=nearest_full_moon(solstice)
+            moon_at_full=longitude(full,swe.MOON)[0]
+            inferred_sun_at_full=(moon_at_full-180.)%360
+            predicted_at_solstice=(inferred_sun_at_full+
+                                   omega*(solstice-full))%360
+            err=signed_angle(predicted_at_solstice-target)
+            rows.append((year,int(target),round(full-solstice,3),
+                         round(moon_at_full,3),round(err,3)))
+    max_error=max(abs(r[-1]) for r in rows)
+    mae=sum(abs(r[-1]) for r in rows)/len(rows)
+    assert len(rows)==14 and max_error<.6
+    print("14 solstices, closest full moon +/-days, moon longitude, annual extrapolation error:")
+    for row in rows:print(row)
+    print("fullmoon_model_errors",{"max_abs_deg":round(max_error,3),
+          "mean_abs_deg":round(mae,3),
+          "NOTE":"exact synodic opposition time and exact geocentric lunar tropical longitude assumed"})
+    return rows
+
+
 def main():
     print("Swiss Ephemeris:",swe.version,"flags=MOSEPH, N conditions=112, Monte Carlo N each=",TRIALS)
     data=dataset()
@@ -147,6 +204,7 @@ def main():
     ]
     for name,settings in params:
         print(name,run(data,**settings))
+    full_moon_annual_anchor_control()
     assert all(branch_solar(r["sun"])==branch_solar(r["target"]) for r in data)
     print("PASS: 112 cases all same modern solar month as the corresponding solstice.")
     print("NOTE: 'moon mansion' here means a hypothetical accurately measured"
