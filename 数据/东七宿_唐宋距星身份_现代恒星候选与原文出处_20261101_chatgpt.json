@@ -1,0 +1,129 @@
+{
+  "schema": "east_seven_mansions_historical_determinative_candidate_v1",
+  "ephemeris": "swisseph 2.10.03 | flags=FLG_MOSEPH|FLG_EQUATORIAL | ICRS star data from sefstars.txt, date = 1106-07-01 (Julian calendar), geocentric true equator of date defaults",
+  "historical_unit": "Chongning full circle = 365.2572 historical du; convert widths and polar distances to modern angle by 360/365.2572. Tang text 365.25-du candidate normalization is separate.",
+  "sources": [
+    {
+      "kind": "primary",
+      "title": "唐《开元占经》卷106东方青龙七宿",
+      "url": "https://ctext.org/wiki.pl?chapter=302274&if=en"
+    },
+    {
+      "kind": "primary",
+      "title": "《文献通考》二十八宿转引《宋两朝天文志》",
+      "url": "https://www.shidianguji.com/book/SK1145/chapter/1l92zh5im7toz"
+    },
+    {
+      "kind": "primary",
+      "title": "《宋史》卷79崇宁纪元历赤道宿度",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷079"
+    },
+    {
+      "kind": "modern_scholarship",
+      "title": "钮卫星《西望梵天》（2004）第九章表9.1 据潘鼐（1989）",
+      "url": "https://idl.hbdlib.cn/book/00000000000000/pdfbook/014/001/109658.pdf"
+    },
+    {
+      "kind": "modern_catalog",
+      "title": "Swiss Ephemeris sefstars.txt 2018-10-26",
+      "url": "https://github.com/mivion/swisseph/blob/master/ephe/sefstars.txt"
+    }
+  ],
+  "star_candidates": [
+    {
+      "mansion": "角",
+      "west": "alpha Vir",
+      "bayer": "alVir",
+      "common": "Spica",
+      "tang": "夹左角星；去极九十一古度",
+      "song": "距南星；去极九十七度半",
+      "song_polar_du": 97.5,
+      "icrs": "Spica,alVir,ICRS,13,25,11.57937,-11,09,40.7501,-42.35,-30.67,1,13.06,0.97,-10,3672",
+      "identity": "现代星表一致，文本中左/南角方位需对应具体图绘"
+    },
+    {
+      "mansion": "亢",
+      "west": "kappa Vir",
+      "bayer": "kaVir",
+      "common": "Kang",
+      "tang": "距西第二星；去极八十古度",
+      "song": "距南第二星；去极九十六古度",
+      "song_polar_du": 96,
+      "icrs": "Kang,kaVir,ICRS,14,12,53.74538,-10,16,25.3340,7.25,139.88,-4.38,12.8,4.21,-09,3878",
+      "identity": "赤经差高度吻合；唐去极八十古度与此候选在唐代赤纬差逾十度，必须标记冲突"
+    },
+    {
+      "mansion": "氐",
+      "west": "alpha2 Lib",
+      "bayer": "al-2Lib",
+      "common": "Zubenelgenubi",
+      "tang": "距西南星；去极九十四古度",
+      "song": "距西南星；去极一百四度半",
+      "song_polar_du": 104.5,
+      "icrs": "Zubenelgenubi,al-2Lib,ICRS,14,50,52.71309,-16,02,30.3955,-105.68,-68.4,-10,43.03,2.75,-15,3966",
+      "identity": "alpha1/alpha2复星身份细分需保留；现代候选alpha2"
+    },
+    {
+      "mansion": "房",
+      "west": "pi Sco",
+      "bayer": "piSco",
+      "common": "Fang",
+      "tang": "距西南第二星；去极一百八古度",
+      "song": "距南第二星；去极一百一十四度半",
+      "song_polar_du": 114.5,
+      "icrs": "Fang,piSco,ICRS,15,58,51.11324,-26,06,50.7886,-11.42,-26.83,-7.4,5.57,2.91,-25,11228",
+      "identity": "唐宋位置描述可能换用不同起始方位，近似吻合不等于文本身份完全消歧"
+    },
+    {
+      "mansion": "心",
+      "west": "sigma Sco",
+      "bayer": "siSco",
+      "common": "Alniyat",
+      "tang": "距前第一星；去极一百八度半",
+      "song": "距西前星；去极一百一十四度半",
+      "song_polar_du": 114.5,
+      "icrs": "Alniyat,siSco,ICRS,16,21,11.31571,-25,35,34.0515,-10.6,-16.28,-0.4,4.68,2.89,-25,11485",
+      "identity": "候选是心宿一σSco，不可偷换成心宿二（Antares/αSco）"
+    },
+    {
+      "mansion": "尾",
+      "west": "mu1 Sco",
+      "bayer": "mu-1Sco",
+      "common": "Xamidimura",
+      "tang": "距本第二星；去极一百二十四古度",
+      "song": "《文献通考》该段未明确直接距星方向；去极一百二十七度半",
+      "song_polar_du": 127.5,
+      "icrs": "Xamidimura,mu-1Sco,ICRS,16,51,52.23111,-38,02,50.5694,-10.58,-22.06,-7.6,6.51,2.98,-37,11033",
+      "identity": "尾宿一/μ1Sco；μ1与μ2的区分应另查原图"
+    },
+    {
+      "mansion": "箕",
+      "west": "gamma Sgr",
+      "bayer": "gaSgr",
+      "common": "Alnasl",
+      "tang": "距西北星；去极一百二十四古度",
+      "song": "距西北星；去极一百二十一度半",
+      "song_polar_du": 121.5,
+      "icrs": "Alnasl,gaSgr,ICRS,18,05,48.48810,-30,25,26.7235,-53.92,-180.9,22,33.67,2.99,-30,15215",
+      "identity": "古今名候选吻合；为测箕宿宽需加入斗宿距星作为下一界"
+    },
+    {
+      "mansion": "斗（仅作为箕右界）",
+      "west": "phi Sgr",
+      "bayer": "phSgr",
+      "common": "Nanto",
+      "tang": "《开元占经》记魁南第四星；去极一百一十六古度",
+      "song": "《文献通考》引宋志的斗宿距星需再核对",
+      "song_polar_du": null,
+      "icrs": "Nanto,phSgr,ICRS,18,45,39.38610,-26,59,26.7944,50.61,1.22,21.5,13.63,3.14,-27,13170",
+      "identity": "现代通行斗宿一φSgr，钮卫星《西望梵天》表9.1写ψSgr，版本冲突待核；几何拟合目前支持φ"
+    }
+  ],
+  "method_limits": [
+    "赤经差是相邻距星相对角，可消去岁差时绝大部分共同旋转，仍受黄赤交角/天球位置/自行影响。",
+    "仅对崇宁历七段宿宽在单一1106参考日期的吻合做检验，不宣称所有宋代天文记录有统一历元。",
+    "宋两朝志去极度与崇宁距度表不是同一来源数据，不自动合并为同一测量批次。",
+    "西方现代星名为文本描述的候选身份，与历史原距星是否同星需逐条核验。",
+    "唐《开元占经》去极度不是同一观测年下的可靠成套日历观测，不能拿唐732年直接拟合并将残差当原书错误。"
+  ]
+}
