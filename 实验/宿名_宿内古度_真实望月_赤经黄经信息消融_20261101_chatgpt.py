@@ -47,7 +47,7 @@ def moon_data(jd:float)->tuple[float,float,float,float,float]:
     eq,flags=swe.calc_ut(jd,swe.MOON,FLAGS|swe.FLG_EQUATORIAL)
     assert flags&swe.FLG_EQUATORIAL
     eps=swe.calc_ut(jd,swe.ECL_NUT,FLAGS)[0][0]
-    spica,flags=swe.fixstar_ut("Spica",jd,FLAGS|swe.FLG_EQUATORIAL)
+    spica,star_name,flags=swe.fixstar_ut("Spica",jd,FLAGS|swe.FLG_EQUATORIAL)
     assert flags&swe.FLG_EQUATORIAL
     return ecl,eq[0],eq[1],eps,spica[0]
 
