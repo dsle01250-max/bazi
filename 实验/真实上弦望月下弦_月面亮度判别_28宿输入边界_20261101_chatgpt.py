@@ -160,10 +160,38 @@ def exact_event_illumination(phase_events):
               "max",round(100*max(vals),5))
 
 
+
+def ra_only_lunar_conversion_negative_control(phase_events):
+    """二十八宿距星赤经近似下的故意错误逆算：
+    已精确知道月亮赤经，仍假定月亮黄纬=0°，反算黄经。
+    测试赤道/黄道位置不等价；不涉及历史宿界或真实测量精度。
+    """
+    for q,name in PHASES.items():
+        errors,moon_latitudes=[],[]
+        for jd,z in phase_events:
+            if z!=q:continue
+            ec=coords(jd,swe.MOON,FLAGS)
+            eq=coords(jd,swe.MOON,FLAGS|swe.FLG_EQUATORIAL)
+            eps=swe.calc_ut(jd,swe.ECL_NUT,FLAGS)[0][0]
+            alpha=math.radians(eq[0])
+            e=math.radians(eps)
+            # 只有黄纬beta=0时才允许该赤经单变量逆映射。
+            lambda_wrong=math.degrees(math.atan2(
+               math.sin(alpha)/math.cos(e),math.cos(alpha)))%360.
+            errors.append(abs(wrap(lambda_wrong-ec[0])))
+            moon_latitudes.append(abs(ec[1]))
+        print("RA-only-beta=0-negative-control",name,
+              "moon_ecliptic_lat_mean_abs_deg",round(float(np.mean(moon_latitudes)),3),
+              "longitude_MAE_deg",round(float(np.mean(errors)),3),
+              "longitude_max_error_deg",round(float(max(errors)),3))
+        assert max(errors)>1.
+
+
 def main():
     print("SwissEphemeris",swe.version,"MOSEPH; geographic test site 35N 110E")
     phase_events=events()
     exact_event_illumination(phase_events)
+    ra_only_lunar_conversion_negative_control(phase_events)
     data=gather(phase_events)
     for tol in (.02,.05):
         print("Appearance tolerance:",tol)
