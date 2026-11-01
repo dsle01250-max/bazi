@@ -92,6 +92,13 @@ def fit_vertex_with_observations(window_halfwidth, sigma_rel,
             if abs_errors else None,
         'average_signed_peak_error_days': round(sum(signed_positions)/valid,2)
             if valid else None,
+        # 假定后续依靠匀速太阳黄经约法、只把已估夏至当零点；
+        # 对全年均匀太阳黄经，整体相位偏差e日使每30°月建错宫的
+        # 黄经比例 min(1,|e|*(360/365.2422)/30)，不表示农历月份错误。
+        'month_boundary_mismatch_pct_conditional': round(
+            100*sum(min(1, abs(e)*360/(365.2422*30))
+                    for e in signed_positions)/valid, 3)
+            if valid else None,
     }
 
 
