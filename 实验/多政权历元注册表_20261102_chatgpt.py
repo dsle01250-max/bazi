@@ -221,6 +221,31 @@ WINTER_SOLSTICE_COMPARISON = {
     "warning": "49事统计与元史编者对其中10事的日度失行/史官依时历书等解释，属于元代内部论证，不是现代独立精度评测。",
 }
 
+SHOUSHI_INTERVAL_VARIANTS = (
+    {
+        "source": "《元史》卷52《授时历议·岁余岁差》",
+        "start": "刘宋大明壬寅（462）",
+        "endpoint": "至元戊寅（1278）",
+        "elapsed_years": 816,
+        "status": "由原文年份相减得到；原文未在此句明写816",
+    },
+    {
+        "source": "《元史》郭守敬传",
+        "start": "宋大明壬寅（462）",
+        "endpoint": "原文称“距至今日”",
+        "elapsed_years": 810,
+        "status": "原文记810年；与传记叙述新历完成时间需校勘",
+    },
+    {
+        "source": "邢云路《古今律历考》卷65",
+        "start": "大明壬寅（462）",
+        "endpoint": "至元十八年辛巳（1281）",
+        "elapsed_years": 819,
+        "status": "后世反算采用819年",
+    },
+)
+
+
 SHOUSHI_CALIBRATION = {
     "measured_solstice_anchors": 6,
     "first_anchor": "刘宋大明壬寅（462）",
@@ -266,6 +291,7 @@ def validate_registry() -> None:
     assert SHOUSHI_CALIBRATION["measured_solstice_anchors"] == 6
     assert SHOUSHI_CALIBRATION["derived_year_length_days_yuanshi"] == 365.2425
     assert SHOUSHI_CALIBRATION["derived_precession_rate_years_per_degree_yuanshi"] == 66
+    assert tuple(x["elapsed_years"] for x in SHOUSHI_INTERVAL_VARIANTS) == (816, 810, 819)
 
 
 def main() -> None:
@@ -278,6 +304,7 @@ def main() -> None:
         )
     print("\n《元史》卷52冬至比较:", WINTER_SOLSTICE_COMPARISON)
     print("\n授时历多年代实测校准:", SHOUSHI_CALIBRATION)
+    print("\n授时历跨期积年异文:", SHOUSHI_INTERVAL_VARIANTS)
     print("\nPASS: 核心数值、未决字段与不行用状态断言通过。")
     print("LIMIT: 本脚本是史料注册表，不是各历法算法的完整复算器。")
 
