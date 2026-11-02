@@ -221,6 +221,17 @@ WINTER_SOLSTICE_COMPARISON = {
     "warning": "49事统计与元史编者对其中10事的日度失行/史官依时历书等解释，属于元代内部论证，不是现代独立精度评测。",
 }
 
+PRECESSION_MODULE_LINEAGE = {
+    "dayan_years_per_degree": 82,
+    "kaiyuan_distance_years": 55,
+    "tongtian_years_per_degree": 67,
+    "shoushi_years_per_degree": 66,
+    "source": "《元史》卷52《授时历议·岁余岁差》",
+    "interpretation": "元史明确记统天历参考大衍岁差率及开元所距之差，折取后定67年/度；授时以实测关系定约66年/度。",
+    "scope": "岁差模块的跨代比较/校准链；不证明整部历法同源或整套算法继承。",
+}
+
+
 SHOUSHI_INTERVAL_VARIANTS = (
     {
         "source": "《元史》卷52《授时历议·岁余岁差》",
@@ -305,6 +316,7 @@ def main() -> None:
     print("\n《元史》卷52冬至比较:", WINTER_SOLSTICE_COMPARISON)
     print("\n授时历多年代实测校准:", SHOUSHI_CALIBRATION)
     print("\n授时历跨期积年异文:", SHOUSHI_INTERVAL_VARIANTS)
+    print("\n岁差模块跨代比较链:", PRECESSION_MODULE_LINEAGE)
     print("\nPASS: 核心数值、未决字段与不行用状态断言通过。")
     print("LIMIT: 本脚本是史料注册表，不是各历法算法的完整复算器。")
 
