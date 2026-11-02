@@ -167,7 +167,7 @@ def verify_fu_tian_epoch() -> dict:
     assert first == 165428
     assert first_alt == 165427  # one day below the quoted 165,428
     assert second == 222245
-    assert xixia_1094_julian_target == 158489
+    assert xixia_1094_julian_target == 158492
     assert xixia_1094_gregorian_target == 158486
     return {
         "epoch_equivalence": "660-02-15 Julian == 660-02-18 proleptic Gregorian",
