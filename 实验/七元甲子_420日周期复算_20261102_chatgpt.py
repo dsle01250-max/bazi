@@ -152,30 +152,39 @@ def jdn_julian(y: int, m: int, d: int) -> int:
 
 
 def verify_fu_tian_epoch() -> dict:
-    # Fu Tian epoch 660-02-18 proleptic Gregorian is the same instant as
-    # 660-02-15 Julian. Japanese horoscope sources quote raw accumulated days:
-    # 1113-01-15: 165,428 (Isahaya thesis conversion; Niu 2015 gives Jan 14,
-    # a one-day conversion discrepancy to resolve).
-    # 1268-08-06: 222,245 (Niu 2015).
+    # Fu Tian epoch: 660-02-18 proleptic Gregorian == 660-02-15 Julian.
+    # Japanese manuscripts as transcribed by Niu (2015), pp.413-414:
+    # - 1113 Sukuyo unmei kanroku: accumulated days 165,428; Niu converts
+    #   the birth date to 1113-01-14 Julian.
+    # - 1268 Sukuyo go-unroku: accumulated days 222,245; birth date
+    #   1268-08-06 Julian.
+    # Kotyk (2018), citing Yano (2013, p.192), gives 1113-01-15 instead.
+    # The 1113 one-day disagreement is real and remains unresolved:
+    # 01-15 Julian matches 165,428 exactly; 01-14 is one day short.
     epoch = jdn_julian(660, 2, 15)
     assert epoch == jdn_gregorian(660, 2, 18)
-    first = jdn_julian(1113, 1, 15) - epoch
-    first_alt = jdn_julian(1113, 1, 14) - epoch
-    second = jdn_julian(1268, 8, 6) - epoch
-    xixia_1094_julian_target = jdn_julian(1094, 1, 19) - epoch
-    xixia_1094_gregorian_target = jdn_gregorian(1094, 1, 19) - jdn_gregorian(660, 2, 18)
-    assert first == 165428
-    assert first_alt == 165427  # one day below the quoted 165,428
-    assert second == 222245
-    assert xixia_1094_julian_target == 158492
-    assert xixia_1094_gregorian_target == 158486
+
+    first_kotyk_yano = jdn_julian(1113, 1, 15) - epoch
+    first_niu = jdn_julian(1113, 1, 14) - epoch
+    second_niu = jdn_julian(1268, 8, 6) - epoch
+
+    # The 1094-01-19 date is a proleptic-Gregorian new-moon date in the
+    # Song-Liao-Jin-Yuan comparison table; it is only a candidate check for
+    # Isahaya's reported 1094 Xia-calendar date, not the manuscript's
+    # accumulated-day value and not yet an independently verified Xia date.
+    xixia_1094_candidate = jdn_gregorian(1094, 1, 19) - jdn_gregorian(660, 2, 18)
+
+    assert first_kotyk_yano == 165428
+    assert first_niu == 165427  # one day below the manuscript's 165,428
+    assert second_niu == 222245
+    assert xixia_1094_candidate == 158486
+
     return {
         "epoch_equivalence": "660-02-15 Julian == 660-02-18 proleptic Gregorian",
-        "1113-01-15 Julian elapsed": first,
-        "1113-01-14 Julian elapsed (Niu 2015 date)": first_alt,
-        "1268-08-06 Julian elapsed": second,
-        "1094-01-19 Julian target (not manuscript value yet)": xixia_1094_julian_target,
-        "1094-01-19 Gregorian target (not manuscript value yet)": xixia_1094_gregorian_target,
+        "1113-01-15 Julian elapsed (Kotyk/Yano date)": first_kotyk_yano,
+        "1113-01-14 Julian elapsed (Niu 2015 date)": first_niu,
+        "1268-08-06 Julian elapsed (Niu 2015 date)": second_niu,
+        "1094-01-19 Gregorian candidate elapsed (not manuscript value)": xixia_1094_candidate,
     }
 
 
