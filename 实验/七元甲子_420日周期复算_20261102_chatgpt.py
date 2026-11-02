@@ -195,6 +195,7 @@ def verify_fu_tian_epoch() -> dict:
     # not specified in that citation and must not be silently assumed.
     first_1113_niu = jdn_julian(1113, 1, 14)
     first_1113_one_day_later_julian_scenario = jdn_julian(1113, 1, 15)
+    first_1113_yano_candidate = first_1113_one_day_later_julian_scenario
 
     # 1268 Sukuyo go-unroku:
     # 文永五年戊辰六月己未廿六日丙午、亥時; Niu 2015 p.414:
