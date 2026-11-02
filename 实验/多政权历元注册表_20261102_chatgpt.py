@@ -216,8 +216,22 @@ WINTER_SOLSTICE_COMPARISON = {
         "大明历": 34,
         "授时历": 39,
     },
-    "warning": "这是元代历议的历史比较统计，不是现代独立精度评测；事件选取与基准定义须复核。",
+    "yuan_argument_excludes_or_reclassifies": 10,
+    "yuan_claim_after_reclassification": "授时历余三十九事皆中",
+    "warning": "49事统计与元史编者对其中10事的日度失行/史官依时历书等解释，属于元代内部论证，不是现代独立精度评测。",
 }
+
+SHOUSHI_CALIBRATION = {
+    "measured_solstice_anchors": 6,
+    "first_anchor": "刘宋大明壬寅（462）",
+    "later_endpoint": "至元戊寅（1278）",
+    "derived_year_length_days_yuanshi": 365.2425,
+    "derived_precession_rate_years_per_degree_yuanshi": 66,
+    "later_ming_critique": "邢云路《古今律历考》卷65复算为365.242653；这是后世复核异说，不能直接当现代真值。",
+    "source": "《元史》卷52《授时历议·岁余岁差》；邢云路《古今律历考》卷65",
+    "warning": "六个实测冬至锚点与49项历史历法对照是两个不同数据集，不得合并。"
+}
+
 
 
 def by_key(key: str) -> EpochRecord:
@@ -248,6 +262,10 @@ def validate_registry() -> None:
     assert by_key("yuan_shoushi").accumulated_years is None
     assert WINTER_SOLSTICE_COMPARISON["events"] == 49
     assert WINTER_SOLSTICE_COMPARISON["reported_matches"]["授时历"] == 39
+    assert WINTER_SOLSTICE_COMPARISON["yuan_argument_excludes_or_reclassifies"] == 10
+    assert SHOUSHI_CALIBRATION["measured_solstice_anchors"] == 6
+    assert SHOUSHI_CALIBRATION["derived_year_length_days_yuanshi"] == 365.2425
+    assert SHOUSHI_CALIBRATION["derived_precession_rate_years_per_degree_yuanshi"] == 66
 
 
 def main() -> None:
@@ -259,6 +277,7 @@ def main() -> None:
             f"积年={r.accumulated_years!s:>10s} | 状态={r.status}"
         )
     print("\n《元史》卷52冬至比较:", WINTER_SOLSTICE_COMPARISON)
+    print("\n授时历多年代实测校准:", SHOUSHI_CALIBRATION)
     print("\nPASS: 核心数值、未决字段与不行用状态断言通过。")
     print("LIMIT: 本脚本是史料注册表，不是各历法算法的完整复算器。")
 
