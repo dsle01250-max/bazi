@@ -74,8 +74,8 @@ def main():
 
     # 360° vs 中国周天度：仅比较全局坐标单位，不把局部爻/象分段等同全周。
     JIUZHI_GLOBAL_CIRCLE = F(360)
-    DAYAN_GLOBAL_CIRCLE = F(365) + F(779, 3040)
-    assert DAYAN_GLOBAL_CIRCLE == F("365.25625")
+    DAYAN_GLOBAL_CIRCLE = F(365) + F(1559, 6080)  # 365 + 779.5/3040; 太=半
+    assert DAYAN_GLOBAL_CIRCLE == F(365) + F(1559, 6080)
     assert DAYAN_GLOBAL_CIRCLE > JIUZHI_GLOBAL_CIRCLE
 
     print("DAYAN tropical year =", float(DAYAN_TROPICAL_YEAR))
