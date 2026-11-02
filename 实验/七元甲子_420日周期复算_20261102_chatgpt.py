@@ -151,6 +151,18 @@ def jdn_julian(y: int, m: int, d: int) -> int:
     return d + (153 * m2 + 2) // 5 + 365 * y2 + y2 // 4 - 32083
 
 
+def julian_from_jdn(jdn: int) -> tuple[int, int, int]:
+    """Convert integer JDN to a Julian-calendar date."""
+    c = jdn + 32082
+    d = (4 * c + 3) // 1461
+    e = c - (1461 * d) // 4
+    m = (5 * e + 2) // 153
+    day = e - (153 * m + 2) // 5 + 1
+    month = m + 3 - 12 * (m // 10)
+    year = d - 4800 + (m // 10)
+    return year, month, day
+
+
 def verify_fu_tian_epoch() -> dict:
     # Fu Tian epoch: 660-02-18 proleptic Gregorian == 660-02-15 Julian.
     # Japanese manuscripts as transcribed by Niu (2015), pp.413-414:
@@ -168,6 +180,11 @@ def verify_fu_tian_epoch() -> dict:
     first_niu = jdn_julian(1113, 1, 14) - epoch
     second_niu = jdn_julian(1268, 8, 6) - epoch
 
+    # Back-solve the epoch from each manuscript's reported accumulated days.
+    epoch_implied_1113_niu = jdn_julian(1113, 1, 14) - 165428
+    epoch_implied_1113_kotyk = jdn_julian(1113, 1, 15) - 165428
+    epoch_implied_1268 = jdn_julian(1268, 8, 6) - 222245
+
     # The 1094-01-19 date is a proleptic-Gregorian new-moon date in the
     # Song-Liao-Jin-Yuan comparison table; it is only a candidate check for
     # Isahaya's reported 1094 Xia-calendar date, not the manuscript's
@@ -177,13 +194,19 @@ def verify_fu_tian_epoch() -> dict:
     assert first_kotyk_yano == 165428
     assert first_niu == 165427  # one day below the manuscript's 165,428
     assert second_niu == 222245
+    assert julian_from_jdn(epoch_implied_1113_niu) == (660, 2, 14)
+    assert julian_from_jdn(epoch_implied_1113_kotyk) == (660, 2, 15)
+    assert julian_from_jdn(epoch_implied_1268) == (660, 2, 15)
     assert xixia_1094_candidate == 158486
 
     return {
         "epoch_equivalence": "660-02-15 Julian == 660-02-18 proleptic Gregorian",
         "1113-01-15 Julian elapsed (Kotyk/Yano date)": first_kotyk_yano,
         "1113-01-14 Julian elapsed (Niu 2015 date)": first_niu,
+        "epoch implied by 1113 date 01-14 + 165,428": julian_from_jdn(epoch_implied_1113_niu),
+        "epoch implied by 1113 date 01-15 + 165,428": julian_from_jdn(epoch_implied_1113_kotyk),
         "1268-08-06 Julian elapsed (Niu 2015 date)": second_niu,
+        "epoch implied by 1268 date + 222,245": julian_from_jdn(epoch_implied_1268),
         "1094-01-19 Gregorian candidate elapsed (not manuscript value)": xixia_1094_candidate,
     }
 
