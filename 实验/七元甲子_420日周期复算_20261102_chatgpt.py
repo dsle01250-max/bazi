@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+七元甲子 420 日周期复算
+Source basis:
+- Isahaya, B18097 thesis, pp.113-115: P.4071 "己巳日房日兔", 28-lodge table,
+  LCM(28,60)=420 and 60-day yuan.
+- Peng Xiangqian & Li Xiaoyu (2009), pp.52-56: Xixia 1171 calendar month starts.
+- Tang Chen (2020), Digital Humanities: 1350 Shoushi calendar fragment, 甲寅胃 -> 甲子翼.
+
+All indices are zero-based internally; displayed cycle day is one-based.
+The first 甲子 of the first yuan is anchored to 虚日鼠.
+"""
+
+STEMS = "甲乙丙丁戊己庚辛壬癸"
+BRANCHES = "子丑寅卯辰巳午未申酉戌亥"
+SEXAGENARY = [
+    STEMS[i % 10] + BRANCHES[i % 12]
+    for i in range(60)
+]
+
+# Seven-Yuan table order, a rotation of the canonical 28-lodge sequence
+# beginning at 虚. Luminary order repeats 日/月/火/水/木/金/土.
+LODGES = [
+    "虚", "危", "室", "壁", "奎", "娄", "胃", "昴",
+    "毕", "觜", "参", "井", "鬼", "柳", "星", "张",
+    "翼", "轸", "角", "亢", "氐", "房", "心", "尾",
+    "箕", "斗", "牛", "女",
+]
+LUMINARIES = ["日", "月", "火", "水", "木", "金", "土"] * 4
+ANIMALS = [
+    "鼠", "燕", "猪", "猿", "狼", "狗", "雉", "鸡",
+    "鸦", "猴", "猿", "犴", "羊", "獐", "马", "鹿",
+    "蛇", "蚯蚓", "蛟", "龙", "貉", "兔", "狐", "虎",
+    "豹", "獬", "牛", "蝠",
+]
+
+assert len(SEXAGENARY) == 60
+assert len(LODGES) == len(LUMINARIES) == len(ANIMALS) == 28
+assert LODGES[21] == "房" and LUMINARIES[21] == "日" and ANIMALS[21] == "兔"
+
+
+def day_at(n: int) -> dict:
+    """Return the combined 420-day state at zero-based cycle index n."""
+    n %= 420
+    lodge_i = n % 28
+    sex_i = n % 60
+    return {
+        "n0": n,
+        "cycle_day": n + 1,
+        "yuan": n // 60 + 1,
+        "day_in_yuan": n % 60 + 1,
+        "ganzhi": SEXAGENARY[sex_i],
+        "lodge": LODGES[lodge_i],
+        "luminary": LUMINARIES[lodge_i],
+        "animal": ANIMALS[lodge_i],
+    }
+
+
+def solve_pair(ganzhi: str, lodge: str) -> dict:
+    """
+    Solve n (mod 420) from:
+        n = sexagenary_index (mod 60)
+        n = lodge_index (mod 28)
+
+    Since gcd(60,28)=4, a valid pair must satisfy
+        (lodge_index - sexagenary_index) % 4 == 0.
+    With n=a+60k and 60 == 4 (mod 28), k is uniquely fixed mod 7.
+    """
+    a = SEXAGENARY.index(ganzhi)
+    b = LODGES.index(lodge)
+    if (b - a) % 4:
+        raise ValueError(
+            f"incompatible 60/28 phase: {ganzhi} + {lodge} "
+            f"(indices {a}, {b}; difference not divisible by 4)"
+        )
+    k = ((b - a) // 4) % 7
+    n = (a + 60 * k) % 420
+    result = day_at(n)
+    assert result["ganzhi"] == ganzhi
+    assert result["lodge"] == lodge
+    return result
+
+
+def yuan_starts() -> list[dict]:
+    return [day_at(60 * i) for i in range(7)]
+
+
+def verify_xixia_1171() -> list[dict]:
+    # Peng & Li 2009, pp.52-54. June's lodge is reconstructed by the authors
+    # from July's 參宿 and the 30-day big month; it is not a clear preserved glyph.
+    rows = [
+        ("六月", "甲辰", "毕", 30, "inferred"),
+        ("七月", "甲戌", "参", 29, "direct"),
+        ("八月", "癸卯", "井", 29, "direct"),
+        ("九月", "壬申", "鬼", 30, "direct"),
+        ("十月", "壬寅", "星", 29, "direct"),
+        ("十一月", "辛未", "张", 30, "direct"),
+        ("腊月", "辛丑", "轸", None, "direct"),
+    ]
+    out = []
+    for i, (month, gz, lodge, length, status) in enumerate(rows):
+        state = solve_pair(gz, lodge)
+        out.append({
+            "month": month,
+            "ganzhi": gz,
+            "lodge": lodge,
+            "month_length_to_next": length,
+            "source_status": status,
+            **state,
+        })
+        if i and rows[i - 1][3] is not None:
+            prev = out[i - 1]
+            assert (state["n0"] - prev["n0"]) % 420 == prev["month_length_to_next"]
+    return out
+
+
+def verify_p4071() -> dict:
+    # P.4071: 庚寅年丙戌月己巳日房日兔申时生
+    state = solve_pair("己巳", "房")
+    assert state["n0"] == 245
+    assert state["yuan"] == 5 and state["day_in_yuan"] == 6
+    return state
+
+
+def verify_yuan_1350() -> tuple[dict, dict]:
+    # Tang Chen 2020 reports a Shoushi-calendar fragment:
+    # 1350-06-05 甲寅日值胃宿; ten days later is 甲子翼宿.
+    start = solve_pair("甲寅", "胃")
+    after_ten = day_at(start["n0"] + 10)
+    assert start["n0"] == 230
+    assert after_ten["ganzhi"] == "甲子"
+    assert after_ten["lodge"] == "翼"
+    assert after_ten["yuan"] == 5 and after_ten["day_in_yuan"] == 1
+    return start, after_ten
+
+
+def main() -> None:
+    print("Seven-Yuan starts:")
+    for s in yuan_starts():
+        print(s)
+    print("\nP.4071:")
+    print(verify_p4071())
+    print("\nXixia 1171 month-starts:")
+    for row in verify_xixia_1171():
+        print(row)
+    print("\nYuan 1350:")
+    for row in verify_yuan_1350():
+        print(row)
+    print("\nPASS")
+
+
+if __name__ == "__main__":
+    main()
