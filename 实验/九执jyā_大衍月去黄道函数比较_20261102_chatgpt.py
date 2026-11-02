@@ -189,7 +189,7 @@ def main():
     print("Dayan input transform 30/19:", DAYAN_INPUT_SCALE)
     print("Dayan small-image correction text:", DAYAN_SMALL_IMAGE_CORRECTION_TEXT)
 
-    print("\\n=== DAYAN INTERPOLATION RECONSTRUCTION ===")
+    print("\n=== DAYAN INTERPOLATION RECONSTRUCTION ===")
     print("Boundary rates:", tuple(float(x) for x in DAYAN_BOUNDARY_RATES))
     print("Exact cumulative nodes:", tuple(float(x) for x in DAYAN_EXACT_NODES))
     print("Printed nodes:", DAYAN_PRINTED_CUMULATIVE)
@@ -197,7 +197,7 @@ def main():
           tuple(float(DAYAN_EXACT_NODES[i] - DAYAN_PRINTED_CUMULATIVE[i])
                 for i in range(7)))
 
-    print("\\n=== COMMON 15-DEGREE TABLE KNOTS ===")
+    print("\n=== COMMON 15-DEGREE TABLE KNOTS ===")
     print("angle | jy normalized | Dayan normalized | difference")
     for i, angle in enumerate(range(0, 91, 15)):
         jy = JYA_15_DEGREE_ANCHORS[i] / JYA_RADIUS
@@ -211,13 +211,13 @@ def main():
     scale = float(DAYAN_EXACT_NODES[-1]) / JYA_RADIUS
     scaled_jya = [x * scale for x in jy_increments]
     residuals = [DAYAN_RATES[i] - scaled_jya[i] for i in range(6)]
-    print("\\nJyā 15-degree increments:", jy_increments)
+    print("\nJyā 15-degree increments:", jy_increments)
     print("Jyā increments scaled to Dayan amplitude:",
           tuple(round(x, 6) for x in scaled_jya))
     print("Dayan rate minus scaled Jyā increment:",
           tuple(round(x, 6) for x in residuals))
 
-    print("\\n=== NORMALIZED SHAPE METRICS (0.01-degree grid) ===")
+    print("\n=== NORMALIZED SHAPE METRICS (0.01-degree grid) ===")
     metrics = shape_metrics()
     for key, value in metrics.items():
         print(f"{key:36s} {value:.9f}")
@@ -240,7 +240,7 @@ def main():
         dayan_amplitude_modern_deg * 60 * JYA_TO_MONTH_GAP_DENOMINATOR
         / (JYA_TO_MONTH_GAP_NUMERATOR * JYA_RADIUS)
     )
-    print("\\n=== CONDITIONAL AMPLITUDE CHECK ===")
+    print("\n=== CONDITIONAL AMPLITUDE CHECK ===")
     print(f"mean synodic daily motion: {mean_relative_daily_motion_deg:.9f} deg/day")
     print(f"Jyā->month-gap amplitude: {jy_gap_amplitude_arcmin:.6f} arcmin "
           f"= {jy_gap_amplitude_deg:.6f} deg")
@@ -261,7 +261,7 @@ def main():
     assert metrics["jy_rms_vs_sine"] < metrics["dayan_rms_vs_sine"]
     assert metrics["dayan_rms_vs_sine"] < metrics["linear_rms_vs_sine"]
     assert jy_gap_amplitude_deg < dayan_amplitude_modern_deg
-    print("\\nPASS: table anchors, interpolation, shape comparison and conditional scale check.")
+    print("\nPASS: table anchors, interpolation, shape comparison and conditional scale check.")
     print("LIMIT: table-axis similarity is not same-input/same-output algorithm identity.")
 
 if __name__ == "__main__":
