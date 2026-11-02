@@ -59,7 +59,7 @@ JIUZHI_INTERVAL_DIVISOR = 43041
 
 # Dàyǎn formal algorithm constants from Old/New Tang histories.
 DAYAN_TONGFA = 3040
-DAYAN_NODE_CYCLE_DAYS = F(27) + F(645, 3040) + F(1322, 3040 * 10000)
+DAYAN_DRACONIC_MONTH_DAYS = F(27) + F(645, 3040) + F(1322, 3040 * 10000)
 DAYAN_JIAOLU = 343
 DAYAN_JIAOSHU = 4369
 DAYAN_QIAOJIAO_NUMERATOR = 11
@@ -89,8 +89,8 @@ def main():
     print("interval conversion: 4 * interval_jya * month_domain / 43041")
 
     print("\n=== Structural comparison ===")
-    print("Dàyǎn node period =", float(DAYAN_NODE_CYCLE_DAYS), "days")
-    print("Nine-Exec node period =", JIUZHI_NODE_CYCLE_DAYS, "days")
+    print("Dàyǎn 交终月 =", float(DAYAN_DRACONIC_MONTH_DAYS), "days")
+    print("Nine-Exec 阿修周期 =", JIUZHI_NODE_CYCLE_DAYS, "days (not the same parameter as Dàyǎn 交终月)")
     print("Dàyǎn交率/九执jyā radius =", float(F(DAYAN_JIAOLU, JIUZHI_JYA_RADIUS)))
     print("九执jyā radius/大衍交数 =", float(F(JIUZHI_JYA_RADIUS, DAYAN_JIAOSHU)))
     print("Dàyǎn 去交定分 conversion = 11/2643; 九执间量 uses 24-step jyā table + 4/43041 scaling")
