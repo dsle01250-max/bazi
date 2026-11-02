@@ -157,6 +157,72 @@ def date_jdn(epoch: EpochDate) -> int:
     raise ValueError(f"Unsupported calendar: {epoch.calendar}")
 
 
+def meeus_sun_mean_longitude(jd: float) -> float:
+    """Meeus ch.25 mean geometric longitude of the Sun, degrees."""
+    T = (jd - 2451545.0) / 36525.0
+    return (280.46645 + 36000.76983 * T + 0.0003032 * T * T) % 360
+
+
+def meeus_moon_mean_longitude(jd: float) -> float:
+    """Meeus ch.47 mean longitude of the Moon, degrees."""
+    T = (jd - 2451545.0) / 36525.0
+    return (
+        218.3164477
+        + 481267.88123421 * T
+        - 0.0015786 * T * T
+        + T**3 / 538841
+        - T**4 / 65194000
+    ) % 360
+
+
+def meeus_mean_elongation_wrapped(jd: float) -> float:
+    return (
+        meeus_moon_mean_longitude(jd)
+        - meeus_sun_mean_longitude(jd)
+        + 180
+    ) % 360 - 180
+
+
+def bisect_root(function, lower: float, upper: float, iterations: int = 100) -> float:
+    f_lower = function(lower)
+    f_upper = function(upper)
+    if f_lower * f_upper >= 0:
+        raise ValueError("Root is not bracketed")
+    for _ in range(iterations):
+        middle = (lower + upper) / 2
+        f_middle = function(middle)
+        if f_lower * f_middle <= 0:
+            upper = middle
+            f_upper = f_middle
+        else:
+            lower = middle
+            f_lower = f_middle
+    return (lower + upper) / 2
+
+
+def jd_clock_hms(jd: float) -> tuple[int, int, float]:
+    seconds = ((jd + 0.5) % 1) * 86400
+    hour = int(seconds // 3600)
+    minute = int((seconds % 3600) // 60)
+    second = seconds - hour * 3600 - minute * 60
+    return hour, minute, second
+
+
+def meeus_mean_conjunction_657() -> tuple[float, tuple[int, int, float]]:
+    """Mean-longitude conjunction near 657-03-20 Julian.
+
+    The JD time scale remains unlabelled: the paper footnote does not state
+    whether its displayed clock is TT, UT, or local mean time.
+    """
+    jd_midnight = jdn_from_julian_date(657, 3, 20) - 0.5
+    jd_root = bisect_root(
+        meeus_mean_elongation_wrapped,
+        jd_midnight,
+        jd_midnight + 1.0,
+    )
+    return jd_root, jd_clock_hms(jd_root)
+
+
 def build_bridge_report() -> dict:
     jz_jdn = date_jdn(JIUZHI_657)
     ft_jdn = date_jdn(FUTIAN_660)
@@ -200,6 +266,12 @@ def build_bridge_report() -> dict:
             "sexagenary_day_difference": ganzhi_delta,
             "warning": "JDN date-label bridge only; do not subtract native Jiuzhi and Futian accumulated counters.",
         },
+        "meeus_657_mean_conjunction": {
+            "jd": meeus_mean_conjunction_657()[0],
+            "clock_hms": list(meeus_mean_conjunction_657()[1]),
+            "time_scale": "unassigned JD input scale; not automatically UT, TT, or local mean time",
+            "interpretation": "mean-longitude theoretical conjunction; not true DE431/Moshier conjunction",
+        },
         "tests": "PASS",
     }
 
@@ -225,6 +297,13 @@ def build_bridge_report() -> dict:
     assert SEXAGENARY[ft_ganzhi_index] == "壬寅"
     assert weekday_from_jdn(jz_jdn) == "星期一"
     assert weekday_from_jdn(ft_jdn) == "星期日"
+
+    # Independent reproduction of paper footnote 14:33:28 using Meeus ch.25/47.
+    mean_jd, mean_clock = meeus_mean_conjunction_657()
+    mean_seconds = mean_clock[0] * 3600 + mean_clock[1] * 60 + mean_clock[2]
+    target_seconds = 14 * 3600 + 33 * 60 + 28
+    assert abs(mean_jd - 1961106.106572995) < 1e-9
+    assert abs(mean_seconds - target_seconds) < 0.2
 
     # User-specified Jiuzhi seven-luminary order.
     assert seven_luminary_from_elapsed_days(0) == "月"
