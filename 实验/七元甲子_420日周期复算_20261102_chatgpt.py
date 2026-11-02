@@ -164,7 +164,11 @@ def julian_from_jdn(jdn: int) -> tuple[int, int, int]:
 
 
 def verify_fu_tian_epoch() -> dict:
-    # Fu Tian epoch: 660-02-18 proleptic Gregorian == 660-02-15 Julian.
+    # Working date anchor inferred by back-solving the Japanese manuscript day counts:
+    # 660-02-18 proleptic Gregorian == 660-02-15 Julian.
+    # The manuscripts and Kotyk identify the epoch year as 660; the exact
+    # day is not yet read directly from a surviving Fu Tian li original.
+    # Its relation to 'rainwater as year-start' remains a source-check task.
     # Japanese manuscripts as transcribed by Niu (2015), pp.413-414:
     # - 1113 Sukuyo unmei kanroku: accumulated days 165,428; Niu converts
     #   the birth date to 1113-01-14 Julian.
