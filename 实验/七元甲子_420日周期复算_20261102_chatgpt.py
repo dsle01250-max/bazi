@@ -135,6 +135,50 @@ def verify_yuan_1350() -> tuple[dict, dict]:
     return start, after_ten
 
 
+def jdn_gregorian(y: int, m: int, d: int) -> int:
+    """Integer Julian Day Number for a proleptic Gregorian date."""
+    a = (14 - m) // 12
+    y2 = y + 4800 - a
+    m2 = m + 12 * a - 3
+    return d + (153 * m2 + 2) // 5 + 365 * y2 + y2 // 4 - y2 // 100 + y2 // 400 - 32045
+
+
+def jdn_julian(y: int, m: int, d: int) -> int:
+    """Integer Julian Day Number for a Julian-calendar date label."""
+    a = (14 - m) // 12
+    y2 = y + 4800 - a
+    m2 = m + 12 * a - 3
+    return d + (153 * m2 + 2) // 5 + 365 * y2 + y2 // 4 - 32083
+
+
+def verify_fu_tian_epoch() -> dict:
+    # Fu Tian epoch 660-02-18 proleptic Gregorian is the same instant as
+    # 660-02-15 Julian. Japanese horoscope sources quote raw accumulated days:
+    # 1113-01-15: 165,428 (Isahaya thesis conversion; Niu 2015 gives Jan 14,
+    # a one-day conversion discrepancy to resolve).
+    # 1268-08-06: 222,245 (Niu 2015).
+    epoch = jdn_julian(660, 2, 15)
+    assert epoch == jdn_gregorian(660, 2, 18)
+    first = jdn_julian(1113, 1, 15) - epoch
+    first_alt = jdn_julian(1113, 1, 14) - epoch
+    second = jdn_julian(1268, 8, 6) - epoch
+    xixia_1094_julian_target = jdn_julian(1094, 1, 19) - epoch
+    xixia_1094_gregorian_target = jdn_gregorian(1094, 1, 19) - jdn_gregorian(660, 2, 18)
+    assert first == 165428
+    assert first_alt == 165427  # one day below the quoted 165,428
+    assert second == 222245
+    assert xixia_1094_julian_target == 158489
+    assert xixia_1094_gregorian_target == 158486
+    return {
+        "epoch_equivalence": "660-02-15 Julian == 660-02-18 proleptic Gregorian",
+        "1113-01-15 Julian elapsed": first,
+        "1113-01-14 Julian elapsed (Niu 2015 date)": first_alt,
+        "1268-08-06 Julian elapsed": second,
+        "1094-01-19 Julian target (not manuscript value yet)": xixia_1094_julian_target,
+        "1094-01-19 Gregorian target (not manuscript value yet)": xixia_1094_gregorian_target,
+    }
+
+
 def main() -> None:
     print("Seven-Yuan starts:")
     for s in yuan_starts():
