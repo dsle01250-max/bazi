@@ -234,7 +234,7 @@ def main():
     )
     jy_gap_amplitude_deg = jy_gap_amplitude_arcmin / 60
     dayan_circle = 365.256414  # project-verified Da Yan full-circle scale
-    dayan_amplitude_native_deg = float(DAYAN_EXACT_NODES[-1]) / 120
+    dayan_amplitude_native_deg = DAYAN_PRINTED_CUMULATIVE[-1] / 120
     dayan_amplitude_modern_deg = dayan_amplitude_native_deg * 360 / dayan_circle
     required_month_domain_arcmin = (
         dayan_amplitude_modern_deg * 60 * JYA_TO_MONTH_GAP_DENOMINATOR
