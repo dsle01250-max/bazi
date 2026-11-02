@@ -172,13 +172,13 @@ def sexagenary_day_from_jdn(jdn: int) -> str:
 
 
 def verify_fu_tian_epoch() -> dict:
-    # Working date anchor inferred from Japanese manuscript day counts:
-    # 660-02-15 Julian == 660-02-18 proleptic Gregorian.
-    # The manuscripts and Kotyk identify the epoch year as 660; the exact
-    # day is not yet read directly from a surviving Fu Tian li original.
-    # Its relation to "rainwater as year-start" remains a source-check task.
-    epoch = jdn_julian(660, 2, 15)
-    assert epoch == jdn_gregorian(660, 2, 18)
+    # The Japanese manuscripts agree on the epoch year (Gengshen / 660),
+    # but their day counts differ by one day after checking original day pillars:
+    # 1113 record implies 660-02-14 Julian; 1268 record implies 660-02-15.
+    # Use the 1268-derived date as a working anchor only, not as a settled fact.
+    # Neither exact day has yet been read directly from a surviving Fu Tian li original.
+    epoch_1268_anchor = jdn_julian(660, 2, 15)
+    assert epoch_1268_anchor == jdn_gregorian(660, 2, 18)
 
     # Niu (2015), pp.413-414 transcribes the 1113 horoscope as:
     # 天永三年壬辰十二月廿五日戊申时丑...
@@ -191,9 +191,9 @@ def verify_fu_tian_epoch() -> dict:
     # 己未 is the month stem-branch; 丙午 is the day pillar.
     second_niu_date = jdn_julian(1268, 8, 6)
 
-    first_niu_elapsed = first_niu_date - epoch
-    first_kotyk_yano_elapsed = first_kotyk_yano_date - epoch
-    second_niu_elapsed = second_niu_date - epoch
+    first_niu_elapsed = first_niu_date - epoch_1268_anchor
+    first_kotyk_yano_elapsed = first_kotyk_yano_date - epoch_1268_anchor
+    second_niu_elapsed = second_niu_date - epoch_1268_anchor
 
     # Back-solve the epoch from each manuscript's reported accumulated days.
     epoch_implied_1113 = first_niu_date - 165428
@@ -202,7 +202,8 @@ def verify_fu_tian_epoch() -> dict:
     # The 1094-01-19 date is a proleptic-Gregorian new-moon date in the
     # Song-Liao-Jin-Yuan comparison table. It is only a conditional candidate
     # for Isahaya's reported 1094 Xia-calendar date, not the manuscript value.
-    xixia_1094_candidate = jdn_gregorian(1094, 1, 19) - jdn_gregorian(660, 2, 18)
+    xixia_1094_candidate_feb15 = jdn_gregorian(1094, 1, 19) - jdn_gregorian(660, 2, 18)
+    xixia_1094_candidate_feb14 = jdn_gregorian(1094, 1, 19) - jdn_gregorian(660, 2, 17)
 
     assert sexagenary_day_from_jdn(first_niu_date) == "戊申"
     assert sexagenary_day_from_jdn(first_kotyk_yano_date) == "己酉"
@@ -212,10 +213,11 @@ def verify_fu_tian_epoch() -> dict:
     assert second_niu_elapsed == 222245
     assert julian_from_jdn(epoch_implied_1113) == (660, 2, 14)
     assert julian_from_jdn(epoch_implied_1268) == (660, 2, 15)
-    assert xixia_1094_candidate == 158486
+    assert xixia_1094_candidate_feb15 == 158486
+    assert xixia_1094_candidate_feb14 == 158487
 
     return {
-        "epoch_working_anchor": "660-02-15 Julian == 660-02-18 proleptic Gregorian",
+        "epoch_working_anchor_from_1268": "660-02-15 Julian == 660-02-18 proleptic Gregorian",
         "1113-01-14 Julian day pillar": sexagenary_day_from_jdn(first_niu_date),
         "1113-01-14 elapsed vs working anchor": first_niu_elapsed,
         "1113-01-15 Julian day pillar (Kotyk/Yano)": sexagenary_day_from_jdn(first_kotyk_yano_date),
@@ -224,7 +226,8 @@ def verify_fu_tian_epoch() -> dict:
         "1268-08-06 Julian day pillar": sexagenary_day_from_jdn(second_niu_date),
         "1268-08-06 elapsed vs working anchor": second_niu_elapsed,
         "1268 implied epoch from 丙午 date + 222,245": julian_from_jdn(epoch_implied_1268),
-        "1094-01-19 Gregorian candidate elapsed (not manuscript value)": xixia_1094_candidate,
+        "1094-01-19 Gregorian candidate if epoch is 660-02-15 Julian": xixia_1094_candidate_feb15,
+        "1094-01-19 Gregorian candidate if epoch is 660-02-14 Julian": xixia_1094_candidate_feb14,
     }
 
 
