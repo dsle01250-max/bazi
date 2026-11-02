@@ -171,63 +171,88 @@ def sexagenary_day_from_jdn(jdn: int) -> str:
     return SEXAGENARY[(jdn + 49) % 60]
 
 
+def weekday_from_jdn(jdn: int) -> str:
+    """Weekday from integer JDN, with Monday=0 and Sunday=6."""
+    return ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"][jdn % 7]
+
+
 def verify_fu_tian_epoch() -> dict:
-    # The Japanese manuscripts agree on the epoch year (Gengshen / 660),
-    # but their day counts differ by one day after checking original day pillars:
-    # 1113 record implies 660-02-14 Julian; 1268 record implies 660-02-15.
-    # Use the 1268-derived date as a working anchor only, not as a settled fact.
-    # Neither exact day has yet been read directly from a surviving Fu Tian li original.
-    epoch_1268_anchor = jdn_julian(660, 2, 15)
-    assert epoch_1268_anchor == jdn_gregorian(660, 2, 18)
+    # Independent published anchor: Xianqing 5, first month epoch is
+    # 660-02-16 Julian, JDN 1,962,169, Sunday (Nakayama calculation as
+    # reported by Yiengpruksawan 2018, p.392; NASA/JPL ephemerides cited).
+    # Equivalent proleptic Gregorian date: 660-02-19.
+    epoch = jdn_julian(660, 2, 16)
+    assert epoch == 1962169
+    assert epoch == jdn_gregorian(660, 2, 19)
+    assert weekday_from_jdn(epoch) == "Sunday"
+    assert sexagenary_day_from_jdn(epoch) == "壬寅"
 
-    # Niu (2015), pp.413-414 transcribes the 1113 horoscope as:
-    # 天永三年壬辰十二月廿五日戊申时丑...
-    # Its day pillar 戊申 matches 1113-01-14 Julian, not 01-15.
-    first_niu_date = jdn_julian(1113, 1, 14)
-    first_kotyk_yano_date = jdn_julian(1113, 1, 15)
+    # 1113 Sukuyo unmei kanroku:
+    # original transcription: 天永三年壬辰十二月廿五日戊申、丑時;
+    # Niu 2015 p.414 gives 1113-01-14; Kotyk 2017 p.226 n.93
+    # converts it to 1113-01-21 CE (same instant = 01-14 Julian).
+    # Yano's "15 January" is cited by Kotyk, but the calendar style is
+    # not specified in that citation and must not be silently assumed.
+    first_1113_niu = jdn_julian(1113, 1, 14)
+    first_1113_yano_candidate = jdn_julian(1113, 1, 15)
 
-    # Niu (2015) transcribes the 1268 horoscope as:
-    # 文永五年戊辰六月己未廿六日丙午时亥...
-    # 己未 is the month stem-branch; 丙午 is the day pillar.
-    second_niu_date = jdn_julian(1268, 8, 6)
+    # 1268 Sukuyo go-unroku:
+    # 文永五年戊辰六月己未廿六日丙午、亥時; Niu 2015 p.414:
+    # 1268-08-06 Julian. 己未 is month pillar, 丙午 is day pillar.
+    second_1268 = jdn_julian(1268, 8, 6)
 
-    first_niu_elapsed = first_niu_date - epoch_1268_anchor
-    first_kotyk_yano_elapsed = first_kotyk_yano_date - epoch_1268_anchor
-    second_niu_elapsed = second_niu_date - epoch_1268_anchor
+    elapsed_1113_niu = first_1113_niu - epoch
+    inclusive_1113_niu = elapsed_1113_niu + 1
+    elapsed_1113_yano = first_1113_yano_candidate - epoch
+    inclusive_1113_yano = elapsed_1113_yano + 1
+    elapsed_1268 = second_1268 - epoch
+    inclusive_1268 = elapsed_1268 + 1
 
-    # Back-solve the epoch from each manuscript's reported accumulated days.
-    epoch_implied_1113 = first_niu_date - 165428
-    epoch_implied_1268 = second_niu_date - 222245
+    # The Song-Liao-Jin-Yuan table gives 1094 first month as 01-19.
+    # Its own convention is Julian dates before 1582-10-15; this is a
+    # comparison-calendar date, not yet the Xixia manuscript date itself.
+    xixia_1094_candidate = jdn_julian(1094, 1, 19) - epoch
+    xixia_1094_candidate_inclusive = xixia_1094_candidate + 1
 
-    # The 1094-01-19 date is a proleptic-Gregorian new-moon date in the
-    # Song-Liao-Jin-Yuan comparison table. It is only a conditional candidate
-    # for Isahaya's reported 1094 Xia-calendar date, not the manuscript value.
-    xixia_1094_candidate_feb15 = jdn_gregorian(1094, 1, 19) - jdn_gregorian(660, 2, 18)
-    xixia_1094_candidate_feb14 = jdn_gregorian(1094, 1, 19) - jdn_gregorian(660, 2, 17)
+    # Day-pillar cross-checks.
+    assert sexagenary_day_from_jdn(first_1113_niu) == "戊申"
+    assert sexagenary_day_from_jdn(first_1113_yano_candidate) == "己酉"
+    assert sexagenary_day_from_jdn(second_1268) == "丙午"
+    assert sexagenary_day_from_jdn(jdn_julian(1094, 1, 19)) == "癸酉"
 
-    assert sexagenary_day_from_jdn(first_niu_date) == "戊申"
-    assert sexagenary_day_from_jdn(first_kotyk_yano_date) == "己酉"
-    assert sexagenary_day_from_jdn(second_niu_date) == "丙午"
-    assert first_niu_elapsed == 165427  # 1 short of the transcribed 165,428
-    assert first_kotyk_yano_elapsed == 165428  # but day pillar is wrong
-    assert second_niu_elapsed == 222245
-    assert julian_from_jdn(epoch_implied_1113) == (660, 2, 14)
-    assert julian_from_jdn(epoch_implied_1268) == (660, 2, 15)
-    assert xixia_1094_candidate_feb15 == 158486
-    assert xixia_1094_candidate_feb14 == 158487
+    # The 1268 manuscript count matches inclusive day numbering exactly.
+    assert elapsed_1268 == 222244
+    assert inclusive_1268 == 222245
+    # The 1113 date/day-pillar conversion is one day below the transcribed count.
+    assert elapsed_1113_niu == 165426
+    assert inclusive_1113_niu == 165427
+    assert inclusive_1113_niu + 1 == 165428
+    # The one-day-later 1113 candidate matches the reported count only if
+    # counted inclusively, but its sexagenary day is 己酉, not original 戊申.
+    assert elapsed_1113_yano == 165427
+    assert inclusive_1113_yano == 165428
+
+    assert xixia_1094_candidate == 158491
+    assert xixia_1094_candidate_inclusive == 158492
 
     return {
-        "epoch_working_anchor_from_1268": "660-02-15 Julian == 660-02-18 proleptic Gregorian",
-        "1113-01-14 Julian day pillar": sexagenary_day_from_jdn(first_niu_date),
-        "1113-01-14 elapsed vs working anchor": first_niu_elapsed,
-        "1113-01-15 Julian day pillar (Kotyk/Yano)": sexagenary_day_from_jdn(first_kotyk_yano_date),
-        "1113-01-15 elapsed vs working anchor": first_kotyk_yano_elapsed,
-        "1113 implied epoch from original 戊申 date + 165,428": julian_from_jdn(epoch_implied_1113),
-        "1268-08-06 Julian day pillar": sexagenary_day_from_jdn(second_niu_date),
-        "1268-08-06 elapsed vs working anchor": second_niu_elapsed,
-        "1268 implied epoch from 丙午 date + 222,245": julian_from_jdn(epoch_implied_1268),
-        "1094-01-19 Gregorian candidate if epoch is 660-02-15 Julian": xixia_1094_candidate_feb15,
-        "1094-01-19 Gregorian candidate if epoch is 660-02-14 Julian": xixia_1094_candidate_feb14,
+        "Fu Tian epoch": "660-02-16 Julian == 660-02-19 proleptic Gregorian",
+        "epoch JDN": epoch,
+        "epoch weekday": weekday_from_jdn(epoch),
+        "epoch sexagenary day": sexagenary_day_from_jdn(epoch),
+        "1113-01-14 Julian == 1113-01-21 Gregorian day pillar": sexagenary_day_from_jdn(first_1113_niu),
+        "1113-01-14 elapsed days": elapsed_1113_niu,
+        "1113-01-14 inclusive ordinal": inclusive_1113_niu,
+        "1113-01-15 Julian candidate day pillar": sexagenary_day_from_jdn(first_1113_yano_candidate),
+        "1113-01-15 Julian candidate inclusive ordinal": inclusive_1113_yano,
+        "1113 reported accumulated days": 165428,
+        "1268-08-06 Julian == 1268-08-13 Gregorian day pillar": sexagenary_day_from_jdn(second_1268),
+        "1268 elapsed days": elapsed_1268,
+        "1268 inclusive ordinal": inclusive_1268,
+        "1268 reported accumulated days": 222245,
+        "1094-01-19 Julian comparison-date elapsed days": xixia_1094_candidate,
+        "1094-01-19 Julian comparison-date inclusive ordinal": xixia_1094_candidate_inclusive,
+        "1094 date status": "conditional external comparison date, not Xixia manuscript day-count",
     }
 
 
