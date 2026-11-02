@@ -191,6 +191,8 @@ def main() -> None:
     print("\nYuan 1350:")
     for row in verify_yuan_1350():
         print(row)
+    print("\nFu Tian epoch cross-checks:")
+    print(verify_fu_tian_epoch())
     print("\nPASS")
 
 
