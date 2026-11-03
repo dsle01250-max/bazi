@@ -28,6 +28,13 @@ def main():
     assert 30*11==330
     assert 30-330/703 == 29+373/703
     assert gcd(VOID_PER_MEAN_MONTH,BASE)==1
+    # 《开元占经》卷104：梵历一昼夜60刻，每刻60分；
+    # 转换中国百刻时每刻36个梵历原分（同为3600分/昼夜）。
+    assert 60*60==100*36==3600
+    # Same chapter distinguishes India 360° and China 365¼ traditional
+    # annual/astronomical degree convention; not a claim about precession.
+    assert (365+1/4)-360==5.25
+
     assert ((57*12*7+132)//228)==21
     assert 57*12+21==705
 
