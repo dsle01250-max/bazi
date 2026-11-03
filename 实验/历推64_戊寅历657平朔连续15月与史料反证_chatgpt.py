@@ -98,6 +98,17 @@ def main():
     assert jdn_ganzhi(jdn_jul(657,3,5))=="甲辰"
     assert jdn_ganzhi(jdn_jul(657,3,22))=="辛酉"
     assert jdn_ganzhi(jdn_jul(657,3,24))=="癸亥"
+    # OUT-OF-SAMPLE: 660正月, 原始657天正锚不重新校正。
+    m660,_,_=wuyin_newmoon_accum(660)
+    p660,r660=divmod((m660+3)*MONTH_NUMERATOR,DAY_DENOMINATOR)
+    p657,r657=divmod((months+4)*MONTH_NUMERATOR,DAY_DENOMINATOR)
+    j660=epoch_jdn+(p660-days)
+    assert jul_from_jdn(j660)==(660,2,16)
+    assert ganzhi(p660%60)=="壬寅"
+    assert p660-p657==1063
+    assert r660==12937 and r657==11615
+    print("Out-of-sample 660-02-16 壬寅: accumulated",p660,
+          "small",r660,"delta-days",p660-p657)
     print(f"PASS {matches}/15; independent textual date canaries pass")
     print("NOT CLAIMED: original 657 true conjunction/665 LinDe calendar/tithi equality.")
 
