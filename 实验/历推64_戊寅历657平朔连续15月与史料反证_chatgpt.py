@@ -99,7 +99,7 @@ def main():
     assert jdn_ganzhi(jdn_jul(657,3,22))=="辛酉"
     assert jdn_ganzhi(jdn_jul(657,3,24))=="癸亥"
     print(f"PASS {matches}/15; independent textual date canaries pass")
-    print("NOT CLAIMED: original 657 true conjunction/648 LinDe calendar/tithi equality.")
+    print("NOT CLAIMED: original 657 true conjunction/665 LinDe calendar/tithi equality.")
 
 if __name__=="__main__":
     main()
