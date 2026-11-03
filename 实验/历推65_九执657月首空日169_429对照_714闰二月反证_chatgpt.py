@@ -90,6 +90,22 @@ def test() -> None:
         if correct==11:
             best_offsets.append(c)
     assert len(best_offsets)==43 and best_offsets[0]==43 and best_offsets[-1]==85
+    # Inverse test: if New Tang History's '朔虚分126' refers to this same
+    # remainder register at the N=21150 epoch, it uniquely fixes c=169.
+    n_epoch=21150
+    inverse_c=(126-(11*n_epoch)%703)%703
+    assert inverse_c==169
+    # Alternative manuscript reading '160' happens to fit 9/11 month starts,
+    # but fails the independent 714 fraction check.
+    assert sum(
+        epoch+jz(30*i,extra_in_numerator=160-169)[0]
+        == jdn_jul(*date)
+        for i,(_,date) in enumerate(CHINESE_OFFICIAL_MONTH_STARTS)
+    )==9
+    assert (11*n_epoch+160)%703==117
+    assert (11*n_epoch+429)%703==386
+    assert (11*n_epoch+598)%703==555
+
     assert sum(empirical_scores.values())==703
 
     # 657->714 accumulated years and intercalations are native Jiuzhi counters.
