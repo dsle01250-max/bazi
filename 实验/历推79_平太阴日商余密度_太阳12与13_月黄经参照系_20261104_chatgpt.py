@@ -125,5 +125,21 @@ def test():
           "to",float(F(720,660)*24))
     print("PASS: mathematical E1. Historiographic 12/13 still undecided; no E3.")
 
+
+
+def textual_solar_integer(d, loss):
+    """Conditional same-register continuation: 12/13 use same quotient chain."""
+    quotient, residue=divmod(loss*d,900)
+    return 60*(d-quotient)+30-residue//15
+
+def test_long_baseline():
+    assert textual_solar_integer(365,12)-textual_solar_integer(0,12)==21608
+    assert textual_solar_integer(365,13)-textual_solar_integer(0,13)==21584
+    assert textual_solar_integer(20818,12)-textual_solar_integer(20818,13)==1388
+    print("365-day 12-versus-13 difference: 24 arcminutes")
+    print("20818-day 12-versus-13 difference: 1388 arcminutes=23deg08min")
+    print("Both require the SAME epoch zero; the 714 revision cannot be mixed.")
+
 if __name__=="__main__":
     test()
+    test_long_baseline()
