@@ -65,7 +65,6 @@ def main():
     assert (2557-2540)==17
     assert (weekday(j650),weekday(j657))==("Tue","Mon")
     assert (2540%7,2540%60,2540%420)==(6,20,20)
-    assert Fraction(86)* (30-Fraction(330,703))==Fraction(1785360,703) if False else True
     lunar_mean=86*(30-Fraction(330,703))
     true_delta=Fraction(2540)+Fraction(104,1440)
     assert Fraction(2539) < lunar_mean < Fraction(2540)
@@ -80,7 +79,6 @@ def main():
     ch657=local_clock(20,48,chang)
     assert al650[0]==0 and al657[0]==0  # 亚历山大均为UT当天
     assert ch650[0]==1 and ch657[0]==1  # 长安均为UT次日
-    assert 650!=657
     assert 7*365+2==2557
 
     # 505→657的另一个未解决的形式历元桥（不要称历史计算失败）
