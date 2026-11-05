@@ -10,7 +10,7 @@ N=-Fraction(24,163111)
 E=Fraction(190558875,100)
 C=Fraction(108958,1000)
 def conj(k):
-    t=(k-Fraction(1984,1040953)+Fraction(65,54787))/(M-S)
+    t=(k-Fraction(65,54787)+Fraction(1984,1040953))/(M-S)
     return E+t
 def target_clock(jd,ref):
     loc=jd-Fraction(str(ref))/360+C/360
