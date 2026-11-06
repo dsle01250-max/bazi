@@ -36,6 +36,15 @@ def main():
     assert seconds(sunset)==D("65200.9824")
     assert max_s<sunset<last
 
+    # The original sunset 'unrecovered light' is a staged-truncation fingerprint:
+    # 8.1239 - trunc4(67.75*8.1239/576.35) = 7.1690.
+    magnitude=D("8.1239")
+    intermediate=(sunset-max_s)*magnitude/duration
+    truncated=intermediate.quantize(D("0.0001"),rounding=ROUND_DOWN)
+    assert truncated==D("0.9549")
+    assert magnitude-truncated==D("7.1690")
+    assert intermediate.quantize(D("0.0001"))==D("0.9550")
+
     # 1447 lunar: 月食卯酉时差 has contradictory transcribed 88/87.
     phase=D("6214.625")
     before_you=phase-D("5000")
