@@ -117,6 +117,15 @@ def main():
     assert len(ACC)==len(DELTA)==len(RATE)==28
     assert BASE-HI==F(1,800)
     assert constraint_failures(ACC,DELTA,RATE)==([],[],[])
+    # Holdout: these three rows do NOT belong to the recorded emendation list.
+    # Recover the lower-precision BASE from their old unflagged C/Delta values,
+    # NOT from corrected day6/day26/day27:
+    for row in (5,12,15):
+        implied=(ACC[row-1]-DELTA[row-1])/F(row-1)
+        assert implied==BASE,(row,implied)
+        assert ACC[row-1]-DELTA[row-1] != F(row-1)*HI
+        print("Unamended-row provisional BASE",row,float(implied),
+              "high-precision residual",float((row-1)*(BASE-HI)))
     print("Critical edition: 28/28 I, 27/27 II, 27/27 III. III algebraically dependent.")
     for name in ("金","元"):
         C,D,R=witness_data(name)
