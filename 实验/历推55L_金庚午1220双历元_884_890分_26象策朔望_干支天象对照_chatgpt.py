@@ -72,7 +72,7 @@ def main():
 
     # The text's quarter phase: 7d + 2001 parts + 22.5 ancient seconds /90.
     assert QUARTER==DAY*7+Fraction(2001)+Fraction(45,2*90)
-    assert 26*QUARTER==Fraction(20077785,20) # 1,003,892.5 dayparts
+    assert 26*QUARTER==Fraction(2007785,2) # 1,003,892.5 dayparts
     eclipse_ancient={}
     for label,base in [("Jin",jin["moon"]),("Gengwu",geng["moon"])]:
         idx,part=base
