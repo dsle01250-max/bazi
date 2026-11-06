@@ -127,8 +127,9 @@ def main():
     print("TEXT_VARIANT_OPEN_GLYPH",SITE_BASE_VARIANTS)
     print("HYPOTHETICAL_700_LI",float(li_shift(700)),"parts",
           float(li_shift(700)/DAY*24*60),"minutes")
-    print("HOLD: check original image and variant-name origin")
-    print("HOLD: autumn day-one rate 4.29 in Siku transcription vs 4.39 in critical text")
+    print("QING_IMAGE_SEEN: Yuan 56 leaf 31a WYG0293-0146c reads 塔實罕城; Ming Hongwu remains OPEN")
+    print("HOLD: variant-name historical origin and early Ming plate glyph")
+    print("HOLD: autumn day-one rate 4.29 in Siku transcription vs 4.39 in critical text (leaf 24b image not yet directly checked)")
     print("HOLD: original historical actual 里数; local solstice night-刻 and latitude")
     print("HOLD: sun daily 陟降 exact table application/rounding, 定历进退, full T")
     print("HOLD: chronological 61L JDN anchor must not receive duplicate 里差")
