@@ -114,6 +114,21 @@ def main():
     print("LI_PARAM_EXAMPLE_NOT_HISTORICAL_INPUT",
           "10k li ->",float(li_shift(10000)/DAY*24),"hours",
           "20k li ->",float(li_shift(20000)/DAY*24),"hours")
+    # 版本学新负控：通行本“寻斯干城”，清四库数字录文“塔实罕城”；
+    # 清代《皇舆西域图志》另把“塔什罕”与“赛玛尔堪”分成两座城。
+    # 原刻原叶未核字前不得当二者为同一地理坐标。
+    SITE_BASE_VARIANTS={
+        "元史56通行点校":"寻斯干城",
+        "元史56四库在线录文":"塔实罕城"}
+    assert SITE_BASE_VARIANTS["元史56通行点校"]!=SITE_BASE_VARIANTS["元史56四库在线录文"]
+    # 图志有西去七百余里；这里700里仅用作假设敏感度测试，
+    # 不是元代实测距离，也不是两地点身份已经确证。
+    assert li_shift(700)==F("30.513")
+    print("TEXT_VARIANT_OPEN_GLYPH",SITE_BASE_VARIANTS)
+    print("HYPOTHETICAL_700_LI",float(li_shift(700)),"parts",
+          float(li_shift(700)/DAY*24*60),"minutes")
+    print("HOLD: check original image and variant-name origin")
+    print("HOLD: autumn day-one rate 4.29 in Siku transcription vs 4.39 in critical text")
     print("HOLD: original historical actual 里数; local solstice night-刻 and latitude")
     print("HOLD: sun daily 陟降 exact table application/rounding, 定历进退, full T")
     print("HOLD: chronological 61L JDN anchor must not receive duplicate 里差")
