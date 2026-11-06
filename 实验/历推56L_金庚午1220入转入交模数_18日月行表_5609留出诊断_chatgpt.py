@@ -62,8 +62,8 @@ def main():
     assert jA%F==Q("1995.6396")
     assert gA%F==Q("1237.95288")
     assert jN-gN==Q("47.0592")
-    assert L==Q("871.8") and L/18==Q(48433,1000)/18 if False else True
-    assert (gN+L/18)-jN==Q("1.374133333333333333") if False else True
+    assert L==Q("871.8") and L/18==Q(1453,30)
+    assert (gN+L/18)-jN==Q(5153,3750)
     residual_east=(gN+L/18)-jN
     assert residual_east==Q(20612,15000)
     assert (gA+L)-jA==Q("114.11328")
