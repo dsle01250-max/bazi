@@ -74,8 +74,8 @@ def check():
     # replacement for image evidence.
     base=F("13.37")
     c6,c7=F("71.88"),F("85.61")
-    assert c7-c6==F(d6.qing_reading,100)
-    assert c7-c6!=F(d6.old,100)
+    assert c7-c6==F(d6.qing_reading)/100
+    assert c7-c6!=F(d6.old)/100
     # n=19, cumulative 236.09; delta is NEGATIVE for 迟.
     c19=F("236.09")
     expected=c19-F(18)*base
