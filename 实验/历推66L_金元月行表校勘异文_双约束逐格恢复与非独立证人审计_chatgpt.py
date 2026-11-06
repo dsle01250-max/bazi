@@ -80,23 +80,38 @@ def constraint_failures(C,D,R):
     III=[i+1 for i in range(27) if D[i+1]-D[i]!=R[i]-BASE]
     return I,II,III
 
-def predict_cell(row,field,C,D,R):
+def predict_cell(witness,row,field,C,D,R):
+    """不许把同一传本的另一个坏格作为“独立”校正来源。
+
+    金8/9日的疾度相邻同时有异文，元26/27日的积度相邻同时
+    有异文；必须明确屏蔽坏邻居，剩下>=2条局部约束。
+    """
     i=row-1
+    bad={(n,f) for w,n,f,*_ in VARIANTS if w==witness}
+    valid=lambda n,f: (n,f) not in bad
     if field=="C":
-        from_delta=F(i)*BASE+D[i]
-        from_before=C[i-1]+R[i-1] if i>0 else from_delta
-        from_after=C[i+1]-R[i] if i<27 else from_delta
-        return (from_delta,from_before,from_after)
+        opts=[F(i)*BASE+D[i]] # 该行另一字段已由见证文本保留
+        if i>0 and valid(row-1,"C") and valid(row-1,"r"):
+            opts.append(C[i-1]+R[i-1])
+        if i<27 and valid(row+1,"C") and valid(row,"r"):
+            opts.append(C[i+1]-R[i])
+        return opts
     if field=="Δ":
-        from_acc=C[i]-F(i)*BASE
-        from_before=D[i-1]+R[i-1]-BASE if i>0 else from_acc
-        from_after=D[i+1]-R[i]+BASE if i<27 else from_acc
-        return (from_acc,from_before,from_after)
+        opts=[C[i]-F(i)*BASE]
+        if i>0 and valid(row-1,"Δ") and valid(row-1,"r"):
+            opts.append(D[i-1]+R[i-1]-BASE)
+        if i<27 and valid(row+1,"Δ") and valid(row,"r"):
+            opts.append(D[i+1]-R[i]+BASE)
+        return opts
     if field=="r":
-        from_acc=C[i+1]-C[i]
-        from_deltas=BASE+D[i+1]-D[i]
-        return (from_acc,from_deltas)
+        opts=[]
+        if valid(row,"C") and valid(row+1,"C"):
+            opts.append(C[i+1]-C[i])
+        if valid(row,"Δ") and valid(row+1,"Δ"):
+            opts.append(BASE+D[i+1]-D[i])
+        return opts
     raise ValueError(field)
+
 
 def main():
     assert len(ACC)==len(DELTA)==len(RATE)==28
@@ -114,7 +129,8 @@ def main():
     # pathways using unaltered neighbor cells reach the same restoration.
     for witness,row,field,old,new,note in VARIANTS:
         C,D,R=witness_data(witness)
-        inferred=predict_cell(row,field,C,D,R)
+        inferred=predict_cell(witness,row,field,C,D,R)
+        assert len(inferred)>=2,(witness,row,field,inferred)
         assert all(x==F(new) for x in inferred),(witness,row,field,inferred)
         assert F(old)!=F(new)
         print(witness,"day",row,field,"original",old,"restored",new,
