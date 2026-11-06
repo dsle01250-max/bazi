@@ -63,15 +63,17 @@ def main():
         assert ancient-modern==diff_a_m
         print(f"{name}: original-minus-reconstruction={diff_a_r//60}m{diff_a_r%60}s;"
               f" reconstructed-minus-paper-modern={diff_r_m//60}m{diff_r_m%60}s")
-    # NASA lunar geocentric greatest 08:22:29 UT;
-    # convert using Beijing 116.42E conventional MEAN solar longitude,
-    # but do not equate to solar apparent time or local solar eclipse maximum.
-    nasa_lunar=clock_seconds("08:22:29")
+    # CORRIGENDUM 历推50: NASA 1447-09-24 lunar catalog column is TD,
+    # NOT UT. TD 08:22:29 minus NASA model DeltaT=255s => UT 08:18:14.
+    # Beijing mean solar time conversion is a model-controlled comparison only.
+    nasa_lunar_td=clock_seconds("08:22:29")
+    nasa_lunar_ut=nasa_lunar_td-255
+    assert nasa_lunar_ut==clock_seconds("08:18:14")
     beijing_mean_offset=Fraction(11642,100)/15*3600
-    beijing_mean_lunar=nasa_lunar+beijing_mean_offset
-    assert abs(float(beijing_mean_lunar-clock_seconds("16:08:10")))<1
+    beijing_mean_lunar=nasa_lunar_ut+beijing_mean_offset
+    assert abs(float(beijing_mean_lunar-clock_seconds("16:03:55")))<1
     assert abs(float(clock_from_decimal(Fraction(1623,100))-
-                     beijing_mean_lunar)-338)<2
+                     beijing_mean_lunar)-593.2)<1
 
     # Source "九十六之上/之下" and "十八已上/已下" conflict at a
     # *single* residual per full chapter. Do not silently choose inclusive.
@@ -114,6 +116,7 @@ def main():
     print("PASS noon longitude interpolation: conjunction+4h24m21s, opposition+5h00m04s")
     print("HOLD historic clocks and Beijing/Hanyang parallax, UT/TT ΔT not unified")
     print("HOLD original Kyujanggak '奎179' image fol12b–13a and later '交食推步' not compared")
+    print("PASS CORRIGENDUM lunar NASA TD 08:22:29 -> model UT 08:18:14; Beijing LMT 16:03:54.8")
     print("HOLD NASA global eclipse maximum != local partial solar eclipse maximum")
     print("HOLD 8861d whole-system full Moon/planet true longitude equality not established")
     print("HOLD Sanjufini year21+60arcsec transmission to Ming/Korean remains unproven")
