@@ -56,6 +56,12 @@ def run():
         return u*(H-u)/1375
     def delta_from_acc(C,day,f):
         i=day-1
+        if day==28:
+            # 源表只有28个日初转积度，无第29日起点；不可以把
+            # C29默默猜成下一周期或用缺失行硬外推。
+            # 本轮编辑的C26/C27不会进入第28日，故两臂均用固定
+            # 原生疾迟度/当日转定分，且不对其作第28日积度重构。
+            return tab.model_delta(day,f,"table")
         return (1-f)*C[i]+f*C[i+1]-tab.TABLE_MEAN*(i+f)
     def err_expected(day,f):
         if day==25:return -F("0.01")*f
