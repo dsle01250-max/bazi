@@ -53,7 +53,6 @@ def main():
     center_print=D('6302.47')
     shift=co-center_print
     assert shift==D('445.59785')
-    assert as_seconds(shift)==D('3850.0')+D('0.000') if False else True  # no fitting; see exact test below
     assert as_seconds(shift)==D('3849.965424')
     print('revised/old corrections',revised,moon_only)
     print('revised center book parts',cn,'moon-only counterfactual center',co)
