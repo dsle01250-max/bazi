@@ -73,6 +73,10 @@ def main():
     assert a["easter_jdn"]==dionysian_julian_easter(1010)
     assert (a["easter_jdn"]-a["lent_jdn"])==48
 
+    # Printed modern critical-commentary slip: "14 × 19 = 262" is false.
+    # Correct product is 266; after saltus 265 -> Feb25 -> Mar2 Monday in 1047.
+    assert 14*19==266 and (14*19-1)%30==25
+
     # The same 532-year PERIOD does not force SAME EASTER dates.
     early=kushyar_rules(1007)
     assert (early["seleucid"],early["row28"],early["col19"],early["lunar_day"])==(1318,2,12,18)
