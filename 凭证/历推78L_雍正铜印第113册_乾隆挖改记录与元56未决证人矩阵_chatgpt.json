@@ -1,0 +1,83 @@
+{
+  "version": "78L-20261107",
+  "purpose": "源证分级守卫：有书目/官方修订机制 ≠ 目标叶已读 ≠ 古算地理零点变更",
+  "witnesses": [
+    {
+      "id": "Y1726_COPPER_VOL113",
+      "kind": "copper_print_original_scan_catalog",
+      "date_label": "1726（馆藏书目标注）",
+      "family": "Gujin Tushu Jicheng",
+      "scope": "历法典39/40",
+      "solar_label": null,
+      "lunar_label": null,
+      "seen_target_glyph": false,
+      "source_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999021002-90596_欽定古今圖書集成_第113冊.pdf"
+    },
+    {
+      "id": "GJ39_ELECTRONIC",
+      "kind": "text_transcription",
+      "date_label": "现代录文，所据印次待定",
+      "family": "Gujin Tushu Jicheng",
+      "scope": "历法典39",
+      "solar_label": "尋斯干",
+      "lunar_label": "尋斯干",
+      "seen_target_glyph": false,
+      "source_url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/曆象彙編/曆法典/第039卷"
+    },
+    {
+      "id": "WYG_QING_YUAN56",
+      "kind": "page_image_visual",
+      "date_label": "清文渊阁四库本",
+      "family": "Yuan Shi Qing Siku",
+      "scope": "元史56",
+      "solar_label": "塔什干",
+      "lunar_label": "塔實罕",
+      "seen_target_glyph": true,
+      "source_url": "https://hhl.cnkgraph.com/Book/2440/KR2a0036_056"
+    },
+    {
+      "id": "KYOTO_MING_RB00031730",
+      "kind": "book_catalog_only",
+      "date_label": "洪武序，嘉靖至万历补刊混叶",
+      "family": "Yuan Shi Ming",
+      "scope": "第11册卷56至59",
+      "solar_label": null,
+      "lunar_label": null,
+      "seen_target_glyph": false,
+      "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00031730?page=1342"
+    }
+  ],
+  "external_mechanisms": [
+    {
+      "id": "QIANLONG_1781",
+      "kind": "official_memorial_transcription",
+      "scope": "元史210卷系统改译进呈",
+      "date": "1781",
+      "proof_level": "system-wide; NOT yuan56 glyph",
+      "source_url": "https://daizhige.org/史藏/别史/纂修四库全书档案.html"
+    },
+    {
+      "id": "QIANLONG_1790",
+      "kind": "official_memorial_transcription",
+      "scope": "武英殿板片挖改、刷样与再校; 具体涉哪张元史56叶未知",
+      "date": "1790",
+      "proof_level": "edition procedure; NOT yuan56 glyph",
+      "source_url": "https://oscarsun72spread.blogspot.com/2010/05/2221-2222-2223-2224-2225-2226-2227-2228.html"
+    },
+    {
+      "id": "JINSHI_2016",
+      "kind": "modern-edition-study",
+      "scope": "金史书板挖改实证",
+      "date": "2016",
+      "proof_level": "same Qing revision practice only; NOT Yuan56",
+      "source_url": "https://nclfile.ncl.edu.tw/files/201609/9b4ae0d8-d138-4c42-be76-720203b85716.pdf"
+    }
+  ],
+  "rejected_claims": [
+    "1726铜活字卷39两条原叶已亲目",
+    "京都明刻卷56双位置已亲目",
+    "1790奏片直接证明《元史》56某叶被挖改",
+    "清改译制度已证明1220年代庚午历换测站"
+  ],
+  "next_target": "第113册PDF中卷39两处条文的可辨预览页码+铜印实字，京都明刻卷56两处及版心"
+}
