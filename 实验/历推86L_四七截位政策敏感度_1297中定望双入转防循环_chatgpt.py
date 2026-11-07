@@ -100,8 +100,12 @@ def frozen_1297_mean():
             jdn=JDN_ANCHOR+m//D-ref//D
             if julian_from_jdn(jdn)==(1297,10,2):
                 matches.append(m)
-    assert len(matches)==1
-    m=matches[0]
+    # 61L scans sliding year windows; adjacent windows may return the SAME
+    # astronomical mean moon more than once. Deduplicate by exact ancient integral.
+    # For 1297-10-02, windows 1297(k=10) and 1298(k=-2) coincide.
+    unique=set(matches)
+    assert len(matches)==2 and len(unique)==1
+    m=next(iter(unique))
     assert m==F(77460911958705,2)
     return m
 
