@@ -19,12 +19,8 @@ W = (
     Evidence("日本内阁文库别000-0001雍正铜活字", "COPPER_JAPAN", True, None, None, False, False),
     Evidence("故宫博物院雍正铜活字", "COPPER_BEIJING", True, None, None, False, False),
     Evidence("明内府抄本元史第61册误索引", "MING_PALACE_COPY", True, 57, 169, True, False),
-    Evidence("国立国会图书馆明洪武元史嘉靖补版候选", "HONGWU_NCL", True, None, None, False, False),
+    Evidence("台湾国家图书馆洪武刊嘉靖南监修补本候选", "HONGWU_NCL", True, None, None, False, False),
 )
-# Note: "国立国会图书馆" is not the owner of Taiwan's NCL; see 112L correction below.
-W = tuple(replace(w, name="台湾国家图书馆洪武刊嘉靖南监修补本候选")
-          if w.family == "HONGWU_NCL" else w for w in W)
-
 def eligible_original_note(w: Evidence) -> bool:
     return bool(w.edition_verified and w.observed_total_volume == 57
                 and w.target_leaf_read and w.note_on_target_leaf_read)
