@@ -3,7 +3,8 @@
 """历推104L：1181《金史》经望戊子→望日丁亥的“日出分退日”检验。
 金史21 冬至/小寒日出分表与每日陟降 https://zh.wikisource.org/zh-hant/金史_(四庫全書本)/卷021
 金史22 求朔弦望定日：“定弦望小餘在日出分以下者，退一日。”
-金史22 求月食定用分：“與三十分相減相乘”，103L旧代码误用35，今已更正为30。
+106L源证更正：四库电子本“與三十五分”，通行电子本“與三十分”；
+两路并列，不能称35系误用。其他古钟与原印问题未解。
 所有输出只属传世金历电子表条件复算，未解决古钟地点/定朔月序整套历史实用性。
 不以1181现代NASA/Swiss结果拟合历元。作者ChatGPT-Web；2026-11-08
 """
@@ -15,8 +16,8 @@ L=F(154445)
 EPOCH_1180=88639656
 P_TURN=F(1441106066,10000)
 P_NODE=F(1423199368,10000)
-R_WINTER=F(156790,100)
-R_XIAOHAN=F(155716,100)
+R_WINTER=F(156792,100)   # 四库电子冬至“九十二”
+R_XIAOHAN=F(155752,100) # 四库电子小寒“五十二”；原104L写为1557.16是误读
 SOL0=F(194864,10000)
 SOL_DECAY=F(19,100)
 
@@ -91,8 +92,11 @@ def main():
     assert 0<max_fan<D/4
     max_fixed=max_fan+max_fan**2*4/F(100000)
     half=mag*(30-mag)*2100/speed
+    half_35=mag*(35-mag)*2100/speed
     first,last=max_fixed-half,max_fixed+half
+    first_35,last_35=max_fixed-half_35,max_fixed+half_35
     assert first<fixed_mean_rem<max_fixed<last<R_XIAOHAN
+    assert first_35<fixed_mean_rem<max_fixed<last_35<R_XIAOHAN
     assert abs(mag-F("5.931060024347367"))<F(1,10**11)
     assert abs(max_fixed-F("1180.245724298"))<F(1,10**9)
 
@@ -112,7 +116,8 @@ def main():
     print("定望 at least",float(closest_margin/60),
           "min before sunrise under original Jin sunrise table")
     print("月食 初亏",clock(first),"食甚",clock(max_fixed),"复圆",clock(last))
-    print("OLD LIMIT (35) ERRONEOUS; CORRECT LIMIT (30):",float(half),"古分")
+    print("TEXT_VARIANT: lunar H30",float(half),"vs H35",float(half_35),"古分")
+    print("H35 初亏",clock(first_35),"复圆",clock(last_35))
     print("Physical eclipse remains day index24 戊子; nominal calendar 望日 index23 丁亥.")
     print("NO proof of Song/Goryeo using identical rule; geographic sunrise and monthly date book remain open.")
 
