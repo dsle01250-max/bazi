@@ -8,7 +8,7 @@
 外参 NASA #07676 (TT) 和 Swiss Ephemeris (UT)；
 注意四库系电子表未由原影印逐字核定，古历时钟零点未有独立史证。
 作者：ChatGPT-Web；2026-11-08。
-104L勘误：原103L误用35-M，金史22原文“三十分”，改用30-M；初亏/复圆更新。
+104L使用通行本30；106L发现四库本原文为35，故不能宣布35为虚构或30为定本。现在并列计算H30/H35，原影印字形未校。
 食分/食甚与前一版本相同。旧错误值留Git历史可追溯，禁止再引用旧接触时刻。
 """
 from fractions import Fraction as F
@@ -79,9 +79,12 @@ def event(year, lunar_period):
     assert F(1700)<near<F(5100), "partial eclipse"
     magnitude=(F(5100)-near)/340
     # Partial eclipse contact intervals, source Jin Shi 22 月食定用分
-    half_duration=magnitude*(30-magnitude)*2100/speed
+    half_duration=magnitude*(30-magnitude)*2100/speed # 通行本 H30
+    half_duration_35=magnitude*(35-magnitude)*2100/speed # 四库电子本 H35
     first=fixed-half_duration
     last=fixed+half_duration
+    first_35=fixed-half_duration_35
+    last_35=fixed+half_duration_35
     return locals()
 
 def test():
@@ -118,12 +121,14 @@ def test():
     last_s=float(x['last']*86400/D)
     assert 1035<float(first_s-float((u1_ut+Z_OLD)%86400))<1036
     assert 248<float(last_s-float((u4_ut+Z_OLD)%86400))<249
-    print("104L correction: duration uses 30-M, not 35-M")
+    assert x['first_35'] < x['first'] and x['last_35'] > x['last']
+    print("106L TEXT_VARIANT: lunar duration H30 (通行) versus H35 (四库), NOT definitive correction")
     print("1220 regression PASS: 食分",float(old["magnitude"]), "食甚定余",float(old["fixed"]))
     print("1181 inputs PASS: 经望小余",float(x["mean_rem"]),"入转第",x['lunar_n']+1,
           "日 / 月朓",float(x['moon']),"冬至朒",float(x['sun']))
     for k in ["correction","ingress","near","magnitude","fan","fixed","half_duration"]:
         print("1181",k, f"{float(x[k]):.9f}")
+    print("H35 first/last",old_clock(x["first_35"]),old_clock(x["last_35"]))
     print("1181 mean",old_clock(x['mean_rem']),
           "定望",old_clock(x['phase_fixed']),
           "初亏",old_clock(x['first']),
