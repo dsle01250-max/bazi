@@ -54,7 +54,7 @@ assert abs(float((JIAO_MIDDLE-r["p_fixed"])/D)-7.44798837459079)<1e-10
 assert abs(float(r["small_cont"]-ADVANCE_LIMIT)-14.622199034906636)<1e-9
 assert abs(float(r["small_lin"]-ADVANCE_LIMIT)-14.592583907659275)<1e-9
 
-# Explicitly CONDITIONAL magnitude bound for the three additional food
+# Explicitly CONDITIONAL magnitude bound for the three additional eclipse
 # corrections (气/刻/时三差), not a full reproduction of their ancient rounding.
 # Assumes solar phase input 0<=q<=half heavenly revolution, and the
 # day-time ratios are in their normal [0,1] or [0,6015/3700.5] ranges.
