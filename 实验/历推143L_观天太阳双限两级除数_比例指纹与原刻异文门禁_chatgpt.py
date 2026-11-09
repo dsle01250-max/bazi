@@ -81,21 +81,32 @@ TROPICAL_UNITS=F(4393880)
 PRECESSION_UNITS=F(15457,100)
 assert SIDEREAL_UNITS - TROPICAL_UNITS == PRECESSION_UNITS
 assert F(365) < TROPICAL_UNITS/D < SIDEREAL_UNITS/D < F(366)
-PRECESSION_ARCSEC_YEAR = PRECESSION_UNITS*F(3600)/D
-assert F(46) < PRECESSION_ARCSEC_YEAR < F(47)
-# Original calendar algorithm uses 岁差×积年 then 统法除 as a star-lodge angle;
-# this is distinct from using seasonal solar longitude at each year's equinox.
-def conditioned_precession_deg(years):
+# Songshi's "周天度" is ~365.2564 ANCIENT degrees for a full turn, not 360°.
+# Use scale modern_deg_per_ancient_deg=360/(SIDEREAL_UNITS/D).
+CIRCLE_ANCIENT_DEGREES=SIDEREAL_UNITS/D
+MODERN_DEG_PER_ANCIENT_DEG=F(360)/CIRCLE_ANCIENT_DEGREES
+PRECESSION_ANCIENT_DEG_YEAR=PRECESSION_UNITS/D
+PRECESSION_MODERN_ARCSEC_YEAR=PRECESSION_ANCIENT_DEG_YEAR*MODERN_DEG_PER_ANCIENT_DEG*F(3600)
+assert F(45) < PRECESSION_MODERN_ARCSEC_YEAR < F(46)
+assert abs(float(PRECESSION_MODERN_ARCSEC_YEAR)-45.58970049250204)<1e-10
+assert abs(float(E_A*MODERN_DEG_PER_ANCIENT_DEG)-2.365325825263361)<1e-12
+assert abs(float(E_B*MODERN_DEG_PER_ANCIENT_DEG)-2.365496822980008)<1e-12
+# The original calendar applies 岁差×积年 then 统法除 to STAR-LODGE ancient degrees;
+# seasonal solar longitude does not require redundant sidereal-precession shifting.
+def conditioned_precession_ancient_deg(years):
     assert years >= 0
     return (PRECESSION_UNITS*years % SIDEREAL_UNITS)/D
-assert conditioned_precession_deg(0)==0
-assert conditioned_precession_deg(1000)==PRECESSION_UNITS*1000/D
+def conditioned_precession_modern_deg(years):
+    return conditioned_precession_ancient_deg(years)*MODERN_DEG_PER_ANCIENT_DEG
+assert conditioned_precession_ancient_deg(0)==0
+assert conditioned_precession_ancient_deg(1000)==PRECESSION_UNITS*1000/D
 
 # No 1097/1103 historical dates appear anywhere in this pure-parameter test.
 if __name__=="__main__":
     print("HALF_YEAR A+B",float(EARLY),"+",float(LATE),"=",float(HALF_YEAR))
-    print("E peak A/B (degrees)",float(E_A),float(E_B),
+    print("E peak A/B (ANCIENT degrees)",float(E_A),float(E_B),
           "seam abs difference",float(abs(E_A-E_B)))
+    print("E peak A/B (MODERN degrees)",float(E_A*MODERN_DEG_PER_ANCIENT_DEG),float(E_B*MODERN_DEG_PER_ANCIENT_DEG))
     print("S peak A/B (ancient parts)",float(S_A),float(S_B),
           "seam difference",float(abs(S_A-S_B)),
           "seconds",float(abs(S_A-S_B)*F(86400)/D))
@@ -105,6 +116,8 @@ if __name__=="__main__":
           float(S_A/retreat_at_peak))
     print("岁周/周天分/岁差 exact",float(TROPICAL_UNITS),float(SIDEREAL_UNITS),float(PRECESSION_UNITS))
     print("年长回归/恒星 (days)",float(TROPICAL_UNITS/D),float(SIDEREAL_UNITS/D))
-    print("宋术岁差秒/年",float(PRECESSION_ARCSEC_YEAR),"1000年角度",float(conditioned_precession_deg(1000)))
+    print("周天度(ancient degrees per circle)",float(CIRCLE_ANCIENT_DEGREES))
+    print("宋术岁差(ancient degree/year)",float(PRECESSION_ANCIENT_DEG_YEAR))
+    print("宋术岁差(MODERN arcsec/year)",float(PRECESSION_MODERN_ARCSEC_YEAR),"1000年MODERN度",float(conditioned_precession_modern_deg(1000)))
     print("PASS: exact rational two-piece structural fingerprint.")
     print("HISTORICAL LEAF/TRUE SUN REGISTER, INTEGER ROUNDING: UNVERIFIED")
