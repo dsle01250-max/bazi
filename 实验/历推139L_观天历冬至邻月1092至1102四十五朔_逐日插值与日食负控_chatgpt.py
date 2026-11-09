@@ -108,7 +108,11 @@ if __name__=="__main__":
         print(name,"PASS",n-nfail,"/",n,"fails:",failed)
     ex=calc(1096,2)
     assert (ex["mean"],ex["ganzhi"])==("丙戌","丁亥")
-    assert abs(float(ex["margin"])-14.6221990349)<1e-8
+    # 140L erratum: 14.622199 is CONTINUOUS solar f(x), not daily interpolation.
+    # Frozen daily-linear interpolation yields 14.592583907659275 ancient fractions.
+    assert abs(float(ex["margin"])-14.592583907659275)<1e-9
+    ex_cont=calc(1096,2,daily_interpolation=False)
+    assert abs(float(ex_cont["margin"])-14.622199034906636)<1e-9
     print("1097-01-16 JULIAN eclipse-sensitive mismatch:",
           "expected 丙戌, candidate 丁亥, margin古分",float(ex["margin"]),
           "minutes",float(ex["margin"]*1440/D))
