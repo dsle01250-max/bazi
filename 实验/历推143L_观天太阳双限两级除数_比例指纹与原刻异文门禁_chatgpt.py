@@ -73,6 +73,24 @@ assert solar_phase("summer",LATE)==(-E_B,-S_B)
 # it does NOT show what the real historical 退二位 register/decimal position was.
 _,retreat_at_peak=degree_and_accum(EARLY,EARLY,Q_EARLY,T_EARLY,F(1,100))
 assert S_A/retreat_at_peak == 10000
+# Same-source sidereal/tropical clock separation: 周天分-岁周=岁差.
+# Songshi 77: 岁周 4,393,880; 周天分 4,394,034秒57; 岁差 154秒57.
+# In this section 秒57 is 57/100 ancient parts (and D parts per degree).
+SIDEREAL_UNITS=F(439403457,100)
+TROPICAL_UNITS=F(4393880)
+PRECESSION_UNITS=F(15457,100)
+assert SIDEREAL_UNITS - TROPICAL_UNITS == PRECESSION_UNITS
+assert F(365) < TROPICAL_UNITS/D < SIDEREAL_UNITS/D < F(366)
+PRECESSION_ARCSEC_YEAR = PRECESSION_UNITS*F(3600)/D
+assert F(46) < PRECESSION_ARCSEC_YEAR < F(47)
+# Original calendar algorithm uses 岁差×积年 then 统法除 as a star-lodge angle;
+# this is distinct from using seasonal solar longitude at each year's equinox.
+def conditioned_precession_deg(years):
+    assert years >= 0
+    return (PRECESSION_UNITS*years % SIDEREAL_UNITS)/D
+assert conditioned_precession_deg(0)==0
+assert conditioned_precession_deg(1000)==PRECESSION_UNITS*1000/D
+
 # No 1097/1103 historical dates appear anywhere in this pure-parameter test.
 if __name__=="__main__":
     print("HALF_YEAR A+B",float(EARLY),"+",float(LATE),"=",float(HALF_YEAR))
@@ -85,5 +103,8 @@ if __name__=="__main__":
           "difference",float(S_A/E_A-S_B/E_B))
     print("same-register 进二位(×100) vs 退二位(÷100) amplitude ratio",
           float(S_A/retreat_at_peak))
+    print("岁周/周天分/岁差 exact",float(TROPICAL_UNITS),float(SIDEREAL_UNITS),float(PRECESSION_UNITS))
+    print("年长回归/恒星 (days)",float(TROPICAL_UNITS/D),float(SIDEREAL_UNITS/D))
+    print("宋术岁差秒/年",float(PRECESSION_ARCSEC_YEAR),"1000年角度",float(conditioned_precession_deg(1000)))
     print("PASS: exact rational two-piece structural fingerprint.")
     print("HISTORICAL LEAF/TRUE SUN REGISTER, INTEGER ROUNDING: UNVERIFIED")
