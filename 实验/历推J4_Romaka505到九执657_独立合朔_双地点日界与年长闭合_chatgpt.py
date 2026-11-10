@@ -51,7 +51,11 @@ def nearest_index(JD):
 
 def date_hm(swe,JD):
     y,m,d,h=swe.revjul(float(JD),swe.JUL_CAL)
-    return f"{y:04d}-{m:02d}-{d:02d} {int(h):02d}:{int((h%1)*60):02d}"
+    total_min=round(h*60)
+    if total_min>=1440:
+        y,m,d,_=swe.revjul(float(JD)+1/1440,swe.JUL_CAL)
+        total_min-=1440
+    return f"{y:04d}-{m:02d}-{d:02d} {total_min//60:02d}:{total_min%60:02d}"
 
 def physical_phase(swe,jd):
     flag=swe.FLG_MOSEPH
