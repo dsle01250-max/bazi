@@ -45,6 +45,9 @@ def stage_minutes(theta,variant="fraction"):
     """
     theta=F(theta)
     assert 0<=theta<=90
+    if theta==90:
+        # 原文明定“三相更无度分”全六段累计，不能用常段余数覆盖。
+        return F(sum(SEGS))
     i=min(int(theta//15),5)
     base=sum(SEGS[:i])
     rest=theta-F(15*i)
@@ -70,6 +73,8 @@ def month_index(lon):
 
 def verify():
     assert [stage_minutes(F(15*i)) for i in range(7)]==[0,35,67,94,116,129,134]
+    for mode in ('fraction','floor60','literal10'):
+        assert stage_minutes(F(90),mode)==134
     assert accum_year(0,429)==accum_year(0,169)==0
     assert accum_year(57,429)==accum_year(57,169)==20819
     assert accum_year(143,429)==52239 and accum_year(143,169)==52240
