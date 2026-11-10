@@ -39,7 +39,7 @@ def cyc(a,b):
     return (F(a)-F(b)+180)%360-180
 
 def test():
-    assert A==F(12401,60)  # A modulo360: 6相26度41分
+    assert A==F(34001,60)  # 18相26度41分，原数可超过一周；mod360=206°41′
     assert B==F(175,4)     # B: 1相13度45分
     assert A>360 and (A%360)==F(12401,60)
     assert 0 < abs(cyc(A,B)) < 180
