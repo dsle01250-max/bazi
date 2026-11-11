@@ -53,7 +53,7 @@ def tests():
         assert lookup(rows,m,"黑",1)==(expect,),(m,lookup(rows,m,"黑",1))
     for (m,h,d),expect in OBSERVED.items():
         assert lookup(rows,m,h,d)==expect,(m,h,d,lookup(rows,m,h,d),expect)
-    assert lookup(rows,9,"black" if False else "黑",9)==("翼",)
+    assert lookup(rows,9,"黑",9)==("翼",)
     assert lookup(rows,9,"白",9)==("辟",)
     # Fixed initial 胃 anchor: uncorrected 28-day sequence.
     anch=LODGES.index("胃")
