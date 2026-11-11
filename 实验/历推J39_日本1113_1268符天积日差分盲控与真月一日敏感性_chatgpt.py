@@ -100,7 +100,7 @@ def test():
     print("HISTORICAL_STATUS: Feb16 inferred conditional zero, not yet a primary Tang epoch record")
     # Both quoted Japanese natal manuscripts are different witnesses, but
     # their published transcriptions/dated birth conversions are not independent.
-    assert 1268==1268 # edited year Bun'ei 5 戊辰; raw says '六' (textual variant)
+    # 原录文永六 vs 编者校为文永五：文本异文另存，不制造空洞的数值断言。
     # This is the earlier global parameter comparator, not a new ancient witness.
     assert Fraction(83,76)-Fraction(71,65)==Fraction(-1,4940)
     assert Fraction(33,104)-Fraction(46,145)==Fraction(1,15080)
