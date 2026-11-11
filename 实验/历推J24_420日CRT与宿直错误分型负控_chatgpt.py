@@ -8,7 +8,6 @@ No 877 actual row-level error data is available from the accessed abstract.
 from math import gcd, lcm
 
 LODGES=tuple("角 亢 氐 房 心 尾 箕 斗 牛 女 虚 危 室 壁 奎 娄 胃 昴 毕 觜 参 井 鬼 柳 星 张 翼 轸".split())
-STEMS="甲乙丙丁戊己辛庚壬癸"  # overwritten below to avoid mistyped stem index
 STEMS="甲乙丙丁戊己庚辛壬癸"
 BRANCHES="子丑寅卯辰巳午未申酉戌亥"
 ANCHOR=2061016            # 930-10-03 Julian, P4071 己巳/星期日/房日兔
