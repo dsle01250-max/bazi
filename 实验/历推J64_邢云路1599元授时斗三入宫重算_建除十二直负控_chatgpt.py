@@ -29,7 +29,7 @@ def main():
     assert other_mansion_deltas=={"Yuan_Ming_Nu":Q("0.0253"),
                                   "Yuan_Ming_Wei":Q("-0.0324")}
     assert jianchu("寅","寅")=="建" and jianchu("寅","卯")=="除"
-    assert [jianchu("寅",b) for b in BRANCHES]==["收","开","闭","建","除","满","平","定","执","破","危","成"]
+    assert [jianchu("寅",b) for b in BRANCHES]==["开","闭","建","除","满","平","定","执","破","危","成","收"]
     for m in BRANCHES:
         assert len(set(jianchu(m,d) for d in BRANCHES))==12
         assert jianchu(m,m)=="建"
