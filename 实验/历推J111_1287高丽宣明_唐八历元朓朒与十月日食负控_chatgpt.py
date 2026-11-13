@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """J111 E1: 1287 Goryeo Xuānming 唐八 epoch-vs-plain and table approximation.
+J112 correction: original k12 NOV06/DingSi assertion was wrong; recomputed formula
+has k12 NOV07/WuWu. Keep source limitations and J112 dedicated regression.
 Primary E2 inputs: Goryeosa 50, Xin Tang Shu 30a, Goryeosa 30 and 47.
 This is NOT complete historical Xuānming rounding/advance-new-moon
 or a reproduction of the eclipse circumstances at Kaesong.
@@ -104,7 +106,7 @@ def main():
     rows=[predict(tang,k) for k in (3,4,5,6,7,12)]
     for k,day,g in ((5,(1287,4,15),"壬辰"),
                     (7,(1287,6,13),"辛卯"),
-                    (12,(1287,11,6),"丁巳")):
+                    (12,(1287,11,7),"戊午")):
         got=next(r for r in rows if r["k"]==k)
         assert got["approx_julian"]==day and got["ganzhi"]==g
     assert gz(julian_jdn(1287,11,7))=="戊午"
@@ -112,7 +114,7 @@ def main():
     assert from_jdn(tang["winter"]//1)==(1286,12,15)
     assert tang["N"]-literal["N"]==8
     print(json.dumps({
-       "test":"J111_E1_XUANMING_PIECEWISE_TWO_PASS_ONE_FAIL",
+       "test":"J111_E1_XUANMING_PIECEWISE_THREE_PASS_RECALCULATED",
        "tang_epoch":tang["N"],"goryeo_literal_epoch":literal["N"],
        "tang_winter":from_jdn(tang["winter"]//1),
        "goryeo_literal_winter":from_jdn(literal["winter"]//1),
