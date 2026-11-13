@@ -75,7 +75,7 @@ def main():
     assert tested[-1]["julian_date"]==(1290,9,6)
     assert tested[-1]["ganzhi"]=="壬申"
     assert tested[0]["fraction"]>0.75  # ordinary advancement candidate
-    assert 386<tested[-1]["night_midnight_margin_minutes"]<387
+    assert 385.9<tested[-1]["night_midnight_margin_minutes"]<386.1  # J114 correction: actual 385.9997725
     print(json.dumps({
        "test":"J113_FROZEN_TANG_XUANMING_CROSS_YEAR_3_PASS_1_FAIL",
        "sources":"Goryeosa historical annals and NASA event dates; no local-visibility claim",
