@@ -100,7 +100,7 @@ def main():
     literal=source_epoch(YUAN_GORYEO_LITERAL_822,(1287,1,2))
     tang=source_epoch(YUAN_TANG_822,(1286,12,15))
     assert literal["winter_register"] == Q(455625,10000)
-    assert tang["winter_register"] == Q(2311645,84000)
+    assert tang["winter_register"] == Q(231165,8400)  # 27.519642857; dated 1286-12-15
     rows=[predict(tang,k) for k in (3,4,5,6,7,12)]
     for k,day,g in ((5,(1287,4,15),"壬辰"),
                     (7,(1287,6,13),"辛卯"),
