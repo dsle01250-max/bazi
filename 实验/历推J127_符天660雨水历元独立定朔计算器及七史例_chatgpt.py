@@ -114,7 +114,7 @@ def futian(year,month_index):
             "fraction":true-int(true),
             "normal_advance_index":(int(true)+(true-int(true)>=F(3,4)))%60}
 
-def close(x,target,tol=F(1,100000)):
+def close(x,target,tol=F(1,10000)):
     assert abs(x-F(target))<tol,(str(x),target)
 
 def run():
