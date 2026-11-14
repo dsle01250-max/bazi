@@ -23,7 +23,7 @@ def date(j):
 def gz(j):return GZ[(58+j-jdn(1287,1,15))%60]
 def intr(arr,x):
  n=x//1;f=x-n
- assert 0<=n<13,"14th day branch not implemented"
+ assert 0<=n<len(arr)-1, (n,len(arr))  # J123: SUN=24 segments; ADV/RET=13
  return F(arr[n])+(arr[n+1]-arr[n])*f
 N0=ORIGIN_822+1287-822
 W0=F(jdn(1286,12,15))+(F((N0*44055)%(60*T),T)%1)
