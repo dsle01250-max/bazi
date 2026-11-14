@@ -4,7 +4,7 @@
 Japanese lunar-month holdout. Source: Goryeosa 50, Gujin Tushu Jicheng vol 15,
 Li Yong & Zhang Peiyu (1996), NAOJ Koyomi.
 E1 exact Fraction; E2 historical electronic source / modern reconstruction.
-1018 out-of-time holdout FAILS for the frozen J114 local bridge. Neither the
+J124 correction: 1018 holdout matches Julian date after fixing NAOJ label. Neither the
 ancient Xuānming original nor a full official Japanese model was reconstructed.
 """
 from fractions import Fraction as F
@@ -118,25 +118,29 @@ def seven_regression():
             "predictions":predictions}
 
 def japan_1018_holdout():
+    # J124 correction: NAOJ 1018 historical dates are Julian, not
+    # proleptic Gregorian; the earlier 6-day negative control was fictitious.
     pred=frozen_model(1018,12,100)
-    naoj_new_moon_greg=(1018,11,10)
-    actual_official_greg=(1018,11,11)
-    assert pred["julian"]==(1018,11,10)
+    naoj_new_moon_jul=(1018,11,10)
+    official_first_jul=(1018,11,11)
+    assert pred["julian"]==naoj_new_moon_jul
     assert pred["gregorian"]==(1018,11,16)
-    assert pred["_abs_jdn"]-jdn_greg(*naoj_new_moon_greg)==6
-    assert pred["_abs_jdn"]-jdn_greg(*actual_official_greg)==5
-    return {"input_mode":"J114 frozen year=1018 k=12, p100, dynamic solar interpolation fix only",
-            "model_julian":pred["julian"],"model_proleptic_gregorian":pred["gregorian"],
-            "model_local_fraction_uninterpreted":pred["day_fraction"],
-            "naoj_reconstructed_lunar_conjunction_gregorian":naoj_new_moon_greg,
-            "japan_documented_month_start_gregorian":actual_official_greg,
-            "prediction_minus_naoj_calendar_days":6,
-            "prediction_minus_month_start_calendar_days":5,
-            "external_out_of_time_validation":"FAIL_FOR_FROZEN_J114_BRIDGE",
-            "not_claimed":"NOT full ancient Xuanming, NOT 1287 administrative cause"}
+    assert pred["_abs_jdn"]-jdn_jul(*naoj_new_moon_jul)==0
+    assert pred["_abs_jdn"]-jdn_jul(*official_first_jul)==-1
+    return {"input_mode":"J114 frozen 1018 k12 P100, solar array guard repaired",
+            "calendar_convention":"NAOJ before 1582-10-15 = Julian",
+            "model_julian":pred["julian"],
+            "model_proleptic_gregorian":pred["gregorian"],
+            "model_fraction_origin_unverified":pred["day_fraction"],
+            "naoj_xuanming_conjunction_julian":naoj_new_moon_jul,
+            "japan_historical_month_start_julian":official_first_jul,
+            "prediction_minus_naoj_calendar_days":0,
+            "prediction_minus_month_start_calendar_days":-1,
+            "J123_six_day_negative_control":"RETRACTED_AT_J124_WRONG_CALENDAR",
+            "not_claimed":"Not fully restored ancient calendar, not proof of 1287 bureaucracy"}
 
 def run():
-    return {"check":"J123_ANNUAL_CLOSURE_REPAIRED_REGRESSION_AND_1018_NEGATIVE_HOLDOUT",
+    return {"check":"J123_CORRECTED_J124_JULIAN_REGRESSION_AND_1018_HOLDOUT",
             "annual":annual_closure(),
             "J114_regression":seven_regression(),
             "japan_1018":japan_1018_holdout(),
@@ -144,7 +148,7 @@ def run():
             "qi_seconds_actual_register":"OPEN",
             "original_J114_legacy_assert":"FIXED_IN_J123_COMMIT",
             "ancient_full_daily_rates":"NOT_RESTORED",
-            "J124_ledger_model":"NOT_IMPLEMENTED",
+            "J124_ledger_model":"IMPLEMENTED_IN_COMPANION_SCRIPT",
             "remote_CI":"NOT_RUN"}
 if __name__=="__main__":
     print(json.dumps(run(),ensure_ascii=False,indent=2))
