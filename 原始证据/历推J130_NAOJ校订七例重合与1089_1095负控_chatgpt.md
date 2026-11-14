@@ -3,7 +3,7 @@
 
 ## 官方出处（本轮直接读网页文字）
 - 日本国立天文台历计算室「暦Wiki/太陰太陽暦/日本の暦日データベース」
-  https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5B9.html
+  https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5BFA5D9A1BCA5B9.html
   文本声明宣明历按常规进朔计算后，再依《日本暦日原典》等史料校订；人为原因包括「四大回避」「朔旦冬至」「385日回避」等。校订表是现代历日数据库的出版/编辑记录，不是古代历官原始政令；一些项目原因栏空白（须标未注明，不能自填理由）。
 - NAOJ《日本の暦日データベース》 
   https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/caldb.cgi

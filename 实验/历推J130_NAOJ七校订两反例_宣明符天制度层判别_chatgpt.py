@@ -21,7 +21,7 @@ from fractions import Fraction as F
 import json
 
 BASE=Path(__file__).resolve().parent
-NAOJ_SOURCE="https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5B9.html"
+NAOJ_SOURCE="https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5BFA5D9A1BCA5B9.html"
 def load(name,path):
     spec=importlib.util.spec_from_file_location(name,BASE/path)
     if spec is None or spec.loader is None:raise RuntimeError(path)
