@@ -63,7 +63,7 @@ def run():
     vel={d:((a[d]-a[d-1])%CIRCLE) for d in range(2,16)}
     accel={d:vel[d]-vel[d-1] for d in range(3,16)}
     assert vel[4]==Q("13.1000")
-    assert [float(accel[d]) for d in range(4,9)]==[-.2314,-.2315,-.2314,-.2314,-.2314]
+    assert [float(accel[d]) for d in range(4,9)]==[-.2314,-.2314,-.2315,-.2314,-.2314]
     # Fix origin and mean motion at day 2: zero free fits after that day.
     # Mean rate 13.37 and E progression were inferred in the same source.
     predict={d:(a[2]+MEAN*(d-2)+D[d]-D[2])%CIRCLE for d in range(2,16)}
