@@ -10,8 +10,7 @@ NAOJ early-shift corrections (1089,1095) are NEGATIVE controls for the claim
 predict the uncorrected civil date in both negative cases.
 1089 Xuanming xuan k=3 (not k=2) because its first month is one lunation
 later than the naive winter-origin bridge; confirm dates and Ganzhi.
-Data: https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5B9A1BCA5B9.html
-Correct NAOJ URL (above conceptual label may not resolve): use NAOJ_SOURCE.
+Data (NAOJ official correction wiki): https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5BFA5D9A1BCA5B9.html
 Evidence E1 reproducible arithmetic, E2 NAOJ contemporary editorial table,
 NOT original 10th-c official orders, NOT E3 blind trial or E5 adoption.
 """
