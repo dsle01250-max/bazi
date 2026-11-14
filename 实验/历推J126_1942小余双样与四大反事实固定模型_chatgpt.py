@@ -27,11 +27,11 @@ ADV=(0,830,1556,2162,2633,2970,3172,3218,3136,2912,2546,2037,1394,646)
 RET=(0,820,1556,2154,2618,2947,3142,3188,3106,2881,2515,2014,1386,646)
 OGAWA={(1018,12):F(743,1000),(1026,11):F(721,1000)}
 FUTIAN_SECONDARY={
-    (1018,12):{"xuanming":"己丑","futian":"庚寅","historical":"庚寅"},
-    (1026,11):{"xuanming":"癸卯","futian":"甲辰","historical":"甲辰"},
-    (1034,10):{"xuanming":"丁巳","futian":"戊午","historical":"戊午"}}
-# The 1034 index k=10 above is a documentary-only label placeholder,
-# not a calculation-index assignment; never call raw_moon for it.
+    (1018,"十月"):{"xuanming":"己丑","futian":"庚寅","historical":"庚寅"},
+    (1026,"九月"):{"xuanming":"癸卯","futian":"甲辰","historical":"甲辰"},
+    (1034,"八月"):{"xuanming":"丁巳","futian":"戊午","historical":"戊午"}}
+# Documentary month labels only; no guessed numerical new-moon index
+# for 1034, which J126 does not calculate.
 
 def jul_jdn(y,m,d):
     a=(14-m)//12; yy=y+4800-a; mm=m+12*a-3
@@ -140,8 +140,8 @@ def run():
         "period_950_to_1300_different_lunar_starts_claimed":404,
         "historical_months_matching_futian_claimed":7,
         "of_which_four_big_claimed":3,
-        "three_examples":[dict(year=y,month=("十月" if y==1018 else "九月" if y==1026 else "八月"),
-                               **d) for (y,_),d in FUTIAN_SECONDARY.items()],
+        "three_examples":[dict(year=y,month=label,**d)
+                               for (y,label),d in FUTIAN_SECONDARY.items()],
         "historical_selection_proven":False
       },
       "E3_strict_prespecified_blind_test":"NOT_PERFORMED",
