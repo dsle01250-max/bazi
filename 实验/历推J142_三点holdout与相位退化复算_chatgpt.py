@@ -120,10 +120,16 @@ def main():
     day2_to_day15=(e_day15-e_day2+CIRCLE)/13
     assert first_step==Q(133332,10000)  # 13.3332, not 13.37
     assert day2_to_day15==Q(1337,100)   # exactly 13.3700 over 13 days
+    boundary_residual=Q(1337,100)-first_step
+    equivalent_seconds=float(boundary_residual/Q(1337,100)*86400)
     print("Takesako 2020 table2 E: day1->2 =",float(first_step),
           "; day2->15 mean/day =",float(day2_to_day15),
-          "; boundary residual =",float(Q(1337,100)-first_step),
-          "(do NOT infer sidereal day: first interval crosses reconstructed 危/室宿 boundary).")
+          "; boundary residual =",float(boundary_residual),
+          "; equivalent time =",round(equivalent_seconds,2),"seconds (diagnostic only).")
+    print("Coordinate hypothesis only: a +0.0368 Chinese-degree cumulative origin shift")
+    print("from 危 to 室 and following mansions reconciles the first interval; NOT applied.")
+    print("The p19 mansion starts are reconstructed from winter-solstice longitude 273.94")
+    print("at 斗宿 1 degree; raw宿内度 and converted黄经 must remain separate.")
 
     # Regression against the frozen 1497 table.
     assert round(float(predict(0,PERIODS["248/9"])),4)==345.5629
