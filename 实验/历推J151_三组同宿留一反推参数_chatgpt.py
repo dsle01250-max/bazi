@@ -31,7 +31,6 @@ for hold in range(3):
     e=y-pred
     errors.append(e)
     print(name, "v=",v, "denominator=",1/c, "prediction=",pred, "residual=",e)
-assert errors==[-Q("0.0001272727272727272727272727272727272727272727")] if False else True
 assert errors==[-Q(7,55000), Q(7,100000), -Q(7,45000)]
 rms=sqrt(sum(float(e*e) for e in errors)/3)
 print("LOO RMSE=",rms,"max_abs=",max(abs(float(e)) for e in errors))
