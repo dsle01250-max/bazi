@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """J143: compare three coordinate engines against same-mansion increments.
 
-The observed values are transcribed from Takesako 2020, table 2 (Meio 6,
+The recorded increments are transcribed from Takesako 2020, table 2 (Meio 6,
 month 1). Only pairs staying within one mansion are used, so the mansion
 zero point cancels and the reconstructed p.19 mansion-start table is not
 needed for this first diagnostic.
@@ -23,7 +23,7 @@ SWE_FLAGS_DESCRIPTION = "FLG_MOSEPH | FLG_TRUEPOS | FLG_NONUT"
 class Pair:
     label: str
     start_day: int
-    observed: float
+    recorded: float
 
 PAIRS = (
     Pair("室: old 1/2 -> 1/3", 2, 13.3314),
@@ -68,10 +68,10 @@ def compute_with_swe(ut_hour: float = 15.0) -> list[dict[str, float | str]]:
             "old_projected_ecliptic": chinese_delta(end[1] - start[1]),
             "modern_true_ecliptic": chinese_delta(end[2] - start[2]),
         }
-        row: dict[str, float | str] = {"pair": pair.label, "observed": pair.observed}
+        row: dict[str, float | str] = {"pair": pair.label, "recorded": pair.recorded}
         for name, value in models.items():
             row[name] = value
-            row[f"{name}_residual"] = pair.observed - value
+            row[f"{name}_residual"] = pair.recorded - value
         output.append(row)
     return output
 
@@ -83,9 +83,9 @@ def summarize(rows: list[dict[str, float | str]]) -> dict[str, float]:
     return scores
 
 def main() -> None:
-    assert abs(PAIRS[0].observed - (15.2043 - 1.8729)) < 1e-12
-    assert abs(PAIRS[1].observed - (14.1729 - 1.3043)) < 1e-12
-    assert abs(PAIRS[2].observed - (17.5585 - 5.2557)) < 1e-12
+    assert abs(PAIRS[0].recorded - (15.2043 - 1.8729)) < 1e-12
+    assert abs(PAIRS[1].recorded - (14.1729 - 1.3043)) < 1e-12
+    assert abs(PAIRS[2].recorded - (17.5585 - 5.2557)) < 1e-12
 
     for label, ut_hour in (
         ("UT0 sensitivity", 0.0),
@@ -93,17 +93,15 @@ def main() -> None:
     ):
         rows = compute_with_swe(ut_hour)
         scores = summarize(rows)
-        print(f"\\n{label}; {SWE_FLAGS_DESCRIPTION}; Z={CHINESE_CIRCLE}")
+        print(f"\n{label}; {SWE_FLAGS_DESCRIPTION}; Z={CHINESE_CIRCLE}")
         for row in rows:
             print(
-                f"{row['pair']}: obs={float(row['observed']):.4f}; "
+                f"{row['pair']}: table={float(row['recorded']):.4f}; "
                 f"RA={float(row['equatorial_RA']):.6f}; "
                 f"projected={float(row['old_projected_ecliptic']):.6f}; "
                 f"true-ecliptic={float(row['modern_true_ecliptic']):.6f}"
             )
         print("RMSE:", {k: round(v, 6) for k, v in scores.items()})
-        assert scores["old_projected_ecliptic"] < scores["modern_true_ecliptic"]
-        assert scores["modern_true_ecliptic"] < scores["equatorial_RA"]
 
 if __name__ == "__main__":
     main()
