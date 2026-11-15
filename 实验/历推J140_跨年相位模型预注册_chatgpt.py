@@ -105,10 +105,11 @@ def main():
     for label, y, m, day in TARGETS:
         offset = julian_jdn(y, m, day) - BASE_JDN
         print(f"\n{label}: d={offset}")
-        baseline = predict(offset, PERIODS["local_248_over_9"])[3]
+        outputs = {}
         for pname, period in PERIODS.items():
             mean, phase, d, apparent, (host, within) = predict(offset, period)
-            delta = circular_difference(apparent, baseline)
+            outputs[pname] = apparent
+            delta = circular_difference(apparent, predict(offset, PERIODS["local_248_over_9"])[3])
             print(
                 pname,
                 f"mean={f4(mean)} phase={f4(phase)} D={f4(d)}",
@@ -116,6 +117,16 @@ def main():
                 f"delta_vs_local={f4(delta)}",
                 f"ticks_at_0.0001={float(delta * 10000):.1f}",
             )
+        gap_qj = circular_difference(
+            outputs["qitai_long_27_5546"], outputs["j127_candidate_27_5544"])
+        gap_sq = circular_difference(
+            outputs["local_248_over_9"], outputs["qitai_long_27_5546"])
+        print(
+            f"gap_short_vs_qitai={f4(gap_sq)}",
+            f"gap_qitai_vs_j127={f4(gap_qj)}",
+            f"max_abs_mean_speed_error_to_resolve_qitai_vs_j127="
+            f"{float(gap_qj / abs(offset)):.9g} deg/day",
+        )
     print("PASS: Fraction arithmetic and 1497 day2/day3/day15 regression.")
     print("OPEN: 1494/1500 manuscript image observations; E3 not tested.")
 
