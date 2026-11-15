@@ -48,6 +48,9 @@ n=X.N_822+1018-822
 winter=X.winter(1018)
 leap=((n%248057)*91371)%248057
 mean=winter-Q(leap,T)+12*X.M
+# Inherited J114/J125 phase: ORIGIN_822=7070138. J124 validates the
+# winter-solstice modulo/day bridge, but not an independently dated lunar
+# apogee. Treat absolute anomalistic phase and segment selection as conditional.
 phase=((Q(n*3068055-leap)%(X.P*T))/T+12*(X.M-X.P))%X.P
 assert phase>X.P/2
 lunar_elapsed=phase-X.P/2
@@ -206,6 +209,10 @@ out={
  "remaining_difference_to_ogawa_minutes":float(final_residual),
  "margin_to_0_75_minutes":float(threshold_margin),
  "ogawa_three_decimal_rounding_uncertainty_minutes":0.72,
+ "phase_origin_inherited_from_J114_ORIGIN_822_7070138":True,
+ "phase_origin_independently_anchored_to_historical_apogee":False,
+ "lunar_segment_selection_conditional_on_phase_origin":True,
+ "xuanming_anomalistic_month_starts_at_apogee_per_Li_Zhang_1996":True,
  "ogawa_1942_part_I_read":False,
  "full_ancient_53_day_lunar_algorithm_reproduced":False,
  "historical_1018_algorithm_attribution_proven":False,
