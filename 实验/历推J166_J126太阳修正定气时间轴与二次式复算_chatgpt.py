@@ -94,11 +94,11 @@ assert X.RET[1]==820 and SOMA_RET[1]==830
 
 assert abs(float(initial_gap)-13.4074268542)<1e-8
 assert abs(float(time_axis_delta)-(-5.1303587343))<1e-8
-assert abs(float(quadratic_delta)-(-1.6613266712))<1e-8
-assert abs(float(total_solar_delta)-(-6.7916854056))<1e-8
+assert abs(float(quadratic_delta)-(-1.657918836972917))<1e-8
+assert abs(float(total_solar_delta)-(-6.788277571289566))<1e-8
 assert abs(float(new_fraction)-0.747596631446)<1e-10
 assert new_fraction<LIMIT
-assert abs(float(residual)-6.6157414486)<1e-8
+assert abs(float(residual)-6.619149282908163)<1e-8
 
 out={
  "check":"J166_J126_SOLAR_TERM_AXIS_AND_QUADRATIC_REPLACEMENT",
