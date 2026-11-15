@@ -11,7 +11,7 @@
    https://fomalhautpsa.sakura.ne.jp/Science/OgawaKiyohiko/senmyoreki.pdf
    本轮web open不可访问；未取到正文。
 4. **排除误认：** 小川著作集《古天文・暦日の研究：天文学で解く歴史の謎》，皓星社1997，NDL记录：https://ndlsearch.ndl.go.jp/books/R100000002-I000002749061。其可见目录列出的10项中没有《宣明暦行用時代に於ける推算と暦日》，故本轮不能确认它收录Part I；不要把该书当作已确认的替代版本。
-5. **真正对应的NDL期刊记录：** 《天文月报》总书目 https://ndlsearch.ndl.go.jp/books/R100000002-I000000015933，刊行卷次包含第35卷（1942）；数字版标“国立国会图书馆内限定公开”，远隔複写可否为“可”。NDL说明 https://ndlsearch.ndl.go.jp/rnavi/plan/post_598：已知具体卷号/文章时可从卷号书目申请远隔複写。NDL记录同时说明个人送信服务不面向居住日本国外者。本轮尚未打开第35卷第7号单独卷号记录或提交复制申请。
+5. **真正对应的NDL期刊记录：** CiNii《天文月报》电子卷号清单 https://ci.nii.ac.jp/ncid/AN00154555 在文本L4263–4271直接列出“天文月报(35(7))｜1942.7｜NDL数字馆藏｜限定公开”。NDL总书目 https://ndlsearch.ndl.go.jp/books/R100000002-I000000015933 的数字版标“国立国会图书馆内限定公开”，远隔複写可否为“可”。NDL说明 https://ndlsearch.ndl.go.jp/rnavi/plan/post_598：已知具体卷号/文章时可申请远隔複写。NDL记录同时说明个人送信服务不面向居住日本国外者；远隔複写是否寄送日本国外仍OPEN。本轮未提交复制申请。
 
 ## B. 小川1942 Part II（一手原刊，已读取）
 《天文月报》第35卷第8号，1942年8月，p93–94：
