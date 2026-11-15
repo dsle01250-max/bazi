@@ -69,8 +69,11 @@ linear_actual=solar_start+(solar_next-solar_start)*actual_term_fraction
 # Table 2 Li Dong: 損益率 +0.3606, 初日損益 +17.8043, 朓朒数 -1122.
 initial_gain=Q(178043,10000)
 gain_rate=Q(3606,10000)
-solar_quadratic=(solar_start+initial_gain*days_after_lidong+
-                 gain_rate*days_after_lidong*(days_after_lidong-1)/2)
+whole_days=int(days_after_lidong)
+fractional_day=days_after_lidong-whole_days
+solar_quadratic=(solar_start+initial_gain*whole_days+
+                 gain_rate*whole_days*(whole_days-1)/2+
+                 fractional_day*(initial_gain+gain_rate*whole_days))
 
 # Convert the replacement correction to a change in J126's true fraction.
 new_fraction=(raw["fraction"]+(solar_quadratic-j126_solar_units)/T)%1
@@ -93,7 +96,7 @@ assert abs(float(initial_gap)-13.4074268542)<1e-8
 assert abs(float(time_axis_delta)-(-5.1303587343))<1e-8
 assert abs(float(quadratic_delta)-(-1.6613266712))<1e-8
 assert abs(float(total_solar_delta)-(-6.7916854056))<1e-8
-assert abs(float(new_fraction)-0.747594264895)<1e-10
+assert abs(float(new_fraction)-0.747596631446)<1e-10
 assert new_fraction<LIMIT
 assert abs(float(residual)-6.6157414486)<1e-8
 
@@ -111,6 +114,8 @@ out={
  "j126_solar_units":float(j126_solar_units),
  "actual_term_linear_units":float(linear_actual),
  "actual_term_quadratic_units":float(solar_quadratic),
+ "whole_days_for_table2":whole_days,
+ "fractional_day_interpolated_by_daily_rate":float(fractional_day),
  "time_axis_delta_minutes":float(time_axis_delta),
  "quadratic_formula_delta_minutes":float(quadratic_delta),
  "total_solar_delta_minutes":float(total_solar_delta),
