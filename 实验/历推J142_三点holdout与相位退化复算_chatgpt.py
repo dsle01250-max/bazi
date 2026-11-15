@@ -112,6 +112,19 @@ def main():
     assert jdn(1500,5,5)==old_jdn(1500,4,7)
     assert jdn(1500,8,9)==old_jdn(1500,7,15)
 
+    # Table 2 mean-longitude boundary negative control (Takesako 2020 p9).
+    e_day1=Q(3267511,10000)
+    e_day2=Q(3400843,10000)
+    e_day15=Q(1486443,10000)
+    first_step=e_day2-e_day1
+    day2_to_day15=(e_day15-e_day2+CIRCLE)/13
+    assert first_step==Q(133332,10000)  # 13.3332, not 13.37
+    assert day2_to_day15==Q(1337,100)   # exactly 13.3700 over 13 days
+    print("Takesako 2020 table2 E: day1->2 =",float(first_step),
+          "; day2->15 mean/day =",float(day2_to_day15),
+          "; boundary residual =",float(Q(1337,100)-first_step),
+          "(do NOT infer sidereal day: first interval crosses reconstructed 危/室宿 boundary).")
+
     # Regression against the frozen 1497 table.
     assert round(float(predict(0,PERIODS["248/9"])),4)==345.5629
     assert round(float(predict(1,PERIODS["248/9"])),4)==358.8943
