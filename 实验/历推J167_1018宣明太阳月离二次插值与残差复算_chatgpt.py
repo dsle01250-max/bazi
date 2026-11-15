@@ -108,6 +108,31 @@ lunar_quadratic=(S_n+lunar_fraction*(3*delta_n-delta_next)/2-
                  lunar_fraction*lunar_fraction*(delta_n-delta_next)/2)
 lunar_shift_minutes=-(lunar_quadratic-j126_lunar)/T*1440
 
+# Separate Sôma-corrected-rate sensitivity branch. This is NOT the printed
+# 1644/1654 table. Sôma's equation (#2) recomputes the daily loss rates from
+# the lower-half "历分" values; rebuild S_day9 by summing corrected days 1-8.
+# Keep this branch distinct from the historical printed-table reconstruction.
+lower_half_li_fen=(1234,1220,1203,1185,1167,1149,1131,1112,
+                   1093,1074,1056,1039,1024,1012)
+mean_lunar_motion=Q(112312503,100000)       # 1123.12503
+time_per_arcminute=Q(74791316,10000000)    # 7.4791316
+soma_corrected_rates=tuple(
+    -(mean_lunar_motion-Q(value))*time_per_arcminute
+    for value in lower_half_li_fen
+)
+soma_corrected_S_day9=sum(soma_corrected_rates[:8],Q(0))
+soma_corrected_delta9=soma_corrected_rates[8]
+soma_corrected_delta10=soma_corrected_rates[9]
+soma_corrected_lunar_quadratic=(
+    soma_corrected_S_day9+
+    lunar_fraction*(3*soma_corrected_delta9-soma_corrected_delta10)/2-
+    lunar_fraction*lunar_fraction*
+    (soma_corrected_delta9-soma_corrected_delta10)/2
+)
+soma_corrected_lunar_shift_minutes=(
+    -(soma_corrected_lunar_quadratic-j126_lunar)/T*1440
+)
+
 fraction_after_solar=(raw["fraction"]+solar_shift_days)%1
 fraction_after_solar_and_lunar=(
     fraction_after_solar-(lunar_quadratic-j126_lunar)/T
@@ -117,6 +142,13 @@ solar_only_residual=(fraction_after_solar-OGAWA)*1440
 final_residual=(fraction_after_solar_and_lunar-OGAWA)*1440
 threshold_margin=(fraction_after_solar_and_lunar-LIMIT)*1440
 total_shift_minutes=(fraction_after_solar_and_lunar-raw["fraction"])*1440
+fraction_after_soma_corrected_rates=(
+    fraction_after_solar-(soma_corrected_lunar_quadratic-j126_lunar)/T
+)%1
+soma_corrected_residual=(fraction_after_soma_corrected_rates-OGAWA)*1440
+soma_corrected_threshold_margin=(
+    fraction_after_soma_corrected_rates-LIMIT
+)*1440
 
 assert abs(float(initial_gap)-13.407426854197729)<1e-9
 assert abs(float(solar_axis_only_minutes)-(-5.130358734316649))<1e-9
@@ -126,6 +158,13 @@ assert abs(float(lunar_shift_minutes)-(-2.098709185056213))<1e-9
 assert abs(float(fraction_after_solar)-0.747596631446464)<1e-10
 assert abs(float(fraction_after_solar_and_lunar)-0.7461391945123972)<1e-10
 assert abs(float(final_residual)-4.520440097851949)<1e-8
+assert abs(float(soma_corrected_S_day9)-3111.316950608416)<1e-9
+assert abs(float(soma_corrected_delta9)-(-225.309063823948))<1e-9
+assert abs(float(soma_corrected_delta10)-(-367.412564223948))<1e-9
+assert abs(float(soma_corrected_lunar_quadratic)-2948.7452590287867)<1e-9
+assert abs(float(soma_corrected_lunar_shift_minutes)-(-2.9854806294246226))<1e-9
+assert abs(float(fraction_after_soma_corrected_rates)-0.7455233810093636)<1e-10
+assert abs(float(soma_corrected_residual)-3.6336686534835407)<1e-8
 assert abs(float((solar_eq3-solar_quadratic)/T*1440))<0.01
 assert final_residual>Q(72,100)
 assert fraction_after_solar_and_lunar<LIMIT
@@ -151,7 +190,16 @@ out={
  "lunar_soma_table_day9_10_11":(int(S_n),int(S_n1),int(S_n2)),
  "lunar_daily_loss_rates":(int(delta_n),int(delta_next)),
  "lunar_quadratic_table_value":float(lunar_quadratic),
- "lunar_quadratic_shift_minutes":float(lunar_shift_minutes),
+ "lunar_quadratic_shift_minutes_printed_table":float(lunar_shift_minutes),
+ "soma_corrected_lower_half_rates_days1_to10":tuple(float(x) for x in soma_corrected_rates[:10]),
+ "soma_corrected_S_day9":float(soma_corrected_S_day9),
+ "soma_corrected_delta_day9_day10":(float(soma_corrected_delta9),float(soma_corrected_delta10)),
+ "soma_corrected_lunar_quadratic_table_value":float(soma_corrected_lunar_quadratic),
+ "soma_corrected_lunar_shift_minutes":float(soma_corrected_lunar_shift_minutes),
+ "fraction_after_soma_corrected_rates":float(fraction_after_soma_corrected_rates),
+ "remaining_difference_soma_corrected_rates_minutes":float(soma_corrected_residual),
+ "margin_to_0_75_soma_corrected_rates_minutes":float(soma_corrected_threshold_margin),
+ "soma_corrected_rates_are_not_historical_printed_table":True,
  "fraction_after_solar_only":float(fraction_after_solar),
  "fraction_after_solar_and_lunar":float(fraction_after_solar_and_lunar),
  "total_shift_minutes":float(total_shift_minutes),
