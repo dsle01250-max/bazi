@@ -7,7 +7,7 @@ https://www.asj.or.jp/geppou/archive_open/1942/pdf/194208.pdf
 ## E2 现代算法源
 竹迫忍《符天暦法の復元》（《数学史研究》223号2016年论文），https://www.kotenmon.com/dld/papers/223.pdf ；PDF web screenshot p24显示1039“宣明暦 1日8400分 進朔限6300（18時）、符天暦 1日10000分 進朔限7500（18時）”、与表7的1039年十月54-6143分vs符天54-7771分，两法推算后者进一日但史日采用宣明的争议。本轮重新读该影页说明：标准阈值相同但输出朔余不同。J127从此文太阳/月球表和1164原文复现，不是1018历官原始计算。
 ## E2 文献层
-日本国立天文台校订专题：https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5B9.html （若无法访问，参照仓库J130原 URL）；不计“表B便览异记”本身为日本官书执行的E3。1027无闰月月序参考 https://www.asahi-net.or.jp/~ax2s-kmtn/ref/month_ls.html 。两者均现代汇总。
+日本国立天文台校订专题：https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5BFA5D9A1BCA5B9.html （若无法访问，参照仓库J130原 URL）；不计“表B便览异记”本身为日本官书执行的E3。1027无闰月月序参考 https://www.asahi-net.or.jp/~ax2s-kmtn/ref/month_ls.html 。两者均现代汇总。
 ## E3原墨仍OPEN
 《日本纪略》馆藏NAJDA 137-0185第13册，万延刊本扫描14.33MB，web打开/截图失败，J162提取1018年“十月一日庚寅 五日甲午”但本轮未见原页。
 新增馆藏线索NAJDA 137-0188 林家旧藏《日本紀略》手写本12册，目录：https://www.digital.archives.go.jp/file/3689292 。册12卷25-26：https://www.digital.archives.go.jp/item/3932336 ，阅览网站写“館内限定閲覧”，**1018十月目标页是否包含未验证**，不可当作新古墨。
