@@ -7,8 +7,10 @@ never manuscript observations. Uses stdlib Fraction only.
 """
 from fractions import Fraction as Q
 
-CIRCLE=Q(1461,4)             # 365.25 Chinese degrees
-BASE_MEAN=Q(3400843,10000)   # Takesako 2020 p9, 1497 lunar day 2
+CIRCLE=Q(1461,4)             # 365.25 old-calendar coordinate degrees
+# IMPORTANT: this is Takesako 2020 p19's reconstructed mansion coordinate,
+# not yet proven identical to modern true ecliptic longitude.
+BASE_MEAN=Q(3400843,10000)   # Takesako 2020 p9, 1497 lunar day 2 in that model
 MEAN_SPEED=Q(1337,100)
 BASE_PHASE=Q(59)
 PERIODS={
