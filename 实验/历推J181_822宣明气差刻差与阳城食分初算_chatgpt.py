@@ -81,8 +81,8 @@ assert mean_small==2811 and fixed_new_moon>U/2
 
 # Yangcheng reference table (New Tang L291-292): 谷雨19.75刻, 立夏18.74刻.
 # J177 fixed mean solar-term phase: 822 Apr 25 is 0.575806... through 谷雨→立夏.
-term_fraction=F(5758064747273535,10**16)
-night_half=F(1975,100)+(F(1874,100)-F(1975,100))*term_fraction
+term_fraction=F(200896,348895)
+night_half=(F(19)+F(75,84))+((F(18)+F(74,84))-(F(19)+F(75,84)))*term_fraction
 daylight_100=100-(2*night_half+5) # New Tang L884
 halfday_84=daylight_100*F(84,200) # convert half of 100-ke day to 84-ke system
 time_difference=halfday_84/147 # New Tang L127
@@ -133,7 +133,7 @@ print("食分_with_11",float(mag1),"of15",float(mag1/15))
 # Stable expected values; linear interpolation of Yangcheng day-length table is provisional.
 assert abs(float(node_distance)-2256.3026613191)<1e-8
 assert abs(float(fixed_new_moon)-4458.4589937542)<1e-7
-assert abs(float(mag1/15)-0.9093667394)<1e-8
+assert abs(float(mag1/15)-0.9094604758)<1e-8
 
 try:
     import swisseph as swe
