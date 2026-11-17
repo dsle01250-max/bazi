@@ -170,6 +170,25 @@ class Regression(unittest.TestCase):
     def test_both_latitude_and_daynight_variation(self):
         self.assertEqual(set(r['latitude'] for r in self.rows),set(LATS))
         self.assertEqual(set(r['season'] for r in self.rows),{'spring','summer','autumn','winter'})
+    def test_reported_numeric_regression_counts(self):
+        # Numeric assertions added after P20 independently reran the frozen P19 grid.
+        self.assertEqual((self.s['results']['sidereal_hits'],
+                          self.s['results']['tropical_hits']), (133, 64))
+        expected = {
+            '0.0': (48, 48, 11),
+            '20.0': (48, 40, 19),
+            '40.0': (48, 29, 21),
+            '55.0': (48, 16, 13),
+        }
+        for latitude, (n, sidereal, tropical) in expected.items():
+            row = self.s['by_latitude'][latitude]
+            self.assertEqual((row['n'], row['sidereal_hits'], row['tropical_hits']),
+                             (n, sidereal, tropical))
+        phase = self.s['global_phase_shift_control']
+        self.assertEqual([(x['tropical_hits'], x['sidereal_hits']) for x in phase],
+                         [(64,133),(109,14),(11,0),(0,0),(0,0),(0,0),
+                          (0,0),(0,0),(0,0),(0,0),(0,2),(8,43)])
+
     def test_hit_angles_and_boundary(self):
         for r in self.rows:
             if r['sidereal_hit']:

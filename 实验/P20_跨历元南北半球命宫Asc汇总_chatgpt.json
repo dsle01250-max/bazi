@@ -1,0 +1,332 @@
+{
+  "experiment": "P20",
+  "date": "2026-11-18",
+  "evidence_level": "E1 synthetic computational geometry only",
+  "swisseph_version": "2.10.03",
+  "ephemeris": "Moshier",
+  "grid": {
+    "epochs_astronomical_year": [
+      -1000,
+      0,
+      500,
+      1000,
+      1500,
+      2000,
+      2027,
+      2500
+    ],
+    "latitudes_deg": [
+      -55,
+      -40,
+      -20,
+      0,
+      20,
+      40,
+      55
+    ],
+    "longitude_deg": 0,
+    "solar_targets_deg": [
+      1,
+      91,
+      181,
+      271
+    ],
+    "hours_utc_local_mean_solar": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "n_rows": 2688,
+    "date_rule": "solve tropical solar-longitude crossing; sample from next Greenwich midnight",
+    "calendar": "astronomical year numbering; proleptic Gregorian computational labels"
+  },
+  "frozen_rules": {
+    "jie_month": "315° tropical solar longitude starts Yin; each 30° advances one month",
+    "bazi_minggong": "(14 - monthOrdinal - hourOrdinal) mod 12; Yin=1...Chou=12",
+    "branch_sign_mapping": "Aries=戌, Taurus=酉, Gemini=申, Cancer=未, Leo=午, Virgo=巳, Libra=辰, Scorpio=卯, Sagittarius=寅, Capricorn=丑, Aquarius=子, Pisces=亥"
+  },
+  "models": {
+    "tropical": "equinox-of-date",
+    "fixed_2027_lahiri": "tropical Asc - fixed 24.237324865858°; phase-control null, not a fixed-star zodiac",
+    "dynamic_lahiri": "Swiss sidereal houses using epoch-specific Lahiri ayanamsa",
+    "dynamic_raman": "Swiss sidereal houses using epoch-specific Raman ayanamsa"
+  },
+  "fixed_2027_lahiri_ayanamsa_deg": 24.237324865858,
+  "overall": {
+    "n": 2688,
+    "tropical": {
+      "hits": 929,
+      "pct": 34.561,
+      "mean_center_error_deg": 19.944
+    },
+    "fixed_2027_lahiri": {
+      "hits": 1750,
+      "pct": 65.104,
+      "mean_center_error_deg": 14.048
+    },
+    "dynamic_lahiri": {
+      "hits": 1344,
+      "pct": 50,
+      "mean_center_error_deg": 18.423
+    },
+    "dynamic_raman": {
+      "hits": 1339,
+      "pct": 49.814,
+      "mean_center_error_deg": 18.697
+    }
+  },
+  "by_epoch": {
+    "0": {
+      "n": 336,
+      "lahiri_ayanamsa_unwrapped_deg": -3.955,
+      "tropical": 117,
+      "fixed": 216,
+      "dynamic_lahiri": 91,
+      "dynamic_raman": 86
+    },
+    "500": {
+      "n": 336,
+      "lahiri_ayanamsa_unwrapped_deg": 2.976,
+      "tropical": 125,
+      "fixed": 219,
+      "dynamic_lahiri": 161,
+      "dynamic_raman": 138
+    },
+    "1000": {
+      "n": 336,
+      "lahiri_ayanamsa_unwrapped_deg": 9.922,
+      "tropical": 125,
+      "fixed": 219,
+      "dynamic_lahiri": 222,
+      "dynamic_raman": 214
+    },
+    "1500": {
+      "n": 336,
+      "lahiri_ayanamsa_unwrapped_deg": 16.884,
+      "tropical": 108,
+      "fixed": 220,
+      "dynamic_lahiri": 226,
+      "dynamic_raman": 228
+    },
+    "2000": {
+      "n": 336,
+      "lahiri_ayanamsa_unwrapped_deg": 23.86,
+      "tropical": 110,
+      "fixed": 221,
+      "dynamic_lahiri": 222,
+      "dynamic_raman": 226
+    },
+    "2027": {
+      "n": 336,
+      "lahiri_ayanamsa_unwrapped_deg": 24.237,
+      "tropical": 117,
+      "fixed": 219,
+      "dynamic_lahiri": 219,
+      "dynamic_raman": 225
+    },
+    "2500": {
+      "n": 336,
+      "lahiri_ayanamsa_unwrapped_deg": 30.852,
+      "tropical": 119,
+      "fixed": 219,
+      "dynamic_lahiri": 161,
+      "dynamic_raman": 189
+    },
+    "-1000": {
+      "n": 336,
+      "lahiri_ayanamsa_unwrapped_deg": -17.775,
+      "tropical": 108,
+      "fixed": 217,
+      "dynamic_lahiri": 42,
+      "dynamic_raman": 33
+    }
+  },
+  "by_hemisphere": {
+    "north": {
+      "n": 1152,
+      "tropical": {
+        "hits": 425,
+        "pct": 36.892
+      },
+      "fixed": {
+        "hits": 684,
+        "pct": 59.375
+      },
+      "dynamic_lahiri": {
+        "hits": 544,
+        "pct": 47.222
+      },
+      "dynamic_raman": {
+        "hits": 541,
+        "pct": 46.962
+      }
+    },
+    "south": {
+      "n": 1152,
+      "tropical": {
+        "hits": 422,
+        "pct": 36.632
+      },
+      "fixed": {
+        "hits": 682,
+        "pct": 59.201
+      },
+      "dynamic_lahiri": {
+        "hits": 546,
+        "pct": 47.396
+      },
+      "dynamic_raman": {
+        "hits": 547,
+        "pct": 47.483
+      }
+    },
+    "equator": {
+      "n": 384,
+      "tropical": {
+        "hits": 82,
+        "pct": 21.354
+      },
+      "fixed": {
+        "hits": 384,
+        "pct": 100
+      },
+      "dynamic_lahiri": {
+        "hits": 254,
+        "pct": 66.146
+      },
+      "dynamic_raman": {
+        "hits": 251,
+        "pct": 65.365
+      }
+    }
+  },
+  "by_solar_quadrant": {
+    "q1": {
+      "n": 672,
+      "tropical": 295,
+      "fixed": 420,
+      "dynamic_lahiri": 337,
+      "dynamic_raman": 342
+    },
+    "q2": {
+      "n": 672,
+      "tropical": 216,
+      "fixed": 441,
+      "dynamic_lahiri": 331,
+      "dynamic_raman": 327
+    },
+    "q3": {
+      "n": 672,
+      "tropical": 198,
+      "fixed": 448,
+      "dynamic_lahiri": 331,
+      "dynamic_raman": 325
+    },
+    "q4": {
+      "n": 672,
+      "tropical": 220,
+      "fixed": 441,
+      "dynamic_lahiri": 345,
+      "dynamic_raman": 345
+    }
+  },
+  "phase_control_dynamic_lahiri": {
+    "0": {
+      "zero_shift_hits": 91,
+      "best_posthoc_shift": 1,
+      "best_posthoc_hits": 207
+    },
+    "500": {
+      "zero_shift_hits": 161,
+      "best_posthoc_shift": 0,
+      "best_posthoc_hits": 161
+    },
+    "1000": {
+      "zero_shift_hits": 222,
+      "best_posthoc_shift": 0,
+      "best_posthoc_hits": 222
+    },
+    "1500": {
+      "zero_shift_hits": 226,
+      "best_posthoc_shift": 0,
+      "best_posthoc_hits": 226
+    },
+    "2000": {
+      "zero_shift_hits": 222,
+      "best_posthoc_shift": 0,
+      "best_posthoc_hits": 222
+    },
+    "2027": {
+      "zero_shift_hits": 219,
+      "best_posthoc_shift": 0,
+      "best_posthoc_hits": 219
+    },
+    "2500": {
+      "zero_shift_hits": 161,
+      "best_posthoc_shift": 0,
+      "best_posthoc_hits": 161
+    },
+    "-1000": {
+      "zero_shift_hits": 42,
+      "best_posthoc_shift": 1,
+      "best_posthoc_hits": 223
+    }
+  },
+  "p19_reproduction_2027_lat0_to55": {
+    "n": 192,
+    "dynamic_lahiri_hits": 133,
+    "tropical_hits": 64,
+    "dynamic_raman_hits": 135
+  },
+  "date_map_2027": {
+    "2027:q1": [
+      2027,
+      3,
+      22
+    ],
+    "2027:q2": [
+      2027,
+      6,
+      23
+    ],
+    "2027:q3": [
+      2027,
+      9,
+      25
+    ],
+    "2027:q4": [
+      2027,
+      12,
+      24
+    ]
+  },
+  "validation": {
+    "max_independent_horizon_geometry_difference_deg": 0.008197354881701813,
+    "max_lahiri_direct_subtraction_vs_swiss_deg": 0.004659920054791655,
+    "max_raman_direct_subtraction_vs_swiss_deg": 0.004659920054791655
+  },
+  "artifacts": {
+    "script_sha256": "4ece5540cb2d90f4b3f7c6a8832ed842222cc4e65fd8987eedf449edfeea81b8",
+    "summary_sha256": "616c0419efcad52f4b836682474393b39a6eab240441dc25a174ebd8c9ddaf09",
+    "full_json_sha256": "358b58d153f88e4b3c95b1ac7fab47afce8004776f6c00ce2a133b04be009be3",
+    "compact_csv_sha256": "8fd682bd9b01aed982d2b2d15d10e35c4056eaa3a5859405a6309607055da4e4",
+    "compact_csv_bytes": 703598,
+    "full_json_bytes": 4671575
+  },
+  "limitations": [
+    "Deterministic synthetic grid, not independent birth charts.",
+    "Fixed 2027 offset is a phase-control null, not a historical sidereal zodiac.",
+    "Swiss default Delta-T used for ancient solar-longitude roots; ancient civil-time chronology is not claimed.",
+    "Independent horizon solver shares Swiss sidereal-time input; it checks horizon/ecliptic geometry, not the time-scale kernel.",
+    "No E3 historical blind test, E4 independent multi-fingerprint, or E5 transmission evidence."
+  ]
+}
