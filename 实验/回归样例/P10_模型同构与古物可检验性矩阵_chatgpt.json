@@ -1,0 +1,211 @@
+{
+  "round": "P10",
+  "prior_locked_head": "3e58f7d136d5e59aa40ae71ce6086e247d7b5ec6",
+  "independent_model_count": 2,
+  "late_three_yuan_1444_anchor_equals_P8_continuous": true,
+  "source_scope": "S.2404 and S.612 editable transcription, 982/986 Niu/Wang secondary; Xuanze Yaolue later text",
+  "inferred_k0": {
+    "male": 7,
+    "female": 5,
+    "historical_later_upper_yuan": true,
+    "not_ancient_924_proof": true
+  },
+  "four_contemporary_witnesses": [
+    {
+      "year": 924,
+      "source": "S.2404 contemporaneous 924 birth",
+      "read_level": "edited transcription directly read",
+      "observed": [
+        5,
+        7
+      ],
+      "jiazi_index": 20,
+      "implied_k0_male_female": [
+        7,
+        5
+      ],
+      "P8_continuous": [
+        2,
+        1
+      ],
+      "P9_jiazi_restart": [
+        5,
+        7
+      ],
+      "late_180_sanyuan": [
+        2,
+        1
+      ],
+      "matches_P8": false,
+      "matches_P9_reset": true
+    },
+    {
+      "year": 978,
+      "source": "S.612 contemporaneous 978 birth",
+      "read_level": "edited transcription directly read",
+      "observed": [
+        2,
+        1
+      ],
+      "jiazi_index": 14,
+      "implied_k0_male_female": [
+        7,
+        5
+      ],
+      "P8_continuous": [
+        2,
+        1
+      ],
+      "P9_jiazi_restart": [
+        2,
+        1
+      ],
+      "late_180_sanyuan": [
+        2,
+        1
+      ],
+      "matches_P8": true,
+      "matches_P9_reset": true
+    },
+    {
+      "year": 982,
+      "source": "S.1473+S.11427B contemporaneous",
+      "read_level": "Wang 2016 secondary quotation",
+      "observed": [
+        7,
+        5
+      ],
+      "jiazi_index": 18,
+      "implied_k0_male_female": [
+        7,
+        5
+      ],
+      "P8_continuous": [
+        7,
+        5
+      ],
+      "P9_jiazi_restart": [
+        7,
+        5
+      ],
+      "late_180_sanyuan": [
+        7,
+        5
+      ],
+      "matches_P8": true,
+      "matches_P9_reset": true
+    },
+    {
+      "year": 986,
+      "source": "P.3403 contemporaneous",
+      "read_level": "Wang 2016 secondary quotation",
+      "observed": [
+        3,
+        9
+      ],
+      "jiazi_index": 22,
+      "implied_k0_male_female": [
+        7,
+        5
+      ],
+      "P8_continuous": [
+        3,
+        9
+      ],
+      "P9_jiazi_restart": [
+        3,
+        9
+      ],
+      "late_180_sanyuan": [
+        3,
+        9
+      ],
+      "matches_P8": true,
+      "matches_P9_reset": true
+    }
+  ],
+  "same_924_birth_cohort_contradiction": {
+    "S2404_924_newborn": [
+      5,
+      7
+    ],
+    "S612_978_age55_backdated": [
+      2,
+      1
+    ],
+    "P9_restart_model": [
+      5,
+      7
+    ],
+    "P8_continuous_model": [
+      2,
+      1
+    ],
+    "status": "DIFFERENT SOURCE/ALGORITHM REGISTERS; not resolved historical attribution"
+  },
+  "pre_registered_P9_candidates": [
+    {
+      "year": 959,
+      "manuscript": "P.2623",
+      "document_type": "33-line 959 fragment, Jan monthly nine-colour drawing",
+      "natal_gender_field": "NOT LOCATED IN EXTANT EXCERPT",
+      "extraction_status": "remaining short fragment not proven to preserve year-of-birth male/female field",
+      "predicted_continuous": [
+        3,
+        9
+      ],
+      "predicted_restart": [
+        6,
+        6
+      ],
+      "observed": null,
+      "verdict": "NOT SCORABLE: target field unverified",
+      "source": "Ma Gan nine-colour diagram catalog; P9 pre-registration"
+    },
+    {
+      "year": 933,
+      "manuscript": "S.276",
+      "document_type": "933 almanac Apr-Aug monthly nine-colour diagrams",
+      "natal_gender_field": "NOT LOCATED IN EDITED TRANSCRIPTION",
+      "extraction_status": "surviving months and day-body palace notices are not natal gender starts",
+      "predicted_continuous": [
+        2,
+        1
+      ],
+      "predicted_restart": [
+        5,
+        7
+      ],
+      "observed": null,
+      "verdict": "NOT SCORABLE: target field unverified",
+      "source": "Shidianguji S00276 edited text; Ma Gan catalog"
+    },
+    {
+      "year": 877,
+      "manuscript": "S.P.6",
+      "document_type": "877 printed almanac: 94-year 六十甲子宫宿法",
+      "natal_gender_field": "YEAR-877 SEX-PALACE NUMERALS NOT TRANSCRIBED",
+      "extraction_status": "having a long 60-Jiazi register does not prove an inspected male/female start for 877",
+      "predicted_continuous": [
+        4,
+        8
+      ],
+      "predicted_restart": [
+        1,
+        2
+      ],
+      "observed": null,
+      "verdict": "NOT SCORABLE: target field unverified",
+      "source": "Wang Xiaohu 2016 pp151-152 and almanac catalog"
+    }
+  ],
+  "late_small_luck_source": {
+    "text": "选择要略 中 行年小运起例",
+    "male_age1": "丙寅",
+    "female_age1": "壬申",
+    "source_level": "late received text confirming algorithm, NOT original 978 S612 glyph"
+  },
+  "screening_rule": "Only independently transcribed ANNUAL BIRTH MALE+FEMALE PALACE LABELS are scorable; month colour graphs, year palettes, day deity palaces, 60-Jiazi headings are ineligible",
+  "E3": "P10 new scorable historical holdouts = 0; 924 already used to choose reset model",
+  "E5": "No transmission assignment; late upper-yuan 7/5 is a matching algorithmic convention only."
+}
