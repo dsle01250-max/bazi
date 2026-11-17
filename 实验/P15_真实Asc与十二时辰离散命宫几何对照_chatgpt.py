@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
 """P15: real geometric Ascendant vs discrete 12-branch chart operators.
 
-Pure Python standard library. Controlled ideal-sphere experiment:
+Pure Python standard library. Controlled ideal-sphere experiment.
+
+IMPORTANT COORDINATE NOTE: the returned Ascendant longitude is tropical/equinox-of-date.
+No ayanamsa is applied. SIDEREAL_RATE below advances local sidereal angle only;
+it does NOT convert tropical ecliptic longitude to a sidereal zodiac. Therefore
+this script is not, by itself, a Sidereal Lagna calculator or a reproduction
+of the legacy 4/5 claim.
+
 - geometric solar center; no atmospheric refraction
 - mean solar ecliptic motion, fixed mean obliquity for each run
 - local sidereal rotation advances at 360 / 23.9344696 degrees per mean solar hour
@@ -25,6 +32,7 @@ from math import acos, asin, atan2, cos, degrees, floor, radians, sin, sqrt, tan
 EPS_DEFAULT = 23.4392911
 SIDEREAL_RATE = 360.0 / 23.9344696
 SOLAR_LONGITUDE_RATE = 360.0 / 365.2422 / 24.0
+# Local sidereal-angle rotation rate; not an ayanamsa / sidereal-zodiac offset.
 STEP_HOURS = 0.25
 BRANCHES = ["子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥"]
 Q_MAO = 3
@@ -175,7 +183,7 @@ def full_day_metrics(latitude, sun_longitude, epsilon=EPS_DEFAULT):
 def print_two_hour_matrix():
     latitudes = (0, 20, 35, 40, 55)
     seasons = (("春分", 0), ("夏至", 90), ("秋分", 180), ("冬至", 270))
-    print("ASCENDANT_AT_SUNRISE_PLUS_2H (degrees; residual vs Sun+30)")
+    print("TROPICAL_ASCENDANT_AT_SUNRISE_PLUS_2H (degrees; residual vs Sun+30)")
     print("latitude | " + " | ".join(name for name, _ in seasons))
 
     for latitude in latitudes:
@@ -275,7 +283,8 @@ def main():
     print_two_hour_matrix()
     print_sunrise_branch_table()
     print_full_day_table()
-    print("\nLIMITS: no refraction, fixed mean obliquity, mean solar longitude;")
+    print("\nCOORDINATE_FRAME: tropical ecliptic of date; no ayanamsa; not Sidereal Lagna.")
+    print("LIMITS: no refraction, fixed mean obliquity, mean solar longitude;")
     print("no historical chart is scored; no missing 4/5 sample is reconstructed.")
     print("This is an E1 geometric model comparison, not E3 historical chart evidence.")
 
