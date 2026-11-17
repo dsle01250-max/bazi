@@ -1,0 +1,147 @@
+{
+  "experiment": "P19",
+  "date": "2026-11-18",
+  "swisseph": "2.10.03",
+  "parameters": {
+    "latitudes_north": [
+      0,
+      20,
+      40,
+      55
+    ],
+    "longitude_east": 0,
+    "clock": "UTC+00; local 0,2,...22 hour centres",
+    "reference_dates": {
+      "spring": "2027-03-22",
+      "summer": "2027-06-23",
+      "autumn": "2027-09-25",
+      "winter": "2027-12-24"
+    },
+    "solar_month_boundary": "sun apparent tropical longitude 315° = yin; add one each 30°",
+    "formula": "index=(14-monthOrdinal-hourOrdinal-1) mod 12, yin=first",
+    "zodiac_labels": "Aries=戌 Taurus=酉 ... Pisces=亥",
+    "sidereal": "Swiss Lahiri",
+    "day": "geometric sun altitude>=0",
+    "boundary_filter": "both ascendants more than 2° from sign edge"
+  },
+  "n": 192,
+  "total": {
+    "sidereal_hits": 133,
+    "sidereal_pct": 69.271,
+    "tropical_hits": 64,
+    "tropical_pct": 33.333
+  },
+  "by_latitude": {
+    "0": {
+      "n": 48,
+      "sidereal": 48,
+      "tropical": 11
+    },
+    "20": {
+      "n": 48,
+      "sidereal": 40,
+      "tropical": 19
+    },
+    "40": {
+      "n": 48,
+      "sidereal": 29,
+      "tropical": 21
+    },
+    "55": {
+      "n": 48,
+      "sidereal": 16,
+      "tropical": 13
+    }
+  },
+  "by_season": {
+    "spring": {
+      "n": 48,
+      "sidereal": 32,
+      "tropical": 22
+    },
+    "summer": {
+      "n": 48,
+      "sidereal": 34,
+      "tropical": 17
+    },
+    "autumn": {
+      "n": 48,
+      "sidereal": 34,
+      "tropical": 13
+    },
+    "winter": {
+      "n": 48,
+      "sidereal": 33,
+      "tropical": 12
+    }
+  },
+  "by_sun_altitude": {
+    "day": {
+      "n": 96,
+      "sidereal": 68,
+      "tropical": 31
+    },
+    "night": {
+      "n": 96,
+      "sidereal": 65,
+      "tropical": 33
+    }
+  },
+  "more_than_2deg_from_both_sign_edges": {
+    "n": 124,
+    "sidereal": 84,
+    "tropical": 37
+  },
+  "near_sign_boundary_count": {
+    "sidereal": 21,
+    "tropical": 47
+  },
+  "fixed_global_phase_rotations": {
+    "shift": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sidereal_hits": [
+      133,
+      14,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      43
+    ],
+    "tropical_hits": [
+      64,
+      109,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+    ]
+  },
+  "sha256_of_locally_generated_full_192_rows_json": "0fd6d381cba7b266ebee9b2f278e484cf2fb8fb22bf7d43aeea567903cb11675",
+  "full_rows_regeneration": "python 实验/P19_192格子平命宫与上升点对照_chatgpt.py --output P19_full.json",
+  "evidence": "E1 synthetic geometry only; this is neither 192 independent observations nor E3 historical charts",
+  "remote_ci": "not_run"
+}
