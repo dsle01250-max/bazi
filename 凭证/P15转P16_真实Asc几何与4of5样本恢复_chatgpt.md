@@ -13,7 +13,7 @@
 - 全日误差显示无一个简单离散模型可在所有纬度季节稳定替代真实Asc。
 
 ## 坐标口径订正
-P15的\`SIDEREAL_RATE\`仅为地方恒星时角速度，不是恒星黄道转换；P15输出为tropical Ascendant。旧4/5写作Sidereal Lagna，但未恢复Ayanāṃśa，二者目前不可直接比较。
+P15的SIDEREAL_RATE仅为地方恒星时角速度，不是恒星黄道转换；P15输出为tropical Ascendant。旧4/5写作Sidereal Lagna，但未恢复Ayanāṃśa，二者目前不可直接比较。
 
 ## 既有B级4/5
 仓库CLAUDE.md记录“八字命宫公式≈真实Sidereal Lagna（4/5，边界例外）”为B级。P15不撤回，但目前未恢复五样本原始清单、公式版本、出生地点、时区、Ayanāṃśa/零点和边界例外。禁止改参数、换样本或重新挑选四个命中。P16第一任务是找回原清单与脚本，再按原参数复算。
