@@ -1,0 +1,639 @@
+{
+  "case": "P4071_930_birth__S612_978_query_retrospective_join",
+  "cross_tradition_interface": {
+    "Chinese_9_vs_12_palaces": "NOT same coordinate space",
+    "Greek_Arabic_annual_profection": {
+      "common_core": "one sign per life-year modulo12",
+      "different_inputs": "usually true ascendant; solar completed years; degree preserved; multiple anchors and annual lord",
+      "example_arabic_3_years": {
+        "calculated": "白羊17°",
+        "natal": "摩羯17°"
+      },
+      "historical_930_equivalence": "NOT ESTABLISHED",
+      "source_ids": [
+        "ALQABISI"
+      ]
+    }
+  },
+  "engine": "P8-versioned-chart-field-contract-v0.1",
+  "evidence": "E1 computing, E2 scholarly/edited source mapping; E3 blind and E5 direct transmission NOT achieved",
+  "fields": [
+    {
+      "attested": "庚寅",
+      "calculated": "庚寅",
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.year_pillar",
+      "input_domain": "historical year label",
+      "notes": "1984 甲子 cycle back-calculation; does NOT resolve historical annual new-year boundary",
+      "operator_version": "P4071_header_transcription",
+      "source_ids": [
+        "P4071",
+        "NIU2015"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "丙戌",
+      "calculated": "丙戌",
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.lunar_month_pillar",
+      "input_domain": "year stem 庚, civil lunar month 9",
+      "notes": "Later 978 source used retrospectively; does not prove 930 month/day boundary",
+      "operator_version": "S612_978_wuzi_yuanzheng",
+      "source_ids": [
+        "S612",
+        "P4071"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "己巳",
+      "calculated": "己巳",
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.julian_day_pillar",
+      "input_domain": "930-10-03 Julian, noon JDN",
+      "notes": "930 Julian civil day; traditional local change-of-day may differ",
+      "operator_version": "absolute_jdn_day_2000_anchor",
+      "source_ids": [
+        "P4071",
+        "NIU2015"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "申",
+      "calculated": "申",
+      "evidence_grade": "E2",
+      "field_id": "birth.hour_branch",
+      "input_domain": "historical branch not true solar degree",
+      "notes": "Scholars emend 辰 for ascendant hypothesis; original 申 preserved",
+      "operator_version": "P4071_original_branch",
+      "source_ids": [
+        "P4071",
+        "NIU2015"
+      ],
+      "status": "observed_transcription"
+    },
+    {
+      "attested": null,
+      "calculated": "壬申",
+      "evidence_grade": "E1 conditional",
+      "field_id": "birth.hour_pillar_hypothesis",
+      "input_domain": "己日/申时",
+      "notes": "P4071 does NOT attest 壬申 hour stem; never report as an observed ancient pillar",
+      "operator_version": "later_five_rat_formula",
+      "source_ids": [
+        "P4071"
+      ],
+      "status": "unattested"
+    },
+    {
+      "attested": "房",
+      "calculated": "房",
+      "evidence_grade": "E2",
+      "field_id": "birth.duty_mansion",
+      "input_domain": "reported 房日兔",
+      "notes": "Do not confuse 28-animal weekday and a geometrical true lunar longitude",
+      "operator_version": "P4071_born_under_28_animal",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "observed_transcription"
+    },
+    {
+      "attested": "天蝎",
+      "calculated": "天蝎",
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.natal_sign_from_lodge",
+      "input_domain": "房宿 four padas",
+      "notes": "Same manuscript lodge and natal sign: internal concordance, NOT E3",
+      "operator_version": "T1299_27_lodge_four_quarters",
+      "source_ids": [
+        "T1299",
+        "P4071",
+        "GE2025"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "天秤",
+      "calculated": "天秤",
+      "evidence_grade": "E2",
+      "field_id": "birth.sun_sign_text",
+      "input_domain": "太阳角八度（scholarly reconstruction）",
+      "notes": "Text's '命宫' can refer to Sun sign here, not always natal first house",
+      "operator_version": "P4071_section_2_sun_sign",
+      "source_ids": [
+        "P4071",
+        "NIU2015"
+      ],
+      "status": "observed_transcription"
+    },
+    {
+      "attested": "室女",
+      "calculated": "室女",
+      "evidence_grade": "E2",
+      "field_id": "birth.moon_text_at_yi",
+      "input_domain": "太阴在翼/双女",
+      "notes": "Separate from 房 duty mansion, not modern true Moon",
+      "operator_version": "P4071_section_1_different_moon_register",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "observed_transcription"
+    },
+    {
+      "attested": null,
+      "calculated": null,
+      "evidence_grade": "unknown",
+      "field_id": "birth.true_ascendant",
+      "input_domain": "birthplace/time convention missing",
+      "notes": "Do not silently replace 申 with 辰 or assume Kyoto/Dunhuang coordinates",
+      "operator_version": "historical_ascendant_not_resolved",
+      "source_ids": [
+        "P4071"
+      ],
+      "status": "not_tested"
+    },
+    {
+      "attested": null,
+      "calculated": 12,
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.planet_house.太阳",
+      "input_domain": "scholarly transcribed planet sign, NOT modern true ephemeris",
+      "notes": "Reported 太阳 in 天秤; only its relative house is generated",
+      "operator_version": "P4071_reported_sign_to_12_topics",
+      "source_ids": [
+        "P4071",
+        "NIU2015",
+        "GE2025"
+      ],
+      "status": "derived_not_independently_attested"
+    },
+    {
+      "attested": null,
+      "calculated": 12,
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.planet_house.金星",
+      "input_domain": "scholarly transcribed planet sign, NOT modern true ephemeris",
+      "notes": "Reported 金星 in 天秤; only its relative house is generated",
+      "operator_version": "P4071_reported_sign_to_12_topics",
+      "source_ids": [
+        "P4071",
+        "NIU2015",
+        "GE2025"
+      ],
+      "status": "derived_not_independently_attested"
+    },
+    {
+      "attested": null,
+      "calculated": 11,
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.planet_house.水星",
+      "input_domain": "scholarly transcribed planet sign, NOT modern true ephemeris",
+      "notes": "Reported 水星 in 室女; only its relative house is generated",
+      "operator_version": "P4071_reported_sign_to_12_topics",
+      "source_ids": [
+        "P4071",
+        "NIU2015",
+        "GE2025"
+      ],
+      "status": "derived_not_independently_attested"
+    },
+    {
+      "attested": null,
+      "calculated": 11,
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.planet_house.火星",
+      "input_domain": "scholarly transcribed planet sign, NOT modern true ephemeris",
+      "notes": "Reported 火星 in 室女; only its relative house is generated",
+      "operator_version": "P4071_reported_sign_to_12_topics",
+      "source_ids": [
+        "P4071",
+        "NIU2015",
+        "GE2025"
+      ],
+      "status": "derived_not_independently_attested"
+    },
+    {
+      "attested": null,
+      "calculated": 4,
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.planet_house.木星",
+      "input_domain": "scholarly transcribed planet sign, NOT modern true ephemeris",
+      "notes": "Reported 木星 in 宝瓶; only its relative house is generated",
+      "operator_version": "P4071_reported_sign_to_12_topics",
+      "source_ids": [
+        "P4071",
+        "NIU2015",
+        "GE2025"
+      ],
+      "status": "derived_not_independently_attested"
+    },
+    {
+      "attested": null,
+      "calculated": 3,
+      "evidence_grade": "E1+E2",
+      "field_id": "birth.planet_house.土星",
+      "input_domain": "scholarly transcribed planet sign, NOT modern true ephemeris",
+      "notes": "Reported 土星 in 摩羯; only its relative house is generated",
+      "operator_version": "P4071_reported_sign_to_12_topics",
+      "source_ids": [
+        "P4071",
+        "NIU2015",
+        "GE2025"
+      ],
+      "status": "derived_not_independently_attested"
+    },
+    {
+      "attested": "天蝎",
+      "calculated": "天蝎",
+      "evidence_grade": "E1+E2",
+      "field_id": "annual.age_1.zodiac",
+      "input_domain": "ordinal age from birth sign 天蝎",
+      "notes": "Age 40 卯上命宫 is DIFFERENT field, not annual house",
+      "operator_version": "P4071_annual_one_sign_per_life_year",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": null,
+      "calculated": "宝瓶",
+      "evidence_grade": "E1+E2",
+      "field_id": "annual.age_40.zodiac",
+      "input_domain": "ordinal age from birth sign 天蝎",
+      "notes": "Age 40 卯上命宫 is DIFFERENT field, not annual house",
+      "operator_version": "P4071_annual_one_sign_per_life_year",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "unattested"
+    },
+    {
+      "attested": "天蝎",
+      "calculated": "天蝎",
+      "evidence_grade": "E1+E2",
+      "field_id": "annual.age_49.zodiac",
+      "input_domain": "ordinal age from birth sign 天蝎",
+      "notes": "Age 40 卯上命宫 is DIFFERENT field, not annual house",
+      "operator_version": "P4071_annual_one_sign_per_life_year",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "人马",
+      "calculated": "人马",
+      "evidence_grade": "E1+E2",
+      "field_id": "annual.age_50.zodiac",
+      "input_domain": "ordinal age from birth sign 天蝎",
+      "notes": "Age 40 卯上命宫 is DIFFERENT field, not annual house",
+      "operator_version": "P4071_annual_one_sign_per_life_year",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "白羊",
+      "calculated": "白羊",
+      "evidence_grade": "E1+E2",
+      "field_id": "annual.age_54.zodiac",
+      "input_domain": "ordinal age from birth sign 天蝎",
+      "notes": "Age 40 卯上命宫 is DIFFERENT field, not annual house",
+      "operator_version": "P4071_annual_one_sign_per_life_year",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "巨蟹",
+      "calculated": "巨蟹",
+      "evidence_grade": "E1+E2",
+      "field_id": "annual.age_57.zodiac",
+      "input_domain": "ordinal age from birth sign 天蝎",
+      "notes": "Age 40 卯上命宫 is DIFFERENT field, not annual house",
+      "operator_version": "P4071_annual_one_sign_per_life_year",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "天秤",
+      "calculated": "天秤",
+      "evidence_grade": "E1+E2",
+      "field_id": "annual.age_60.zodiac",
+      "input_domain": "ordinal age from birth sign 天蝎",
+      "notes": "Age 40 卯上命宫 is DIFFERENT field, not annual house",
+      "operator_version": "P4071_annual_one_sign_per_life_year",
+      "source_ids": [
+        "P4071",
+        "GE2025"
+      ],
+      "status": "match"
+    },
+    {
+      "attested": "卯",
+      "calculated": "卯",
+      "evidence_grade": "E2",
+      "field_id": "annual.age_40.fixed_natal_branch",
+      "input_domain": "卯上命宫 phrase",
+      "notes": "Not a validation of age 40 annual-sign prediction; competing domain remains open",
+      "operator_version": "P4071_age40_context_unclassified",
+      "source_ids": [
+        "P4071",
+        "NIU2015"
+      ],
+      "status": "separate_field"
+    },
+    {
+      "attested": "卯",
+      "calculated": "卯",
+      "evidence_grade": "E1+E2 conditional",
+      "field_id": "minor.age_50.branch",
+      "input_domain": "one Jiazi step/year, gendered seed",
+      "notes": "978 S612 electronic transcription does NOT directly show opening 丙寅/壬申; 57 小运 is editorial reading; original male sex inferred",
+      "operator_version": "S612_gendered_small_luck_quotation",
+      "source_ids": [
+        "NIU2015",
+        "S612",
+        "P4071"
+      ],
+      "status": "conditional_match"
+    },
+    {
+      "attested": "戌",
+      "calculated": "戌",
+      "evidence_grade": "E1+E2 conditional",
+      "field_id": "minor.age_57.branch",
+      "input_domain": "one Jiazi step/year, gendered seed",
+      "notes": "978 S612 electronic transcription does NOT directly show opening 丙寅/壬申; 57 小运 is editorial reading; original male sex inferred",
+      "operator_version": "S612_gendered_small_luck_quotation",
+      "source_ids": [
+        "NIU2015",
+        "S612",
+        "P4071"
+      ],
+      "status": "conditional_match"
+    },
+    {
+      "attested": "卯",
+      "calculated": "卯",
+      "evidence_grade": "E1+E2",
+      "field_id": "major.age_50.strict",
+      "input_domain": "first 丁亥 at age 5, 10 years/step",
+      "notes": "Full candidate 辛卯 predicted but ancient phrase only attests 卯; do not count whole pillar match",
+      "operator_version": "P4071_ten_year_first_at_5",
+      "source_ids": [
+        "P4071",
+        "NIU2015"
+      ],
+      "status": "partial_branch_match"
+    },
+    {
+      "attested": "辰",
+      "calculated": "卯",
+      "evidence_grade": "E1+E2",
+      "field_id": "major.age_54.strict",
+      "input_domain": "first 丁亥 at age 5, 10 years/step",
+      "notes": "HARD counterexample under one ordinal-age clock; no silent parameter fitting",
+      "operator_version": "P4071_ten_year_first_at_5",
+      "source_ids": [
+        "P4071",
+        "NIU2015"
+      ],
+      "status": "counterexample"
+    },
+    {
+      "attested": "辰",
+      "calculated": "辰",
+      "evidence_grade": "E1 conditional",
+      "field_id": "major.age_54.alternative_first_4",
+      "input_domain": "different ten-year switch boundary",
+      "notes": "This changes reading of 古五岁入运; not an observed historical start date",
+      "operator_version": "hypothetical_first_age_4",
+      "source_ids": [
+        "P4071",
+        "NIU2015"
+      ],
+      "status": "conditional_match"
+    },
+    {
+      "attested": 5,
+      "calculated": 5,
+      "evidence_grade": "E1+E2",
+      "field_id": "query.nine_palace",
+      "input_domain": "978 historical nominal age sex-specific",
+      "notes": "Only 978 age49 has an attested row here. Male birth sex inferred; 9-palace != Zodiac house",
+      "operator_version": "S612_978_nine_palace_by_sex_age",
+      "source_ids": [
+        "S612"
+      ],
+      "status": "conditional_match"
+    },
+    {
+      "attested": null,
+      "calculated": null,
+      "evidence_grade": "unknown",
+      "field_id": "query.birthday_year_age",
+      "input_domain": "query year without lunar month/day",
+      "notes": "Query year alone cannot determine whether lunar birthday passed",
+      "operator_version": "birthday_ordinal_moon_calendar",
+      "source_ids": [
+        "P4071"
+      ],
+      "status": "not_tested"
+    }
+  ],
+  "house_12_from_historical_Scorpio": {
+    "is_original_complete_wheel": false,
+    "rows": [
+      {
+        "branch": "卯",
+        "house_no": 1,
+        "topic": "命宫",
+        "zodiac": "天蝎"
+      },
+      {
+        "branch": "寅",
+        "house_no": 2,
+        "topic": "财帛",
+        "zodiac": "人马"
+      },
+      {
+        "branch": "丑",
+        "house_no": 3,
+        "topic": "兄弟",
+        "zodiac": "摩羯"
+      },
+      {
+        "branch": "子",
+        "house_no": 4,
+        "topic": "田宅",
+        "zodiac": "宝瓶"
+      },
+      {
+        "branch": "亥",
+        "house_no": 5,
+        "topic": "男女",
+        "zodiac": "双鱼"
+      },
+      {
+        "branch": "戌",
+        "house_no": 6,
+        "topic": "僮仆",
+        "zodiac": "白羊"
+      },
+      {
+        "branch": "酉",
+        "house_no": 7,
+        "topic": "夫妻身宫",
+        "zodiac": "金牛"
+      },
+      {
+        "branch": "申",
+        "house_no": 8,
+        "topic": "疾厄",
+        "zodiac": "双子"
+      },
+      {
+        "branch": "未",
+        "house_no": 9,
+        "topic": "迁移",
+        "zodiac": "巨蟹"
+      },
+      {
+        "branch": "午",
+        "house_no": 10,
+        "topic": "官禄",
+        "zodiac": "狮子"
+      },
+      {
+        "branch": "巳",
+        "house_no": 11,
+        "topic": "福德",
+        "zodiac": "室女"
+      },
+      {
+        "branch": "辰",
+        "house_no": 12,
+        "topic": "困穷",
+        "zodiac": "天秤"
+      }
+    ],
+    "version": "P4071_Ge2025_reconstruction"
+  },
+  "inputs": {
+    "birth_930_Julian": "930-10-03",
+    "birth_lunar": "庚寅年九月初九",
+    "nominal_age": 49,
+    "query_lunar_day": null,
+    "query_lunar_month": null,
+    "query_year": 978,
+    "sex": "男",
+    "sex_status": "male scholarly inference; not primary sex label",
+    "time": "申时（原文转录，非精确钟点）"
+  },
+  "missing_required_for_full_historical_chart": [
+    "historical original 930 true ascendant clock/place and hour-stem attestation",
+    "full ancient eleven-luminary ephemeris and historical sign zero point",
+    "full 978 S612 facsimile small-luck initial wording",
+    "930 major-luck precise onset, age-clock and year-boundary convention",
+    "independent blind natal-house test from a second ancient person"
+  ],
+  "nine_palace_exception_ledger": [
+    {
+      "age": 11,
+      "edited_text": {
+        "女": 9,
+        "男": 2
+      },
+      "generator": {
+        "女": 9,
+        "男": 3
+      },
+      "note": "no silent correction; compare original S612 image/edition",
+      "source_ids": [
+        "S612"
+      ],
+      "status": "counterexample"
+    },
+    {
+      "age": 20,
+      "edited_text": {
+        "女": 1,
+        "男": 3
+      },
+      "generator": {
+        "女": 9,
+        "男": 3
+      },
+      "note": "no silent correction; compare original S612 image/edition",
+      "source_ids": [
+        "S612"
+      ],
+      "status": "counterexample"
+    },
+    {
+      "age": 30,
+      "edited_text": {
+        "女": 7,
+        "男": 5
+      },
+      "generator": {
+        "女": 8,
+        "男": 4
+      },
+      "note": "no silent correction; compare original S612 image/edition",
+      "source_ids": [
+        "S612"
+      ],
+      "status": "counterexample"
+    }
+  ],
+  "provenance": {
+    "ALQABISI": {
+      "layer": "independent algorithm comparison, NOT 930 provenance",
+      "url": "https://agriculturaceleste.com/wp-content/uploads/2025/06/Introductions-to-Traditional-Astrology-Abu-Ma-Shar-Al-Qabisi-B-Dykes-Ed.pdf",
+      "witness": "al-Qabisi, Introduction IV.8 (Dykes translation 2010)"
+    },
+    "GE2025": {
+      "layer": "retrospective reconstruction; NOT original complete ancient chart",
+      "url": "https://www.researchgate.net/publication/398421805",
+      "witness": "葛业静 2025 敦煌研究 2025(5):100–109, Table 1"
+    },
+    "NIU2015": {
+      "layer": "scholarly interpretation/quotation of P4071 and S612",
+      "url": "https://www.scribd.com/document/747493610/%E6%95%A6%E7%85%8C%E9%81%97%E4%B9%A6%E5%BC%80%E5%AE%9D%E4%B8%83%E5%B9%B4%E6%98%9F%E5%91%BD%E4%B9%A6-P-4071-%E4%B8%AD%E7%9A%84%E5%8D%81%E4%B8%80%E6%9B%9C%E8%A1%8C%E5%BA%A6%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E7%A0%94%E7%A9%B6",
+      "witness": "钮卫星 2015 自然科学史研究 34(4):411–424"
+    },
+    "P4071": {
+      "layer": "ancient original; birth text via Niu 2015 / Ge 2025 scholarly transcription",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b83002045",
+      "witness": "BnF Pelliot chinois 4071 (one manuscript)"
+    },
+    "S612": {
+      "layer": "ancient original; current readings from edited electronic transcription",
+      "url": "https://www.shidianguji.com/book/S00612/chapter/1m5vbwpcl144b",
+      "witness": "British Library Or.8210/S.612, year 978"
+    },
+    "T1299": {
+      "layer": "received canonical text; no inspected eighth-century autograph",
+      "url": "https://book.bshf.org.cn/reader/T1299/1",
+      "witness": "宿曜经 T1299 received text: 27-lodge quarters and 12 signs"
+    }
+  }
+}
