@@ -1,0 +1,248 @@
+{
+  "round": "P11",
+  "variant_witnesses": [
+    {
+      "source": "御定星历考原 卷2 / 选择要略 中",
+      "table": {
+        "上元": [
+          7,
+          5
+        ],
+        "中元": [
+          1,
+          2
+        ],
+        "下元": [
+          4,
+          8
+        ]
+      },
+      "kind": "late received popular three-yuan headings"
+    },
+    {
+      "source": "钦定协纪辨方书 卷35",
+      "table": {
+        "上元": [
+          1,
+          5
+        ],
+        "中元": [
+          4,
+          2
+        ],
+        "下元": [
+          7,
+          8
+        ]
+      },
+      "dated_claim": "康熙五十六年 1717 奉旨改正",
+      "kind": "late Qing corrected phase names"
+    }
+  ],
+  "historical_claim": "A 60/120-year phase-label displacement is textually attested in LATE sources, but not a proved 924/978 causal attribution",
+  "age_924_cohort_raw_conflict": {
+    "S.2404_924_newborn_raw": [
+      5,
+      7
+    ],
+    "S.612_978_age55_924_birth_raw": [
+      2,
+      1
+    ],
+    "raw_equal": false,
+    "late_marriage_projection_conditional": {
+      "S2404_male": 2,
+      "S612_male": 2,
+      "S2404_female": 7,
+      "S612_female": 1
+    },
+    "warning": "optional later compatibility projection collapses male mismatch only; female conflict remains; never silently overwrite raw ancient palace"
+  },
+  "source_rows": [
+    {
+      "year": 924,
+      "source": "S.2404_当年",
+      "source_level": "edited_transcription",
+      "observed_raw": [
+        5,
+        7
+      ],
+      "legacy_popular_phase_by_late_1444_epoch": "下元",
+      "late_popular_canonical": [
+        2,
+        1
+      ],
+      "late_qing_corrected_canonical": [
+        5,
+        1
+      ],
+      "P8_continuous": [
+        2,
+        1
+      ],
+      "P9_reset60_posthoc": [
+        5,
+        7
+      ],
+      "fitting_popular_phase_when_free": [
+        "上元"
+      ],
+      "fitting_corrected_phase_when_free": [],
+      "phase_is_fitted_after_looking_at_text": true
+    },
+    {
+      "year": 978,
+      "source": "S.612_当年",
+      "source_level": "edited_transcription",
+      "observed_raw": [
+        2,
+        1
+      ],
+      "legacy_popular_phase_by_late_1444_epoch": "上元",
+      "late_popular_canonical": [
+        2,
+        1
+      ],
+      "late_qing_corrected_canonical": [
+        5,
+        1
+      ],
+      "P8_continuous": [
+        2,
+        1
+      ],
+      "P9_reset60_posthoc": [
+        2,
+        1
+      ],
+      "fitting_popular_phase_when_free": [
+        "上元"
+      ],
+      "fitting_corrected_phase_when_free": [],
+      "phase_is_fitted_after_looking_at_text": true
+    },
+    {
+      "year": 982,
+      "source": "S.1473+S.11427B_当年",
+      "source_level": "Wang_2016_secondary",
+      "observed_raw": [
+        7,
+        5
+      ],
+      "legacy_popular_phase_by_late_1444_epoch": "上元",
+      "late_popular_canonical": [
+        7,
+        5
+      ],
+      "late_qing_corrected_canonical": [
+        1,
+        5
+      ],
+      "P8_continuous": [
+        7,
+        5
+      ],
+      "P9_reset60_posthoc": [
+        7,
+        5
+      ],
+      "fitting_popular_phase_when_free": [
+        "上元"
+      ],
+      "fitting_corrected_phase_when_free": [],
+      "phase_is_fitted_after_looking_at_text": true
+    },
+    {
+      "year": 986,
+      "source": "P.3403_当年",
+      "source_level": "Wang_2016_secondary",
+      "observed_raw": [
+        3,
+        9
+      ],
+      "legacy_popular_phase_by_late_1444_epoch": "上元",
+      "late_popular_canonical": [
+        3,
+        9
+      ],
+      "late_qing_corrected_canonical": [
+        6,
+        9
+      ],
+      "P8_continuous": [
+        3,
+        9
+      ],
+      "P9_reset60_posthoc": [
+        3,
+        9
+      ],
+      "fitting_popular_phase_when_free": [
+        "上元"
+      ],
+      "fitting_corrected_phase_when_free": [],
+      "phase_is_fitted_after_looking_at_text": true
+    }
+  ],
+  "877_early_94_year_register": {
+    "source": "S.P.6 唐乾符四年印历",
+    "dated_years_in_register": [
+      784,
+      877
+    ],
+    "contains_60_year_transition": 844,
+    "784_is_upper_yuan_under_late_1444_anchor": true,
+    "877_natal_sex_palace_original_glyph": null,
+    "status": "NOT SCOREABLE without exact male/female palace original glyph"
+  },
+  "prior_predicted_holdouts": [
+    {
+      "year": 959,
+      "witness": "P.2623",
+      "prior_P9_locked_continuous": [
+        3,
+        9
+      ],
+      "prior_P9_locked_reset60": [
+        6,
+        6
+      ],
+      "observed_natal_male_female": null,
+      "score": "INELIGIBLE_UNREAD"
+    },
+    {
+      "year": 933,
+      "witness": "S.276",
+      "prior_P9_locked_continuous": [
+        2,
+        1
+      ],
+      "prior_P9_locked_reset60": [
+        5,
+        7
+      ],
+      "observed_natal_male_female": null,
+      "score": "INELIGIBLE_UNREAD"
+    },
+    {
+      "year": 877,
+      "witness": "S.P.6",
+      "prior_P9_locked_continuous": [
+        4,
+        8
+      ],
+      "prior_P9_locked_reset60": [
+        1,
+        2
+      ],
+      "observed_natal_male_female": null,
+      "score": "INELIGIBLE_UNREAD"
+    }
+  ],
+  "japanese_1268": {
+    "additional_scholarly_image_paper": "1964 Japanese astronomy research Kyoto University repository jor026_001_058.pdf (bibliographic identification only)",
+    "original_natal_house_glyph": null,
+    "exact_figure_visual_verification": "NOT ACHIEVED: PDF screenshot redirected to HTML"
+  },
+  "evidence": "E1 arithmetic+tests; E2 Qing historical variant; no new independently scoreable 9-palace E3, no E5"
+}
