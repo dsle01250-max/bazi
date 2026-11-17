@@ -1,0 +1,139 @@
+{
+  "P9_version": "1.0",
+  "base_P8_head": "9cba1efcaea4c7f43fec80f9db025569cb8b4c80",
+  "anchor": "S612_978 newborn male2 female1",
+  "source_witnesses": [
+    {
+      "y": 924,
+      "id": "S.2404_当年",
+      "observed_m": 5,
+      "observed_f": 7,
+      "original_reading_level": "S2404 modern edited original-text transcription",
+      "jiazi_index_0based": 20,
+      "continuous_nine_year": [
+        2,
+        1
+      ],
+      "continuous_match": false,
+      "posthoc_jiazi_reset": [
+        5,
+        7
+      ],
+      "posthoc_reset_match": true
+    },
+    {
+      "y": 978,
+      "id": "S.612_当年",
+      "observed_m": 2,
+      "observed_f": 1,
+      "original_reading_level": "S612 modern edited original-text transcription",
+      "jiazi_index_0based": 14,
+      "continuous_nine_year": [
+        2,
+        1
+      ],
+      "continuous_match": true,
+      "posthoc_jiazi_reset": [
+        2,
+        1
+      ],
+      "posthoc_reset_match": true
+    },
+    {
+      "y": 982,
+      "id": "S.1473+S.11427B_当年",
+      "observed_m": 7,
+      "observed_f": 5,
+      "original_reading_level": "Wang Xiaohu 2016 quotes physical document",
+      "jiazi_index_0based": 18,
+      "continuous_nine_year": [
+        7,
+        5
+      ],
+      "continuous_match": true,
+      "posthoc_jiazi_reset": [
+        7,
+        5
+      ],
+      "posthoc_reset_match": true
+    },
+    {
+      "y": 986,
+      "id": "P.3403_当年",
+      "observed_m": 3,
+      "observed_f": 9,
+      "original_reading_level": "Wang Xiaohu 2016 quotes physical document",
+      "jiazi_index_0based": 22,
+      "continuous_nine_year": [
+        3,
+        9
+      ],
+      "continuous_match": true,
+      "posthoc_jiazi_reset": [
+        3,
+        9
+      ],
+      "posthoc_reset_match": true
+    }
+  ],
+  "continuous_score": "3/4 (924 false), 2/3 other contemporary external documents",
+  "reset_score": "4/4 post hoc fits; model adopted after inspecting 924 failure; NOT E3",
+  "core_cross_witness_counterexample": {
+    "birth_year": 924,
+    "S2404_924_contemporaneous": [
+      5,
+      7
+    ],
+    "S612_978_retrospective_age55": [
+      2,
+      1
+    ],
+    "same_cohort_different_source": true,
+    "status": "UNRESOLVED source-version contradiction"
+  },
+  "holdout_predictions_frozen_for_next_round": {
+    "959 P.2623 if contemporaneous born-male/female labels are found": {
+      "continuous": [
+        3,
+        9
+      ],
+      "jiazi_reset": [
+        6,
+        6
+      ],
+      "status": "NOT ATTESTED: no natal gender palace field has been read"
+    },
+    "933 S.276 if contemporaneous born-male/female labels are found": {
+      "continuous": [
+        2,
+        1
+      ],
+      "jiazi_reset": [
+        5,
+        7
+      ],
+      "status": "NOT ATTESTED: no natal gender palace field has been read"
+    },
+    "877 S.P.6 if contemporaneous born-male/female labels are found": {
+      "continuous": [
+        4,
+        8
+      ],
+      "jiazi_reset": [
+        1,
+        2
+      ],
+      "status": "NOT ATTESTED: known 60-Jiazi table heading does not prove gendered natal value"
+    }
+  },
+  "limitations": [
+    "Not all three outside rows have original folio glyphs checked; 982/986 via Wang 2016",
+    "Reset candidate post hoc is not a passed independent E3 test",
+    "60-year reset is not necessarily the later 180-year three-yuan system",
+    "The 978 S612 age55 contradiction remains even if contemporary rows fit",
+    "One ancient document and scholars reproducing it count as one witness",
+    "Do not mix nine palace numeral with 12 zodiac house numbering",
+    "1268 Japanese original natal glyph still unavailable",
+    "S612 small-luck starting constants only secondary paper quotation"
+  ]
+}
