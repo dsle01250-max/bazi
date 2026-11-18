@@ -1,0 +1,34 @@
+{
+  "experiment": "P32",
+  "date": "2026-11-18",
+  "coordinate": "branch index 子=0..亥=11",
+  "formulas": {
+    "Bazi_minggong": "B = 4 - m - h (mod12)",
+    "Ziwei_minggong": "ZM = m + 1 - h (mod12)",
+    "Ziwei_shengong": "ZS = m + 1 + h (mod12)"
+  },
+  "main_result": {
+    "identity": "B + ZS = 5 (mod12), equivalently B = 5 - ZS",
+    "all_144": true,
+    "unique_exact_D12_transform_B_to_ZS": [{"a": -1, "c": 5, "hits": 144, "n": 144}],
+    "exact_D12_transform_B_to_ZM": [],
+    "best_B_to_ZM_D12_hits": 24,
+    "best_B_to_ZM_D12_n": 144,
+    "interpretation": "Bazi minggong and Ziwei shengong share the m+h cyclic kernel with reversed C12 orientation and a fixed zero-point shift; Ziwei minggong is m-h and belongs to a different selector family."
+  },
+  "reflection_pairs": {
+    "子": "巳", "丑": "辰", "寅": "卯", "卯": "寅", "辰": "丑", "巳": "子",
+    "午": "亥", "未": "戌", "申": "酉", "酉": "申", "戌": "未", "亥": "午"
+  },
+  "historical_binding_warning": {
+    "selector_kernel_equivalence": "PROVEN_E1",
+    "same_real_birth_month_register": "NOT_PROVEN",
+    "reason": "Ziwei received rule explicitly uses lunar birth month; Bazi month binding remains source/version specific."
+  },
+  "correction": {
+    "supersedes_old_claim": "Bazi minggong = Ziwei minggong same formula is algebraically false.",
+    "new_claim": "Bazi minggong is fixed-reflection equivalent to Ziwei shengong at abstract month-hour selector level."
+  },
+  "evidence": "E1 algebra on E2 received-text formulas; no new E3/E5 transmission claim",
+  "next": "P33 bind selector kernels to historical month registers and compare with solar/lunar/Asc continuous inputs"
+}
