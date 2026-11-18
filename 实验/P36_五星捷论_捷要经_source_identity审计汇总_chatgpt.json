@@ -1,0 +1,49 @@
+{
+  "experiment": "P36",
+  "date": "2026-11-18",
+  "identity": {
+    "candidate": "五星捷论 == 捷要经",
+    "status": "UNPROVEN_WEAK_CANDIDATE",
+    "hard_positive_bridges": [],
+    "soft_support": [
+      "both are chronologically compatible with Song-period astral literature",
+      "捷要经 sits next to 星禽/二十八宿/七曜 works in the Shaoxing catalogue"
+    ],
+    "negative_or_missing": [
+      "titles are not the same",
+      "捷要经 has no author in the catalogue",
+      "no surviving 捷要经 content is available for comparison",
+      "the catalogue does not cross-reference 五星捷论",
+      "the explicit 命术 heading starts after this astral cluster"
+    ]
+  },
+  "五星捷论": {
+    "received_author_note": "将仕郎吴诚之",
+    "scholarly_status": "Liu Guozhong 2009: 原注; 此书未见著录，情况不详",
+    "content_witnesses_in_wuxing_jingji": [
+      "起命宫 actual Sun palace + birth time + Mao; explicit monthly 约法",
+      "起身宫 / 太阴约法",
+      "急脚/行年 material"
+    ],
+    "independent_catalogue_witness": "NOT_RECOVERED"
+  },
+  "捷要经": {
+    "source": "宋绍兴秘书省续编到四库阙书目",
+    "extent": "一卷",
+    "author": "not given",
+    "context": "after 星禽气神占 / 二十八宿要诀 / 七曜气神经 and before 景祐神气经 / 禽宿玄谈 / 星禽玄课",
+    "category_note": "appears before the later explicit 命术 heading"
+  },
+  "zhao_2023": {
+    "wording": "疑《五星捷论》即《秘书省续编到四库阙书目》收录的《捷要经》，约成于北宋",
+    "grade": "SCHOLARLY_HYPOTHESIS",
+    "upgrade": "REJECTED_FOR_NOW"
+  },
+  "chronology": {
+    "hard": "the Sun->month proxy material is in the received 五行精纪 compilation by/around 1196 and attributed there to 五星捷论",
+    "possible_earlier_source": "yes, because 五行精纪 cites 五星捷论 as a source",
+    "northern_song": "NOT_ESTABLISHED",
+    "reason": "the only bridge to 北宋 is the unproven 五星捷论=捷要经 identification"
+  },
+  "next": "P37 early-witness/image audit of 五行精纪 source labels and key passage"
+}
