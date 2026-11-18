@@ -1,0 +1,36 @@
+{
+  "experiment":"P21",
+  "date":"2026-11-18",
+  "evidence_level":"E1 synthetic computational geometry; historical source claims separately classified",
+  "swisseph_version":"2.10.03",
+  "formula_equivalence":{"n_pairs":144,"14_26_vs_mod12_mismatches":0,"14_26_vs_hand_mismatches":0,
+    "identity":"N ≡ 14-(m+h) mod 12; 26=14+12 is normalization, not a second operator."},
+  "p19_exact_grid":{"n":192,"lahiri_hits":133,"tropical_hits":64},
+  "phase_discrimination":{
+    "7.5":{"n":576,"lahiri_jie_hits":283,"lahiri_qi_hits":237,"lahiri_jie_pct":49.132,"lahiri_qi_pct":41.146,
+      "tropical_jie_hits":315,"tropical_qi_hits":44,"tropical_jie_pct":54.688,"tropical_qi_pct":7.639},
+    "22.5":{"n":576,"lahiri_jie_hits":358,"lahiri_qi_hits":358,"lahiri_jie_pct":62.153,"lahiri_qi_pct":62.153,
+      "tropical_jie_hits":159,"tropical_qi_hits":159,"tropical_jie_pct":27.604,"tropical_qi_pct":27.604}
+  },
+  "time_basis_same_physical_instant":{
+    "Greenwich":{"n":105120,"civil_vs_lmt":0.0,"civil_vs_lat":5.935,"lmt_vs_lat":5.935},
+    "Beijing":{"n":105120,"civil_vs_lmt":12.5,"civil_vs_lat":12.046,"lmt_vs_lat":5.922},
+    "Tokyo":{"n":105120,"civil_vs_lmt":16.667,"civil_vs_lat":15.502,"lmt_vs_lat":5.917},
+    "Delhi":{"n":105120,"civil_vs_lmt":16.667,"civil_vs_lat":17.775,"lmt_vs_lat":5.889},
+    "NewYork":{"n":105120,"civil_vs_lmt":4.167,"civil_vs_lat":6.178,"lmt_vs_lat":5.923},
+    "Moscow":{"n":105120,"civil_vs_lmt":25.0,"civil_vs_lat":24.657,"lmt_vs_lat":5.928}
+  },
+  "same_wall_clock_near_solar_terms":{
+    "Greenwich":{"n":1176,"civil_vs_lmt_jie":0.0,"civil_vs_lat_jie":1.531,"lmt_vs_lat_jie":1.531},
+    "Beijing":{"n":1176,"civil_vs_lmt_jie":2.551,"civil_vs_lat_jie":2.976,"lmt_vs_lat_jie":1.446},
+    "Tokyo":{"n":1176,"civil_vs_lmt_jie":3.571,"civil_vs_lat_jie":3.912,"lmt_vs_lat_jie":1.701},
+    "Delhi":{"n":1176,"civil_vs_lmt_jie":4.592,"civil_vs_lat_jie":4.167,"lmt_vs_lat_jie":1.616},
+    "NewYork":{"n":1176,"civil_vs_lmt_jie":0.51,"civil_vs_lat_jie":1.786,"lmt_vs_lat_jie":1.616},
+    "Moscow":{"n":1176,"civil_vs_lmt_jie":5.612,"civil_vs_lat_jie":6.037,"lmt_vs_lat_jie":1.446}
+  },
+  "interpretation":{
+    "middle_qi":"After the Qi boundary, m→m+1, so fixed-hour Minggong shifts exactly one branch.",
+    "time_domain":"Same physical instant: month selector unchanged, hour branch can change. Same wall-clock reinterpreted under another time basis can also cross a solar-term boundary.",
+    "historical_limit":"Synthetic hit rates do not establish historical adoption or transmission."
+  }
+}
