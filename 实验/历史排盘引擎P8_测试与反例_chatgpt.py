@@ -191,8 +191,18 @@ class P8Core(unittest.TestCase):
     def test_23_hanzhen_identity_must_remain_unresolved(self):
         case=p8.song_hanzhen_probe()
         self.assertEqual(case['technical_chart_witness']['literal_identity_status'],'IMPOSSIBLE_AS_HAN_QI')
-        self.assertEqual(case['technical_chart_witness']['Han_Zhen_identification'],'HIGHLY_PLAUSIBLE_BUT_NOT_TEXTUALLY_PROVEN')
+        self.assertEqual(case['technical_chart_witness']['Han_Zhen_identification'],'HIGH_CONFIDENCE_RECONSTRUCTION__TEXTUAL_EMENDATION_UNATTESTED')
         self.assertIn('NOT E3',case['decision']['evidence_grade'])
+
+    def test_24_hour_stem_operator_can_be_disabled(self):
+        x=p8.temporal_registers('戊申','丑',1,'sukuyodo','historical',hour_stem_operator=None)
+        self.assertEqual(x['technical_sexagenary_day'],'己酉')
+        self.assertIsNone(x['technical_hour_pillar'])
+        self.assertIsNone(x['hour_stem_operator'])
+
+    def test_25_unknown_hour_operator_rejected(self):
+        with self.assertRaises(ValueError):
+            p8.temporal_registers('甲子','寅',0,'x','x',hour_stem_operator='assume_same_everywhere')
 
 if __name__=='__main__':
     unittest.main(verbosity=2)
