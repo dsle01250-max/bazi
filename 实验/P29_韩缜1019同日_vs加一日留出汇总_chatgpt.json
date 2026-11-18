@@ -1,0 +1,44 @@
+{
+  "experiment": "P29",
+  "date": "2026-11-18",
+  "preregistered_goal": "Find a source-separated Chinese 子丑寅 birth record and compare same-day vs technical+1 before accepting a universal boundary rule.",
+  "record_side": {
+    "person": "韩缜（庄敏，玉汝）",
+    "source_chain": "韩宗武《韩庄敏遗事》 -> 朱翌《猗觉寮杂记》",
+    "birth": "己未七月九日寅时",
+    "independent_same_day_control": "《文昌杂录》 independently gives 王珪=己未七月初九日; confirms shared date only",
+    "calendar": "1019 seventh month starts 丙辰; day 9=甲子"
+  },
+  "models": {
+    "same_day": {
+      "day": "甲子",
+      "hour": "丙寅",
+      "result": "matches technical witness exactly"
+    },
+    "plus_one": {
+      "day": "乙丑",
+      "hour": "戊寅",
+      "result": "fails technical witness"
+    }
+  },
+  "technical_witness": {
+    "source": "三命通会 卷八",
+    "printed_label": "韩琦丞相",
+    "pillars": [
+      "己未",
+      "壬申",
+      "甲子",
+      "丙寅"
+    ],
+    "literal_identity": "impossible: Han Qi was born in 1008, not 1019己未",
+    "correction_hypothesis": "Han Zhen is an exact biographical/chronological fit, but no early variant reading 韩缜 has yet been recovered"
+  },
+  "model_update": {
+    "universal_plus_one_at_yin": "REJECT_AS_GENERAL_CHINESE_RULE",
+    "Ouyang_1007_plus_one": "downgrade from day-boundary evidence to source/date-conflict candidate",
+    "Japanese_1113_plus_one": "unchanged; independently supported by accumulated-day/weekday/Moon-sign fields",
+    "stable_engine_claim": "boundary operator must be source/tradition-versioned; record and technical day remain separate registers"
+  },
+  "evidence_grade": "E1 arithmetic + E2/E2+ source-separated candidate; NOT E3 because chart identity is textually corrupt/unresolved",
+  "next": "P30: inspect 1578 Wanli Sanming Tonghui target page and search earlier/parallel witnesses for 韩缜/韩庄敏 vs 韩琦."
+}
