@@ -1,5 +1,7 @@
 # P8｜历史版本化排盘器 v0.1（ChatGPT-Web，2026-11-17）
 
+> **P28 / v0.2 temporal-register update（2026-11-18）**：P24–P27证明历史记录日期与占星技术日序不能强制合并。本引擎新增 `shift_stem_branch`、`temporal_registers`、`sexagenary_from_month_start` 与 `song_ouyang_probe`。任何 record→technical 日偏移都必须显式传入，禁止仅凭“子/丑/寅时”自动猜换日。1113现在保存 record=戊申 与 technical=己酉 两个寄存器；新增 `--case ouyang1007`，输出欧阳修“六月二十一日寅时”记录层乙卯与《五行精纪》丙辰/庚寅技术层的竞争模型，并强制标记来源依赖未解、NOT E3。
+
 这一版是 **历史算法字段级复原器**，不是针对现代个人的命运判断，也不是完整失传古盘或古代十一曜星历的复原成品。所有命宫、干支、九宫、岁运、大小运都标注来源版本，**允许输出冲突**。
 
 ## 文件和运行
@@ -12,6 +14,7 @@ python 实验/历史排盘引擎P8_版本化字段契约_chatgpt.py --case 930-t
 python 实验/历史排盘引擎P8_版本化字段契约_chatgpt.py --case 930-to-978 --query-year 978 --lunar-month 8 --lunar-day 1
 python 实验/历史排盘引擎P8_版本化字段契约_chatgpt.py --case 1113
 python 实验/历史排盘引擎P8_版本化字段契约_chatgpt.py --case 1268
+python 实验/历史排盘引擎P8_版本化字段契约_chatgpt.py --case ouyang1007
 python 实验/历史排盘引擎P8_测试与反例_chatgpt.py
 ```
 
