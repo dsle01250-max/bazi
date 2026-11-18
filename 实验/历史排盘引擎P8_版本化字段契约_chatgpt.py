@@ -74,6 +74,21 @@ SOURCE_IDS = {
     "OUYANG_BIRTH_CRITIQUE": {"witness": "王瑞来《欧阳脩生日考辨》据欧阳修《于役志》、胡柯年谱、周必大书信",
                   "layer": "modern critical study quoting Song materials; confirms 六月二十一日寅时 and argues 景德四年六月二十一日应为乙卯、丙辰为下一日",
                   "url": "https://www.aisixiang.com/data/104732.html"},
+    "HANZHUANGMIN_YISHI": {"witness": "《韩庄敏遗事》佚文，经朱翌《猗觉寮杂记》保存：己未七月九日生，寅时",
+                  "layer": "family biography by Han Zhen's son Han Zongwu, surviving as Southern Song quotation; direct autograph lost",
+                  "url": "https://www.shidianguji.com/book/CADAL02035775/chapter/1lch0sjdsctgz"},
+    "WENCHANG_ZALU": {"witness": "《文昌杂录》卷六：左仆射王公珪，己未七月初九日生",
+                  "layer": "independent same-day corroboration for Wang Gui; does NOT independently state Han Zhen's birth",
+                  "url": "https://ctext.org/datawiki.pl?if=gb&remap=gb&res=533428"},
+    "SANMINGTONGHUI": {"witness": "《三命通会》卷八：‘韩琦丞相’己未壬申甲子丙寅",
+                  "layer": "Ming technical chart witness; named identity conflicts with Han Qi's securely 1008 birth; possible misattribution to Han Zhen remains hypothesis",
+                  "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B708"},
+    "HANGQI_BIRTH": {"witness": "Han Qi historical birth: 大中祥符元年七月初二 (1008), not 己未1019",
+                  "layer": "biographical control; used only to refute literal identification of the Sanming chart as Han Qi",
+                  "url": "https://ctext.org/datawiki.pl?if=gb&remap=gb&res=945296"},
+    "CAL_1019": {"witness": "1019 天禧三年七月朔=丙辰; 初九=甲子",
+                  "layer": "calendar cross-check; Ctext date table / reconstructed calendar",
+                  "url": "https://ctext.org/date.pl?day=21&entityid=27110&if=en&month=7&year=3"},
     "ALQABISI": {"witness": "al-Qabisi, Introduction IV.8 (Dykes translation 2010)",
                  "layer": "independent algorithm comparison, NOT 930 provenance",
                  "url": "https://agriculturaceleste.com/wp-content/uploads/2025/06/Introductions-to-Traditional-Astrology-Abu-Ma-Shar-Al-Qabisi-B-Dykes-Ed.pdf"},
@@ -481,9 +496,79 @@ def song_ouyang_probe() -> dict[str,Any]:
     }
 
 
+def song_hanzhen_probe() -> dict[str,Any]:
+    """P29 source-separated dawn candidate.
+
+    The family-record side says Han Zhen was born 己未七月九日寅时.
+    The technical-chart side in Sanming Tonghui says 'Han Qi chancellor'
+    己未壬申甲子丙寅. Han Qi was born in 1008, so the printed identity cannot
+    be literal. The exact match to Han Zhen is a high-value identification
+    hypothesis, NOT a silently corrected primary text.
+    """
+    record_day=sexagenary_from_month_start("丙辰",9)
+    same=temporal_registers(
+        record_day,"寅",0,
+        "record_date_equals_technical_day",
+        "conditional_exact_match_if_chart_identity_is_Han_Zhen",
+        "Family record + 1019 calendar gives 甲子/寅; same-day five-rat gives 丙寅."
+    )
+    plus_one=temporal_registers(
+        record_day,"寅",1,
+        "technical_plus_one_day",
+        "counterexample_if_chart_identity_is_Han_Zhen",
+        "A universal +1-day-at-yin model would yield 乙丑/戊寅, not the transmitted chart."
+    )
+    assert record_day=="甲子"
+    assert same["technical_hour_pillar"]=="丙寅"
+    assert plus_one["technical_sexagenary_day"]=="乙丑"
+    assert plus_one["technical_hour_pillar"]=="戊寅"
+    return {
+        "engine":"P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
+        "case":"Han_Zhen_1019_dawn_source_separated_candidate",
+        "record_layer":{
+            "person":"韩缜（庄敏，玉汝）",
+            "year":"天禧三年己未",
+            "lunar_date":"七月九日",
+            "hour_branch":"寅",
+            "month_start_sexagenary":"丙辰",
+            "calculated_record_sexagenary_day":record_day,
+            "source_ids":["HANZHUANGMIN_YISHI","CAL_1019"],
+            "same_day_independent_corroboration":{
+                "person":"王珪（禹玉）",
+                "date":"己未七月初九",
+                "source_id":"WENCHANG_ZALU",
+                "scope_warning":"corroborates the shared civil date, not Han Zhen's hour"
+            }
+        },
+        "technical_chart_witness":{
+            "printed_person":"韩琦丞相",
+            "pillars":["己未","壬申","甲子","丙寅"],
+            "source_id":"SANMINGTONGHUI",
+            "literal_identity_status":"IMPOSSIBLE_AS_HAN_QI",
+            "reason":"Han Qi was born in 1008, not the 己未 year 1019.",
+            "Han_Zhen_identification":"HIGHLY_PLAUSIBLE_BUT_NOT_TEXTUALLY_PROVEN"
+        },
+        "models":{
+            "same_day":same,
+            "technical_plus_one_day":plus_one,
+        },
+        "decision":{
+            "if_identity_is_Han_Zhen":"same-day model exactly reproduces transmitted day/hour pillars",
+            "universal_plus_one_at_yin":"NOT_SUPPORTED; conditional counterexample",
+            "Ouyang_plus_one_generalization":"DOWNGRADED_TO_SOURCE_OR_DATE_CONFLICT_CANDIDATE",
+            "source_independence":"PARTIAL; family biography vs Ming chart are separated, but chart identity is corrupt/unresolved",
+            "evidence_grade":"E1 arithmetic + E2/E2+ source-separated candidate; NOT E3 until identity/early-edition collation closes",
+            "direct_transmission_from_Japanese_Sukuyodo":"NOT_ESTABLISHED"
+        },
+        "provenance":{sid:SOURCE_IDS[sid] for sid in (
+            "HANZHUANGMIN_YISHI","WENCHANG_ZALU","SANMINGTONGHUI","HANGQI_BIRTH","CAL_1019"
+        )}
+    }
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--case",choices=("930-to-978","1113","1268","ouyang1007"),default="930-to-978")
+    parser.add_argument("--case",choices=("930-to-978","1113","1268","ouyang1007","hanzhen1019"),default="930-to-978")
     parser.add_argument("--sex",choices=("男","女"),default="男")
     parser.add_argument("--query-year",type=int,default=978)
     parser.add_argument("--lunar-month",type=int)
@@ -493,6 +578,8 @@ def main():
         result=p4071_s612(args.query_year,args.sex,args.lunar_month,args.lunar_day)
     elif args.case=="ouyang1007":
         result=song_ouyang_probe()
+    elif args.case=="hanzhen1019":
+        result=song_hanzhen_probe()
     else:
         result=japan_archival_probe(args.case)
     print(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True))
