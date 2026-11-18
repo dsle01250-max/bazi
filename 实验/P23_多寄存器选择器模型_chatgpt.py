@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""P23: 宿曜命宫多寄存器+选择器模型的最小可复算检查。"""
+"""P23 multi-register model; P24 correction applies inclusive accumulated-day phase."""
 import unittest, math
 
 PALACES=["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"]
@@ -11,11 +11,17 @@ CASES={
  "1268":{"N":222245,"natal_zodiac":None,"selector":"Moon"}
 }
 
-def residues(n):
+def raw_count_mod(n):
+    """Diagnostic only: raw stored count modulo cycles."""
     return {"mod7":n%7,"mod28":n%28,"mod60":n%60,"mod420":n%420}
 
+def phase(n):
+    """P24 correction: accumulated day includes the epoch day as day 1."""
+    a=n-1
+    return {"mod7":a%7,"mod28":a%28,"mod60":a%60,"mod420":a%420}
+
 def shift7(n):
-    a=residues(n); b=residues(n-7)
+    a=phase(n); b=phase(n-7)
     return {k:(a[k],b[k]) for k in a}
 
 class T(unittest.TestCase):
@@ -29,11 +35,14 @@ class T(unittest.TestCase):
     def test_seven_day_shift_invisible_to_week(self):
         for c in CASES.values():
             n=c["N"]
-            self.assertEqual(n%7,(n-7)%7)
-            self.assertNotEqual(n%28,(n-7)%28)
-            self.assertNotEqual(n%60,(n-7)%60)
+            self.assertEqual(phase(n)["mod7"],phase(n-7)["mod7"])
+            self.assertNotEqual(phase(n)["mod28"],phase(n-7)["mod28"])
+            self.assertNotEqual(phase(n)["mod60"],phase(n-7)["mod60"])
     def test_420_structure(self):
         self.assertEqual(math.lcm(28,60),420)
+    def test_p24_phase_regression(self):
+        self.assertEqual(phase(165428),{"mod7":3,"mod28":3,"mod60":7,"mod420":367})
+        self.assertEqual(phase(222245),{"mod7":1,"mod28":8,"mod60":4,"mod420":64})
     def test_1113_two_selectors(self):
         c=CASES["1113"]
         self.assertNotEqual(c["selector"],c["presiding_selector"])
@@ -42,5 +51,5 @@ class T(unittest.TestCase):
 
 if __name__=="__main__":
     for k,c in CASES.items():
-        print(k,residues(c["N"]),shift7(c["N"]))
+        print(k,"raw=",raw_count_mod(c["N"]),"phase=",phase(c["N"]),"shift7=",shift7(c["N"]))
     unittest.main()
