@@ -1,0 +1,59 @@
+{
+  "experiment": "P25",
+  "date": "2026-11-18",
+  "question": "Can the 1113 戊申 vs accumulated-day/水曜 one-day difference be explained without textual emendation?",
+  "source_criticism": {
+    "zoku_gunsho_ruiju_908": "Imperial Household Agency catalog explicitly labels 宿曜運命勘録 as 模写; not the 1113 autograph.",
+    "exact_image_status": "Three UTokyo IIIF/Mirador links located, but exact glyphs were not directly read in this run.",
+    "variant_search": "No 廿六日己酉 variant located; a separate Meiji-period manuscript witness exists but is not authoritative."
+  },
+  "observations": {
+    "1113": {
+      "record": "天永三年十二月廿五日戊申 時丑",
+      "accumulated_day": 165428,
+      "accumulated_target_day_label": 2127596,
+      "technical_phase": "己酉 / 水曜",
+      "modern_midnight_projection": "天永3年12月26日 = Julian 1113-01-15",
+      "scholarly_conversion": "Kotyk/Yano and Kobe exhibition place the birth at 1113-01-15, around 02:00"
+    },
+    "1268": {
+      "record": "文永五年六月廿六日丙午 時亥",
+      "accumulated_day": 222245,
+      "result": "record and technical day already close without a shift"
+    }
+  },
+  "historical_day_boundary_evidence": {
+    "medieval_rule": "A modern historiographical study states ancient/medieval Japanese date change was commonly between 丑刻 and 寅刻, with variation by source.",
+    "845_eclipse": "A record labels a 丑刻 eclipse as the prior date although the astronomical event was the following morning.",
+    "1177_diaries": "玉葉 records 丑刻 under the prior day while 愚昧記 records 寅刻 under the next day.",
+    "1740_notice": "Popular day was dawn-to-dawn, while calendrical handling regarded 子丑寅卯 as belonging to the next day."
+  },
+  "model_ranking": [
+    {
+      "model": "H1 dual day-boundary",
+      "rank": 1,
+      "status": "BEST_SUPPORTED_CANDIDATE",
+      "emendations": 0,
+      "why": "1113 丑 lies exactly in the overlap; independent medieval examples exist; 1268 亥 is a natural negative control."
+    },
+    {
+      "model": "H2 Futian-vs-Xuanming one-day calendar difference",
+      "rank": 2,
+      "status": "PLAUSIBLE_NOT_1113_TESTED",
+      "why": "Historically real in other years, but 1112/1113 twelfth month not yet reconstructed."
+    },
+    {
+      "model": "H3 copy/transcription error",
+      "rank": 3,
+      "status": "POSSIBLE",
+      "why": "The surviving witness is a copy, but no 己酉/廿六日 variant found and no emendation is needed under H1."
+    },
+    {
+      "model": "H4 shared +7 epoch offset",
+      "rank": 4,
+      "status": "RETRACTED_P24"
+    }
+  ],
+  "conclusion": "P24's one-day discrepancy is no longer a necessary internal contradiction. The same physical 丑-hour instant can coherently carry a prior social/record date (廿五日戊申) and a next technical day-register label (己酉/水曜). This is a source-compatible model, not yet a direct statement by the horoscope author.",
+  "next": "P26: reconstruct 1112/1113 twelfth-month Xuanming vs restored Futian new-moon/day labels. This is the held-out discriminator between H1 day-boundary and H2 dual-calendar explanations."
+}
