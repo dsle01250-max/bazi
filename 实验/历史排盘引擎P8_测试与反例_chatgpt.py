@@ -177,5 +177,22 @@ class P8Core(unittest.TestCase):
         self.assertEqual(case['decision']['historical_transmission_to_or_from_Japanese_Sukuyodo'],'NOT ESTABLISHED')
         self.assertIn('宋人阑入',case['boundary_text_candidate']['provenance_warning'])
 
+    def test_21_hanzhen_record_day_is_jiazi(self):
+        case=p8.song_hanzhen_probe()
+        self.assertEqual(case['record_layer']['calculated_record_sexagenary_day'],'甲子')
+        self.assertEqual(case['models']['same_day']['technical_hour_pillar'],'丙寅')
+
+    def test_22_hanzhen_plus_one_is_counter_model(self):
+        case=p8.song_hanzhen_probe()
+        self.assertEqual(case['models']['technical_plus_one_day']['technical_sexagenary_day'],'乙丑')
+        self.assertEqual(case['models']['technical_plus_one_day']['technical_hour_pillar'],'戊寅')
+        self.assertIn('NOT_SUPPORTED',case['decision']['universal_plus_one_at_yin'])
+
+    def test_23_hanzhen_identity_must_remain_unresolved(self):
+        case=p8.song_hanzhen_probe()
+        self.assertEqual(case['technical_chart_witness']['literal_identity_status'],'IMPOSSIBLE_AS_HAN_QI')
+        self.assertEqual(case['technical_chart_witness']['Han_Zhen_identification'],'HIGHLY_PLAUSIBLE_BUT_NOT_TEXTUALLY_PROVEN')
+        self.assertIn('NOT E3',case['decision']['evidence_grade'])
+
 if __name__=='__main__':
     unittest.main(verbosity=2)
