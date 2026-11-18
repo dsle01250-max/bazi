@@ -1,4 +1,6 @@
-# P8｜历史版本化排盘器 v0.1（ChatGPT-Web，2026-11-17）
+# P8｜历史版本化排盘器 v0.3（ChatGPT-Web，2026-11-18）
+
+> **P31 update**：新增 P31 版本化时间寄存器到四柱与C12字段 pipeline。identity metadata、record day、versioned boundary、technical day、month basis、month/hour operators、C12 selector 已分层。历史 operator 必须显式声明；temporal_registers 允许 hour_stem_operator=None，使日本宿曜技术日不会自动制造中国五鼠遁时柱。韩缜1019要求 offset0，1113宿曜要求 offset+1，因此统一凌晨 offset 被接口级反证；C12只承认共同 codomain，不把同名“命宫”自动当成同一 selector。
 
 > **P29 update（2026-11-18）**：新增 `--case hanzhen1019`。韩缜家传记录“己未七月九日、寅时”；1019七月丙辰朔故初九=甲子；same-day模型生成甲子/丙寅，而+1模型生成乙丑/戊寅。《三命通会》恰有“韩琦丞相：己未壬申甲子丙寅”，但韩琦真实生于1008，故该命例的人名标签不可能按字面成立。引擎只登记 `HIGHLY_PLAUSIBLE_BUT_NOT_TEXTUALLY_PROVEN` 的韩缜身份校正假说，并把它当作“统一寅时+1日”模型的条件反例；绝不自动把古文“韩琦”改成“韩缜”。
 
@@ -65,7 +67,7 @@ python 实验/历史排盘引擎P8_测试与反例_chatgpt.py
 
 ## 研究等级
 
-- E1：编码变换和回归测试可复算（16组自动化测试已通过）。
+- E1：编码变换和回归测试可复算；P31新增显式operator与负控门禁。本轮连接环境未宣称执行完整repo测试。
 - E2：字段对应到分层文献／学术转录，但存在校勘缺口。
 - E3：**尚无**真正不参与参数拟合的跨原物盲测。
 - E4：跨文明结构/任意指纹候选待独立量化。
