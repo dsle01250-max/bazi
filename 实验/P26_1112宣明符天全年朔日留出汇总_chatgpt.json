@@ -1,0 +1,67 @@
+{
+  "experiment": "P26",
+  "date": "2026-11-18",
+  "preregistered_discriminator": "Does reconstructed Futian put 1112 twelfth-month new moon on a different civil day from Xuanming?",
+  "target": {
+    "xuanming": {
+      "start": "Julian 1112-12-21",
+      "sexagenary": "甲申",
+      "fraction": 0.21250513779623526,
+      "margin_to_18h_minutes": -773.9926015734212
+    },
+    "reconstructed_futian": {
+      "sexagenary": "甲申",
+      "fraction": 0.29546882,
+      "margin_to_18h_minutes": -654.5248992
+    },
+    "conjunction_time_difference_minutes": 119.46770237342122,
+    "month_length_days_both": 30,
+    "next_month_start_both": "甲寅"
+  },
+  "full_year_control": {
+    "same_month_start_count": "12/12",
+    "start_indices": [
+      55,
+      24,
+      54,
+      23,
+      53,
+      22,
+      52,
+      21,
+      51,
+      21,
+      50,
+      20
+    ],
+    "month_lengths": [
+      29,
+      30,
+      29,
+      30,
+      29,
+      30,
+      29,
+      30,
+      30,
+      29,
+      30,
+      30
+    ]
+  },
+  "date_layer": {
+    "month_start": "甲申",
+    "day25": "戊申",
+    "day26": "己酉",
+    "implication": "A Futian-vs-Xuanming month-start shift cannot explain the horoscope's 戊申 record vs 己酉/水曜 technical register in the published reconstructed branch."
+  },
+  "model_update": {
+    "H1_dual_day_boundary": "strengthened; current primary candidate",
+    "H2A_published_reconstructed_futian_vs_xuanming": "refuted for 1112 target and all 12 month starts",
+    "H2B_unknown_futian_branch": "logically open but unsupported for 1113",
+    "H3_copy_error": "open",
+    "H4_plus7": "retracted"
+  },
+  "evidence_level": "E1 exact/frozen computation on E2 scholarly reconstructions; not E3 author self-description or E5 transmission proof",
+  "next": "P27: use the horoscope's Moon/natal lodge/natal presiding zodiac or other date-sensitive astronomical positions to decide whether its technical ephemeris corresponds to the 己酉/1113-01-15 layer rather than 戊申/1113-01-14."
+}
