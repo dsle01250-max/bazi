@@ -1,0 +1,53 @@
+{
+  "experiment": "P23",
+  "date": "2026-11-18",
+  "model": {
+    "day_register": "C420 = lcm(C28 lodge-day, C60 sexagenary-day), with weekday C7 embedded",
+    "zodiac_register": "C12 fixed zodiac-sign <-> earthly-branch codebook",
+    "selector": "text-dependent astronomical source such as Ascendant or Moon sign",
+    "semantic_field": "本命宫/本主宫/命宫日 labels are not assumed cross-text invariant"
+  },
+  "fixed_palace_branch": {
+    "Aries": "戌",
+    "Taurus": "酉",
+    "Gemini": "申",
+    "Cancer": "未",
+    "Leo": "午",
+    "Virgo": "巳",
+    "Libra": "辰",
+    "Scorpio": "卯",
+    "Sagittarius": "寅",
+    "Capricorn": "丑",
+    "Aquarius": "子",
+    "Pisces": "亥"
+  },
+  "cases": {
+    "1113": {
+      "N": 165428,
+      "residues": {
+        "mod7": 4,
+        "mod28": 4,
+        "mod60": 8,
+        "mod420": 368
+      },
+      "natal_zodiac": "Scorpio/卯",
+      "selector": "Ascendant",
+      "presiding_zodiac": "Sagittarius/寅",
+      "presiding_selector": "Moon sign"
+    },
+    "1268": {
+      "N": 222245,
+      "residues": {
+        "mod7": 2,
+        "mod28": 9,
+        "mod60": 5,
+        "mod420": 65
+      },
+      "natal_zodiac_selector": "Moon sign",
+      "exact zodiac label": "OPEN in current source extraction"
+    }
+  },
+  "plus7_test": "A 7-day epoch shift leaves mod7 invariant but shifts mod28, mod60 and mod420 by 7; therefore weekday cannot adjudicate the +7 candidate, whereas recorded lodge-day or sexagenary-day can.",
+  "conclusion": "Reject a single accumulated-day->natal-palace chain. Use independent day and zodiac registers connected only where a historical text explicitly supplies a selector/operator.",
+  "next": "P24: obtain same-day lodge/day or sexagenary-day fields from 1113/1268 originals and use them as a held-out phase test; then compare the C12 interface with the later month+double-hour BaZi fate-palace operator without claiming direct transmission."
+}
