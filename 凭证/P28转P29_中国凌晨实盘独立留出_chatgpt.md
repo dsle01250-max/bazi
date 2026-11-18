@@ -1,5 +1,7 @@
 # P28→P29 接续凭证
 
+> **P29反例更新（2026-11-18）**：P28欧阳修“寅时technical +1日”不能再作为中国侧一般日界候选。韩缜家传给己未七月九日寅时；1019七月丙辰朔，故初九=甲子；same-day五鼠遁=丙寅，而+1模型=乙丑/戊寅。《三命通会》恰保存“韩琦丞相”己未壬申甲子丙寅，但韩琦真实生于1008，故标签按字面不可能；韩缜身份校正高度可疑但尚未异本证实。稳定结论改为：day-boundary normalizer必须传统/版本特定；欧阳例降为source/date-conflict candidate，NOT general +1 evidence。
+
 日期：2026-11-18
 分支：chatgpt/astrology-lineage
 
