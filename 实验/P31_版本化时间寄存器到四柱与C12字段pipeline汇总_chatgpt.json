@@ -1,0 +1,46 @@
+{
+  "experiment": "P31",
+  "date": "2026-11-18",
+  "architecture": {
+    "pipeline": "record -> versioned boundary -> technical day -> optional month/day/hour operators -> optional C12 selector",
+    "common_codomain": "C12 earthly-branch register",
+    "selector_equivalence": "NOT_ESTABLISHED"
+  },
+  "calibration": {
+    "Han_Zhen_1019": {
+      "required_offset": 0,
+      "pillars": [
+        "己未",
+        "壬申",
+        "甲子",
+        "丙寅"
+      ],
+      "match": true,
+      "bazi_minggong_branch": "未"
+    },
+    "Japan_1113": {
+      "required_offset": 1,
+      "record_day": "戊申",
+      "technical_day": "己酉",
+      "hour_stem_operator": null,
+      "ascendant_sign": "天蝎",
+      "ascendant_branch": "卯",
+      "moon_sign": "人马",
+      "moon_branch": "寅"
+    },
+    "Ouyang_1007": {
+      "offset0_match": false,
+      "offset1_match": true,
+      "role": "SOURCE_CONFLICT_CONTROL__EXCLUDED_FROM_BOUNDARY_FIT"
+    }
+  },
+  "hard_gates": {
+    "universal_boundary_offset_possible": false,
+    "identity_metadata_affects_calendar_output": false,
+    "japanese_case_auto_generates_five_rat_hour_stem": false,
+    "month_basis_must_be_explicit": true,
+    "same_field_name_implies_same_selector": false
+  },
+  "evidence": "E1 architecture/negative controls on prior E2/E2+ witnesses; no new E3/E5",
+  "next": "P32 C12 selector graph: P4071/1113/1268/Bazi/Ziwei"
+}
