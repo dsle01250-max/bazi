@@ -1,32 +1,48 @@
 #!/usr/bin/env python3
-"""P22: 1113/1268日本宿曜禄命材料的命宫定义与符天历积日偏置。"""
-import json,unittest,swisseph as swe
+"""P22 historical negative control, corrected by P24.
+
+The original P22 used swe.julday without an explicit calendar, which means
+proleptic Gregorian. That produced an artificial +7 / 660-02-11 closure.
+P24 supersedes that historical interpretation.
+"""
+import json, unittest, swisseph as swe
+
 CASES=[("1113",1113,1,15,165428),("1268",1268,8,6,222245)]
-EPOCHS=[("Futian_rainwater_candidate",660,2,18),("record_year_newyear_candidate",660,2,11)]
-def jd(y,m,d): return swe.julday(y,m,d,0)
-def calc():
+EPOCHS=[("rainwater_label",660,2,18),("old_posthoc_02_11",660,2,11)]
+
+def jd(y,m,d,cal):
+    return swe.julday(y,m,d,0,cal)
+
+def calc(cal):
     out={}
     for name,y,m,d,n in CASES:
         out[name]={}
         for en,ey,em,ed in EPOCHS:
-            delta=jd(y,m,d)-jd(ey,em,ed)
-            out[name][en]={"modern_elapsed_days":delta,"record_minus_elapsed":n-delta,
-                           "mod7":(n-delta)%7,"mod28":(n-delta)%28}
+            delta=jd(y,m,d,cal)-jd(ey,em,ed,cal)
+            out[name][en]={"elapsed_days":delta,"record_minus_elapsed":n-delta}
     return out
+
 class T(unittest.TestCase):
-    def test_both_plus7_from_rainwater_epoch(self):
-        x=calc()
-        self.assertEqual(x["1113"]["Futian_rainwater_candidate"]["record_minus_elapsed"],7)
-        self.assertEqual(x["1268"]["Futian_rainwater_candidate"]["record_minus_elapsed"],7)
-    def test_both_exact_from_660_02_11_candidate(self):
-        x=calc()
-        self.assertEqual(x["1113"]["record_year_newyear_candidate"]["record_minus_elapsed"],0)
-        self.assertEqual(x["1268"]["record_year_newyear_candidate"]["record_minus_elapsed"],0)
+    def test_reproduce_old_gregorian_artifact(self):
+        x=calc(swe.GREG_CAL)
+        self.assertEqual(x["1113"]["rainwater_label"]["record_minus_elapsed"],7)
+        self.assertEqual(x["1268"]["rainwater_label"]["record_minus_elapsed"],7)
+        self.assertEqual(x["1113"]["old_posthoc_02_11"]["record_minus_elapsed"],0)
+        self.assertEqual(x["1268"]["old_posthoc_02_11"]["record_minus_elapsed"],0)
+
+    def test_julian_does_not_preserve_old_closure(self):
+        x=calc(swe.JUL_CAL)
+        self.assertEqual(x["1113"]["rainwater_label"]["record_minus_elapsed"],3)
+        self.assertEqual(x["1268"]["rainwater_label"]["record_minus_elapsed"],3)
+        self.assertEqual(x["1113"]["old_posthoc_02_11"]["record_minus_elapsed"],-4)
+        self.assertEqual(x["1268"]["old_posthoc_02_11"]["record_minus_elapsed"],-4)
+
 if __name__=="__main__":
-    s={"experiment":"P22","date":"2026-11-18","evidence_level":"E2 source convergence + E1 arithmetic",
-       "accumulated_day_arithmetic":calc(),
-       "interpretation":{"key":"1113/1268 are Futian-li based Sukuyodo horoscopes, not direct BaZi命宫 specimens.",
-                         "seven_epoch":"P.4071 scholarship explicitly finds its 命宫日 concept different from a Western ascendant and linked to the Seven-Epoch day-count system.",
-                         "month_anchor":"Futian li is described as beginning its solar month/year system at Yushui (雨水).",
-                         "offset":"Both Japanese accumulated-day figures are exactly 7 days above a simple elapsed-day count from 660-02-18, while both exactly match a 660-02-11 candidate epoch. This is a reproducible epoch-label discrepancy candidate, not yet an explanation."}}
-    print(json.dumps(s,ensure_ascii=False,indent=2)); unittest.main(argv=["p22"],exit=False)
+    print(json.dumps({
+      "experiment":"P22",
+      "status":"SUPERSEDED_BY_P24",
+      "old_gregorian_artifact":calc(swe.GREG_CAL),
+      "julian_negative_control":calc(swe.JUL_CAL),
+      "correction":"Do not infer a +7 historical epoch offset or a 660-02-11 Futian epoch from nominal Western-date subtraction. P24 uses the absolute day-number anchor and inclusive accumulated-day semantics."
+    },ensure_ascii=False,indent=2))
+    unittest.main()
