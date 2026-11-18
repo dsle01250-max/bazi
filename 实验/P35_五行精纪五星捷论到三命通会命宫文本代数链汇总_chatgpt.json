@@ -1,0 +1,38 @@
+{
+  "experiment": "P35",
+  "date": "2026-11-18",
+  "core_derivation": {
+    "Wuxing_proxy_sun": "S = 1 - m (mod12), from 正月太阳在子、二月在亥、一月一移",
+    "Wuxing_proxy_minggong": "M = S + (卯 - h) = (1-m)+(3-h) = 4-m-h",
+    "Sanming_minggong": "B = 4-m-h",
+    "identity": "Wuxing Jingji / Wuxing Jielun approximate Minggong == Sanming Tonghui Minggong",
+    "hits": 144,
+    "n": 144,
+    "mismatches": 0
+  },
+  "decisive_text_bridge": {
+    "source": "五行精纪卷二十八, received attribution 并五星捷论",
+    "direct_rule": "看当生太阳在何宫，以本生时加太阳，顺数见卯为命宫",
+    "explicit_proxy": "约法：正月太阳在子，二月在亥，一月一移",
+    "interpretation": "The source itself documents the substitution actual Sun palace -> monthly lookup proxy while retaining the same time-to-Mao rotator."
+  },
+  "chronology": [
+    "灵台经 Tang-Song received layer: Sun palace + time and horizon/Mao Minggong",
+    "五行精纪 Southern Song compilation (by 1196 or earlier in bibliographic tradition): direct Sun rule + explicit 约法 month proxy",
+    "明 三命通会: month + hour discrete rule + 天轮/地轮/卯上命宫 quotation",
+    "明 anonymous 星平会海 / 演禽通纂: same discrete proxy family",
+    "清 古今图书集成: later witness explicitly labels cited phrase 命宫经"
+  ],
+  "evidence_upgrade": {
+    "Chinese_functional_transformation": "E2+/E1 CLOSED",
+    "P34_anchor_substitution": "no longer merely a functional analogy; textually attested",
+    "ultimate_Yusi_Dorotheus_to_Sanming_genealogy": "E5 OPEN"
+  },
+  "source_critical_limits": [
+    "Extant 五行精纪 witnesses are later transmissions; compilation date and sentence-level transmission date must remain distinct.",
+    "Received 五行精纪 attributes the passage to 五星捷论, but independent dating/identity of 五星捷论 is not yet closed.",
+    "2023 proposal 五星捷论 = Northern Song 捷要经 is explicitly tentative.",
+    "清 古今图书集成's 命宫经 source-name is a late attribution until an earlier witness is located."
+  ],
+  "next": "P36 audit 五星捷论 / 捷要经 / 吴诚之 and early bibliographic witnesses"
+}
