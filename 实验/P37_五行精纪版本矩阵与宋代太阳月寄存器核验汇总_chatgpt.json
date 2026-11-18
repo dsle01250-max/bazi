@@ -1,0 +1,67 @@
+{
+  "experiment": "P37",
+  "date": "2026-11-18",
+  "targets": {
+    "A_month_proxy": {
+      "status": "TEXT_STABLE_IN_LATER_SCAN_BACKED_WITNESS; EARLY TARGET LEAF STILL PENDING",
+      "reading": "看当生太阳在何宫...约法正月太阳在子，二月在亥，一月一移",
+      "new_independent_support": "储泳《祛疑说·辨岁本说》 independently gives the same solar-month sequence 子→亥→戌... and explicitly explains it as the Sun traversing 12 celestial sectors during a year"
+    },
+    "B_source_title": {
+      "status": "UPGRADED_ONE_LEVEL",
+      "reading": "五星捷論",
+      "basis": "Korean National Library woodblock scan-indexed text layer source list + received witnesses",
+      "visual_target_leaf": "PENDING",
+      "five_elements_variant": "五行捷论 remains a modern transcription/OCR variant, not preferred"
+    },
+    "C_author_note": {
+      "status": "UPGRADED_ONE_LEVEL",
+      "reading": "將仕郎吳誠之",
+      "basis": "Korean National Library woodblock scan-indexed text layer independently contains 五星捷論 / 將仕郎吳誠之; agrees with Liu Guozhong 2009 原注",
+      "biographical_identity_and_date": "OPEN",
+      "visual_target_leaf": "PENDING"
+    }
+  },
+  "2025_version_report": {
+    "witness_groups": 8,
+    "printed_block_families": [
+      "日本藏宋刊本再刊本（简称宋刊本）",
+      "韩国延世/奎章阁十二行本 + 国学本",
+      "韩国九行本"
+    ],
+    "manuscript_groups": [
+      "台藏本",
+      "明钞本/海虞清钞本",
+      "湘藏本"
+    ],
+    "P37_use": "establishes a real multi-family collation target; does not substitute for direct target-leaf reading"
+  },
+  "korean_scan": {
+    "id": "CNTS-00047981911",
+    "metadata": "34卷6册木板本, 11行20字, 注双行",
+    "public_source": "National Digital Library of Korea via Wikimedia Commons",
+    "source_list_scan_text": "五星捷論 / 將仕郎吳誠之",
+    "visual_status": "large original PDF could not be opened by screenshot interface; scan-text reading retained with explicit limitation"
+  },
+  "qing_haiyu_scan_backed": {
+    "volume": 28,
+    "key_passage": "confirmed",
+    "attribution_page_break": "並五星捷…",
+    "value": "later witness stability, not early dating"
+  },
+  "song_independent_corroboration": {
+    "source": "储泳《祛疑说·辨岁本说》",
+    "core": "每日太阳周行十二方隅为十二时；每年太阳逆躔天轮十二星次为十二月；正月次子、二月次亥、三月次戌",
+    "meaning": "the P35 S=1-m mapping is a Song astronomical month register, not an arbitrary mnemonic",
+    "genealogy": "conceptual corroboration only"
+  },
+  "verdict": {
+    "P35_sun_to_month_proxy": "STRENGTHENED",
+    "五星捷论_title": "STRENGTHENED",
+    "吴诚之_author_note": "STRENGTHENED",
+    "early_visual_key_leaf": "OPEN",
+    "五星捷论_equals_捷要经": "UNPROVEN",
+    "Northern_Song_date": "NOT_ESTABLISHED"
+  },
+  "next": "P38 Song dual-C12 solar clocks: annual celestial month register + daily terrestrial hour register -> Minggong rotator"
+}
