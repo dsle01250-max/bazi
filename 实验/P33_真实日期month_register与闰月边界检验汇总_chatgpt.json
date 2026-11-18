@@ -1,0 +1,58 @@
+{
+  "experiment": "P33",
+  "date": "2026-11-18",
+  "scope": "modern 2024-2042 control; UTC+8; 6940 civil days; 83280 month-hour grid rows",
+  "master_identity": "R=(B+ZS-5) mod12 = (m_Z-m_B) mod12",
+  "stats": {
+    "literal_lunar_candidate": {
+      "exact_days": 6734,
+      "all_days": 6940,
+      "exact_pct": 97.0317,
+      "delta_distribution": {"0": 6734, "1": 206},
+      "exact_hour_grid_rows": 80808,
+      "all_hour_grid_rows": 83280
+    },
+    "bazi_jie": {
+      "exact_days": 5246,
+      "all_days": 6940,
+      "exact_pct": 75.5908,
+      "delta_distribution": {"0": 5246, "1": 1001, "11": 693},
+      "exact_hour_grid_rows": 62952,
+      "all_hour_grid_rows": 83280
+    },
+    "mingli_tanyuan_zhongqi": {
+      "exact_days": 3570,
+      "defined_days": 6734,
+      "undefined_leap_days": 206,
+      "exact_pct_defined": 53.0146,
+      "delta_distribution": {"0": 3570, "11": 3164},
+      "exact_hour_grid_rows": 42840,
+      "defined_hour_grid_rows": 80808
+    }
+  },
+  "leap_months_2024_2042": [
+    {"month": 7, "start": "2025-08-23", "end": "2025-09-21", "days": 30},
+    {"month": 5, "start": "2028-06-23", "end": "2028-07-21", "days": 29},
+    {"month": 4, "start": "2031-05-21", "end": "2031-06-19", "days": 30},
+    {"month": 1, "start": "2034-02-19", "end": "2034-03-19", "days": 29},
+    {"month": 6, "start": "2036-07-23", "end": "2036-08-21", "days": 30},
+    {"month": 5, "start": "2039-06-22", "end": "2039-07-20", "days": 29},
+    {"month": 3, "start": "2042-04-20", "end": "2042-05-18", "days": 29}
+  ],
+  "2028_control": {
+    "summer_solstice": "2028-06-21 04:02+08",
+    "leap5_start": "2028-06-23",
+    "leap5_new_moon": "2028-06-23 02:28+08",
+    "minor_heat": "2028-07-06 21:30+08",
+    "regular6_start": "2028-07-22",
+    "regular6_new_moon": "2028-07-22 11:02+08",
+    "major_heat": "2028-07-22 14:54+08"
+  },
+  "interpretation": {
+    "kernel": "P32 selector-kernel survives exactly; real-date errors equal month-register delta.",
+    "literal_lunar_candidate": "97% is mechanical, not evidence that Sanming historically used lunar months; the only breaks are Ziwei's explicit leap-month-next rule.",
+    "jie": "The standard solar-jie front end matches Ziwei lunar month on 75.59% of modern control days; all mismatches are adjacent-month phase offsets.",
+    "zhongqi": "The inspected 命理探原 front end is defined only outside leap months here and advances one branch after zhongqi.",
+    "historical_claim": "shared selector kernel remains E1; common historical origin remains E4 candidate; E5 not established"
+  }
+}
