@@ -147,5 +147,35 @@ class P8Core(unittest.TestCase):
         two=json.dumps(p8.p4071_s612(),ensure_ascii=False,sort_keys=True)
         self.assertEqual(one,two)
 
+    def test_17_explicit_temporal_register_offset_only(self):
+        self.assertEqual(p8.shift_stem_branch('戊申',1),'己酉')
+        self.assertEqual(p8.shift_stem_branch('乙卯',1),'丙辰')
+        self.assertEqual(p8.sexagenary_from_month_start('乙未',21),'乙卯')
+        with self.assertRaises(ValueError):
+            p8.temporal_registers('乙卯','寅',2,'bad','bad')
+
+    def test_18_1113_record_and_technical_days_are_separate(self):
+        case=p8.japan_archival_probe('1113')
+        h=case['historical_archival_fields']
+        self.assertEqual(h['recorded_sexagenary_day'],'戊申')
+        self.assertEqual(h['technical_sexagenary_day'],'己酉')
+        self.assertEqual(h['technical_day_offset_from_record'],1)
+        self.assertIn('Moon Sagittarius',h['day_register_resolution'])
+
+    def test_19_ouyang_dawn_candidate_propagates_day_to_hour_stem(self):
+        case=p8.song_ouyang_probe()
+        self.assertEqual(case['record_layer']['calculated_record_sexagenary_day'],'乙卯')
+        self.assertEqual(case['models']['same_day']['technical_hour_pillar'],'戊寅')
+        self.assertEqual(case['models']['technical_plus_one_day']['technical_sexagenary_day'],'丙辰')
+        self.assertEqual(case['models']['technical_plus_one_day']['technical_hour_pillar'],'庚寅')
+        self.assertEqual(case['technical_chart_attested']['pillars'],['丁未','丁未','丙辰','庚寅'])
+
+    def test_20_ouyang_is_not_promoted_to_blind_E3(self):
+        case=p8.song_ouyang_probe()
+        self.assertEqual(case['decision']['source_independence'],'UNRESOLVED')
+        self.assertIn('NOT E3',case['decision']['evidence_grade'])
+        self.assertEqual(case['decision']['historical_transmission_to_or_from_Japanese_Sukuyodo'],'NOT ESTABLISHED')
+        self.assertIn('宋人阑入',case['boundary_text_candidate']['provenance_warning'])
+
 if __name__=='__main__':
     unittest.main(verbosity=2)
