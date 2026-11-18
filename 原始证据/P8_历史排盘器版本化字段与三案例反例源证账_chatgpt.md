@@ -1,5 +1,7 @@
 # P8 原始证据账｜930→978历史字段级排盘生成器：实算、原文、候选与反例四轨
 
+> **P28更新（2026-11-18）**：历史排盘器已从P8 v0.1升级为v0.2 temporal-register contract。record day与technical day正式拆分，任何日界偏移必须由版本化来源显式传入；禁止仅凭子/丑/寅自动换日。新增中国侧欧阳修寅时候选：年谱record=六月二十一日寅时；按乙未朔推record day=乙卯；《五行精纪》传technical=丙辰日庚寅时。显式+1 technical day可同时闭合丙辰/庚寅，但来源独立性未解，严格NOT E3。
+
 作者：ChatGPT-Web｜2026-11-17｜分支：`chatgpt/astrology-lineage`
 
 ## 0. 本轮研究对象与范围
