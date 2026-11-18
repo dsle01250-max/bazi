@@ -1,16 +1,39 @@
 {
-  "experiment":"P22","date":"2026-11-18","evidence_level":"E2 source convergence + E1 arithmetic",
-  "cases":{
-    "1113":{"birth":"1113-01-15 01:00-03:00","recorded_accumulated_days":165428,
-      "natal_zodiac":"Scorpio; described in scholarship as ascendant","natal_presiding_zodiac":"Sagittarius; Moon sign","natal_nakshatra":"Mula / 尾宿"},
-    "1268":{"birth":"1268-08-06 21:00-23:00","recorded_accumulated_days":222245,
-      "natal_zodiac":"defined from Moon sign in the surviving horoscope"}
+  "experiment": "P22",
+  "date": "2026-11-18",
+  "status": "SUPERSEDED_BY_P24",
+  "retained_result": "1113/1268 are Futian-li-related Sukuyodo horoscopes and show that natal-zodiac/命宫 field semantics were not invariant.",
+  "retracted_result": "The historical +7-day offset and 660-02-11 epoch candidate are retracted.",
+  "reason": "The old script used swe.julday without an explicit calendar, i.e. proleptic Gregorian nominal-date subtraction across medieval dates.",
+  "negative_control": {
+    "proleptic_gregorian": {
+      "1113": {
+        "elapsed_from_660-02-18": 165421,
+        "record_minus_elapsed": 7,
+        "elapsed_from_660-02-11": 165428,
+        "record_minus_elapsed_02_11": 0
+      },
+      "1268": {
+        "elapsed_from_660-02-18": 222238,
+        "record_minus_elapsed": 7,
+        "elapsed_from_660-02-11": 222245,
+        "record_minus_elapsed_02_11": 0
+      }
+    },
+    "julian": {
+      "1113": {
+        "elapsed_from_660-02-18": 165425,
+        "record_minus_elapsed": 3,
+        "elapsed_from_660-02-11": 165432,
+        "record_minus_elapsed_02_11": -4
+      },
+      "1268": {
+        "elapsed_from_660-02-18": 222242,
+        "record_minus_elapsed": 3,
+        "elapsed_from_660-02-11": 222249,
+        "record_minus_elapsed_02_11": -4
+      }
+    }
   },
-  "accumulated_day_arithmetic":{
-    "1113":{"from_660-02-18":165421,"record_minus_elapsed":7,"from_660-02-11":165428,"record_minus_elapsed_from_02-11":0},
-    "1268":{"from_660-02-18":222238,"record_minus_elapsed":7,"from_660-02-11":222245,"record_minus_elapsed_from_02-11":0}
-  },
-  "key_result":"The 1113/1268 pair is a historical horoscopy lineage based on Futian li, and the surviving material itself shows that natal zodiac/命宫 was not definitionally fixed across documents.",
-  "important_limit":"Do not use these records as direct evidence for the later 子平八字命宫 formula.",
-  "next_question":"Can the discrete day-count/Seven-Epoch mechanism that produces the historical 命宫 be algebraically bridged to the later month-hour 子平命宫 operator?"
+  "replacement_model": "P24: absolute day-number anchor 1962169 + inclusive count (advance=N-1), with sexagenary anchor 壬寅 and weekday anchor 日曜."
 }
