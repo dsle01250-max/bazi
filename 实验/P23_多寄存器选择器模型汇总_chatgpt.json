@@ -25,10 +25,10 @@
     "1113": {
       "N": 165428,
       "residues": {
-        "mod7": 4,
-        "mod28": 4,
-        "mod60": 8,
-        "mod420": 368
+        "mod7": 3,
+        "mod28": 3,
+        "mod60": 7,
+        "mod420": 367
       },
       "natal_zodiac": "Scorpio/卯",
       "selector": "Ascendant",
@@ -38,16 +38,35 @@
     "1268": {
       "N": 222245,
       "residues": {
-        "mod7": 2,
-        "mod28": 9,
-        "mod60": 5,
-        "mod420": 65
+        "mod7": 1,
+        "mod28": 8,
+        "mod60": 4,
+        "mod420": 64
       },
       "natal_zodiac_selector": "Moon sign",
       "exact zodiac label": "OPEN in current source extraction"
     }
   },
-  "plus7_test": "A 7-day epoch shift leaves mod7 invariant but shifts mod28, mod60 and mod420 by 7; therefore weekday cannot adjudicate the +7 candidate, whereas recorded lodge-day or sexagenary-day can.",
+  "plus7_test": "Abstract only: shifting a one-based day-register phase by 7 days leaves mod7 invariant and shifts mod28/mod60/mod420 by 7. P24 retracts the old claim that 1113/1268 historically exhibit a shared +7 epoch offset.",
   "conclusion": "Reject a single accumulated-day->natal-palace chain. Use independent day and zodiac registers connected only where a historical text explicitly supplies a selector/operator.",
-  "next": "P24: obtain same-day lodge/day or sexagenary-day fields from 1113/1268 originals and use them as a held-out phase test; then compare the C12 interface with the later month+double-hour BaZi fate-palace operator without claiming direct transmission."
+  "next": "P24 completed: 1268 closes under the inclusive day register; 1113 has a one-day internal conflict. See P24 and continue to P25 original-image collation.",
+  "p24_correction": {
+    "status": "CORRECTED",
+    "reason": "Accumulated-day is inclusive/one-based; phase is (N-1) mod cycle.",
+    "corrected_phase_residues": {
+      "1113": {
+        "mod7": 3,
+        "mod28": 3,
+        "mod60": 7,
+        "mod420": 367
+      },
+      "1268": {
+        "mod7": 1,
+        "mod28": 8,
+        "mod60": 4,
+        "mod420": 64
+      }
+    },
+    "note": "The C420/C12/selector architecture and the abstract seven-day-shift property remain valid. P22's historical +7 epoch-offset interpretation is retracted by P24."
+  }
 }
