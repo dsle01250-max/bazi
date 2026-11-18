@@ -1,0 +1,43 @@
+{
+  "experiment": "P38",
+  "date": "2026-11-18",
+  "canonical_operator": "D_-(R,H,e)=R+e-H mod12: place heavenly C12 anchor R over terrestrial hour H and read the sky label above earth position e",
+  "main_results": {
+    "Wuxing_Sanming": {
+      "identity": "B = D_-(A,H,卯), A=1-m",
+      "hits": "144/144",
+      "unique_zero_shift_readout": "卯 only"
+    },
+    "Tanyuan_Liuren": {
+      "anchor_identity": "Q(m,pre/post zhongqi) = J_liuren(m,pre/post zhongqi)",
+      "anchor_hits": "24/24 month-half states",
+      "output_identity": "命理探原中气命宫 = 六壬天盘在地盘卯位的读数",
+      "output_hits": "288/288 month-half-hour states",
+      "meaning": "before zhongqi both use current-month annual Sun proxy; after zhongqi Tanyuan advances to next month exactly when Liuren month-general advances to the next solar sector"
+    },
+    "Ziwei": {
+      "comparison_coordinate": "L=1-m (coordinate transform only; not actual Sun identity)",
+      "reflected_Shen": "5-ZS = D_-(L,H,卯), 144/144",
+      "reflected_Ming": "5-ZM = D_+(L,H,卯), 144/144",
+      "meaning": "after one fixed output reflection, Shen uses the same -H disk orientation as Bazi/Liuren; Ming is the +H time-conjugate"
+    },
+    "residual_theorem": "D_-(R1,H,e)-D_-(R2,H,e)=R1-R2 mod12; hour and readout cancel"
+  },
+  "liuren_received_example": {
+    "亥将加午时": "亥 over 午; 子 over 未",
+    "formula_check": "J=亥(11), H=午(6): D_-(J,H,午)=亥; D_-(J,H,未)=子"
+  },
+  "interpretation": {
+    "strongest": "The Minggong-specific zhongqi rule is not an arbitrary variant: it reconstructs the same piecewise solar register used by Liuren month-general.",
+    "module": "Bazi Minggong is mathematically the earth-Mao readout of a Liuren-form rotating C12 disk, with source/version-specific annual anchor binding.",
+    "important_distinction": "This concerns Minggong. The standard Bazi month pillar remains jie-boundary and is a separate register.",
+    "genealogy": "shared operator/module strongly supported; direct Liuren->Bazi transmission remains unproven"
+  },
+  "evidence": {
+    "E1": "144/144 + 24/24 + 288/288 + generic Z12 theorem",
+    "E2": "received texts of 储泳/五星捷论/命理探原/六壬指南/三命通会/紫微斗数全书",
+    "E4_plus": "shared rotating-disk module candidate",
+    "E5": "open"
+  },
+  "next": "P39 dated-text layering of zhongqi Minggong vs jie month-pillar"
+}
