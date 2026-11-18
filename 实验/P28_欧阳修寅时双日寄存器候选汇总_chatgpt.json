@@ -1,0 +1,58 @@
+{
+  "experiment": "P28",
+  "date": "2026-11-18",
+  "engine_update": {
+    "version": "P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
+    "new_contract": [
+      "record_date_register",
+      "explicit day_boundary_operator",
+      "technical_day_offset",
+      "technical_day_register",
+      "technical_hour_pillar",
+      "downstream ephemeris/selector fields"
+    ],
+    "safety_rule": "Never infer a historical day change from 子/丑/寅 alone. The source-versioned offset must be explicit."
+  },
+  "chinese_received_rule": {
+    "text": "一日建子，子时当为一日之首",
+    "witness": "received 李虚中命书",
+    "provenance": "composite received text; Siku catalog says Tang/Song layers are mixed",
+    "use": "technical-rule candidate only; not attributed securely to Tang Li Xuzhong"
+  },
+  "ouyang_candidate": {
+    "record": {
+      "year": "景德四年丁未",
+      "lunar_date": "六月二十一日",
+      "hour": "寅",
+      "month_start": "乙未",
+      "record_day": "乙卯"
+    },
+    "transmitted_chart": [
+      "丁未",
+      "丁未",
+      "丙辰",
+      "庚寅"
+    ],
+    "same_day_model": {
+      "day": "乙卯",
+      "hour": "戊寅",
+      "match": false
+    },
+    "plus_one_model": {
+      "day": "丙辰",
+      "hour": "庚寅",
+      "match": true
+    },
+    "significance": "The +1 technical day propagates through the five-rat hour-stem operator and reproduces both transmitted day and hour pillars."
+  },
+  "evidence_guard": {
+    "source_independence": "UNRESOLVED",
+    "reason": "Wuxing Jingji cites 紫虚局 and may share the older 丙辰 birthday tradition; Zhou Bida was already correcting Ouyang's birthday in 1194.",
+    "grade": "E1 arithmetic + E2 received/Southern-Song sources; NOT E3 blind validation"
+  },
+  "comparison_with_1113": {
+    "shared_interface": "record-day and technical-day can differ and downstream registers must update consistently",
+    "direct_transmission": "NOT ESTABLISHED"
+  },
+  "next": "P29: find a second Chinese 子/丑/寅 case with an independent birth record and an independent technical chart, preregister record date first, then inspect day/hour pillars."
+}
