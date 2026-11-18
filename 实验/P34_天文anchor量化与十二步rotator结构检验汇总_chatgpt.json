@@ -1,0 +1,45 @@
+{
+  "experiment": "P34",
+  "date": "2026-11-18",
+  "main_result": {
+    "historical_text_bridge": "Xitian Yusi: Sun-dwelling sign + birth double-hours -> East/Mao Minggong; Sanming Tonghui: month register + birth double-hour -> Mao Minggong, immediately citing the same phrase 天轮转出地轮上，卯上分明是命宫.",
+    "direct_copy_status": "NOT_PROVEN; an intermediate/common 命宫经 or 三辰论 source remains possible",
+    "operator_bridge": "Bazi and reflected Ziwei shengong have the same (-1,-1) anchor/time response as an equal-step forward zodiac rotator represented in the historical reverse zodiac->branch code.",
+    "true_ascendant_status": "NOT IDENTICAL; P19/P20 latitude/epoch controls refute a global true-Asc identity."
+  },
+  "operator_signatures": {
+    "Bazi_B": {"anchor_plus_1": 11, "hour_plus_1": 11},
+    "reflected_Ziwei_shengong": {"anchor_plus_1": 11, "hour_plus_1": 11},
+    "Ziwei_minggong": {"anchor_plus_1": 1, "hour_plus_1": 11},
+    "equal_step_solar_sign_reverse_branch_code": {"anchor_plus_1": 11, "hour_plus_1": 11}
+  },
+  "modern_2024_2042": {
+    "n_days": 6940,
+    "Ziwei_month_vs_Sun_sign": {
+      "mutual_information_bits": 2.5891205842,
+      "normalized_mi": 0.7223309066,
+      "best_single_sign_hits": 3775,
+      "best_single_sign_pct": 54.394813,
+      "top_two_signs_hits": 6939,
+      "top_two_signs_pct": 99.985591
+    },
+    "Ziwei_month_vs_Moon_sign": {
+      "mutual_information_bits": 0.0198603739,
+      "normalized_mi": 0.0055405153,
+      "best_single_sign_hits": 886,
+      "best_single_sign_pct": 12.766571,
+      "top_two_signs_hits": 1561,
+      "top_two_signs_pct": 22.492795
+    },
+    "interpretation": "Ziwei birth-month number is a strong seasonal/Sun-phase register and a weak instantaneous Moon-sign register."
+  },
+  "equal_step_solar_rotator_fit_83280_rows": {
+    "Bazi_best": {"hits": 41652, "pct": 50.014409, "a": 1, "c": 8},
+    "Ziwei_shengong_best": {"hits": 45300, "pct": 54.394813, "a": -1, "c": 2},
+    "Ziwei_minggong_best": {"hits": 7776, "pct": 9.337176, "a": 1, "c": 0}
+  },
+  "model": "astronomical anchor -> quantizer/calendar register -> 12-step rotator -> C12 semantic field",
+  "historical_interpretation": "The strongest current model is anchor substitution: continuous Sun/horizon astronomy is replaced by a season/month proxy while the rotator topology and Mao/eastern-house semantics are retained.",
+  "evidence": "E1 algebra/computation + E2 textual bridge; functional inheritance E4 strongly supported; direct genealogy E5 not established",
+  "next": "P35 source-chain audit of 命宫经/三辰论/Yusi/Sanming wording and chronology, without expanding calendar calculations"
+}
