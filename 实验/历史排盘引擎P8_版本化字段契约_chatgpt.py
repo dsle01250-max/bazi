@@ -65,6 +65,15 @@ SOURCE_IDS = {
     "ISAHAYA2017": {"witness": "Isahaya & Lin 2017 Historia Scientiarum 26(3):153–171",
                     "layer": "scholarly transcription for 1113/1268 birthday/time",
                     "url": "https://www.jstage.jst.go.jp/article/historiascientiarum/26/3/26_153/_pdf/-char/en"},
+    "LIXUZHONG_RECEIVED": {"witness": "《李虚中命书》今本卷三/仓库 ch003：‘一日建子，子时当为一日之首’",
+                  "layer": "received composite text; 四库提要明确今本唐宋杂糅，四柱/宋代阑入明显；不得归为唐李虚中原说",
+                  "url": "https://zh.wikisource.org/zh-hans/%E6%9D%8E%E8%99%9B%E4%B8%AD%E5%91%BD%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%85%A8%E8%A6%BD"},
+    "WUXINGJINGJI": {"witness": "《五行精纪》卷十六：欧阳永叔丁未年丁未月丙辰日庚寅时（紫虚局）",
+                  "layer": "Southern Song compilation; 周必大1196序前已成书；该命例所据‘紫虚局’具体年代/独立性未定",
+                  "url": "https://www.shidianguji.com/book/NGJ892411999013122114408/chapter/1lmyja9vsz2mz"},
+    "OUYANG_BIRTH_CRITIQUE": {"witness": "王瑞来《欧阳脩生日考辨》据欧阳修《于役志》、胡柯年谱、周必大书信",
+                  "layer": "modern critical study quoting Song materials; confirms 六月二十一日寅时 and argues 景德四年六月二十一日应为乙卯、丙辰为下一日",
+                  "url": "https://www.aisixiang.com/data/104732.html"},
     "ALQABISI": {"witness": "al-Qabisi, Introduction IV.8 (Dykes translation 2010)",
                  "layer": "independent algorithm comparison, NOT 930 provenance",
                  "url": "https://agriculturaceleste.com/wp-content/uploads/2025/06/Introductions-to-Traditional-Astrology-Abu-Ma-Shar-Al-Qabisi-B-Dykes-Ed.pdf"},
@@ -138,6 +147,45 @@ def hour_pillar(day_stem: str, hour_branch: str) -> str:
         raise ValueError("Invalid stem or branch")
     h = BRANCHES.index(hour_branch)
     return STEMS[(2*(STEMS.index(day_stem)%5)+h)%10]+hour_branch
+
+
+def shift_stem_branch(text: str, day_offset: int) -> str:
+    """Shift a sexagenary day explicitly; never infer a boundary from clock time."""
+    return stem_branch(index_of_stem_branch(text)+day_offset)
+
+
+def technical_hour_pillar(record_day: str, hour_branch: str, technical_day_offset: int) -> str:
+    """Generate an hour pillar from an EXPLICIT technical-day offset.
+
+    Historical record_date and technical_day are separate registers.  This
+    function refuses to decide whether 子/丑/寅 belongs to which day; callers
+    must provide the source-versioned offset first.
+    """
+    technical=shift_stem_branch(record_day,technical_day_offset)
+    return hour_pillar(technical[0],hour_branch)
+
+
+def temporal_registers(record_day: str, hour_branch: str, technical_day_offset: int,
+                       boundary_operator: str, status: str, notes: str="") -> dict[str,Any]:
+    if technical_day_offset not in (-1,0,1):
+        raise ValueError("Historical day-register offset must be explicit and within -1/0/+1 here")
+    technical=shift_stem_branch(record_day,technical_day_offset)
+    return {
+        "record_sexagenary_day":record_day,
+        "hour_branch":hour_branch,
+        "technical_day_offset_from_record":technical_day_offset,
+        "technical_sexagenary_day":technical,
+        "technical_hour_pillar":hour_pillar(technical[0],hour_branch),
+        "boundary_operator":boundary_operator,
+        "status":status,
+        "notes":notes,
+    }
+
+
+def sexagenary_from_month_start(month_start_day: str, lunar_day: int) -> str:
+    if not 1 <= lunar_day <= 30:
+        raise ValueError("lunar_day must be 1..30")
+    return shift_stem_branch(month_start_day,lunar_day-1)
 
 
 def sign_to_branch(sign: str) -> str:
@@ -314,7 +362,7 @@ def p4071_s612(query_year: int=978, sex: str="男",
                           "source_ids":["S612"],"note":"no silent correction; compare original S612 image/edition"})
     used_sources=sorted({s for f in fields for s in f.source_ids})
     return {
-       "engine":"P8-versioned-chart-field-contract-v0.1",
+       "engine":"P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
        "case":"P4071_930_birth__S612_978_query_retrospective_join",
        "inputs":{"birth_930_Julian":"930-10-03","birth_lunar":"庚寅年九月初九",
                  "time":"申时（原文转录，非精确钟点）","sex":sex,
@@ -348,8 +396,12 @@ def japan_archival_probe(case:str) ->dict[str,Any]:
               "recorded_birth_hour_branch":"丑", "recorded_natal_sign":"天蝎",
               "recorded_moon_sign":"人马","recorded_natal_lodge":"尾",
               "recorded_weekday":"水曜","recorded_accumulated_day":165428,
-              "date_counterexample":"1113-01-14 戊申 vs modern calendar 1113-01-15 己酉; historical change-of-day convention unresolved"}
-        missing=["exact birth instant and site","historical 1113 true ascendant model/ephemeris"]
+              "recorded_sexagenary_day":"戊申","technical_sexagenary_day":"己酉",
+              "technical_day_offset_from_record":1,
+              "day_register_resolution":"P24-P27: record layer 戊申/廿五/丑; technical layer 己酉/水曜/N165428/Moon Sagittarius. Internal Moon-sign held-out test selects 1113-01-15 technical layer.",
+              "day_boundary_status":"STRONGLY_SUPPORTED_BY_INTERNAL_ASTRONOMICAL_FIELD_NOT_AUTHOR_SELF_DESCRIPTION"}
+        missing=["exact birth instant and site","historical 1113 true ascendant model/ephemeris",
+                 "author-explicit statement of the record-vs-technical day boundary"]
     elif case=="1268":
         data={"year":"1268","Julian_date":"1268-08-06",
               "recorded_birth_hour_branch":"亥","recorded_planet_signs":{"水星":"狮子","金星":"室女"},
@@ -358,7 +410,7 @@ def japan_archival_probe(case:str) ->dict[str,Any]:
         missing=["exact natal-sign ancient glyph","historical original 1268 zodiac origin", "birthplace, hour precision"]
     else:
         raise ValueError("Japan case must be 1113 or 1268")
-    return {"engine":"P8-versioned-chart-field-contract-v0.1",
+    return {"engine":"P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
             "case":case,"historical_archival_fields":data,
             "operators_allowed":["archival_field_reading_only"],
             "computed_natal_house":None,
@@ -369,16 +421,80 @@ def japan_archival_probe(case:str) ->dict[str,Any]:
             "note":"Do not plug the 930 Scorpio anchor or S612 nine-palace operator into Japanese evidence"}
 
 
+def song_ouyang_probe() -> dict[str,Any]:
+    """P28 Chinese dawn-case candidate.
+
+    Source criticism is part of the result: this is NOT an E3 independent
+    blind test because 《五行精纪》 may inherit an older 丙辰 birthday tradition.
+    """
+    # Wang Ruilai's calendrical audit: 景德四年六月乙未朔; birth record 六月21日寅时.
+    record_day=sexagenary_from_month_start("乙未",21)
+    no_shift=temporal_registers(
+        record_day,"寅",0,
+        "record_date_equals_technical_day",
+        "counterexample_to_WuxingJingji",
+        "If the civil record day is used unchanged, 寅时 becomes 戊寅, not the transmitted 庚寅."
+    )
+    zi_start_candidate=temporal_registers(
+        record_day,"寅",1,
+        "received_Li_Xuzhong_zi_hour_day_start__functional_candidate",
+        "conditional_structural_match_source_dependency_open",
+        "One-day technical advance yields 丙辰/庚寅 exactly as 《五行精纪》; however the case may inherit the old erroneous 丙辰 birthday tradition."
+    )
+    assert record_day=="乙卯"
+    assert no_shift["technical_hour_pillar"]=="戊寅"
+    assert zi_start_candidate["technical_sexagenary_day"]=="丙辰"
+    assert zi_start_candidate["technical_hour_pillar"]=="庚寅"
+    return {
+        "engine":"P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
+        "case":"Ouyang_Xiu_1007_dawn_day-register_candidate",
+        "record_layer":{
+            "year":"景德四年丁未",
+            "lunar_date":"六月二十一日",
+            "hour_branch":"寅",
+            "month_start_sexagenary":"乙未",
+            "calculated_record_sexagenary_day":record_day,
+            "source_ids":["OUYANG_BIRTH_CRITIQUE"],
+        },
+        "technical_chart_attested":{
+            "pillars":["丁未","丁未","丙辰","庚寅"],
+            "source":"《五行精纪》卷十六，上清飞马食禄格；条下注（紫虚局）",
+            "source_ids":["WUXINGJINGJI"],
+        },
+        "boundary_text_candidate":{
+            "rule":"一日建子，子时当为一日之首",
+            "source_ids":["LIXUZHONG_RECEIVED"],
+            "provenance_warning":"今本《李虚中命书》唐宋杂糅，四库提要明确宋人阑入可能；只作received-text technical rule witness。",
+        },
+        "models":{
+            "same_day":no_shift,
+            "technical_plus_one_day":zi_start_candidate,
+        },
+        "decision":{
+            "functional_interface":"record day and technical day MUST be separate fields",
+            "technical_plus_one_reproduces_transmitted_chart":True,
+            "source_independence":"UNRESOLVED",
+            "evidence_grade":"E1 arithmetic + E2 received/Southern-Song text; NOT E3",
+            "historical_transmission_to_or_from_Japanese_Sukuyodo":"NOT ESTABLISHED",
+        },
+        "provenance":{sid:SOURCE_IDS[sid] for sid in ("LIXUZHONG_RECEIVED","WUXINGJINGJI","OUYANG_BIRTH_CRITIQUE")},
+    }
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--case",choices=("930-to-978","1113","1268"),default="930-to-978")
+    parser.add_argument("--case",choices=("930-to-978","1113","1268","ouyang1007"),default="930-to-978")
     parser.add_argument("--sex",choices=("男","女"),default="男")
     parser.add_argument("--query-year",type=int,default=978)
     parser.add_argument("--lunar-month",type=int)
     parser.add_argument("--lunar-day",type=int)
     args=parser.parse_args()
-    result=(p4071_s612(args.query_year,args.sex,args.lunar_month,args.lunar_day)
-            if args.case=="930-to-978" else japan_archival_probe(args.case))
+    if args.case=="930-to-978":
+        result=p4071_s612(args.query_year,args.sex,args.lunar_month,args.lunar_day)
+    elif args.case=="ouyang1007":
+        result=song_ouyang_probe()
+    else:
+        result=japan_archival_probe(args.case)
     print(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True))
 
 if __name__=="__main__":
