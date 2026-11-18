@@ -181,21 +181,28 @@ def technical_hour_pillar(record_day: str, hour_branch: str, technical_day_offse
 
 
 def temporal_registers(record_day: str, hour_branch: str, technical_day_offset: int,
-                       boundary_operator: str, status: str, notes: str="") -> dict[str,Any]:
+                       boundary_operator: str, status: str, notes: str="",
+                       hour_stem_operator: Optional[str]="five_rat") -> dict[str,Any]:
     if technical_day_offset not in (-1,0,1):
         raise ValueError("Historical day-register offset must be explicit and within -1/0/+1 here")
     technical=shift_stem_branch(record_day,technical_day_offset)
+    if hour_stem_operator is None:
+        technical_hour=None
+    elif hour_stem_operator=="five_rat":
+        technical_hour=hour_pillar(technical[0],hour_branch)
+    else:
+        raise ValueError("Unknown hour_stem_operator; historical operator must be explicit")
     return {
         "record_sexagenary_day":record_day,
         "hour_branch":hour_branch,
         "technical_day_offset_from_record":technical_day_offset,
         "technical_sexagenary_day":technical,
-        "technical_hour_pillar":hour_pillar(technical[0],hour_branch),
+        "technical_hour_pillar":technical_hour,
+        "hour_stem_operator":hour_stem_operator,
         "boundary_operator":boundary_operator,
         "status":status,
         "notes":notes,
     }
-
 
 def sexagenary_from_month_start(month_start_day: str, lunar_day: int) -> str:
     if not 1 <= lunar_day <= 30:
@@ -377,7 +384,7 @@ def p4071_s612(query_year: int=978, sex: str="男",
                           "source_ids":["S612"],"note":"no silent correction; compare original S612 image/edition"})
     used_sources=sorted({s for f in fields for s in f.source_ids})
     return {
-       "engine":"P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
+       "engine":"P8-versioned-chart-field-contract-v0.3-P31-versioned-operators",
        "case":"P4071_930_birth__S612_978_query_retrospective_join",
        "inputs":{"birth_930_Julian":"930-10-03","birth_lunar":"庚寅年九月初九",
                  "time":"申时（原文转录，非精确钟点）","sex":sex,
@@ -425,7 +432,7 @@ def japan_archival_probe(case:str) ->dict[str,Any]:
         missing=["exact natal-sign ancient glyph","historical original 1268 zodiac origin", "birthplace, hour precision"]
     else:
         raise ValueError("Japan case must be 1113 or 1268")
-    return {"engine":"P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
+    return {"engine":"P8-versioned-chart-field-contract-v0.3-P31-versioned-operators",
             "case":case,"historical_archival_fields":data,
             "operators_allowed":["archival_field_reading_only"],
             "computed_natal_house":None,
@@ -461,7 +468,7 @@ def song_ouyang_probe() -> dict[str,Any]:
     assert zi_start_candidate["technical_sexagenary_day"]=="丙辰"
     assert zi_start_candidate["technical_hour_pillar"]=="庚寅"
     return {
-        "engine":"P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
+        "engine":"P8-versioned-chart-field-contract-v0.3-P31-versioned-operators",
         "case":"Ouyang_Xiu_1007_dawn_day-register_candidate",
         "record_layer":{
             "year":"景德四年丁未",
@@ -523,7 +530,7 @@ def song_hanzhen_probe() -> dict[str,Any]:
     assert plus_one["technical_sexagenary_day"]=="乙丑"
     assert plus_one["technical_hour_pillar"]=="戊寅"
     return {
-        "engine":"P8-versioned-chart-field-contract-v0.2-P28-temporal-registers",
+        "engine":"P8-versioned-chart-field-contract-v0.3-P31-versioned-operators",
         "case":"Han_Zhen_1019_dawn_source_separated_candidate",
         "record_layer":{
             "person":"韩缜（庄敏，玉汝）",
@@ -546,7 +553,7 @@ def song_hanzhen_probe() -> dict[str,Any]:
             "source_id":"SANMINGTONGHUI",
             "literal_identity_status":"IMPOSSIBLE_AS_HAN_QI",
             "reason":"Han Qi was born in 1008, not the 己未 year 1019.",
-            "Han_Zhen_identification":"HIGHLY_PLAUSIBLE_BUT_NOT_TEXTUALLY_PROVEN"
+            "Han_Zhen_identification":"HIGH_CONFIDENCE_RECONSTRUCTION__TEXTUAL_EMENDATION_UNATTESTED"
         },
         "models":{
             "same_day":same,
@@ -556,8 +563,8 @@ def song_hanzhen_probe() -> dict[str,Any]:
             "if_identity_is_Han_Zhen":"same-day model exactly reproduces transmitted day/hour pillars",
             "universal_plus_one_at_yin":"NOT_SUPPORTED; conditional counterexample",
             "Ouyang_plus_one_generalization":"DOWNGRADED_TO_SOURCE_OR_DATE_CONFLICT_CANDIDATE",
-            "source_independence":"PARTIAL; family biography vs Ming chart are separated, but chart identity is corrupt/unresolved",
-            "evidence_grade":"E1 arithmetic + E2/E2+ source-separated candidate; NOT E3 until identity/early-edition collation closes",
+            "source_independence":"STRONG_SOURCE_SEPARATION; family biography vs Ming chart are separated; raw chart label is corrupt but normalized identity is high-confidence reconstruction",
+            "evidence_grade":"E1 arithmetic + E2/E2+ source separation; normalized identity high-confidence, textual emendation and 1578 target-leaf direct verification remain NOT E3",
             "direct_transmission_from_Japanese_Sukuyodo":"NOT_ESTABLISHED"
         },
         "provenance":{sid:SOURCE_IDS[sid] for sid in (
