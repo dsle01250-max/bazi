@@ -1,0 +1,51 @@
+{
+  "experiment": "P24",
+  "date": "2026-11-18",
+  "status": "P24 supersedes P22 accumulated-day +7 epoch-offset conclusion and corrects P23 phase residues",
+  "frozen_epoch_register": {
+    "absolute_day_number_label": 1962169,
+    "sexagenary_anchor": "壬寅",
+    "weekday_anchor": "日曜",
+    "accumulated_day_semantics": "inclusive / one-based; phase advance = N - 1"
+  },
+  "controls": {
+    "1240": {
+      "N": 212105,
+      "predicted": "丙午 / 木曜",
+      "source_control": "matches Takesako reconstruction"
+    },
+    "1268": {
+      "N": 222245,
+      "phase_mod_7_28_60_420": [
+        1,
+        8,
+        4,
+        64
+      ],
+      "predicted_sexagenary": "丙午",
+      "attested_sexagenary": "丙午",
+      "result": "CLOSED"
+    }
+  },
+  "contradiction": {
+    "1113": {
+      "N": 165428,
+      "phase_mod_7_28_60_420": [
+        3,
+        3,
+        7,
+        367
+      ],
+      "predicted": "己酉 / 水曜",
+      "attested_opening": "戊申",
+      "attested_natal_weekday": "水曜",
+      "result": "one-day internal conflict: accumulated day + weekday favor 己酉, written sexagenary date favors 戊申"
+    }
+  },
+  "corrections": {
+    "P22": "Retract historical +7 offset and 660-02-11 candidate; they arose from an unfrozen proleptic-Gregorian date subtraction.",
+    "P23": "Concrete phase residues use (N-1) mod cycle, not N mod cycle. The abstract property of a seven-day shift remains valid."
+  },
+  "evidence_level": "E2 source transcription + E1 arithmetic; no E3/E5 transmission claim",
+  "next": "P25: inspect the 1113 original/edition image and variants for 廿五日戊申 vs possible 廿六日己酉, confirm 水曜, and test day-boundary/calendar-layer explanations before any cross-system bridge."
+}
