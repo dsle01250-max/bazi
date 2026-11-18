@@ -1,0 +1,50 @@
+{
+  "experiment": "P27",
+  "date": "2026-11-18",
+  "historical_fields": {
+    "natal_lunar_station": "尾宿 / Mula",
+    "moon_degree_in_station": 4.93,
+    "natal_presiding_zodiac": "人馬宮 / Sagittarius",
+    "field_semantics": "the zodiac sign in which the Moon was present at birth"
+  },
+  "modern_independent_geometry": {
+    "calendar": "Julian",
+    "engine": "Swiss Ephemeris Moshier",
+    "time_window": "Kyoto local mean solar time 01:00-03:00",
+    "candidate_record_day": {
+      "date": "1113-01-14",
+      "sexagenary": "戊申",
+      "longitude_range_deg": [
+        227.5683328341,
+        228.608256673
+      ],
+      "sign": "Scorpio",
+      "longitude_at_02": [
+        228.0879915791
+      ]
+    },
+    "candidate_technical_day": {
+      "date": "1113-01-15",
+      "sexagenary": "己酉",
+      "longitude_range_deg": [
+        240.217621079,
+        241.2894416677
+      ],
+      "sign": "Sagittarius",
+      "longitude_at_02": [
+        240.7531734904
+      ]
+    },
+    "motion_24h_deg": 12.6651819113
+  },
+  "held_out_decision": "The historical Moon-in-Sagittarius field selects the 1113-01-15/己酉 technical layer. The 1113-01-14/戊申 candidate remains in Scorpio throughout the chou-hour window.",
+  "model_update": {
+    "H1_dual_day_boundary": "STRONGLY_SUPPORTED_BY_INTERNAL_ASTRONOMICAL_FIELD",
+    "H3_copy_error": "still logically possible but no longer needed",
+    "H2A_published_reconstructed_futian_vs_xuanming": "REFUTED_P26",
+    "H2B_unknown_futian_branch": "OPEN without 1113-specific positive evidence",
+    "H4_plus7": "RETRACTED"
+  },
+  "coordinate_caution": "尾宿4.93 is not directly equated to modern ecliptic longitude; historical mansion distance-star coordinates require a separate reconstruction.",
+  "next": "P28: formalize record-date/day-boundary/technical-day/ephemeris/C12-selector layers in the historical chart engine, then seek an independent Chinese Song-Yuan luming/Ziping dawn case rather than inferring direct transmission."
+}
