@@ -1,0 +1,11 @@
+set,omitted_year,observed_Ch,predicted_Ch,residual_Ch,notes
+four_leave_one_out,5,269,269.5,-0.5,within_same_historical_table
+four_leave_one_out,17,274,273.6578947368421,0.3421052631579,within_same_historical_table
+four_leave_one_out,41,283,282.9047619047619,0.0952380952381,within_same_historical_table
+four_leave_one_out,65,292,292.3571428571428,-0.3571428571428,within_same_historical_table
+six_predict_77_omit_one,5,,297.3,,heldout_target_always_excluded
+six_predict_77_omit_one,17,,297.3783783783784,,heldout_target_always_excluded
+six_predict_77_omit_one,29,,297.3720930232558,,heldout_target_always_excluded
+six_predict_77_omit_one,41,,297.3953488372093,,heldout_target_always_excluded
+six_predict_77_omit_one,53,,296.6081081081081,,heldout_target_always_excluded
+six_predict_77_omit_one,65,,298.2,,heldout_target_always_excluded
