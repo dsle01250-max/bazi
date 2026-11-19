@@ -45,32 +45,32 @@ def text_value(s):
     return re.sub(r"<[^>]+>","",s.replace('<space quantity="0"/>',"∅")).strip()
 
 def extract(raw):
-    checksum=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\\x00"+raw).hexdigest()
+    checksum=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()
     if checksum != EXPECTED_BLOB:
         raise ValueError(f"TEI git blob mismatch: {checksum}; expected {EXPECTED_BLOB}")
     xml=raw.decode("utf-8")
     body=xml.split("歲星，",1)[1].split("營惑，",1)[0]
-    matches=re.findall(r'<p xml:id="([^"]+)">([\\s\\S]*?)</p>',body)
+    matches=re.findall(r'<p xml:id="([^"]+)">([\s\S]*?)</p>',body)
     rows=[]
     for loc,paragraph in matches:
         if '<note place="inline">' not in paragraph: continue
-        m=re.match(r'<note place="inline">[\\s\\S]*?</note>\\s*([一二三四五六七八九十]+)年?\\s',paragraph)
+        m=re.match(r'<note place="inline">[\s\S]*?</note>\s*([一二三四五六七八九十]+)年?\s',paragraph)
         if not m: raise ValueError("year label missing: "+loc)
         rows.append((cn_num(m.group(1)),loc,paragraph))
     assert len(rows)==83 and {r[0] for r in rows}==set(range(1,84))
     apparatus=xml.split("<back>",1)[1]
     variants=[]
-    for ident,content in re.findall(r'<app from="#beg([^"]+)" to="#end\\1">([\\s\\S]*?)</app>',apparatus):
+    for ident,content in re.findall(r'<app from="#beg([^"]+)" to="#end\1">([\s\S]*?)</app>',apparatus):
         matched=[r for r in rows if 'xml:id="beg'+ident+'"' in r[2]]
         if not matched: continue
         assert len(matched)==1
         y,loc,paragraph=matched[0]
-        before=re.search(r'<lem[^>]*>([\\s\\S]*?)</lem>',content).group(1)
-        after=re.search(r'<rdg[^>]*>([\\s\\S]*?)</rdg>',content).group(1)
+        before=re.search(r'<lem[^>]*>([\s\S]*?)</lem>',content).group(1)
+        after=re.search(r'<rdg[^>]*>([\s\S]*?)</rdg>',content).group(1)
         lemma=text_value(before); reading=text_value(after)
         assert ident in CATEGORIES
         # Validate the exact XML character span, not where a web footnote icon renders.
-        anchor=re.search(r'<anchor xml:id="beg'+re.escape(ident)+r'"[^>]*/>([\\s\\S]*?)<anchor xml:id="end'+re.escape(ident)+r'"[^>]*/>',paragraph)
+        anchor=re.search(r'<anchor xml:id="beg'+re.escape(ident)+r'"[^>]*/>([\s\S]*?)<anchor xml:id="end'+re.escape(ident)+r'"[^>]*/>',paragraph)
         assert anchor and text_value(anchor.group(1))==lemma, (ident,lemma)
         variants.append((y,loc,ident,lemma,reading,CATEGORIES[ident], "editorial" if 'wit="#wit.cbeta"' in content else "original_variant"))
     assert len(variants)==17
