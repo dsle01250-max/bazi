@@ -1,0 +1,21 @@
+项目,参数/样本,数值,单位,说明,状态
+Yano Table2,T宽度总和,365.25625,中国度,大衍历T列28宿宽度求和,复算
+Yano Table2,Ch宽度总和,365,中国度,七曜Ch列28宿宽度求和,复算
+T1308 solar table,24×15,360,表日位置,24节气每气15日,原文结构
+Qiyao Jupiter,Y,83,年,Goal-year周期,原文
+Qiyao Jupiter,A,76,会合周期,Goal-year周期,原文
+Qiyao Jupiter,R,7,恒星周转,Goal-year周期,原文
+Qiyao Jupiter conditional P,83×365.2450/76,398.885986842105,日,假定采用Futian年长,条件计算
+P60 total turtle P,冻结值,398.8861,日,总龟会合周期,既有冻结参数
+P comparison,difference,0.000113157895,日/周,9.776842秒/周,数理兼容
+P comparison,implied year,365.245103614458,日,398.8861×76/83,反推
+negative control,year=365.2550 P,398.896907895,日,与P60差15.5634分钟/周,负控
+negative control,year=365.2500 P,398.891447368,日,与P60差7.7002分钟/周,负控
+Jupiter relative,Yano date branch 1113→1268,43.053200633,度,18-22小时差中点,平均运动预测
+Jupiter relative,Tuckerman difference,43.0,度,150.0−107.0,现代历表比较
+Jupiter relative,residual midpoint,0.053200633,度,预测减Tuckerman差,交叉检验
+Jupiter relative,chart-derived difference,42.71,度,146.5−103.79,Yano原盘近似黄经差
+Jupiter relative,residual vs chart,0.343200633,度,预测减原盘近似黄经差,交叉检验
+P60 phase,1113 N-74,165354,日,q414 r215.1546,余日不等于绝对宿度
+P60 phase,1268 N-74,222171,日,q556 r390.3284,余日不等于绝对宿度
+P60 stage,2F+2R+2(S+L),398.8861,日,17/46.94105/135.502守恒,结构闭合
