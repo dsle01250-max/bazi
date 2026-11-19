@@ -30,7 +30,7 @@ def validate(path):
     flattened=re.sub(r"<[^>]+>","",p[yr-1])
     assert all(q in flattened for q in qs),(yr,qs)
   assert "beg" not in p[76],"Y77 now has apparatus: audit"
-  assert "八十二日半退十一度" in re.sub(r"<[^>]+>","",part[:1800])
+  assert "八十二日半退十一度" in re.sub(r"\s+","",re.sub(r"<[^>]+>","",part[:1800]))
   print("PINNED_SOURCE_VERIFIED",got)
 def fit(data,x0):
   mx=sum(a for a,_,_ in data)/len(data)
