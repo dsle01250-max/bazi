@@ -1,0 +1,9 @@
+# P82 原始证据账：上海清抄本与Yano1995再核的来源分级
+2026-11-19 [ChatGPT-Web]
+
+1. **上海图书馆原本图页**（真实可见）：https://commons.wikimedia.org/wiki/File:Shanghai_%E4%B8%83%E6%9B%9C%E7%A6%B3%E7%81%BD%E6%B1%BA%E4%BA%8C%E5%8D%B7.pdf。Commons页2元数据（实际从page=2查看）表述作者(清)楊作枚輯、Edition清抄本、馆藏号GJ2306765；PDF97页，原图像约1710×1502，每页跨双叶。Commons上传时间2024-04-22。该书题名「七曜禳災決二卷」，禳/攘字样与CBETA「七曜攘災決」需区分文件名，不代表两部独立著述。**年代表目验**：p10=1–14；p11=15–34；p12=35–53；p13=54–73；p14=74–83。p11=https://commons.wikimedia.org/w/index.php?page=11&title=File%3AShanghai_%E4%B8%83%E6%9B%9C%E7%A6%B3%E7%81%BD%E6%B1%BA%E4%BA%8C%E5%8D%B7.pdf；p14=https://commons.wikimedia.org/w/index.php?page=14&title=File%3AShanghai_%E4%B8%83%E6%9B%9C%E7%A6%B3%E7%81%BD%E6%B1%BA%E4%BA%8C%E5%8D%B7.pdf。已真正目验整页图像及年份列位，**争字小注未以可承诺精度目验**。不能把原图的存在直接声称读出H22井十七、H33畢三、H77牛六。
+2. **京都享和长谷寺校刊**：https://rmda.kulib.kyoto-u.ac.jp/item/rb00015429 合订12册，目录含七曜攘災決2卷、藏/16/ヒ/2；目录可达、未读具体行原图。此与上海清抄本和1122日本写本不同，谱系关系未定。
+3. **1122古写本** Yano1995 p74学者实际曾得桃裕行藏写真转送，写本57叶，旧坂井宇吉私藏；p75描述 fols12–43为五星/罗计表，属学者二手访本，我们目前没有该写本原影。https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1995.pdf；经web PDF screenshot p74/78/79/80。
+4. **太阳月**：Yano1995 p78节3明确: 83年年列每列12 entries solar months, 首月正月起于雨水、太阳黄经330°；在印度南亚saura-masa比较。p79区分 ecliptic longitude, polar longitude, polar longitude Chinese degree；本轮不把Ch365度等同现代黄经。雨水权重上升但与同一作者1986非独立见证。
+5. **用表年代**：Yano1995 p80第一年边注1043癸未/1126丙午及1119元永二年排盘使用推断；CBETA pT21p0432a2101 第77年「元永二年己亥長元九丙子」，pT21p0429d0101第一年「癸未丙午」。固定TEI https://github.com/cbeta-org/xml-p5/blob/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T21/T21n1308.xml，commit8ebac86d00719479db5777dc6cd77ba111c3067a/blob9f2662b004d4c7b0f00876cd05632f2dc03fb7de。对照数学：930→54,1036→77,1043→1,1119→77,1126→1，均为同一83年年索引。年号对应是表内佐证，不等于独立1119星位实际测量。
+6. **未验证项**：上海本3处争议小注读字；京都享和版古图；1122原手稿；1119独立命例；年内真实太阳月日算法；930五星退留实体；月首330° vs 315°的外部年份绝对锚。
