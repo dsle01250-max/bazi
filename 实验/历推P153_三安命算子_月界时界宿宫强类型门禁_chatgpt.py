@@ -245,6 +245,32 @@ class P153Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             assure_same_event_clock(
                 self.h,HourInput("酉","OTHER_EVENT","LMT_120E_2H",18))
+    def test_minimum_two_date_probes_separate_four_month_selectors(self):
+        # Strictly synthetic probe instants, not observed births:
+        # Apr 5 18:00 LMT120 is BEFORE modern Qingming at local 19:16.
+        # Apr21 18:00 LMT120 is AFTER modern Guyu at local 03:56.
+        # These two signatures separate four competing monthly interfaces.
+        days=[5,6,21]  # middle day is a Jie-transition positive control
+        probes=[datetime(1583,4,d,18,0,tzinfo=LMT120) for d in days]
+        m_literal=[2,2,2]
+        m_next=[3,3,3]
+        m_jie=[modern_1583_month(t,BaziBasis.MODERN_JIE).index for t in probes]
+        m_zhongqi=[modern_1583_month(t,BaziBasis.MODERN_ZHONGQI).index for t in probes]
+        self.assertEqual(m_jie,[2,3,3])
+        self.assertEqual(m_zhongqi,[3,3,4])
+        selectors=[m_literal,m_next,m_jie,m_zhongqi]
+        hour=HourInput("酉","SYNTHETIC_PROBE","NOMINAL_BRANCH")
+        signatures=[
+            [bazi_ming(BaziMonth(m,BaziBasis.LUNAR_LITERAL,"SYNTHETIC_SELECTOR"),hour)
+             for m in selector] for selector in selectors
+        ]
+        self.assertEqual(signatures,[
+            ["巳","巳","巳"],["辰","辰","辰"],
+            ["巳","辰","辰"],["辰","辰","卯"]
+        ])
+        self.assertEqual(len({(s[0],s[-1]) for s in signatures}),4)
+        # One instant cannot have more than 3 distinct branch outcomes here.
+        self.assertLess(len({s[0] for s in signatures}),4)
     def test_no_historically_measured_1583_bazi_month(self):
         self.assertNotIn(BaziBasis.MING_DAITONG,[m.basis for m in monthly_candidates_at_1583_late_leap()])
 if __name__=="__main__":
