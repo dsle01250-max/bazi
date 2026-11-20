@@ -1,0 +1,106 @@
+{
+  "schema": "bazi-P140-provenance-witness-gate-v1",
+  "asof": "2026-11-21",
+  "target": "P139 Jinshi candidate 丙申閏十二月初十亥時; 阳男木三局",
+  "edition_nodes": [
+    {
+      "id": "MING7-PRINT",
+      "name": "新鋟希夷陳先生紫微斗數全書",
+      "type": "MING_PRINT_SEVEN_VOLUMES",
+      "holding": "Japan national archives",
+      "call_number": "子060-0001",
+      "year": "Ming period, exact date unverified",
+      "image_mirror": "https://sndmp.com/library/quanshu/scan",
+      "official": "https://www.digital.archives.go.jp/file/1078787",
+      "two_books_image_count": [
+        129,
+        137
+      ],
+      "total_images": 266,
+      "volume3_contains_rule": true,
+      "volume6_contains_cases": true,
+      "target_rule_photo_number": null,
+      "target_chart_photo_number": null,
+      "target_original_glyph_status": "UNSEEN"
+    },
+    {
+      "id": "MING7-E-TEXT",
+      "name": "識典古籍 七卷電子錄文",
+      "type": "ELECTRONIC_TRANSCRIPTION",
+      "source_family": "MING7-PRINT",
+      "source_url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop8fuom4p",
+      "observed": "進士之命 陽男木三局 二十九三十歲連登 官至四品上",
+      "source_independent_case": false
+    },
+    {
+      "id": "THREE-VOL-WIKISOURCE",
+      "name": "紫微斗數全書 三卷電子轉錄",
+      "type": "DIFFERENT_TEXTUAL_EDITION",
+      "source_url": "https://zh.wikisource.org/zh-hant/%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%85%A8%E6%9B%B8/%E5%85%A8%E8%A6%BD",
+      "relation": "NO_AUTOMATIC_CHAPTER_EQUIVALENCE"
+    },
+    {
+      "id": "JIELAN-1581-PRINT",
+      "name": "新刻纂集紫微斗數捷覽",
+      "type": "MING_PRINT_FOUR_VOLS_FOUR_BOOKS",
+      "printed": "萬曆九年 1581 王氏洛川刊本, bibliographic attribution",
+      "direct_original_page_read": false,
+      "chart_copied_assertion_status": "SECONDARY_CLAIM_NOT_VERIFIED",
+      "source": "https://www.shuge.org/meet/topic/22543/"
+    },
+    {
+      "id": "JIELAN-FENGYI-INITIAL",
+      "name": "馮一初稿",
+      "type": "MODERN_EMENDED_COMPOSITE",
+      "change": "原书卷三命盘部分改以现代电脑命盘代替; 综合《捷览》《全书》《全集》",
+      "can_be_primary_plate": false,
+      "source": "https://tool.shixingji.club/library/ziweidoushujielan"
+    },
+    {
+      "id": "JIELAN-XINYITANG-2015",
+      "name": "心一堂原色影印加整理本",
+      "type": "FACSIMILE_PLUS_EDITED_TRANSCRIPTION",
+      "editorial_date": "2015-12; later online textual revision 2025-03",
+      "correction": "取1581原刊为底本；对清文诚堂《全书》、清连元阁《全集》作异文对照；原本尾页残缺按《全集》补文以方括号标识; 异体字通行化，标点后出",
+      "need_separate_folio_from_text": true,
+      "source": "https://tool.shixingji.club/library/ziweidoushujielan"
+    }
+  ],
+  "chart_nodes": [
+    {
+      "id": "P139-JINSHI-A",
+      "name": "進士之命",
+      "fingerprint": "陽男木三局+29/30歲連登四品",
+      "source_url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop8fuom4p",
+      "direct_birth_glyphs": null,
+      "direct_ming_branch_glyph": null
+    },
+    {
+      "id": "P139-JINSHI-B",
+      "name": "進士之命",
+      "fingerprint": "陰男金四局+54後利達",
+      "source_url": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzop8funwuh",
+      "direct_birth_glyphs": null,
+      "direct_ming_branch_glyph": null
+    }
+  ],
+  "copied_case_graph": {
+    "A_to_1581_relation": "UNVERIFIED_BIBLIOGRAPHIC_ASSERTION",
+    "independent_chart_sample_count_increment": 0
+  },
+  "known_case_evidence": {
+    "birth": "丙申年閏十二月初十亥時",
+    "output_known_prior": "二级文章指出按十二月；另一报告命寅",
+    "visibility_date": "2012 and 2024, before P138 candidate calculation",
+    "can_be_retrospectively_blind": false,
+    "can_be_historical_case_after_original_photo": true,
+    "E3_independent_holdout_count_increment": 0
+  },
+  "blockers": [
+    "260+ images shown through JS viewer; the exact chart frame has not been identified/read",
+    "Direct via web open to arbitrary per-frame jpg fails though first image viewer clickable",
+    "Public scanned PDF text OCR has artifacts and web screenshot failed to fetch; not original photo transcription",
+    "Jielan original full four-book accessible facsimile vs modern reconstructed chart not yet cross-compared"
+  ],
+  "next": "P141 lock a source-frame-image coordinate for Ming7 volume6 target; pre-register an independent genuinely unseen leap-month birth chart (prefer day 16+) before viewing target outputs; build cross-edition variant table"
+}
