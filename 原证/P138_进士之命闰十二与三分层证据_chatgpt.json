@@ -1,0 +1,105 @@
+{
+  "experiment": "P138",
+  "date": "2026-11-21",
+  "artifact_status": "S1-S2 historical chart candidate, no original leaf direct reading",
+  "sample_id": "E01-CAND-LEAP12-1536-JINSHI",
+  "work": "紫微斗數全書",
+  "case_label": "進士之命",
+  "secondary_assertions": {
+    "sexagenary_year": "丙申",
+    "lunar_month": 12,
+    "leap": true,
+    "lunar_day": 10,
+    "hour_branch": "亥",
+    "birth_location": null,
+    "identity": null,
+    "historical_ming_branch": "寅",
+    "historical_shen_branch": null,
+    "historical_birth_calendar_year_estimate": 1536,
+    "gregorian_date": null,
+    "bibliographic_provenance": "The 2012 谭冰 article labels 卷四; 7-volume Ming exemplar's chart collection may be in another volume. Do not merge editions."
+  },
+  "sources": [
+    {
+      "label": "譚冰《斗數閏月起盤探究》2012.10",
+      "uri": "https://tambingblog.wordpress.com/2012/10/01/%E6%96%97%E6%95%B8%E9%96%8F%E6%9C%88%E8%B5%B7%E7%9B%A4%E6%8E%A2%E7%A9%B6/",
+      "type": "SECONDARY_ESSAY",
+      "summary": "丙申閏十二月初十亥時, book chart treated as December, not next-year January"
+    },
+    {
+      "label": "《再谈闰月排盘》",
+      "uri": "https://www.zhbaike.com/html/288623.html",
+      "type": "SECONDARY_ESSAY",
+      "summary": "reports 命寅 and duplication in 紫微斗数捷览; prose mistakenly says 丙寅 while four-pillars line and previous essay say 丙申, so do not normalize silently"
+    },
+    {
+      "label": "《新鋟希夷陳先生紫微斗數全書》七卷版電子錄文",
+      "uri": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh",
+      "type": "TRANSCRIPTION_NOT_ORIGINAL_LEAF",
+      "quote": "又若閏正月生者，要在二月内起安身命，凡有閏月，俱要依此爲例"
+    },
+    {
+      "label": "明刊七卷日本館原掃頁庫",
+      "uri": "https://sndmp.com/library/quanshu/scan",
+      "type": "SCAN_INDEX_266_IMAGES_NOT_TARGET_LEAF"
+    },
+    {
+      "label": "通行三卷維基文庫卷二",
+      "uri": "https://zh.wikisource.org/zh-hant/%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%85%A8%E6%9B%B8/%E5%8D%B7%E4%BA%8C",
+      "type": "DIFFERENT_EDITION"
+    },
+    {
+      "label": "1581 萬曆九年《新刻纂集紫微斗數捷覽》",
+      "uri": "https://www.ncc.to/books/goods.php?from=rss&id=12865",
+      "type": "BIBLIOGRAPHIC_FACSIMILE_NOTICE_ONLY"
+    }
+  ],
+  "witness_clusters": [
+    "SECONDARY_REFERENCE_TO_ONE_CHART",
+    "possible copy in 捷覽 NOT counted independent"
+  ],
+  "predictions": {
+    "calendar_same": {
+      "year_stem": "丙",
+      "effective_month": 12,
+      "ming": "寅",
+      "shen": "子",
+      "ming_ganzhi": "庚寅",
+      "nayin": "松柏木",
+      "five_element_game": 3
+    },
+    "wrap_month_keep_year": {
+      "year_stem": "丙",
+      "effective_month": 1,
+      "ming": "卯",
+      "shen": "丑",
+      "ming_ganzhi": "辛卯",
+      "nayin": "松柏木",
+      "five_element_game": 3
+    },
+    "wrap_month_roll_year": {
+      "year_stem": "丁",
+      "effective_month": 1,
+      "ming": "卯",
+      "shen": "丑",
+      "ming_ganzhi": "癸卯",
+      "nayin": "金箔金",
+      "five_element_game": 4
+    }
+  },
+  "discriminative_power": {
+    "1536_day10": "If original confirms 命寅, disfavors unconditional next-month use; cannot separate full-same from first-half-same.",
+    "1583_leap2_year_guisi": "Across 12 double hours, month 2->3 moves ming one palace; NaYin five-element game unchanged in 6 hours and changed in 6 hours.",
+    "source_scope": "Only 安身命 clearly applies next month; separate 生月-derived stars 左辅右弼/天刑天姚/斗君 unresolved per algorithm.",
+    "historical_status": "No pre-registered blind test on this known book case; E3 remains unverified."
+  },
+  "outstanding": [
+    "Locate exact 1536 candidate page(s) and bibliographic edition for chart label 進士之命",
+    "Check year glyph 丙申 vs secondary typo 丙寅, month glyph 閏十二, day/time, palace 寅",
+    "Check 7-volume vs 3-volume chapter/pagination crosswalk: 2012 names 卷四; printed edition index potentially 卷六",
+    "Compare 1581 《捷覽》 same chart's original layout and determine copying relationship, not independent chart count",
+    "Read 1935 《斗數宣微》 original page for 15th-day inclusivity",
+    "Read NCL Taiwan 06316 《大統曆》 first four month entries originals",
+    "Find second independent historic leap-month chart, preferably day16+ to discriminate split from same"
+  ]
+}
