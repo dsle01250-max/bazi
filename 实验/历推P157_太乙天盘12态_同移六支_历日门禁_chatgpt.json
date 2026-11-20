@@ -1,0 +1,120 @@
+{
+  "id": "P157_TAIYI_THREE_LAYER_INVARIANT",
+  "stage": "P157",
+  "date": "2026-11-21",
+  "grade": "E1_MATH__E2_ELECTRONIC_SOURCE",
+  "sources": [
+    {
+      "work": "Gujin Tushu Jicheng",
+      "juan": 698,
+      "scan_volume": 478,
+      "scan_pages": [
+        36,
+        37
+      ],
+      "scan_image_1920_viewed": true,
+      "original_target_glyph_confirmed": false,
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/37",
+      "kind": "SCAN_PAGE_PLUS_UNPROOFREAD_TRANSCRIPTION"
+    },
+    {
+      "work": "Taiyi Tongzong Baojian",
+      "juan": 19,
+      "source": "NGJ892411999009267118912",
+      "kind": "OCR_TRANSCRIPTION_NO_ORIGINAL_INK",
+      "url": "https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i"
+    }
+  ],
+  "typed_labels": {
+    "branch_order": "子丑寅卯辰巳午未申酉戌亥",
+    "invalid_branch_glyph": "己",
+    "unresolved_scan_glyph": "巳/己"
+  },
+  "operators": {
+    "heaven": "(m+h-x)%12",
+    "G_ming": "(m+sigma*(h-y))%12",
+    "G_shen": "(d-sigma*(h-m))%12",
+    "T_ming": "(y+sigma*(h-m))%12",
+    "T_shen": "(y+sigma*(d-m))%12"
+  },
+  "raw_five_pairs": [
+    [
+      "寅",
+      "巳"
+    ],
+    [
+      "丑",
+      "午"
+    ],
+    [
+      "子",
+      "未"
+    ],
+    [
+      "亥",
+      "申"
+    ],
+    [
+      "卯",
+      "辰"
+    ]
+  ],
+  "exact_formal_results": {
+    "month_hour_pairs": 144,
+    "unique_heaven_arrangements": 12,
+    "formal_cases_both_sigma": 41472,
+    "shift_month_hour_by_six": {
+      "G_ming_equal": 41472,
+      "G_shen_equal": 41472,
+      "heaven_all12_equal": 41472,
+      "T_ming_equal": 41472,
+      "T_shen_changed_by_6": 41472
+    },
+    "G_sum_invariant": "M_G+S_G=m+d+sigma*(m-y) mod12, independent of h"
+  },
+  "lunar_negative_control": {
+    "conditional_on": "same sexagenary cycle and adjacent Jiazi/Yichou years, both 1st lunar month day15",
+    "first_day_ganzhi": "戊辰",
+    "second_NGJ": "丙子",
+    "second_PDF_OCR": "丙午",
+    "mod60_differences": [
+      8,
+      38
+    ],
+    "min_max_month_days": [
+      29,
+      30
+    ],
+    "num_lunations": [
+      12,
+      13
+    ],
+    "intervals": [
+      [
+        348,
+        360
+      ],
+      [
+        377,
+        390
+      ]
+    ],
+    "valid": false
+  },
+  "gate": {
+    "original_ink_T2": "UNKNOWN",
+    "original_ink_G_glyph": "UNKNOWN",
+    "E3_historical_independent_hidden": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "NGJ_T2": "丙子/卯",
+    "pdf_OCR_competitor": "丙午/酉_UNCONFIRMED"
+  },
+  "P158_priority": [
+    "targeted_glyph_image_of_G_page37",
+    "original_T_NGJ_t2_glyph",
+    "historical_hidden_natal_chart_pair",
+    "three_layer_frame_bridge"
+  ],
+  "is_training_not_blind": true
+}
