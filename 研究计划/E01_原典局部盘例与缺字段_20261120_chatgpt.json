@@ -310,7 +310,24 @@
         "historical_version_frame",
         "unfitted_independent_output"
       ],
-      "notes": "原文“假如”：不是具名人物实际出生；依其“太阳所到之宫即是命宫”择日造命原则，不能直接拿来验星家生时加日宫求卯公式。"
+      "notes": "原文“假如”：不是具名人物实际出生；依其“太阳所到之宫即是命宫”择日造命原则，不能直接拿来验星家生时加日宫求卯公式。",
+      "date_crosswalk": {
+        "native_year": "明神宗萬曆十一年癸未",
+        "month": 1,
+        "leap": false,
+        "day": 14,
+        "source_calendar": "gregorian",
+        "source_month_start": "1583-01-24",
+        "start_jdn": 2299262,
+        "gregorian": "1583-02-06",
+        "jdn": 2299275,
+        "sexagenary_day": "戊辰",
+        "source_id": "LIU_YT_MING_1583_NEW_YEAR_0124",
+        "source_grade": "secondary_tabulation",
+        "real_birth": false,
+        "solar_degree_original_ephemeris_verified": false,
+        "ink_verified": false
+      }
     },
     {
       "case_id": "E01-X002",
@@ -513,10 +530,10 @@
     "saying automated tests prove history"
   ],
   "last_increment": {
-    "phase": "P133",
-    "case_id": "E01-N006",
-    "source_witness": "textual 引《星命摘要》",
-    "evidence_not_independent_in_ancient_lineage": true,
-    "original_ink_checked": false
+    "phase": "P135",
+    "case_id": "E01-X001",
+    "change": "add historical date crosswalk, not add new case",
+    "number_of_cases_added": 0,
+    "L3_real_birth_chart_count": 0
   }
 }

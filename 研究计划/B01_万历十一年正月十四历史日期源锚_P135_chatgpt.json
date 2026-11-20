@@ -1,0 +1,61 @@
+{
+  "schema": "P135-B01-anchored-Ming-calendar-date/v1",
+  "author": "ChatGPT-Web",
+  "asof": "2026-11-21",
+  "case_id": "E01-X001",
+  "original_case_is_hypothetical_election_not_birth": true,
+  "source_native": "明神宗萬曆十一年癸未正月十四日",
+  "month_anchor": {
+    "source": "https://ytliu0.github.io/ChineseCalendar/table_period_chinese.html?period=ming",
+    "grade": "SECONDARY_HISTORICAL_LUNISOLAR_TABULATION",
+    "month_start_gregorian": "1583-01-24",
+    "month_start_jdn": 2299262,
+    "moon_phase_or_ming_almanac_primary_ink_verified": false
+  },
+  "independent_constraints": [
+    {
+      "source": "https://www.dpm.org.cn/court/lineage/226265.html",
+      "fact": "萬曆十一年 = 西元1583年 癸未"
+    },
+    {
+      "source": "https://ctext.org/date.pl?entityid=136592&if=gb&remap=gb&year=10",
+      "fact": "萬曆十年 ending Gregorian 1583-01-23",
+      "independence": "ELECTRONIC_ALMANAC_APPLICATION_NOT_PRIMARY_INK"
+    },
+    {
+      "source": "https://www.horticulture.cn/p-13448.html",
+      "fact": "GB/T 33661-2017 states Gregorian 1949-10-01 甲子日; positive modern day-cycle check only",
+      "does_not_justify": "modern new-moon boundary retrojection to Ming"
+    }
+  ],
+  "derived": {
+    "date_gregorian": "1583-02-06",
+    "jdn": 2299275,
+    "sexagenary_index0": 4,
+    "day_name": "戊辰",
+    "month_first_day_ganzhi": "乙卯",
+    "sexagenary_rule": "(JDN+49)%60",
+    "independent_modern_reference_jdn": 2433191,
+    "independent_modern_reference_ganzhi": "甲子"
+  },
+  "boundary_control": {
+    "test_clock_synthetic": "23:30 local solar",
+    "midnight_policy": "戊辰",
+    "zi_start_23_policy": "己巳",
+    "actual_text_hour": "卯 (hypothetical election)",
+    "real_location_and_hour_clock_source": "UNRESOLVED"
+  },
+  "not_done": [
+    "原明代大统历月首原印核验",
+    "万历历元朔日推算",
+    "当地时制与出生地点",
+    "日行太阳子宫虚1验证",
+    "完整历史出生命盘E3"
+  ],
+  "test_count": 43,
+  "verified_source_blob": "00634f90493d0284d383f026a767e4870bc29cfc",
+  "remote_ci": "NOT_RUN",
+  "P120_historical_outcomes_observed": 0,
+  "E01_total_case_count": 8,
+  "A03_primary_cells_verified": 0
+}

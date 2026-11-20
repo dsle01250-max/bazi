@@ -17,7 +17,8 @@
     "NOT_STARTED": "planning only",
     "PARTIAL_CORPUS_COMPILED": "Electronic-source examples indexed with provenance, omitted fields and exclusions; not a full historical natal chart",
     "SECONDARY_120_STRUCTURED_INK_0": "Secondary continuous degree-range expansion for 120 of 360 table slots; no personally verified primary scanned characters",
-    "PARTIAL_E1_CLOCK_CONTRACT": "E1 reproducible formal time-conversion operations with explicit known inputs; not historical Chinese lunisolar calendar or tested ancient natal chart"
+    "PARTIAL_E1_CLOCK_CONTRACT": "E1 reproducible formal time-conversion operations with explicit known inputs; not historical Chinese lunisolar calendar or tested ancient natal chart",
+    "PARTIAL_E1_MING_MONTH_ANCHOR": "One named historical Chinese lunar month crosswalk anchored by secondary month table; reproducible JDN and sexagesimal day, not ancient ephemeris or natal validation"
   },
   "shared_evidence": [
     "mathematics E1 and arithmetic tests never equivalent physical historical witness",
@@ -148,17 +149,17 @@
       "group": "B",
       "title": "历史日期与生时转换",
       "priority": "P1",
-      "status": "PARTIAL_E1_CLOCK_CONTRACT",
-      "baseline": "P134实际通过47/47本地Python标准库测试：明确Julian/Gregorian JDN、地方平太阳时、显式EOT、均匀十二时支与午夜/子初/日出换日；合成时界反例已复现。未有具名中国年号朔闰转换或真实历史时制E3",
+      "status": "PARTIAL_E1_MING_MONTH_ANCHOR",
+      "baseline": "P135从现代明代朔闰对照表以万历十一年癸未正月初一=1583-01-24 Gregorian/JDN2299262为有出处的月份锚，推十四日=1583-02-06/JDN2299275/(JDN+49)%60=戊辰；以现代1949-10-01甲子参照独立核日序，Python43/43 PASS。尚无明大统历1583原刻、完整历史古实人盘E3",
       "input": "原生纪年朔闰日时地/日界政策",
       "output": "JDN+UT/TT+当地平/真太阳时+生时支+变换出处",
       "done": "包含子初/日出、节令、闰月与边界反例的版本化测试；不能暗选当地时区",
       "depends": [],
-      "next": "具名中国原生年月日时地→JDN（闰朔/日界政策明示）和历史时辰制度反例，按单一版本建立候选适配器，不能借用现代经度时区",
+      "next": "P136优先万历十一年《大统历》正月朔日/干支原影核乙卯；另选具名第二个历月/闰月锚，日界和地方时采用有源版本",
       "owner": "unassigned",
       "blocker": "historical_time_standard_and_lunisolar_epoch",
-      "canonical_evidence_stage": "S2_E1_MATHEMATICAL_CLOCK_CONTRACT_NOT_HISTORICAL_METHOD",
-      "evidence_asset": "实验/历推P134_B01_历史时制JDN经度及换日门禁_chatgpt.py"
+      "canonical_evidence_stage": "S2_E1_SOURCE_ANCHORED_MING_DATE_NOT_E3",
+      "evidence_asset": "实验/历推P135_B01_明万历癸未正月十四日干支桥接_chatgpt.py"
     },
     {
       "id": "B02",
@@ -407,10 +408,12 @@
   ],
   "last_task_update": {
     "task_id": "B01",
-    "phase": "P134",
-    "date": "2026-11-20",
-    "local_tests": 47,
-    "matching_GitBlob": "41f340d32e1c4de610cbade18aa2463e944a05fc",
-    "E3_historical_birth_charts": 0
+    "phase": "P135",
+    "time": "2026-11-21",
+    "date": "1583-02-06",
+    "jdn": 2299275,
+    "ganzhi": "戊辰",
+    "unit_tests": 43,
+    "complete_E3_birth_charts": 0
   }
 }
