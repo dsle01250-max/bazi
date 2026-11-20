@@ -1,0 +1,138 @@
+{
+  "version": "P150_A04_2026-11-21",
+  "prior": "实验/历推P149_A04_百中经宿度图_图版版次与空值注册_chatgpt.json",
+  "focus": "Image-level witness and cyclic-row traversal; no invented historical-degree cells",
+  "image_witness": {
+    "id": "A04-COMMONS-2018-IMAGE-R219",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/日家安命法.png",
+    "commons": "https://commons.wikimedia.org/wiki/File:日家安命法.png",
+    "pixel_width": 1600,
+    "pixel_height": 1281,
+    "upload_date": "2018-03-16",
+    "metadata_sha1": "64f8197deb5795e6a9f0b642005c19443afd8500",
+    "uploader": "Liouxiao",
+    "description": "Scroll 219 of the Nancun Chuogeng Lu, volume 29",
+    "caption_date_approx": 1366,
+    "image_historical_imprint": null,
+    "linkage_to_berkeley_73602": "UNVERIFIED",
+    "linkage_to_cnts_pdf": "UNVERIFIED",
+    "status": "REAL_VIEWABLE_IMAGE_BUT_UNATTRIBUTED_EDITION",
+    "visual_observations": {
+      "two_horizontal_panels": true,
+      "same_branch_row_axis_across_panels": true,
+      "right_outer_branch_axis_top_to_bottom": [
+        "子",
+        "丑",
+        "寅",
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "confidence": "CLEAR_FOR_BRANCH_LABELS; UNVERIFIED_FOR_COMPLETE_COLUMN_COORDINATES",
+      "visible_mansion_name_candidates": [
+        "女",
+        "斗",
+        "尾"
+      ],
+      "candidates_type": "VISIBLE_LABEL_FRAGMENTS_NOT_DEGREE_CELLS",
+      "row_count": 12,
+      "complete_column_count": null,
+      "entire_table_degree_count": null,
+      "degree_cells_verified": []
+    }
+  },
+  "counter_witness": {
+    "id": "A04-1936-SHANGWU-SSID-14697554",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/SSID-14697554_輟耕錄_三_新1版.pdf",
+    "printed_page_labels": [
+      452,
+      453
+    ],
+    "note": "Machine extraction has a 12-row x 10-column PARTIAL table and a second wide continuation; text includes garbled mansion labels and duplicate numbers; PDF screenshot HTTP 400 19.7 MB, no complete original-cell check",
+    "machine_transcribed_part_columns": 10,
+    "complete_column_count": null,
+    "degree_cells_verified": []
+  },
+  "catalog_witnesses": [
+    {
+      "id": "EAL-73602",
+      "institution": "UC Berkeley East Asian Library",
+      "record": "https://digicoll.lib.berkeley.edu/record/73602",
+      "imprint": "玉兰草堂",
+      "catalog_range": [
+        1522,
+        1572
+      ],
+      "claim_kind": "CATALOG_DATE_RANGE",
+      "shared_woodblocks_with_other_records": null
+    },
+    {
+      "id": "NCL-08365",
+      "institution": "National Central Library Taiwan",
+      "record": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=14ac9a94c3a849159c0a6f9d5eed4486fDc0NDY10._398XWa0797mFd7cc8vRZ6gaut1oQ_LEv_PKbwm5pf0_&page=3&sourceWhereString=&whereString=IChDcmVhdGVyX05hbWUgbGlrZSAnJemZnuWul-WEgCUnIG9yIERvY3VtZW50X1dyaXRlciBsaWtlICcl6Zm25a6X5YSAJScgb3IgSm91cm5hbF9Xcml0ZXIgb3IgSm91cm5hbF9Xcml0ZXIgbGlrZSAnJemZnuWul-WEgCUnICkg0.sg8C9Kg9__dt8OtzZquLnXFolaQSOpK73sVd6cob2tw_",
+      "imprint": "明万历甲辰(1604)王氏玉兰草堂刊本",
+      "catalog_year": 1604,
+      "claim_kind": "CATALOG_EXPLICIT_YEAR",
+      "shared_woodblocks_with_other_records": null
+    }
+  ],
+  "dating_interpretation": "玉兰草堂 is not a unique date: two catalogs place similarly named works in distinct date bands; do NOT equate without printed edition marks",
+  "algorithm_candidate": {
+    "evidence": "《辍耕录》卷二十九: 本生日太阳所躔何度,以本生时加在上,向下逐宫虚数,见卯住",
+    "branch_row_order": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "hour_branch_order": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "branch_row_modulus": 12,
+    "target_label": "卯",
+    "target_row_formula": "(solar_row + index('卯') - birth_hour_index) mod 12",
+    "degree_column_formula": "same_column_AS_HYPOTHESIS; original column direction and crossing behavior still require direct folio cross-check",
+    "verified_full_table": false
+  },
+  "key_evidence_status": {
+    "original_image_directly_seen": true,
+    "original_print_edition_identified": false,
+    "branch_axis_original_image_readable": true,
+    "source_solar_degree_to_column_mapping_verified": false,
+    "numeric_degree_cells_verified": 0,
+    "ancient_person_holdout_cases": 0,
+    "historical_transmission_attribution_proven": false
+  },
+  "forbiddens": [
+    "Do not cite Commons c1366 caption as woodblock printing date",
+    "Do not treat modern 1936 12x10 OCR segment as entire table",
+    "Do not import A03 120 secondary values",
+    "Do not claim 3 reliable degree cells",
+    "Do not silently rewrite Berkeley date to 1604"
+  ]
+}
