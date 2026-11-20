@@ -1,0 +1,121 @@
+{
+  "id": "P156_TAIYI_TEXT_VARIANT_AND_DIRECTION_POLICY",
+  "date": "2026-11-21",
+  "level": "E1_FORMAL_E2_TEXT_CANDIDATE",
+  "confidence": "no_original_glyph_confirmation",
+  "supersedes": "P155_T2_NGJ_MISATTRIBUTION_ONLY",
+  "keeps_p155_log_unchanged": true,
+  "variants": [
+    {
+      "id": "T2_NGJ",
+      "source": "https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i",
+      "year": "乙丑",
+      "month": "戊寅",
+      "day": "丙子",
+      "hour": "丙申",
+      "observed": [
+        "未",
+        "卯"
+      ],
+      "status": "ELECTRONIC_TRANSCRIPTION_UNVERIFIED_INK"
+    },
+    {
+      "id": "T2_PDF_OCR",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/47/CNTS-00047996889_6_%E5%A4%AA%E4%B9%99%E6%95%B8%E7%B5%B1%E5%AE%97%E5%A4%A7%E5%85%A8._%E5%8D%B71-6-_%E7%A8%BD%E7%BE%85_%E9%87%8D%E8%A8%82.pdf",
+      "year": "乙丑",
+      "month_raw": "戌寅",
+      "month_branch_conditional": "寅",
+      "day": "丙午",
+      "hour": "丙申",
+      "observed": [
+        "未",
+        "酉"
+      ],
+      "status": "PDF_TEXT_LAYER_CORRUPT_ORIGINAL_UNKNOWN"
+    },
+    {
+      "id": "G1_WIKISOURCE",
+      "source": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/37",
+      "year": "戊辰",
+      "month": "丁巳",
+      "day": "辛未",
+      "hour": "庚寅",
+      "observed": [
+        "未",
+        "辰"
+      ],
+      "status": "UNPROOFREAD_TRANSCRIPTION_PAGE_IMAGE_THUMBNAIL_VIEWED"
+    }
+  ],
+  "discriminants": [
+    {
+      "test": "T2_NGJ_YEAR",
+      "model": "T",
+      "sigma": -1,
+      "results": [
+        "未",
+        "卯"
+      ]
+    },
+    {
+      "test": "T2_NGJ_DAY",
+      "model": "T",
+      "sigma": 1,
+      "results": [
+        "未",
+        "亥"
+      ]
+    },
+    {
+      "test": "T2_PDF_CONDITIONAL_YEAR",
+      "model": "T",
+      "sigma": -1,
+      "results": [
+        "未",
+        "酉"
+      ]
+    },
+    {
+      "test": "T2_PDF_CONDITIONAL_DAY",
+      "model": "T",
+      "sigma": 1,
+      "results": [
+        "未",
+        "巳"
+      ]
+    },
+    {
+      "test": "G1_DAY",
+      "model": "G",
+      "sigma": -1,
+      "results": [
+        "未",
+        "辰"
+      ]
+    },
+    {
+      "test": "G1_YEAR",
+      "model": "G",
+      "sigma": 1,
+      "results": [
+        "卯",
+        "戌"
+      ]
+    }
+  ],
+  "alias": {
+    "sexagenary_distance": 30,
+    "day_branch_distance": 6,
+    "T_body_branch_distance": 6,
+    "proves_original_variant": false
+  },
+  "formal_T_direction_sign_flip": {
+    "total": 1728,
+    "ming_unchanged": 288,
+    "shen_unchanged": 288,
+    "both_unchanged": 48
+  },
+  "E3_historical_true_independent": 0,
+  "s1_original_page_target_glyphs_confirmed": 0,
+  "next": "P157_PRINTED_PAGE_DUAL_CHECK_AND_DIRECTION_ANCHOR_HOLDOUT"
+}
