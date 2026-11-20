@@ -1,0 +1,111 @@
+{
+  "schema": "P141-scope-typed-leapmonth-v1",
+  "date": "2026-11-21",
+  "key_correction": "Half-month 1..15/16..end rule cited by later sources often applies to 流月/斗君 and not natal 安身命. Earlier P137 assumed direct equivalence; revise historical attribution, retain natal-half as later option, not an asserted Ming rule.",
+  "printed_image_browse": {
+    "catalog": "https://www.digital.archives.go.jp/file/1078787",
+    "digital_reader": "https://sndmp.com/library/quanshu/scan",
+    "volume6_index": "https://changxianyi.com/guji/ziwei/nanyang-ming-seven-volumes-20261112/juan-06/",
+    "version": "明刊南陽堂七卷、二冊",
+    "unique_frames": 266,
+    "volume6_unique_frame_range_inclusive": [
+      193,
+      250
+    ],
+    "n_in_vol6": 58,
+    "volume6_start_note": "193 left half 孔仲尼之命",
+    "volume6_end_note": "250 right half 張侍郎之命, left transitions to volume7",
+    "target": "進士之命 陽男木三局/二十九三十連登",
+    "target_exact_frame": null,
+    "original_ancient_plate_read": false,
+    "image_access": "Viewer dynamic. Direct guessed jpg frame requests failed; source chapter indexes 58 scans. No guessed frame number backfilled."
+  },
+  "sources": [
+    {
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh",
+      "date_class": "明刊七卷 电子录文 非原叶",
+      "scope": "NATAL_MING_SHEN",
+      "reading": "若閏正月生，要在二月内起安身命，凡有閏月俱依此例",
+      "rule": "next_all"
+    },
+    {
+      "url": "https://abcetgtv.pixnet.net/blog/posts/6001099278",
+      "date_class": "2010转录王栽珊《紫微斗數命理宣微》问答；1935原本仍未校",
+      "scope": "NATAL_MING_SHEN",
+      "reading": "安身命遇閏月便以下月排定；举閏四月14/16日反证节令冲突；未主张本命按15日前后分割",
+      "rule": "next_all",
+      "correction_to_P137": "2012 引文的阈值和 2010 Wang 问答不可同等归为民国本命半月规则"
+    },
+    {
+      "url": "https://www.chinazwds.com/Home/ArticleDetails/7ede7be574fd4990948bb5c0fcc7a0f1",
+      "date_class": "2023站点转载现代《紫微斗數精成》第2章",
+      "scope": "EXPLICIT_TWO_LAYERS",
+      "reading": "排命盤闰月作下月；推斗君流月初1-15上月, 16起下月；部分流派本命亦试分半"
+    },
+    {
+      "url": "https://vlee0610.pixnet.net/blog/posts/3036345968",
+      "date_class": "2011网络中洲派初阶讲义整理",
+      "scope": "FLOW_DOUJUN",
+      "reading": "流月/流日章节的闰十月初一至十五/十六后分段；不能反用为本命规则"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B702",
+      "date_class": "明万民英《三命通会》后世四库转录文本；非今次原印",
+      "scope": "BAZI_MINGGONG",
+      "reading": "正月在子、逆月，所生時加於月位順數至卯；三月戌時命卯",
+      "rule": "DIFFERENT_FROM_ZIWEI_MINGSHEN"
+    }
+  ],
+  "wanli_11_leap2": {
+    "from": "P136",
+    "calendar_leap_month": 2,
+    "year": "癸未",
+    "first_date_proleptic_gregorian": "1583-03-24",
+    "next_month_proleptic_gregorian": "1583-04-22",
+    "month_length": 29,
+    "days_synthesized": {
+      "1": {
+        "next_all": 3,
+        "same_all": 2,
+        "natal_half": 2,
+        "flow_half": 2
+      },
+      "15": {
+        "next_all": 3,
+        "same_all": 2,
+        "natal_half": 2,
+        "flow_half": 2
+      },
+      "16": {
+        "next_all": 3,
+        "same_all": 2,
+        "natal_half": 3,
+        "flow_half": 3
+      },
+      "29": {
+        "next_all": 3,
+        "same_all": 2,
+        "natal_half": 3,
+        "flow_half": 3
+      }
+    },
+    "distinguishability_day_sets": {
+      "natal_same_vs_natal_half": "16-29 inclusive",
+      "natal_next_vs_natal_half": "1-15 inclusive",
+      "natal_same_vs_natal_next": "1-29 inclusive"
+    }
+  },
+  "cross_system_synthetic": {
+    "birth_input": "lunar_month_3, 戌时; no astronomical timestamp provided",
+    "source_bazi_sanming_tonghui_ming": "卯",
+    "ziwei_common_ming_formula_ming": "午",
+    "status": "E1 same-label different named algorithms; does not disprove latent transformations across systems"
+  },
+  "evidence_controls": [
+    "Do not compare natal/flow outputs as competing predictions for the SAME historical field.",
+    "No original Ming print chart leaf read; original chart target known from 2012 cannot be blind.",
+    "No user private birth details used in this historical experiment.",
+    "No E3/E4/E5 level upgraded; frozen P114/P117/P120 unchanged.",
+    "Print bibliography/editions distinct, 1935 王栽珊 wording requires original edition review."
+  ]
+}
