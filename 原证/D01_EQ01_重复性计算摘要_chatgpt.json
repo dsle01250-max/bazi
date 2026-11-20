@@ -1,0 +1,72 @@
+{
+  "experiment": "WBS-D01-EQ01",
+  "date": "2026-11-21",
+  "baselines": {
+    "epochs": [
+      -1000,
+      0,
+      500,
+      1000,
+      1500,
+      2000,
+      2027,
+      2500
+    ],
+    "solar_longitude_targets": [
+      1,
+      91,
+      181,
+      271
+    ],
+    "latitude": 0,
+    "longitude": 0,
+    "season_hour_centers": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "fixed_2027_lahiri_offset_deg": 24.237324865858
+  },
+  "independent_audit": {
+    "center_n": 384,
+    "phase_at_offset_min_deg": 2.7404107678901255,
+    "phase_at_offset_max_deg": 12.730854796579699,
+    "perfect_score_offset_open_left_deg": 6.968179662437699,
+    "perfect_score_offset_closed_right_deg": 26.977735633748125,
+    "offsets_centers_hits": {
+      "0": 82,
+      "5": 348,
+      "7": 384,
+      "10": 384,
+      "15": 384,
+      "20": 384,
+      "27": 383,
+      "30": 302,
+      "24.237324865858": 384,
+      "26.9": 384
+    },
+    "dense_n": 3072,
+    "dense_hits_15deg": 2907,
+    "dense_hits_24_2373deg": 2137,
+    "dense_peak_0_05deg_grid": {
+      "offset_deg": 15.15,
+      "hits": 2911
+    },
+    "q1_2027_03_22_0115": {
+      "solar_tropical_deg": 1.1931268264321597,
+      "tropical_asc_deg": 286.67271971330047,
+      "sign_formula": 9,
+      "sign_fixed_2027_lahiri": 8
+    },
+    "validation": "synthetic Swiss Ephemeris 2.10.03 Moshier; independent P20 parameter sensitivity rerun; no historical witness"
+  }
+}
