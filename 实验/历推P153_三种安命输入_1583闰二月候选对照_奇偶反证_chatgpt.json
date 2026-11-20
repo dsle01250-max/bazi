@@ -166,5 +166,74 @@
       "treat 144 algebraic cells as 144 historical charts",
       "change 120E local mean noon into 酉时"
     ]
+  },
+  "minimum_probe_discrimination": {
+    "local_hour": "18:00 LMT at longitude120E; UTC10:00",
+    "hypothetical_dates": [
+      "1583-04-05",
+      "1583-04-06",
+      "1583-04-21"
+    ],
+    "modern_qingming_local": "1583-04-05 19:16 LMT120E",
+    "modern_guyu_local": "1583-04-21 03:56:56 LMT120E",
+    "expected_month_sequences": {
+      "literal_lunar_leap2": [
+        2,
+        2,
+        2
+      ],
+      "leap_next_whole": [
+        3,
+        3,
+        3
+      ],
+      "modern_jie": [
+        2,
+        3,
+        3
+      ],
+      "modern_zhongqi": [
+        3,
+        3,
+        4
+      ]
+    },
+    "hour_branch": "酉",
+    "expected_bazi_palace_sequences": {
+      "literal_lunar_leap2": [
+        "巳",
+        "巳",
+        "巳"
+      ],
+      "leap_next_whole": [
+        "辰",
+        "辰",
+        "辰"
+      ],
+      "modern_jie": [
+        "巳",
+        "辰",
+        "辰"
+      ],
+      "modern_zhongqi": [
+        "辰",
+        "辰",
+        "卯"
+      ]
+    },
+    "minimal_two_dates": [
+      "1583-04-05",
+      "1583-04-21"
+    ],
+    "two_date_signatures": {
+      "literal_lunar_leap2": "巳→巳",
+      "leap_next_whole": "辰→辰",
+      "modern_jie": "巳→辰",
+      "modern_zhongqi": "辰→卯"
+    },
+    "two_date_signatures_pairwise_unique": true,
+    "third_date_purpose": "Apr6 sanity control that moves Jie from 2 to 3 while modern Zhongqi remains 3",
+    "lower_bound": "a single probe only has 2 or 3 distinct outcomes across the four candidates; thus >=2 required for injective signatures",
+    "historical_caveat": "These are programmatically generated hypothetical instants, NOT historical birth charts and NOT evidence of which candidate Ming Bazi actually used."
   }
 }
