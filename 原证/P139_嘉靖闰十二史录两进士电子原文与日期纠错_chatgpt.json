@@ -1,0 +1,105 @@
+{
+  "schema": "bazi-p139-split-chart-source-date-v1",
+  "asof": "2026-11-21",
+  "research_object": "1536 丙申 leap12 day10 Hai chart, distinct homonymous 進士之命 entries",
+  "evidence_stages": {
+    "calculation": "E1_VERIFIED",
+    "MingShilu": "ELECTRONIC_TEXT_OF_HISTORICAL_SOURCE",
+    "MingPrintedPlate": "NOT_SEEN",
+    "ancient_blind_chart": "NOT_TESTED",
+    "transmission": "E4_E5_OPEN"
+  },
+  "witnesses": [
+    {
+      "case_id": "P139-JINSHI-A",
+      "title": "進士之命",
+      "qualification": "陽男木三局",
+      "text_excerpt": "故二十九、三十歲，大限行辰，太陽正照，小限寅卯，流昌流曲，文祿會身命，是以連登，官至四品上",
+      "url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop8fuom4p",
+      "matching_1536_source": "二级文章及阳男木三局分类吻合；仍缺原图生辰字形",
+      "identity_status": "PROBABLE_HISTORICAL_WITNESS"
+    },
+    {
+      "case_id": "P139-JINSHI-B",
+      "title": "進士之命",
+      "qualification": "陰男金四局",
+      "text_excerpt": "科權守照，昌曲暗拱天魁坐命，當爲科甲之士……至五十四後方利達",
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzop8funwuh",
+      "matching_1536_source": "不吻合丙申阳男按十二月木三局；未建立独立出生资料",
+      "identity_status": "HOMONYM_NEGATIVE_CONTROL"
+    }
+  ],
+  "calendar_witness": {
+    "title": "大明世宗肃皇帝实录",
+    "roll": 195,
+    "text1": "嘉靖十五年閏十二月壬子朔",
+    "text2": "嘉靖十五年歲次丙申閏十二月壬子朔七日戊午",
+    "url_text1": "https://ctext.org/wiki.pl?chapter=971761&if=en",
+    "url_text2": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6tof7jev0uy",
+    "source_independence": "同书同月两段，不可作两独立史源",
+    "original_scan_page_verified": false
+  },
+  "date_crosswalk": {
+    "lunar": "嘉靖十五年丙申闰十二月初十亥时",
+    "first_day_julian": "1537-01-12",
+    "first_day_gregorian": "1537-01-22",
+    "first_day_JDN": 2282459,
+    "first_day_ganzhi": "壬子",
+    "day7_Julian": "1537-01-18",
+    "day7_ganzhi": "戊午",
+    "day10_julian": "1537-01-21",
+    "day10_gregorian": "1537-01-31",
+    "day10_JDN": 2282468,
+    "day10_ganzhi": "辛酉",
+    "hour_亥_ganzhi": "己亥",
+    "dangerous_ambiguity": "1537-01-21 proleptic Gregorian gives 辛亥 not 辛酉; 1537-01-21 Julian gives 辛酉",
+    "modern_crosswalk_not_independent_of_chronology": true
+  },
+  "predictions": {
+    "A": {
+      "year": "丙申",
+      "effective_chart_month": 12,
+      "ming": "寅",
+      "shen": "子",
+      "ganzhi_at_ming": "庚寅",
+      "nayin": "松柏木",
+      "five_game": 3
+    },
+    "B": {
+      "year": "丙申",
+      "effective_chart_month": 1,
+      "ming": "卯",
+      "shen": "丑",
+      "ganzhi_at_ming": "辛卯",
+      "nayin": "松柏木",
+      "five_game": 3
+    },
+    "C_counterfactual": {
+      "year": "丁酉",
+      "effective_chart_month": 1,
+      "ming": "卯",
+      "shen": "丑",
+      "ganzhi_at_ming": "癸卯",
+      "nayin": "金箔金",
+      "five_game": 4
+    }
+  },
+  "author_notes": [
+    "2012 谭冰称古盘在卷四，但七卷明刊卷六为古今命图，须核版本，不能把三卷和七卷拼接",
+    "2024作者写丙寅但其附四柱丙申；应登记笔误而非改旧原书",
+    "2012与2024围绕同一历史盘，非两个独立历史人",
+    "七卷电子版本两条同名《进士之命》，严禁标题单键关联；按文本指纹识别",
+    "该例初十即便古印命寅仍不能区分整月本月/上半月本月",
+    "原版单页的原始刻图未解锁，不能声称已经E3历史盲测",
+    "Python本地原型较完整版本 15 tests passed 2026-11-21; GitHub script has same 15 contract assertions; remote CI unrun"
+  ],
+  "source_refs": [
+    "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop8fuom4p",
+    "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzop8funwuh",
+    "https://ctext.org/wiki.pl?chapter=971761&if=en",
+    "https://www.xinyi.hk/article-241.html",
+    "https://www.zhbaike.com/html/288623.html",
+    "https://www.digital.archives.go.jp/file/1078787",
+    "https://sndmp.com/library/quanshu/scan"
+  ]
+}
