@@ -134,11 +134,12 @@
       "depends": [
         "A01"
       ],
-      "next": "原影定点优先子/丑/午j14/15/16/29/30，先核6起段疑字；无法获原影则并行转E01跨源新局部案例，不以E1扩张冒E3",
+      "next": "官方第468册/Page45原影1920预览已定位但微字仍0核，需高分视觉校读j14/15/16/29/30与六疑头；新增条件靶申j23，须先证与《阳宅集成》旧制是否同历元/同表，禁止写入原图未知格",
       "owner": "unassigned",
       "blocker": "scan",
       "canonical_evidence_stage": "S1_SECONDARY_TRANSCRIBED_120_NOT_PRIMARY_INK",
-      "evidence_asset": "研究计划/A03_过宫度图360格分级对账_P132_chatgpt.json"
+      "evidence_asset": "研究计划/A03_过宫度图360格分级对账_P132_chatgpt.json",
+      "new_cross_source_candidate_asset": "研究计划/A03_申宫第23格旧制跨表靶_P133_chatgpt.json"
     },
     {
       "id": "B01",
@@ -311,12 +312,12 @@
       "title": "古命盘事实样本库与缺字段协议",
       "priority": "P0",
       "status": "PARTIAL_CORPUS_COMPILED",
-      "baseline": "已建立P131结构化7条：星命5（2/2/1来自三文本群）、堪舆择时假例2独立隔离；无实人完整L3，旧P120三预测古目标仍未观测",
+      "baseline": "P133已有8条电子录文源实例：原5条星命局部/自述+新增《陽宅集成》卷八〈命宫主起例〉假如子女9→申毕14（一条假设性星命查尺例），另2条堪舆择时假设；星命暂分4个不同书本文群但未独证传承关系，L3=0",
       "input": "具名古例的原文影页、版本、年月日时地及输出字段",
       "output": "历史用例JSON/CSV；L0规则/L1部分输入输出/L2年月日时含未齐/L3完整盲测独立标签",
       "done": "至少3条未参与拟合的可核独立L1命度测试，且争取≥1条L3全输入样本；失败时明确缺什么，不凭倒推伪造出生日时",
       "depends": [],
-      "next": "先获取具名且独立于CL001/2/3的历史出生局部算子例，逐字段；同步通过A03定点原影校14/15/16/29/30列",
+      "next": "核《陽宅集成》卷八附表原影与引《星命摘要》原书；并继续寻非假设的真实古人局部命度，年月日时地缺什么逐字段记",
       "owner": "unassigned",
       "blocker": "sample_fields",
       "canonical_evidence_stage": "S1_PARTIAL_SOURCE_REGISTRY_NOT_E3",
@@ -402,12 +403,15 @@
     }
   ],
   "last_task_update": {
-    "task_id": "A03",
-    "phase": "P132",
+    "phase": "P133",
     "time": "2026-11-20",
-    "secondary_cells": 120,
-    "unknown_cells": 240,
-    "original_ink_verified": 0,
-    "independent_historical_E3": 0
+    "task_ids": [
+      "A03",
+      "E01"
+    ],
+    "primary_scan_cells_verified": 0,
+    "secondary_transcribed_cells": 120,
+    "full_historical_charts": 0,
+    "new_textual_hypothetical_samples": 1
   }
 }

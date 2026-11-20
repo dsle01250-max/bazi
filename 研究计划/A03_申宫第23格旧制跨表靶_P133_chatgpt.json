@@ -1,0 +1,63 @@
+{
+  "schema_id": "a03-targeted-unverified-cross-version-cases/v1",
+  "project": "命理研究-chat",
+  "branch": "chatgpt/astrology-lineage",
+  "author": "ChatGPT-Web",
+  "asof": "2026-11-20",
+  "source_url": "https://liushachan.pixnet.net/blog/posts/9220331645",
+  "author_work": "《陽宅集成》卷八引《星命摘要》",
+  "quote_excerpt": "假如命立申宮太陽纏子宮女九度照量天尺從子宮女九度查到安命申宮係畢十四度",
+  "input": {
+    "palace": "子",
+    "lodge": "女",
+    "degree": 9
+  },
+  "source_output": {
+    "palace": "申",
+    "lodge": "畢",
+    "degree": 14
+  },
+  "input_in_P132_secondary_grid": {
+    "palace": "子",
+    "column": 23,
+    "lodge": "女",
+    "degree": 9,
+    "provenance": "SECONDARY_RANGE_EXPANDED"
+  },
+  "output_scan_cell_candidate": {
+    "palace": "申",
+    "column": 23,
+    "lodge": null,
+    "degree": null,
+    "source_tier": "UNTRANSCRIBED",
+    "original_ink_verified": false
+  },
+  "conditional_test": "If the same-column method and historical edition are confirmed identical, inspect 申j23 and compare with the already-known 畢14 tutorial target; otherwise no consistency scoring.",
+  "status": "TARGET_TEXT_OBSERVED_BUT_IMAGE_CELL_UNOBSERVED",
+  "not_a_blind_test": true,
+  "not_a_real_birth_chart": true,
+  "table_version_confound": "The adjacent heading for 命宮躔度量天總尺 explicitly says 此舊制也與今度限不合, meaning its source-specific table cannot be silently identified with the official 授時過宮度圖; scope of note for preceding example unresolved.",
+  "source_clusters": [
+    "CL005"
+  ],
+  "scan_locator": {
+    "page_url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_468_(1700-1725).djvu/45",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Gujin_Tushu_Jicheng%2C_Volume_468_%281700-1725%29.djvu/page45-1920px-Gujin_Tushu_Jicheng%2C_Volume_468_%281700-1725%29.djvu.jpg",
+    "visible_at_1920_preview": true,
+    "exact_focus_characters_read": 0,
+    "details": "The 1920px thumbnail visibly depicts multi-panel tables and circular diagrams; far too dense to authenticate targeted 14/15/16/29/30 column glyphs or 申j23."
+  },
+  "frozen_P120_independent_targets_observed": 0,
+  "full_historical_birth_charts_L3": 0,
+  "priority_after": "先获官方授时过宫原图子丑午六疑头与j14/15/16/29/30，后核申j23；并独立追《阳宅集成》原刻卷八，不拿旧制校授时表。",
+  "decision_outcomes": [
+    "MATCH_SAME_VERSION_ONLY_IF_PROVEN",
+    "MISMATCH_REQUIRES_VERSION_CHECK",
+    "UNKNOWN_WHEN_SOURCE_NOT_IMAGE_READ"
+  ],
+  "citations": [
+    "https://liushachan.pixnet.net/blog/posts/9220331645",
+    "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_468_(1700-1725).djvu/45",
+    "https://commons.wikimedia.org/wiki/File:NLC416-07jh011683-5165_陰陽二宅全書_第1卷.pdf"
+  ]
+}

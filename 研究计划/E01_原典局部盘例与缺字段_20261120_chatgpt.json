@@ -2,7 +2,7 @@
   "schema_id": "bazi-e01-source-case-registry/v1",
   "project": "命理研究-chat",
   "author": "ChatGPT-Web",
-  "asof": "2026-11-20",
+  "asof": "2026-11-20 P133 add CL005",
   "branch": "chatgpt/astrology-lineage",
   "parent_commit": "1b056c290d040bcccbd7ac3d56ce1e11341cd36f",
   "purpose": "separate source-attested operator examples, self-reports, hypothetical elections and unobserved predictions before chart-reconstruction validation",
@@ -75,6 +75,24 @@
       ],
       "independence": "METHOD_DIFFERENT",
       "note": "同书中‘假如’造命示例，非真实出生盘；‘太阳到’不一定是太阳天文真黄经移动"
+    },
+    {
+      "cluster_id": "CL005",
+      "family": "《陽宅集成》卷八《星命摘要》引用的安命宮主度例（不同于旧CL001–CL004的待校源群）",
+      "witnesses": [
+        {
+          "work": "清姚廷鑾纂輯《陽宅集成》卷八〈命宮主起例〉，博客文字转录",
+          "url": "https://liushachan.pixnet.net/blog/posts/9220331645",
+          "kind": "modern_website_transcription_not_ink"
+        },
+        {
+          "work": "《陰陽二宅全書》卷一本影印馆藏（可供追索系列，不等于已核卷八目标字）",
+          "url": "https://commons.wikimedia.org/wiki/File:NLC416-07jh011683-5165_陰陽二宅全書_第1卷.pdf",
+          "kind": "bibliographic_or_series_scan_not_target_page_checked"
+        }
+      ],
+      "independence": "DIFFERENT_WORK_BUT_TEXT_TRANSMISSION_NOT_PROVEN_INDEPENDENT",
+      "note": "《陽宅集成》自注引《星命摘要》，属第三方摘引；网页和Commons同一书/系列不增加独立见证数。不得与CL001教学例按已有盲测成功相加。假如命立申是例设，非古人生日。"
     }
   ],
   "cases": [
@@ -328,6 +346,44 @@
         "physical_original_page"
       ],
       "notes": "原转录“井干三”疑字不补为井宿/其他宿；且不是太阳两小时真实天文黄经跨宫的实测。"
+    },
+    {
+      "case_id": "E01-N006",
+      "cluster_id": "CL005",
+      "case_kind": "STELLAR_NATAL_HYPOTHETICAL",
+      "source_section": "《陽宅集成》卷八〈命宮主起例〉引《星命摘要》",
+      "source_excerpt": "假如命立申宮太陽纏子宮女九度照量天尺從子宮女九度查到安命申宮係畢十四度",
+      "source_is_physically_verified": false,
+      "is_real_person_birth_record": false,
+      "is_synthetic_example": true,
+      "method_family": "traditional_sun_hour_natal_rule",
+      "time": {
+        "historical_date": null,
+        "birth_hour_branch": null,
+        "hour_source": "not_given",
+        "location": null
+      },
+      "sun": {
+        "palace": "子",
+        "lodge": "女",
+        "degree": 9,
+        "attestation": "transcription_literal_hypothetical"
+      },
+      "target": {
+        "palace": "申",
+        "lodge": "畢",
+        "degree": 14,
+        "attestation": "transcription_literal_hypothetical"
+      },
+      "scope": "L1_local_operator_example_not_real_birth_not_independent_holdout",
+      "needs": [
+        "original_卷八_ink_page",
+        "source_星命摘要_version_and_attribution",
+        "which_historical_table_edition",
+        "A03_申宫第23列_primary_glyph",
+        "hour_branch_if_any"
+      ],
+      "notes": "跨版本条件靶：P132二级图子女九在j23；申行j23未知。申毕14来自清书引《星命摘要》已知教学目标，不是原图该格被读出、也不是本模型的预登记盲测通过。所附『命宮躔度量天總尺』自注旧制与今度限不合，该注是否适用于前述例尚未确定。"
     }
   ],
   "frozen_holdouts": [
@@ -438,12 +494,15 @@
     }
   ],
   "counts": {
-    "observed_source_cases": 7,
-    "natal_rule_or_selfreport": 5,
+    "observed_source_cases": 8,
+    "natal_rule_or_selfreport": 6,
     "election_controls": 2,
-    "unique_natal_source_clusters": 3,
+    "unique_natal_source_clusters": 4,
     "actual_complete_L3": 0,
-    "pre_registered_unobserved_predictions": 3
+    "pre_registered_unobserved_predictions": 3,
+    "provisionally_distinct_source_families": 5,
+    "natal_hypothetical_tutorial_count": 1,
+    "physical_ink_checked": 0
   },
   "rule_violations_never_allowed": [
     "treating hypothetical 万历癸未 election as real birth",
@@ -452,5 +511,12 @@
     "counting same passage reposted online as independent source",
     "filling unverified 井干 OCR field",
     "saying automated tests prove history"
-  ]
+  ],
+  "last_increment": {
+    "phase": "P133",
+    "case_id": "E01-N006",
+    "source_witness": "textual 引《星命摘要》",
+    "evidence_not_independent_in_ancient_lineage": true,
+    "original_ink_checked": false
+  }
 }
