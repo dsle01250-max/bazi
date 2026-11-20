@@ -1,0 +1,97 @@
+{
+  "experiment": "P137",
+  "date": "2026-11-21",
+  "scope": "B01 calendar input -> D01 Ziwei leap-month chart selection",
+  "source_contract": {
+    "almanac_1583": {
+      "title": "大明萬曆十一年歲次癸未大統曆",
+      "location": "臺灣國家圖書館",
+      "shelfmark": "06316",
+      "edition": "明欽天監刊本",
+      "catalog": "https://catalog.digitalarchives.tw/item/00/07/ec/c6.html",
+      "source_status": "CATALOG_CONFIRMED_ORIGINAL_PAGES_NOT_OPENED",
+      "original_data_link_status": "rbook NCL original image link timed out; not a scan reading"
+    },
+    "ziwei_ming": {
+      "title": "新鋟希夷陳先生紫微斗數全書",
+      "edition": "明刊 七卷 2冊; exact print year unknown",
+      "holding": "日本國立公文書館 内閣文庫",
+      "shelfmark": "子０６０－０００１",
+      "official": "https://www.digital.archives.go.jp/file/1078787",
+      "image_mirror": "https://sndmp.com/library/quanshu/scan",
+      "transcription": "https://www.chenshupaipan.com/books/1/3202.html",
+      "indexed_scanned_pdf": "https://vr-d.com/pdf-file/%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B0%2F%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B0%E5%85%A8%E4%B9%A6.%E4%B8%83%E5%8D%B7.%E6%98%8E%E4%BB%A3%E5%8D%97%E9%98%B3%E5%A0%82%E5%88%8A%E6%9C%AC.pdf",
+      "printed_clause_mirrored_transcription": "又若閏正月生者，要在二月内起安身命，凡有閏月，俱要依此爲例",
+      "explicit_rule": "leap m -> effective chart month m+1 for birth-ming/shen palace",
+      "scan_glyphs_checked": "NO; viewer/link unavailable and PDF screenshot failed; indexing/transcription only",
+      "critical_editorial_warning": "Ming printed edition is not proven contemporary to 1583; later 3-roll transcription is not the same edition"
+    },
+    "republican_rule": {
+      "work": "斗數宣微（初集）",
+      "author": "王裁珊",
+      "first_print_year": 1935,
+      "publisher_catalog": "https://www.chinyuan.com.tw/all_book/more?id=7103",
+      "later_quote": "https://tambingblog.wordpress.com/2012/10/01/%E6%96%97%E6%95%B8%E9%96%8F%E6%9C%88%E8%B5%B7%E7%9B%A4%E6%8E%A2%E7%A9%B6/",
+      "proposed_policies": [
+        "half_1_to_15",
+        "half_1_to_14",
+        "next_all"
+      ],
+      "note": "Original 1935 wording unverified; ‘十五日以前/以後’ boundary inclusive conflict recorded"
+    }
+  },
+  "date_contract": {
+    "leap2_start": "1583-03-24",
+    "leap2_nextmonth_start": "1583-04-22",
+    "length_days": 29,
+    "date_map": [
+      [
+        "1",
+        "1583-03-24"
+      ],
+      [
+        "14",
+        "1583-04-06"
+      ],
+      [
+        "15",
+        "1583-04-07"
+      ],
+      [
+        "16",
+        "1583-04-08"
+      ],
+      [
+        "29",
+        "1583-04-21"
+      ]
+    ]
+  },
+  "deterministic_results_hour_si": {
+    "as_prev_month": {
+      "effective_month": 2,
+      "ming": "戌",
+      "shen": "申"
+    },
+    "as_next_month": {
+      "effective_month": 3,
+      "ming": "亥",
+      "shen": "酉"
+    },
+    "split_1_15": {
+      "days_1_15": "戌/申",
+      "days_16_29": "亥/酉"
+    },
+    "split_1_14": {
+      "days_1_14": "戌/申",
+      "days_15_29": "亥/酉"
+    }
+  },
+  "blockers": [
+    "NCL 06316 leaf-by-leaf verif 0",
+    "Ming printed Ziwei exact clause independent image verification 0",
+    "Doushu Xuanwei 1935 original image verification 0",
+    "Historic completed chart of leap month 0"
+  ],
+  "next": "P138 collect named ancient leap-month chart with birth date and hour and historic ming/shen outputs; original-image page audit"
+}
