@@ -113,7 +113,7 @@
   },
   "invariants": {
     "B_minus_Z": "3-2*m (always odd, cannot be 0 mod12)",
-    "B_minus_S": "3-2*m-2*h (always odd, cannot be 0 mod12)",
+    "B_minus_S": "3-2*m-2*h (odd; cannot equal 0 mod12 under same m,h)",
     "B_plus_S": "5 mod12 for identical month/hour",
     "solar_minus_bazi": "s+m-1 mod12 for identical hour",
     "Z_and_S_same_hour": "子 or 午 only",
@@ -128,5 +128,43 @@
     "P114_P117_P120": "FROZEN",
     "source_attribution": "Ming editions and Yuan later text not conflated"
   },
-  "next": "P154: use typed selector interface on preregistered unseen historical case that has independently attested leap day/hour and an independently imaged output; if unavailable isolate time-boundary and month-boundary into separate falsifiable tests. Do not fill unknown official 1583 month or solar degree."
+  "next": "P154: use typed selector interface on preregistered unseen historical case that has independently attested leap day/hour and an independently imaged output; if unavailable isolate time-boundary and month-boundary into separate falsifiable tests. Do not fill unknown official 1583 month or solar degree.",
+  "perturbation_fingerprints": {
+    "modulus": 12,
+    "when_hour_branch_plus_one": {
+      "bazi_ming": 11,
+      "ziwei_ming": 11,
+      "ziwei_shen": 1,
+      "solar_ming": 11,
+      "tested_combinations_per_operator": 144
+    },
+    "when_month_index_plus_one": {
+      "bazi_ming": 11,
+      "ziwei_ming": 1,
+      "ziwei_shen": 1,
+      "solar_ming": null,
+      "tested_combinations_per_eligible_operator": 144,
+      "reason_solar_undefined": "SunHouse has no month index; must supply independently determined solar longitude or palace"
+    },
+    "when_solar_house_branch_plus_one": {
+      "solar_ming": 1,
+      "bazi_ming": null,
+      "ziwei_ming": null,
+      "ziwei_shen": null,
+      "tested_combinations_solar": 144
+    },
+    "source_grade": "FORMAL_E1_NOT_HISTORICAL_PAIR_VALIDATION"
+  },
+  "decision_gates": {
+    "required_to_claim_historical_month_rule": "original edition wording or independently computed historically calibrated term calendar",
+    "required_to_claim_solar_house": "full historical coordinate frame, ephemeris or degree table, exact chart epoch",
+    "required_to_claim_E3": "independent historically documented date/month/hours plus blind held-out complete chart output",
+    "forbidden_shortcuts": [
+      "deduce sun house from Bazi month m by s=1-m silently",
+      "map Ming pingqi from modern Huangjing 30 degrees silently",
+      "apply Ziwei natal leap-month NEXT rule to all monthly star placements",
+      "treat 144 algebraic cells as 144 historical charts",
+      "change 120E local mean noon into 酉时"
+    ]
+  }
 }
