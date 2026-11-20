@@ -1,0 +1,102 @@
+{
+  "schema": "bazi-P136-historical-month-anchors-v1",
+  "asof": "2026-11-21",
+  "record_scope": "Ming Wanli 11 (1583) five consecutive month starts",
+  "source_level": "Ming Shilu electronic transcription (not original glyph verification); modern crosswalk Gregorian mapping",
+  "common_parent_source": "明神宗顯皇帝實錄; five rolls are NOT five independent historical documents",
+  "calendrical_system": "Ming Daitong (source narrative); printed calendar 1583 not visually checked",
+  "dates_are": "proleptic Gregorian computational labels, not 1583 Chinese civil-date notation",
+  "anchors": [
+    {
+      "month": 1,
+      "leap": false,
+      "source_roll": 132,
+      "date": "1583-01-24",
+      "JDN": 2299262,
+      "ganzhi": "乙卯",
+      "quote": "萬曆十一年正月乙卯朔",
+      "source_url": "https://www.shidianguji.com/book/LS0026/chapter/1k6q5d6duv5l6"
+    },
+    {
+      "month": 2,
+      "leap": false,
+      "source_roll": 133,
+      "date": "1583-02-22",
+      "JDN": 2299291,
+      "ganzhi": "甲申",
+      "quote": "萬曆十一年二月甲申朔",
+      "source_url": "https://www.shidianguji.com/book/LS0026/chapter/1k6q5d74hq2ia"
+    },
+    {
+      "month": 2,
+      "leap": true,
+      "source_roll": 134,
+      "date": "1583-03-24",
+      "JDN": 2299321,
+      "ganzhi": "甲寅",
+      "quote": "萬曆十一年閏二月甲寅朔",
+      "source_url": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6q5d7smvns5"
+    },
+    {
+      "month": 3,
+      "leap": false,
+      "source_roll": 135,
+      "date": "1583-04-22",
+      "JDN": 2299350,
+      "ganzhi": "癸未",
+      "quote": "萬曆十一年三月癸未朔",
+      "source_url": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6q5d8allyq1"
+    },
+    {
+      "month": 4,
+      "leap": false,
+      "source_roll": 136,
+      "date": "1583-05-21",
+      "JDN": 2299379,
+      "ganzhi": "壬子",
+      "quote": "萬曆十一年四月壬子朔",
+      "source_url": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6q5d931i3oa"
+    }
+  ],
+  "month_lengths_days_between_consecutive_starts": [
+    29,
+    30,
+    29,
+    29
+  ],
+  "cross_text_checks": [
+    {
+      "source": "明史 卷20 正月壬戌",
+      "url": "https://zh.wikisource.org/zh-hant/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+      "lunar": "正月初八",
+      "gregorian": "1583-01-31",
+      "gz": "壬戌",
+      "independence": "later history may derive from same historical record"
+    },
+    {
+      "source": "明史 卷20 閏二月甲子",
+      "url": "https://zh.wikisource.org/zh-hant/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+      "lunar": "閏二月十一",
+      "gregorian": "1583-04-03",
+      "gz": "甲子",
+      "independence": "later history may derive from Ming Shilu"
+    }
+  ],
+  "historical_original_book": {
+    "name": "大明萬曆十一年歲次癸未大統曆",
+    "holding": "臺灣國家圖書館",
+    "catalog_number": "06316",
+    "original_edition": "明欽天監刊本",
+    "catalog_url": "https://catalog.digitalarchives.tw/item/00/07/ec/c6.html",
+    "image_status": "NOT_OPENED_NOT_TRANSCRIBED",
+    "compare_other_collection": "國家圖書館藏明代大統曆日彙編 published table listing 1582 and 1584; no 1583 entry in that specific table",
+    "other_collection_url": "https://ytliu0.github.io/ChineseCalendar/MingCalendar_index.html"
+  },
+  "proof_limits": [
+    "JDN mod60 validates arithmetic only, not absolute date mapping independently",
+    "Printed Wanli 11 almanac has not been visually read",
+    "No historic birth chart",
+    "Unknown month 4 end beyond first day",
+    "E3/E4/E5 not upgraded"
+  ]
+}
