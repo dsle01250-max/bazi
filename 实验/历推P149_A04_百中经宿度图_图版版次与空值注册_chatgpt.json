@@ -1,0 +1,107 @@
+{
+  "project": "P149_A04",
+  "date": "2026-11-21",
+  "research_target": "陶宗仪《南村辍耕录》卷二十九《日家安命法》引《百中经》安命宿度图",
+  "scope": "图版和版本定位，不含校定的宿度单格；不可与A03《授时过宫度图》混版",
+  "historical_text_claims": [
+    {
+      "claim": "《百中经》安命法、十二宫宿度例、十叶缩一叶、太阳所躔度与本生时、遇卯住",
+      "source": "《南村辍耕录》卷二十九（四部丛刊文字/四库文本）",
+      "level": "secondary_text_transcription",
+      "original_scan_letter_verified": false
+    },
+    {
+      "claim": "压缩表在后出刻本中确实呈现宫支轴及多宿内数字",
+      "source": "CNTS《津逮秘书》PDF文本与视觉摘要 / Berkeley EAL分卷PDF解析",
+      "level": "pdf_parse_visual_summary_only",
+      "original_scan_letter_verified": false
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "A04-BERKELEY-EAL-73602-1A029",
+      "catalog_title": "南村輟耕錄三十卷",
+      "holding": "UC Berkeley East Asian Library",
+      "catalog_imprint": "玉蘭草堂; [明, between 1522 and 1572]",
+      "date_type": "catalog_range_not_read_from_colophon",
+      "date_min": 1522,
+      "date_max": 1572,
+      "catalog_url": "https://digicoll.lib.berkeley.edu/record/73602",
+      "pdf_url": "https://digicoll.lib.berkeley.edu/record/73602/files/000000000091537232_1A029.pdf",
+      "coverage": "卷之二十九，PDF页面解析中有本条文字及相邻宿度表图",
+      "specific_pdf_page_index": null,
+      "direct_image_screenshot_result": "HTTP_403",
+      "independent_print_edition_confirmed": false,
+      "pdf_parsed_visual_table": true
+    },
+    {
+      "id": "A04-CNTS-47696744-61",
+      "catalog_title": "津逮秘書",
+      "holding": "Wikimedia upload CNTS scan; underlying edition not established",
+      "catalog_imprint": null,
+      "date_type": "imprint_unconfirmed",
+      "date_min": null,
+      "date_max": null,
+      "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/CNTS-00047696744_61_%E6%B4%A5%E9%80%AE%E7%A7%98%E6%9B%B8.pdf",
+      "coverage": "《辍耕录》〈日家安命法〉条后图，网页PDF解析提到页标137、138",
+      "parsed_page_labels": [
+        137,
+        138
+      ],
+      "printed_leaf_folio": null,
+      "specific_pdf_page_index": null,
+      "direct_image_screenshot_result": "HTTP_400_TOO_LARGE_18765958",
+      "independent_print_edition_confirmed": false,
+      "pdf_parsed_visual_table": true
+    },
+    {
+      "id": "A04-SBCK438-TEXT",
+      "catalog_title": "南村輟耕錄四部叢刊本",
+      "text_url": "https://www.shidianguji.com/book/SBCK438/chapter/SBCK438_35",
+      "role": "算法原文文本对照，不可用于填表内值",
+      "original_scan_letter_verified": false,
+      "independent_print_edition_confirmed": false
+    }
+  ],
+  "table_axes": {
+    "twelve_branches": "PDF visual summaries indicate '子丑寅卯辰巳午未申酉戌亥'; absolute image orientation unverified",
+    "lunar_mansions": "multiple recognized labels, full sequence and local-degree boundaries unverified",
+    "sun_degree_input": "specified in textual rule; exact degree system and zero point unverified",
+    "birth_hour_input": "specified in textual rule; table traversal not yet mechanically reconstructed",
+    "output": "命宫宿度, per textual rule",
+    "actual_rows": null,
+    "actual_columns": null,
+    "total_cells": null,
+    "direction_verified": false,
+    "collation_verified": false
+  },
+  "degree_grid": {
+    "raw_cells": [],
+    "reliable_original_print_cells": 0,
+    "unknown_representation": "null",
+    "ocr_numeral_sequences_are_cells": false,
+    "assume_12_times_30": false,
+    "reason": "Neither 360-unit grid nor 365.25 ancient degrees or table reading order confirmed for this edition"
+  },
+  "textual_variants_to_check": [
+    {
+      "term": "凡十葉",
+      "source": "Wikisource/Shidian accepted e-text",
+      "variant": "PDF auto text shows 九十葉 or 凡九十葉",
+      "status": "OCR_OR_EDITION_UNRESOLVED"
+    },
+    {
+      "term": "如下面已盡 / 巳盡",
+      "source": "transcribed texts diverge by glyph",
+      "status": "IMAGE_REQUIRED"
+    }
+  ],
+  "anti_leakage_gates": [
+    "No OCR pseudo-coordinate to original-cell mapping",
+    "No copying values from A03",
+    "No invented manuscript dating",
+    "No inference of direct transmission or original Baizhong Jing book",
+    "No E3 historical person blind-test claim"
+  ],
+  "next": "P150: acquire readable original image for A04-Berkeley/CNTS; inspect printed folios, branch orientation, 3-5 selected degree cells; compare source images independently; mark all other cells null."
+}
