@@ -15,7 +15,8 @@
     "FROZEN_CANDIDATES": "parameters and outputs frozen; no ad hoc fit permitted",
     "HOLDOUT_PENDING": "predictions registered, matching independent historical targets not yet checked",
     "NOT_STARTED": "planning only",
-    "PARTIAL_CORPUS_COMPILED": "Electronic-source examples indexed with provenance, omitted fields and exclusions; not a full historical natal chart"
+    "PARTIAL_CORPUS_COMPILED": "Electronic-source examples indexed with provenance, omitted fields and exclusions; not a full historical natal chart",
+    "SECONDARY_120_STRUCTURED_INK_0": "Secondary continuous degree-range expansion for 120 of 360 table slots; no personally verified primary scanned characters"
   },
   "shared_evidence": [
     "mathematics E1 and arithmetic tests never equivalent physical historical witness",
@@ -125,18 +126,19 @@
       "group": "A",
       "title": "授时过宫度图12×30格转录",
       "priority": "P0",
-      "status": "PARTIAL",
-      "baseline": "二级转录仅子丑巳午4×30=120/360；整图原影小字未校；另240格未有可验数据",
+      "status": "SECONDARY_120_STRUCTURED_INK_0",
+      "baseline": "P132将子丑巳午4×30=120二级连续宿度范围展开为120条带source/uncertainty的数据，余8×30=240格null；古影亲校0，6换段首字疑，旧P120三古文输出未观察",
       "input": "图书集成卷569原图与P113二级表",
       "output": "360槽逐格文本+行列ID+来源影像+不确定字标",
       "done": "目标360/360格逐格有源（不可辨可显式NA）；并分别统计原影可核数与二级电子数，不把补全猜测标已核",
       "depends": [
         "A01"
       ],
-      "next": "优先校已预注册子丑相关格，再补表，行相位冻结",
+      "next": "原影定点优先子/丑/午j14/15/16/29/30，先核6起段疑字；无法获原影则并行转E01跨源新局部案例，不以E1扩张冒E3",
       "owner": "unassigned",
       "blocker": "scan",
-      "canonical_evidence_stage": "not_yet_S3"
+      "canonical_evidence_stage": "S1_SECONDARY_TRANSCRIBED_120_NOT_PRIMARY_INK",
+      "evidence_asset": "研究计划/A03_过宫度图360格分级对账_P132_chatgpt.json"
     },
     {
       "id": "B01",
@@ -400,11 +402,12 @@
     }
   ],
   "last_task_update": {
-    "task_id": "E01",
-    "phase": "P131",
+    "task_id": "A03",
+    "phase": "P132",
     "time": "2026-11-20",
-    "complete_charts": 0,
-    "observed_holdouts": 0,
-    "source_cases": 7
+    "secondary_cells": 120,
+    "unknown_cells": 240,
+    "original_ink_verified": 0,
+    "independent_historical_E3": 0
   }
 }
