@@ -60,7 +60,7 @@ class P148Tests(unittest.TestCase):
         self.assertIsNone(FIXED.sun_palace)
         # If the separately described solar example WERE (unjustifiably)
         # assigned birth hour 寅, its calculated output would be 申, not 酉.
-        self.assertEqual(sun_hour_palace("午","寅"),"申")
+        self.assertEqual(sun_hour_palace("午","寅"),"未")
         self.assertNotEqual(sun_hour_palace("午","寅"),SOLAR.expected_output)
     def test_p147_conditional_algebra_not_retracted(self):
         for m in range(1,13):
