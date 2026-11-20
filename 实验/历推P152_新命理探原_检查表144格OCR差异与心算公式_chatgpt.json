@@ -1,0 +1,152 @@
+{
+  "project": "P152_D02",
+  "date": "2026-11-21",
+  "source": "袁树珊《新命理探原》NCL-000002203 含1951辛卯新序版本",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/NCL-000002203_新命理探原.pdf",
+  "source_status": "AUTO_PDF_TEXT_NOT_EYE_VERIFIED_PRINT",
+  "source_pdf_text_lines": {
+    "table": "2058-2090",
+    "mnemonic": "2030-2048",
+    "prose": "2048"
+  },
+  "pdf_screenshot": "HTTP 400 >58MB",
+  "header_palaces": [
+    "辰",
+    "巳",
+    "午",
+    "未",
+    "申",
+    "酉",
+    "戌",
+    "亥",
+    "子",
+    "丑",
+    "寅",
+    "卯"
+  ],
+  "months": "index1_to12_post_zhongqi_is_hypothesized_from_text_and_full_table_cyclic_pattern",
+  "ocr_rows": [
+    "亥戌酉申未巳辰卯寅丑子亥",
+    "戌酉申未午巳辰卯寅丑子亥",
+    "酉申未午巳辰卯寅丑子亥戌",
+    "申未午巳辰卯寅丑子亥戌酉",
+    "未午巳辰卯寅丑子亥戌酉申",
+    "午巳辰卯寅丑子亥戌酉申未",
+    "巳辰卯寅丑子亥戌酉申未午",
+    "辰卯寅丑子亥戌酉申未午巳",
+    "卯寅丑子亥戌酉申未午巳辰",
+    "寅丑子亥戌酉申未午巳辰卯",
+    "丑子亥戌酉申未午巳辰卯寅",
+    "子亥戌酉申未午巳辰卯寅丑"
+  ],
+  "mismatches": [
+    {
+      "month": 1,
+      "header": "酉",
+      "column": 6,
+      "OCR": "巳",
+      "predicted": "午"
+    },
+    {
+      "month": 1,
+      "header": "戌",
+      "column": 7,
+      "OCR": "辰",
+      "predicted": "巳"
+    },
+    {
+      "month": 1,
+      "header": "亥",
+      "column": 8,
+      "OCR": "卯",
+      "predicted": "辰"
+    },
+    {
+      "month": 1,
+      "header": "子",
+      "column": 9,
+      "OCR": "寅",
+      "predicted": "卯"
+    },
+    {
+      "month": 1,
+      "header": "丑",
+      "column": 10,
+      "OCR": "丑",
+      "predicted": "寅"
+    },
+    {
+      "month": 1,
+      "header": "寅",
+      "column": 11,
+      "OCR": "子",
+      "predicted": "丑"
+    },
+    {
+      "month": 1,
+      "header": "卯",
+      "column": 12,
+      "OCR": "亥",
+      "predicted": "子"
+    }
+  ],
+  "total": 144,
+  "matched": 137,
+  "expected_first_row": "亥戌酉申未午巳辰卯寅丑子",
+  "heart_formula": "sum(month 1..12, hour ordinal 寅1..丑12); target ordinal ((14-sum-1)%12)+1 in 寅..丑",
+  "heart_formula_equal_to_counting": 144,
+  "prose": [
+    {
+      "month": 1,
+      "hour": "子",
+      "OCR": "卯",
+      "predicted": "卯"
+    },
+    {
+      "month": 1,
+      "hour": "丑",
+      "OCR": "寅",
+      "predicted": "寅"
+    },
+    {
+      "month": 1,
+      "hour": "寅",
+      "OCR": "寅",
+      "predicted": "丑"
+    },
+    {
+      "month": 1,
+      "hour": "卯",
+      "OCR": "丑",
+      "predicted": "子"
+    },
+    {
+      "month": 2,
+      "hour": "亥",
+      "OCR": "卯",
+      "predicted": "卯"
+    },
+    {
+      "month": 2,
+      "hour": "子",
+      "OCR": "卯",
+      "predicted": "寅"
+    },
+    {
+      "month": 2,
+      "hour": "丑",
+      "OCR": "丑",
+      "predicted": "丑"
+    }
+  ],
+  "prose_matched": 4,
+  "history": {
+    "edition_1916_source_body_verified": false,
+    "edition_1937_source_body_verified": false,
+    "edition_1938_source_body_verified": false,
+    "edition_1947_source_body_verified": false,
+    "E3_hidden_real_person_cases": 0,
+    "A04": "PARTIAL_IMAGE_CONFIRMED"
+  },
+  "source_guard": "DO_NOT_CALL_THESE_ANCIENT_PRINT_ERRORS_UNTIL_ORIGINAL_PAGE_CHECKED"
+}
