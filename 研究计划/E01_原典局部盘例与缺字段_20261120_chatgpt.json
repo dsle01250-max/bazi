@@ -1,0 +1,456 @@
+{
+  "schema_id": "bazi-e01-source-case-registry/v1",
+  "project": "命理研究-chat",
+  "author": "ChatGPT-Web",
+  "asof": "2026-11-20",
+  "branch": "chatgpt/astrology-lineage",
+  "parent_commit": "1b056c290d040bcccbd7ac3d56ce1e11341cd36f",
+  "purpose": "separate source-attested operator examples, self-reports, hypothetical elections and unobserved predictions before chart-reconstruction validation",
+  "source_grading_note": "textual secondary electronic witnesses only; none checked in original old ink; source-cluster uniqueness ≠ statistically independent ancient chart",
+  "case_levels": {
+    "L0": "rule/synthetic model",
+    "L1": "historical source gives some input and output fields for local operator",
+    "L2": "historic name/date/time but incomplete birthplace/true chart fields; an election example still not a real birth",
+    "L3": "real person's original birth year/month/day/hour/location plus sun position and natal palace degree all independently attested"
+  },
+  "source_clusters": [
+    {
+      "cluster_id": "CL001",
+      "family": "安命度法同式文本群",
+      "witnesses": [
+        {
+          "work": "《古今圖書集成》藝術典第567卷",
+          "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第567卷",
+          "kind": "late_compilation_electronic"
+        },
+        {
+          "work": "《儒門崇理折衷堪輿完孝錄》卷七",
+          "url": "https://ctext.org/wiki.pl?chapter=169336&if=gb",
+          "kind": "earlier_text_electronic"
+        },
+        {
+          "work": "《星平集腋統宗》卷一",
+          "url": "https://www.shidianguji.com/book/CADAL11202122/chapter/1l7qq2dfd1mb7",
+          "kind": "online_OCR_or_transcription"
+        }
+      ],
+      "independence": "SAME_EXAMPLES_NOT_INDEPENDENT",
+      "note": "同两例不同站点复现；书目抄承及原刻次序未独校，不能计作3次盲测"
+    },
+    {
+      "cluster_id": "CL002",
+      "family": "《星命總括》卷下《洞元經》注",
+      "witnesses": [
+        {
+          "work": "《星命總括》四庫電子本",
+          "url": "https://zh.wikisource.org/zh-hant/星命總括_(四庫全書本)",
+          "kind": "single_compilation_electronic"
+        }
+      ],
+      "independence": "SINGLE_WITNESS_CLUSTER",
+      "note": "同一注中两条例子；非两本独立古籍；作者归属与年代有疑"
+    },
+    {
+      "cluster_id": "CL003",
+      "family": "《星學大成》卷六〈安命論〉萬民英自述",
+      "witnesses": [
+        {
+          "work": "《星學大成》卷06",
+          "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷06",
+          "kind": "single_compilation_electronic"
+        }
+      ],
+      "independence": "SINGLE_WITNESS_CLUSTER",
+      "note": "本人自述不提供生辰年日时地，不能由同文本反推出的戌时算作真实观测"
+    },
+    {
+      "cluster_id": "CL004",
+      "family": "《儒門崇理折衷堪輿完孝錄》卷三造命",
+      "witnesses": [
+        {
+          "work": "《儒門崇理折衷堪輿完孝錄》卷三造命條",
+          "url": "https://wk.100ke.info/zh/儒門崇理折衷堪輿完孝錄",
+          "kind": "single_work_electronic"
+        }
+      ],
+      "independence": "METHOD_DIFFERENT",
+      "note": "同书中‘假如’造命示例，非真实出生盘；‘太阳到’不一定是太阳天文真黄经移动"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "E01-N001",
+      "cluster_id": "CL001",
+      "case_kind": "RULE_EXAMPLE",
+      "source_section": "安命度法",
+      "source_excerpt": "太陽躔子宮虛六度……午宮星五度",
+      "source_is_physically_verified": false,
+      "is_real_person_birth_record": false,
+      "is_synthetic_example": false,
+      "method_family": "traditional_sun_hour_natal_rule",
+      "time": {
+        "historical_date": null,
+        "birth_hour_branch": null,
+        "hour_source": "not_given",
+        "location": null
+      },
+      "sun": {
+        "palace": "子",
+        "lodge": "虚",
+        "degree": 6,
+        "attestation": "literal"
+      },
+      "target": {
+        "palace": "午",
+        "lodge": "星",
+        "degree": 5,
+        "attestation": "literal"
+      },
+      "scope": "partial_operator_only",
+      "needs": [
+        "physical_original_page",
+        "historical_version_frame",
+        "unfitted_independent_output"
+      ],
+      "notes": "酉時出现在同小节前一通例，但该宿度案例自身未重复指定时支；禁写成其出生时的独立观测。"
+    },
+    {
+      "case_id": "E01-N002",
+      "cluster_id": "CL001",
+      "case_kind": "RULE_EXAMPLE",
+      "source_section": "安命度法",
+      "source_excerpt": "日躔女三度……午宮柳四度",
+      "source_is_physically_verified": false,
+      "is_real_person_birth_record": false,
+      "is_synthetic_example": false,
+      "method_family": "traditional_sun_hour_natal_rule",
+      "time": {
+        "historical_date": null,
+        "birth_hour_branch": null,
+        "hour_source": "not_given",
+        "location": null
+      },
+      "sun": {
+        "palace": "子",
+        "lodge": "女",
+        "degree": 3,
+        "attestation": "palace_from_surrounding_context"
+      },
+      "target": {
+        "palace": "午",
+        "lodge": "柳",
+        "degree": 4,
+        "attestation": "literal"
+      },
+      "scope": "partial_operator_only",
+      "needs": [
+        "physical_original_page",
+        "historical_version_frame",
+        "unfitted_independent_output"
+      ],
+      "notes": "《星平集腋统宗》识典OCR写成「女丘度」，图书集成/儒门卷七电子见证明确「女三」；同一文本群的异文/OCR不可算独立古验。"
+    },
+    {
+      "case_id": "E01-N003",
+      "cluster_id": "CL002",
+      "case_kind": "ANNOTATED_RULE_EXAMPLE",
+      "source_section": "卷下《洞元經》",
+      "source_excerpt": "日在角初度子時生人未上井十八度安命",
+      "source_is_physically_verified": false,
+      "is_real_person_birth_record": false,
+      "is_synthetic_example": false,
+      "method_family": "traditional_sun_hour_natal_rule",
+      "time": {
+        "historical_date": null,
+        "birth_hour_branch": "子",
+        "hour_source": "explicit_for_example",
+        "location": null
+      },
+      "sun": {
+        "palace": "辰",
+        "lodge": "角",
+        "degree": 0,
+        "attestation": "contextual_palace_with_literal_initial"
+      },
+      "target": {
+        "palace": "未",
+        "lodge": "井",
+        "degree": 18,
+        "attestation": "literal"
+      },
+      "scope": "partial_operator_only",
+      "needs": [
+        "physical_original_page",
+        "historical_version_frame",
+        "unfitted_independent_output"
+      ],
+      "notes": "辰宮归属由本文田宅辰的语境+宿宫版次得到；初度=0为程序化候选不是独立确认古计数。"
+    },
+    {
+      "case_id": "E01-N004",
+      "cluster_id": "CL002",
+      "case_kind": "ANNOTATED_RULE_EXAMPLE",
+      "source_section": "卷下《洞元經》",
+      "source_excerpt": "太陽在寅宮尾九度午時生人亥上室三度安命",
+      "source_is_physically_verified": false,
+      "is_real_person_birth_record": false,
+      "is_synthetic_example": false,
+      "method_family": "traditional_sun_hour_natal_rule",
+      "time": {
+        "historical_date": null,
+        "birth_hour_branch": "午",
+        "hour_source": "explicit_for_example",
+        "location": null
+      },
+      "sun": {
+        "palace": "寅",
+        "lodge": "尾",
+        "degree": 9,
+        "attestation": "literal"
+      },
+      "target": {
+        "palace": "亥",
+        "lodge": "室",
+        "degree": 3,
+        "attestation": "literal"
+      },
+      "scope": "partial_operator_only",
+      "needs": [
+        "physical_original_page",
+        "historical_version_frame",
+        "unfitted_independent_output"
+      ],
+      "notes": "同篇独立于N003的另一个局部操作输入；仍共享一个文本见证簇。"
+    },
+    {
+      "case_id": "E01-N005",
+      "cluster_id": "CL003",
+      "case_kind": "AUTHOR_SELF_REPORT",
+      "source_section": "卷06〈安命論〉",
+      "source_excerpt": "余命太陽在斗十九對度是張一",
+      "source_is_physically_verified": false,
+      "is_real_person_birth_record": true,
+      "is_synthetic_example": false,
+      "method_family": "traditional_sun_hour_natal_rule",
+      "time": {
+        "historical_date": null,
+        "birth_hour_branch": null,
+        "hour_source": "not_given",
+        "location": null
+      },
+      "sun": {
+        "palace": "丑",
+        "lodge": "斗",
+        "degree": 19,
+        "attestation": "palace_inferred_from_version"
+      },
+      "target": {
+        "palace": null,
+        "lodge": "张",
+        "degree": 1,
+        "attestation": "lodge_degree_literal_palace_not_stated"
+      },
+      "scope": "author_statement_partial_not_complete_birth_chart",
+      "needs": [
+        "physical_original_page",
+        "historical_version_frame",
+        "unfitted_independent_output"
+      ],
+      "notes": "万民英自述真实命例意向，但原文没有生年、生月、生日日时地点及命宫宫支；丑太阳宫来自宫界推论，不属于明确书写。不得倒推戌时作为实载。"
+    },
+    {
+      "case_id": "E01-X001",
+      "cluster_id": "CL004",
+      "case_kind": "ELECTION_HYPOTHETICAL",
+      "source_section": "卷三〈命宮例〉",
+      "source_excerpt": "假如萬曆癸未年正月十四日卯時太陽在子宮虛一度",
+      "source_is_physically_verified": false,
+      "is_real_person_birth_record": false,
+      "is_synthetic_example": true,
+      "method_family": "fengshui_election_not_natal",
+      "time": {
+        "historical_date": "萬曆癸未年正月十四日",
+        "birth_hour_branch": "卯",
+        "hour_source": "explicit_as_hypothetical_election_time",
+        "location": null
+      },
+      "sun": {
+        "palace": "子",
+        "lodge": "虚",
+        "degree": 1,
+        "attestation": "elective_chart_example"
+      },
+      "target": {
+        "palace": "子",
+        "lodge": "虚",
+        "degree": 1,
+        "attestation": "same_as_sun_by_election_rule"
+      },
+      "scope": "mechanism_control_only",
+      "needs": [
+        "physical_original_page",
+        "historical_version_frame",
+        "unfitted_independent_output"
+      ],
+      "notes": "原文“假如”：不是具名人物实际出生；依其“太阳所到之宫即是命宫”择日造命原则，不能直接拿来验星家生时加日宫求卯公式。"
+    },
+    {
+      "case_id": "E01-X002",
+      "cluster_id": "CL004",
+      "case_kind": "ELECTION_HYPOTHETICAL_UNCERTAIN_TEXT",
+      "source_section": "卷三〈命宮例〉",
+      "source_excerpt": "辰時太陽到丑宮井干三度",
+      "source_is_physically_verified": false,
+      "is_real_person_birth_record": false,
+      "is_synthetic_example": true,
+      "method_family": "fengshui_election_not_natal",
+      "time": {
+        "historical_date": "萬曆癸未年正月十四日",
+        "birth_hour_branch": "辰",
+        "hour_source": "hypothetical_hour",
+        "location": null
+      },
+      "sun": {
+        "palace": "丑",
+        "lodge": null,
+        "degree": null,
+        "attestation": "transcription_suspect_井干三"
+      },
+      "target": {
+        "palace": "丑",
+        "lodge": null,
+        "degree": null,
+        "attestation": "election_rule_context_only"
+      },
+      "scope": "exclude_from_natal_and_exact_lodge_validation",
+      "needs": [
+        "verify_井干三_ink_characters",
+        "physical_original_page"
+      ],
+      "notes": "原转录“井干三”疑字不补为井宿/其他宿；且不是太阳两小时真实天文黄经跨宫的实测。"
+    }
+  ],
+  "frozen_holdouts": [
+    {
+      "id": "P120-H001",
+      "sun": {
+        "palace": "子",
+        "lodge": "虚",
+        "degree": 6
+      },
+      "target_palace": "丑",
+      "model_prediction": {
+        "lodge": "斗",
+        "degree": 17
+      },
+      "ancient_observed_output": null,
+      "observation_status": "UNOBSERVED",
+      "mode": "pre_registered_prediction_not_in_source"
+    },
+    {
+      "id": "P120-H002",
+      "sun": {
+        "palace": "子",
+        "lodge": "女",
+        "degree": 3
+      },
+      "target_palace": "丑",
+      "model_prediction": {
+        "lodge": "斗",
+        "degree": 3
+      },
+      "ancient_observed_output": null,
+      "observation_status": "UNOBSERVED",
+      "mode": "pre_registered_prediction_not_in_source"
+    },
+    {
+      "id": "P120-H003",
+      "sun": {
+        "palace": "丑",
+        "lodge": "斗",
+        "degree": 19
+      },
+      "target_palace": "子",
+      "model_prediction": {
+        "lodge": "虚",
+        "degree": 8
+      },
+      "ancient_observed_output": null,
+      "observation_status": "UNOBSERVED",
+      "mode": "pre_registered_prediction_not_in_source"
+    }
+  ],
+  "critical_fields": [
+    "time.historical_date",
+    "time.birth_hour_branch",
+    "time.location",
+    "sun.palace",
+    "sun.lodge",
+    "sun.degree",
+    "target.palace",
+    "target.lodge",
+    "target.degree"
+  ],
+  "a03_source_priority": [
+    {
+      "priority": 1,
+      "focus": "第15/16列：子虚6对应午星5原文",
+      "input_case": "E01-N001",
+      "required_rows": [
+        "子",
+        "午"
+      ],
+      "unresolved": "原图子虚6第15列，午星5第16列，是否初度/居中位差、还是转录异文",
+      "source": "P113二级4×30和P112文本"
+    },
+    {
+      "priority": 2,
+      "focus": "第29/30列：子女3对应午柳4原文",
+      "input_case": "E01-N002",
+      "required_rows": [
+        "子",
+        "午"
+      ],
+      "unresolved": "子女3二级第29列、午柳4第30列，是否共通+1索引取值",
+      "source": "P113二级4×30和P112文本"
+    },
+    {
+      "priority": 3,
+      "focus": "第14列：丑斗19对应午张1文本",
+      "input_case": "E01-N005",
+      "required_rows": [
+        "丑",
+        "午"
+      ],
+      "unresolved": "二级表同列叙述属于何种对度算子；作者自陈未载时间/出生宫",
+      "source": "P118/119自述+P113二级表"
+    },
+    {
+      "priority": 4,
+      "focus": "预注册三子丑交叉预测目标",
+      "input_case": "P120-H001/H002/H003",
+      "required_rows": [
+        "子",
+        "丑"
+      ],
+      "unresolved": "古籍对应目标尚未取得，不得把模型预测当逐格已载",
+      "source": "P120冻结"
+    }
+  ],
+  "counts": {
+    "observed_source_cases": 7,
+    "natal_rule_or_selfreport": 5,
+    "election_controls": 2,
+    "unique_natal_source_clusters": 3,
+    "actual_complete_L3": 0,
+    "pre_registered_unobserved_predictions": 3
+  },
+  "rule_violations_never_allowed": [
+    "treating hypothetical 万历癸未 election as real birth",
+    "treating P120 prediction as observed",
+    "retroinferring hour from author's self-described sun/target",
+    "counting same passage reposted online as independent source",
+    "filling unverified 井干 OCR field",
+    "saying automated tests prove history"
+  ]
+}

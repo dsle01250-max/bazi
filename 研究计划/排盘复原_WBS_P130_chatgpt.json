@@ -14,7 +14,8 @@
     "BLOCKED_CORPUS": "full input/output historical corpus not yet found, partial record research continues",
     "FROZEN_CANDIDATES": "parameters and outputs frozen; no ad hoc fit permitted",
     "HOLDOUT_PENDING": "predictions registered, matching independent historical targets not yet checked",
-    "NOT_STARTED": "planning only"
+    "NOT_STARTED": "planning only",
+    "PARTIAL_CORPUS_COMPILED": "Electronic-source examples indexed with provenance, omitted fields and exclusions; not a full historical natal chart"
   },
   "shared_evidence": [
     "mathematics E1 and arithmetic tests never equivalent physical historical witness",
@@ -307,16 +308,17 @@
       "group": "E",
       "title": "古命盘事实样本库与缺字段协议",
       "priority": "P0",
-      "status": "BLOCKED_CORPUS",
-      "baseline": "日期、时支、地点、太阳宿度和命度同证独立历史例0；部分古例只有太阳和命度两端",
+      "status": "PARTIAL_CORPUS_COMPILED",
+      "baseline": "已建立P131结构化7条：星命5（2/2/1来自三文本群）、堪舆择时假例2独立隔离；无实人完整L3，旧P120三预测古目标仍未观测",
       "input": "具名古例的原文影页、版本、年月日时地及输出字段",
       "output": "历史用例JSON/CSV；L0规则/L1部分输入输出/L2年月日时含未齐/L3完整盲测独立标签",
       "done": "至少3条未参与拟合的可核独立L1命度测试，且争取≥1条L3全输入样本；失败时明确缺什么，不凭倒推伪造出生日时",
       "depends": [],
-      "next": "不等A01卡完才建库；主动寻原生古例并记录字段缺失",
+      "next": "先获取具名且独立于CL001/2/3的历史出生局部算子例，逐字段；同步通过A03定点原影校14/15/16/29/30列",
       "owner": "unassigned",
       "blocker": "sample_fields",
-      "canonical_evidence_stage": "not_yet_S3"
+      "canonical_evidence_stage": "S1_PARTIAL_SOURCE_REGISTRY_NOT_E3",
+      "evidence_asset": "研究计划/E01_原典局部盘例与缺字段_20261120_chatgpt.json"
     },
     {
       "id": "E02",
@@ -396,5 +398,13 @@
       "blocker": "lineage",
       "canonical_evidence_stage": "not_yet_S3"
     }
-  ]
+  ],
+  "last_task_update": {
+    "task_id": "E01",
+    "phase": "P131",
+    "time": "2026-11-20",
+    "complete_charts": 0,
+    "observed_holdouts": 0,
+    "source_cases": 7
+  }
 }
