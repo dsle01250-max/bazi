@@ -214,6 +214,37 @@ class P153Tests(unittest.TestCase):
             z,s=ziwei_ming_shen(ZiweiMonth(3,3,False,ZiweiRule.SAME,"GRID"),hour)
             if z==s:same.append(h)
         self.assertEqual(same,["子","午"])
+    def test_perturbation_signatures_exhaustive_144(self):
+        # Two orthogonal interventions: hold all other typed inputs fixed.
+        # An hourly one-branch advance and a one-month advance have
+        # different signed responses, a falsifiable functional fingerprint.
+        for m in range(1,13):
+            for hi in range(12):
+                h=HourInput(ZHI[hi],"PERTURBATION","NOMINAL_BRANCH")
+                h2=HourInput(ZHI[(hi+1)%12],"PERTURBATION","NOMINAL_BRANCH")
+                bm=BaziMonth(m,BaziBasis.LUNAR_LITERAL,"SYNTHETIC_ONLY")
+                bm2=BaziMonth(m%12+1,BaziBasis.LUNAR_LITERAL,"SYNTHETIC_ONLY")
+                zm=ZiweiMonth(m,m,False,ZiweiRule.SAME,"SYNTHETIC_ONLY")
+                zm2=ZiweiMonth(m%12+1,m%12+1,False,ZiweiRule.SAME,"SYNTHETIC_ONLY")
+                def delta(x,y):
+                    return (ZHI.index(x)-ZHI.index(y))%12
+                self.assertEqual(delta(bazi_ming(bm,h2),bazi_ming(bm,h)),11)
+                self.assertEqual(delta(bazi_ming(bm2,h),bazi_ming(bm,h)),11)
+                z1,s1=ziwei_ming_shen(zm,h)
+                z2,s2=ziwei_ming_shen(zm,h2)
+                z3,s3=ziwei_ming_shen(zm2,h)
+                self.assertEqual(delta(z2,z1),11)
+                self.assertEqual(delta(s2,s1),1)
+                self.assertEqual(delta(z3,z1),1)
+                self.assertEqual(delta(s3,s1),1)
+                sr=SolarHouse(ZHI[hi],"UNSPECIFIED_ZODIAC","SYNTHETIC",None)
+                sr2=SolarHouse(ZHI[(hi+1)%12],"UNSPECIFIED_ZODIAC","SYNTHETIC",None)
+                self.assertEqual(delta(solar_ming(sr,h2),solar_ming(sr,h)),11)
+                self.assertEqual(delta(solar_ming(sr2,h),solar_ming(sr,h)),1)
+    def test_comparison_refuses_unequal_birth_events(self):
+        with self.assertRaises(ValueError):
+            assure_same_event_clock(
+                self.h,HourInput("酉","OTHER_EVENT","LMT_120E_2H",18))
     def test_no_historically_measured_1583_bazi_month(self):
         self.assertNotIn(BaziBasis.MING_DAITONG,[m.basis for m in monthly_candidates_at_1583_late_leap()])
 if __name__=="__main__":
