@@ -1,0 +1,132 @@
+{
+  "id": "P153_THREE_CALENDAR_INPUT_CONTRACT",
+  "date": "2026-11-21",
+  "scenario": {
+    "event_id": "M1583_LEAP2_LAST_DAY_18_LMT120",
+    "proleptic_gregorian_date": "1583-04-21",
+    "local_time": "18:00",
+    "local_time_basis": "LMT at exact longitude 120E, constant UTC+08:00; hypothetical input only",
+    "utc": "1583-04-21T10:00:00Z",
+    "branch": "酉",
+    "historical_lunar_month": "万历十一年闰二月",
+    "historic_lunar_date_index": 29,
+    "ming_source": "P136 明神宗实录 five first-of-month anchors; Daitong original unverified",
+    "modern_guyu_utc": "1583-04-20T19:56:56Z",
+    "modern_qingming_utc_rounded": "1583-04-05T11:16:00Z",
+    "warning": "modern modern-true longitude crossings are retrospective; historical official Pingqi may differ"
+  },
+  "ziwei": {
+    "nominal_month": 2,
+    "leap": true,
+    "rule": "NATAL_MING_SHEN_NEXT",
+    "candidate_month": 3,
+    "source_status": "Ming seven-volume electronic text, original characters unverified",
+    "zy_ming": "未",
+    "zy_shen": "丑",
+    "other_star_month_rules": "UNRESOLVED"
+  },
+  "bazi_candidates": [
+    {
+      "kind": "LUNAR_LITERAL_CANDIDATE",
+      "month": 2,
+      "why": "historical leap second month labeled 二",
+      "hour_branch": "酉",
+      "bazi_ming": "巳",
+      "ziwei_month_for_comparison": 3,
+      "ziwei_ming": "未",
+      "ziwei_shen": "丑",
+      "mirror_residue": 1
+    },
+    {
+      "kind": "LUNAR_LEAP_NEXT_CANDIDATE",
+      "month": 3,
+      "why": "hypothesized bazi conversion, not directly witnessed for Wan Mingying",
+      "hour_branch": "酉",
+      "bazi_ming": "辰",
+      "ziwei_month_for_comparison": 3,
+      "ziwei_ming": "未",
+      "ziwei_shen": "丑",
+      "mirror_residue": 0
+    },
+    {
+      "kind": "MODERN_TRUE_SOLAR_JIE_RETROSPECTIVE",
+      "month": 3,
+      "why": "post Qingming; source is 1583 modern retrospective Moshier",
+      "hour_branch": "酉",
+      "bazi_ming": "辰",
+      "ziwei_month_for_comparison": 3,
+      "ziwei_ming": "未",
+      "ziwei_shen": "丑",
+      "mirror_residue": 0
+    },
+    {
+      "kind": "MODERN_TRUE_SOLAR_ZHONGQI_RETROSPECTIVE",
+      "month": 4,
+      "why": "post Guyu locally on Apr21; modern retrospective, not Daitong",
+      "hour_branch": "酉",
+      "bazi_ming": "卯",
+      "ziwei_month_for_comparison": 3,
+      "ziwei_ming": "未",
+      "ziwei_shen": "丑",
+      "mirror_residue": 11
+    }
+  ],
+  "bazi_official_ming_daitong_input": {
+    "selector": "MING_DAITONG_PINGQI",
+    "month": null,
+    "reason": "NCL06316 original 1583 Qingming/Guyu dates and Wan Mingying month-selector semantics unobserved"
+  },
+  "sunhouse_candidates": [
+    {
+      "source_status": "FORMAL_SYNTHETIC_NOT_ASTRONOMICAL",
+      "s": "戌",
+      "s_index": 10,
+      "hour": "酉",
+      "solar_ming": "辰",
+      "degree": null,
+      "aligns_bazi_month": 3
+    },
+    {
+      "source_status": "FORMAL_SYNTHETIC_NOT_ASTRONOMICAL",
+      "s": "酉",
+      "s_index": 9,
+      "hour": "酉",
+      "solar_ming": "卯",
+      "degree": null,
+      "aligns_bazi_month": 4
+    }
+  ],
+  "sunhouse_historical_observed": {
+    "s": null,
+    "degree": null,
+    "zodiac_reference": null,
+    "mandate": "do not silently convert mB to SolarHouse"
+  },
+  "same_month_hour_exact_exhaustive": {
+    "total": 144,
+    "bazi_equals_ziwei_ming": 0,
+    "bazi_equals_ziwei_shen": 0,
+    "mirror_identity": 144,
+    "opposite_parity_to_both": 144,
+    "ziwei_ming_equals_shen": 24,
+    "solar_candidate_aligns_with_bazi": 144
+  },
+  "invariants": {
+    "B_minus_Z": "3-2*m (always odd, cannot be 0 mod12)",
+    "B_minus_S": "3-2*m-2*h (always odd, cannot be 0 mod12)",
+    "B_plus_S": "5 mod12 for identical month/hour",
+    "solar_minus_bazi": "s+m-1 mod12 for identical hour",
+    "Z_and_S_same_hour": "子 or 午 only",
+    "solar_conditional_eq_bazi": "s=(1-m) mod12 exactly; not a measured sun position"
+  },
+  "evidence_status": {
+    "algorithm": "E1_MODULAR_ARITHMETIC_VERIFIED",
+    "conditional_case": "E1_SOURCED_LUNAR_DATES_WITH_CANDIDATE_MONTH_RULES",
+    "historical_ancient_chart": "E3_ZERO",
+    "historical_transmission": "E4_E5_OPEN",
+    "A04": "PARTIAL_IMAGE_CONFIRMED",
+    "P114_P117_P120": "FROZEN",
+    "source_attribution": "Ming editions and Yuan later text not conflated"
+  },
+  "next": "P154: use typed selector interface on preregistered unseen historical case that has independently attested leap day/hour and an independently imaged output; if unavailable isolate time-boundary and month-boundary into separate falsifiable tests. Do not fill unknown official 1583 month or solar degree."
+}
