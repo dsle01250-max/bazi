@@ -16,7 +16,8 @@
     "HOLDOUT_PENDING": "predictions registered, matching independent historical targets not yet checked",
     "NOT_STARTED": "planning only",
     "PARTIAL_CORPUS_COMPILED": "Electronic-source examples indexed with provenance, omitted fields and exclusions; not a full historical natal chart",
-    "SECONDARY_120_STRUCTURED_INK_0": "Secondary continuous degree-range expansion for 120 of 360 table slots; no personally verified primary scanned characters"
+    "SECONDARY_120_STRUCTURED_INK_0": "Secondary continuous degree-range expansion for 120 of 360 table slots; no personally verified primary scanned characters",
+    "PARTIAL_E1_CLOCK_CONTRACT": "E1 reproducible formal time-conversion operations with explicit known inputs; not historical Chinese lunisolar calendar or tested ancient natal chart"
   },
   "shared_evidence": [
     "mathematics E1 and arithmetic tests never equivalent physical historical witness",
@@ -98,10 +99,11 @@
       "output": "物理扫描ID+影页号+原图截图坐标+原字+读者复核",
       "done": "至少卷1两处周天关键字原影可见且保存可复核页号；如不可得则标ACCESS_BLOCKED并转数字模型支线",
       "depends": [],
-      "next": "从卷1 CADAL06054192/06066022对应页开始；禁止把扫描编号当两种古刻",
+      "next": "已找到NTL-9900007913《阴阳二宅全书_v.1.pdf》搜索索引含申毕14但文件53MB web拒绝、容器DNS失败；需可缩放原影目标页+刻本标识。另卷1《星学大成》原影二十/二十五仍开放",
       "owner": "unassigned",
       "blocker": "access",
-      "canonical_evidence_stage": "not_yet_S3"
+      "canonical_evidence_stage": "not_yet_S3",
+      "aux_source_asset": "研究计划/A01_阳宅集成阴阳二宅全书扫描索引_P134_chatgpt.json"
     },
     {
       "id": "A02",
@@ -146,16 +148,17 @@
       "group": "B",
       "title": "历史日期与生时转换",
       "priority": "P1",
-      "status": "SCOPED",
-      "baseline": "日界/历元/地方时依版本而异；尚无与D02连通的完整古人生时地样例",
+      "status": "PARTIAL_E1_CLOCK_CONTRACT",
+      "baseline": "P134实际通过47/47本地Python标准库测试：明确Julian/Gregorian JDN、地方平太阳时、显式EOT、均匀十二时支与午夜/子初/日出换日；合成时界反例已复现。未有具名中国年号朔闰转换或真实历史时制E3",
       "input": "原生纪年朔闰日时地/日界政策",
       "output": "JDN+UT/TT+当地平/真太阳时+生时支+变换出处",
       "done": "包含子初/日出、节令、闰月与边界反例的版本化测试；不能暗选当地时区",
       "depends": [],
-      "next": "优先建立类型接口与边界单测，不等E3史例才能算",
+      "next": "具名中国原生年月日时地→JDN（闰朔/日界政策明示）和历史时辰制度反例，按单一版本建立候选适配器，不能借用现代经度时区",
       "owner": "unassigned",
-      "blocker": "policy",
-      "canonical_evidence_stage": "not_yet_S3"
+      "blocker": "historical_time_standard_and_lunisolar_epoch",
+      "canonical_evidence_stage": "S2_E1_MATHEMATICAL_CLOCK_CONTRACT_NOT_HISTORICAL_METHOD",
+      "evidence_asset": "实验/历推P134_B01_历史时制JDN经度及换日门禁_chatgpt.py"
     },
     {
       "id": "B02",
@@ -403,15 +406,11 @@
     }
   ],
   "last_task_update": {
-    "phase": "P133",
-    "time": "2026-11-20",
-    "task_ids": [
-      "A03",
-      "E01"
-    ],
-    "primary_scan_cells_verified": 0,
-    "secondary_transcribed_cells": 120,
-    "full_historical_charts": 0,
-    "new_textual_hypothetical_samples": 1
+    "task_id": "B01",
+    "phase": "P134",
+    "date": "2026-11-20",
+    "local_tests": 47,
+    "matching_GitBlob": "41f340d32e1c4de610cbade18aa2463e944a05fc",
+    "E3_historical_birth_charts": 0
   }
 }
