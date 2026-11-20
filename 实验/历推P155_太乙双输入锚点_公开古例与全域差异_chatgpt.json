@@ -1,0 +1,121 @@
+{
+  "id": "P155_TAIYI_ANCHOR_ORDER_COMPETITORS",
+  "evidence_grade": "E1_EXPANDED_E2_CANDIDATE",
+  "hidden_historical_e3": 0,
+  "source_clusters": [
+    {
+      "id": "T_BAOJIAN_JUAN19",
+      "claim": "month_branch_on_year_branch",
+      "source_url": "https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i",
+      "original_page_verified": false,
+      "pdf_ocr_page_label": "42",
+      "status": "TEXT_AND_PDF_EXTRACTION_NOT_ORIGINAL_INK"
+    },
+    {
+      "id": "G_GUJIN_JUAN698",
+      "claim": "year_branch_on_month_branch",
+      "source_url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/37",
+      "original_page_verified": false,
+      "status": "UNCHECKED_TRANSCRIPTION"
+    }
+  ],
+  "index": "ZHI=子0..亥11",
+  "sigma": {
+    "plus": "阳男阴女",
+    "minus": "阴男阳女"
+  },
+  "models": {
+    "T": {
+      "M": "(y+sigma*(h-m))%12",
+      "S": "(y+sigma*(d-m))%12"
+    },
+    "G": {
+      "M": "(m+sigma*(h-y))%12",
+      "S": "(d-sigma*(h-m))%12"
+    }
+  },
+  "public_teaching_not_hidden": [
+    {
+      "id": "T1",
+      "source": "T",
+      "stems": "甲子 丙寅 戊辰 庚申",
+      "sigma": 1,
+      "observed": [
+        "午",
+        "寅"
+      ],
+      "T": [
+        "午",
+        "寅"
+      ],
+      "G": [
+        "戌",
+        "戌"
+      ]
+    },
+    {
+      "id": "T2",
+      "source": "T",
+      "stems": "乙丑 戊寅 丙午 丙申",
+      "sigma": -1,
+      "observed": [
+        "未",
+        "酉"
+      ],
+      "T": [
+        "未",
+        "酉"
+      ],
+      "G": [
+        "未",
+        "子"
+      ]
+    },
+    {
+      "id": "G1",
+      "source": "G",
+      "stems": "戊辰 丁巳 辛未 庚寅",
+      "sigma": -1,
+      "observed": [
+        "未",
+        "辰"
+      ],
+      "T": [
+        "未",
+        "寅"
+      ],
+      "G": [
+        "未",
+        "辰"
+      ]
+    }
+  ],
+  "analytical_difference": "M_G-M_T=(1+sigma)*(m-y) mod12",
+  "exhaustive": {
+    "inputs": "12^4 per sigma, formal not historical frequencies",
+    "plus": {
+      "n": 20736,
+      "ming_match": 3456,
+      "shen_match": 1728,
+      "both_match": 288
+    },
+    "minus": {
+      "n": 20736,
+      "ming_match": 20736,
+      "shen_match": 1728,
+      "both_match": 1728
+    }
+  },
+  "missing": [
+    "original_ink_both_recipes",
+    "source_edition_provenance",
+    "two_independent_hidden_historical_charts"
+  ],
+  "precommit_next": {
+    "contrast": "same_year_month_day_different_hour; plus and minus branches; full Ming+Shen jointly",
+    "freeze_origin": true,
+    "freeze_calendar": true,
+    "freeze_day_stem_gender": true
+  },
+  "status": "E3_STILL_OPEN"
+}
