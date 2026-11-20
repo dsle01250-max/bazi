@@ -1,0 +1,154 @@
+{
+  "turn": "P151",
+  "date": "2026-11-21",
+  "split": [
+    "A04 figure stop gate",
+    "D02 textual-example independence"
+  ],
+  "A04": {
+    "prior": "P150 A04",
+    "status": "PARTIAL_IMAGE_CONFIRMED",
+    "minimum_original_numeric_cells": 3,
+    "verified_original_numeric_cells": 0,
+    "passed": false,
+    "figure": "https://commons.wikimedia.org/wiki/File:日家安命法.png",
+    "image_imprint": null,
+    "image_original_leaf": null,
+    "lookup_attempts": [
+      {
+        "source": "Wikimedia Commons",
+        "result": "exact 2018 upload and 1600x1281 confirmed, no source edition/leaf identified"
+      },
+      {
+        "source": "National Archives of Japan digital file NAJDA-308-0188 volume 28-30",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/NAJDA-308-0188_南村輟耕錄_卷28-30.pdf",
+        "result": "public PDF semantic parse finds figures, page screenshot fails HTTP400 file size, no verified original degree cells"
+      },
+      {
+        "source": "container direct Commons image",
+        "result": "download blocked; DNS name resolution failure; cannot programmatically crop the image"
+      }
+    ],
+    "confirmed_structure": "twelve branch axis and two portions in Commons PNG",
+    "unknown": [
+      "exact historical edition",
+      "original printed folio",
+      "actual complete column count",
+      "degree boundary direction",
+      "ephemeris to degree column",
+      "3 original cells"
+    ],
+    "move_to": "P152 D02 version comparison; A04 only reopen with high-resolution identified folio"
+  },
+  "D02": {
+    "status": "TEXT_FINGERPRINT_REUSE_CONFIRMED_NOT_INDEPENDENT_BLIND_DATA",
+    "witnesses": [
+      {
+        "id": "YUYUE_YIYU_LU_V4",
+        "source": "清俞樾《游艺录》卷四〈推行年篇〉",
+        "locator": "https://ctext.org/wiki.pl?chapter=1925028&if=gb",
+        "edition": "current OCR transcription of edition, image unverified",
+        "case_id": "CASE_JIAZI_M3_YOU",
+        "year_ganzhi": "甲子",
+        "month": 3,
+        "hour": "酉",
+        "ming_branch": "辰",
+        "ming_stem": "戊",
+        "is_dated_1924": false,
+        "independent_person_birth": false
+      },
+      {
+        "id": "YUAN_OLD_WEB",
+        "source": "《命理探原》卷二线上文本",
+        "locator": "https://www.001h.cn/dianji/命理探源/卷二-起例/",
+        "edition": "not anchored to 1916, 1937 or 1938 printed exemplar",
+        "case_id": "CASE_JIAZI_M3_YOU",
+        "text_explicitly_cites": "俞曲园《游艺录》",
+        "year_ganzhi": "甲子",
+        "month": 3,
+        "hour": "酉",
+        "ming_branch": "辰",
+        "ming_stem": "戊",
+        "independent_person_birth": false
+      },
+      {
+        "id": "YUAN_NEW_1951_LAYER",
+        "source": "《新命理探原》卷二1951 preface layer, scan textual extraction",
+        "locator": "https://upload.wikimedia.org/wikipedia/commons/4/4a/NCL-000002203_新命理探原.pdf",
+        "edition": "1951 revised text; print page 65-67, original glyphs not visually verified",
+        "case_id": "CASE_JIAZI_1924_M3D16_YOU",
+        "year_ganzhi": "甲子",
+        "gregorian_year": 1924,
+        "lunar_month": 3,
+        "lunar_day": 16,
+        "hour": "酉",
+        "ming_branch": "辰",
+        "ming_stem": "戊",
+        "is_dated_1924": true,
+        "quote_dependency_inferred": "same formal fingerprint as Yu Yue; direct adaptation not independently proved"
+      },
+      {
+        "id": "YUAN_NEW_1951_LAYER_2",
+        "source": "same revised volume, 1924 boundary case",
+        "locator": "https://upload.wikimedia.org/wikipedia/commons/4/4a/NCL-000002203_新命理探原.pdf",
+        "edition": "same revised text, same upstream witness as previous item",
+        "case_id": "CASE_JIAZI_1924_M3D17_XU",
+        "year_ganzhi": "甲子",
+        "gregorian_year": 1924,
+        "lunar_month": 3,
+        "lunar_day": 17,
+        "solar_term": "谷雨已过",
+        "calculation_month": 4,
+        "hour": "戌",
+        "ming_branch": "寅",
+        "ming_stem": "丙",
+        "independent_person_birth": false
+      },
+      {
+        "id": "YUAN_OLD_WEB_DAHAN",
+        "source": "《命理探原》现代网络录文",
+        "locator": "https://www.001h.cn/dianji/命理探源/卷二-起例/",
+        "edition": "printing version unknown",
+        "case_id": "CASE_BINGWU_L12D19_SHEN",
+        "year_ganzhi": "丙午",
+        "claimed_civil_year": 1846,
+        "lunar_month": 12,
+        "solar_term": "大寒已过",
+        "calculation_month": 1,
+        "hour": "申",
+        "ming_branch": "未",
+        "ming_stem": "乙",
+        "independent_person_birth": false
+      }
+    ],
+    "case_independence_rules": [
+      "A quoted Yu Yue hypothetical is not an independently observed birth case",
+      "Yuan online older witness includes an explicit attribution to Yu Yue",
+      "1951 dated example shares exact Jiazi-month3-you-WuChen fingerprint; do not assert editorial copying as proven",
+      "1924 Day17 after Guyu is the same 1951 scanned book, not a separate historical witness",
+      "1846 Dahan example modern transcription is not confirmed printed in 1916/1937/1938",
+      "No E3 historic hidden person output is known"
+    ],
+    "cross_print_comparison": {
+      "target": [
+        "1916 《命理探原》 GJ/78787",
+        "1937 《命理探源》 NLC416-07jh011647-5318",
+        "1938 《增订命理探原》 NCL-9910006747"
+      ],
+      "target_body_confirmed": 0
+    }
+  },
+  "evidence_grades": {
+    "E1_formal_case_tests": 4,
+    "E3_independent_historical_birth_cases": 0,
+    "E4_transmission_proven": false,
+    "E5_transmission_proven": false
+  },
+  "next": "P152: freeze three textual fingerprints by page-level original scans in 1916,1937,1938; source-compare variant words and dated exempla; do not revive A04 unless identified folio and ≥3 original degree cells obtained.",
+  "frozen": [
+    "P114",
+    "P117",
+    "P120"
+  ],
+  "main_master_modified": false
+}
