@@ -1,0 +1,92 @@
+{
+  "id": "P154_HISTORICAL_HOLDOUT_REGISTRATION",
+  "status": "REGISTERED_NO_HISTORICAL_TARGETS",
+  "evidence": "E1_ONLY",
+  "precommitted_formal_test": {
+    "inputs": [
+      "m,h",
+      "m+1,h",
+      "m,h+1"
+    ],
+    "fingerprints": {
+      "B": [
+        -1,
+        -1
+      ],
+      "Z": [
+        1,
+        -1
+      ],
+      "S": [
+        1,
+        1
+      ],
+      "U_fixed_s": [
+        0,
+        -1
+      ]
+    },
+    "orientation_anchor_required": true,
+    "sun_input_independent": true,
+    "parity_B_not_Z_or_S_when_same_mh": true,
+    "mirror_B_S": [
+      -1,
+      5
+    ],
+    "frame_toy_offset_deg": 24,
+    "raw_frame_match": [
+      72,
+      360
+    ],
+    "posthoc_rotation_match": [
+      288,
+      360
+    ]
+  },
+  "excluded_from_E3": [
+    "P138_P141_进士之命_already_public",
+    "P151_俞樾袁氏例_already_public",
+    "P153_1583_synthetic_dates"
+  ],
+  "historical_sources": [],
+  "required_case_fields": [
+    "source_cluster",
+    "work",
+    "edition",
+    "printing_date",
+    "original_scan_url",
+    "leaf_or_page",
+    "birth_era_and_year",
+    "birth_month_original",
+    "leap_flag",
+    "birth_day_original",
+    "birth_hour_branch",
+    "hour_time_rule",
+    "location_if_attested",
+    "calendar_adapter",
+    "month_boundary_policy",
+    "frame_type",
+    "frame_epoch_or_zero",
+    "house_orientation",
+    "target_house_original_glyph"
+  ],
+  "split": {
+    "input_release": "BEFORE_TARGET_VIEW",
+    "target_release": "AFTER_HASHED_PREDICTION",
+    "independent_source_clusters_minimum": 2,
+    "abstentions_in_denominator": true
+  },
+  "prediction_lock": null,
+  "target_locked": null,
+  "results": {
+    "correct": 0,
+    "wrong": 0,
+    "abstained": 0,
+    "usable_independent_original_charts": 0
+  },
+  "open": [
+    "NCL06316_MING_OFFICIAL_TERM_1583",
+    "BAIZHONG_JING_ORIGINAL_DEGREE_TABLE",
+    "INDEPENDENT_ORIGINAL_NATAL_CHARTS"
+  ]
+}
