@@ -1,0 +1,1457 @@
+{
+  "schema": "bazi-P142-two-palace-structural-theorem-v1",
+  "asof": "2026-11-21",
+  "evidence_type": "E1 FORMAL/EXHAUSTIVE same-symbolic-month/hour, NOT 144 independent historical cases",
+  "sources": [
+    {
+      "tradition": "三命通会",
+      "work": "卷二《论坐命宫》",
+      "url": "https://www.shidianguji.com/zh/book/NGJ89241199902970167139/chapter/1lvoreq7zrx9y",
+      "source_type": "ELECTRONIC_TRANSCRIPTION_NOT_ORIGINAL_GLYPH",
+      "rule": "正月子起，逐月逆；生时叠月位，顺到卯位；三月戌时命卯",
+      "note": "OCR局部漏子或戌/戍，不按字层噪声重改确定算式"
+    },
+    {
+      "tradition": "紫微斗数明刊七卷本",
+      "work": "卷三《安身命例》",
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh",
+      "source_type": "ELECTRONIC_TRANSCRIPTION_NOT_ORIGINAL_GLYPH",
+      "rule": "寅宫起正月，月顺数；月位起子时逆安命、顺安身",
+      "note": "卷三版影范围73-129但原刻本条目标未精定位"
+    },
+    {
+      "tradition": "紫微斗数明刊七卷本",
+      "work": "卷六古今命图",
+      "url": "https://changxianyi.com/guji/ziwei/nanyang-ming-seven-volumes-20261112/juan-06/",
+      "source_type": "PUBLIC_SCAN_INDEX",
+      "range": [
+        193,
+        250
+      ],
+      "target_jinshi_frame": null
+    }
+  ],
+  "model": {
+    "branch_order": "子丑寅卯辰巳午未申酉戌亥",
+    "month_ordinals": "1..12; explicitly same definition on both sides (not verified historical practice)",
+    "hour_ordinals": "子=0..亥=11; equal clock policy on both sides (not verified)",
+    "bazi_ming": "(4-m-h) mod 12",
+    "ziwei_ming": "(m+1-h) mod12",
+    "ziwei_shen": "(m+1+h) mod12"
+  },
+  "results": {
+    "total": 144,
+    "mirror_144": 144,
+    "bazi_direct_ziwei_ming": 0,
+    "bazi_direct_ziwei_shen": 0,
+    "ziwei_month_relabel_144": 144,
+    "six_mirror_pairs": [
+      [
+        "子",
+        "巳"
+      ],
+      [
+        "丑",
+        "辰"
+      ],
+      [
+        "寅",
+        "卯"
+      ],
+      [
+        "午",
+        "亥"
+      ],
+      [
+        "未",
+        "戌"
+      ],
+      [
+        "申",
+        "酉"
+      ]
+    ],
+    "dihedral_fixed_rotation_hits": {
+      "0": 0,
+      "1": 24,
+      "2": 0,
+      "3": 24,
+      "4": 0,
+      "5": 24,
+      "6": 0,
+      "7": 24,
+      "8": 0,
+      "9": 24,
+      "10": 0,
+      "11": 24
+    },
+    "dihedral_fixed_reflection_hits": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 144,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "month_displacement_mod12": {
+      "1": 11,
+      "2": 1,
+      "3": 3,
+      "4": 5,
+      "5": 7,
+      "6": 9,
+      "7": 11,
+      "8": 1,
+      "9": 3,
+      "10": 5,
+      "11": 7,
+      "12": 9
+    },
+    "m3_hxu": {
+      "bazi_ming": "卯",
+      "ziwei_ming": "午",
+      "ziwei_shen": "寅"
+    },
+    "unique_output_only_dihedral_isometry": "reflection R(k)=(5-k)mod12; one of 24",
+    "alternate_month_relabel": "m_Z=(3-m_B)mod12 with 0 represented as month 12; algebraic only"
+  },
+  "input_mismatch": {
+    "formula": "B(mB,hB)+S(mZ,hZ)-5=(mZ-mB)+(hZ-hB) mod12",
+    "offset_examples": [
+      {
+        "delta_month": 1,
+        "delta_hour": 0,
+        "residual": 1
+      },
+      {
+        "delta_month": 0,
+        "delta_hour": 1,
+        "residual": 1
+      },
+      {
+        "delta_month": 1,
+        "delta_hour": -1,
+        "residual": 0
+      }
+    ],
+    "identifiability_warning": "month mismatch vs time mismatch not separable by residual alone",
+    "historical_policy_untested": [
+      "calendar type; shuo lunar vs jieqi solar month",
+      "leap-month handling",
+      "true/mean solar clock and start of day",
+      "edition-specific inclusive count"
+    ]
+  },
+  "full_matrix": [
+    {
+      "m": 1,
+      "h": "子",
+      "b": "卯",
+      "zm": "寅",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "丑",
+      "b": "寅",
+      "zm": "丑",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "寅",
+      "b": "丑",
+      "zm": "子",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "卯",
+      "b": "子",
+      "zm": "亥",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "辰",
+      "b": "亥",
+      "zm": "戌",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "巳",
+      "b": "戌",
+      "zm": "酉",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "午",
+      "b": "酉",
+      "zm": "申",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "未",
+      "b": "申",
+      "zm": "未",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "申",
+      "b": "未",
+      "zm": "午",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "酉",
+      "b": "午",
+      "zm": "巳",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "戌",
+      "b": "巳",
+      "zm": "辰",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 1,
+      "h": "亥",
+      "b": "辰",
+      "zm": "卯",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 2
+    },
+    {
+      "m": 2,
+      "h": "子",
+      "b": "寅",
+      "zm": "卯",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "丑",
+      "b": "丑",
+      "zm": "寅",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "寅",
+      "b": "子",
+      "zm": "丑",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "卯",
+      "b": "亥",
+      "zm": "子",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "辰",
+      "b": "戌",
+      "zm": "亥",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "巳",
+      "b": "酉",
+      "zm": "戌",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "午",
+      "b": "申",
+      "zm": "酉",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "未",
+      "b": "未",
+      "zm": "申",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "申",
+      "b": "午",
+      "zm": "未",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "酉",
+      "b": "巳",
+      "zm": "午",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "戌",
+      "b": "辰",
+      "zm": "巳",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 2,
+      "h": "亥",
+      "b": "卯",
+      "zm": "辰",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 1
+    },
+    {
+      "m": 3,
+      "h": "子",
+      "b": "丑",
+      "zm": "辰",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "丑",
+      "b": "子",
+      "zm": "卯",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "寅",
+      "b": "亥",
+      "zm": "寅",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "卯",
+      "b": "戌",
+      "zm": "丑",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "辰",
+      "b": "酉",
+      "zm": "子",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "巳",
+      "b": "申",
+      "zm": "亥",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "午",
+      "b": "未",
+      "zm": "戌",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "未",
+      "b": "午",
+      "zm": "酉",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "申",
+      "b": "巳",
+      "zm": "申",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "酉",
+      "b": "辰",
+      "zm": "未",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "戌",
+      "b": "卯",
+      "zm": "午",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 3,
+      "h": "亥",
+      "b": "寅",
+      "zm": "巳",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 12
+    },
+    {
+      "m": 4,
+      "h": "子",
+      "b": "子",
+      "zm": "巳",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "丑",
+      "b": "亥",
+      "zm": "辰",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "寅",
+      "b": "戌",
+      "zm": "卯",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "卯",
+      "b": "酉",
+      "zm": "寅",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "辰",
+      "b": "申",
+      "zm": "丑",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "巳",
+      "b": "未",
+      "zm": "子",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "午",
+      "b": "午",
+      "zm": "亥",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "未",
+      "b": "巳",
+      "zm": "戌",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "申",
+      "b": "辰",
+      "zm": "酉",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "酉",
+      "b": "卯",
+      "zm": "申",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "戌",
+      "b": "寅",
+      "zm": "未",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 4,
+      "h": "亥",
+      "b": "丑",
+      "zm": "午",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 11
+    },
+    {
+      "m": 5,
+      "h": "子",
+      "b": "亥",
+      "zm": "午",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "丑",
+      "b": "戌",
+      "zm": "巳",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "寅",
+      "b": "酉",
+      "zm": "辰",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "卯",
+      "b": "申",
+      "zm": "卯",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "辰",
+      "b": "未",
+      "zm": "寅",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "巳",
+      "b": "午",
+      "zm": "丑",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "午",
+      "b": "巳",
+      "zm": "子",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "未",
+      "b": "辰",
+      "zm": "亥",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "申",
+      "b": "卯",
+      "zm": "戌",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "酉",
+      "b": "寅",
+      "zm": "酉",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "戌",
+      "b": "丑",
+      "zm": "申",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 5,
+      "h": "亥",
+      "b": "子",
+      "zm": "未",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 10
+    },
+    {
+      "m": 6,
+      "h": "子",
+      "b": "戌",
+      "zm": "未",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "丑",
+      "b": "酉",
+      "zm": "午",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "寅",
+      "b": "申",
+      "zm": "巳",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "卯",
+      "b": "未",
+      "zm": "辰",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "辰",
+      "b": "午",
+      "zm": "卯",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "巳",
+      "b": "巳",
+      "zm": "寅",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "午",
+      "b": "辰",
+      "zm": "丑",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "未",
+      "b": "卯",
+      "zm": "子",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "申",
+      "b": "寅",
+      "zm": "亥",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "酉",
+      "b": "丑",
+      "zm": "戌",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "戌",
+      "b": "子",
+      "zm": "酉",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 6,
+      "h": "亥",
+      "b": "亥",
+      "zm": "申",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 9
+    },
+    {
+      "m": 7,
+      "h": "子",
+      "b": "酉",
+      "zm": "申",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "丑",
+      "b": "申",
+      "zm": "未",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "寅",
+      "b": "未",
+      "zm": "午",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "卯",
+      "b": "午",
+      "zm": "巳",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "辰",
+      "b": "巳",
+      "zm": "辰",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "巳",
+      "b": "辰",
+      "zm": "卯",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "午",
+      "b": "卯",
+      "zm": "寅",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "未",
+      "b": "寅",
+      "zm": "丑",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "申",
+      "b": "丑",
+      "zm": "子",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "酉",
+      "b": "子",
+      "zm": "亥",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "戌",
+      "b": "亥",
+      "zm": "戌",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 7,
+      "h": "亥",
+      "b": "戌",
+      "zm": "酉",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 8
+    },
+    {
+      "m": 8,
+      "h": "子",
+      "b": "申",
+      "zm": "酉",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "丑",
+      "b": "未",
+      "zm": "申",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "寅",
+      "b": "午",
+      "zm": "未",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "卯",
+      "b": "巳",
+      "zm": "午",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "辰",
+      "b": "辰",
+      "zm": "巳",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "巳",
+      "b": "卯",
+      "zm": "辰",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "午",
+      "b": "寅",
+      "zm": "卯",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "未",
+      "b": "丑",
+      "zm": "寅",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "申",
+      "b": "子",
+      "zm": "丑",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "酉",
+      "b": "亥",
+      "zm": "子",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "戌",
+      "b": "戌",
+      "zm": "亥",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 8,
+      "h": "亥",
+      "b": "酉",
+      "zm": "戌",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 7
+    },
+    {
+      "m": 9,
+      "h": "子",
+      "b": "未",
+      "zm": "戌",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "丑",
+      "b": "午",
+      "zm": "酉",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "寅",
+      "b": "巳",
+      "zm": "申",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "卯",
+      "b": "辰",
+      "zm": "未",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "辰",
+      "b": "卯",
+      "zm": "午",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "巳",
+      "b": "寅",
+      "zm": "巳",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "午",
+      "b": "丑",
+      "zm": "辰",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "未",
+      "b": "子",
+      "zm": "卯",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "申",
+      "b": "亥",
+      "zm": "寅",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "酉",
+      "b": "戌",
+      "zm": "丑",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "戌",
+      "b": "酉",
+      "zm": "子",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 9,
+      "h": "亥",
+      "b": "申",
+      "zm": "亥",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 6
+    },
+    {
+      "m": 10,
+      "h": "子",
+      "b": "午",
+      "zm": "亥",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "丑",
+      "b": "巳",
+      "zm": "戌",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "寅",
+      "b": "辰",
+      "zm": "酉",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "卯",
+      "b": "卯",
+      "zm": "申",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "辰",
+      "b": "寅",
+      "zm": "未",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "巳",
+      "b": "丑",
+      "zm": "午",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "午",
+      "b": "子",
+      "zm": "巳",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "未",
+      "b": "亥",
+      "zm": "辰",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "申",
+      "b": "戌",
+      "zm": "卯",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "酉",
+      "b": "酉",
+      "zm": "寅",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "戌",
+      "b": "申",
+      "zm": "丑",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 10,
+      "h": "亥",
+      "b": "未",
+      "zm": "子",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 5
+    },
+    {
+      "m": 11,
+      "h": "子",
+      "b": "巳",
+      "zm": "子",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "丑",
+      "b": "辰",
+      "zm": "亥",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "寅",
+      "b": "卯",
+      "zm": "戌",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "卯",
+      "b": "寅",
+      "zm": "酉",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "辰",
+      "b": "丑",
+      "zm": "申",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "巳",
+      "b": "子",
+      "zm": "未",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "午",
+      "b": "亥",
+      "zm": "午",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "未",
+      "b": "戌",
+      "zm": "巳",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "申",
+      "b": "酉",
+      "zm": "辰",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "酉",
+      "b": "申",
+      "zm": "卯",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "戌",
+      "b": "未",
+      "zm": "寅",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 11,
+      "h": "亥",
+      "b": "午",
+      "zm": "丑",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 4
+    },
+    {
+      "m": 12,
+      "h": "子",
+      "b": "辰",
+      "zm": "丑",
+      "zs": "丑",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "丑",
+      "b": "卯",
+      "zm": "子",
+      "zs": "寅",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "寅",
+      "b": "寅",
+      "zm": "亥",
+      "zs": "卯",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "卯",
+      "b": "丑",
+      "zm": "戌",
+      "zs": "辰",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "辰",
+      "b": "子",
+      "zm": "酉",
+      "zs": "巳",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "巳",
+      "b": "亥",
+      "zm": "申",
+      "zs": "午",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "午",
+      "b": "戌",
+      "zm": "未",
+      "zs": "未",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "未",
+      "b": "酉",
+      "zm": "午",
+      "zs": "申",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "申",
+      "b": "申",
+      "zm": "巳",
+      "zs": "酉",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "酉",
+      "b": "未",
+      "zm": "辰",
+      "zs": "戌",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "戌",
+      "b": "午",
+      "zm": "卯",
+      "zs": "亥",
+      "reflect": true,
+      "month_alternate": 3
+    },
+    {
+      "m": 12,
+      "h": "亥",
+      "b": "巳",
+      "zm": "寅",
+      "zs": "子",
+      "reflect": true,
+      "month_alternate": 3
+    }
+  ],
+  "source_claims_not_made": [
+    "This 144/144 is not E3 blind validation; identities are tautologies under chosen source algorithms",
+    "Historical documents directly encoding a reflection table not observed",
+    "A common physical astronomy origin or transmission direction not established",
+    "Previous withdrawn D-grade 12/12 star-projection claims remain frozen, no revival",
+    "Japanese Ming seventh-volume 进士图 original glyph frame not found"
+  ],
+  "next": "P143 compare month/day input conventions on historically datable independent records; original scan frame audit remains separate"
+}
