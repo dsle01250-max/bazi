@@ -1,0 +1,400 @@
+{
+  "schema": "bazi-reconstruction-wbs/v1",
+  "author": "ChatGPT-Web",
+  "asof": "2026-11-20",
+  "branch": "chatgpt/astrology-lineage",
+  "base_commit": "d82225b57f47c80849899058a04e85309b672515",
+  "kind": "research_execution_plan_not_new_evidence",
+  "objective": "reconstruct historical astronomical/astrological charting methods by typed inputs, arithmetic, witnesses, independently validated outputs; then compare globally",
+  "status_meanings": {
+    "E1_VERIFIED_E2_OPEN": "mathematics independently reproducible; historical attribution unconfirmed",
+    "PARTIAL": "some source/math pieces available, completion criteria unfulfilled",
+    "SCOPED": "technical contract identified but full module not yet verified",
+    "BLOCKED_SOURCE": "primary-source high-quality image not acquired; computational work may proceed separately",
+    "BLOCKED_CORPUS": "full input/output historical corpus not yet found, partial record research continues",
+    "FROZEN_CANDIDATES": "parameters and outputs frozen; no ad hoc fit permitted",
+    "HOLDOUT_PENDING": "predictions registered, matching independent historical targets not yet checked",
+    "NOT_STARTED": "planning only"
+  },
+  "shared_evidence": [
+    "mathematics E1 and arithmetic tests never equivalent physical historical witness",
+    "an electronic transcription and the same material hosted elsewhere count as same source cluster until proved otherwise",
+    "never convert unobserved P120 historical target to failed prediction",
+    "zero complete L3 full ancient chart means not full pipeline validated, but independent L1 module tests can proceed",
+    "no auto-conversion of 365.25 historical units to 360-degree indexing or day numbers"
+  ],
+  "canonical_interfaces": {
+    "historical_event": [
+      "native_calendar",
+      "location",
+      "source_id",
+      "birth_hour_basis",
+      "unresolved_fields"
+    ],
+    "ephemeris": [
+      "time_scale",
+      "epoch",
+      "coordinate_frame",
+      "sun_position",
+      "error_band"
+    ],
+    "historical_frame": [
+      "witness_id",
+      "degree_unit",
+      "palace_boundaries",
+      "lodge_boundaries",
+      "rounding",
+      "valid_period"
+    ],
+    "natal_transform": [
+      "sun_palace",
+      "sun_lodge_degree",
+      "hour_branch",
+      "target_palace",
+      "target_lodge_degree",
+      "algorithm_id"
+    ],
+    "witness_case": [
+      "text_exact",
+      "scan_page",
+      "version_cluster",
+      "given_inputs",
+      "explicit_outputs",
+      "independence"
+    ],
+    "validation": [
+      "frozen_model",
+      "holdout_id",
+      "predicted",
+      "observed",
+      "residual",
+      "verdict"
+    ]
+  },
+  "case_levels": {
+    "L0": "仅规则及合成例，无独立历史排盘目标",
+    "L1": "古书出现足以测试局部算子的明确输入与输出（部分字段可缺）",
+    "L2": "原古人出生日期与时辰可确读，地点或太阳/命度之一缺失",
+    "L3": "完整年月日时地与太阳宿度和安命宫/命度同版证据可检，且未参与拟合"
+  },
+  "statuses": {
+    "S0": "NOT_STARTED",
+    "S1": "EVIDENCE_FOUND",
+    "S2": "ALGORITHM_REPRODUCED",
+    "S3": "INDEPENDENT_HOLDOUT_PASSED",
+    "S4": "HISTORICAL_ATTRIBUTION_JUSTIFIED"
+  },
+  "tasks": [
+    {
+      "id": "A01",
+      "group": "A",
+      "title": "关键古影获取与定点校字",
+      "priority": "P0",
+      "status": "BLOCKED_SOURCE",
+      "baseline": "CADAL影像目录已定位；卷1「二十/二十五」、三辰「四十三/四十九」、卷5危宿等原刻目标字确核0处",
+      "input": "卷/篇/疑字/已知CADAL标识",
+      "output": "物理扫描ID+影页号+原图截图坐标+原字+读者复核",
+      "done": "至少卷1两处周天关键字原影可见且保存可复核页号；如不可得则标ACCESS_BLOCKED并转数字模型支线",
+      "depends": [],
+      "next": "从卷1 CADAL06054192/06066022对应页开始；禁止把扫描编号当两种古刻",
+      "owner": "unassigned",
+      "blocker": "access",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "A02",
+      "group": "A",
+      "title": "版本同源与异文谱系",
+      "priority": "P1",
+      "status": "PARTIAL",
+      "baseline": "卷1/13《星學大成》与识典《三辰通載》有20/25、43/49互冲；电子平台不等于独立物理见证",
+      "input": "A01的影页及各传本书目版本信息",
+      "output": "同源簇ID+版本先后+异文矩阵+证据标记",
+      "done": "至少对P129数字异文建立带原页的独立/非独立见证关系；缺本时标不识别",
+      "depends": [
+        "A01"
+      ],
+      "next": "记录同书不同卷与他书电子抄本，不借用不同平台增加独立样本数",
+      "owner": "unassigned",
+      "blocker": "source",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "A03",
+      "group": "A",
+      "title": "授时过宫度图12×30格转录",
+      "priority": "P0",
+      "status": "PARTIAL",
+      "baseline": "二级转录仅子丑巳午4×30=120/360；整图原影小字未校；另240格未有可验数据",
+      "input": "图书集成卷569原图与P113二级表",
+      "output": "360槽逐格文本+行列ID+来源影像+不确定字标",
+      "done": "目标360/360格逐格有源（不可辨可显式NA）；并分别统计原影可核数与二级电子数，不把补全猜测标已核",
+      "depends": [
+        "A01"
+      ],
+      "next": "优先校已预注册子丑相关格，再补表，行相位冻结",
+      "owner": "unassigned",
+      "blocker": "scan",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "B01",
+      "group": "B",
+      "title": "历史日期与生时转换",
+      "priority": "P1",
+      "status": "SCOPED",
+      "baseline": "日界/历元/地方时依版本而异；尚无与D02连通的完整古人生时地样例",
+      "input": "原生纪年朔闰日时地/日界政策",
+      "output": "JDN+UT/TT+当地平/真太阳时+生时支+变换出处",
+      "done": "包含子初/日出、节令、闰月与边界反例的版本化测试；不能暗选当地时区",
+      "depends": [],
+      "next": "优先建立类型接口与边界单测，不等E3史例才能算",
+      "owner": "unassigned",
+      "blocker": "policy",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "B02",
+      "group": "B",
+      "title": "历史星历与天体位置",
+      "priority": "P1",
+      "status": "PARTIAL",
+      "baseline": "1628赤黄两套28宿与12宫闭合；1684清表及其他历元存在分版与机器转录疑义",
+      "input": "日期历元+地理+指定古历模型/现代参照",
+      "output": "日月五星黄经纬+误差范围+赤黄坐标/历元标记",
+      "done": "同一时刻至少两独立配置可复算；现代真位置只作控制组，不能默认等于古人记录",
+      "depends": [
+        "B01"
+      ],
+      "next": "以太阳度作为M02输入优先，其余行星后续并行扩展",
+      "owner": "unassigned",
+      "blocker": "history_model",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "B03",
+      "group": "B",
+      "title": "坐标零点与古今尺度转换",
+      "priority": "P1",
+      "status": "SCOPED",
+      "baseline": "365¼古度、360现代度、真/平太阳及回归/恒星零点反复混用的风险已明确",
+      "input": "天文经度+指定历元/赤黄系统+古度单位",
+      "output": "带量纲转换记录与不确定区间",
+      "done": "标准化所有角量类型；若未确认轴/比例/岁差政策则返回AXIS_UNRESOLVED，不默默相加",
+      "depends": [
+        "B02"
+      ],
+      "next": "先实现不可混用类型断言",
+      "owner": "unassigned",
+      "blocker": "frames",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "C01",
+      "group": "C",
+      "title": "十二宫总数与商余闭合",
+      "priority": "P0",
+      "status": "E1_VERIFIED_E2_OPEN",
+      "baseline": "365.2550古度按12均分商304379余2可生成全部宫宽；卷1总数365.2050尚待影字核",
+      "input": "宫宽原文、周天原文、古百分秒制",
+      "output": "版本型常数仓与闭合差／端点预算",
+      "done": "每版本均能报告原文/推算/勘误假说三值，不闭合则CIRCLE_NOT_CLOSED，严禁静默修补",
+      "depends": [],
+      "next": "冻结P129商余结果；只用原影裁20/25字，不凭算术直接改",
+      "owner": "unassigned",
+      "blocker": "glyph",
+      "canonical_evidence_stage": "S2"
+    },
+    {
+      "id": "C02",
+      "group": "C",
+      "title": "同一历元28宿宽和全周闭合",
+      "priority": "P0",
+      "status": "PARTIAL",
+      "baseline": "1628黄/赤各完整28宿宽且闭合；早期十六/十九标签及跨书临时拼表仍不识别",
+      "input": "28宿边界+版本年份+赤黄坐标+初度政策",
+      "output": "28项宿宽表+360/365古度闭合+异文",
+      "done": "至少一个指定历史版本实现28/28宿宽同源+逐界校核，并禁止跨年代拼表",
+      "depends": [
+        "A02",
+        "B03",
+        "C01"
+      ],
+      "next": "1628先作为技术正控，其他时代候选独立处理",
+      "owner": "unassigned",
+      "blocker": "mixed_era",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "C03",
+      "group": "C",
+      "title": "宫首宿首/零度/连续与离散",
+      "priority": "P0",
+      "status": "PARTIAL",
+      "baseline": "P114连续宫首模型能复现2个整数目标，但黄/赤均可命中；卷5危宿16/19标签分歧",
+      "input": "同版宫首、宿初计数与28宿宽",
+      "output": "零点/端点/舍入的明确规则表",
+      "done": "明确同一版本的12宫首与28宿起止法，反例不存在被错误换系掩盖；保留竞争配置",
+      "depends": [
+        "A02",
+        "C01",
+        "C02"
+      ],
+      "next": "“初”是否为0及跨宿边界作为预注册测试",
+      "owner": "unassigned",
+      "blocker": "index",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "D01",
+      "group": "D",
+      "title": "命宫十二支计数",
+      "priority": "P0",
+      "status": "E1_VERIFIED_E3_OPEN",
+      "baseline": "P112 M=(S+3-H) mod 12，144/144枚举等价历史口诀；P116两条文本实例命宫2/2",
+      "input": "太阳所在宫支S、生时地支H、十二支编码与计日政策",
+      "output": "命宫宫支M及逐步迭代凭证",
+      "done": "同版本口诀和公式144组合相同且至少一条独立未拟合史例通过；目前只可记数学合同已通",
+      "depends": [
+        "B01"
+      ],
+      "next": "保持算法冻结；不要回填D02的命度失败",
+      "owner": "unassigned",
+      "blocker": "independent_text",
+      "canonical_evidence_stage": "S2"
+    },
+    {
+      "id": "D02",
+      "group": "D",
+      "title": "命度跨宫：连续尺度与量天尺查表",
+      "priority": "P0",
+      "status": "FROZEN_CANDIDATES",
+      "baseline": "P113 120格二级表、P114两例连续预测、P119一例文本同列候选；缺整360格与统一历史轴",
+      "input": "太阳宿度S、H及C02/C03版本、A03图格",
+      "output": "目标宫/宿/度，附所用算法和逐格依据",
+      "done": "两类竞争模型参数固定后，在至少3条真正未拟合古文本目标比较命度，报告逐例残差及失败",
+      "depends": [
+        "D01",
+        "C03",
+        "A03"
+      ],
+      "next": "原P114/P117算子冻结；建立目标用例契约，禁事后追加单行相位",
+      "owner": "unassigned",
+      "blocker": "coverage",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "D03",
+      "group": "D",
+      "title": "行相位/舍入/跨宿边界反例",
+      "priority": "P0",
+      "status": "HOLDOUT_PENDING",
+      "baseline": "P120子丑三预测预登记，独立古文输出0/3已核；两自由参数拟合两约束不足以证明相位",
+      "input": "冻结模型+子丑三条明示预测+对应古文目标",
+      "output": "通过/失败/不可测及参数自由度账",
+      "done": "先从不参与拟合的原书取得所有可核目标，不能重新拟合；无例写NOT_TESTED而非0分失败",
+      "depends": [
+        "D02",
+        "E01"
+      ],
+      "next": "优先找子虚6→丑斗17、子女3→丑斗3、丑斗19→子虚8真实独立对应，仍为预测而非古字已证",
+      "owner": "unassigned",
+      "blocker": "ancient_outcome",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "E01",
+      "group": "E",
+      "title": "古命盘事实样本库与缺字段协议",
+      "priority": "P0",
+      "status": "BLOCKED_CORPUS",
+      "baseline": "日期、时支、地点、太阳宿度和命度同证独立历史例0；部分古例只有太阳和命度两端",
+      "input": "具名古例的原文影页、版本、年月日时地及输出字段",
+      "output": "历史用例JSON/CSV；L0规则/L1部分输入输出/L2年月日时含未齐/L3完整盲测独立标签",
+      "done": "至少3条未参与拟合的可核独立L1命度测试，且争取≥1条L3全输入样本；失败时明确缺什么，不凭倒推伪造出生日时",
+      "depends": [],
+      "next": "不等A01卡完才建库；主动寻原生古例并记录字段缺失",
+      "owner": "unassigned",
+      "blocker": "sample_fields",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "E02",
+      "group": "E",
+      "title": "事前冻结的盲测和反例登记",
+      "priority": "P0",
+      "status": "PARTIAL",
+      "baseline": "P120已有子丑三目标预测，0/3原典结果核到；P129商余验证不是独立E3",
+      "input": "固定版本参数+独立史例+对照模型+误差定义",
+      "output": "不可回改的holdout台账，模型逐字段胜负与失败日志",
+      "done": "分开验证集和留出集；明确独立见证簇、预期精度及残差；未得原书目标只标UNOBSERVED",
+      "depends": [
+        "E01"
+      ],
+      "next": "迁移P120三项为单独冻结记录，不合并同源文本计数",
+      "owner": "unassigned",
+      "blocker": "historical_targets",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "E03",
+      "group": "E",
+      "title": "分片集成排盘验收",
+      "priority": "P0",
+      "status": "NOT_STARTED",
+      "baseline": "数学单模块测试已有，但完整出生→太阳→宫宿→命宫命度到古本输出未闭环",
+      "input": "A02、B01-B03、C01-C03、D01-D03和E02已校固定配置",
+      "output": "一键重演记录+每步输入输出+失败断点+证据等级",
+      "done": "至少1套具名历史版本能从完整出生信息前向重算，在独立原本对照两输出；任何缺源字段可局部运行但不得宣称全链历史复原",
+      "depends": [
+        "B01",
+        "B02",
+        "B03",
+        "C02",
+        "C03",
+        "D01",
+        "D02",
+        "E02"
+      ],
+      "next": "先建可处理PARTIAL/UNKNOWN的合同，再按样本成熟度逐项解锁",
+      "owner": "unassigned",
+      "blocker": "integration_inputs",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "F01",
+      "group": "F",
+      "title": "全球并列排盘功能矩阵",
+      "priority": "P1",
+      "status": "PARTIAL",
+      "baseline": "已存在全球排盘总纲；七政、子平、禄命、紫微、式盘、印度、希腊、阿拉伯等独立条目",
+      "input": "各体系版本固定后的原生时间输入、天文源、钟、分箱、安命/命宫输出",
+      "output": "统一模式对比表及每体系独立版本卡",
+      "done": "先按同一schema评估各体系天文P/历法C/数字D/盘R/象S，注明不可比字段；禁止以一个系统当全世界唯一源",
+      "depends": [],
+      "next": "作为平行工作流，不等待七政完全结束，但结论标明尚未集成",
+      "owner": "unassigned",
+      "blocker": "version_cards",
+      "canonical_evidence_stage": "not_yet_S3"
+    },
+    {
+      "id": "F02",
+      "group": "F",
+      "title": "跨传统结构同构与历史传承判别",
+      "priority": "P2",
+      "status": "NOT_STARTED",
+      "baseline": "已有周期和宿度/日界的功能比较；传承不能由12/28/60同型单独推断",
+      "input": "F01矩阵+各体系独立 E1/E2+年代实物/译介链",
+      "output": "算法功能等价图、罕见余数/边界指纹、历史传播候选及负控",
+      "done": "每条归属结论同时有可区分替代模型、年代先后、非必要共同细节和原典见证；不足时仍为结构同构",
+      "depends": [
+        "F01",
+        "E02"
+      ],
+      "next": "避免回到无限发明权追索；对可证伪细节逐个比较",
+      "owner": "unassigned",
+      "blocker": "lineage",
+      "canonical_evidence_stage": "not_yet_S3"
+    }
+  ]
+}
