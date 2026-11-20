@@ -1,0 +1,183 @@
+{
+  "schema": "bazi-p143-solar_month_boundary-conditional-v1",
+  "asof": "2026-11-21",
+  "status": "E1 computed conditional, not original Ming 大统历 平气; not actual 三命通会 month assignment",
+  "software": {
+    "swisseph": "2.10.03",
+    "mode": "MOSEPH",
+    "calendar": "proleptic Gregorian",
+    "fixed_location": "longitude120E local mean solar time at 12:00 = UT04"
+  },
+  "sources": [
+    {
+      "url": "https://www.shidianguji.com/book/SK1610/chapter/1kf5v6ol1v50l",
+      "name": "三命通会·论坐命宫",
+      "claim": "正月子起，月逆，生时叠月顺至卯；节令/闰月界此节未直接说明",
+      "level": "MING_TEXT_ELECTRONIC"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh",
+      "name": "七卷本紫微全书·安身命",
+      "claim": "闰月按下月安命身",
+      "level": "MING_TEXT_ELECTRONIC"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B731",
+      "name": "明史·历志",
+      "claim": "明末区分平节气与定节气",
+      "level": "HISTORICAL_TEXT_ELECTRONIC"
+    },
+    {
+      "url": "https://ytliu0.github.io/ChineseCalendar/computation_simp.html",
+      "name": "古历计算辨平气定气",
+      "claim": "大统历采用平气、时宪定气",
+      "level": "MODERN_ANALYSIS"
+    },
+    {
+      "url": "https://ytliu0.github.io/ChineseCalendar/MingCalendar_simp.html",
+      "name": "大统历原实历证据倡议",
+      "claim": "实际历书首二页载朔日与二十四节气时刻；二级历表甚至可错",
+      "level": "MODERN_ANALYSIS"
+    },
+    {
+      "url": "https://www.weather.gov.hk/sc/gts/time/24solarterms.htm",
+      "name": "香港天文台太阳黄经定义",
+      "claim": "清明 λ=15°、惊蛰 λ=345°",
+      "level": "MODERN_OFFICIAL"
+    },
+    {
+      "url": "https://www.astro.com/swisseph/swisseph.htm",
+      "name": "Swiss Ephemeris 参考",
+      "claim": "Moshier在1583有效，历史 ΔT 仍不确定",
+      "level": "SOFTWARE_REFERENCE"
+    },
+    {
+      "url": "https://www.xinhuanet.com/2023-04/03/c_1129489902.htm",
+      "name": "2023闰二月日期",
+      "claim": "2023-03-22到2023-04-19",
+      "level": "MODERN_EVENT"
+    }
+  ],
+  "data_anchor": {
+    "ming1583": {
+      "leap_month": 2,
+      "first_gregorian": "1583-03-24",
+      "next_month_gregorian": "1583-04-22",
+      "source": "P136同源明神宗实录五朔+现代历史对照",
+      "length": 29
+    },
+    "modern2023": {
+      "leap_month": 2,
+      "first_gregorian": "2023-03-22",
+      "next_month_gregorian": "2023-04-20",
+      "source": "新华社+2023历表",
+      "length": 29
+    }
+  },
+  "formulas": {
+    "B": "(4-mB-hB)%12",
+    "S": "(mZ+1+hZ)%12",
+    "residual": "(mZ-mB)+(hZ-hB) mod12",
+    "Ziwei_1583_leap2": "mZ=3 entire month under next-all"
+  },
+  "conditional_tests": {
+    "1583": {
+      "winter_solstice_true_UT_Gregorian_approx": "1582-12-22 01:54",
+      "true_qingming_lambda15_UT_Gregorian_approx": "1583-04-05 11:16",
+      "true_qingming_at_120E_LMT_approx": "1583-04-05 19:16",
+      "mean_toy_qingming_UT_Gregorian_approx": "1583-04-07 14:36",
+      "mean_toy_qingming_at_120E_LMT_approx": "1583-04-07 22:36",
+      "mean_toy_gap_from_true_days": 2.1386522,
+      "true_solar_month_2_local_noon_days": 13,
+      "mean_toy_month_2_local_noon_days": 15,
+      "solar_true_matches_half_late": 27,
+      "mean_toy_matches_half_late": 29,
+      "true_vs_mean_different_lunar_days": [
+        14,
+        15
+      ],
+      "Ming_Daitong_official_term_time": null
+    },
+    "2023": {
+      "true_solar_month_2_local_noon_days": 14,
+      "mean_toy_month_2_local_noon_days": 17,
+      "solar_true_matches_half_late": 28,
+      "mean_toy_matches_half_late": 27
+    }
+  },
+  "day_table_1583": [
+    [
+      "闰二月初一",
+      "1583-03-24",
+      2,
+      2,
+      3,
+      1,
+      1
+    ],
+    [
+      "闰二月十三",
+      "1583-04-05",
+      2,
+      2,
+      3,
+      1,
+      1
+    ],
+    [
+      "闰二月十四",
+      "1583-04-06",
+      3,
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      "闰二月十五",
+      "1583-04-07",
+      3,
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      "闰二月十六",
+      "1583-04-08",
+      3,
+      3,
+      3,
+      0,
+      0
+    ],
+    [
+      "闰二月廿九",
+      "1583-04-21",
+      3,
+      3,
+      3,
+      0,
+      0
+    ]
+  ],
+  "day_table_headers": [
+    "lunar",
+    "gregorian",
+    "m_B_true_jie",
+    "m_B_mean_toy",
+    "m_Z_next_month",
+    "residual_true",
+    "residual_toy"
+  ],
+  "proof_limits": [
+    "No historical 七卷明刊 original glyph read; no P140进士帧号",
+    "No 1583 国家图书馆06316 Daitong printed calendar Qingming month-hour read",
+    "Historic Pingqi phase/epoch not reconstructed; mean toy seeded at modern true winter solstice",
+    "《三命通会·论坐命宫》 only says 所生之月; no original print evidence the operator uses solar jie monthly boundary",
+    "Crossing times should not be treated as accurate Ming local clocks or solar-eclipse ΔT evidence",
+    "29/29 toy-half one-year match is NOT a genetic transmission inference; negative control 2023 breaks it",
+    "No E3/E4/E5 success or change to frozen P114/P117/P120"
+  ],
+  "next": "P144/B01 recover historically computed 1583 清明平气 from actual 大统历推步 or original 06316 and compare literal dated moon day14/15, before returning to chart rule historical usage"
+}
