@@ -1,0 +1,79 @@
+{
+  "id": "P172_THREE_SOURCE_SCOPED_LEAP_MONTH_ADAPTERS",
+  "date": "2026-11-21",
+  "evidence": "E1 modern calendar+time arithmetic, E2 source digital text; NOT original ink",
+  "classifications": [
+    {
+      "system": "太乙金镜式经 卷一 月计",
+      "rule": "闰月按逐月节气交接时刻",
+      "source": "https://zh.wikisource.org/wiki/太乙金鏡式經_(四庫全書本)/卷01"
+    },
+    {
+      "system": "易学象数论 卷六 太一推法月计",
+      "rule": "以节气为断故不积闰",
+      "source": "https://wk.100ke.info/zh/易學象數論_(四庫全書本)/卷6"
+    },
+    {
+      "system": "新锓希夷陈先生紫微斗数全书 卷三 安身命例",
+      "rule": "闰正月按二月，凡闰月依例；闰六月条件推七月",
+      "source": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh"
+    },
+    {
+      "system": "太乙命法卦限月卦",
+      "rule": "UNDETERMINED, cannot import other modules"
+    }
+  ],
+  "real_calendar": {
+    "leap6": "1987-07-26 to 1987-08-23 (29 nominal dates)",
+    "rissyu_japan": "1987-08-08 10:29 JST",
+    "rissyu_UTC": "1987-08-08 01:29",
+    "rissyu_China_standard": "1987-08-08 09:29 UTC+8",
+    "rissyu_China_1987_summer_wall": "1987-08-08 10:29 UTC+9",
+    "DST_period": "1987-04-12 to 1987-09-13",
+    "early": {
+      "day": "1987-08-02",
+      "lunar": "闰六月",
+      "solar_month": "未",
+      "cited_ziwei_month": "七月/申"
+    },
+    "late": {
+      "day": "1987-08-15",
+      "lunar": "闰六月",
+      "solar_month": "申",
+      "cited_ziwei_month": "七月/申"
+    },
+    "nominal_preterm_days": 13.395138888888889,
+    "nominal_postterm_days": 15.604861111111111,
+    "notice": "Nominal civil midnight split; not exact new-moon instant. DST at the site must be separately resolved."
+  },
+  "source_1987_solar": "https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_sy_en.cgi?year=1987",
+  "source_1987_DST": "https://www.beijing.gov.cn/zhengce/zfwj/zfwj/bgtwj/201905/t20190523_73193.html",
+  "source_1987_lunar": "https://popularinchina.com/tools/chinese-calendar/1987",
+  "control_1688": {
+    "earlier": "1688-05-20 癸亥",
+    "later": "1688-05-28 辛未",
+    "days": 8,
+    "hypothetical_hour": "庚寅",
+    "source": "https://ctext.org/date.pl?entityid=651619&if=gb&month=4&year=27"
+  },
+  "limits": {
+    "original_print": "UNVERIFIED",
+    "E3_independent_real_chart": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "Taiyi_Mingfa_leap": "UNDETERMINED",
+    "G_188_190": "UNRESOLVED",
+    "official1688": "CATALOG_ONLY",
+    "Ming1583_term": null,
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ]
+  },
+  "tests": {
+    "local_independent_JS": "PASS",
+    "new_repo_script_full_run": false,
+    "remote_CI": false
+  }
+}
