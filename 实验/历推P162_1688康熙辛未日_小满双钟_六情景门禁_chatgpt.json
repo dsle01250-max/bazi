@@ -1,0 +1,149 @@
+{
+  "id": "P162_QING_1688_XIAOMAN_XINWEI_DATE_AND_CLOCK_SPLIT",
+  "date": "2026-11-21",
+  "evidence_grade": "E1_COMPUTED_E2_CALENDAR_CROSS_CHECK_NOT_E3",
+  "historical_instruction_source": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第698卷",
+  "calendar_sources": [
+    {
+      "url": "https://ctext.org/date.pl?entityid=651619&if=gb&month=4&year=27",
+      "desc": "Kangxi 27 lunar 4/21=Gregorian May20 癸亥; lunar 4/29=May28 辛未",
+      "kind": "modern retrospective calendar"
+    },
+    {
+      "url": "https://www.rili.xin/hl/1688-5-28.html",
+      "desc": "Gregorian May28 戊辰 丁巳 辛未; computed Xiaoman May20 15:08:05",
+      "kind": "low-authority commercial algorithm not original official Qing almanac"
+    },
+    {
+      "url": "https://www.chengxua.com/lishi/discrepanciesQing_chinese.html",
+      "desc": "Qing adopted dingqi in 1645, Beijing local time; 1688 small man not listed as discrepant day",
+      "kind": "scholarly retrospective modern/Qing calendar comparison"
+    }
+  ],
+  "anchor": {
+    "year": "戊辰",
+    "month": "丁巳",
+    "day": "辛未",
+    "hour": "庚寅",
+    "gregorian": "1688-05-28",
+    "lunar": "康熙27 四月二十九",
+    "is_historical_named_person": false,
+    "is_public_didactic": true
+  },
+  "known_datestamps": {
+    "may20_ganzhi": "癸亥",
+    "may28_ganzhi": "辛未",
+    "delta_civil_days": 8,
+    "strict_between_dates": 7,
+    "endpoint_counts": {
+      "inclusive_both": 9,
+      "exclude_term_only": 8,
+      "exclude_birth_only": 8,
+      "exclude_both": 7
+    }
+  },
+  "solar_model": {
+    "engine": "Swiss Ephemeris 2.10.03 / Moshier fallback (flag 260), Sun apparent tropical longitude",
+    "timezone_for_presentation": "UTC+8; not 1688 Beijing true solar time",
+    "true_xiaoman_60deg_UT": "1688-05-20T07:07:57.772",
+    "true_xiaoman_120east": "1688-05-20T15:07:57.772",
+    "previous_true_winter_270deg_UT": "1687-12-21T13:54:10.966",
+    "previous_true_winter_120east": "1687-12-21T21:54:10.966",
+    "modern_true_term_to_birth_yinshi_03_05_complete_days": 7,
+    "mean_hybrid_anchor": "MODERN_TRUE_WINTER_NOT_HISTORICAL_QING_PINGQI_EPOCH",
+    "ten_mean_terms_days": "152.184375",
+    "mean_hybrid_xiaoman_120east": "1688-05-22T02:19:41",
+    "mean_hybrid_to_yinshi_full_days": 6,
+    "transcribed_plus1000_fen_implied_xiaoman_120east": "1688-05-22T04:43:41",
+    "transcribed_plus1000_implied_full_days_before_last16min": 5,
+    "transcribed_plus1000_implied_full_days_at_end_yinshi": 6,
+    "original_Qing_government_shixianli_term_time_observed": false
+  },
+  "six_scenarios": [
+    {
+      "fen": "1522843.75",
+      "postdays": 8,
+      "rem": "190.041875",
+      "truncated": [
+        190,
+        46,
+        10
+      ],
+      "category": "literal transcription"
+    },
+    {
+      "fen": "1521843.75",
+      "postdays": 8,
+      "rem": "189.941875",
+      "truncated": [
+        189,
+        45,
+        9
+      ],
+      "category": "counterfactual mean correction"
+    },
+    {
+      "fen": "1522843.75",
+      "postdays": 7,
+      "rem": "189.041875",
+      "truncated": [
+        189,
+        45,
+        9
+      ],
+      "category": "counterfactual date counting"
+    },
+    {
+      "fen": "1521843.75",
+      "postdays": 7,
+      "rem": "188.941875",
+      "truncated": [
+        188,
+        44,
+        8
+      ],
+      "category": "counterfactual two changes"
+    },
+    {
+      "fen": "1522843.75",
+      "postdays": 6,
+      "rem": "188.041875",
+      "truncated": [
+        188,
+        44,
+        8
+      ],
+      "category": "counterfactual shorter count"
+    },
+    {
+      "fen": "1521843.75",
+      "postdays": 6,
+      "rem": "187.941875",
+      "truncated": [
+        187,
+        43,
+        7
+      ],
+      "category": "counterfactual both"
+    }
+  ],
+  "known_hazards": [
+    "different definitions pingqi and dingqi",
+    "true solar time vs mean solar time",
+    "longitude Beijing vs 120E",
+    "Julian vs proleptic Gregorian",
+    "hour branch not precise birth clock",
+    "source figure OCR and original ink unverified",
+    "truncate historical day rule unverified",
+    "both target-matching scenarios not historically identified"
+  ],
+  "E3_historical_independent_named_person_blind_count": 0,
+  "E4": "OPEN",
+  "E5": "OPEN",
+  "future": "P163_1688_QING_OFFICIAL_TERM_INK_AND_CALENDAR_FRAME",
+  "freeze": [
+    "P114",
+    "P117",
+    "P120"
+  ]
+}
