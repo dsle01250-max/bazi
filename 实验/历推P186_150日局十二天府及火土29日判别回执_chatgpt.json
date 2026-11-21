@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "assertions": 3114,
+  "prior_P185_assertions": 1680,
+  "total_consecutive_logic_assertions": 4794,
+  "all_150_bureau_day_lookup_agree": true,
+  "source_layer": {
+    "S1_073": "same Seven-volume Ming facsimile, life-body rule and fire6 day1 You example",
+    "S1_085": "water2 day1 Chou; wood3 day1 Chen",
+    "S1_086": "earth5 day1 Wu, day2 Hai; fire6 day2 Wu day4 Chen",
+    "S1_087": "TianFu Yin/Shen same; Chou ZiWei -> Mao TianFu",
+    "E2_juan3": "Five Tiger+entire 30-pair verse still needs high-resolution original-ink comparison",
+    "E2_modern_table": "2026-11-12 30x5 lookup, computational crosscheck not independent Ming S1",
+    "M193_birth": "C2 candidate",
+    "M193_ziwei_and_tianfu": "UNKNOWN"
+  },
+  "five_bureaus_first_day": [
+    {
+      "ju": 2,
+      "ziwei": "丑",
+      "tianfu": "卯"
+    },
+    {
+      "ju": 3,
+      "ziwei": "辰",
+      "tianfu": "子"
+    },
+    {
+      "ju": 4,
+      "ziwei": "亥",
+      "tianfu": "巳"
+    },
+    {
+      "ju": 5,
+      "ziwei": "午",
+      "tianfu": "戌"
+    },
+    {
+      "ju": 6,
+      "ziwei": "酉",
+      "tianfu": "未"
+    }
+  ],
+  "Ming_193": {
+    "if_birth_yearGeng_month11_hourZi_day1": {
+      "hour": "子",
+      "ming": "子",
+      "shen": "子",
+      "palace": "戊子",
+      "idx": 12,
+      "ju": "火六局",
+      "day": 1,
+      "ziwei": "酉",
+      "tianfu": "未"
+    },
+    "if_printed_soil5_lunar_day1": {
+      "bureau": "土五局",
+      "day": 1,
+      "ziwei": "午",
+      "tianfu": "戌"
+    },
+    "original_ziwei": "NOT_READ",
+    "original_tianfu": "NOT_READ",
+    "no_promotion_without_ink": true
+  },
+  "Ming_194": {
+    "Zilu_candidate_day9": {
+      "hour": "寅",
+      "ming": "申",
+      "shen": "子",
+      "palace": "庚申",
+      "idx": 28,
+      "ju": "木三局",
+      "day": 9,
+      "ziwei": "辰",
+      "tianfu": "子"
+    },
+    "Yan_candidate_day20": {
+      "hour": "卯",
+      "ming": "寅",
+      "shen": "申",
+      "palace": "庚寅",
+      "idx": 13,
+      "ju": "木三局",
+      "day": 20,
+      "ziwei": "未",
+      "tianfu": "酉"
+    },
+    "birth_certainty": "C2",
+    "main_star_original_ink": "UNREAD"
+  },
+  "discrimination": {
+    "compared_days": 30,
+    "fire6_vs_earth5_ziwei_diff_days": 29,
+    "common_star_days": [
+      {
+        "day": 24,
+        "ziwei": "巳"
+      }
+    ],
+    "ratio": 0.9666666666666667
+  },
+  "proof_gate": {
+    "plate193_birth_highres": false,
+    "plate193_ziwei_position_original_ink": false,
+    "plate193_tianfu_position_original_ink": false,
+    "juan3_five_tiger_and_NaYin_original_ink": false,
+    "month_calendar_register_verified": false
+  },
+  "unresolved": {
+    "image193_highres": "NOT_RETRIEVED",
+    "historical_birth_E3": 0,
+    "CI": "NOT_RUN",
+    "NodeCLI": "NOT_RUN"
+  }
+}
