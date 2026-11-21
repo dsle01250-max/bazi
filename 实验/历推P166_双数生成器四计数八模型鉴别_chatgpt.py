@@ -46,7 +46,7 @@ def residue(day,hour,gen):
     return (part(day,gen)+part(hour,gen)+55)%60
 
 def shifted(day,n,rule):
-    if not isinstance(n,int) or not 0<=n<60:raise ValueError("out of domain")
+    if not isinstance(n,int) or not 1<=n<=60:raise ValueError("n=0 requires explicit historical remainder policy")
     shifts={'FE':n,'FI':n-1,'RE':-n,'RI':-n+1}
     if rule not in shifts:raise ValueError("rule must be explicit")
     return (day+shifts[rule])%60
@@ -65,10 +65,16 @@ def domain():
             offsets[t_sum-g_sum]+=1
             pairs.append({'day':name(d),'hour':name(h),
               'G_remainder_mod60':(g_sum+55)%60,'T_remainder_mod60':(t_sum+55)%60})
+    g_even=sum(x['G_remainder_mod60']%2==0 for x in pairs)
+    t_even=sum(x['T_remainder_mod60']%2==0 for x in pairs)
     coincident=[(x['day'],x['hour']) for x in pairs
       if x['G_remainder_mod60']==x['T_remainder_mod60']]
     return {'total':len(pairs),'different':len(pairs)-len(coincident),
       'same':len(coincident),'coincident_pairs':coincident,
+      'G_even':g_even,'G_odd':len(pairs)-g_even,
+      'T_even':t_even,'T_odd':len(pairs)-t_even,
+      'G_zero_remainders':sum(x['G_remainder_mod60']==0 for x in pairs),
+      'T_zero_remainders':sum(x['T_remainder_mod60']==0 for x in pairs),
       'raw_delta_min':min(offsets),'raw_delta_max':max(offsets),
       'raw_delta_distribution':dict(sorted(offsets.items()))}
 
@@ -95,6 +101,10 @@ class TestInputAndCounter(unittest.TestCase):
         self.assertEqual(z['coincident_pairs'],[('甲子','甲子')])
         self.assertEqual((z['raw_delta_min'],z['raw_delta_max']),(0,33))
         self.assertEqual(sum(z['raw_delta_distribution'].values()),720)
+        self.assertEqual((z['G_even'],z['G_odd'],z['T_even'],z['T_odd']),(360,360,0,720))
+        self.assertEqual((z['G_zero_remainders'],z['T_zero_remainders']),(0,0))
+    def test_zero_policy(self):
+        with self.assertRaises(ValueError):shifted(0,0,'RI')
 
 if __name__=='__main__':
     print(json.dumps(domain(),ensure_ascii=False,sort_keys=True))

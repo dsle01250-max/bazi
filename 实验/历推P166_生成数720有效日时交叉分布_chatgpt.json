@@ -100,7 +100,13 @@
       "31": 8,
       "32": 6,
       "33": 10
-    }
+    },
+    "G_even": 360,
+    "G_odd": 360,
+    "T_even": 0,
+    "T_odd": 720,
+    "G_zero_remainders": 0,
+    "T_zero_remainders": 0
   },
   "metadata": {
     "other_witness": "太乙數統宗大全 第六冊",
@@ -126,6 +132,8 @@
   },
   "tests": {
     "local_complete_script_5_tests_pass": true,
-    "github_remote_CI_executed": false
+    "github_remote_CI_executed": false,
+    "local_parity_validation": true,
+    "github_repository_updated_script_new_assertions_not_run": true
   }
 }
