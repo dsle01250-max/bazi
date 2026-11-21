@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "assertions": 605,
+  "records": {
+    "ziwei_yizhai": {
+      "text": "庚戌十一月初一日子時",
+      "year_frame": "GENGXU_CHART",
+      "calendar": "XIA_ORDER_YIN_FIRST",
+      "month_build": "子",
+      "era_version": "POPULAR_TANG_ATTRIBUTED_ZIWEI_REPORTED_BY_HUANG",
+      "m": 11,
+      "h": "子",
+      "historical_birth": "UNPROVEN"
+    },
+    "santong_yizhai": {
+      "text": "庚戌十一月建戌壬申朔，二十九日庚子",
+      "year_frame": "GENGXU_SANTONG_RECONSTRUCTION",
+      "calendar": "SANTONG_RECONSTRUCTED",
+      "month_build": "戌",
+      "era_version": "HUANG_YINXI_SANTONG",
+      "named_month": 11,
+      "gz_first": "壬申"
+    },
+    "gongyang_commentary": {
+      "text": "襄二十一年十月庚辰朔，二十一日庚子",
+      "year_frame": "JYOU_YEAR21_JIYOU",
+      "calendar": "GONGYANG_TRADITION",
+      "month_build": "UNDETERMINED",
+      "era_version": "SIKU_COMMENTARY",
+      "named_month": 10,
+      "gz_first": "庚辰"
+    }
+  },
+  "calculations": {
+    "santong_october_first": "癸卯",
+    "santong_october_days": 29,
+    "santong_november_first": "壬申",
+    "santong_november_29th": "庚子",
+    "gongyang_october_first": "庚辰",
+    "gongyang_october_21st": "庚子",
+    "gongyang_november_has_gengzi": false,
+    "chart_xia_11_zi": {
+      "m": 11,
+      "h": "子",
+      "ming": "子",
+      "shen": "子",
+      "ming_ganzhi": "戊子",
+      "ju": "火六局"
+    },
+    "conditional_santong_build_xu_to_xia_m9": {
+      "m": 9,
+      "h": "子",
+      "ming": "戌",
+      "shen": "戌",
+      "ming_ganzhi": "丙戌",
+      "ju": "土五局"
+    },
+    "counterfactual_month10_zi": {
+      "m": 10,
+      "h": "子",
+      "ming": "亥",
+      "shen": "亥",
+      "ming_ganzhi": "丁亥",
+      "ju": "土五局"
+    },
+    "counterfactual_month11_chou": {
+      "m": 11,
+      "h": "丑",
+      "ming": "亥",
+      "shen": "丑",
+      "ming_ganzhi": "丁亥",
+      "ju": "土五局"
+    },
+    "register_displacement": 2,
+    "earth_inputs": 48,
+    "pair_outputs": 72
+  },
+  "interpretation": "Two-month relabel is a conditional RECODING, NOT documented historical plate method",
+  "limitations": {
+    "ancient_ming_193_birth_small_glyph": "NOT_HIGHRES_CONFIRMED",
+    "same_plate_as_huang_yinxi_note": "UNKNOWN",
+    "korea_1563_original_page": "NOT_READ",
+    "E3_independent_real_birth": 0,
+    "Node_CLI": "NOT_RUN",
+    "remote_CI": "NOT_RUN"
+  },
+  "run_environment": "isolated_v8_js_source_eval",
+  "source_code_test_count": 605
+}
