@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "checks": 143,
+  "all_year_stem_and_ming_domain": 120,
+  "earth_outcomes": 24,
+  "chronological_inference": {
+    "documented": "辛亥年六十二岁;戌生人",
+    "virtual_sui": "庚戌",
+    "elapsed_years": "己酉",
+    "yan_man_readout": "阳男",
+    "same_book_cluster_not_independent": true
+  },
+  "earth_candidates": {
+    "Geng": [
+      {
+        "ming": "寅",
+        "sexagenary": "戊寅",
+        "element": "土"
+      },
+      {
+        "ming": "卯",
+        "sexagenary": "己卯",
+        "element": "土"
+      },
+      {
+        "ming": "戌",
+        "sexagenary": "丙戌",
+        "element": "土"
+      },
+      {
+        "ming": "亥",
+        "sexagenary": "丁亥",
+        "element": "土"
+      }
+    ],
+    "Ji": [
+      {
+        "ming": "午",
+        "sexagenary": "庚午",
+        "element": "土"
+      },
+      {
+        "ming": "未",
+        "sexagenary": "辛未",
+        "element": "土"
+      }
+    ]
+  },
+  "text_variant_A": {
+    "source": "清辑至圣编年世纪引五行书",
+    "birth_claim": "庚戌年二月二十三日庚子甲申时",
+    "IF_lunar_month_2_and_Shen_hour": {
+      "ming": "未",
+      "shen": "亥",
+      "ming_palace": "癸未",
+      "predicted": "木三局",
+      "published_printed_label": "土五局",
+      "same_inputs_scenario": "INCOMPATIBLE"
+    }
+  },
+  "mixed_counterfactual_B": {
+    "assumptions": "庚年+十月+申时（合并不同传统、非同一原证）",
+    "predicted": {
+      "ming": "卯",
+      "shen": "未",
+      "ming_palace": "己卯",
+      "element": "土五局"
+    },
+    "historical_adoption": "NOT_PROVEN"
+  },
+  "conditional_months_when_Geng_and_Shen": [
+    5,
+    6,
+    9,
+    10
+  ],
+  "unread_original_chart_fields": [
+    "historic natal month",
+    "hour",
+    "Ming palace printed glyph",
+    "Shen palace printed glyph"
+  ],
+  "E3_real_biography_blind_count": 0,
+  "E4_E5": "OPEN",
+  "node_cli": "NOT_RUN",
+  "remote_CI": "NOT_RUN"
+}
