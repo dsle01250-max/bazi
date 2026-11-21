@@ -1,0 +1,148 @@
+{
+  "id": "P161_ANCESTOR_EPOCH_SIXTY_YEARS_AND_JU44_STAR_LOCATORS",
+  "date": "2026-11-21",
+  "evidence_grade": "E1_EXACT_MODULAR_ARITHMETIC_PLUS_E2_TRANSCRIPTION",
+  "historical_work": "钦定古今图书集成·艺术典",
+  "chapters": [
+    697,
+    698
+  ],
+  "sources": [
+    "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第697卷",
+    "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第698卷"
+  ],
+  "original_scan_ink_verified": false,
+  "day_scale": {
+    "fen_per_day": 10000,
+    "year_fen": 3652425,
+    "cycle_days": 720,
+    "cycle_fen": 7200000
+  },
+  "roots": [
+    {
+      "name": "中元甲子嘉靖四十三",
+      "day_fen": 126944450,
+      "days": "12694.445",
+      "rem720": "454.445"
+    },
+    {
+      "name": "下元甲子天启四",
+      "day_fen": 130089950,
+      "days": "13008.995",
+      "rem720": "48.995"
+    },
+    {
+      "name": "上元甲子康熙二十三",
+      "day_fen": 133235450,
+      "days": "13323.545",
+      "rem720": "363.545",
+      "text_alternative": "三百六十三日五四五"
+    }
+  ],
+  "sixty_year_audit": {
+    "fen_60_years": 219145500,
+    "days_60_years": "21914.55",
+    "remainder720_days": "314.55",
+    "difference_first_roots_fen": 3145500,
+    "difference_second_roots_fen": 3145500,
+    "pass": true
+  },
+  "models": {
+    "xiaoyou": {
+      "period_days": 24,
+      "days_per_station": 3,
+      "station_sequence": [
+        "亥",
+        "午",
+        "寅",
+        "卯",
+        "酉",
+        "申",
+        "子",
+        "巳"
+      ]
+    },
+    "sishen": {
+      "period_days": 36,
+      "days_per_station": 3,
+      "station_sequence": [
+        "亥",
+        "午",
+        "寅",
+        "卯",
+        "辰",
+        "酉",
+        "申",
+        "子",
+        "巳",
+        "戌",
+        "未",
+        "丑"
+      ]
+    },
+    "entanglement": "lcm(24,36)=72, both celestial results depend solely on 72-jǔ remainder",
+    "sky_projection": {
+      "month_branch": "巳",
+      "hour_branch": "寅",
+      "C": "未",
+      "formula": "earth_branch=(C-sky_branch)%12"
+    }
+  },
+  "printed_later_example": {
+    "tian": 188,
+    "di": 44,
+    "ren": 8,
+    "ju44": {
+      "master_sum": 33,
+      "guest_sum": 14
+    },
+    "sky_stars": {
+      "五福": "申",
+      "君基": "辰",
+      "臣基": "子",
+      "民基": "巳",
+      "小游": "子",
+      "四神": "寅",
+      "客参将": "午"
+    },
+    "earth_stars": {
+      "五福": "亥",
+      "君基": "卯",
+      "臣基": "未",
+      "民基": "寅",
+      "小游": "未",
+      "四神": "巳",
+      "客参将": "丑"
+    },
+    "nature": "same_didactic_example_not_independent_E3"
+  },
+  "literal_p160_alternative": {
+    "given_fen": "153100418.75",
+    "days720": "190.041875",
+    "truncated_tian": 190,
+    "di": 46,
+    "ren": 10,
+    "xiaoyou_sky": "巳",
+    "sishen_sky": "卯",
+    "xiaoyou_earth": "寅",
+    "sishen_earth": "辰",
+    "other_jushen_unknown_until_46_source_table_verified": true
+  },
+  "counterfactual_note": "P160 H1 or H2 each yield 188 after hypothetical postterm-day changes; cannot choose by fits",
+  "checked_formal_cases": 720,
+  "lcm_24_36": 72,
+  "gates": {
+    "text_original_ink_confirmed": false,
+    "day_boundary_historically_verified": false,
+    "ju44_ju46_table_ink_confirmed": false,
+    "E3_blinded_historical_real_natal_charts": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ],
+    "A04": "PARTIAL_IMAGE_CONFIRMED"
+  }
+}
