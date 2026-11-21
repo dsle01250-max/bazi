@@ -1,0 +1,176 @@
+{
+  "id": "P179_V8_VERIFIED_REPO_SOURCE",
+  "blob": "54f61862a704e1c35a75d9f3f9c7f3413d4583f9",
+  "execution": "GitHub file source fetched and testP179() executed in V8",
+  "result": {
+    "status": "PASS",
+    "assertions": 61,
+    "scenarios": [
+      {
+        "id": "HUANG_ZUO_NAMED_NOVEMBER",
+        "register": "NAMED_MONTH",
+        "value": 11,
+        "origin": "MING_HUANG_ZUO_MINGWENHAI_J219",
+        "month": 11,
+        "result": {
+          "month": 11,
+          "ming": "辰",
+          "shen": "申",
+          "palace": "庚辰",
+          "element": "金",
+          "ju": "金四局"
+        }
+      },
+      {
+        "id": "HUANG_ZUO_SOLAR_BUILDING_XU",
+        "register": "SOLAR_BUILDING",
+        "value": "戌",
+        "origin": "SAME_MING_WITNESS_DIFFERENT_REGISTER",
+        "month": 9,
+        "result": {
+          "month": 9,
+          "ming": "寅",
+          "shen": "午",
+          "palace": "戊寅",
+          "element": "土",
+          "ju": "土五局"
+        }
+      },
+      {
+        "id": "HUANG_ZUO_RECAST_EIGHT",
+        "register": "NAMED_MONTH",
+        "value": 8,
+        "origin": "RECAST_NOW_AUGUST_NOT_AN_AUTOMATIC_ZIWEI_INPUT",
+        "month": 8,
+        "result": {
+          "month": 8,
+          "ming": "丑",
+          "shen": "巳",
+          "palace": "己丑",
+          "element": "火",
+          "ju": "火六局"
+        }
+      },
+      {
+        "id": "YEONGGWANG_OCTOBER",
+        "register": "NAMED_MONTH",
+        "value": 10,
+        "origin": "KOREAN_PDF_ELECTRONIC_TEXT_UNSIGHTED_PRINT",
+        "month": 10,
+        "result": {
+          "month": 10,
+          "ming": "卯",
+          "shen": "未",
+          "palace": "己卯",
+          "element": "土",
+          "ju": "土五局"
+        }
+      },
+      {
+        "id": "YEONGGWANG_NOVEMBER",
+        "register": "NAMED_MONTH",
+        "value": 11,
+        "origin": "SAME_KOREAN_WITNESS_ALTERNATIVE",
+        "month": 11,
+        "result": {
+          "month": 11,
+          "ming": "辰",
+          "shen": "申",
+          "palace": "庚辰",
+          "element": "金",
+          "ju": "金四局"
+        }
+      },
+      {
+        "id": "LUOSHI_FEBRUARY",
+        "register": "NAMED_MONTH",
+        "value": 2,
+        "origin": "SONG_WORK_ELECTRONIC_QUOTATION",
+        "month": 2,
+        "result": {
+          "month": 2,
+          "ming": "未",
+          "shen": "亥",
+          "palace": "癸未",
+          "element": "木",
+          "ju": "木三局"
+        }
+      },
+      {
+        "id": "SHANDONG_MARCH_SUSPECT",
+        "register": "NAMED_MONTH",
+        "value": 3,
+        "origin": "NA04561_ANOMALOUS_ELECTRONIC_WORDING",
+        "month": 3,
+        "result": {
+          "month": 3,
+          "ming": "申",
+          "shen": "子",
+          "palace": "甲申",
+          "element": "水",
+          "ju": "水二局"
+        }
+      }
+    ],
+    "earth_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "months_same_earth_different_palaces": [
+      "戌月建→寅命",
+      "十月名月→卯命"
+    ],
+    "quotation_lineage": [
+      {
+        "id": "NA04561_15_PROVINCES",
+        "month": 3,
+        "source_family": "LUOSHI_REQUOTED"
+      },
+      {
+        "id": "SK1011_YONGZHENG",
+        "month": 2,
+        "source_family": "LUOSHI_REQUOTED"
+      },
+      {
+        "id": "SIKU_SHANDONG",
+        "month": 2,
+        "source_family": "LUOSHI_REQUOTED"
+      },
+      {
+        "id": "LUOSHI_QUOTED",
+        "month": 2,
+        "source_family": "LUOSHI_REQUOTED"
+      }
+    ],
+    "source_identifiers": {
+      "Ming_text": "黄佐书孔子通纪后 明文海四库卷219",
+      "Ming_Kongzi_Tongji_1501": "1501 dated prefaces in 1803 edition; not a 1501 printing",
+      "Korea_U_Kongzi_Tongji": "1563 wooden block catalogue only",
+      "Korean_PDF": "CNTS-00047976011",
+      "other_1940_catalogue": "CNTS-00047996322"
+    },
+    "verified_print_fields_193": [
+      "孔仲尼之命",
+      "阳男",
+      "土五局"
+    ],
+    "unread_print_fields_193": [
+      "出生月",
+      "时支",
+      "命宫原格",
+      "身宫原格"
+    ],
+    "limitations": {
+      "historical_birth_blind_E3": 0,
+      "E4_E5": "OPEN",
+      "Anhui_Jielan_original_ink_S1": 0,
+      "Node_CLI": "NOT_RUN",
+      "remote_CI": "NOT_RUN"
+    }
+  },
+  "node_CLI": "NOT_RUN",
+  "remote_CI": "NOT_RUN",
+  "historic_real_named_birth_E3": 0
+}
