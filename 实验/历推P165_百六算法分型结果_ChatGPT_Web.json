@@ -1,0 +1,85 @@
+{
+  "id": "P165_FOUR_RULE_IDENTIFIABILITY_COMPLEMENT_QUARTER_TYPES",
+  "date": "2026-11-21",
+  "confidence": "E1_TESTED_E2_TEXT_ONLY",
+  "rules": {
+    "FE": "j+n mod60",
+    "FI": "j+n-1 mod60",
+    "RE": "j-n mod60",
+    "RI": "j-n+1 mod60"
+  },
+  "domain": {
+    "total": 3600,
+    "fully_distinguishing": 3360,
+    "pair_collision": 240,
+    "exception_n": [
+      1,
+      30,
+      31,
+      60
+    ],
+    "FE_RI_same_n_matches": 0,
+    "FE_n_equals_RI_61minusn_matches": 3600
+  },
+  "training": [
+    {
+      "source": "G698",
+      "j": 7,
+      "n": 51,
+      "attested": "壬戌",
+      "matching": "FE",
+      "source_type": "PUBLIC_DIDACTIC"
+    },
+    {
+      "source": "T_NGJ19",
+      "j": 0,
+      "n": 55,
+      "attested": "庚午",
+      "matching": "RI",
+      "source_type": "PUBLIC_DIDACTIC"
+    }
+  ],
+  "third_witness": {
+    "title": "易学象数论卷六百六限",
+    "kind": "RULE_ONLY",
+    "has_numeric_target": false,
+    "original_scan_read": false
+  },
+  "quarter": {
+    "scope": "G698_PUBLIC_EXAMPLES_ONLY",
+    "synthetic_count_negative_control": [
+      190,
+      46,
+      10
+    ],
+    "unchanged": true,
+    "ming": [
+      "午",
+      "辰",
+      "申"
+    ],
+    "shen_forward": [
+      "寅",
+      "丑",
+      "卯"
+    ],
+    "shen_reverse": [
+      "寅",
+      "卯",
+      "丑"
+    ]
+  },
+  "research_gates": {
+    "E3_independent_real_birth_hidden_target": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "third_independent_ancient_case": 0,
+    "official1688_xiaoman": "CATALOG_ONLY",
+    "Ming1583_term_time": null,
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ]
+  }
+}
