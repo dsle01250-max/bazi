@@ -84,11 +84,18 @@
       "real_person": null
     }
   ],
-  "test_script": "P175_JS_TO_EXECUTE_AFTER_COMMIT",
   "sourced_annotations_not_independent_born_cases": true,
   "E3_blinded_historical_real_person": 0,
   "MING_original_3_target_image_verified": 0,
   "E4": "OPEN",
   "E5": "OPEN",
-  "remote_CI": "NOT_RUN"
+  "remote_CI": "NOT_RUN",
+  "actual_source_test": {
+    "status": "PASS",
+    "assertions": 391,
+    "fetched_repo_blob_sha": "fc67e26113f1d02ebc5e60b07d9fa2c5f81eb21a",
+    "execution": "V8 eval fetched GitHub source testP175()",
+    "node_cli": "NOT_RUN",
+    "remote_CI": "NOT_RUN"
+  }
 }

@@ -1,0 +1,109 @@
+{
+  "id": "P175_REAL_EXECUTION",
+  "fetched_source_blob_sha": "fc67e26113f1d02ebc5e60b07d9fa2c5f81eb21a",
+  "result": {
+    "status": "PASS",
+    "assertions": 391,
+    "source_1581": "Ming Wanli nine, four-juan bibliographical entry",
+    "modern_2025_five_headings": {
+      "catalogue_four": true,
+      "modern_web_heading_five": true,
+      "status": "UNRESOLVED_WITHOUT_MING_FACSIMILE_LEAF_COMPARISON"
+    },
+    "sources": {
+      "MING_WANLI_1581": "ORIGINAL_1581_WANLI_9_BASEPRINT_NOT_SAMPLED",
+      "QING_OTHER_COLLATION": "OTHER_EDITION_COLLATION_NOT_MING_LEAF",
+      "FENG_DRAFT": "FENG_INITIAL_DRAFT_COMPUTER_REPLACED_SOME_CHARTS",
+      "RESTORED_2015": "2015_EDITORS_CLAIM_RESTORE_ORIGINAL_LAYOUT",
+      "COLOR_2016": "PUBLISHED_COLOR_FACSIMILE_OF_MING_PRINT_NOT_CHECKED_TARGET",
+      "WEB_2025": "2025_WEB_REVISED_TEXT_NOT_2016_PHOTOGRAPH",
+      "OTHER_BOOK": "NANYANGTANG_ZIWEI_QUANSHU_NOT_JIELAN"
+    },
+    "print_bound_is_conditional": true,
+    "illustrative_birth_year_window": [
+      1400,
+      1581
+    ],
+    "records": [
+      {
+        "id": "ZJ1",
+        "year_candidates_illustrative_1400_1581": [
+          1433,
+          1493,
+          1553
+        ],
+        "upper_bound_only_if_original_ming_print": 1553,
+        "historical_person_E3": {
+          "eligible": false,
+          "missing": [
+            "NAMED_PERSON_MISSING",
+            "INDEPENDENT_BIRTH_SOURCE_MISSING",
+            "ABSOLUTE_YEAR_MISSING",
+            "CALENDAR_CONVERSION_MISSING",
+            "HISTORICAL_TIME_CONVENTION_MISSING",
+            "ORIGINAL_PRINT_LEAF_MISSING",
+            "HIDDEN_ORIGINAL_OUTPUT_MISSING",
+            "MODEL_PREDICTION_NOT_PREREGISTERED",
+            "PUBLISHED_OUTPUT_LEAKAGE"
+          ]
+        }
+      },
+      {
+        "id": "ZJ2",
+        "year_candidates_illustrative_1400_1581": [
+          1448,
+          1508,
+          1568
+        ],
+        "upper_bound_only_if_original_ming_print": 1568,
+        "historical_person_E3": {
+          "eligible": false,
+          "missing": [
+            "NAMED_PERSON_MISSING",
+            "INDEPENDENT_BIRTH_SOURCE_MISSING",
+            "ABSOLUTE_YEAR_MISSING",
+            "CALENDAR_CONVERSION_MISSING",
+            "HISTORICAL_TIME_CONVENTION_MISSING",
+            "ORIGINAL_PRINT_LEAF_MISSING",
+            "HIDDEN_ORIGINAL_OUTPUT_MISSING",
+            "MODEL_PREDICTION_NOT_PREREGISTERED",
+            "PUBLISHED_OUTPUT_LEAKAGE"
+          ]
+        }
+      },
+      {
+        "id": "ZJ3",
+        "year_candidates_illustrative_1400_1581": [
+          1436,
+          1496,
+          1556
+        ],
+        "upper_bound_only_if_original_ming_print": 1556,
+        "historical_person_E3": {
+          "eligible": false,
+          "missing": [
+            "NAMED_PERSON_MISSING",
+            "INDEPENDENT_BIRTH_SOURCE_MISSING",
+            "ABSOLUTE_YEAR_MISSING",
+            "CALENDAR_CONVERSION_MISSING",
+            "HISTORICAL_TIME_CONVENTION_MISSING",
+            "ORIGINAL_PRINT_LEAF_MISSING",
+            "HIDDEN_ORIGINAL_OUTPUT_MISSING",
+            "MODEL_PREDICTION_NOT_PREREGISTERED",
+            "PUBLISHED_OUTPUT_LEAKAGE"
+          ]
+        }
+      }
+    ],
+    "original_print_image_of_jielan_three_examples": "NOT_READ",
+    "original_print_1581_target_s1_verified": 0,
+    "historical_named_real_person_blind_E3": 0,
+    "synthetic_fully_specified_fixture_is_historical_evidence": false,
+    "remote_CI": "NOT_RUN"
+  },
+  "execution": "V8 fresh isolate after GitHub fetch",
+  "node_cli": "NOT_RUN",
+  "remote_CI": "NOT_RUN",
+  "original_Ming_images_S1": 0,
+  "E3_real_named_blinded": 0
+}
