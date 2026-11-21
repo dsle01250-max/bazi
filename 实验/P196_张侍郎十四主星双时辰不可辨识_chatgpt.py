@@ -59,12 +59,17 @@ def run():
     assert conditional("癸",10,"子",14)["stars"]["紫微"]=="申"
     allowed=[(m,h) for m in range(1,13) for h in BR if conditional("癸",m,h,14)["bureau_number"]==4]
     assert len(allowed)==24
+    same_days=[d for d in range(1,31) if purple(d,4)=="未"]
+    assert same_days==[14,24,27]
+    assert len(allowed)*len(same_days)==72
     assert all(sum(conditional("癸",m,h,14)["bureau_number"]==4 for h in BR)==2 for m in range(1,13))
     return {"local_tests":"PASS",
             "status":"E1_SYNTHETIC_CONDITIONAL_NOT_ORIGINAL_TEXT_VALIDATION",
             "year_stem":"癸 (only same-source E2 annotation)",
             "old_print_bureau_label":"金四局",
             "n_legal_month_hour_pairs":144,"gold_four_pairs":len(allowed),
+            "identical_purple_days_at_gold_four_mansion_wei":same_days,
+            "indistinguishable_month_hour_day_triples_given_gui_gold_four_and_all_14_stars":72,
             "candidate_birth_text":"癸巳年十一月十四日子時生 (C2 image reading, NOT certified)",
             "cases":[a,b],
             "main_star_hour_identifiability":"NOT_IDENTIFIABLE",
