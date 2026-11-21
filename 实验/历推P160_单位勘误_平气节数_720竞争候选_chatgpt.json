@@ -1,0 +1,128 @@
+{
+  "id": "P160_TAIYI_720_DAY_FEN_DIMENSIONAL_AUDIT",
+  "date": "2026-11-21",
+  "status": "CORRECTED_P159_DIMENSION_ERROR",
+  "evidence": "E1_EXACT_FRACTIONS_E2_SHARED_UNPROOFREAD_EDITION",
+  "sources": [
+    {
+      "juan": 697,
+      "work": "古今图书集成·艺术典",
+      "chapter": "岁实数法/二十四气成数",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第697卷",
+      "scan_page": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/31",
+      "full_resolution_target_glyph_verified": false
+    },
+    {
+      "juan": 698,
+      "work": "古今图书集成·艺术典",
+      "chapter": "起例/定五福/定三基",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第698卷",
+      "scan_page": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/36",
+      "full_resolution_target_glyph_verified": false
+    }
+  ],
+  "units": {
+    "source_unit": "fen_one_ten_thousandth_day",
+    "fen_per_day": 10000,
+    "year_fen": 3652425,
+    "year_days": "365.2425",
+    "solar_term_policy": "MEAN_24_EQUAL_SEGMENTS",
+    "term_fen": "152184.375",
+    "cycle_day": 720,
+    "ground_day": 72,
+    "human_day": 12,
+    "day_truncation_original_ink_verified": false
+  },
+  "attested_electronic": {
+    "epoch_fen": 133235450,
+    "year5_fen": 18262125,
+    "small_man_fen": "1522843.75",
+    "post_term_days": 8,
+    "total_fen": "153100418.75",
+    "target_tian": 188,
+    "target_di": 44,
+    "target_ren": 8
+  },
+  "internal_qi": {
+    "li_xia_fen": "1369659.375",
+    "small_man_expected_fen": "1521843.75",
+    "small_man_electronic_fen": "1522843.75",
+    "mang_zhong_fen": "1674028.125",
+    "isolated_delta_fen": "1000",
+    "isolated_delta_days": "0.1"
+  },
+  "scenarios": [
+    {
+      "id": "A_RAW_ELECTRONIC",
+      "small_man_fen": "1522843.75",
+      "post_term_days": 8,
+      "remainder720_days": "190.041875",
+      "integer_triad": [
+        190,
+        46,
+        10
+      ],
+      "status": "PRIMARY_RECALC"
+    },
+    {
+      "id": "B_MEAN_QI_ONLY",
+      "small_man_fen": "1521843.75",
+      "post_term_days": 8,
+      "remainder720_days": "189.941875",
+      "integer_triad": [
+        189,
+        45,
+        9
+      ],
+      "status": "HYPOTHETICAL"
+    },
+    {
+      "id": "C_SIX_DAYS_ONLY",
+      "small_man_fen": "1522843.75",
+      "post_term_days": 6,
+      "remainder720_days": "188.041875",
+      "integer_triad": [
+        188,
+        44,
+        8
+      ],
+      "status": "COUNTERFACTUAL_NOT_ORIGINAL"
+    },
+    {
+      "id": "D_MEAN_QI_AND_SEVEN_DAYS",
+      "small_man_fen": "1521843.75",
+      "post_term_days": 7,
+      "remainder720_days": "188.941875",
+      "integer_triad": [
+        188,
+        44,
+        8
+      ],
+      "status": "COUNTERFACTUAL_NOT_ORIGINAL"
+    }
+  ],
+  "retractions": [
+    {
+      "from": "P159",
+      "claim": "mod 153100418 by 720 yields 338/50/2 and discrepancy150",
+      "reason": "MODULO APPLIED TO FEN INSTEAD OF DAYS",
+      "valid": false
+    }
+  ],
+  "open": [
+    "S1_697_SMALL_MAN_THOUSAND_GLYPH",
+    "S1_698_POST_TERM_DAY_8_OR_OTHER",
+    "TIME_BOUNDARY_INCLUSION_RULE",
+    "HISTORICAL_DAY_ROUNDING_POLICY",
+    "HISTORICAL_CALENDAR_FRAME",
+    "QING_EDITORIAL_SOURCE_PROVENANCE"
+  ],
+  "E3_original_independent_blind_chart_count": 0,
+  "E4": "OPEN",
+  "E5": "OPEN",
+  "frozen": [
+    "P114",
+    "P117",
+    "P120"
+  ]
+}
