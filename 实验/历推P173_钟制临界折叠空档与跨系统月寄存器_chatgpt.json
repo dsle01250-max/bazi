@@ -1,0 +1,55 @@
+{
+  "id": "P173_1987_BEIJING_DST_BOUNDARY_CROSS_SYSTEM_TYPED_ADAPTER",
+  "research_date": "2026-11-21",
+  "study": "hypothetical 1987-08-08 10:00 Beijing civil wall clock, not a historical real-person birth record",
+  "sources": {
+    "lunar": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1987.pdf",
+    "solar": "https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_sy_en.cgi?year=1987",
+    "clock": "https://www.beijing.gov.cn/zhengce/zfwj/zfwj/bgtwj/201905/t20190523_73193.html",
+    "taiyi_month": "https://zh.wikisource.org/wiki/太乙金鏡式經_(四庫全書本)/卷01",
+    "ziwei_leap": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh"
+  },
+  "official_calendar": {
+    "leap6_start": "1987-07-26",
+    "leap6_end_inclusive": "1987-08-23",
+    "leap6_at_1987_08_08": "十四",
+    "HKO_pdf_page": 1
+  },
+  "solar_term": {
+    "JST": "1987-08-08 10:29 UTC+9",
+    "UTC": "1987-08-08 01:29",
+    "Beijing_DST_wall": "1987-08-08 10:29"
+  },
+  "test": {
+    "wall": "1987-08-08T10:00:00",
+    "correct_offset": "+09:00",
+    "correct_utc": "1987-08-08T01:00:00Z",
+    "correct_solar_branch": "未",
+    "incorrect_offset": "+08:00",
+    "incorrect_utc": "1987-08-08T02:00:00Z",
+    "incorrect_solar_branch": "申",
+    "solar_term_delta_minutes": {
+      "actual_before": 29,
+      "wrongly_after": 31
+    },
+    "ziwei_cited_leap6_as_month": 7,
+    "taiyi_mingfa_month_gua": "UNDETERMINED"
+  },
+  "clock_edge_cases": {
+    "1987-04-12T02:00:00/02:59:59": "NONEXISTENT_LOCAL_TIME",
+    "1987-09-13T01:00:00/01:59:59": "AMBIGUOUS_LOCAL_TIME; require earlier/later fold"
+  },
+  "local_independent_Javascript_checks": 15,
+  "repo_script_test_count_claim": "22 assertions in embedded runnable script; until separately executed, NOT_RUN",
+  "evidence": "E1 official historical civil-time documents + modern astronomy and modern lunar calendar; E2 textual rule; E3=0",
+  "limits": [
+    "not generic timezone engine",
+    "not historical real-person chart",
+    "modern NAOJ theoretical term is not Ming or Qing official term",
+    "HKO civil lunar date remains independent of clock offset",
+    "no ancient text original-ink proof",
+    "no extrapolation from Taiyi month count to Taiyi Mingfa month-gua",
+    "P114/P117/P120 frozen",
+    "E4/E5 OPEN"
+  ]
+}
