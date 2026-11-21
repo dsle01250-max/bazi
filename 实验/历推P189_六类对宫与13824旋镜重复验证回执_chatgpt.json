@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "assertions": 13915,
+  "classes": [
+    [
+      "子",
+      "午"
+    ],
+    [
+      "丑",
+      "未"
+    ],
+    [
+      "寅",
+      "申"
+    ],
+    [
+      "卯",
+      "酉"
+    ],
+    [
+      "辰",
+      "戌"
+    ],
+    [
+      "巳",
+      "亥"
+    ]
+  ],
+  "math": {
+    "twelve_absolute_houses": 12,
+    "distinct_relative_classes": 6,
+    "max_single_pair_classes": 4,
+    "two_chosen_pairs": [
+      "紫微-天府",
+      "紫微-貪狼"
+    ],
+    "two_pair_distinct_classes": 6,
+    "fire_day1_pattern": "2|0 -> 卯/酉",
+    "soil_day1_pattern": "4|6 -> 子/午",
+    "identity": "north=z+a, south=4-z+b, cross gap=2z+a-b-4 (mod12)",
+    "halfcircle_ambiguity": "z and z+6 identical even with 48 cross-pair distances",
+    "needs_absolute_original_branch_anchor": true,
+    "dihedral_checks": 13824
+  },
+  "original": {
+    "source": "Japan National Archives Zi060-0001 / Nanyang seven volume scanned #193",
+    "actual_main_star_readings": [],
+    "birth_text": "C2 provisional",
+    "verified_label": "孔仲尼之命 陽男 土五局",
+    "original_2000_and_6300": "NOT_RETRIEVED"
+  },
+  "highres_catalogue": {
+    "shuge": "https://www.shuge.org/view/zi_wei_dou_shu_quan_shu/",
+    "color_MB_catalogued": 813,
+    "BW_MB_catalogued": 34.5,
+    "gallery_preview_opened": "1000x868",
+    "HD_color_acquired": false,
+    "HD_bw_acquired": false,
+    "same_source_object_catalogue": "Zi060-0001; pixel identity not checked",
+    "sndmp_book2_page64_opened": false
+  },
+  "original_read_status": "UNREAD",
+  "historic_birth_E3": 0,
+  "Node_CLI": "NOT_RUN",
+  "remote_CI": "NOT_RUN"
+}
