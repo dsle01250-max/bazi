@@ -1,0 +1,155 @@
+{
+  "status": "PASS",
+  "assertions": 1779,
+  "correction": {
+    "affected_of_1440": 240,
+    "five_groups": [
+      {
+        "index": 23,
+        "pair": "庚戌",
+        "legacy": "木",
+        "corrected": "金"
+      },
+      {
+        "index": 24,
+        "pair": "壬子",
+        "legacy": "火",
+        "corrected": "木"
+      },
+      {
+        "index": 26,
+        "pair": "丙辰",
+        "legacy": "木",
+        "corrected": "土"
+      },
+      {
+        "index": 27,
+        "pair": "戊午",
+        "legacy": "土",
+        "corrected": "火"
+      },
+      {
+        "index": 28,
+        "pair": "庚申",
+        "legacy": "火",
+        "corrected": "木"
+      }
+    ],
+    "prior_files_impacted": [
+      "P180",
+      "P181",
+      "P182",
+      "P183"
+    ],
+    "prior_unchanged_key_cases": [
+      "庚年m11子=戊子火六",
+      "庚年m9子=丙戌土五",
+      "庚年m10子=丁亥土五"
+    ],
+    "interpretation": "Preserve previous code as provenance; do not claim full-map accuracy of old checks"
+  },
+  "cases": [
+    {
+      "id": "KONG193",
+      "y": "庚",
+      "m": 11,
+      "h": "子",
+      "printed": "土五局",
+      "printedMale": "陽男",
+      "webMale": "陽男",
+      "sourceImage": 193,
+      "birthCertainty": "C2",
+      "computed": {
+        "ming": "子",
+        "shen": "子",
+        "palace": "戊子",
+        "nayinIndex": 12,
+        "element": "火",
+        "ju": "火六局",
+        "maleClass": "陽男"
+      },
+      "agreement": false
+    },
+    {
+      "id": "ZILU194",
+      "y": "癸",
+      "m": 9,
+      "h": "寅",
+      "printed": "木三局",
+      "printedMale": "陰男",
+      "webMale": "陽男",
+      "sourceImage": 194,
+      "birthCertainty": "C2",
+      "computed": {
+        "ming": "申",
+        "shen": "子",
+        "palace": "庚申",
+        "nayinIndex": 28,
+        "element": "木",
+        "ju": "木三局",
+        "maleClass": "陰男"
+      },
+      "agreement": true
+    },
+    {
+      "id": "YAN194",
+      "y": "辛",
+      "m": 4,
+      "h": "卯",
+      "printed": "木三局",
+      "printedMale": "陰男",
+      "webMale": "陽男",
+      "sourceImage": 194,
+      "birthCertainty": "C2",
+      "computed": {
+        "ming": "寅",
+        "shen": "申",
+        "palace": "庚寅",
+        "nayinIndex": 13,
+        "element": "木",
+        "ju": "木三局",
+        "maleClass": "陰男"
+      },
+      "agreement": true
+    }
+  ],
+  "source_images": {
+    "73": "original Ming AnMing start/clock rule visibly readable",
+    "85": "original 木三水二 bureau",
+    "86": "original 火六土五 bureau",
+    "193": "Ming 孔仲尼 C2 birth and known 土五",
+    "194": "Ming 子路 顏亞聖 two yin wood3 examples; web wrongly transcribes 阳男",
+    "target193": {
+      "book": 2,
+      "page": 64
+    },
+    "target194": {
+      "book": 2,
+      "page": 65
+    },
+    "highres2000_193": "NOT_RETRIEVED"
+  },
+  "edition_branches": {
+    "A": "葉氏書林/南陽堂較梓，潘希尹補輯，七卷，紅葉山文庫子060-0001",
+    "B": "金陵益軒唐謙梓，陳道校，全集，獨立傳本",
+    "C": "1607年續道藏三卷紫微斗數",
+    "D": "黃胤錫俗傳唐本；實物未核",
+    "E": "現代LFDSK計算軟件圖"
+  },
+  "actual_source_gate": {
+    "ink73_ankin": true,
+    "ink_five_tiger": false,
+    "ink_nayin": false,
+    "plate193_highres_birth": false,
+    "plate193_highres_palaces": false,
+    "calendar_month_register": false
+  },
+  "limitations": {
+    "historical_intraprint_contradiction": "UNPROVEN_REQUIRES_MORE_ORIGINAL_INK",
+    "controls": "NONBLIND_C2",
+    "old_code_30_pair_reference": "FIVE_ELEMENT_MISMATCHES_FOUND",
+    "E3_real_independent_births": 0,
+    "remote_CI": "NOT_RUN",
+    "Node_CLI": "NOT_RUN"
+  }
+}
