@@ -1,0 +1,133 @@
+{
+  "id": "P163_1688_OFFICIAL_ALMANAC_CATALOG_AND_YEAR_CONST_NOGO",
+  "date": "2026-11-21",
+  "grade": "E1_EXACT_FRACTION_E2_CATALOG_FOUND_NO_ORIGINAL_SOLAR_TERM_INK",
+  "bibliographic_targets": [
+    {
+      "target_id": "KX27_BI_01",
+      "work": "大清康熙二十七年歲次戊辰時憲曆一卷",
+      "year": 1688,
+      "edition": "清康熙刻本",
+      "repository": "故宮博物院圖書館",
+      "url": "https://www.guoxuedashi.com/shumu/gj-1915042id.html",
+      "has_print_page_image": false,
+      "precise_xiaoman_time_verified": false
+    },
+    {
+      "target_id": "KX27_BI_02",
+      "work": "大清康熙二十七年歲次戊辰時憲曆一卷",
+      "year": 1688,
+      "edition": "清康熙間内府朱墨抄本",
+      "repository": "UNKNOWN_IN_THIS_CATALOG_RECORD",
+      "url": "https://www.guoxuedashi.com/shumu/186828b.html",
+      "has_print_page_image": false,
+      "precise_xiaoman_time_verified": false
+    },
+    {
+      "target_id": "KX27_BI_03",
+      "work": "大清康熙二十七年七政經緯躔度時憲曆一卷",
+      "year": 1688,
+      "edition": "清康熙間刻本",
+      "repository": "UNKNOWN_IN_THIS_CATALOG_RECORD",
+      "url": "https://www.guoxuedashi.com/shumu/186829x.html",
+      "has_print_page_image": false,
+      "precise_xiaoman_time_verified": false
+    }
+  ],
+  "bibliography_pdf": "https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf",
+  "pdf_screenshot_attempt": "HTTP400 >21MB; no text glyphs visually verified",
+  "sources": [
+    {
+      "kind": "qing_metrical_later_text",
+      "url": "https://www.shidianguji.com/zh/book/LS0025/chapter/1kt95emlyt7ac",
+      "epoch": "康熙二十三年甲子天正冬至",
+      "official_year_days": "365.2421875"
+    },
+    {
+      "kind": "taiyi_source_text",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第697卷",
+      "year_days": "365.2425",
+      "epoch_name": "康熙二十三上元甲子"
+    },
+    {
+      "kind": "taiyi_example_text",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第698卷",
+      "post_term_day_fen": 80000,
+      "post_term_days": 8
+    },
+    {
+      "kind": "calendar_day",
+      "url": "https://ctext.org/date.pl?entityid=651619&if=gb&month=4&year=27",
+      "xiaoman_civil": "1688-05-20",
+      "xinwei": "1688-05-28"
+    }
+  ],
+  "historical_regime_note": {
+    "source": "https://www.shidianguji.com/zh/book/NGJ892412000003518227962/chapter/1lqtqqlssrxus",
+    "modern_edition": "汪曰楨《古今推步諸術考》清咸豐時期回顧",
+    "qings": "1645-1665前編;1666-1669大統法;1670起恢復前編;1688前編時憲",
+    "proof_from_1688_original": false
+  },
+  "quantities": {
+    "taiyi_year": "365.2425",
+    "official_year": "365.2421875",
+    "delta_days": "0.0003125",
+    "delta_seconds_per_year": 27,
+    "delta_seconds_five_years": 135,
+    "delta_seconds_ten_mean_steps": "11.25",
+    "combined_seconds": "146.25",
+    "digital_xiaoman_fen": "1522843.75",
+    "formally_expected_xiaoman_fen": "1521843.75",
+    "typo_max_correction_days": "0.1",
+    "source_720_rem": "190.041875",
+    "original_eight_days_preserved": true,
+    "integer_policy": "FLOOR_CONDITIONAL_NOT_VERIFIED"
+  },
+  "precise_scenarios": [
+    {
+      "id": "DIGITAL_8",
+      "rem": "190.041875",
+      "integer": 190
+    },
+    {
+      "id": "QING_YEAR_8",
+      "rem": "190.0403125",
+      "integer": 190
+    },
+    {
+      "id": "QING_YEAR_PLUS_10_MEAN_TERMS",
+      "rem": "190.0401822916666667",
+      "integer": 190
+    },
+    {
+      "id": "DIGITAL_SMALLMAN_REPAIRED_8",
+      "rem": "189.941875",
+      "integer": 189
+    },
+    {
+      "id": "DIGITAL_SMALLMAN_REPAIRED_AND_QING_METROLOGY_8",
+      "rem": "189.9401822916666667",
+      "integer": 189
+    }
+  ],
+  "no_go_scope": {
+    "fixed": "epoch 133235450 fen, period 720 day, 8 post days, floor rounding, only permitted changes small-man 1000 fen and (5+10/24) official-year coefficient",
+    "result": "cannot obtain 188",
+    "needed_shift_to_enter_188_floor_days": "greater than 1.041875",
+    "max_permitted_shift_days": "0.1016927083333333"
+  },
+  "date_count_hypothesis": {
+    "term": "1688-05-20",
+    "birth": "1688-05-28",
+    "date_difference": 8,
+    "exclusively_between_days": 7,
+    "meaning_of_post_day_in_original": "NOT_VERIFIED",
+    "P162_elapsed24h_clock": "DOWNGRADED_TO_SYNTHETIC_SENSITIVITY_ONLY"
+  },
+  "E3_blind_historical_real_person": 0,
+  "E4": "OPEN",
+  "E5": "OPEN",
+  "S1_1688_official_term_time": "UNKNOWN",
+  "S1_G_small_man_glyph": "UNKNOWN",
+  "P164": "target 1688 printed/annotated almanac Xiaoman exact original inc day/hour/刻 and isolate source version"
+}
