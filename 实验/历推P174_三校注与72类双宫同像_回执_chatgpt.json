@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "checks": 512,
+  "inputs": 144,
+  "distinct_double_palace_outputs": 72,
+  "preimages_each": 2,
+  "cases": [
+    {
+      "id": "ZJ1",
+      "source_year": "癸丑",
+      "month": 9,
+      "day": 9,
+      "original_hour_annotated": "戌",
+      "revised_chart_hour_annotated": "寅",
+      "original_conditional_prediction": "子/申",
+      "revised_conditional_prediction": "申/子",
+      "printed_ink_output": "NOT_READ",
+      "named_person": "NOT_IDENTIFIED"
+    },
+    {
+      "id": "ZJ2",
+      "source_year": "戊辰",
+      "month": 10,
+      "day": 18,
+      "original_hour_annotated": "卯",
+      "revised_chart_hour_annotated": "午",
+      "original_conditional_prediction": "申/寅",
+      "revised_conditional_prediction": "巳/巳",
+      "printed_ink_output": "NOT_READ",
+      "named_person": "NOT_IDENTIFIED"
+    },
+    {
+      "id": "ZJ3",
+      "source_year": "丙辰",
+      "month": 10,
+      "day": 28,
+      "original_hour_annotated": "丑",
+      "revised_chart_hour_annotated": "子",
+      "original_conditional_prediction": "戌/子",
+      "revised_conditional_prediction": "亥/亥",
+      "printed_ink_output": "NOT_READ",
+      "named_person": "NOT_IDENTIFIED"
+    }
+  ],
+  "ancient_named_blinded_E3": 0,
+  "source_caveat": "disclosed, modern collation; not printed image or blind proof",
+  "source_blob_sha": "c64613fefd586d1dee31d7c762906f4644b6fdc0",
+  "execution": "GitHub fetched source / direct V8 testP174()",
+  "node_cli": "NOT_RUN",
+  "remote_CI": "NOT_RUN",
+  "evidence": "E1 math + E2 modern editorial annotations; original image NOT_READ, E3=0",
+  "urls": {
+    "modern": "https://shixingji.club/public/ziweidoushujielan",
+    "mirror_not_independent": "https://tianjihq.com/zh-TW/learn/books/ziwei-jielan/135",
+    "other_book_printed_index": "https://sndmp.com/library/quanshu/scan"
+  }
+}
