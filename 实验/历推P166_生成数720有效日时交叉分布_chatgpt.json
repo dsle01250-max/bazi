@@ -1,0 +1,131 @@
+{
+  "id": "P166_GENERATOR_INPUT_SIX_VALUES_X_FOUR_COUNTING_RULES",
+  "date": "2026-11-21",
+  "source_type": "E1_FORMAL_TRAINING_EXAMPLES_E2_NOT_E3",
+  "input": "60 sexagenary days x 12 valid Chinese two-hour periods, 五鼠遁",
+  "generator_G": "stem/branch TaiXuan 9..4, NaYin shengcheng {water7 fire9 wood11 metal13 earth15}",
+  "generator_T": "stem/branch/NaYin all five-element shengcheng {water7 fire9 wood11 metal13 earth15}",
+  "common_terms": {
+    "heaven_earth": 55,
+    "modulus": 60,
+    "nayin_standard_pairs": 30
+  },
+  "count_rule_names": [
+    "FE:j+n",
+    "FI:j+n-1",
+    "RE:j-n",
+    "RI:j-n+1"
+  ],
+  "cases": [
+    {
+      "source": "G698",
+      "date": "辛未",
+      "hour": "庚寅",
+      "G_components": [
+        30,
+        26,
+        55
+      ],
+      "G_n": 51,
+      "T_components": [
+        43,
+        35,
+        55
+      ],
+      "T_n": 13,
+      "attested": "壬戌",
+      "unique_8_model": "G_TAIXUAN_MIXED/FE"
+    },
+    {
+      "source": "T_NGJ19",
+      "date": "甲子",
+      "hour": "丙寅",
+      "G_components": [
+        31,
+        23,
+        55
+      ],
+      "G_n": 49,
+      "T_components": [
+        31,
+        29,
+        55
+      ],
+      "T_n": 55,
+      "attested": "庚午",
+      "unique_8_model": "T_FIVE_ELEMENTS/RI"
+    }
+  ],
+  "domain": {
+    "total": 720,
+    "residues_same": 1,
+    "residues_different": 719,
+    "same_case": [
+      "甲子日甲子时"
+    ],
+    "raw_delta_TminusG_min": 0,
+    "raw_delta_TminusG_max": 33,
+    "raw_delta_distribution": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 2,
+      "4": 5,
+      "5": 2,
+      "6": 9,
+      "7": 7,
+      "8": 16,
+      "9": 15,
+      "10": 17,
+      "11": 22,
+      "12": 20,
+      "13": 32,
+      "14": 28,
+      "15": 38,
+      "16": 35,
+      "17": 41,
+      "18": 50,
+      "19": 54,
+      "20": 60,
+      "21": 52,
+      "22": 47,
+      "23": 37,
+      "24": 30,
+      "25": 23,
+      "26": 22,
+      "27": 8,
+      "28": 7,
+      "29": 8,
+      "30": 4,
+      "31": 8,
+      "32": 6,
+      "33": 10
+    }
+  },
+  "metadata": {
+    "other_witness": "太乙數統宗大全 第六冊",
+    "holding": "National Library of Korea",
+    "edition": "上海江左書林石印本1923",
+    "scan_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/CNTS-00047996889_6_太乙數統宗大全._卷1-6-_稽羅_重訂.pdf",
+    "scan_target_glyphs_verified": false,
+    "pdf_text_ocr_uncertain": true,
+    "other_witness_new_independent_numeric_case": false
+  },
+  "constraints": {
+    "third_ancient_independent_numeric_target": 0,
+    "E3_real_blind_chart": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "official1688_xiaoman": "CATALOG_ONLY",
+    "Ming1583_term": null,
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ]
+  },
+  "tests": {
+    "local_complete_script_5_tests_pass": true,
+    "github_remote_CI_executed": false
+  }
+}
