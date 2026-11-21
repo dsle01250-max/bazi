@@ -1,0 +1,231 @@
+{
+  "id": "P170_HUANG_TIANZHENG_T_2SHIFT_CONDITIONAL_ISOMORPHISM",
+  "date": "2026-11-21",
+  "research_scope": "月卦模64; 天正子月与寅正月为不同相位零点",
+  "sources": [
+    {
+      "title": "萧吉《五行大义》卷四三元律",
+      "url": "https://www.shidianguji.com/book/CADAL01025957/chapter/1l3dfsd3iq9es",
+      "statement": "周以建子月为天正；殷建丑为地正；夏建寅为人正",
+      "evidence": "E2_WEB_TRANSCRIPTION"
+    },
+    {
+      "title": "黄宗羲《易学象数论》卷六〈月卦〉",
+      "url": "https://zh.wikisource.org/wiki/易學象數論_(四庫全書本)/卷6",
+      "statement": "就流年卦次从天正起加入所求之月，以64除",
+      "evidence": "E2_DIGITAL_TEXT_NOT_INK"
+    },
+    {
+      "title": "《太乙统宗宝鉴》卷十九〈明百六数行月卦之术〉",
+      "url": "https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i",
+      "statement": "流年卦+天盘盈差二+自正月建为始",
+      "evidence": "E2_DIGITAL_TEXT_NOT_INK"
+    },
+    {
+      "title": "G《古今图书集成》478 page39",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/39",
+      "statement": "原版thumb已看, 目标三/十木/水不能确核",
+      "evidence": "PRINT_TARGET_NOT_LEGIBLE"
+    },
+    {
+      "title": "韩国国图馆藏1923江左书林石印本第六册",
+      "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047996889_6_太乙數統宗大全._卷1-6-_稽羅_重訂.pdf",
+      "statement": "完整PDF16.49MB web screen HTTP400; container.download失败",
+      "evidence": "NO_PRINT_TARGET_SCAN"
+    }
+  ],
+  "hypotheses": {
+    "T": "(annual+2+summer_month)%64; summer_month=1 -> 寅",
+    "H_CONTINUOUS_INCLUSIVE": "(annual+month_ordinal_from_prior_zi_inclusive)%64, ordinal=summer_month+2; keep same prior Tianzheng through next 子/丑; conditional not proved source",
+    "H_CONTINUOUS_EXCLUSIVE": "(annual+summer_month+1)%64; negative control",
+    "H_RESET_FIXED_ANNUAL": "month_ordinal=summer_month+2 for 1..10, 1/2 for 11/12; fixed annual base; not attributed to Huang",
+    "unknown_parameters": [
+      "historical Tianzheng inclusive vs exclusive",
+      "whether 天正 resets at 子",
+      "annual hex rollover when 天正 arrives",
+      "intercalary months repeat or advance index",
+      "zero remainder (0->64) source policy",
+      "月建是否按节气分月"
+    ]
+  },
+  "full_enum": {
+    "annual_inputs": 64,
+    "months": 12,
+    "total": 768,
+    "T_eq_H_continuous_inclusive": 768,
+    "T_eq_H_continuous_exclusive": 0,
+    "T_eq_H_reset_fixed_annual": 640,
+    "T_ne_H_reset_fixed_annual": 128
+  },
+  "public_T_age30": {
+    "annual_hex_index": 31,
+    "annual_hex": "咸",
+    "month_rows": [
+      {
+        "month": 1,
+        "month_branch": "寅",
+        "tianzheng_continuous_ordinal": 3,
+        "T_remainder": 34,
+        "T_hex": "大壯",
+        "H_keep_remainder": 34,
+        "H_reset_remainder": 34,
+        "H_reset_hex": "大壯",
+        "same_if_reset": true
+      },
+      {
+        "month": 2,
+        "month_branch": "卯",
+        "tianzheng_continuous_ordinal": 4,
+        "T_remainder": 35,
+        "T_hex": "晉",
+        "H_keep_remainder": 35,
+        "H_reset_remainder": 35,
+        "H_reset_hex": "晉",
+        "same_if_reset": true
+      },
+      {
+        "month": 3,
+        "month_branch": "辰",
+        "tianzheng_continuous_ordinal": 5,
+        "T_remainder": 36,
+        "T_hex": "明夷",
+        "H_keep_remainder": 36,
+        "H_reset_remainder": 36,
+        "H_reset_hex": "明夷",
+        "same_if_reset": true
+      },
+      {
+        "month": 4,
+        "month_branch": "巳",
+        "tianzheng_continuous_ordinal": 6,
+        "T_remainder": 37,
+        "T_hex": "家人",
+        "H_keep_remainder": 37,
+        "H_reset_remainder": 37,
+        "H_reset_hex": "家人",
+        "same_if_reset": true
+      },
+      {
+        "month": 5,
+        "month_branch": "午",
+        "tianzheng_continuous_ordinal": 7,
+        "T_remainder": 38,
+        "T_hex": "睽",
+        "H_keep_remainder": 38,
+        "H_reset_remainder": 38,
+        "H_reset_hex": "睽",
+        "same_if_reset": true
+      },
+      {
+        "month": 6,
+        "month_branch": "未",
+        "tianzheng_continuous_ordinal": 8,
+        "T_remainder": 39,
+        "T_hex": "蹇",
+        "H_keep_remainder": 39,
+        "H_reset_remainder": 39,
+        "H_reset_hex": "蹇",
+        "same_if_reset": true
+      },
+      {
+        "month": 7,
+        "month_branch": "申",
+        "tianzheng_continuous_ordinal": 9,
+        "T_remainder": 40,
+        "T_hex": "解",
+        "H_keep_remainder": 40,
+        "H_reset_remainder": 40,
+        "H_reset_hex": "解",
+        "same_if_reset": true
+      },
+      {
+        "month": 8,
+        "month_branch": "酉",
+        "tianzheng_continuous_ordinal": 10,
+        "T_remainder": 41,
+        "T_hex": "損",
+        "H_keep_remainder": 41,
+        "H_reset_remainder": 41,
+        "H_reset_hex": "損",
+        "same_if_reset": true
+      },
+      {
+        "month": 9,
+        "month_branch": "戌",
+        "tianzheng_continuous_ordinal": 11,
+        "T_remainder": 42,
+        "T_hex": "益",
+        "H_keep_remainder": 42,
+        "H_reset_remainder": 42,
+        "H_reset_hex": "益",
+        "same_if_reset": true
+      },
+      {
+        "month": 10,
+        "month_branch": "亥",
+        "tianzheng_continuous_ordinal": 12,
+        "T_remainder": 43,
+        "T_hex": "夬",
+        "H_keep_remainder": 43,
+        "H_reset_remainder": 43,
+        "H_reset_hex": "夬",
+        "same_if_reset": true
+      },
+      {
+        "month": 11,
+        "month_branch": "子",
+        "tianzheng_continuous_ordinal": 13,
+        "T_remainder": 44,
+        "T_hex": "姤",
+        "H_keep_remainder": 44,
+        "H_reset_remainder": 32,
+        "H_reset_hex": "恆",
+        "same_if_reset": false
+      },
+      {
+        "month": 12,
+        "month_branch": "丑",
+        "tianzheng_continuous_ordinal": 14,
+        "T_remainder": 45,
+        "T_hex": "萃",
+        "H_keep_remainder": 45,
+        "H_reset_remainder": 33,
+        "H_reset_hex": "遯",
+        "same_if_reset": false
+      }
+    ],
+    "source_observed": {
+      "寅": "大壯",
+      "卯": "晉"
+    },
+    "formal_prediction_not_attested": {
+      "亥": "夬",
+      "子": "姤",
+      "丑": "萃"
+    },
+    "reset_countermodel": {
+      "子": "恆",
+      "丑": "遯"
+    }
+  },
+  "validation": {
+    "local_complete_python_unittest": "9/9 PASS",
+    "independent_JS_all_768": "PASS",
+    "github_remote_CI": "NOT_RUN",
+    "target_original_glyphs": "NOT_VERIFIED"
+  },
+  "evidence_gates": {
+    "third_independent_ancient_case": 0,
+    "E3_independent_real_natal": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "G188_vs190": "UNRESOLVED",
+    "official1688_xiaoman": "CATALOG_ONLY",
+    "official1583_term": null,
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ]
+  }
+}
