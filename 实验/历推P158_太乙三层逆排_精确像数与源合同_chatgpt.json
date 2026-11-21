@@ -1,0 +1,132 @@
+{
+  "id": "P158_TAIYI_INVERSE_IDENTIFIABILITY",
+  "date": "2026-11-21",
+  "source": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第698卷",
+  "source_scan": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/37",
+  "evidence_class": "E1_COMPUTATION_E2_UNPROOFREAD_TRANSCRIPTION",
+  "original_glyphs_verified": false,
+  "common": {
+    "known": [
+      "year_branch_y",
+      "day_branch_d",
+      "direction_sigma",
+      "source_edition",
+      "calendar_adapter",
+      "earth_branch_orientation"
+    ],
+    "unknown": [
+      "month_branch_m",
+      "hour_branch_h"
+    ],
+    "modulo": 12,
+    "zero": "子",
+    "earth_direction": "forward"
+  },
+  "models": {
+    "T": {
+      "ming": "(y+sigma*(h-m))%12",
+      "shen": "(y+sigma*(d-m))%12",
+      "inverse_month": "(d-sigma*(S-y))%12",
+      "inverse_hour": "(m+sigma*(M-y))%12",
+      "matrix_det_mod12": 1
+    },
+    "G": {
+      "ming": "(m+sigma*(h-y))%12",
+      "shen": "(d-sigma*(h-m))%12",
+      "plus_condition": "C=(M+y)%12;2*m=C+S-d mod12",
+      "minus_condition": "M+S=y+d mod12;2*m=C+M-y mod12",
+      "involution": "m'=m+6,h'=h+6"
+    }
+  },
+  "heaven": "H(x)=(m+h-x)%12; C=H(0)",
+  "palaces": [
+    "命宫",
+    "兄弟",
+    "妻妾",
+    "男女",
+    "财帛",
+    "田宅",
+    "官禄",
+    "婢仆",
+    "疾厄",
+    "福德",
+    "相貌",
+    "父母"
+  ],
+  "class_counts": {
+    "sky_only": {
+      "unique": 12,
+      "cases_each": 12
+    },
+    "T_both": {
+      "unique": 144,
+      "cases_each": 1
+    },
+    "T_sky_and_both": {
+      "unique": 144,
+      "cases_each": 1
+    },
+    "G_plus_both": {
+      "unique": 72,
+      "cases_each": 2
+    },
+    "G_plus_sky_and_both": {
+      "unique": 72,
+      "cases_each": 2
+    },
+    "G_minus_both": {
+      "unique": 12,
+      "cases_each": 12
+    },
+    "G_minus_sky_and_both": {
+      "unique": 72,
+      "cases_each": 2
+    }
+  },
+  "exact_cases_checked": 41472,
+  "proof": "gcd(2,12)=2; no inverse of 2 mod12",
+  "synthetic_public_G1": {
+    "year": "戊辰",
+    "day": "辛未",
+    "sigma": -1,
+    "source_month": "巳",
+    "source_hour": "寅",
+    "sky_constant": "未",
+    "ming": "未",
+    "shen": "辰",
+    "G_inverse_candidates": [
+      [
+        "巳",
+        "寅"
+      ],
+      [
+        "亥",
+        "申"
+      ]
+    ],
+    "T_ming_shen_inverse": [
+      [
+        "未",
+        "辰"
+      ]
+    ],
+    "T_implied_sky": "亥",
+    "T_sky_matches_original": false
+  },
+  "pre_registered_status": {
+    "E3_independent_historical_real_charts": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "G_ji_si_glyph": "UNVERIFIED",
+    "T_day_zi_wu": "UNVERIFIED",
+    "T_polarity_anchor": "YEAR_HYPOTHESIS",
+    "G_polarity_anchor": "DAY_TEXT_ATTESTED",
+    "not_a_blind_sample": true
+  },
+  "P159_priority": [
+    "historically dated complete natal charts with independent printed result",
+    "predeclared verification of two G inverse candidates",
+    "sky-to-earth anchor plus both houses",
+    "source-edition and time-boundary controls"
+  ]
+}
