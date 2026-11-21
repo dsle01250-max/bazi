@@ -1,0 +1,123 @@
+{
+  "id": "P171_MONTH_LUNATION_LEAP_AND_TIANZHENG_YEAR_RESET",
+  "date": "2026-11-21",
+  "source_status": "E1_FINITE_TEST_E2_DIGITAL_TEXT_NOT_ORIGINAL_PRINT",
+  "literature": [
+    {
+      "title": "太乙統宗寶鑑卷十九",
+      "uri": "https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i",
+      "statement": "月卦按正月建寅、月月加一至十二月终；无该段闰月说明",
+      "level": "E2"
+    },
+    {
+      "title": "易學象數論卷六 太一命法卦限",
+      "uri": "https://zh.wikisource.org/wiki/易學象數論_(四庫全書本)/卷6",
+      "statement": "月卦就流年卦从天正起；月建决定动爻；无该段闰月与年界细则",
+      "level": "E2"
+    },
+    {
+      "title": "中国科学院紫金山天文台历书科普",
+      "uri": "https://www.pmo.cas.cn/xwdt2019/kpdt2019/202203/t20220317_6399980.html",
+      "statement": "现行阴阳历闰月、无中气等规则；不能直接回推古历",
+      "level": "MODERN_CONTEXT_ONLY"
+    }
+  ],
+  "math_boundary": {
+    "T": "(q+2+m) mod64",
+    "H_reset": "(q_new + m-10) mod64 for m11,m12",
+    "delta_requirement": "(q_new-q_old) ≡ 12 mod64",
+    "all_annual_bases": 64,
+    "all_boundary_months": 2,
+    "total_checked_for_each_delta": 128,
+    "delta_search_0_63_matches": [
+      {
+        "delta": 12,
+        "count": 128
+      }
+    ],
+    "delta0_matches": 0,
+    "delta1_matches": 0,
+    "delta12_matches": 128
+  },
+  "math_leap": {
+    "policy_R": "named lunar month label repeated on intercalary month, regular later months keep normal ordinal",
+    "policy_A": "each physical new lunation advances phase count; later regular months shift +1",
+    "base_inputs": 64,
+    "leap_after_regular_month_positions": 12,
+    "month_instances_per_position": 13,
+    "total": 9984,
+    "same": 4992,
+    "different": 4992,
+    "by_position": {
+      "1": 768,
+      "2": 704,
+      "3": 640,
+      "4": 576,
+      "5": 512,
+      "6": 448,
+      "7": 384,
+      "8": 320,
+      "9": 256,
+      "10": 192,
+      "11": 128,
+      "12": 64
+    },
+    "example_q31_leap6": {
+      "regular6": {
+        "R": 39,
+        "A": 39
+      },
+      "intercalary6": {
+        "R": 39,
+        "A": 40
+      },
+      "regular7": {
+        "R": 40,
+        "A": 41
+      }
+    },
+    "historical_attestation": false
+  },
+  "critical_types": [
+    "lunar_month_label",
+    "is_intercalary",
+    "physical_lunation_ordinal",
+    "solar_jie_month_branch",
+    "annual_hex_base",
+    "age_boundary",
+    "mod64_result"
+  ],
+  "unresolved": [
+    "Does 黄宗羲 天正含首?",
+    "Does new 建子 reset month ordinal?",
+    "Does annual hex base change on 建子?",
+    "Does intercalary month increment or repeat?",
+    "How is 月建 defined in T vs H for intercalary month?",
+    "Remainder 0→64 ancient policy?",
+    "Original-print glyphs G/T/1923 not readable"
+  ],
+  "observed_ancient_numeric_month_examples": [
+    "T age30 annual q31 正月34大壮",
+    "T age30 二月35晋"
+  ],
+  "third_ancient_leap_or_zi_chou_numeric_example": 0,
+  "tests": {
+    "independent_python_census": "PASS",
+    "independent_js_census": "PASS",
+    "new_repo_script_full_run": false,
+    "remote_ci": false
+  },
+  "carry": {
+    "E3_independent_real_natal": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "G188_190": "UNRESOLVED",
+    "official1688_xiaoman": "CATALOG_ONLY",
+    "official1583_term": null,
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ]
+  }
+}
