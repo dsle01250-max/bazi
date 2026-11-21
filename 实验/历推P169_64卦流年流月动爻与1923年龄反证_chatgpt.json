@@ -1,0 +1,124 @@
+{
+  "id": "P169_DUAL_MODULI_60_64_AND_TWO_YAO_CLOCKS",
+  "date": "2026-11-21",
+  "input_source": "T 太乙統宗寶鑑 卷19 E2 digital transcription public example",
+  "original_print_target_verified": false,
+  "reconstruction": {
+    "pillars": [
+      "甲戌",
+      "辛未",
+      "甲子",
+      "丙寅"
+    ],
+    "values": [
+      35,
+      43,
+      31,
+      29
+    ],
+    "day_hour": {
+      "sum": 115,
+      "modulus": 60,
+      "remainder": 55,
+      "received": "庚午",
+      "rule": "REVERSE_INCLUSIVE"
+    },
+    "four": {
+      "sum": 138,
+      "plus55": 193,
+      "modulus": 64,
+      "remainder": 1,
+      "natal_hex": "乾"
+    },
+    "major30": {
+      "start": "巳",
+      "first_dwell": 4,
+      "step": 10,
+      "result": "申宫第6年"
+    },
+    "minor30": "卯宫",
+    "minor31": "寅宫",
+    "age20_major": "未宫第6年",
+    "age31_major": "申宫第7年",
+    "year_hex30": {
+      "calculation": "(1+30) mod 64",
+      "ordinal": 31,
+      "name": "咸"
+    },
+    "month_hex30": {
+      "formula": "(31+2+month_index) mod64; month=1 is 正月",
+      "examples": [
+        {
+          "m": 1,
+          "n": 34,
+          "name": "大壮"
+        },
+        {
+          "m": 2,
+          "n": 35,
+          "name": "晋"
+        }
+      ],
+      "unobserved_m3_to_m12": [
+        "明夷",
+        "家人",
+        "睽",
+        "蹇",
+        "解",
+        "损",
+        "益",
+        "夬",
+        "姤",
+        "萃"
+      ]
+    },
+    "two_yao_clocks": {
+      "annual_palace_branch": "申",
+      "annual_palace_index0_from_zi": 8,
+      "annual_line": "九五",
+      "life_natal_乾_age30": "九四第3年",
+      "life_乾_age54": "上九第9年",
+      "life_from_age55": "姤初六"
+    },
+    "source_qa": {
+      "T_web_transcript": "31 咸 and age30 申宫第六年, 30 卯",
+      "T_web_internal_candidate": "前段三十一即得遁 may be 三十三; 姤初六後住九年 conflicts with 陰爻六年, original ink unknown",
+      "Huang_Zongxi_month": "月卦句不显式写T盈差二，天正起点是否吸收偏置未知，不能断为零",
+      "G_ink": "p38/39 thumb only 1920, target words still unreadable",
+      "Korea_1923": "age20 vs 申宫第6年 -> same model predicts age30; OCR has age31 minor 寅; image not verified"
+    },
+    "candidate_emendations": [
+      {
+        "hypothesis": "change age二十 to 三十",
+        "corrects_major": true,
+        "requires_ink": true
+      },
+      {
+        "hypothesis": "change major申 to 未, if retaining age20",
+        "corrects_major": true,
+        "requires_ink": true
+      }
+    ],
+    "age_31_ocr_is_not_independent_E3": true
+  },
+  "validation": {
+    "local_python_12_tests": "PASS",
+    "repo_script": "NOT_EXECUTED_AFTER_PUSH",
+    "remoteCI": "NOT_EXECUTED"
+  },
+  "archive": {
+    "E1": true,
+    "E2": "TEXT_LEVEL_ONLY",
+    "E3_independent_real_natal": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "official1688": "CATALOG_ONLY",
+    "official1583": "NULL",
+    "G188_vs190": "UNRESOLVED",
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ]
+  }
+}
