@@ -1,0 +1,22 @@
+"use strict";
+// P183 ChatGPT-Web 2026-11-22. Ming 193 birth line is a PROVISIONAL 1000px image reading, not certified ink.
+const ST="甲乙丙丁戊己庚辛壬癸",BR="子丑寅卯辰巳午未申酉戌亥",NA=["金","火","木","土","金","火","水","土","金","木","水","土","火","木","水","金","火","木","土","金","火","水","土","木","火","水","木","土","火","水"],TIGER=[2,4,6,8,0,2,4,6,8,0],JUS={金:"金四局",木:"木三局",水:"水二局",火:"火六局",土:"土五局"};
+const mod=(x,n)=>((x%n)+n)%n;
+function gzIndex(a,b){const i=ST.indexOf(a),j=BR.indexOf(b);for(let n=0;n<60;n++)if(n%10===i&&n%12===j)return n;throw Error("INVALID_GANZHI")}
+function chart(y,m,h,d=1){let yi=ST.indexOf(y),hi=BR.indexOf(h);if(yi<0||hi<0||m<1||m>12||!Number.isInteger(m)||d<1||d>30||!Number.isInteger(d))throw Error("BAD_CHART_INPUT");let mi=mod(m+1-hi,12),si=mod(m+1+hi,12),st=ST[mod(TIGER[yi]+mod(mi-2,12),10)],el=NA[Math.floor(gzIndex(st,BR[mi])/2)];return {y,m,h,d,ming:BR[mi],shen:BR[si],ming_ganzhi:st+BR[mi],ju:JUS[el]}}
+function gate(x){for(let k of ["same_ming_193_birth_glyph_ink_verified","original_juan3_formula_ink_verified","month_build_register_fixed","hour_glyph_ink_verified"])if(x[k]!==true)throw Error("BLOCKED:"+k);return true}
+function runP183(){let n=0;const eq=(a,b,s)=>{if(a!==b)throw Error("P183_FAIL "+s+" "+JSON.stringify(a)+" != "+JSON.stringify(b));n++};
+ const sources={M193:{source:"MING_NANYANG_7VOL_VOL6_IMAGE193",url:"https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-193.jpg",source_kind:"derived 1000x934 facsimile",confirmed:["孔仲尼之命","陽男","土五局"],birth_field_candidate:"庚戌年十一月初一子時",original_birth_glyph_status:"PROVISIONAL_NOT_INDEPENDENTLY_READ_HIGH_RES",palace:"UNREAD"},R3:{source:"MING_NANYANG_7VOL_VOL3_DIGITAL_TRANSCRIPTION",url:"https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh",rules:"寅起正月，逆安命顺安身，乙庚戊寅，六十花甲纳音",original_ink:"NOT_DIRECTLY_CHECKED"},H25:{source:"KOREA_YIZHAI_YIGAO_VOL25_ELECTRONIC",url:"https://zh.wikisource.org/zh-hant/頤齋遺稿/卷二十五",quote:"俗傳唐本陳希夷紫微斗數，庚戌十一月初一日子時生，夏正十一月建子",same_impression_as_M193:"UNPROVEN"}};
+ const h=chart("庚",11,"子"),xu=chart("庚",9,"子"),m10=chart("庚",10,"子"),hc=chart("庚",11,"丑");
+ for(const [p,mi,shen,gz,ju] of [[h,"子","子","戊子","火六局"],[xu,"戌","戌","丙戌","土五局"],[m10,"亥","亥","丁亥","土五局"],[hc,"亥","丑","丁亥","土五局"]]){eq(p.ming,mi,"ming");eq(p.shen,shen,"shen");eq(p.ming_ganzhi,gz,"palace");eq(p.ju,ju,"ju")}
+ eq(sources.M193.confirmed[2],"土五局","visible ju");eq(sources.H25.same_impression_as_M193,"UNPROVEN","unknown stemma");
+ const m11hours=[...BR].filter(b=>chart("庚",11,b).ju==="土五局"),ziMonths=Array.from({length:12},(_,i)=>i+1).filter(m=>chart("庚",m,"子").ju==="土五局"),palaces=[...BR].filter(b=>chart("庚",mod(BR.indexOf(b)-2,12)+1,"子").ju==="土五局");
+ eq(m11hours.join(","),"丑,寅,酉,戌","month11 hours");eq(ziMonths.join(","),"1,2,9,10","zi months");eq(palaces.join(","),"寅,卯,戌,亥","geng earth ming palaces");
+ let soil=0,outputs=new Map();for(let m=1;m<=12;m++)for(let hh of BR){let p=chart("庚",m,hh),k=p.ming+"/"+p.shen;soil+=p.ju==="土五局";outputs.set(k,(outputs.get(k)||0)+1);const dual=chart("庚",mod(m+5,12)+1,BR[mod(BR.indexOf(hh)+6,12)]);eq(p.ming,dual.ming,"dual_ming");eq(p.shen,dual.shen,"dual_shen");eq(p.ju,dual.ju,"dual_ju");for(let d of [1,14,29,30])eq(p.ju,chart("庚",m,hh,d).ju,"day independence")}
+ eq(soil,48,"earth48");eq(outputs.size,72,"72pairs");eq([...outputs.values()].every(v=>v===2),true,"two preimages");
+ const fields=["same_ming_193_birth_glyph_ink_verified","original_juan3_formula_ink_verified","month_build_register_fixed","hour_glyph_ink_verified"],complete=Object.fromEntries(fields.map(k=>[k,true]));eq(gate(complete),true,"synthetic gate");for(let k of fields){try{gate({...complete,[k]:false})}catch(e){eq(e.message,"BLOCKED:"+k,"source gate failure")}}
+ for(const s of ST)for(let m=1;m<=12;m++)for(const hh of BR)eq(typeof chart(s,m,hh).ju,"string","all year stems/months/hours");
+ return {status:"PASS",assertions:n,sources,conditional_input_11_zi:h,conditional_recode_9_zi:xu,alternative_candidates:[m10,hc],surviving_hour_if_m11:m11hours,surviving_month_if_zi:ziMonths,geng_soil_palaces:palaces,earth_count:soil,output_pair_count:outputs.size,history_conflict_status:"CONDITIONAL_NOT_ESTABLISHED_REQUIRES_SAME_IMPRESSION_INK_AND_CALENDAR_GATE",historical_real_person_E3:0,original_193_highres_ink:"PENDING",Node_CLI:"NOT_RUN",remote_CI:"NOT_RUN"};
+}
+if(typeof module!=="undefined"&&module.exports)module.exports={runP183,chart,gate};
+if(typeof require!=="undefined"&&typeof module!=="undefined"&&require.main===module)console.log(JSON.stringify(runP183(),null,2));

@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "assertions": 2477,
+  "sources": {
+    "M193": {
+      "source": "MING_NANYANG_7VOL_VOL6_IMAGE193",
+      "url": "https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-193.jpg",
+      "source_kind": "derived 1000x934 facsimile",
+      "confirmed": [
+        "孔仲尼之命",
+        "陽男",
+        "土五局"
+      ],
+      "birth_field_candidate": "庚戌年十一月初一子時",
+      "original_birth_glyph_status": "PROVISIONAL_NOT_INDEPENDENTLY_READ_HIGH_RES",
+      "palace": "UNREAD"
+    },
+    "R3": {
+      "source": "MING_NANYANG_7VOL_VOL3_DIGITAL_TRANSCRIPTION",
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh",
+      "rules": "寅起正月，逆安命顺安身，乙庚戊寅，六十花甲纳音",
+      "original_ink": "NOT_DIRECTLY_CHECKED"
+    },
+    "H25": {
+      "source": "KOREA_YIZHAI_YIGAO_VOL25_ELECTRONIC",
+      "url": "https://zh.wikisource.org/zh-hant/頤齋遺稿/卷二十五",
+      "quote": "俗傳唐本陳希夷紫微斗數，庚戌十一月初一日子時生，夏正十一月建子",
+      "same_impression_as_M193": "UNPROVEN"
+    }
+  },
+  "conditional_input_11_zi": {
+    "y": "庚",
+    "m": 11,
+    "h": "子",
+    "d": 1,
+    "ming": "子",
+    "shen": "子",
+    "ming_ganzhi": "戊子",
+    "ju": "火六局"
+  },
+  "conditional_recode_9_zi": {
+    "y": "庚",
+    "m": 9,
+    "h": "子",
+    "d": 1,
+    "ming": "戌",
+    "shen": "戌",
+    "ming_ganzhi": "丙戌",
+    "ju": "土五局"
+  },
+  "alternative_candidates": [
+    {
+      "y": "庚",
+      "m": 10,
+      "h": "子",
+      "d": 1,
+      "ming": "亥",
+      "shen": "亥",
+      "ming_ganzhi": "丁亥",
+      "ju": "土五局"
+    },
+    {
+      "y": "庚",
+      "m": 11,
+      "h": "丑",
+      "d": 1,
+      "ming": "亥",
+      "shen": "丑",
+      "ming_ganzhi": "丁亥",
+      "ju": "土五局"
+    }
+  ],
+  "surviving_hour_if_m11": [
+    "丑",
+    "寅",
+    "酉",
+    "戌"
+  ],
+  "surviving_month_if_zi": [
+    1,
+    2,
+    9,
+    10
+  ],
+  "geng_soil_palaces": [
+    "寅",
+    "卯",
+    "戌",
+    "亥"
+  ],
+  "earth_count": 48,
+  "output_pair_count": 72,
+  "history_conflict_status": "CONDITIONAL_NOT_ESTABLISHED_REQUIRES_SAME_IMPRESSION_INK_AND_CALENDAR_GATE",
+  "historical_real_person_E3": 0,
+  "original_193_highres_ink": "PENDING",
+  "Node_CLI": "NOT_RUN",
+  "remote_CI": "NOT_RUN"
+}
