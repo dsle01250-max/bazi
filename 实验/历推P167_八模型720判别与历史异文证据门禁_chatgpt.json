@@ -1,0 +1,214 @@
+{
+  "id": "P167_EIGHT_MODEL_IDENTIFIABILITY_AND_DOWNSTREAM_EDITORIAL_GATES",
+  "date": "2026-11-21",
+  "level": "E1_FINITE_DOMAIN_REPRODUCED_E2_TRANSCRIPTION_ANCHORS_ORIGINAL_GLYPHS_NOT_VERIFIED",
+  "model_count": 8,
+  "constructed_input_space": "60 legal sexagenary days × 12 valid two-hour slots via five-rat hour stem",
+  "histogram": {
+    "4": 12,
+    "6": 22,
+    "7": 68,
+    "8": 618
+  },
+  "fully_discriminating": 618,
+  "total": 720,
+  "fully_discriminating_fraction": 0.8583333333333333,
+  "same_remainder_G_T": {
+    "count": 1,
+    "case": {
+      "day": "甲子",
+      "hour": "甲子"
+    }
+  },
+  "same_final_result_G_FE_vs_T_RI": {
+    "count": 11,
+    "all_cases": [
+      {
+        "day": "甲子",
+        "hour": "庚午",
+        "g_remainder": 58,
+        "t_remainder": 3,
+        "output": "壬戌"
+      },
+      {
+        "day": "甲戌",
+        "hour": "辛未",
+        "g_remainder": 48,
+        "t_remainder": 13,
+        "output": "壬戌"
+      },
+      {
+        "day": "戊寅",
+        "hour": "庚申",
+        "g_remainder": 48,
+        "t_remainder": 13,
+        "output": "丙寅"
+      },
+      {
+        "day": "丙戌",
+        "hour": "己丑",
+        "g_remainder": 48,
+        "t_remainder": 13,
+        "output": "甲戌"
+      },
+      {
+        "day": "甲辰",
+        "hour": "辛未",
+        "g_remainder": 48,
+        "t_remainder": 13,
+        "output": "壬辰"
+      },
+      {
+        "day": "戊申",
+        "hour": "辛酉",
+        "g_remainder": 46,
+        "t_remainder": 15,
+        "output": "甲午"
+      },
+      {
+        "day": "己酉",
+        "hour": "甲戌",
+        "g_remainder": 48,
+        "t_remainder": 13,
+        "output": "丁酉"
+      },
+      {
+        "day": "丙辰",
+        "hour": "己丑",
+        "g_remainder": 48,
+        "t_remainder": 13,
+        "output": "甲辰"
+      },
+      {
+        "day": "丁巳",
+        "hour": "辛丑",
+        "g_remainder": 50,
+        "t_remainder": 11,
+        "output": "丁未"
+      },
+      {
+        "day": "丁巳",
+        "hour": "己酉",
+        "g_remainder": 50,
+        "t_remainder": 11,
+        "output": "丁未"
+      },
+      {
+        "day": "庚申",
+        "hour": "戊寅",
+        "g_remainder": 48,
+        "t_remainder": 13,
+        "output": "戊申"
+      }
+    ]
+  },
+  "pre_registered_synthetic_example": {
+    "day": "乙丑",
+    "hour": "丙子",
+    "nG": 47,
+    "nT": 57,
+    "outputs": {
+      "G_FE": "壬子",
+      "G_FI": "辛亥",
+      "G_RE": "戊寅",
+      "G_RI": "己卯",
+      "T_FE": "壬戌",
+      "T_FI": "辛酉",
+      "T_RE": "戊辰",
+      "T_RI": "己巳"
+    },
+    "ancient_source": false,
+    "ancient_target": null
+  },
+  "source_witnesses": [
+    {
+      "source": "G698",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/38",
+      "claims": [
+        "丁壬化木",
+        "木3",
+        "亥宫",
+        "百六限十年一移"
+      ],
+      "status": "SECONDARY_TRANSCRIPTION_ORIGINAL_INK_NOT_VERIFIED"
+    },
+    {
+      "source": "G698",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/39",
+      "claims": [
+        "辛未庚寅n51壬戌",
+        "壬化水",
+        "亥宫起三年",
+        "每宫三年"
+      ],
+      "status": "SECONDARY_TRANSCRIPTION_ORIGINAL_INK_NOT_VERIFIED"
+    },
+    {
+      "source": "T_NGJ19",
+      "url": "https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i",
+      "case": {
+        "age_text": "三十",
+        "year": "甲戌",
+        "month": "辛未",
+        "day": "甲子",
+        "hour": "丙寅",
+        "output": "庚午"
+      },
+      "status": "ELECTRONIC_TEXT"
+    },
+    {
+      "source": "1923_SHANGHAI_6",
+      "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047996889_6_太乙數統宗大全._卷1-6-_稽羅_重訂.pdf",
+      "case": {
+        "age_ocr": "二十",
+        "year_ocr": "甲子",
+        "month": "辛未",
+        "day": "甲子",
+        "hour": "丙寅",
+        "output": "庚午"
+      },
+      "status": "PDF_OCR_ONLY_ORIGINAL_TARGET_PAGE_SCREENSHOT_HTTP400"
+    }
+  ],
+  "earlier_number_tables": [
+    {
+      "title": "太玄經 卷八",
+      "url": "https://zh.wikisource.org/zh-hant/太玄經_(四庫全書本)/卷08",
+      "supports": "G stem/branch number mapping only"
+    },
+    {
+      "title": "五行大義 卷一",
+      "url": "https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_01_g.html",
+      "supports": "G stem/branch mapping, but its separate 納音終數 diverges from both P166 NaYin values"
+    }
+  ],
+  "downstream_G_text": {
+    "output_stem": "壬",
+    "general_hehua": "木",
+    "general_longsheng": "亥",
+    "general_first_year": 3,
+    "work_example_text_label": "水",
+    "work_example_longsheng": "亥",
+    "work_example_first_year": 3,
+    "general_per_palace": 10,
+    "example_per_palace": 3,
+    "conflicts": [
+      "LABEL_WATER_VS_WOOD",
+      "STEP_3_VS_10"
+    ],
+    "type": "E2_TRANSCRIPTION_CONFLICT_NOT_S1"
+  },
+  "possible_G_break": "土十。|五日時干支納音用此 may split 土十五 + 日時干支納音用此; unverified typography, do not count 土十 as established variant",
+  "unresolved": {
+    "third_independent_ancient_numeric_case": 0,
+    "E3_real_blind": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "G188_190": "UNRESOLVED",
+    "official_1688_xiaoman": "CATALOG_ONLY",
+    "official_1583_term": "NULL",
+    "P114_P117_P120": "FROZEN",
+    "remote_CI": "NOT_TESTED",
+    "original_glyphs": "NOT_VERIFIED"
+  }
+}
