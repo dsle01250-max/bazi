@@ -40,7 +40,6 @@
     "1987-09-13T01:00:00/01:59:59": "AMBIGUOUS_LOCAL_TIME; require earlier/later fold"
   },
   "local_independent_Javascript_checks": 15,
-  "repo_script_test_count_claim": "22 assertions in embedded runnable script; until separately executed, NOT_RUN",
   "evidence": "E1 official historical civil-time documents + modern astronomy and modern lunar calendar; E2 textual rule; E3=0",
   "limits": [
     "not generic timezone engine",
@@ -51,5 +50,13 @@
     "no extrapolation from Taiyi month count to Taiyi Mingfa month-gua",
     "P114/P117/P120 frozen",
     "E4/E5 OPEN"
-  ]
+  ],
+  "repo_script_source_executed_after_commit": {
+    "status": "PASS",
+    "assertions": 22,
+    "engine": "V8 CodeMode executing fetched GitHub source",
+    "blob_sha": "537fbea160f2ec112b00a99f7dcd3c728ad7b1d2",
+    "node_cli": false,
+    "remote_CI": false
+  }
 }
