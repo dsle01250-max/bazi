@@ -1,0 +1,94 @@
+{
+  "id": "P175_JIELAN_PROVENANCE_AND_BLIND_ELIGIBILITY",
+  "date": "2026-11-22",
+  "print_edition": {
+    "title": "新刻纂集紫微斗數捷覽",
+    "era": "明万历九年",
+    "year": 1581,
+    "stem_branch": "辛巳",
+    "printer": "金陵书坊王洛川",
+    "juan_bibliographical": 4,
+    "original_target_leafs_verified": 0,
+    "catalogue_PDF_screenshot": "FAILED_HTTP400_TOO_LARGE",
+    "catalogue_text_only": "E2"
+  },
+  "publisher": {
+    "name": "心一堂",
+    "year": 2016,
+    "ISBN": "9789888317127",
+    "original_facsimile": "上册原彩色",
+    "annotated_transcription": "下册点校",
+    "source": "https://publish.sunyata.hk/product/972.html"
+  },
+  "version_layers": [
+    {
+      "layer": "MING_1581",
+      "role": "base print",
+      "status": "SPECIFIC_3_TARGET_LEAFS_NOT_READ"
+    },
+    {
+      "layer": "FENG_2009_2011_DRAFT",
+      "role": "initial composite with computer chart replacements",
+      "status": "PREFACE_ATTESTS_THIS_DRAFT_ONLY"
+    },
+    {
+      "layer": "2015_12_EDITORIAL",
+      "role": "restored-layout claim and Qing source gap fill",
+      "status": "NOT_BENCHMARKED_AGAINST_MING_IMAGES"
+    },
+    {
+      "layer": "2016_COLOR_FACSIMILE",
+      "role": "upper printed volume",
+      "status": "LOCATOR_AVAILABLE_AS_BOOK_BUT_PAGES_NOT_READ"
+    },
+    {
+      "layer": "2025_03_WEB_REVISION",
+      "role": "editorially revised online transcription",
+      "status": "NOT_SAME_FIXED_TEXT_AS_2016"
+    }
+  ],
+  "counts_discrepancy": {
+    "traditional_catalogue": 4,
+    "web_listing": 5,
+    "interpretation": "UNRESOLVED_DOCUMENT_LEVEL_VARIANT_DO_NOT_DECIDE_FROM_WEB"
+  },
+  "cases": [
+    {
+      "id": "ZJ1",
+      "cyclic_year": "癸丑",
+      "possible_if_print_origin_with_1400_1581": [
+        1433,
+        1493,
+        1553
+      ],
+      "real_person": null
+    },
+    {
+      "id": "ZJ2",
+      "cyclic_year": "戊辰",
+      "possible_if_print_origin_with_1400_1581": [
+        1448,
+        1508,
+        1568
+      ],
+      "real_person": null
+    },
+    {
+      "id": "ZJ3",
+      "cyclic_year": "丙辰",
+      "possible_if_print_origin_with_1400_1581": [
+        1436,
+        1496,
+        1556
+      ],
+      "real_person": null
+    }
+  ],
+  "test_script": "P175_JS_TO_EXECUTE_AFTER_COMMIT",
+  "sourced_annotations_not_independent_born_cases": true,
+  "E3_blinded_historical_real_person": 0,
+  "MING_original_3_target_image_verified": 0,
+  "E4": "OPEN",
+  "E5": "OPEN",
+  "remote_CI": "NOT_RUN"
+}
