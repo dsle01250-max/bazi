@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "assertions": 2715,
+  "inherited_P186_assertions": 3114,
+  "inherited_P185_assertions": 1680,
+  "predictions": {
+    "source_id": "NANYANG_7V_IMAGE193",
+    "H_FIRE": {
+      "inputs": "庚年夏正11月初一子时; all C2 birth glyphs",
+      "bureau": "火六局",
+      "ZiWei": "酉",
+      "TianFu": "未",
+      "stars": {
+        "紫微": "酉",
+        "天機": "申",
+        "太陽": "午",
+        "武曲": "巳",
+        "天同": "辰",
+        "廉貞": "丑",
+        "天府": "未",
+        "太陰": "申",
+        "貪狼": "酉",
+        "巨門": "戌",
+        "天相": "亥",
+        "天梁": "子",
+        "七殺": "丑",
+        "破軍": "巳"
+      }
+    },
+    "H_SOIL": {
+      "inputs": "source label 土五局 plus day1 C2",
+      "bureau": "土五局",
+      "ZiWei": "午",
+      "TianFu": "戌",
+      "stars": {
+        "紫微": "午",
+        "天機": "巳",
+        "太陽": "卯",
+        "武曲": "寅",
+        "天同": "丑",
+        "廉貞": "戌",
+        "天府": "戌",
+        "太陰": "亥",
+        "貪狼": "子",
+        "巨門": "丑",
+        "天相": "寅",
+        "天梁": "卯",
+        "七殺": "辰",
+        "破軍": "申"
+      }
+    },
+    "original_193_observations": [],
+    "actual_status": "UNREAD"
+  },
+  "discriminability": {
+    "day1_stars_differ": 14,
+    "full_30_days_x_14_star_comparisons": 420,
+    "different": 406,
+    "same": 14,
+    "same_lunar_day_only": [
+      24
+    ],
+    "DEPENDENCE": "14 star positions are deterministic correlated outputs of the same ZiWei/TianFu pair; not independent ancient witnesses"
+  },
+  "reading_gate": {
+    "read_requires": "Independent name glyph plus original palace Earthly Branch, location and image id, before comparing predictions",
+    "actual_gates": {
+      "birth193_highres_double_glyph": false,
+      "star193_highres_double_glyph": false,
+      "palace_frame_direct_read": false,
+      "same_original_five_tiger_ink": false,
+      "same_original_full_nayin_ink": false,
+      "calendar_register_proven": false
+    },
+    "actual_classification": {
+      "status": "UNREAD",
+      "count": 0,
+      "source_closure": false
+    }
+  },
+  "provenance": {
+    "original_imprint": "明刊南阳堂七卷《全书》日本内阁文库子060-0001",
+    "image193": "1000x934 JPEG facsimile reopened, only title, 陽男 and 土五局 fully secure",
+    "birth": "庚戌十一月初一子时 only C2 candidate",
+    "main_star_positions": "0/14 securely read",
+    "shidian_north_south_verse": "E2 seven-volume same title, not new same-impression ink reading",
+    "alternative2000": "unavailable target book2 image64",
+    "official6300": "not obtained",
+    "different_prints": "No mixing with 1607 three-volume or modern LFDSK",
+    "E3_real_independent_births": 0
+  },
+  "Node_CLI": "NOT_RUN",
+  "remote_CI": "NOT_RUN"
+}
