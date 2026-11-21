@@ -1,0 +1,172 @@
+{
+  "id": "P164_BAILIU_DIRECTION_INCLUSIVITY_AND_HOUR_QUARTER_GATES",
+  "date": "2026-11-21",
+  "evidence": "E1_FORMAL_TESTS_E2_TRANSCRIPTIONS_NO_S1_ORIGINAL",
+  "status": "TWO_PUBLIC_TRAINING_CASES_NOT_E3_BLIND",
+  "sources": [
+    {
+      "source_id": "G698_P39",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/39",
+      "source_section": "起小限法/起大限小限式/安身命宫杂论",
+      "image_page_seen": "1920px layout",
+      "target_print_ink_verified": false
+    },
+    {
+      "source_id": "T_NGJ19",
+      "url": "https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i",
+      "source_section": "明命法行百六之限",
+      "target_print_ink_verified": false
+    },
+    {
+      "source_id": "G697_P30",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_478_(1700-1725).djvu/30",
+      "note": "上元甲子 此未來甲子也 即康熙二十三年"
+    },
+    {
+      "source_id": "PALACE_CATALOG_1688",
+      "url": "https://www.guoxuedashi.com/shumu/gj-1915042id.html",
+      "holdings": "故宮博物院圖書館",
+      "edition": "清康熙刻本",
+      "note": "catalogue expressly no attached photo"
+    },
+    {
+      "source_id": "PALACE_HISTORY_ESSAY",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/1951/T00007_00.pdf",
+      "author": "榮孟源",
+      "article": "清宮時憲書",
+      "pdf_page0_screenshot_viewed": true,
+      "not_original_1688_almanac": true
+    }
+  ],
+  "sexagenary": {
+    "index0": "甲子",
+    "rule": "stem index=j%10,branch=j%12",
+    "period": 60,
+    "candidate_semantics": {
+      "FORWARD_EXCLUSIVE": "(j+n)%60",
+      "FORWARD_INCLUSIVE": "(j+n-1)%60",
+      "REVERSE_EXCLUSIVE": "(j-n)%60",
+      "REVERSE_INCLUSIVE": "(j-n+1)%60"
+    }
+  },
+  "public_cases": [
+    {
+      "source": "G698_P39",
+      "date": "辛未",
+      "hour": "庚寅",
+      "component_values": {
+        "day": [
+          7,
+          8,
+          15
+        ],
+        "hour": [
+          8,
+          7,
+          11
+        ],
+        "heaven_earth": 55
+      },
+      "sum": 111,
+      "mod60": 51,
+      "attested": "壬戌",
+      "results": {
+        "FORWARD_EXCLUSIVE": "壬戌",
+        "FORWARD_INCLUSIVE": "辛酉",
+        "REVERSE_EXCLUSIVE": "庚辰",
+        "REVERSE_INCLUSIVE": "辛巳"
+      },
+      "unique_candidate": "FORWARD_EXCLUSIVE"
+    },
+    {
+      "source": "T_NGJ19",
+      "date": "甲子",
+      "hour": "丙寅",
+      "component_values": {
+        "day": [
+          11,
+          7,
+          13
+        ],
+        "hour": [
+          9,
+          11,
+          9
+        ],
+        "heaven_earth": 55
+      },
+      "sum": 115,
+      "mod60": 55,
+      "attested": "庚午",
+      "results": {
+        "FORWARD_EXCLUSIVE": "己未",
+        "FORWARD_INCLUSIVE": "戊午",
+        "REVERSE_EXCLUSIVE": "己巳",
+        "REVERSE_INCLUSIVE": "庚午"
+      },
+      "unique_candidate": "REVERSE_INCLUSIVE"
+    }
+  ],
+  "global_discriminator": {
+    "tested": 3600,
+    "same_output_between_forward_exclusive_and_reverse_inclusive": 0,
+    "proof": "2*n-1 odd cannot equal 0 modulo even 60",
+    "null_historical_transmission_claim": true
+  },
+  "quarter_model": {
+    "source": "G698_P39",
+    "counts_unchanged": [
+      "tian",
+      "di",
+      "ren"
+    ],
+    "possible_states": [
+      "upper",
+      "original",
+      "lower"
+    ],
+    "public_explicit_examples": [
+      {
+        "output": "heaven_ming",
+        "original": "午",
+        "upper": "辰",
+        "lower": "申"
+      },
+      {
+        "output": "earth_shen_positive",
+        "original": "寅",
+        "upper": "丑",
+        "lower": "卯"
+      },
+      {
+        "output": "earth_shen_negative",
+        "original": "寅",
+        "upper": "卯",
+        "lower": "丑"
+      }
+    ],
+    "scope": "same civil birth day only, symbolic corrections, not continuous astronomical ascendant",
+    "cannot_turn_190_into_188": true
+  },
+  "history": {
+    "future_jiazi_text": "此未來甲子也",
+    "candidate": "earlier/pre-1684 text layer",
+    "original_author_dating_verified": false,
+    "didactic_1688_real_natal_E3": false
+  },
+  "archive_gate": {
+    "official_1688_xiaoman_time": "UNAVAILABLE",
+    "other_source_ink_verified": false,
+    "almanac_catalogue_not_scan": true,
+    "E3_independent_blind_real_chart_count": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ],
+    "A04": "PARTIAL_IMAGE_CONFIRMED",
+    "Ming1583_official_term_time": "NULL"
+  }
+}
