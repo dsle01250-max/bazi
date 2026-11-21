@@ -1,0 +1,77 @@
+{
+  "id": "P168_T_AGE30_CHAIN_MAJOR_MINOR",
+  "evidence_levels": {
+    "formal": "E1",
+    "source": "E2_PUBLIC_DIDACTIC",
+    "original_ink": "NOT_VERIFIED",
+    "E3_count": 0
+  },
+  "text_source": "https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i",
+  "teaching_example": {
+    "day": "甲子",
+    "hour": "丙寅",
+    "n": 55,
+    "received": "庚午",
+    "hehua": "乙庚化金",
+    "metal_number": 4,
+    "metal_longsheng": "巳",
+    "age": 30,
+    "major_attested": "申宫第6年",
+    "minor_attested": "卯宫"
+  },
+  "conditional_results": {
+    "major_s4_L10": {
+      "stays": "巳1-4/午5-14/未15-24/申25-34",
+      "age30": "申宫第6年"
+    },
+    "major_s4_L3": {
+      "age30": "寅宫第2年"
+    },
+    "minor_anchor_age4": {
+      "age30": "卯宫",
+      "moves": 26
+    },
+    "minor_anchor_age1": {
+      "age30": "子宫",
+      "moves": 29
+    },
+    "step_candidates_1_to_60": [
+      10
+    ],
+    "equation": "30-4=2*L+6",
+    "minor_phase_only_mod12": true
+  },
+  "synthetic_G_only": {
+    "received": "壬戌",
+    "hehua": "丁壬化木",
+    "start": "亥",
+    "initial": 3,
+    "age30_L10": "寅宫第7年",
+    "age30_L3": "申宫第3年",
+    "not_ancient_example": true
+  },
+  "source_verification": {
+    "G_38_39": "1920-pixel thumbnails viewed but target characters not reliably verified",
+    "Korea_1923_PDF": "full file HTTP400; screenshot not enabled without successfully opened PDF",
+    "independent_third_case": 0
+  },
+  "tests": {
+    "locally_executed_independent_P168_python": 6,
+    "passed": 6,
+    "combined_repo_script_executed": false,
+    "remote_CI": false
+  },
+  "carryover": {
+    "E3": 0,
+    "E4": "OPEN",
+    "E5": "OPEN",
+    "official_1688_xiaoman": "CATALOG_ONLY",
+    "Ming_1583_guyu": "NULL",
+    "G188_vs_190": "UNRESOLVED",
+    "frozen": [
+      "P114",
+      "P117",
+      "P120"
+    ]
+  }
+}
