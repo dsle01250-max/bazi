@@ -1,0 +1,141 @@
+{
+  "id": "P159_TAIYI_AUXILIARY_OPERATORS_AND_EVIDENCE_GATES",
+  "date": "2026-11-21",
+  "grade": "E1_COMPUTED__E2_ELECTRONIC_SOURCE",
+  "zodiac": "子丑寅卯辰巳午未申酉戌亥",
+  "heaven_ming_shen": {
+    "C": "(m+h)%12",
+    "M": "(m+sigma*(h-y))%12",
+    "S": "(d-sigma*(h-m))%12"
+  },
+  "black": {
+    "source": "《古今图书集成》卷698·定黑符",
+    "hour_stem_rule": "(2*day_stem_index+h)%10",
+    "hour_stem_original_table_glyph_verified": false,
+    "black_location_by_stem_index": [
+      2,
+      3,
+      0,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5
+    ],
+    "text_example": "庚寅时→黑符申"
+  },
+  "first_limit": {
+    "source": "《古今图书集成》卷698·定大游真限",
+    "hour_branch_luhe_location": [
+      1,
+      0,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2
+    ],
+    "text_example": "寅时→亥宫"
+  },
+  "count": {
+    "days_sexagenary_valid": 60,
+    "year_branch": 12,
+    "month_branch": 12,
+    "hour_branch": 12,
+    "direction": 2,
+    "total": 207360,
+    "original_three_layer_unchanged_under_six_shift": 207360,
+    "black_distinguishes_six_shift": 207360,
+    "first_limit_distinguishes_six_shift": 207360
+  },
+  "distinct_per_fixed_day_year_direction": {
+    "C_M_S": 72,
+    "C_M_S_black": 144,
+    "C_M_S_first_limit": 144
+  },
+  "G1_original": {
+    "year": "戊辰",
+    "month": "丁巳",
+    "day": "辛未",
+    "hour": "庚寅",
+    "direction": -1,
+    "sky": "未",
+    "ming": "未",
+    "shen": "辰",
+    "black": "申",
+    "first_limit": "亥"
+  },
+  "G1_synthetic_opposite": {
+    "month": "亥",
+    "hour": "丙申",
+    "sky": "未",
+    "ming": "未",
+    "shen": "辰",
+    "black": "子",
+    "first_limit": "巳",
+    "is_real_birth": false
+  },
+  "taiyi_witnesses": [
+    {
+      "id": "T_NGJ",
+      "work": "太乙统宗宝鉴",
+      "juan": 19,
+      "second_example": "乙丑戊寅丙子丙申",
+      "target": "未卯",
+      "source_grade": "TRANSCRIPTION_OR_OCR_ONLY"
+    },
+    {
+      "id": "T_CNTS",
+      "work": "太乙数统宗大全",
+      "second_example": "乙丑戊寅丙午丙申_CONDITIONAL",
+      "target": "未酉",
+      "source_grade": "PDF_OCR_NOT_VERIFIED_INK"
+    },
+    {
+      "id": "T_SANC",
+      "work": "三才世纬",
+      "juan": 100,
+      "second_example": "乙丑戊寅丙午丙申",
+      "target": "未酉",
+      "source_grade": "OTHER_TEXT_CARRIER_NO_ORIGINAL_INK",
+      "likely_quote_same_work": "太乙命书"
+    }
+  ],
+  "numeric_720": {
+    "addends_integers": [
+      133235450,
+      18262125,
+      1522843,
+      80000
+    ],
+    "sum": 153100418,
+    "displayed_fine_units": "分七十五杪",
+    "fine_unit_value_resolved": false,
+    "literal_tian": 338,
+    "literal_di": 50,
+    "literal_ren": 2,
+    "printed_tian": 188,
+    "printed_di": 44,
+    "printed_ren": 8,
+    "delta_mod720": 150,
+    "label": "DIGITAL_INTEGER_TRANSCRIPTION_INTERNAL_MISMATCH_NOT_PROOF_PRINT_ERROR"
+  },
+  "negative_holdout": {
+    "source": "《紫微斗数捷览》附古今命图",
+    "edited_cases": [
+      "癸丑九月初九戌时→图寅时",
+      "戊辰十月十八日卯时→图午时"
+    ],
+    "status": "PUBLIC_EDITORIALLY_RECONCILED_NOT_BLIND"
+  },
+  "prior_historical_independent_original_blinded_E3": 0,
+  "source_ink_verified": false,
+  "future_P160": "audit numeraire origin: 祖数/岁实/节数/日万/分七十五杪/720除图; original glyphs and term epoch; never patch +150 post hoc"
+}
