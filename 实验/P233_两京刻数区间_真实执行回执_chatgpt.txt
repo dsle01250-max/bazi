@@ -1,0 +1,25 @@
+P233 TRUE EXECUTION RECEIPT 2026-11-23
+Python stdlib Fraction; no eph and no historical time source alteration.
+Local file: /mnt/data/P233_clock_bin_identifiability.py
+Remote repository: 实验/P233_1447两京百刻时间区间与舍入不可识别性_chatgpt.py
+Local SHA256 3880379ec3bc608b8721876fecc4b50a0e110e8d377318c20269e6595b733e73
+Local git object hash SHA1 910ececf2c80b87bcd0d97205b25a642566b04fb
+Remote GitHub blob SHA1 910ececf2c80b87bcd0d97205b25a642566b04fb (byte identity)
+Local stdout: /mnt/data/P233_clock_bin_execution.txt
+Stdout SHA256 de4de6312c7cde78e4e9450f7c4d6ae979821fd2dac2e6d0dbd267cdad78d579
+P233 exact-interval arithmetic; no ephemerides, no fitted parameters
+KE=00:14:24 SMALL=00:02:24
+[南京冬至] rise=[07:00:00, 07:14:24) sunset=[16:57:36, 17:00:00) day_ke=41
+  EXACT day_ke: feasible rise=[07:07:12, 07:09:36) noon=[12:02:24, 12:04:48)
+  ROUNDED-to-integer day_ke: noon=12:00 witness rise=07:01:48 sunset=16:58:12 actual_ke=41.416667
+[南京夏至] rise=[04:57:36, 05:00:00) sunset=[19:00:00, 19:14:24) day_ke=59
+  EXACT day_ke: feasible rise=[04:57:36, 05:00:00) noon=[12:02:24, 12:04:48)
+  ROUNDED-to-integer day_ke: noon=12:00 witness rise=04:58:12 sunset=19:01:48 actual_ke=58.583333
+[北京冬至] rise=[07:14:24, 07:28:48) sunset=[16:28:48, 16:43:12) day_ke=38
+  EXACT day_ke: feasible rise=[07:21:36, 07:28:48) noon=[11:55:12, 12:02:24)
+  ROUNDED-to-integer day_ke: noon=12:00 witness rise=07:25:48 sunset=16:34:12 actual_ke=38.083333
+[北京夏至] rise=[04:28:48, 04:43:12) sunset=[19:14:24, 19:28:48) day_ke=62
+  EXACT day_ke: feasible rise=[04:28:48, 04:36:00) noon=[11:55:12, 12:02:24)
+  ROUNDED-to-integer day_ke: noon=12:00 witness rise=04:34:12 sunset=19:25:48 actual_ke=61.916667
+E1 PASS: identical seasonal noon intervals per city under exact-ke model; under nearest-integer-ke all four admit noon 12:00
+HISTORICAL attribution unresolved: clock subhour scheme & original manuscript S1 not verified
