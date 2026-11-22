@@ -2,7 +2,7 @@
   "stage": "P200",
   "date": "2026-11-22",
   "execution": "Independent V8 full 43,200-cell over 3 semantic models",
-  "status": "PASS",
+  "status": "PASS_AFTER_RECEIPT_DERIVED_FIELD_CORRECTION",
   "exhaustive_domain_size_per_model": 43200,
   "model_count": 3,
   "predicate_scope": "Each of both stars located in strict / trine / four palace set; historical meaning not adjudicated",
@@ -42,7 +42,7 @@
             "h": "子",
             "d": 14,
             "tai": "卯",
-            "eight": "戌"
+            "eight": "亥"
           }
         ],
         "丑": [
@@ -51,7 +51,7 @@
             "h": "子",
             "d": 24,
             "tai": "丑",
-            "eight": "子"
+            "eight": "丑"
           }
         ],
         "辰": [
@@ -60,7 +60,7 @@
             "h": "子",
             "d": 27,
             "tai": "辰",
-            "eight": "酉"
+            "eight": "戌"
           }
         ]
       }
@@ -104,14 +104,14 @@
             "h": "申",
             "d": 30,
             "tai": "卯",
-            "eight": "戌"
+            "eight": "亥"
           },
           {
             "m": 11,
             "h": "子",
             "d": 14,
             "tai": "卯",
-            "eight": "戌"
+            "eight": "亥"
           }
         ],
         "丑": [
@@ -120,14 +120,14 @@
             "h": "辰",
             "d": 8,
             "tai": "丑",
-            "eight": "子"
+            "eight": "丑"
           },
           {
             "m": 11,
             "h": "子",
             "d": 24,
             "tai": "丑",
-            "eight": "子"
+            "eight": "丑"
           }
         ],
         "辰": [
@@ -136,14 +136,14 @@
             "h": "辰",
             "d": 11,
             "tai": "辰",
-            "eight": "酉"
+            "eight": "戌"
           },
           {
             "m": 11,
             "h": "子",
             "d": 27,
             "tai": "辰",
-            "eight": "酉"
+            "eight": "戌"
           }
         ]
       }
@@ -191,21 +191,21 @@
             "h": "午",
             "d": 8,
             "tai": "卯",
-            "eight": "戌"
+            "eight": "亥"
           },
           {
             "m": 7,
             "h": "申",
             "d": 30,
             "tai": "卯",
-            "eight": "戌"
+            "eight": "亥"
           },
           {
             "m": 11,
             "h": "子",
             "d": 14,
             "tai": "卯",
-            "eight": "戌"
+            "eight": "亥"
           }
         ],
         "丑": [
@@ -214,28 +214,28 @@
             "h": "辰",
             "d": 8,
             "tai": "丑",
-            "eight": "子"
+            "eight": "丑"
           },
           {
             "m": 5,
             "h": "午",
             "d": 30,
             "tai": "丑",
-            "eight": "子"
+            "eight": "丑"
           },
           {
             "m": 7,
             "h": "未",
             "d": 4,
             "tai": "丑",
-            "eight": "子"
+            "eight": "丑"
           },
           {
             "m": 11,
             "h": "子",
             "d": 24,
             "tai": "丑",
-            "eight": "子"
+            "eight": "丑"
           }
         ],
         "辰": [
@@ -244,35 +244,35 @@
             "h": "辰",
             "d": 11,
             "tai": "辰",
-            "eight": "酉"
+            "eight": "戌"
           },
           {
             "m": 5,
             "h": "午",
             "d": 9,
             "tai": "辰",
-            "eight": "酉"
+            "eight": "戌"
           },
           {
             "m": 7,
             "h": "未",
             "d": 7,
             "tai": "辰",
-            "eight": "酉"
+            "eight": "戌"
           },
           {
             "m": 11,
             "h": "子",
             "d": 3,
             "tai": "辰",
-            "eight": "酉"
+            "eight": "戌"
           },
           {
             "m": 11,
             "h": "子",
             "d": 27,
             "tai": "辰",
-            "eight": "酉"
+            "eight": "戌"
           }
         ]
       }
@@ -281,5 +281,7 @@
   "S1_original_star_ink_read_count": 0,
   "E3_independent_historical_birth": 0,
   "original_high_res_acquired": false,
-  "prospective_blind_test": false
+  "prospective_blind_test": false,
+  "audit_note": "Initial V8 receipt had off-by-one in displayed 八座 alias field only (mod(12+11-m-d)); corrected to mod(12-m-d). Filtering counts and 三台 aliases unaffected. All entries rechecked against actual day-star formulas, with d14 m11 八座亥.",
+  "receipt_eight_alias_fields_corrected": 21
 }
