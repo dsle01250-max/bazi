@@ -1,0 +1,43 @@
+{
+  "task": "P224",
+  "date": "2026-11-22",
+  "actual_python_executed": true,
+  "status": "PASS_E1_CONDITIONAL",
+  "source_physical": "Peters-Knobel edited table PDF 1917 screenshot printed p37 (PDF index54) and p57 (PDF index74); ancient manuscripts not verified",
+  "yano_pdf_screenshot": "FAILED_WEB_HTTP400_15.27MB",
+  "qing_pdf_screenshot": "FAILED_WEB_HTTP400_13.19MB",
+  "tests": {
+    "madkhal_ptolemy_Yano_after_star_name_realign_count": 27,
+    "alternative_1917_Ptolemy_after_name_realign_count": 29,
+    "corrections_deg": {
+      "no16": 30,
+      "no27": 0.3333333333333333
+    },
+    "remaining_exception": {
+      "no18": "40 arcmin beyond +13 deg"
+    },
+    "no18_Yano_footnoted": true,
+    "qing_page_label": "回回三十星甲午經度",
+    "qing_ocr_rows_compared": 23,
+    "conditional_one_based_palace": true,
+    "one_star_name_mapping": "#22 in Qing identified as Corona vs #21 in Madkhal",
+    "qing_except27_median_deg": -18.2,
+    "qing_except27_MAD_deg": 0.35833333333333334,
+    "qing_except27_RMS_vs_median_deg": 0.594577893,
+    "qing_except27_RMS_vs_direct_plus5d10_deg": 23.3568049,
+    "qing_no27_offset_deg": -22.683333333333334,
+    "sexagenary_jiawu_unresolved": true
+  },
+  "caveats": [
+    "Yano 1997 and Peters-Knobel 1917 published editions may refer to different ancient Ptolemy textual lines",
+    "No direct single-page physical scan hash for Yano/Ming/Arabic original",
+    "Qing 30star sample based on OCR with incomplete seconds; cannot infer absolute epoch or prove a zodiac reference frame",
+    "Outlier no27 pre-flagged only after inspecting data, not a blinded exclusion",
+    "Korean Huihuili circa +5deg10 report not necessarily same text/zero point as this Qing Huihuilifa",
+    "Older published source 1917 printed scan is visible but not ancient manuscript S1; all original manuscript target S1=0"
+  ],
+  "E3_real_historic_birth": 0,
+  "E4_actual_historic_chart": 0,
+  "E5_1383_to_Xing1599": "OPEN",
+  "CI": "NOT_RUN"
+}
