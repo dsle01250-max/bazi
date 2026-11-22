@@ -1,0 +1,5 @@
+case_id,reference,solar_start,input_hour,recorded_output,forward_output,reverse_output,forward_match,reverse_match,witness_grade,status,note
+P241-E2-01,卯,子,乙,癸,癸,壬,true,false,E2,PASS_FORWARD,source_ch42_worked_example
+P241-E2-02,卯,子,辰,丑,丑,亥,true,false,E2,PASS_FORWARD,source_ch42_worked_example
+P241-E2-03,卯,子,巳,艮,寅,戌,false,false,E2,FAIL_BOTH,document_transcription_unresolved_no_emendation
+P241-HYP-03,卯,子,巽,艮,艮,申,true,false,HYPOTHESIS,NOT_SOURCE,letter_variant_only_do_not_count_as_documentary_pass
