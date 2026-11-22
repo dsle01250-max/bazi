@@ -1,0 +1,11 @@
+id,source,location,source_type,observation,grade,independence,gate,url
+P236-S01,明英宗实录,卷160正统12年11月己丑朔,E2 historical text,钦天监颁正统13年大统历,E2,primary_one_event,Original folio page hash S1 OPEN,https://www.shidianguji.com/zh/book/LS0026/chapter/1k6qy33meo3za
+P236-S02,明英宗实录,卷160正统12年11月甲寅,E2 historical text,彭德清刘信两京36和40强及冬夏时格和59_62刻并改漏箭,E2,same_volume_as_S01,Original folio page hash S1 OPEN,https://ctext.org/wiki.pl?chapter=638064&if=gb
+P236-S03,文渊阁四库全书0809册,星学大成起始页285,E0 page catalog,数字索引精确收书起点,E0,bibliography_not_manuscript_line,Locate true sun chart original page,https://zh.wikisource.org/wiki/Index:文淵閣四庫全書_0809冊.djvu
+P236-S04,星学大成,卷01常气晨昏日出入图,E2 transcribed book,常气晨昏与太阳出入定刻分类不同,E2,SAME_AUTHOR_AS_SANMING,Image chart actual cells NOT READ,https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷01
+P236-S05,CADAL06066022,星学大成卷1-2扫描165页,E0 file metadata,源文件馆藏目录和图page2可见非争议图,E0,SOURCE_FILE_NOT_TARGET_SCAN,Target page double-blind and hash,https://commons.wikimedia.org/wiki/File:CADAL06066022_星學大成·卷一~卷二.djvu
+P236-E01,Python_Swiss,1447冬夏两至MOSEPH,E1 modern geometric,冬赤纬-23.513553622夏赤纬+23.513590058,E1_EXECUTED,model_not_historical_observation,Check code and exact horizon assumption,internal
+P236-E02,Modern_late_early_100ke,Nanjing36,E1 negative control,共同地平高度冬约负2度夏约正2度不能相交,E1_FAIL_HISTORY_CANDIDATE,CONDITIONAL_ASSUMPTIONS,No falsification of source literal or author,internal
+P236-E03,Modern_late_early_100ke,Nanjing32p5,E1 negative control,冬h负0p59至负0p37夏h正0p37至正0p59不相交,E1_FAIL_HISTORY_CANDIDATE,CONDITIONAL_ASSUMPTIONS,No unique geolocation,internal
+P236-E04,Modern_late_early_100ke,Nanjing31p5,E1 positive control,共同h约负0p10至正0p10度两刻法都可,E1_PASS_CONTROL,CONDITIONAL_ASSUMPTIONS,Not actual Nanjing geolocation,internal
+P236-E05,Modern_late_early_100ke,Beijing40,E1 positive control,先小刻FAIL末小刻h交负0p467至正0p467,E1_PASS_LATE,CONDITIONAL_ASSUMPTIONS,Find source evidence for 1447 real clock,internal
