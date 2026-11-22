@@ -1,0 +1,9 @@
+id,source,location,media,verified_state,key_result,next_gate
+P233-S01,明英宗实录,卷160正统12年11月甲寅,CTEXT and shidianguji same event,E2_TWO_TEXTS_NOT_INDEPENDENT_EDITIONS,南京36冬辰初初夏寅正四59北京40强冬辰初一夏寅正二62,Original image locus and 2 blind reads
+P233-S02,三命通会,卷2论时刻,Wikisource and chenshu electronic,E2_SAME_AUTHOR,每时8大2小且古历起始小刻和后式末尾小刻,Independent clock system dated before 1447
+P233-S03,星学大成,CADAL06066022 vol1-2 165p,CADAL Commons DJVU,E0_FILE_IDENTIFIED_PAGE3_4_6_NOT_TARGET,Original file SHA1 metadata 916fd56b11f6591801f8c6b63111f05288728d0c,Locate target 常气晨昏图 page and hash
+P233-S04,星学大成,CADAL06054192 vol1-2 165p,Commons DJVU,E0_SCAN_IDENTIFIED_NOT_INDEPENDENT_EDITION,Alternative scan of same scope,Compare actual original folio
+P233-S05,星学大成,WYG Siku 0809,Commons DJVU,E0_INDEX_ONLY,Another scan compilation,Locate target graph
+P233-S06,明英宗实录,SSID-12887568 volume 116-161,Commons scanned 811p PDF,E0_FILE_IDENTIFIED_TARGET_UNREAD,Official reprint source rather than new report,Open 160 original frame screenshot and image bytes
+P233-C01,Fraction,1447 4 intervals,stdlib executed,E1_PASS_EXACT_KE,南京中点12:02:24-12:04:48北京11:55:12-12:02:24,No historical noon inference without rounding rule
+P233-C02,Fraction,1447 4 intervals rounded-ke,stdlib executed,E1_PASS_ROUNDED_NEGATIVE_CONTROL,all four admit true noon 12:00,Need original rounding algorithm
