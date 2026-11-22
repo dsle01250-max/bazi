@@ -1,0 +1,65 @@
+{
+  "run_date": "2026-11-22",
+  "engine": "swisseph 2.10.03 Moshier analytic FLG_MOSEPH",
+  "actual_python_executed": true,
+  "fixed_inputs": {
+    "local_ref": "Yano 1997 table 5 preselected date (not historical birth)",
+    "julian_date": "1245-03-12 vs 1247-03-12",
+    "utc_hour": 12,
+    "geocentric_tropical": true,
+    "rounded_chart": {
+      "Saturn": 180,
+      "Jupiter": 150,
+      "Mars": 269,
+      "Sun": 355,
+      "Venus": 315,
+      "Mercury": 340,
+      "Moon": 151,
+      "Rahu": 105,
+      "Ketu": 285
+    }
+  },
+  "summary": {
+    "julian_1245": {
+      "JD_UT": 2175865,
+      "planetRMS": 2.806109,
+      "meanAsc": 323.458435,
+      "trueAsc": 324.880947,
+      "moonGeocentric": 149.852448,
+      "moonTopocentricBeijing": 150.429749
+    },
+    "julian_1247": {
+      "JD_UT": 2176595,
+      "planetRMS": 50.962336,
+      "meanAsc": 284.80324,
+      "trueAsc": 285.221354,
+      "meanNodeSwappedResidual": 0.19676,
+      "trueNodeSwappedResidual": -0.221354
+    },
+    "gregorian_1245": {
+      "JD_UT": 2175858,
+      "planetRMS": 33.236005,
+      "meanAsc": 323.829093
+    },
+    "gregorian_1247": {
+      "JD_UT": 2176588,
+      "planetRMS": 67.493798,
+      "meanAsc": 285.174114
+    },
+    "YanoModernMoon": 150.41666666666666,
+    "mean_vs_true_node_discriminable": false,
+    "ascending_descending_independent_constraints": 1,
+    "bibliographic_original_chinese_leaf_seen": false,
+    "S1_original_ink": 0,
+    "E3_independent_real_birth": 0,
+    "E4_historic_chart_role": 0,
+    "E5_Xing_direct_algorithm": "OPEN",
+    "CI": "NOT_RUN"
+  },
+  "restrictions": [
+    "No original print-page verification of Yano PDF; web screenshot HTTP400",
+    "Commons scans only S0 set located, no target page pixels or hashes",
+    "1245 date from scholar posthoc fitting; 1247 year clue is another example in same work",
+    "Independent modern numerical reproduction is not independent history"
+  ]
+}
