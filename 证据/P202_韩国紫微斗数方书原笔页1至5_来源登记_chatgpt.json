@@ -1,0 +1,59 @@
+{
+  "stage": "P202",
+  "date": "2026-11-22",
+  "record_type": "source_provenance_and_safeguards",
+  "new_witness": {
+    "witness_id": "KR-NLK-CNTS-00047996572",
+    "catalog_title": "紫微斗數方書",
+    "localization": "韩国国立中央图书馆／National Library of Korea",
+    "catalog_identifier": "KOL200100663",
+    "commons_file": "https://commons.wikimedia.org/wiki/File:CNTS-00047996572_紫微斗數方書.pdf",
+    "physical_edition": "笔写本，两卷一册，编者未详",
+    "historical_date": null,
+    "scanned_pages": 153,
+    "scan_dimensions_pixels": [750,1177],
+    "file_size_bytes_published": 75687209,
+    "file_sha1_published_not_recomputed": "0ecf0cdc7ae9a2e0d427501bb0fdef901a851a0a",
+    "original_pdf_downloaded_and_hashed_locally": false,
+    "pdf_page_screenshot_inspected_using_web_pdf_screen": false,
+    "individual_page_image_previews_visited": [1,2,3,4,5],
+    "page_image_ink_observations": [
+      {"digital_page":1,"fields":[{"reading":"祕傳紫微","confidence":"medium"},{"reading":"春岡藏","confidence":"medium"}],"quantitative_algorithm_verified":false},
+      {"digital_page":2,"fields":[{"reading":"以父生定時法","confidence":"medium"},{"reading":"定時法","confidence":"medium"}],"full_wording_transcribed":false,"quantitative_algorithm_verified":false},
+      {"digital_page":3,"fields":[{"reading":"紫微斗數方書上","confidence":"medium"}],"star_names_visible":true,"star_rule_full_text_transcribed":false},
+      {"digital_page":4,"fields":[{"reading":"星曜廟旺陷等表格／名目","confidence":"general_page_type_only"}],"star_rule_full_text_transcribed":false},
+      {"digital_page":5,"fields":[{"reading":"安身命法","confidence":"high"}],"full_wording_transcribed":false,"quantitative_algorithm_verified":false}
+    ],
+    "physical_witness_distinct_from_Nanyang_Ming_seven_volumes": true,
+    "demonstrated_historical_genealogical_independence": false,
+    "algorithm_lineage_claim": "NOT_TESTED",
+    "next_action": "独立双读第5页安身命全文的起点、进退方向、闰月处理，并与七卷文字作变量对照"
+  },
+  "existing_chinese_electronic_source": {
+    "witness_label": "SHIDIAN-DZJ0170",
+    "url_chapter_zhang": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzop8fx3pcq",
+    "url_chapter_taiwei": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzoopnqo0t6",
+    "url_chapter_zhang_stars": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh",
+    "original_Nanyang_same_print_leaf_collated": false,
+    "zhang_and_taiwei_different_passages": true,
+    "textual_variant_same_locus_claim": "INVALID_UNTIL_DIFFERENT_WITNESS_SAME_LOCUS_COMPARED",
+    "preferred_label": "INTERPASSAGE_FORMULA_DIVERGENCE",
+    "specific_example_birth_input_s1": "UNREAD",
+    "same_source_chapter_wording_not_independent_biography": true
+  },
+  "grade": {
+    "korean_source_s0": "REGISTERED_AND_PAGE_1_TO_5_PREVIEWS_ACTUALLY_OPENED",
+    "korean_s1_ink_heading": "安身命法 (p.5) and other partial headings",
+    "korean_complete_month_hour_operator": "NOT_READ",
+    "zhang_actual_star_branch_original_ink": 0,
+    "independent_historical_birth_e3": 0,
+    "comparative_algorithm_e4": "SOURCE_FOUND_NOT_VERIFIED",
+    "historical_lineage_e5": "OPEN"
+  },
+  "nonclaims": [
+    "Do not infer that page5 uses the same 算命公式 from the shared heading.",
+    "Do not date the original manuscript using Wikimedia 2025 upload time.",
+    "Do not infer that Zhang example and Taiwei formula are manuscript variants at the same textual locus.",
+    "Do not count same-source electronic witnesses or mirror webpages as multiple independent ancient editions."
+  ]
+}
