@@ -1,0 +1,13 @@
+id,source,locus,operator_or_fact,status,confidence,source_url,priority
+P220-MING-II1,明译天文书汉译电子,第二类第一门,太阳入白羊初点见东方出地平环安年命及四季轮次,E2_DIRECT_TEXT,HIGH,https://www.shidianguji.com/zh/book/CADAL02094435/chapter/1laxx6vo0asrm,P2
+P220-MING-IV1,明译天文书汉译电子,第四类第一门,选时东方出地平环取命宫并与本命流年合看,E2_DIRECT_TEXT,HIGH,https://www.shidianguji.com/book/CADAL02094435/chapter/1laxx72mu9d0i,P2
+P220-MING-III3,矢野1997阿汉编校汉文附录,第三类第三门3.3.1-8,出生校时朔望参数太阴位置及每15度一个时间单位,E2_SCHOLARLY_TEXT,HIGH,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf,P1
+P220-AR-III3-TAIL,矢野1997阿文与汉译校勘,Introduction7.2与PartIII3.3.9-11,阿文高级tasyir和本地/赤道升时计算不见所校汉译,E2_SCHOLARLY_COLLATION,HIGH,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf,P1
+P220-AR-III21,矢野1997阿汉编校,Introduction7.2与PartIII21,阿文3.21整章汉译缺文,E2_SCHOLARLY_COLLATION,HIGH,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf,P1
+P220-XING-REF,邢云路古今律历考,卷65,又其要者译天文书当今大法也明确具名某译书类参考,E2_EXPLICIT_AUTHOR_REF,HIGH,https://ctext.org/wiki.pl?chapter=550967&if=gb,P1
+P220-HOUR-COLLISION,明译天文书第三类3.3.8与邢卷65,15度一小时 vs 十二支30度一时辰,E1_CONDITIONAL,UNIT_DISTINCTION,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf,P1
+P220-CHART-1245,矢野1997 Table5,MYTWS内盘整度九星表与现代1245-03-12参考,E2_MODERN_SCHOLARLY_DERIVED,NOT_INDEPENDENT_BLIND,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf,P1
+P220-WORLD-1247,矢野1997 Section7.3,西域纪年615->1247世界期例,E2_SCHOLARLY_CONVERSION,SAME_WORK_NOT_INDEPENDENT,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf,P1
+P220-NODES-2YEAR,本轮算例+NOAA18.61年,1225? (实际1245至1247)差值,1245给定节点323/143逆行两年后约284.31/104.31吻合中译对调285/105,E1_HYPOTHESIS_ONLY,NO_REAL_EPHEMERIS_RUN,https://tidesandcurrents.noaa.gov/publications/tidal_datums_and_their_applications.pdf,P1
+P220-AR-FINGERPRINT,矢野1997§7.2,阿文手稿B/F/J/V水组三合 vs G及福德箭变例,高识别度版本指纹候选,E2_SCHOLARLY_COLLATION,HIGH,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf,P1
+P220-YANO-ARITH,矢野1997§7.4 PDF机器文,54角秒每年×392年显示6度9分18秒而纯乘法是5度52分48秒,SECONDARY_NUMERIC_DISCORDANCE,PRINT_UNCONFIRMED_PDF_SCREENSHOT_FAILED,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf,P2
