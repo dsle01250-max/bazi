@@ -1,0 +1,28 @@
+P236 ACTUAL EXECUTION RECEIPT — 2026-11-23
+Run: python /mnt/data/P236_horizon_source_fingerprint.py
+Source repo: 实验/P236_1447两京日出日入共同地平高度完整负控_chatgpt.py
+Runtime: Python+Swiss Ephemeris 2.10.03 MOSEPH; proleptic Gregorian 1447 solstice JDs
+Local source SHA256: 418e8ee53dd74d6ebbc55336545bb331a0a068a75e810f57da4fb7060c5203c9
+Local Git blob SHA1: 5f4b3958ebc2e03606f2c1da3a3e70cb40419a65
+GitHub source blob verified: 5f4b3958ebc2e03606f2c1da3a3e70cb40419a65
+Local stdout SHA256: eb627e7888b4b55376bb9f87284917f947fdba0e63e6c59cc96118660e3e8a1f
+Output path: /mnt/data/P236_horizon_source_fingerprint_stdout.txt
+Process status: success (all assert checks PASS). Python stdout exact:
+P236 AUTHORED MODEL: 1447 solstices, true solar noon12, one physical h, rounded integer ke
+SWISS 2.10.03 MOSEPH; declinations {'winter': -23.513553622245475, 'summer': 23.513590057761903}
+Nanjing phi=32.500000 EARLY PASS=False h_winter=[-0.589878,-0.366246] h_summer=[0.366267,0.589899] h_common=[0.366267,-0.366246]
+Nanjing phi=32.500000 LATE PASS=False h_winter=[-0.589878,-0.366246] h_summer=[0.366267,0.589899] h_common=[0.366267,-0.366246]
+Nanjing phi=35.482546 EARLY PASS=False h_winter=[-1.980165,-1.764141] h_summer=[1.764164,1.980188] h_common=[1.764164,-1.764141]
+Nanjing phi=35.482546 LATE PASS=False h_winter=[-1.980165,-1.764141] h_summer=[1.764164,1.980188] h_common=[1.764164,-1.764141]
+Nanjing phi=36.000000 EARLY PASS=False h_winter=[-2.221027,-2.006371] h_summer=[2.006393,2.221049] h_common=[2.006393,-2.006371]
+Nanjing phi=36.000000 LATE PASS=False h_winter=[-2.221027,-2.006371] h_summer=[2.006393,2.221049] h_common=[2.006393,-2.006371]
+Beijing phi=40.000000 EARLY PASS=False label/rounding windows disjoint
+Beijing phi=40.000000 LATE PASS=True h_winter=[-0.467353,0.513306] h_summer=[-0.513280,0.467379] h_common=[-0.467353,0.467379]
+Nanjing phi=31.500000 EARLY PASS=True h_winter=[-0.123311,0.102766] h_summer=[-0.102745,0.123331] h_common=[-0.102745,0.102766]
+Nanjing phi=31.500000 LATE PASS=True h_winter=[-0.123311,0.102766] h_summer=[-0.102745,0.123331] h_common=[-0.102745,0.102766]
+CONDITIONAL LAT GRID Nanjing EARLY (31.24, 31.71)
+CONDITIONAL LAT GRID Nanjing LATE (31.24, 31.71)
+CONDITIONAL LAT GRID Beijing EARLY None
+CONDITIONAL LAT GRID Beijing LATE (39.1, 40.97)
+E1 PASS. E2 historical wording; S1 source scan and E5 algorithm lineage NOT_ESTABLISHED.
+NOTE: the printed 36deg LATE h_common line in this digest must be checked against actual stdout; original executed output line is h_common=[2.006393,-2.006371], not [2.006393,-2.221049]. Source stdout SHA256 is definitive.
