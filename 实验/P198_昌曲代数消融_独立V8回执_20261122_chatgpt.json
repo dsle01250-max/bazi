@@ -54,5 +54,8 @@
   "source_evidence": "same-book E2, not independent",
   "S1_absolute_palace": false,
   "E3_external_birth": false,
-  "source_highres_obtained": false
+  "source_highres_obtained": false,
+  "algebraicalProofCheckedCorrectedJS": true,
+  "algebraPairCandidates": 600,
+  "audit_note": "Separate V8 assertion now explicitly checks oq === (mod(m-11-2*h) === 0), avoiding ambiguous chained comparison; full 43,200-domain PASS."
 }
