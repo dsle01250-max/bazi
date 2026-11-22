@@ -1,0 +1,22 @@
+id,type,source,locus,source-month-or-input,solar-term,sign-branch,lag_days,level,decision_gate,url
+P239-00,method,三命通会,卷02论坐命宫,正月子等,MONTH_BASE,子-丑按递减,,E2,check original print,https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷02
+P239-01,solar-ingress,三命通会,卷02论太阳躔次,正月,雨水,亥,2,E2,NOT 大寒子正月,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-02,solar-ingress,三命通会,卷02论太阳躔次,二月,春分,戌,2,E2,old school ingress after term,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-03,solar-ingress,三命通会,卷02论太阳躔次,三月,谷雨,酉,5,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-04,solar-ingress,三命通会,卷02论太阳躔次,四月,小满,申,6,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-05,solar-ingress,三命通会,卷02论太阳躔次,五月,夏至,未,5,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-06,solar-ingress,三命通会,卷02论太阳躔次,六月,大暑,午,4,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-07,solar-ingress,三命通会,卷02论太阳躔次,七月,处暑,巳,5,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-08,solar-ingress,三命通会,卷02论太阳躔次,八月,秋分,辰,8,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-09,solar-ingress,三命通会,卷02论太阳躔次,九月,霜降,卯,9,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-10,solar-ingress,三命通会,卷02论太阳躔次,十月,小雪,寅,7,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-11,solar-ingress,三命通会,卷02论太阳躔次,十一月,冬至,丑,4,E2,calendar-input difference,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-12,solar-ingress,三命通会,卷02论太阳躔次,十二月,大寒,子,6,E2,BEWARE December not 正月,https://www.shidianguji.com/zh/book/HY1521/chapter/1mgq6i470k1f6
+P239-13,clock_month,百家名书星学枢要,册27,四月寅时,,戌,0,E2_E1,source printed worked example original image S1 unresolved,https://upload.wikimedia.org/wikipedia/commons/
+P239-14,clock_month,三命通会,卷02论坐命宫,三月戌时,,卯,0,E2_E1,author example no E3,https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷02
+P239-15,clock_month,游艺录经命理探源,后出转述,三月酉时,,辰,0,E2_E1,not early physical witness,https://libokang.com/zh-hant/classics/bazi/命理探源/
+P239-16,clock_month,命理探源,后出月份界示例,大寒后视为正月申时,,未,0,E2_E1,lunar month vs operational month separated,https://libokang.com/zh-hant/classics/bazi/命理探源/
+P239-17,source-overhaul,浑盖通宪图说,卷上,old 星纪等宫尚过节气数日,new term boundary,30deg,0,E2,explicit scheme reform not direct provenance,https://ctext.org/wiki.pl?chapter=198336&if=gb
+P239-18,algebra,子平命宫+紫微身宫,12x12全组合,m_C=m_Z,static,,0,E1_PASS,MC+BZ≡5 mod12 if same month definition,internal
+P239-19,algebra,太阳命+紫微身,12x12x3 δ,m_C=m_Z,after old ingress -1,,0,E1_PASS,MS+BZ−5≡δ,internal
+P239-20,version_variants,文武星案,1616刊本,余应虬与余应凯异文,,,,E0,original folio required,https://www.guoxuedashi.com/shumu/gj-1712817wq.html
