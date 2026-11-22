@@ -1,0 +1,119 @@
+{
+  "task": "P226",
+  "date": "2026-11-22",
+  "actual_private_python_calculation_executed": true,
+  "status": "PASS_E1_CONDITIONAL_AND_PRE_REGISTERED_PROSPECTIVE_7",
+  "independent_source_date_estimates": {
+    "Mei_43min20_arcseconds": 2600,
+    "count_51_rate": 50.98039215686274,
+    "elapsed_50_rate": 52,
+    "if_51seconds_for_51_counted_years_arcsec": 2601,
+    "difference_arcsecond": 1
+  },
+  "existing_23_sample": {
+    "n": 23,
+    "n_after_existing_posthoc_outlier": 22,
+    "median_deg": 11.8,
+    "MAD_deg": 0.3583333333333333,
+    "RMS22": 0.5945777722659416,
+    "RMS23_without_exclusion": 1.1009438199499524,
+    "outlier27_original_ocr": "9宮24°09′",
+    "hypothetical_alternate": "9宮28°09′",
+    "RMS23_under_alternate": 0.5901772434989032,
+    "verified_historical_correction": false
+  },
+  "test_rate_sensitivity": [
+    {
+      "arcsec": 48,
+      "pred": 11.226666666666667,
+      "rmse": 0.837981883076022
+    },
+    {
+      "arcsec": 49.47,
+      "pred": 11.570483333333332,
+      "rmse": 0.6435828894799139
+    },
+    {
+      "arcsec": 50.98039215686274,
+      "pred": 11.923747276688452,
+      "rmse": 0.603757
+    },
+    {
+      "arcsec": 51,
+      "pred": 11.928333333333333,
+      "rmse": 0.6045824588052093
+    },
+    {
+      "arcsec": 52,
+      "pred": 12.162222222222223,
+      "rmse": 0.6870988065201695
+    },
+    {
+      "arcsec": 54,
+      "pred": 12.63,
+      "rmse": 1.006726618724514
+    }
+  ],
+  "frozen_seven": [
+    {
+      "id": 3,
+      "arabic": 3,
+      "gong": 1,
+      "deg": 24,
+      "min": 28
+    },
+    {
+      "id": 4,
+      "arabic": 4,
+      "gong": 1,
+      "deg": 29,
+      "min": 38
+    },
+    {
+      "id": 9,
+      "arabic": 9,
+      "gong": 2,
+      "deg": 14,
+      "min": 38
+    },
+    {
+      "id": 10,
+      "arabic": 10,
+      "gong": 2,
+      "deg": 19,
+      "min": 48
+    },
+    {
+      "id": 11,
+      "arabic": 11,
+      "gong": 2,
+      "deg": 27,
+      "min": 38
+    },
+    {
+      "id": 15,
+      "arabic": 15,
+      "gong": 3,
+      "deg": 21,
+      "min": 28
+    },
+    {
+      "id": 21,
+      "arabic": 22,
+      "gong": 6,
+      "deg": 21,
+      "min": 28
+    }
+  ],
+  "frozen_gate": "ONLY IF ALL SEVEN VERIFIED: ≥5 within circular ±1° PASS_CONDITIONAL; ≤3 FAIL; 4 INCONCLUSIVE. If <7 complete original rows verified INCONCLUSIVE. No posthoc mapping/threshold changes.",
+  "source_pixels": {
+    "Mei_Wenyuange_page527": "LINKED_BUT_IMAGE_FETCH_TIMEOUT",
+    "CNTS_jiawu": "PDF_WEB_HTTP400_AND_CONTAINER_DNS",
+    "KASI_p53": "PDF_SCREEN_TIMEOUT",
+    "B_G_Ming_true_folios": "NOT_OBTAINED"
+  },
+  "E3_real_birth": 0,
+  "E4_real_historical_chart": 0,
+  "E5_specific_Xing_formula": "OPEN",
+  "remoteCI": "NOT_RUN"
+}
