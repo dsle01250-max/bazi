@@ -1,0 +1,79 @@
+{
+  "index": "P222",
+  "date": "2026-11-22",
+  "status": "PASS_E1_CONDITIONAL",
+  "actual_computation": true,
+  "engine": "swisseph 2.10.03 Moshier",
+  "measurement": "Geocentric tropical longitude; Julian-calendar daily UTC 12:00",
+  "criterion": "Ketu=asc after presumed Rāhu/Ketu label swap; |circular node longitude −285°|≤0.5°",
+  "reference_day": {
+    "date": "Julian 1247-03-12",
+    "mean": 284.80323990997226,
+    "true": 285.22135364155713
+  },
+  "near_1247": {
+    "mean_half": {
+      "start": "1247-02-27",
+      "end": "1247-03-17",
+      "sampled_days": 19
+    },
+    "true_half": {
+      "start": "1247-03-11",
+      "end": "1247-03-21",
+      "sampled_days": 11
+    },
+    "mean_one": {
+      "start": "1247-02-18",
+      "end": "1247-03-27",
+      "sampled_days": 38
+    },
+    "true_one": {
+      "start": "1247-03-08",
+      "end": "1247-03-23",
+      "sampled_days": 16
+    },
+    "both_mean_and_true_half": {
+      "start": "1247-03-11",
+      "end": "1247-03-17",
+      "sampled_days": 7
+    }
+  },
+  "full_search": {
+    "start": "1220-01-01",
+    "end": "1290-12-31",
+    "mean_half_degree_windows": [
+      [
+        "1228-07-18",
+        "1228-08-05",
+        19
+      ],
+      [
+        "1247-02-27",
+        "1247-03-17",
+        19
+      ],
+      [
+        "1265-10-09",
+        "1265-10-26",
+        18
+      ],
+      [
+        "1284-05-20",
+        "1284-06-07",
+        19
+      ]
+    ]
+  },
+  "swe_version": "2.10.03",
+  "S0_B_identified": true,
+  "B_siglum": "Yano Berlin 5884 = Ahlwardt 5884 = Staatsbibliothek Berlin Landberg 669, AH976 (1569CE)",
+  "G_siglum": "Yano Princeton Garrett 969; distinct from Garrett 502H",
+  "S1_original_target_ink": 0,
+  "E3_independent_historical_birth": 0,
+  "E4_real_historical_chart": 0,
+  "E5_1383_to_1599_specific_algorithm": "OPEN",
+  "pdf_screenshot": "WEB_HTTP400_CONTENT_TOO_LARGE",
+  "local_network_download": "DNS_UNAVAILABLE",
+  "remote_CI": "NOT_RUN",
+  "limitations": "The source chart angle is taken from Yano's 1997 transcription, not a newly read Ming folio. 1247 is motivated by another example in the same book. This is a modern-ephemeris identifiability test, not ancient historical proof."
+}

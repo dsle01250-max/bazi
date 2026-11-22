@@ -1,0 +1,9 @@
+id,type,source,locus,claim,status,url
+P222-SWISS,E1,Swiss Ephemeris Moshier 2.10.03,1220-1290 Julian daily UTC12,Mean node 285 +-0.5 returns four disjoint windows in 1228/1247/1265/1284,EXECUTED_CONDITIONAL,https://www.astro.com/swisseph/swisseph.htm
+P222-NEAR,E1,Swiss Ephemeris Moshier,1247 +-30d daily,Mean node target 19 days and true target 11 days within 0.5 degree,EXECUTED_CONDITIONAL,https://www.astro.com/swisseph/swisseph.htm
+P222-YANO-SIGLA,E2,Yano 1997,Introduction 5.1 pages xiv-xv,B Berlin 5884 ff1b-34b and G Princeton Garrett969 ff1b-44b,E2_PUBLISHED_SIGLA,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf
+P222-B-LANDBERG,S0,MPIWG ISMI Landberg669,Holdings Ahlwardt vol5 page280 no5884,Same physical Berlin witness as Yano B; 976AH 1569CE with scan inventory,S0_VERIFIED_BIBLIOGRAPHY,https://ismi.mpiwg-berlin.mpg.de/codex/36185
+P222-B-SCAN,S0,MPIWG ISMI digitalization,Landberg669 ff1a-34b,Scanner portal exists but target 1.15.7 and 1.21.3 pages and hashes UNREAD,S0_SCAN_INDEX,https://ismi.mpiwg-berlin.mpg.de/digitalization/281156
+P222-G-DIFFERENT,S0,Princeton digital collections,Garrett502H,Digital item with similar title is Garrett 502H and cannot be identified as G Garrett969,S0_NEGATIVE_ID,https://digital-collections.princeton.edu/i/كتاب-مدخل-كوشيار-ورسالة-في/item/602f533d-af23-4758-b0a0-1b586f6c9d47
+P222-392,E2,Yano 1997,Introduction 1.1 and 7.4,Chinese fixed stars said 392 years earlier than translation; around 991CE and Kushyar 10th century data,NOT_INDEPENDENT_ASTRONOMICAL_DATE,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf
+P222-YANO-ARI,E1,Yano PDF extraction Introduction 7.4,54arcsec times392,Standard arithmetic 5d52m48s vs extracted 6d9m18s. Original print screenshot unavailable,PRINT_UNVERIFIED,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf
