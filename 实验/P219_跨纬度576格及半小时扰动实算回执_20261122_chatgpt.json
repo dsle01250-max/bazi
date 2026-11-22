@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-22",
+  "status": "PASS_E1_CONDITIONAL",
+  "local_python_source_sha256": "fddb12a54bf0824f7b35ae1f9718822f5373ecb150c5a2c1a44d25741ee245f3",
+  "local_git_blob_sha1_expected": "5ee2d32293825946551c4f27afbd417ed9e2e89d",
+  "execution": "Actual Python kernel compile+exec of same standalone Python source in current turn; no remote CI",
+  "model_assumptions": {
+    "obliquity_deg": 23.4392911,
+    "solar_lambda_deg": "15+30*k, k=0..11",
+    "hour_centers": "HA=(h-6)*30 deg, noon H=午6",
+    "longitude": "zodiac branch b=(10-floor(lambda/30))%12, modern tropical sign dictionary"
+  },
+  "match_counts": {
+    "lat_0": 144,
+    "lat_20": 144,
+    "lat_40": 84,
+    "lat_55": 36,
+    "denominator_per_lat": 144
+  },
+  "phase_plus_7_5_deg": {
+    "lat_0": 144,
+    "lat_20": 116,
+    "lat_40": 82,
+    "lat_55": 48
+  },
+  "phase_minus_7_5_deg": {
+    "lat_0": 144,
+    "lat_20": 116,
+    "lat_40": 82,
+    "lat_55": 48
+  },
+  "independent_vector_ascendant_cross_check": "PASS_24_CASES",
+  "example": {
+    "phi": 40,
+    "sun_lambda": 15,
+    "h_index": 0,
+    "actual_asc_lambda_deg": 263.26116,
+    "proxy_palace": "丑",
+    "true_palace": "寅"
+  },
+  "interpretation": "The uniform formula is a RESEARCH HYPOTHESIS consistent with TWO Xing worked cases, not a documented universal Xing algorithm.",
+  "evidence_status": {
+    "S1_original_contested_new_glyphs": 0,
+    "E3_independent_historical_births": 0,
+    "E4_real_natal_role_marked_charts": 0,
+    "E5_Arabic_to_Chinese_1383": "documented translation route by scholarly collation",
+    "E5_1383_to_1599_exact_formula": "OPEN"
+  },
+  "remote_ci": "NOT_RUN"
+}
