@@ -1,0 +1,78 @@
+{
+  "task": "P230",
+  "date": "2026-11-23",
+  "actual_python_executed": true,
+  "validated_program": "standard-library integer modulo12 and Decimal centesimal arithmetic",
+  "status": "PASS_E1_ON_PUBLISHED_TRANSCRIPTIONS_WITH_S1_UNVERIFIED",
+  "modules": {
+    "ADDPAN": {
+      "type": "translation",
+      "general_formula": "T_m(g)=(g+3-m)%12",
+      "from_book": "星学大成卷十加盘例",
+      "source_rows": 12,
+      "passed": 12,
+      "chapter11_add_examples": 5
+    },
+    "TONGGUAN": {
+      "type": "reflection",
+      "formula": "K(g)=(3-g)%12",
+      "source_rows": 12,
+      "passed": 12,
+      "K_involution": true
+    },
+    "DISTINGUISH": {
+      "total_natal_lower_pairs": 144,
+      "algorithms_equal": 12,
+      "algorithms_disagree": 132,
+      "Wang_example_natal_辰_lower_寅": {
+        "T": "丑",
+        "K": "丑",
+        "distinguishes": false
+      },
+      "competing_example_natal_辰_lower_卯": {
+        "T": "寅",
+        "K": "子",
+        "distinguishes": true
+      },
+      "Zheng_example_natal_丑_lower_寅": {
+        "T": "辰",
+        "K": "丑",
+        "distinguishes": true
+      }
+    },
+    "SOLAR_LUNAR_CONDITIONAL": {
+      "sun_to": "卯",
+      "moon_to": "酉",
+      "equation": "(身-命)%12=(月-日+6)%12",
+      "tested_12cubed": 1728,
+      "passed": 1728,
+      "full_birth_time_solar_longitude_source": "NOT_READ",
+      "physical_ascendant_equivalence": "NOT_PROVEN"
+    },
+    "CENTESIMAL": {
+      "source_one_book": "星学大成卷一四库电子古文",
+      "claimed_total_old_deg": "365.2050",
+      "two_sectors_old_deg": "30.4380",
+      "ten_sectors_old_deg": "30.4379",
+      "sector_sum_old_deg": "365.2550",
+      "unexplained_difference_old_deg": "0.0500",
+      "hypothetical_20_to_25_fen": "NOT_VERIFIED_S1"
+    }
+  },
+  "findings": {
+    "historic_12_domicile_for_Xing": "UNRESOLVED; 邢卷65 still 寅木/丑土 shared under two models",
+    "Wang_甲申_year": "MULTIPLE_60_YEAR_IDENTITIES",
+    "Zheng_壬辰_year": "MULTIPLE_60_YEAR_IDENTITIES",
+    "Sunrise_phi_adjustment": "Xingxue vol6 E2 notes sunrise in 寅/辰 other than 卯, exact lat/hour algorithm not supplied",
+    "compiler_1563": "万民英自序1563 but anthology earlier source dates not fixed"
+  },
+  "evidence": {
+    "S1_ancient_disputed_ink": 0,
+    "E3_independent_historical_birth": 0,
+    "E4_independent_real_historical_chart": 0,
+    "E5_specific_Arabic_to_Xing": "OPEN",
+    "P226_seven_forecasts": "FROZEN_UNCHANGED",
+    "remoteCI": "NOT_RUN",
+    "main_master": "UNTOUCHED"
+  }
+}

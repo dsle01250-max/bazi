@@ -1,0 +1,13 @@
+module,source_layer,source,locus,observation,status,url
+P230-SUN-MING,E2,星学大成四库卷三,起立命,太阳所在宫加生时顺数至卯确定命宫并以量天尺配宿内度,E2_TRANSCRIPTION_NOT_HISTORIC_INK,https://www.shidianguji.com/book/SK1609/chapter/1m1qpu3vtfr5f
+P230-SUNRISE,E2,星学大成四库卷六,安命论,日出卯只是概略 夏季可能寅冬季可能辰 以太阳东升修正命宫,E2_TRANSCRIPTION_ORIGINAL_GLYPH_NOT_READ,https://zh.wikisource.org/zh-hans/星學大成_(四庫全書本)/卷06
+P230-MOON-BODY,E2,星学大成四库卷六,论身宫主星歌,生时太阳数至卯为命 若以太阴数至酉为身 反对直接月落之宫即身,E2_TEXT_NOT_REAL_BIRTH_VERIFIED,https://zh.wikisource.org/zh-hans/星學大成_(四庫全書本)/卷06
+P230-ADD12,E2,星学大成四库卷十,加盘例表和文字,12格天盘对下盘 亥加申 子加酉 卯加子等 兼卯加子文字,E2_SOURCE_12_ROWS,https://zh.wikisource.org/zh-hans/星學大成_(四庫全書本)/卷10
+P230-K12,E2,星学大成四库卷十,通关例表和文字,12格未关申 午关酉 卯关子等 以及从卯起子逆数,E2_SOURCE_12_ROWS,https://zh.wikisource.org/zh-hans/星學大成_(四庫全書本)/卷10
+P230-OPERATORS,E1,Python exact standard library source,12x12 natal and lower domain,加盘T=(g+3-m)mod12 通关K=(3-g)mod12 各12表PASS 144格132异12同,EXECUTED_PASS,
+P230-WANG,E2,星学大成卷十一辰宫命,王待制甲申十月初五寅时,命辰 金星地盘寅 天盘丑加寅 与T吻合但也与K该位吻合,E2_WITNESS_NO_HISTORICAL_UTC_OR_GLYPH,https://www.chenshupaipan.com/books/6745/5336.html
+P230-ZHENG,E2,星学大成卷十一丑宫命,郑敬斋壬辰十一月十九辰时,命丑 土星位亥 丑命天盘辰加寅区分T与K 年和地点不确定,E2_WITNESS_NO_FULL_BIRTH_VERIFIED,https://ctext.org/wiki.pl?chapter=523020&if=gb
+P230-MOON-DIFFERENCE,E1,Conditional interpretation of vols 3 and6,12x12x12 all branches,身命差=(月宫−日宫+6)mod12 1728 full algebra PASS; no real lunar ephemeris,E1_CONDITIONAL_NOT_HISTORICAL_E3,
+P230-DEGREES-TOTAL,E1,星学大成四库卷一,星曜吉凶图例+百秒为分,周天365度20分50秒 vs 2x30.4380+10x30.4379=365.2550 差0.05古度; hypothesize 二十五分 not proved,E1_ARITH_ERROR_SOURCE_E2_NO_S1,https://www.shidianguji.com/book/SK1609/chapter/1kg7bbajotnhi
+P230-VERSION,E2,四库星学大成提要和万氏原序,四库三十卷与自序嘉靖四十二1563,万民英汇多旧星学文本 不能将每个算子创造归其本人,E2_RESEARCHER_ARTIFACT_EPOCH,https://zh.wikisource.org/zh-hans/星學大成_(四庫全書本)/全覽
+P230-XING-UNRESOLVED,E2,邢古今律历考卷六十五,1599午时巳将/辰将两个模型共同宫主,寅木丑土仍不足裁判整个12宫主 不能借星学大成补作邢已用古典守宫,UNIDENTIFIABLE,https://www.shidianguji.com/book/SK1520/chapter/1l94yktaexogf
