@@ -7,7 +7,9 @@ The astro model is modern E1 control, NOT evidence of historical clock adoption.
 from fractions import Fraction as F
 import swisseph as swe
 import importlib.util, pathlib, hashlib
-spec=importlib.util.spec_from_file_location('p234',str(pathlib.Path(__file__).with_name('p234_clock_models.py')))
+src=pathlib.Path(__file__).with_name('P234_先小刻末小刻_四组两京时段复算_chatgpt.py')
+if not src.exists(): src=pathlib.Path(__file__).with_name('p234_clock_models.py')  # local verified execution copy
+spec=importlib.util.spec_from_file_location('p234',str(src))
 p234=importlib.util.module_from_spec(spec);spec.loader.exec_module(p234)
 KE,DAY=p234.KE,p234.DAY
 
