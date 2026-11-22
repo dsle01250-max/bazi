@@ -1,0 +1,21 @@
+P246 SOURCE-P/T/R and E1/E2 gates; NO CLAIM to S1 original ink / historical birth E3 or natal B E4
+OLD_INGRESS_SourceE2 己亥歲 壬辰申初一刻 巳宮->辰宮; printed_百刻 64.2962
+OLD_INGRESS_ArithmeticE1 reconstructed_百刻 64.29629714224427718949452 source_local_hour 15.431088
+DATE_MAP_E1 proleptic_Gregorian 1599-10-04 JDN 2305359 day_cycle 壬辰 but source locality/历元 not independently locked
+ASTRO_E1 Swiss 2.10.03 MOSEPH at 1599-10-04 00UT: |moon-sun_ecliptic_diff| 177.588188 deg
+PREVIOUS_NEW_MOON 1599-09-19 11:52:36.039 UT delta_days_from_1599-10-04_00UT -14.505138
+NEXT_NEW_MOON 1599-10-19 05:12:06.250 UT delta_days_from_1599-10-04_00UT +15.216739
+CHRONOLOGY_E1 newmoon(Sept19) < Xiang_old_ingress(Oct04) < newmoon(Oct19); 14-15 day separation, not same-day solar/lunar boundary
+HISTORY_GATE actual 1599 大統曆平朔/闰月/月序 mZ not computed; historical birth sample E3/E4 absent
+THREE_OBSERVABLE_STATES_E1_CONDITIONAL 1599-09-20_to_10-04_early S 巳 mZ_symbol 8 residual_shift_mod12 0
+THREE_OBSERVABLE_STATES_E1_CONDITIONAL 1599-10-04_late_to_10-18 S 辰 mZ_symbol 8 residual_shift_mod12 11
+THREE_OBSERVABLE_STATES_E1_CONDITIONAL 1599-10-19_after_new_moon S 辰 mZ_symbol 9 residual_shift_mod12 0
+2x2_IDENTIFICATION_GATE PASS only 3 of 4 binary combinations accessible in this one ordered history; 4th corner requires a different season/year or counterfactual control
+XINMAO_E2_CONDITIONAL sun_natal卯 hour戌 命畢->酉;  solar_rise_R_predictions {'寅': '未', '卯': '申', '辰': '酉'}
+SOURCE_INTERNAL_E2 同卷玄武引駕條=水在日前; implies planetary relative ordering, but does NOT fix 水日在卯 to natal or age-progression time layer
+SOURCE_ROLE_GATE sun_natal False moon_natal False outcome natal_S_UNKNOWN; R_NOT_IDENTIFIED
+SOURCE_ROLE_GATE sun_natal False moon_natal True outcome natal_S_UNKNOWN; R_NOT_IDENTIFIED
+SOURCE_ROLE_GATE sun_natal True moon_natal False outcome R=辰_CANDIDATE_only; Moon_original_birth_role_UNVERIFIED
+SOURCE_ROLE_GATE sun_natal True moon_natal True outcome ASTRONOMICAL_FULLMOON_CONFLICT_if_same_zodiac
+SELECTIVE_FIT_NEGATIVE_CONTROL only a conditional branch favors R辰; must not count as historical validation until both role and lunar calendar checks pass
+P246 PASS_SOURCE_TYPED_CONDITIONAL; S1_BLOCKED E3_0 E4_0 E5_OPEN
