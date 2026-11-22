@@ -1,0 +1,250 @@
+{
+  "stage": "P201",
+  "date": "2026-11-22",
+  "status": "PASS",
+  "implementation": "Independent V8 enumeration and invariants",
+  "domain": 43200,
+  "strict_bijection_gold_count": 10,
+  "structural_equalities_verified": [
+    "命宫与身宫",
+    "命宫纳音与五行局",
+    "紫微天府及太阳太阴",
+    "月时星与日星全体偏移六宫"
+  ],
+  "comparison": {
+    "Zhang_strict": {
+      "total_gold_and_clauses": 10,
+      "gui_count": 3,
+      "byyear": {
+        "甲": 0,
+        "乙": 0,
+        "丙": 2,
+        "丁": 0,
+        "戊": 3,
+        "己": 0,
+        "庚": 0,
+        "辛": 2,
+        "壬": 0,
+        "癸": 3
+      },
+      "gui_months": [
+        11
+      ]
+    },
+    "Zhang_trine": {
+      "total_gold_and_clauses": 270,
+      "gui_count": 24,
+      "byyear": {
+        "甲": 24,
+        "乙": 24,
+        "丙": 21,
+        "丁": 42,
+        "戊": 24,
+        "己": 24,
+        "庚": 24,
+        "辛": 21,
+        "壬": 42,
+        "癸": 24
+      },
+      "gui_months": [
+        3,
+        7,
+        11
+      ]
+    },
+    "Zhang_four": {
+      "total_gold_and_clauses": 460,
+      "gui_count": 48,
+      "byyear": {
+        "甲": 34,
+        "乙": 36,
+        "丙": 52,
+        "丁": 60,
+        "戊": 48,
+        "己": 34,
+        "庚": 36,
+        "辛": 52,
+        "壬": 60,
+        "癸": 48
+      },
+      "gui_months": [
+        3,
+        5,
+        7,
+        11
+      ]
+    },
+    "Fu_strict": {
+      "total_gold_and_clauses": 10,
+      "gui_count": 3,
+      "byyear": {
+        "甲": 0,
+        "乙": 0,
+        "丙": 2,
+        "丁": 0,
+        "戊": 3,
+        "己": 0,
+        "庚": 0,
+        "辛": 2,
+        "壬": 0,
+        "癸": 3
+      },
+      "gui_months": [
+        5
+      ]
+    },
+    "Fu_trine": {
+      "total_gold_and_clauses": 270,
+      "gui_count": 24,
+      "byyear": {
+        "甲": 24,
+        "乙": 24,
+        "丙": 21,
+        "丁": 42,
+        "戊": 24,
+        "己": 24,
+        "庚": 24,
+        "辛": 21,
+        "壬": 42,
+        "癸": 24
+      },
+      "gui_months": [
+        1,
+        5,
+        9
+      ]
+    },
+    "Fu_four": {
+      "total_gold_and_clauses": 460,
+      "gui_count": 48,
+      "byyear": {
+        "甲": 34,
+        "乙": 36,
+        "丙": 52,
+        "丁": 60,
+        "戊": 48,
+        "己": 34,
+        "庚": 36,
+        "辛": 52,
+        "壬": 60,
+        "癸": 48
+      },
+      "gui_months": [
+        1,
+        5,
+        9,
+        11
+      ]
+    }
+  },
+  "zhang_gui_strict": [
+    {
+      "month": 11,
+      "hour": "子",
+      "day": 14,
+      "ming": "子",
+      "shen": "子",
+      "bureau": 4,
+      "ziwei": "未",
+      "tianfu": "酉",
+      "wenchang": "戌",
+      "wenqu": "辰",
+      "santai": "卯",
+      "bazuo": "亥",
+      "zuofu": "寅",
+      "youbi": "子"
+    },
+    {
+      "month": 11,
+      "hour": "子",
+      "day": 24,
+      "ming": "子",
+      "shen": "子",
+      "bureau": 4,
+      "ziwei": "未",
+      "tianfu": "酉",
+      "wenchang": "戌",
+      "wenqu": "辰",
+      "santai": "丑",
+      "bazuo": "丑",
+      "zuofu": "寅",
+      "youbi": "子"
+    },
+    {
+      "month": 11,
+      "hour": "子",
+      "day": 27,
+      "ming": "子",
+      "shen": "子",
+      "bureau": 4,
+      "ziwei": "未",
+      "tianfu": "酉",
+      "wenchang": "戌",
+      "wenqu": "辰",
+      "santai": "辰",
+      "bazuo": "戌",
+      "zuofu": "寅",
+      "youbi": "子"
+    }
+  ],
+  "fu_gui_strict": [
+    {
+      "month": 5,
+      "hour": "午",
+      "day": 14,
+      "ming": "子",
+      "shen": "子",
+      "bureau": 4,
+      "ziwei": "未",
+      "tianfu": "酉",
+      "wenchang": "辰",
+      "wenqu": "戌",
+      "santai": "酉",
+      "bazuo": "巳",
+      "zuofu": "申",
+      "youbi": "午"
+    },
+    {
+      "month": 5,
+      "hour": "午",
+      "day": 24,
+      "ming": "子",
+      "shen": "子",
+      "bureau": 4,
+      "ziwei": "未",
+      "tianfu": "酉",
+      "wenchang": "辰",
+      "wenqu": "戌",
+      "santai": "未",
+      "bazuo": "未",
+      "zuofu": "申",
+      "youbi": "午"
+    },
+    {
+      "month": 5,
+      "hour": "午",
+      "day": 27,
+      "ming": "子",
+      "shen": "子",
+      "bureau": 4,
+      "ziwei": "未",
+      "tianfu": "酉",
+      "wenchang": "辰",
+      "wenqu": "戌",
+      "santai": "戌",
+      "bazuo": "辰",
+      "zuofu": "申",
+      "youbi": "午"
+    }
+  ],
+  "source_grade": "E2 variant comparison + E1 arithmetic",
+  "source_historical_identity": "NOT_VERIFIED",
+  "original_page_star_palace_S1": 0,
+  "external_birth_E3": 0,
+  "limits": [
+    "Strict 同宫 is a semantic hypothesis",
+    "Other semantics only negative controls",
+    "30-day synthetic not historical month length",
+    "No newly verified original ink"
+  ]
+}
