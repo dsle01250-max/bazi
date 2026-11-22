@@ -1,0 +1,11 @@
+micro_task,source_layer,original_object,location,observation_or_test,status,primary_url
+P228-XING-SELECT,E2,邢云路古今律历考1599,历法勘误有关命占,巳将加午东卯寅木 vs 辰将加午东卯丑土; two samples same instant not historical independent births,E2_PRIMARY_TEXT_DIGITAL,https://taiyi.me/book/index?id=6993350243437981162
+P228-CHAR-BRANCH,E1,12-earthly-branch modulo,巳5辰4午6卯3,(5+3-6)%12=2寅; (4+3-6)%12=1丑,EXECUTED_LOGICAL_RECONSTRUCTION,
+P228-MING-SECOND,E2,明译天文书 卷二,四季升点,太阳到巨蟹宫初秒看何宫度出地平即夏季命,E2_CHINESE_DIGITAL_NOT_S1,https://www.shidianguji.com/zh/book/CADAL02094435/chapter/1laxx6vo0asrm
+P228-YANO-ASC,E2,Yano1997 critical edition,Translation III.3 and III.6,Clearly distinguishes right ascension alpha and locality oblique ascension rho,E2_EDITED_SCHOLARLY_TEXT,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf
+P228-YANO-INTERNAL,E1/E2,Yano1997 III.6 footnote2,printed p176 PDF extracted line6471,Chinese 42deg rho23d54 vs opposite 72deg rho54d37 require incompatible phi43d43/33d14; independently re-inverted,EXECUTED_GEOMETRY_ON_E2_TRANSCRIPTION,https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf
+P228-ASC-VECTOR,E1,vector-sphere self-coded,8 sun longitudes x4 lat x5 true solar time offsets,160/160 agree Swiss Ephemeris2.10.03 ascending longitude better than 1e-9deg,EXECUTED_INDEPENDENT_TWO_ALGORITHMS,https://www.astro.com/swisseph/swisseph.htm
+P228-UNIFORM-FAIL,E1,continuous latitude-independent 15deg/hour proxy,40 sample points per latitude,Sign sector mismatch cases north lat0 4/40 lat20 7/40 lat40 17/40 lat55 22/40; do not identify proxy as actual Xing algorithm,EXECUTED_MODERN_PROXY_NEGATIVE_CONTROL,
+P228-TRUE-MAO,E1,true-solar 11 noon 13 at sun0 lat40,hour times separated two hours,95.69deg 108.46deg 120.60deg; sign crosses from Cancer to Leo within Chinese noon time interval,EXECUTED_INFORMATION_LOSS_TEST,
+P228-SUNRISE,E1,ideal solar rise geometry,latitude 40 and 70 summer winter,Summer sunrise phi40 4.5778 winter7.4222 true solar h; polar lat70 NO SUNRISE,NATURAL_BOUNDARY_EXECUTED,
+P228-P226-FROZEN,project-protocol,P226 prospective Jiawu seven star frozen CSV,no new original Qing data this round,7/7 gate remains INCONCLUSIVE no input/threshold change,FROZEN_UNTOUCHED,

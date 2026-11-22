@@ -1,0 +1,136 @@
+{
+  "task": "P228",
+  "date": "2026-11-22",
+  "engine": "Swiss Ephemeris 2.10.03 and independently programmed horizon vector intersections",
+  "status": "PASS_E1_MODERN_GEOMETRY_NEGATIVE_CONTROL; HISTORIC_XING_MECHANISM_NOT_IDENTIFIED",
+  "grid": {
+    "sun_longitudes": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "latitudes": [
+      0,
+      20,
+      40,
+      55
+    ],
+    "true_solar_hour_offsets": [
+      -6,
+      -3,
+      0,
+      3,
+      6
+    ],
+    "N": 160,
+    "independent_geometry_vs_swiss_max_absdiff_deg_below": 1e-9,
+    "obliquity_deg": 23.43928
+  },
+  "noon": {
+    "sun0": {
+      "lat0": 90,
+      "lat20": 98.237984,
+      "lat40": 108.457696,
+      "lat55": 119.600231
+    },
+    "sun90": {
+      "lat0": 180,
+      "lat20": 180,
+      "lat40": 180,
+      "lat55": 180
+    },
+    "sun180": {
+      "lat0": 270,
+      "lat20": 261.762016,
+      "lat40": 251.542304,
+      "lat55": 240.399769
+    },
+    "sun270": {
+      "lat0": 0,
+      "lat20": 0,
+      "lat40": 0,
+      "lat55": 0
+    }
+  },
+  "proxy": {
+    "defined": "sun longitude +90 deg +15 deg/hour; not proven Xing algorithm",
+    "lat0": {
+      "sign_mismatch": 4,
+      "N": 40,
+      "max_error_deg": 4.910217
+    },
+    "lat20": {
+      "sign_mismatch": 7,
+      "N": 40,
+      "max_error_deg": 12.166207
+    },
+    "lat40": {
+      "sign_mismatch": 17,
+      "N": 40,
+      "max_error_deg": 23.753841
+    },
+    "lat55": {
+      "sign_mismatch": 22,
+      "N": 40,
+      "max_error_deg": 40.94936
+    }
+  },
+  "xing_branch": {
+    "zodiac_east": "卯3",
+    "use_hour": "午6",
+    "real_month_general": "巳5",
+    "other_month_general": "辰4",
+    "expected_east_from_real": "寅2",
+    "expected_east_from_compared": "丑1",
+    "both_same_time_place": true,
+    "physical_longitude_mapping_to_TropicalZodiac": "UNPROVEN"
+  },
+  "same_two_hour_interval": {
+    "solar_longitude": 0,
+    "latitude": 40,
+    "at11": 95.69,
+    "at12": 108.46,
+    "at13": 120.6,
+    "sign_crosses_11_to_13": true
+  },
+  "Yano_Chinese_oblique": {
+    "source": "Yano 1997 Translation III.6 footnote 2 p176",
+    "obliquity_for_independent_inversion": 23.833333333333332,
+    "lambda1": 42,
+    "rho1": 23.9,
+    "lambda2_opposite": 72,
+    "rho2": 54.61666666666667,
+    "inverted_latitudes": [
+      43.71412,
+      33.23366
+    ],
+    "delta_lat_deg": 10.48046,
+    "scholar_Yano_approx": [
+      "43°43′",
+      "33°14′"
+    ],
+    "historical_reason": "UNDETERMINED"
+  },
+  "sunrise_ideal": {
+    "phi40_summer_solar_h": 4.5778,
+    "phi40_winter_solar_h": 7.4222,
+    "phi70_summer": "POLAR_DAY",
+    "phi70_winter": "POLAR_NIGHT"
+  },
+  "gate": {
+    "historical_example_not_independent_birth": true,
+    "arabic_mathematical_framework_has_oblique_ascensions": true,
+    "active_P226_frozen_seven": "UNTOUCHED",
+    "S1_disputed_ancient_ink": 0,
+    "E3_independent_ancient_birth": 0,
+    "E4_actual_historical_natal_chart": 0,
+    "E5_1383_to_1599_specific_ascendant_formula": "OPEN",
+    "remote_CI": "NOT_RUN",
+    "main_master": "UNTOUCHED"
+  }
+}
