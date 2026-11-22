@@ -1,0 +1,10 @@
+SOURCE time=乙 target=癸 forward=癸 reverse=壬 match=1/0
+SOURCE time=辰 target=丑 forward=丑 reverse=亥 match=1/0
+SOURCE time=巳 target=艮 forward=寅 reverse=戌 match=0/0
+AFFINE IDENTIFICATION PASS: unique phase/orientation fits first two = (+1,18); NONE fits all three
+EDIT_CANDIDATE PASS_CONDITIONAL: TIME 巳=>巽 3/3; not authorization to change source
+EDIT_CANDIDATE PASS_CONDITIONAL: RESULT 艮=>寅 3/3; not authorization to change source
+BROAD_巳_hour INTERVAL-SENSITIVE: inputs 巽/巳/丙 outputs 艮/寅/甲 ; claimed 艮 is possible, not universal
+EMBED PASS 1728/1728 twelve-branch-only triples; intermediate 24 slots are not 12-branch typed
+FULL_STATE PASS 13824; forward/reverse equal 1152 different 12672
+HISTORY_GATE: full 24-slot historical algorithm E1/E2 INCONCLUSIVE; physical ink S1 BLOCKED
