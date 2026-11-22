@@ -1,0 +1,9 @@
+task,source_layer,source,locus,claim,status,url
+P225-JIAWU-1834,E2,Li Liang 李亮 2021 中国科技史杂志42(3)418-428,摘要和参考文献18,道光甲午1834为道光回回历法新历元 韩国国立中央图书馆古朝66-40,E2_AUTHOR_RESEARCH_ABSTRACT,https://zgks.cbpt.cnki.net/portal/journal/portal/client/paper/bcab4df79f3fc447e0630c09cf39cd45
+P225-QING-2022,E2,Eun-Hee Lee and Byeong-Hee Mihn 2022 KJHS44(3),abstract,明译梅文鼎道光回回历法与南秉哲星要30星同传统不同时代版本,E2_AUTHOR_RESEARCH_ABSTRACT,https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002915669
+P225-ZERO-PALACE,E2,Hiroyuki Kobayashi Historia Scientiarum29(1),printed p11 / PDF index6,Huihui first/initial palace 楚 初宮 Aries=0；一宮 Taurus=1；宫≠星像,READ_PDF_SCREEN_INDEX6_AND_INDEX8,https://www.jstage.jst.go.jp/article/historiascientiarum/29/1/29_5/_pdf/-char/ja
+P225-CHU-E1,E1,Python P225 23 OCR rows,comparison formula,30C+d instead of P224 30(C-1)+d shifts all 23 +30 degrees; median corrected +11.8,EXECUTED_CONDITIONAL,
+P225-FIVE,E1,Python P225 holdout 5 seen before,diagnostic 17 train /5 test,train median11.75 and heldout RMSE 0.385789 vs train RMSE0.647469,DIAGNOSTIC_NOT_BLIND,
+P225-RATES,E1,Python P225 rates,1834-992 842-year approximated,48 arcsec/year prediction11.2267 rms0.838; 51 prediction11.9283 rms0.605; 54 prediction12.63 rms1.007,CONDITIONAL_NOT_REAL_HISTORICAL_RATE,
+P225-277-NOT30,E2,Eun-Hee Lee 2020 KJHS42(3),abstract,277 fixed stars: Tibet 1363 4arcmin/5 lunar years vs Huihui 1390 4arcmin/5 solar years; not Madkhal 30star,PARALLEL_TECHNIQUE_NOT_SAME_TABLE,https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002665590
+P225-SCAN-BLOCK,S0,Commons CNTS-00047979281 回回曆法,printed pp44-49 回回三十星甲午經度,URL and OCR but target PDF 13MB HTTP400 no original-pixel hash or two blind transcriptions,S1_BLOCKED,https://upload.wikimedia.org/wikipedia/commons/e/e0/CNTS-00047979281_%E5%9B%9E%E5%9B%9E%E6%9B%86%E6%B3%95.pdf

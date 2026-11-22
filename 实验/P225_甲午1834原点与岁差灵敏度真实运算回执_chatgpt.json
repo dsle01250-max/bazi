@@ -1,0 +1,68 @@
+{
+  "id": "P225",
+  "date": "2026-11-22",
+  "calculator": "Python 3 standard library / statistics + math",
+  "execution": "ACTUALLY_RUN_E1_THIS_TURN",
+  "published_terminology": "Huihui [initial palace = Aries], [one palace = Taurus]; source Kobayashi Historia Scientiarum 29(1) PDF image page11 screenshot actually read",
+  "epoch_source": "Li Liang 2021 Daoguang Huihui lifa manuscript epoch Jiawu 1834 (secondary published paper)",
+  "source_manuscript_mapping": "Korean National Library 古朝66-40 per Li 2021; CNTS-00047979281 scanned PDF direct equivalence pending",
+  "values": {
+    "n_total_ocr": 23,
+    "n_primary": 22,
+    "outlier_id": 27,
+    "p224_wrong_plus_minus_degree": -30,
+    "p224_old_median": -18.2,
+    "p225_corrected_median": 11.8,
+    "median_abs_deviation": 0.3583333333333485,
+    "rmse22_fixed_median": 0.5945777722659416,
+    "source_no27_delta": 7.316666666666663,
+    "outlier_minus_primary": -4.483333333333334
+  },
+  "diagnostic_crosscheck": {
+    "not_blind": true,
+    "holdout_ids": [
+      2,
+      8,
+      14,
+      20,
+      29
+    ],
+    "train_n": 17,
+    "train_median": 11.75,
+    "rmse_training": 0.6474686759021703,
+    "rmse_holdout": 0.38578923434090734
+  },
+  "rate_sensitivity": {
+    "source_year_difference_approx": 842,
+    "rate_48": {
+      "pred": 11.226666666666667,
+      "rms22": 0.8379818830760221
+    },
+    "rate_51": {
+      "pred": 11.928333333333333,
+      "rms22": 0.6045824588052093
+    },
+    "rate_54": {
+      "pred": 12.63,
+      "rms22": 1.006726618724514
+    },
+    "IMPORTANT": "The candidate rates originate in DISTINCT tables; proximity does not prove actual Jiawu rate."
+  },
+  "evidence": {
+    "E1": "conditional arithmetic",
+    "E2": "published archival studies and scholarly usage of Chu/Yi palace numbering",
+    "S1_actual_ancient_target_glyphs": 0,
+    "E3_real_ancient_birth": 0,
+    "E4_historical_chart": 0,
+    "E5_Xing_direct_formula": "OPEN"
+  },
+  "limits": [
+    "no Huihui scanned original target image due PDF HTTP400",
+    "all 23 values OCR transcribed earlier, not independent verification",
+    "27 excluded after exploration, not an a priori exclusion",
+    "the diagnostic holdout comes from previously inspected data, not E3 independent",
+    "277-star precession article not direct evidence of 30-star algorithm",
+    "CNTS scan not yet cross-identified to physical shelf 古朝66-40",
+    "remoteCI NOT_RUN, main/master unchanged"
+  ]
+}
