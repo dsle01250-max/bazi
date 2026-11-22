@@ -1,0 +1,45 @@
+{
+  "research_round": "P210",
+  "date": "2026-11-22",
+  "program": "实验/P210_馆方IIIF单页取证及双读门禁_chatgpt.py",
+  "local_self_test": {
+    "status": "PASS",
+    "command": "python /mnt/data/P210_IIIF_source_gate_chatgpt.py --self-test",
+    "checks": [
+      "IIIF v2 synthetic canvases and image service",
+      "IIIF v3 synthetic canvases and image service",
+      "Image API v2 URL builder",
+      "hashlib SHA-256 fixture"
+    ],
+    "source_code_local_sha256": "cdd4a736b0cab6ed5cad0e755536ffbda523f9e7041c250afa54376f4a9490b6"
+  },
+  "actual_image_download": {
+    "status": "NOT_RUN_NETWORK_BLOCKED",
+    "true_ancient_print_image_sha256": null,
+    "exact_juan3_geng_scan_index": null
+  },
+  "actual_images_web_visible": [
+    {
+      "source": "Shuge 15",
+      "title": [
+        "伍明輔命",
+        "龐涓之命"
+      ],
+      "level": "S1_HEADER_LAYOUT"
+    },
+    {
+      "source": "Shuge 17",
+      "title": [
+        "張侍郎命"
+      ],
+      "level": "S1_HEADER_LAYOUT"
+    }
+  ],
+  "same_witness_independence": "Japanese Shuge15/17 and indexed PDF are reproductions of the one Japanese Naikaku witness; do not count as three independent physical copies",
+  "independent_historical_births_E3": 0,
+  "original_legendary_case_role_markers": "UNREAD",
+  "seven_volume_huake_table_type": "UNREAD",
+  "wikisource_three_volume_huake_table_type": "TWELVE_PALACE_VALUATION_NOT_TEN_STEM_MAP",
+  "remote_CI": "NOT_RUN",
+  "conclusion": "Local code selftest only. No original disputed glyphs independently verified."
+}
