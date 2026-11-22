@@ -1,0 +1,44 @@
+{
+  "status": "PASS_E1_ONLY",
+  "run_date": "2026-11-22",
+  "executed": "Python local standard library private execution, exit code 0",
+  "previous_independent_checks": {
+    "ren_year_stem_month_hour_day_count": 4320,
+    "same_palace": 360,
+    "different_palace": 3960
+  },
+  "all_ren_years": {
+    "formal_inputs": 25920,
+    "same_palace": 2160,
+    "different_palace": 23760
+  },
+  "textual_candidate_mask": {
+    "legal_years": 60,
+    "qy_or_hk_only": 18,
+    "include_fb_if_role_order_confirmed": 30,
+    "qy_fb_overlap": 3
+  },
+  "strict_canaries": {
+    "year53": "丁巳",
+    "year8": "壬申",
+    "ren_shen_1_1_zi": {
+      "bureau": "金四",
+      "ziwei": "亥",
+      "tianfu": "巳",
+      "zuofu": "辰"
+    },
+    "ren_shen_1_5_zi": {
+      "bureau": "金四",
+      "ziwei": "子",
+      "tianfu": "辰",
+      "zuofu": "辰"
+    }
+  },
+  "sample_gate": {
+    "Korean_full_p9_p10_original": "MISSING",
+    "Ming_paired_same_locus_original": "MISSING",
+    "Korean_memo_C2": "NOT_UPGRADED",
+    "historical_test_E3": 0
+  },
+  "limitations": "The mathematical execution was confirmed; NOT an independent manuscript blind reading or source transmission proof. Remote CI not run."
+}
