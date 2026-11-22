@@ -1,0 +1,15 @@
+P245 TYPE TEST: all source data conditional E2; NO original ink S1 nor independently dated birth E3/E4/E5
+28_MANSION_RULER PASS 昴=日 畢=月; here 日/月 are RULER_NAMES, not solar/lunar longitudes
+E2_CONDITIONAL natal 命度畢13 → M=酉, 身度昴 → B=酉; opposed_M=卯; NONOPPOSITE
+HYPOTHETICAL_NATAL D body 卯 matches_reported_身度宫 False
+HYPOTHETICAL_NATAL LF body 寅 matches_reported_身度宫 False
+HYPOTHETICAL_NATAL LR body 辰 matches_reported_身度宫 False
+HYPOTHETICAL_NATAL A body 卯 matches_reported_身度宫 False
+COERCION_NEGATIVE_CONTROL PASS naive all-four mismatch; INVALID to use as E4 falsification without time & role proof
+TIME_LAYER moon_is_natal False sun_is_natal False conditional_same_sign_fullmoon_problem False
+TIME_LAYER moon_is_natal False sun_is_natal True conditional_same_sign_fullmoon_problem False
+TIME_LAYER moon_is_natal True sun_is_natal False conditional_same_sign_fullmoon_problem False
+TIME_LAYER moon_is_natal True sun_is_natal True conditional_same_sign_fullmoon_problem True
+TIME_LAYER PASS 1/4 co-natal hypotheses triggers the conditional full-moon contradiction; must read original context
+STOP_RULE: 1620 modern facsimile needs copy/version verification, 2013 publisher description is S0/E2 not original chart
+STATUS E1_PASS E2_CONDITIONAL S1_BLOCKED E3_BLOCKED E4_BLOCKED E5_OPEN
