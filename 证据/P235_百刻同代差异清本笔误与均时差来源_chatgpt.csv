@@ -1,0 +1,11 @@
+id,date,source,locus,type,exact_observation_or_rule,level,independence,source
+P235-T01,lateMing,萬曆野獲編,卷20華夷百刻之異,clock_label,初初正初小刻与初一至四正一至四大刻并举名义120槽与实时100大刻,E2_TEXT,INDEPENDENT_AUTHOR_OF_WAN,https://learn.pimspeak.com/book/chapter/315/23368/4.html
+P235-T02,lateMing,三命通會,卷02論時刻,clock_label,初初至初三大刻初四小刻正同,E2_TEXT,SAME_WAN_AUTHOR_XINGXUE,https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷02
+P235-T03,lateMing,萬曆野獲編,卷20華夷百刻之異,day_boundary,子正初刻本日始,E2_TEXT,NOT_YET_DAY_PILLAR_RULE,https://learn.pimspeak.com/book/chapter/315/23368/4.html
+P235-T04,lateMing,三命通會,卷02論時刻,day_boundary,子时上半昨下半今,E2_TEXT,NOT_YET_DAY_PILLAR_RULE,https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷02
+P235-F01,1761,五禮通考,卷185,shared_anomaly,四大刻二小刻共500算术实为260,E2_PLUS_SCAN_PREVIEW,ORIGINAL_TARGET_2_READS_HASH_NOT_DONE,https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0139冊.djvu/499
+P235-F02,Qing,欽定續通志,卷102,shared_anomaly,同四大刻二小刻共500,E2_TEXT,NOT_INDEPENDENT_IF_COPY,https://zh.wikisource.org/wiki/欽定續通志_(四庫全書本)/卷102
+P235-F03,1896_1897,格致古微,卷01,shared_anomaly_later,四大刻二小刻共500机器文本,E2_MACHINE,POSTDATES_PRIOR_BOOK,https://www.wul.waseda.ac.jp/kotenseki/html/ni01/ni01_00679/index.html
+P235-G01,1447,Swiss2.10.03,冬至MOSEPH,equation_of_time,视太阳时减平太阳时+26.508971秒,E1_EXECUTED,MODERN_NEGATIVE_CONTROL,https://www.astro.com/ftp/swisseph/doc/swephprg.2.10.pdf
+P235-G02,1447,Swiss2.10.03,夏至MOSEPH,equation_of_time,视太阳时减平太阳时-27.375249秒,E1_EXECUTED,MODERN_NEGATIVE_CONTROL,https://www.astro.com/ftp/swisseph/doc/swephprg.2.10.pdf
+P235-G03,1447,EARLY_vs_LATE,四组京宁冬夏,model_test,EARLY真太阳或平太阳模型2/4-LATE均4/4,E1_EXECUTED,NOT_HISTORICAL_MODEL_PROOF,internal
