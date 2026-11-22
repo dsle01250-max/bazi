@@ -1,0 +1,24 @@
+1599_NLC PASS leap_fourth, year=384d, month_8=09-19 丁丑, month_9=10-19 丁未, month_10=11-18 丁丑
+INGRESS DA_TONG 1599-10-03 辛卯 酉正三 巳>辰 八15
+INGRESS DA_TONG 1599-11-04 癸亥 午正一 辰>卯 九17
+INGRESS SHOU_SHI 1599-10-04 壬辰 申初一 巳>辰 八16
+INGRESS SHOU_SHI 1599-11-05 甲子 丑初初 辰>卯 九18
+SOURCE_CORRECTION PASS Xing SHOU_SHI dates +1 civil day relative to his DA_TONG calculations
+PAIRED DA_TONG SOLAR_FIRST 1599-10-02 八14 巳 solar=0 month=0 residual_mod12=0
+PAIRED DA_TONG SOLAR_FIRST 1599-10-10 八22 辰 solar=1 month=0 residual_mod12=11
+PAIRED DA_TONG SOLAR_FIRST 1599-10-21 九3 辰 solar=1 month=1 residual_mod12=0
+PAIRED DA_TONG LUNAR_FIRST 1599-10-10 八22 辰 solar=0 month=0 residual_mod12=0
+PAIRED DA_TONG LUNAR_FIRST 1599-10-21 九3 辰 solar=0 month=1 residual_mod12=1
+PAIRED DA_TONG LUNAR_FIRST 1599-11-08 九21 卯 solar=1 month=1 residual_mod12=0
+RELATIVE_FACTORIAL PASS DA_TONG four local cells, two opposite event orders in ONE year
+PAIRED SHOU_SHI SOLAR_FIRST 1599-10-02 八14 巳 solar=0 month=0 residual_mod12=0
+PAIRED SHOU_SHI SOLAR_FIRST 1599-10-10 八22 辰 solar=1 month=0 residual_mod12=11
+PAIRED SHOU_SHI SOLAR_FIRST 1599-10-21 九3 辰 solar=1 month=1 residual_mod12=0
+PAIRED SHOU_SHI LUNAR_FIRST 1599-10-10 八22 辰 solar=0 month=0 residual_mod12=0
+PAIRED SHOU_SHI LUNAR_FIRST 1599-10-21 九3 辰 solar=0 month=1 residual_mod12=1
+PAIRED SHOU_SHI LUNAR_FIRST 1599-11-08 九21 卯 solar=1 month=1 residual_mod12=0
+RELATIVE_FACTORIAL PASS SHOU_SHI four local cells, two opposite event orders in ONE year
+GATES: printed almanac moon headers visual original read; PDF bytes/2nd blind reader not done;
+       mZ=published lunar month only a conditional ZIWEI interface;
+       Xing DA_TONG predicted ingress not directly recorded by 1599 issued almanac;
+       two windows share one lunar boundary; E3/E4 historical births=0; E5 transmission OPEN
