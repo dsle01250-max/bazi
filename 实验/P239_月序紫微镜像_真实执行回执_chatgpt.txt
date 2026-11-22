@@ -1,0 +1,18 @@
+P239 TRUE EXECUTION RECEIPT 2026-11-23
+Local program: /mnt/data/P239_month_sun_ziwei_bridge.py
+Local stdout: /mnt/data/P239_month_sun_ziwei_stdout.txt
+GitHub program: 实验/P239_月序子平命宫_太阳过宫_紫微身宫反射恒等式_chatgpt.py
+Program SHA256: b49bd52087bf885471e06669fac2ee4fcff0ad7aab0925ba2d033f3a1fcb41c2
+Stdout SHA256: 246ff37c055bca8633155fd3a134ec6885ed4c4dc78ea5d8e1572bbc7fa02238
+Local git hash-object SHA1: 0b85e44e6813b7979a5132625462ef8ad64c55b5
+GitHub fetched blob SHA1: 0b85e44e6813b7979a5132625462ef8ad64c55b5 EXACT BYTES
+Call: python /mnt/data/P239_month_sun_ziwei_bridge.py > /mnt/data/P239_month_sun_ziwei_stdout.txt
+Exit status 0; all assert passed.
+IMPORTANT SELF-NEGATIVE CONTROL: preflight erroneously keyed 大寒子 as 正月 in 《三命通会》 source table; corrected original month sequence 正月雨水亥, 十二月大寒子, then reran and reverified remote/local bytes. The algebraic 144/144 complement identity was unchanged.
+4 E2 WORKED outcomes pass: 四月寅→戌; 三月戌→卯; 三月酉→辰; 大寒后以正月申→未.
+144/144 (m 1..12, H 0..11) M_C=4-m-H = M_sun=S+3-H iff S=1-m; M_C+B_Z=5 mod12 where B_Z=m+1+H; M_Z=m+1-H never equals M_C under same 0-point.
+For distinct month conventions: M_C+B_Z=5+(m_Z-m_C) mod12.
+For arbitrary S offset δ=S−(1−m_C): M_sun+B_Z−5=δ+(m_Z-m_C) mod12.
+12 source month entries checked directly against 《三命通会》 numbered months, lag [2,2,5,6,5,4,5,8,9,7,4,6] total 63 nominal days (not observed annual frequency).
+Assume shared month and begin at its mid-term (hypothetical): before its late listed solar ingress S=1-m → residual0; after entry S=−m → residual−1; historical actual lunar month boundaries, old solar zodiac basis, and original printed diagrams remain unresolved.
+E1 PASS; E2 printed rules are NOT independent real historical birth evidence; source scan S1 not obtained; E3=0 E4=0 E5 open.
