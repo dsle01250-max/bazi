@@ -1,0 +1,12 @@
+record,layer,resource,locus_or_scope,verbatim_or_status,evidence_grade,source_mixing_risk,admission_gate
+P208-S7-SHEN,E2_SEVEN_VOL,https://shuyuan.zhiming.life/read/新锓希夷陈先生紫微斗数全书/7,卷三安身主,"辰戍人文昌星",E2_VERIFIED_TEXT,共享电子底本可能,原刻卷三逐墨同位二读
+P208-JIELAN-BIB,MODERN_EDITORIAL,https://tool.shixingji.club/library/ziweidoushujielan,卷首弁言编校说明,"明万历九年金陵书坊王氏洛川本; Qing two editions collated; glyph normalization; later leaves supplemented",E2_EDITORIAL_STATEMENT,后校加入其他版本与后补,明刊对应实纸看印刻
+P208-JIELAN-CORE,E2_JIELAN,https://tool.shixingji.club/library/ziweidoushujielan,卷一四化贵人火铃身主,"庚日武阴同;壬梁紫左武;丙丁猪鸡;戌火卯铃;辰戌昌",E2_COLLATED_BASELINE,卷一有编辑介入但不等同卷五补篇,确认卷一古印原字
+P208-JIELAN-CRIT,E2_EDITORIAL_NOTE,https://tool.shixingji.club/library/ziweidoushujielan,安火铃诀下注第348行,"注中引用文本斗数全书巳酉丑人卯戌位",MODERN_CROSS_REFERENCE,不是第二原刻实证,原印分别逐墨
+P208-NANYANG-READER,S0_PHYSICAL_SCAN_MIRROR,https://sndmp.com/library/quanshu/scan,子060-0001两册266幅,"2000px衍生与6300px馆方IIIF;每幅宣称SHA256;实际打开封面0001",S0_INDEX_AND_SAMPLE_IMAGE,没有获取争议叶字节与hash,下载卷三目标JPEG与实际sha
+P208-NANYANG-IIIF,S0_OFFICIAL_MANIFEST,https://www.digital.archives.go.jp/api/iiif/4468520/manifest.json,上册IIIF元数据,"上册官方manifest网页可打开",S0_SOURCE_PATH,尚未从manifest导出争议叶像素,原馆目标canvas精确映射
+P208-PDF-FAIL,FETCH_BLOCKED,https://vr-d.com/pdf-file/紫微斗数/紫微斗数全书_七卷_明代南阳堂刊本.pdf,原刊PDF扫描79到81尝试,"web screenshot HTTP400 Content length 36203879 too large",BLOCKED_NO_INK,文本预览绝不能当图像审读,换低码原叶
+P208-KOREA,S0_KOREA_ORIGINAL,https://commons.wikimedia.org/wiki/File:CNTS-00047996572_紫微斗數方書.pdf,写本数字p9p10,"关键庚壬辰戌原墨没有高像双读",CANDIDATE_ONLY,目前仅专题二手候读,精确原字转录+第二盲读
+P208-ENUM,E1_MATH,INTERNAL,合法60甲子年柱两年组,"single separator=0; pair separator=84 of1770; example庚戌+壬辰",E1_PASS_CONDITIONAL,四PROFILE资料源文字尚未独立核,历史古盘角色标记
+P208-NO-SHEN,E1_NEGATIVE,INTERNAL,all60 years without SHENZHU,"JIELAN and KR identical in remaining 3 fields; profile classes=3",E1_PASS_CONDITIONAL,不可凭星辰落位恢复身主标记,韩国身主原笔必须锁定
+P208-STAR-ONLY,E1_NEGATIVE,INTERNAL,all60 years only untagged star positions,"main14 1 class; QY positions only 2 classes",E1_PASS_CONDITIONAL,化科化忌身主无角色标记观测不可辨,必须读取古图标签
