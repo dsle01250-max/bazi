@@ -1,0 +1,13 @@
+id,layer,source,locus,date,role,grade,independence,key_detail,url
+P234-S01,HISTORY,五代会要,卷10漏刻,938,EARLIER_CLOCK_REFORM,E2_TEXT_S1_UNREAD,INDEPENDENT_938_EVENT,打刻越时辰后晋改起点,https://zh.wikisource.org/wiki/五代會要/卷十
+P234-S02,ALGO,图书编,卷22刻漏总论,1584_first_print_claim,EARLY_CLOCK_CANDIDATE,E2_TEXT_S1_UNREAD,COMMON_TEXT_POSSIBLE,每半时小刻在先四大刻随后,https://zh.wikisource.org/wiki/圖書編_(四庫全書本)/卷022
+P234-S03,BIBLIOGRAPHY,首尔大学藏图书编,馆藏1613木板本馆藏目录,1613,PHYSICAL_COPY_LOCATED,E0_CATALOG,NOT_E2_FORMULA_ORIGINAL,编著1562-1577与1584门人刻注,https://rarebook.snu.ac.kr/advance-search/detail/?cid=1686393&lang=en&mmsid=99178428402591
+P234-S04,ALGO,三命通会,卷2论时刻,late_Ming,LATE_AND_EARLY_TEXT,E2_TEXT_S1_UNREAD,SAME_AUTHOR_AS_XINGXUE,半时末小刻及古历始小刻,https://www.chenshupaipan.com/books/2/295.html
+P234-S05,ALGO,古今疏朱虚,卷2历,Qing,EXPLICIT_EARLY_LABEL_MAP,E2_TEXT_S1_UNREAD,LATER_MAY_COPY_OLDER,初初十分初一至初四六十分正同理,https://www.shidianguji.com/book/JDLS0239/chapter/1meb3vxngfnen
+P234-S06,ALGO,天文考要,册2时刻,日本旧藏 PDF,RETOLD_EARLY_CLOCK,E2_MACHINE_ONLY_S1_BLOCKED,LATER_QUOTE_TUSHUBIAN,PDF大于27MB截图HTTP400,https://upload.wikimedia.org/wikipedia/commons/c/c6/WUL-ni05_02436_天文考要_2.pdf
+P234-S07,OBSERVATION,明英宗实录,卷160正统十二年十一月甲寅,1447,TARGET_FOUR_ROWS,E2_TEXT_S1_UNREAD,OFFICIAL_1447_REPORT,宁41_59京38_62四组日出入,https://www.shidianguji.com/zh/book/LS0026/chapter/1k6qy33meo3za
+P234-S08,SOURCE_SCAN,星学大成,CADAL06066022卷1-2,unknown_physical_original,GRAPH_SEARCH_S0,E0_ONLY,NO_TARGET_PIXEL,图表影印尚无法取目标页,https://commons.wikimedia.org/wiki/File:CADAL06066022_星學大成·卷一~卷二.djvu
+P234-C01,E1,EARLY,1447四行,none,EXACT_KE_PASS,E1_EXECUTED,CONDITIONAL,南京中午11_55_12-11_57_36北京11_43_12-11_50_24,internal
+P234-C02,E1,LATE,1447四行,none,EXACT_KE_PASS,E1_EXECUTED,CONDITIONAL,南京中午12_02_24-12_04_48北京11_55_12-12_02_24,internal
+P234-C03,E1,EARLY,1447四行,none,NOON12_ROUNDED_2_OF_4,E1_EXECUTED,ADDITIONAL_NOON_ASSUMPTION,北京冬夏FAIL,internal
+P234-C04,E1,LATE,1447四行,none,NOON12_ROUNDED_4_OF_4,E1_EXECUTED,ADDITIONAL_NOON_ASSUMPTION,宁京四行PASS,internal
