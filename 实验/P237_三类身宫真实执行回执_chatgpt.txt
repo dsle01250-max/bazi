@@ -1,0 +1,15 @@
+P237 ACTUAL EXECUTION RECEIPT — 2026-11-23
+Code path local /mnt/data/P237_body_identity_gate.py
+Output local /mnt/data/P237_body_identity_output.txt
+GitHub repository path 实验/P237_三类身宫算子判别与两具名四字段例_chatgpt.py
+Source file local SHA256=50abfabc76b10b788f6275e3dc67a2e869e6799c2ae8c65162a968422b479759
+Stdout file SHA256=082e42d5c5759e0acf1b80e442be704668cb80b77568cbdf18cedd48b68ca876
+Source git hash-object local=28445bab2d9b7d878bf69eeb3703e0bfade26f67
+Source GitHub blob SHA1=28445bab2d9b7d878bf69eeb3703e0bfade26f67 (exact byte match)
+Command python /mnt/data/P237_body_identity_gate.py
+Process exit code 0. Verified another process same command success.
+COUNTS {'all_distinct': 1320, 'exactly_two_equal': 396, 'all_equal': 12, 'D_L': 144, 'D_A': 144, 'L_A': 144}
+Example 1 虞學士 S酉 L戌 H午 M午: R卯 D戌 L丑 A子.
+Example 2 蔡樞宻 S子 L寅 H申 M未(heading inference): R卯 D寅 L卯 A丑.
+On R寅/卯/辰 all F0/F1/F2 predictions printed by script.
+Historical evidence E2 only, none has independently printed B in same example; R not independently established; E3=0 E4=0 E5=OPEN. Literature not used as an outcome label to tune model.
