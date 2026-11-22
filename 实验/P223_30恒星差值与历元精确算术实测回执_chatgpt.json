@@ -1,0 +1,56 @@
+{
+  "task_id": "P223",
+  "date": "2026-11-22",
+  "actual_python_executed": true,
+  "engine": "Python Fraction integer arcminute independent audit; no modern star ephemeris fitting",
+  "publication": "Yano 1997 Tables 6 and 7 (PDF extracted scholarly text)",
+  "status": "PASS_E1_PUBLISHED_TABLE",
+  "test": {
+    "T6_source_rows": 30,
+    "T6_unadjusted_exact_13deg": 25,
+    "T6_aligned_21_22_exact_13deg": 27,
+    "T6_aligned_anomalies": {
+      "16": "43°0' (extra one 30° sign)",
+      "18": "13°40' (Regulus extra 40')",
+      "27": "13°20' (extra 20')"
+    },
+    "T7_aligned_same_as_Madkhal": 26,
+    "T7_aligned_mismatches_arcmin": {
+      "1": -43,
+      "2": -300,
+      "7": 5,
+      "9": -47
+    },
+    "T7_Yano_footnotes_76_through_79_correspond": true,
+    "precession": {
+      "rate_arcsec_per_year": 54,
+      "century_137_to_992_degrees": 12.825,
+      "ptolemy_13deg_implied_epoch_ce": 1003.6666666666666,
+      "year_992_expected_shift_vs_plus13_gap_deg": 0.175,
+      "year_932_to_992_predicted_deg": 0.9,
+      "scholarly_jami_to_madkhal_rounded_shift_deg": 1,
+      "year_992_plus_5deg10_at_rate54_ce": 1336.4444444444443,
+      "year_992_plus_5deg10_shift_years": 344.44444444444446,
+      "arcsec_54_times_392": 21168,
+      "correct_dms": "5°52′48″",
+      "extracted_Yano_dms": "6°9′18″",
+      "discrepancy_arcsec": 990
+    },
+    "external_conference_estimate": {
+      "who": "Sang-Hyeon Ahn KASI",
+      "year": 2023,
+      "reported_epoch_ce": 993.2,
+      "sigma_years": 9.6,
+      "independently_reproduced_stellar_fit": false
+    },
+    "blockers": [
+      "original Yano PDF printed page image screenshot HTTP400",
+      "published Chinese Table7 not verified against Ming folio pixels",
+      "Arabic B/G manuscript target images unavailable"
+    ],
+    "E3_independent_historical_birth": 0,
+    "E4_real_historic_natal_chart": 0,
+    "E5_Xing_specific_algorithm": "OPEN",
+    "CI": "NOT_RUN"
+  }
+}
