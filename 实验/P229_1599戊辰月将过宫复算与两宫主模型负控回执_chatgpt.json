@@ -1,0 +1,77 @@
+{
+  "P": "P229",
+  "date": "2026-11-23",
+  "engine": "Python 3 and pyswisseph 2.10.03, sun FLG_MOSEPH",
+  "actual_execution_this_turn": true,
+  "status": "PASS_COMPUTATIONAL_INTERFACE / HISTORIC_CONTINUOUS_ASC_AND_SPECIFIC_TEXTUAL_TRANSMISSION_OPEN",
+  "historic_source": {
+    "year": "万历己亥 1599",
+    "day": "壬辰",
+    "gregorian_date": "1599-10-04",
+    "author_chapter43": "古今律历考43",
+    "author_chapter65": "古今律历考65",
+    "night_zhen": 9.41244979,
+    "zhen_boundary": 10.0599,
+    "daily_motion": 1.006979,
+    "gap": 0.64745021,
+    "fraction_day": 0.6429629714224433,
+    "ke_100day": 64.29629714224434,
+    "author_ke": 64.2962,
+    "clock_solar_approx_hours": 15.43111131413864,
+    "caution": "lodge degree and centesimal traditional units ≠ absolute tropical longitude"
+  },
+  "julian_day_1599_10_04_Gregorian_noon": 2305359,
+  "sexagenary_day": "壬辰",
+  "sexagenary_index": 28,
+  "solar_modern": {
+    "utc00": 190.20758254924462,
+    "utc7_67": 190.52337552657818,
+    "utc12": 190.70167877193575,
+    "all_sun_in_tropical_sign_Libra": true
+  },
+  "typed_interface": {
+    "ci_seq": "降娄大梁实沈鹑首鹑火鹑尾寿星大火析木星纪玄枵娵訾",
+    "branch_seq": "戌酉申未午巳辰卯寅丑子亥",
+    "formula": "branch_index=(10−ci_index)%12",
+    "before_hour_午": "巳将5→寅2",
+    "after_counterfactual_hour_午": "辰将4→丑1",
+    "first_actual_event_at_noon_and_second_alternate_ephemeris_same_noon": true
+  },
+  "ruler_models": {
+    "H_DOMICILE": "火金水月日水金火木土土木",
+    "H_BRANCH_5ELEMENT_map": "子亥水丑辰未戌土寅卯木巳午火申酉金",
+    "agree_3_of_12": [
+      "酉",
+      "寅",
+      "丑"
+    ],
+    "Xing_examples_all_in_overlapping_set": true,
+    "distinguish_other_chinese_book": [
+      "亥木",
+      "卯火",
+      "辰金"
+    ],
+    "not_proven_same_specific_source": "星学大成 not Xing's own noon examples"
+  },
+  "indicative_latitude": {
+    "sun_lon_example_gregorian_1599_10_04_UT04_24": 190.382147,
+    "phi0_asc": 278.767266,
+    "phi20_asc": 270.424731,
+    "phi30_asc": 265.502639,
+    "phi40_asc": 259.561227,
+    "phi55_asc": 247.128473,
+    "lat_cross_sign_deg": 20.9242889,
+    "time_assumption": "solar true noon hypothetical latitude and longitude; not a proven historical observing place"
+  },
+  "source_flags": {
+    "alternative_NLC_OCR_numeral_mismatch": true,
+    "NLC_visual_pdf_screenshot": "UNAVAILABLE_OR_HTTP400",
+    "S1_disputed_original_ink": 0,
+    "E3_independent_historic_birth": 0,
+    "E4_confirmed_actual_historic_natal_chart": 0,
+    "E5_specific_Arabic_to_Xing_ascendant_formula": "OPEN",
+    "P226_7_stars_frozen": "UNCHANGED_INCONCLUSIVE",
+    "main_master": "UNCHANGED",
+    "remote_CI": "NOT_RUN"
+  }
+}
