@@ -1,0 +1,12 @@
+P240 E1 ONLY; original 1582 ink S1 NOT READ, historical E3/E4/E5 NOT ESTABLISHED
+DIRECTION PASS 1728 inputs; all distinct 960; exactly two equal 720; all equal 48; each pair 288 equal
+CONSTRUCTED winter Sun 丑 sunrise 辰 hour 午 traditional 亥 forward 卯 control 酉
+CONSTRUCTED summer Sun 未 sunrise 寅 hour 午 traditional 卯 forward 亥 control 丑
+MONTH RESIDUAL PASS 5184 typed inputs; zero residual 432: ZERO can hide offset cancellation
+CUT solar_delta=+0 month_delta=+0 residual 0
+CUT solar_delta=-1 month_delta=+0 residual 11
+CUT solar_delta=+0 month_delta=+1 residual 1
+CUT solar_delta=-1 month_delta=+1 residual 0
+CUT solar_delta=+0 month_delta=-1 residual 11
+CUT solar_delta=-1 month_delta=-1 residual 10
+CONTROL four-month hour 寅: C_life 戌 Z_body_m4 未 Sun_life_pre 戌 Sun_life_post 酉 Z_body_m5 申
