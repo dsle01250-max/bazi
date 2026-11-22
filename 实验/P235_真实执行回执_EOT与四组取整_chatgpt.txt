@@ -1,0 +1,20 @@
+P235 2026-11-23 TRUE EXECUTION RECEIPT
+Python 3.x + pyswisseph 2.10.03/MOSEPH; P234 imported from checked-out repository script name (or local verified copy).
+Actual local source: /mnt/data/p235_eot_clock_control.py
+Remote script: 实验/P235_1447均时差与先末小刻对照_chatgpt.py
+Source SHA256 8cb52ef7c70139c2fa4805a6866c0cc3f2272351e81c1b2b59320cc16863412d
+Local git hash-object and GitHub blob: 656fa261b2e54ee88bf3f99bebbf969a768d9104
+Standard output SHA256 aa77a3019aebd5ef5aedefa5cedb4658f00ebe432de70b4e3e876497754cb01d
+Test process exit code: 0.
+Preflight first run had a false assertion treating unwrapped 24:00 as 0:00, corrected to 86400 seconds; original failure NOT hidden. Another preflight fixed external import alias by preferring actual P234 repository filename; re-executed using simulated full repository filenames and exit0.
+Exact stdout excerpt:
+P235 modern EOT vs 1447 historical label-bin conditional tests
+SWISS 2.10.03 MOSEPH; equation of time is apparent-minus-mean
+WINTER eot_sec= 26.508971 mean-clock solar noon= 11:59:33.491
+SUMMER eot_sec= -27.375249 mean-clock solar noon= 12:00:27.375
+EARLY APPARENT: 南京冬PASS 南京夏PASS 北京冬FAIL 北京夏FAIL COUNT 2/4
+EARLY MEAN: 南京冬PASS 南京夏PASS 北京冬FAIL 北京夏FAIL COUNT 2/4
+LATE APPARENT: 南京冬PASS 南京夏PASS 北京冬PASS 北京夏PASS COUNT 4/4
+LATE MEAN: 南京冬PASS 南京夏PASS 北京冬PASS 北京夏PASS COUNT 4/4
+PASS: E1 solstice EOT <1min, and results 2/4 vs 4/4 invariant across modern apparent or mean solar clock assumption
+HISTORY: actual 1447 scheme, timezone baseline, rounding rule, historical EOT model all UNKNOWN
