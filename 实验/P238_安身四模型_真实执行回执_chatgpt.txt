@@ -1,0 +1,16 @@
+P238 TRUE EXECUTION RECEIPT 2026-11-23
+Local actual source: /mnt/data/P238_direction_and_body_identifiability.py
+Local actual stdout: /mnt/data/P238_direction_and_body_output.txt
+GitHub path: 实验/P238_身宫顺逆方向四候选与不变量_chatgpt.py
+Local SHA256 program: 1a27227c02cb67b94e3124387acb6267c34a0042ff5ee8b73413e8b4d23ea873
+Git SHA1 source locally and remote: b563a11e51def97a9b311f3f9081f37b8f86c75d (bytewise matched after GitHub create/fetch)
+Full stdout SHA256: 065638f8ee9f8e89ec9b1ac31d28ab5a0a65f8d6043460162097e3676018da10
+Run command: python /mnt/data/P238_direction_and_body_identifiability.py > /mnt/data/P238_direction_and_body_output.txt
+Process success and all exact ASSERTS passed.
+Output:
+4-way distinct distribution over S/L/H = [four-distinct 1080, three-distinct 480, two-distinct 156, one-distinct 12]; 1728 total.
+Pairwise equality each 144 except forward/reverse both 288 (when H=卯 or 酉).
+Invariants at R卯: B_LF-M = L-S+6 and B_LR+M = S+L-6 mod12; both birth-hour invariant but different algebraic symmetry.
+虞學士: S酉 L戌 H午 M午, conditionally R卯: D戌 LF丑 LR未 A子.
+蔡樞密: S子 L寅 H申 M未(inferred from section), conditionally R卯: D寅 LF卯 LR丑 A丑.
+Historical evidence: printed original body B unknown for both. Source image page and independent double-reading remain S1 0; E3 0; E4 0; E5 OPEN.
