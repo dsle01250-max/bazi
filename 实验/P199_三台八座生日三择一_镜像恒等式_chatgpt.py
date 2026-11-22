@@ -42,6 +42,8 @@ def run():
         ("卯","亥"), ("丑","丑"), ("辰","戌")]
     assert all(r["左辅"] == "寅" and r["右弼"] == "子" for r in result)
     assert [purple_gold_four(d) for d in (14,24,27)] == ["未"] * 3
+    assert (day_stars(1,1)["三台"], day_stars(1,1)["八座"]) == ("辰","戌")
+    assert (day_stars(11,1)["三台"], day_stars(11,1)["八座"]) == ("寅","子")
     # Universal 12-month x 30-day exact arithmetic test.
     tests = 0
     for m in range(1, 13):
@@ -50,7 +52,6 @@ def run():
         for d in range(1,31):
             x = day_stars(m,d)
             assert (x["三台_index"] + x["八座_index"]) % 12 == 2
-            assert day_stars(m,d)["三台"] == day_stars(m, d)["三台"]
             tests += 1
     assert tests == 360
     # Pairs contain only d mod 12 (not unique birth-day among 1..30).
