@@ -1,0 +1,15 @@
+SWISSEPH 2.10.03 grid 384 locations (0.0, 20.0, 40.0, 55.0) 2026_season_UTC_24h
+ALGEBRA_BAZI_MING_EQUALS_ZIWEI_SHEN_PLUS_ONE 144 of 144 PASS; classic third month Xu hour=MAO
+ALGEBRA_QIZHENG_PROXY_EQUALS_LIUREN_PROXY_PLUS_THREE 144 of 144 PASS; shared synthetic Sun origin
+LATITUDE_ASC_SIGN_SPLIT 65 of 96 unavoidable_wrong_cases_by_any_latitude_agnostic_rule 95
+LATITUDE_SECT_FLIP 10 of 96
+FIXED_UTC_ASC_COUNTEREXAMPLE ('2026-03-20T00:00:00+00:00', (0, 0, 0, 1))
+FIXED_UTC_SECT_COUNTEREXAMPLE ('2026-06-21T11:00:00+00:00', (False, True, True, True))
+TRAIN_HOLDOUT {'model': 'ziwei_ming', 'train_n': 192, 'train_mismatch': 164, 'held_n': 192, 'held_mismatch': 174, 'orientation': -1, 'offset': 1}
+TRAIN_HOLDOUT {'model': 'ziwei_shen', 'train_n': 192, 'train_mismatch': 164, 'held_n': 192, 'held_mismatch': 173, 'orientation': 1, 'offset': 0}
+TRAIN_HOLDOUT {'model': 'bazi_ming', 'train_n': 192, 'train_mismatch': 164, 'held_n': 192, 'held_mismatch': 174, 'orientation': 1, 'offset': 2}
+TRAIN_HOLDOUT {'model': 'qizheng_solar_proxy', 'train_n': 192, 'train_mismatch': 143, 'held_n': 192, 'held_mismatch': 147, 'orientation': -1, 'offset': 11}
+TRAIN_HOLDOUT {'model': 'liuren_G_minus_H_proxy', 'train_n': 192, 'train_mismatch': 143, 'held_n': 192, 'held_mismatch': 147, 'orientation': -1, 'offset': 8}
+P269_E1_PASS branch identity, direct real ASC vs sidereal Lagna and Lots, 12-shift x 2-direction train/holdout; HISTORICAL_SOURCE_UNPROVEN
+MATRIX_SAVED /mnt/data/p269/P269_跨体系全384样本_chatgpt.csv
+STATS_SAVED /mnt/data/p269/P269_低纬拟合高纬留出_chatgpt.csv
