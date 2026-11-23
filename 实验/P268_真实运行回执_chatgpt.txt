@@ -1,0 +1,9 @@
+P268 same-absolute-time witness 2026-03-20T00Z asc_signs lat0/20/40/55 (0, 0, 0, 1) solar_hour_branch 4 G_minus_H_proxy 7
+LAT_SIGN_MISMATCH {'latitude_deg': 0, 'n': 96, 'misclassified_signs': 19, 'mismatch_rate': 0.197917, 'maximum_cyclic_sign_separation': 1}
+LAT_SIGN_MISMATCH {'latitude_deg': 20, 'n': 96, 'misclassified_signs': 26, 'mismatch_rate': 0.270833, 'maximum_cyclic_sign_separation': 1}
+LAT_SIGN_MISMATCH {'latitude_deg': 40, 'n': 96, 'misclassified_signs': 52, 'mismatch_rate': 0.541667, 'maximum_cyclic_sign_separation': 2}
+LAT_SIGN_MISMATCH {'latitude_deg': 55, 'n': 96, 'misclassified_signs': 69, 'mismatch_rate': 0.71875, 'maximum_cyclic_sign_separation': 3}
+P268 same-time latitude-sensitive ASC witnesses 16 out_of 24
+P268 E1_PASS 384 sign-classification tests; uniform 15deg/h is not true ASC; 12-slot rotation has no latitude input
+HISTORY historical Chinese/Greek/Arabic/Indian chart equivalence NOT_ESTABLISHED
+CSV_SAVED /mnt/data/p268/P268_ASC_十二宫差异统计_chatgpt.csv
