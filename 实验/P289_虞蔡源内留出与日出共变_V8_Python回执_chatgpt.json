@@ -1,0 +1,36 @@
+{
+  "round": "P289",
+  "date": "2026-11-24",
+  "run": "Python standard library actual PASS + isolated V8 actual PASS",
+  "evidence_layers": {
+    "E1": "PASS",
+    "E2": "BOOK_INTERNAL",
+    "S1": "NOT_VERIFIED",
+    "E3": "0",
+    "E4": "0",
+    "E5": "OPEN"
+  },
+  "source10": 12,
+  "ancient_events": {
+    "Yu": "2/2 inverse,2/2 hour_only (M=H)",
+    "Cai": "2/2 inverse,0/2 hour_only (M≠H)",
+    "total_inverse": "4/4",
+    "total_hour_only": "2/4"
+  },
+  "math": {
+    "M": "(S+3-H)%12",
+    "U": "upper_to_earth=(upper+M-3)%12",
+    "V": "earth_to_upper=(earth+3-M)%12=(earth+H-S)%12",
+    "time_only_negative": "(earth+3-H)%12",
+    "M_equals_H": 144,
+    "enumerations": 1728,
+    "co_moving_rise_test": 5184
+  },
+  "cautions": [
+    "Cai targets from two statements within same chapter, not direct literal planet->branch pairs",
+    "two examples from the SAME book, not independent historical birth",
+    "do not confuse physical horizon Asc and 12 branch modular rotation",
+    "Original image of fine table still not cross-read",
+    "Remote Python CI NOT_RUN"
+  ]
+}
