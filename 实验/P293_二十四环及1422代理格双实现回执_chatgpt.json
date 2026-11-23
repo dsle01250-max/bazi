@@ -1,0 +1,39 @@
+{
+  "round": "P293",
+  "date": "2026-11-24",
+  "engines": {
+    "V8": "ACTUAL_PASS",
+    "Python_stdlib": "ACTUAL_PASS",
+    "remote_CI": "NOT_RUN"
+  },
+  "ring24": "子癸丑艮寅甲卯乙辰巽巳丙午丁未坤申庚酉辛戌乾亥壬",
+  "topology_labels": 24,
+  "opposition_pairs": 12,
+  "proxy_C_old_degree": 355.5,
+  "proxy_gap_to_365_25": 9.75,
+  "quarter_grid_count": 1422,
+  "model_half_mismatch": 94,
+  "example": {
+    "theta_old": 0,
+    "shift": 177.75,
+    "actual_branch": "巳",
+    "naive_branch": "午"
+  },
+  "CADAL": [
+    {
+      "id": "06054192",
+      "bytes": 5277654,
+      "sha1_external": "8875161400c8621348aa80e1891825701c272dd7"
+    },
+    {
+      "id": "06066022",
+      "bytes": 4448978,
+      "sha1_external": "916fd56b11f6591801f8c6b63111f05288728d0c"
+    }
+  ],
+  "source_independence": "UNKNOWN",
+  "S1_double_read": 0,
+  "E3_birth": 0,
+  "E4_full_chart": 0,
+  "E5_specific_provenance": "OPEN"
+}
