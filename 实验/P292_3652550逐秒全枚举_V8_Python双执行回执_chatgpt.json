@@ -1,0 +1,53 @@
+{
+  "round": "P292",
+  "timestamp": "2026-11-24",
+  "verified_executions": {
+    "isolated_js_v8": "PASS 3,652,550-grid exhaustive",
+    "python_stdlib": "PASS 3,652,550-grid exhaustive",
+    "github_remote_ci": "NOT_RUN"
+  },
+  "parameter_source": "E2 same book volumes 1 and 13, not independently validated original physical books",
+  "N_text": 3652050,
+  "N_vol13_approx": 3652500,
+  "N_split": 3652550,
+  "N_yuan": 3652575,
+  "quotient_div12": {
+    "vol1": [
+      304337,
+      6
+    ],
+    "vol13": [
+      304375,
+      0
+    ],
+    "split": [
+      304379,
+      2
+    ],
+    "yuan": [
+      304381,
+      3
+    ]
+  },
+  "plus_one_indices": [
+    0,
+    6
+  ],
+  "max_error_from_ideal_old_seconds": "5/6",
+  "grid": {
+    "N": 3652550,
+    "shift_one_ancient_second": 304380,
+    "one_mismatches": 10,
+    "half_shift_old_seconds": 1826275,
+    "half_mismatches": 0
+  },
+  "strict_invariant": "All consecutive six-palace widths sum to Csplit/2 exactly. Does not establish historical physical ecliptic palace geometry.",
+  "limitations": [
+    "S1 original manuscript 0 fully read",
+    "physical CADAL 06054192 and 06066022 independence unknown",
+    "WYG Siku handwritten not printed engraving",
+    "P291 one-step counterexample stands only for rounded discrete model",
+    "No new independent named birth E3 or full chart E4"
+  ],
+  "E5": "OPEN"
+}
