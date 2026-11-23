@@ -1,0 +1,4 @@
+# P267 → P268｜ASC独立球面几何已实算
+384个四季四纬度独立向量ASC/MC对Swiss最大5.684e−14°，16几何日出ASC/太阳黄经最多1.551角秒；55N实ASC每小时10.011至41.933°，若用均速15°每小时最大误差76.634743°。Lahiri恒星宫位减ayanamsa近似比Swiss直接恒星house axis多最大9.75061角秒误差。E1成立，不等于中国/印度/希腊/阿拉伯古制确定同法。
+真运行脚本实验/P267_ASC_球面几何_全球排盘共同底座_chatgpt.py GitBlob ce9d47ea9505b2b58ec243c17a793a682843ffc3 SHA256 52a5c4d0898b267bae825156a9943a8b075efb89c9a1acba92c8067ae2a5c3b4；真实回执Blob5a841b7dc6db278029642ddaa6b127ecfce47440；CSV Blob855305a01a55a069514a38fa576abc07963b9e40。
+P268应由固定SHA脚本直接导入验证30°宫号与纯模环转盘的差异；严格标候选/实际历史。main/master不动；HIST-S1另线；远CI NOT_RUN。
