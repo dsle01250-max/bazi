@@ -1,0 +1,17 @@
+P253 real execution (CPython3 stdlib subprocess returncode 0, 2026-11-23).
+Source local SHA256 c84d61372dc85f66ea067b2c9b8b252432f1b06314f9c03a4b02db4ccf0b3fa8
+Stdout local SHA256 65e706fef89927c8771b8a4a830e5a9aa06893b2007f5ffc8cd08b03ea567f5a
+stderr: unrelated spreadsheet artifact_tool warmup raised RemoteError while Python startup; test exitcode=0 and stdout/assertions unaffected.
+
+P253 E1 conditional | source says 阳男木三局 29/30大限辰 小限寅卯
+R0-M-first big_only 6 both 3 [('丙子', '寅'), ('丙申', '寅'), ('丙辰', '寅')]
+R1-parent-first big_only 6 both 3 [('壬申', '丑'), ('壬辰', '丑'), ('壬子', '丑')]
+NEG-brother-first big_only 6 both 3 [('丙子', '卯'), ('丙申', '卯'), ('丙辰', '卯')]
+SMALL 申-year starting 戌: 29/30 -> ('寅', '卯')
+NEG small reverse 29寅->30卯: 0/12 branch groups; reversed pair possible at 巳酉丑 only
+SENSITIVITY first_age= 0 R0-both 0
+SENSITIVITY first_age= 1 R0-both 3
+SENSITIVITY first_age= 2 R0-both 0
+E1 PASS: 60-JIAZI x 12 Ming; conditional R0 and R1 each 3 survivors at small-first-age=1.
+E2: ITEM-A identity with Tan Bing 1536 leap-12 NOT VERIFIED.
+S1(original Jinshi plate)=0 E3(birth)=0 E4(full ancient chart)=0 E5(lineage)=OPEN
