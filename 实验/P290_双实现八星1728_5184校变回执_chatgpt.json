@@ -1,0 +1,117 @@
+{
+  "p": "P290",
+  "date": "2026-11-24",
+  "executions": {
+    "isolated_V8": "ACTUAL_PASS",
+    "python_stdlib": "ACTUAL_PASS_EQUIVALENT_AUDIT",
+    "Github_remote_CI": "NOT_RUN"
+  },
+  "named_cases": [
+    {
+      "name": "虞学士",
+      "evidence": "DIRECT_E2",
+      "reference": 3,
+      "data": [
+        {
+          "planet": "太阳",
+          "earth": 9,
+          "upper_target": 6,
+          "V": 6,
+          "U_wrong": 0,
+          "hour_only": 6
+        },
+        {
+          "planet": "太阴",
+          "earth": 10,
+          "upper_target": 7,
+          "V": 7,
+          "U_wrong": 1,
+          "hour_only": 7
+        }
+      ]
+    },
+    {
+      "name": "蔡枢密",
+      "evidence": "COMPOSED_SAME_CHAPTER_E2",
+      "reference": 3,
+      "data": [
+        {
+          "planet": "金星",
+          "earth": 2,
+          "upper_target": 10,
+          "V": 10,
+          "U_wrong": 6,
+          "hour_only": 9
+        },
+        {
+          "planet": "火星",
+          "earth": 1,
+          "upper_target": 9,
+          "V": 9,
+          "U_wrong": 5,
+          "hour_only": 8
+        }
+      ]
+    },
+    {
+      "name": "安墩御史",
+      "evidence": "DIRECT_E2",
+      "reference": 3,
+      "data": [
+        {
+          "planet": "土星",
+          "earth": 5,
+          "upper_target": 11,
+          "V": 11,
+          "U_wrong": 11,
+          "hour_only": 2
+        },
+        {
+          "planet": "木星",
+          "earth": 6,
+          "upper_target": 0,
+          "V": 0,
+          "U_wrong": 0,
+          "hour_only": 3
+        },
+        {
+          "planet": "太阳",
+          "earth": 0,
+          "upper_target": 6,
+          "V": 6,
+          "U_wrong": 6,
+          "hour_only": 9
+        },
+        {
+          "planet": "太阴",
+          "earth": 1,
+          "upper_target": 7,
+          "V": 7,
+          "U_wrong": 7,
+          "hour_only": 10
+        }
+      ]
+    }
+  ],
+  "tally": {
+    "direct": 6,
+    "composed": 2,
+    "events": 8,
+    "V": 8,
+    "Uwrong": 4,
+    "F": 2,
+    "recovered_r_mao": 3
+  },
+  "full": {
+    "total": 1728,
+    "UV_equal": 288,
+    "V_F_equal": 144,
+    "season_checks": 5184
+  },
+  "shen": {
+    "upper8_to_earth1": 1,
+    "earth1_to_upper8": 8
+  },
+  "regime": "E1 algebra + E2 same book electronic. S1 fine original print 0, E3 independent birth 0, E4 full body+degree 0, E5 propagation OPEN",
+  "notable": "AnDun M=9 is halfturn so U=V; Shen M=8 has non-selfinverse direction."
+}
