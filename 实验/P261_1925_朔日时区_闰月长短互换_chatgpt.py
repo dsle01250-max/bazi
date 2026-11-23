@@ -19,15 +19,18 @@ KOREAN_TABLE_STARTS = (date(1925, 4, 23), date(1925, 5, 23), date(1925, 6, 21))
 WANG_WEB_DAYS = (13, 15, 17)  # E2 modern transcription, not confirmed 1935 ink.
 TERM_GREG_DATES = (date(1925, 5, 6), date(1925, 6, 6), date(1925, 7, 8))
 
+
 def julian_day(t):
     t = t.astimezone(UTC)
     hour = t.hour + t.minute / 60 + (t.second + t.microsecond / 1e6) / 3600
     return swe.julday(t.year, t.month, t.day, hour, swe.GREG_CAL)
 
+
 def signed_phase(jd):
     moon = swe.calc_ut(jd, swe.MOON, swe.FLG_MOSEPH)[0][0]
     sun = swe.calc_ut(jd, swe.SUN, swe.FLG_MOSEPH)[0][0]
     return (moon - sun + 180) % 360 - 180
+
 
 def conjunction(y, m, d):
     center = julian_day(datetime(y, m, d, tzinfo=UTC))
@@ -42,9 +45,11 @@ def conjunction(y, m, d):
     yr, mo, day, hours = swe.revjul((lo + hi) / 2, swe.GREG_CAL)
     return datetime(yr, mo, day, tzinfo=UTC) + timedelta(hours=hours)
 
+
 def lunar_day(greg_day, starts):
     index = (0 if greg_day < starts[1] else 1 if greg_day < starts[2] else 2)
     return index, (greg_day - starts[index]).days + 1
+
 
 def main():
     print('Swiss Ephemeris version:', swe.version, '| mode: MOSEPH')
