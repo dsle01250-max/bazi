@@ -1,0 +1,7 @@
+P253-ID,model,large_limit_start,required_ming,year_candidates,small_first_age,small_direction,small_age29,small_age30,score,source_gate
+P253-R0,命宫首限,命宫,寅,丙子/丙申/丙辰,1,顺,寅,卯,E1_PASS_CONDITIONAL,S1_NOT_ATTAINED
+P253-R1,父母首限,父母,丑,壬申/壬辰/壬子,1,顺,寅,卯,E1_PASS_CONDITIONAL,S1_NOT_ATTAINED
+P253-NEG,兄弟首限,兄弟,卯,丙子/丙申/丙辰,1,顺,寅,卯,E1_PASS_BUT_WRONG_LARGE_DIRECTION,S1_NOT_ATTAINED
+P253-SENS0,命宫首限,命宫,寅,NONE,0,顺,寅,卯,E1_FAIL_SENSITIVITY,S1_NOT_ATTAINED
+P253-SENS2,命宫首限,命宫,寅,NONE,2,顺,寅,卯,E1_FAIL_SENSITIVITY,S1_NOT_ATTAINED
+P253-INVSMALL,命宫首限,命宫,寅,NONE,1,逆,寅,卯,E1_FAIL_ORDER,S1_NOT_ATTAINED
