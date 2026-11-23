@@ -1,0 +1,17 @@
+Command: python /mnt/data/research_p251/p251_internal_limit.py | tee /mnt/data/research_p251/p251_internal_limit_stdout.txt
+Return code: 0 (container Python executed)
+Source UTF-8 SHA256 cc22f21f48b15b514faa72bb1167d840c819f8264871eadaa218c2e784ab2e02
+Stdout UTF-8 SHA256 e8955e9e6733a46a735d1a1617d1f67be3a8eb5f1705ddb762bb3a1d38d703b7
+
+P251 YANG MALE / WOOD-3 internal-decade discriminant
+Source E2: 進士之命 chapter 1jvzop8fuom4p: 陽男木三局; 29-30 歲 大限行辰
+OTHER SAME-TITLE E2: chapter 1jvzop8funwuh: 陰男金四局, 54後方利達
+age29 and age30 decade index [3..12=0,13..22=1,23..32=2]: 2
+R0_first_at_ming A 丙申 m12 M=寅 B=子 age29-30=辰 E2_CLAIM_辰=True
+R0_first_at_ming B 丙申 m1 M=卯 B=丑 age29-30=巳 E2_CLAIM_辰=False
+Rplus_first_at_ming_plus_1 A 丙申 m12 M=寅 B=子 age29-30=巳 E2_CLAIM_辰=False
+Rplus_first_at_ming_plus_1 B 丙申 m1 M=卯 B=丑 age29-30=午 E2_CLAIM_辰=False
+Rminus_first_at_ming_minus_1 A 丙申 m12 M=寅 B=子 age29-30=卯 E2_CLAIM_辰=False
+Rminus_first_at_ming_minus_1 B 丙申 m1 M=卯 B=丑 age29-30=辰 E2_CLAIM_辰=True
+E1 PASS: conventional R0 favors A, BUT an alternate first-sector phase makes B match.
+E2 identity NOT_ESTABLISHED; S1 Ming chart=0; E3 birth=0; E4 historic complete chart=0
