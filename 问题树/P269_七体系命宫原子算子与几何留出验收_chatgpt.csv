@@ -1,0 +1,13 @@
+task_id,tradition,atomic_operator,inputs,algorithm,E1_scope,status,source_gate
+Z08,ZIPING,三命通会坐命宫,出生月m;时支h,(m+h+2)%12,144_month_hour_pairs,E1_PASS_E2_TEXT,S1_original_not_read
+Q07,QIZHENG,时加太阳数至卯的离散候选,Sun30binS;时支h,(S+3-h)%12,144_control_and_384_geometry,E1_CONDITIONAL,Chinese_solar_palace_origin_not_calibrated
+S02,LIUREN,月将加占时抽象天盘,月将G;时支h;地盘b,(b+G-h)%12,144_control_and_384_geometry,E1_CONDITIONAL,historical_yuejiang_not_calibrated
+V08,VEDIC,Lahiri恒星Lagna,UT;纬度;经度;Lahiri_ayanamsa,Swiss_sidereal_houses_ASC,384_timestamps_locations,E1_NUMERIC,sidereal_plane_mode_freeze
+G03,GREEK,真实物理ASC,UT;地理纬度;经度;黄赤交角,independent_ecliptic_horizon_geometry,384_timestamps_locations,E1_PASS,ancient_house_system_not_asserted
+A05,ARABIC,ASC与昼夜福点,UT;纬度;太阳月亮黄经,Asc±(Moon−Sun),384_cases_invariant_and_10_sect_latitude_flips,E1_CONDITIONAL,night_formula_versions_differ
+ZW01,ZIWEI,安命宫,操作月m;时支h,(m+1-h)%12,144_month_hour_pairs,E1_PASS_E2_TEXT,S1_original_not_read
+ZW02,ZIWEI,安身宫,操作月m;时支h,(m+1+h)%12,144_month_hour_pairs,E1_PASS_E2_TEXT,S1_original_not_read
+CROSS01,JOINT,子平命宫与紫微身宫同构,同一m与h,M_ziPing−B_ziWei=1 mod12,144_pairs,E1_EXACT_IDENTITY,does_not_identify_which_month_definition
+CROSS02,JOINT,七政候选与六壬代理条件同构,同一Sun30binS且G=S,Q−T0=3 mod12,144_pairs,E1_SHARED_INPUT_CONTROL,does_not_imply_historical_common_source
+CROSS03,JOINT,无纬度输入环算无法全纬度等于ASC,96_UT_x_4_latitudes,lower_bound_mismatches_95_of_384,384_real_astronomical_records,E1_STRONG_NEGATIVE,latitude_independent_historical_chart_scope
+CROSS04,JOINT,固定UTC改变纬度改变日夜区分,96_UT_x_4_latitudes,latitude_sect_flips_10_of_96,384_real_astronomical_records,E1_PASS,real_horizon_vs_refraction
