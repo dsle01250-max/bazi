@@ -1,0 +1,56 @@
+{
+  "round": "P291",
+  "date": "2026-11-24",
+  "executed": {
+    "Python_stdlib_fraction": "PASS_actual",
+    "isolated_V8": "PASS_actual",
+    "remote_github_ci": "NOT_RUN"
+  },
+  "source_total_ancient_degree": "365.2050",
+  "per_palace_sum_ancient_degree": "365.2550",
+  "discrepancy_ancient_degree": "0.0500 (5古分)",
+  "yuan_old_C": "365.2575",
+  "yuan_minus_perpalace": "0.0025 (25古秒)",
+  "boundary_poem": {
+    "n": 12,
+    "matched_source_secondary": 4,
+    "same_palace": 1,
+    "adjacent_palace": 3,
+    "unseen": 8
+  },
+  "continuous_counterexample": {
+    "C_from_sum": "365.2550",
+    "theta": "30.43795",
+    "angular_delta": "30.4380",
+    "theta2": "60.87595",
+    "B2": "60.8759",
+    "source_branch": "子",
+    "angle_after_branch": "寅",
+    "naive_branch": "丑",
+    "units": "1/20000 old degree exact integers",
+    "warning": "Synthetic projection negative control, not historical ancient rotation"
+  },
+  "new_named_case": {
+    "name": "王待制",
+    "M": "辰(4)",
+    "H": "寅(2)",
+    "original_star": "金寅(2)",
+    "direct_add": "天盘丑加寅",
+    "expected_upper": "丑(1)",
+    "V_pass": true,
+    "wrong_direction": "卯(3)",
+    "hour_only": "卯(3)",
+    "second_direct_match": "NOT_FOUND",
+    "Sun_Moon": "CONDITIONAL_IF_NOT_ACTUAL"
+  },
+  "colophon": "徐繼孫題 洪武甲寅(1374) E2; authenticity and textual stratum S1 unverified",
+  "evidence_level": {
+    "E1": "PASS",
+    "E2": "WIKISOURCE_SAME_WORK",
+    "S1": "NOT_VERIFIED",
+    "E3": "0",
+    "E4": "0",
+    "E5": "OPEN"
+  },
+  "note": "The book's text says the degrees in the mnemonic are only approximate; no inferred 240 cells are used"
+}
