@@ -1,0 +1,7 @@
+task_id,atomic_operator,p266_test_scope,status,validation,evidence_level,remaining_limit
+C09,朔望相位,真实1963合朔和太阳入宫时刻固定,E1_PASS,与P265连续相位函数复用,E1,未做1970远年代独立历表
+C10,农历合朔日,2033-2034 UTC+8月界,EXTERNAL_REFERENCE_PASS,HKO2033-2034 PDF八项月号日界对照,E1+E3_MODERN_CALENDAR,历史1645前历法不能回填
+C11,中国闰月,2032-2035冬至月连续分段,STRONG_NEGATIVE_PASS,12月区间2033八月无中气不闰;13月区间闰十一;2034正月无中气亦不闰,E1+E3_MODERN_CALENDAR,未检古代平气历元
+V01,恒星零点,1963 Lahiri与Fagan模型对照,SENSITIVITY_PASS,零点+0.05度令1963双入宫变单入宫,E1,不等于古印度特定历史零点
+V02,太阳入宫,1963-1964同一真实合朔,ROOTS_PASS,24个月计数与直接宫界求根一致且确认0-2-0,E1,恒星黄道天文坐标源须对比其它星历
+V03,月名与闰月,1963现代/传统两参数预测,CANDIDATE_ONLY,1955报告现代Agrahayana缺对传统Pausa缺,E1+E2_DIGITAL,原PDF墨未读;日出及朔始望始与名称未完整生成
