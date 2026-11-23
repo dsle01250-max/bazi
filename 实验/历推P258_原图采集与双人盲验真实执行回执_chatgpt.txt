@@ -1,0 +1,16 @@
+P258 evidence-gated target image acquisition and offline unit test; 2026-11-23.
+Real acquire: CPython3 stdlib URL fetch 6 attempts for global 242/243/244 via sndmp and changxianyi candidate mirror paths; all failed DNS, none produced image bytes.
+Acquisition audit manifest SHA256 bfe97539c3f79e4e605c9083e81a739a719cc24615f661ae91185ffb2ceac3bc
+Fetch stdout SHA256 83603ad34fdae29e742ac58602c81edc9634246f0ec85b66e3762b85d70e1408
+All targets S1=BLOCKED, image_sha256=null, E3=0/E4=0/E5=OPEN.
+Main Python source SHA256 7a68d8e2af5754ee684fc9e6f684e2d06d3a1e7737803d041fb1ea1d60188c00 GitBlob970cbd54ba0af66be434469a36ca5ad46487fb21; verified matched GitHub.
+Test Python source SHA256 782ddc2eaee2fa2872c6f69e1ef76fddba3045512e5e4004fb1bae2b0457354b GitBlob1c941c0c5a77a81d70307451af8b8c29d18c04ea; verified matched GitHub.
+Real test exitcode 0 (4 tests in 0.081s), stdout SHA256 840e83344ad9259869ace77089cb54e8d05aaef3665be3e8e8c36d76e44471f5.
+
+test_html_or_truncated_rejected ... ok
+test_image_dimensions ... ok
+test_index_mapping ... ok
+test_review_blindness_and_byte_integrity ... ok
+Ran 4 tests in 0.081s
+OK
+Additional success: all 'UNKNOWN' placeholder fields correctly remain false in double-reading concordance; tampered source bytes abort before review.
