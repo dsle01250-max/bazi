@@ -1,0 +1,13 @@
+P257 CPython3 standard library real execution, returncode=0 (2026-11-23).
+Source SHA256 ad45576f6b97bb58b7534e22460ec5fa4f3d26cbccd51f8ce281630aabc541bb
+Stdout SHA256 a244934dadfda2552cee2138e85577355dcabda1dac1705da691bbe48d9c31f0
+Source GitBlob expected b94b600bf03abe6afc5e8b64f3365d979cef1ba7
+
+P257 conditional catalogue error models; no target original image has been seen
+H0-only-子产-omitted B (242, 'L') Juren (243, 'R') A (243, 'L') end (250, 'R')
+H1-extra-omission-before-target-and-duplicate-after B (243, 'R') Juren (243, 'L') A (244, 'R') end (250, 'R')
+H2-duplicate-before-target-and-extra-omission-after B (242, 'R') Juren (242, 'L') A (243, 'R') end (250, 'R')
+E1 PASS: three internally consistent catalogue histories produce same book-end anchors but DIFFERENT Jinshi halves
+P256 242-L / 243-L is UNIQUE ONLY IF '子产' is the sole omission/duplicate discrepancy
+S1_JINSHI_A=0, S1_JINSHI_B=0, E3_BIRTH=0, E4_FULL=0, E5_LINEAGE=OPEN
+
