@@ -1,0 +1,16 @@
+VERSION 2.10.03 MOSEPH new_moons 41 principal_terms 40
+CHINESE_SOLSTICE_INTERVALS
+1923-12-08 1924-11-27 lunations 12 leap_start NONE
+1924-11-27 1925-12-16 lunations 13 leap_start 1925-05-22
+1925-12-16 1926-12-05 lunations 12 leap_start NONE
+CHINESE_LEAPS [('1925-05-22', 1)]
+HKO_HOLDOUT_PASS 11 of 11
+MODEL_ADHIKA_LAHIRI ['1926-02-13']
+MODEL_ADHIKA_FAGAN ['1925-10-18']
+1926_MARGIN_SIDEREAL_330_DEG 0.027345 threshold_degrees; Lahiri +/-0.05deg changes 1926 classification
+1926_LAHIRI_330_INGRESS_UTC 1926-03-14T03:59:27+00:00 minutes_after_1926_03_14_new_moon 39.49
+1925_FAGAN_210_INGRESS_UTC 1925-11-16T13:59:43+00:00 minutes_after_1925_11_16_new_moon 422.12
+COUNTEREXAMPLE_1925 {'moon_start_utc': '1925-05-22T15:48:02+00:00', 'next_moon_utc': '1925-06-21T06:16:44+00:00', 'chinese_start_utc8': '1925-05-22', 'chinese_month': 4, 'chinese_leap': 1, 'zhongqi_count': 0, 'zhongqi_angles_deg': '', 'lahiri_ingress': 1, 'lahiri_start_deg': '38.196820', 'lahiri_end_deg': '66.525607', 'fagan_ingress': 1, 'fagan_start_deg': '37.313613', 'fagan_end_deg': '65.642399'}
+COUNTEREXAMPLE_1926 {'moon_start_utc': '1926-02-12T17:20:13+00:00', 'next_moon_utc': '1926-03-14T03:19:58+00:00', 'chinese_start_utc8': '1926-02-13', 'chinese_month': 1, 'chinese_leap': 0, 'zhongqi_count': 1, 'zhongqi_angles_deg': '330', 'lahiri_ingress': 0, 'lahiri_start_deg': '300.432406', 'lahiri_end_deg': '329.972655', 'fagan_ingress': 1, 'fagan_start_deg': '299.549199', 'fagan_end_deg': '329.089447'}
+CSV_SAVED /mnt/data/p265/P265_中印同朔月_全表_chatgpt.csv rows 37
+P265_E1_PASS Chinese solstice 1924-1926/HKO11, Lahiri/Fagan ingress, 2 real counterexamples; no source-T claim
