@@ -1,0 +1,11 @@
+CHINA new_moons 54 terms 52 HKO_FIXTURES 8 PASS
+CHINA SUI [('2031-12-14', '2032-12-03', 12, None), ('2032-12-03', '2033-11-22', 12, None), ('2033-11-22', '2034-12-11', 13, '2033-12-22'), ('2034-12-11', '2035-11-30', 12, None)]
+CHINA naive_false_leap_months ['2033-08-25', '2034-02-19'] true_leap 2033-12-22
+INDIA months 24 Lahiri_counts {1: 21, 0: 2, 2: 1} Fagan_counts {1: 23, 0: 1}
+INDIA TARGET 1963-10-17 {'month_start_utc8': '1963-10-17', 'new_moon_utc': '1963-10-17T12:42:40+00:00', 'next_moon_utc': '1963-11-16T06:50:17+00:00', 'lahiri_ingress': 0, 'lahiri_start': '180.069599', 'lahiri_end': '209.834342', 'lahiri_ingress_utc': '', 'fagan_ingress': 1, 'fagan_start': '179.186391', 'fagan_end': '208.951135', 'fagan_ingress_utc': '1963-10-18T08:22:37+00:00'}
+INDIA TARGET 1963-11-16 {'month_start_utc8': '1963-11-16', 'new_moon_utc': '1963-11-16T06:50:17+00:00', 'next_moon_utc': '1963-12-16T02:06:16+00:00', 'lahiri_ingress': 2, 'lahiri_start': '209.834342', 'lahiri_end': '240.030419', 'lahiri_ingress_utc': '1963-11-16T10:46:55+00:00;1963-12-16T01:23:14+00:00', 'fagan_ingress': 1, 'fagan_start': '208.951135', 'fagan_end': '239.147212', 'fagan_ingress_utc': '1963-11-17T07:48:14+00:00'}
+INDIA TARGET 1964-03-14 {'month_start_utc8': '1964-03-14', 'new_moon_utc': '1964-03-14T02:13:45+00:00', 'next_moon_utc': '1964-04-12T12:37:23+00:00', 'lahiri_ingress': 0, 'lahiri_start': '330.176783', 'lahiri_end': '359.270088', 'lahiri_ingress_utc': '', 'fagan_ingress': 1, 'fagan_start': '329.293575', 'fagan_end': '358.386881', 'fagan_ingress_utc': '1964-03-14T19:14:12+00:00'}
+INDIA double_ingress first_after_new_moon_minutes 236.63 second_before_next_moon_minutes 43.04
+INDIA sensitivity Lahiri_ayanamsa_delta_plus_0.05: 2->1, Fagan:1
+P266_E1_PASS 2033 global rule/HKO; 1963-64 Lahiri 0-2-0 and two direct solar ingress roots; zero-point sensitivity verified
+HISTORY_S1_PANCHANGA_NOT_RUN; no specific historical transmission inferred
