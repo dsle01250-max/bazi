@@ -78,6 +78,21 @@ def audit():
     for d in [R,R+1,R+14,2*R-1]:
         assert (d-R)%28==(d%R)%28
     assert (2*R-R)%28 != (2*R%R)%28
+    # A and C are identical up to a *fixed phase shift* of R % 28 = 5.
+    # Without an independently anchored day-count origin this is unidentifiable.
+    for d in [0,1,R-1,R,R+1,2*R,2*R+14]:
+        assert (d%28-(d-R)%28)%28==5
+    # B's nested remainder resets at each multiple of R. Since R mod 28=5,
+    # the day-to-day step at the reset is 24 (not 1) modulo 28.
+    boundaries=[]
+    for k in [1,2,3]:
+        n=k*R
+        advance_A=((n-R)%28-(n-1-R)%28)%28
+        advance_B=((n%R)%28-((n-1)%R)%28)%28
+        advance_C=((n%28)-((n-1)%28))%28
+        assert (advance_A,advance_B,advance_C)==(1,24,1)
+        boundaries.append({"boundary_D":n,"advance_A":advance_A,
+                           "advance_B":advance_B,"advance_C":advance_C})
     return {
       "status":"E1_CONDITIONAL_TESTS_PASS",
       "source_quality":"E2 e-text, S1 manuscript original dual-read 0",
@@ -98,6 +113,10 @@ def audit():
       "operators":{
          "A":"(D-171309)%28","B":"(D%171309)%28","C":"D%28"},
       "negative_control_days":tests,
+      "cycle_boundary_jumps":boundaries,
+      "A_C_fixed_phase_difference":R%28,
+      "A_C_identifiability":"requires independent absolute day-count epoch",
+      "B_nested_mod_defect":"advances by 24 not 1 across each R boundary; rejected if unbroken daily one-step rotation is required",
       "first_day_Kang_fourteenth_day_Kui":"RELATIVE_EXAMPLE_ONLY",
       "new_S1_fine_verifications":0,"historical_E3_birth":0,
       "historical_E4_full_chart":0,"E5_transmission":"OPEN",
