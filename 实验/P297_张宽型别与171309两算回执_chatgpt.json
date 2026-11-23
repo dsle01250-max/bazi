@@ -1,0 +1,47 @@
+{
+  "status": "E1_INDEPENDENT_V8_PASS",
+  "date": "2026-11-24",
+  "revision": "P297",
+  "type_matched_historical_min_Zhang_old_degree": "17.25",
+  "required_Zhang_old_degree": "12.5",
+  "type_matched_lower_bound_residual": "4.75",
+  "historical_typed_count": 6,
+  "ancient_thirteen_adjacent_houses": [
+    "星",
+    "张",
+    "翼"
+  ],
+  "ancient_thirteen_triplet_sums": {
+    "same_chapter_main": "43",
+    "same_chapter_old_note": "39"
+  },
+  "modulo_171309_by_28": 5,
+  "tests_for_cycle_reset": [
+    {
+      "period": 1,
+      "D": 171309,
+      "step_A": 1,
+      "step_B": 24,
+      "step_C": 1
+    },
+    {
+      "period": 2,
+      "D": 342618,
+      "step_A": 1,
+      "step_B": 24,
+      "step_C": 1
+    },
+    {
+      "period": 3,
+      "D": 513927,
+      "step_A": 1,
+      "step_B": 24,
+      "step_C": 1
+    }
+  ],
+  "A_C_fixed_offset_mod28": 5,
+  "history_validation": "S1=0/E3=0/E4=0/E5=OPEN",
+  "python_core_fraction": "PASS_LOCAL_CORE_CALCULATIONS_NOT_FULL_REPO_SCRIPT",
+  "github_full_script": "NOT_EXECUTED",
+  "remote_CI": "NOT_RUN"
+}
