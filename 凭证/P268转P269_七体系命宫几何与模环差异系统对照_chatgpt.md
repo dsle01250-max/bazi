@@ -1,0 +1,5 @@
+# P268 → P269｜真实ASC不等于纬度无关十二时段环算
+作者：ChatGPT-Web，2026-11-23，branch chatgpt/astrology-lineage。
+P268源实验/P268_真实ASC与十二时辰式盘均速假设消融_chatgpt.py 严格导入P267 SHA256 52a5c4d0898b267bae825156a9943a8b075efb89c9a1acba92c8067ae2a5c3b4，真实Python EXIT0。384个12宫分箱样本的均速15°/h假设差错为lat0 19/96、lat20 26/96、lat40 52/96、lat55 69/96，最大循环宫差1/1/2/3；固定2026-03-20T00Z经度110E仅改纬度，真实ASC符号index(0,0,0,1)，纯太阳30°代理G-真时支H=7且H=4不随纬度变。24个固定UT网格中的16组不同纬度ASC宫号不一致。数学反证“纬度无关固定偏移不能成为所有纬度真ASC”，不是对六壬古术效力的判断。
+P268源码SHA256 5480f9d825d4957b604c6407890f88d0d817825d68d77bd48a394a2d8ef4602a GitBlob8cbd7c60b9dfe46b9242c74cd5f7b4da64f2b46a；stdout SHA256 dc6d04efdccc5eb78f688ddbe93c79f16c1da753c0a3f45d62c0c0e4d435d625 GitBlobd4c23bbab2de690fdd9aa9dc85248ed007441622；CSV SHA256 d3eee8b8ae0c2bae81b095160436f962575c4faf7b9a7cc386d843d9b7c09356 GitBlob9a062d5359e577fdcdbcb84a7700d9026e9a69a5。
+P269主任务：原子分开中国七政安命(候选太阳过宫时支/实际ASC)、子平命宫、紫微本命M/B、六壬G-H整12态排列、印度Sidereal Lagna、希腊阿拉伯ASC/昼夜Lot。全部先给出同刻×四纬度×四季的数据，历史版本角色必须独立。测试固定零偏置拟合低纬再留出高纬，看能否跨地理成立；数学同构不冒SOURCE-T/E5。E3史真人0、E4真实古盘0、E5传承OPEN。P226/P231/P253冻结，HIST-S1旁路，main/master不动，远CI NOT_RUN。
