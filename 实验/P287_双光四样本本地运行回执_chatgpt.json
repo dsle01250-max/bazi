@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-24",
+  "mode": "Python actual pyswisseph2.10.03 MOSEPH",
+  "status": "PASS_LOCAL_E1",
+  "astro": {
+    "samples": 4,
+    "near_conjunction": "1925-05-22 15:48UT",
+    "near_opposition": "1987-08-09 00:30UT",
+    "solar_term_boundary": "1987-08-08 09:15/09:45 UTC+8"
+  },
+  "condition": "λ=0 synthetic sector0 each 30 degrees; no historical Chinese equal sign boundary",
+  "exact_cautions": [
+    "1925 local 23:48 is 子时 H=0",
+    "P285 image p45 fine cells not verified",
+    "E3 independent historical birth 0",
+    "E4 same-source full ancient chart 0",
+    "No E5 transmission claims"
+  ],
+  "repro_file": "实验/P287_朔望双光身宫辨识_1987立秋月序消融_chatgpt.py",
+  "remote_CI": "NOT_RUN"
+}
