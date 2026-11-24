@@ -1,0 +1,7 @@
+# P346 原始证据及模型来源
+- 《七政推步》卷一：https://zh.wikisource.org/zh-hans/七政推步_(四庫全書本)/卷1 L197–214。第一差查M，反向修正自行/小轮心，第二差及远近查A′，比敷查M′，汎差=B F/60；木等四星比敷取最近整数度，火星插值。
+- 第三册影印卷四：https://upload.wikimedia.org/wikipedia/commons/9/93/SSID-12326932_七政推步_3.pdf ，实际重开并截图0基9/17/21/25（人读10/18/22/26）。图像分辨率不足以可靠全列录数，本轮不新增Q0/F原数字；P344/345单底本暂读保留，0°条件值保留。非独立双读。
+- Jon Voisey, Almagest Book XI: Constructing the Tables of Anomaly, 2024, https://jonvoisey.net/blog/2024/09/almagest-book-xi-constructing-the-tables-of-anomaly/ L57–109及175–276，三距离插值、最大视角为权重依据；r=11;30，远62;45、近57;15，均60。注意该网页对double eccentricity的表述与几何距离需辨，最终按距端固定e=2.75/60。Linton教材及Duke关于Jupiter double eccentricity 5;30的检索摘录交叉支持。
+- Glen Van Brummelen, Mathematical Methods in the Tables of Planetary Motion in Kūshyār ibn Labbān's Jāmiʿ Zīj, Historia Mathematica 25 (1998), https://www.academia.edu/17689787/Mathematical_Methods_in_the_Tables_of_Planetary_Motion_in_K%C5%ABshy%C4%81r_ibn_Labb%C4%81nsJ%C4%81micZ%C4%B1_j L14–57。三函数插值、位移与移位，中央比例法。引用的是现代研究电子转录，非波斯原刻。
+- Li Liang, Arabic Astronomical Tables in China: Tabular Layout and its Implications for the Transmission and Use of the Huihui lifa, EASTM 44 (2016), https://www.academia.edu/40447321/Arabic_Astronomical_Tables_in_China_Tabular_Layout_and_its_Implications_for_the_Transmission_and_Use_of_the_Huihui_lifa L87–107，第二差、加减分、远近列与省写高位、异本布局，图表作为下一轮候选，尚未独立校读。
+- 下一轮研究线索 Yano, The First Equation Table for Mercury in the Huihuili (1999), https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1999b.pdf ，仅检索摘录，本轮未开PDF/分析页面。所有数值实验是冻结参数的合成几何检验，不是古代全表复原或历史传播判定。
