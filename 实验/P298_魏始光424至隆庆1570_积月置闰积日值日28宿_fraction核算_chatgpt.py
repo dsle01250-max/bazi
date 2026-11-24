@@ -74,6 +74,17 @@ def reconstruct():
     assert (plus_one_dated - actual_example_day_number)%28==2
     assert convert_28_from_one_based(plus_one_dated,"箕")["station"]=="虛"
 
+    # Mathematical proximity to 19-year / 7-intercalation structure:
+    # 19*12 regular months / 7 intercalations = 228/7, not 32.57 exactly.
+    metonic_months_per_intercalation=F(228,7)
+    assert metonic_months_per_intercalation-leap_divisor==F(1,700)
+    assert month_real//metonic_months_per_intercalation==422
+    first_disagreement_regular_month=3257
+    assert first_disagreement_regular_month//leap_divisor==100
+    assert first_disagreement_regular_month//metonic_months_per_intercalation==99
+    assert 3256//leap_divisor==3256//metonic_months_per_intercalation==99
+    assert 3258//leap_divisor==3258//metonic_months_per_intercalation==100
+
     # P297 no-historical-epoch gate: 171309 ≡ 5 (mod 28).
     # Wubeizhi's elapsed-days epoch cannot automatically be identified with
     # Xingxue's 171309, which has a separate, undefined day-count origin.
@@ -109,6 +120,14 @@ def reconstruct():
         "no_leap_months_elapsed_days":str(no_leap),
         "extra_one_leap_elapsed_days":str(plus_one_leap),
         "extra_one_leap_28_station_phase_change":2},
+      "19_year_7_leap_negative_control":{
+        "regular_months_per_intercalation_exact":str(metonic_months_per_intercalation),
+        "difference_vs_32_57":str(metonic_months_per_intercalation-leap_divisor),
+        "worked_example_both_leap_counts":422,
+        "first_disagreement_M":first_disagreement_regular_month,
+        "32_57_leaps_at_3257":100,
+        "19_year_7_intercalation_leaps_at_3257":99,
+        "historical_origin":"UNPROVEN_COMPUTATIONAL_SIMILARITY"},
       "Guanchen_171309":"OTHER_UNLINKED_EPOCH_IN_XINGXUE_JUAN2",
       "nonhistorical_output_guard":"Taiyi 牛 is an E1 projection not printed in historical example",
       "S1_original_double_read":0,
