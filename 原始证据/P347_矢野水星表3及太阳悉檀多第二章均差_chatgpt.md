@@ -1,0 +1,4 @@
+# P347 原始证据及转录层级
+- Michio Yano, The First Equation Table for Mercury in the Huihui li (1999), https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1999b.pdf 。电子提取L60–75（符号差）、149–215与263–288（表3）、291–318（作者传统及误传假说）。web截图0基3/4均超时，不宣称视觉核原图。实验18行来自电子表中抽样，非原刻独立转录；c3、c4、论文计算q1、Sanj.、Hui.各列换算角分保留在程序。加减运算使用已舍入分量，非重新生成几何原函数。Sanjufīnī与比鲁尼的关系按作者研究，不作本轮独立史源证明。
+- Sūrya Siddhānta II.34–45, Burgess英译电子本 https://www.swaveda.com/texts/surya-siddhanta/2/ ，L108–159（曼达周长、反正弦、疾行变斜边、符号、四阶段说明）；Sastri 1861 英译第30扫描页的电子转录 https://en.wikisource.org/wiki/Page:English_translation_of_the_Surya_Siddhanta_and_the_Siddhanta_Siromani_by_Sastri,_1861.djvu/30 ，第44节明确半疾行、半曼达、全曼达回原平位置、全疾行。梵文及现代英译对照 https://karmasakha.com/texts/surya-siddhanta 与 https://jyotisha.vedicreader.com/s/shl?s=ac20d5d9464&sec=%E0%A4%B6%E0%A5%8D%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A5%AC%E0%A5%AE ，II.35–38周长参数；具体变周长公式按连续三角函数条件实现，不冒古整数正弦立成。
+- P346木星远近Q0/F原表缺口未解除，本轮无新可靠原表节点。印度五颗各两个独立相位5度网格，非从日期生成；内外星实际疾行点、历元、岁差、古日界及整数立成尚待接入。
