@@ -1,0 +1,10 @@
+// P349 V8 numerical core executed; saved script not independently rerun.
+const R=3438, tab=[0,225,449,671,890,1105,1315,1520,1719,1910,2093,2267,2431,2585,2728,2859,2978,3084,3177,3256,3321,3372,3409,3431,3438], round=x=>Math.sign(x)*Math.round(Math.abs(x)), mod=x=>((x%21600)+21600)%21600;
+function j(a){a=mod(a);let s=a>10800?-1:1;a=a%10800;a=Math.min(a,10800-a);let i=Math.min(23,Math.floor(a/225));return s*(tab[i]+(tab[i+1]-tab[i])*(a-i*225)/225)}
+function inv(v){let s=Math.sign(v);v=Math.abs(v);let i=tab.findIndex(x=>x>=v);if(i===0)return 0;return s*(225*(i-1)+225*(v-tab[i-1])/(tab[i]-tab[i-1]))}
+const data=[['Mercury', [8,18,13,13],[4,16,57,22],[7,10,28,20],30,28,133,132,[-1272,-127,-122,-1280,14091]],['Venus',[8,18,13,13],[10,21,49,47],[2,19,52,17],12,11,262,260,[1567,22,23,1559,17075]],['Mars',[5,24,30,57],[8,18,13,13],[4,10,2,40],75,72,235,232,[1861,-602,-570,2024,11925]],['Jupiter',[2,26,2,14],[8,18,13,13],[5,21,22,19],33,32,70,72,[113,305,304,185,5651]],['Saturn',[3,20,12,3],[8,18,13,13],[7,26,37,34],49,48,39,40,[220,380,393,257,7262]]];
+const am=([z,d,m,s])=>z*1800+d*60+m+s/60;
+function op(a,ce,co,fast,q){let b=q(j(a)),c=q(j(a+5400)),C=ce*60+q((co-ce)*60*Math.abs(b)/R),B=q(C*b/21600),K=q(C*c/21600),H=fast?q(Math.hypot(R+K,B)):R,V=fast?q(B*R/H):B;return {b,c,C,B,K,H,V,d:q(inv(V))}}
+for(let [p,x0,u0,w0,me,mo,se,so,ref] of data){let x=am(x0),u=am(u0),w=am(w0);let f1=op(u-x,se,so,true,round),f2=op(w-x-f1.d/2,me,mo,false,round),f3=op(w-x-f1.d/2-f2.d/2,me,mo,false,round),f4=op(u-x-f3.d,se,so,true,round);let vals=[f1.d,f2.d,f3.d,f4.d,round(mod(x+f3.d+f4.d))];console.log({p,f1,vals,res:vals.map((v,i)=>v-ref[i])})}
+let errors=[],inverse=[];for(let a=0;a<=5400;a++){let exact=R*Math.sin(a*Math.PI/10800);errors.push(j(a)-exact);inverse.push(inv(round(j(a)))-a)}
+let stats=a=>({mae:a.reduce((s,x)=>s+Math.abs(x),0)/a.length,max:Math.max(...a.map(Math.abs))});console.log({sine:stats(errors),inverseRounded:stats(inverse),marsFromPrinted:op(am([2,23,42,16]),235,232,true,round),marsPrintedInverse:inv(round(2202*3438/4274)),hypPrinted:Math.hypot(3438+225,2202)});
