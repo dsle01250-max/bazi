@@ -1,0 +1,10 @@
+// P358 V8 numerical core executed; consolidated script not separately rerun.
+const I=[["日",6],["月",10],["火",7],["罗",18],["木",16],["土",19],["水",17],["计",7],["金",20]],F=[["日",10],["金",8],["水",13],["月",9],["土",11],["木",12],["火",7],["罗",3],["计",2]],N=[...F.slice(3,7),...F.slice(0,3),...F.slice(7)],N2=[...F.slice(3),...F.slice(0,3)];
+const sum=a=>a.reduce((s,x)=>s+x[1],0),ends=a=>a.reduce((s,x)=>(s.push(s.at(-1)+x[1]),s),[0]),mod=(x,n=360)=>(x%n+n)%n;
+let same=I.map(([k,v])=>({k,i:v,f:F.find(x=>x[0]===k)[1],cross:5*v-8*F.find(x=>x[0]===k)[1]}));let cyclic=[];for(let a of [F,N,N2]){let rows=[];for(let d of [1,-1])for(let j=0;j<9;j++){let n=0,mae=0;for(let k=0;k<9;k++){let x=a[mod(j+d*k,9)];n+=I[k][0]===x[0];mae+=Math.abs(5*I[k][1]-8*x[1]);}rows.push({d,j,n,mae:mae/45})}cyclic.push({maxLabel:Math.max(...rows.map(x=>x.n)),minMAE:Math.min(...rows.map(x=>x.mae))})}
+let z=[15,10,11,15,8,7,11,4.5,4.5,4.5,5,5],Q=z.map(x=>x*120/100.5),mae=Q.reduce((s,v)=>s+Math.abs(v-10),0)/12;
+let phase=[];for(let D of [29,30,31,32]){let a=[];for(let q=0;q<=100;q++){let f=q/100;a.push(Math.abs(D*(1-f)/3-10*(1-f)))}phase.push({D,mae:a.reduce((s,x)=>s+x,0)/a.length,max:Math.max(...a)})}
+let diff=0;for(let k=0;k<150;k++){let t=k/2;let at=(a)=>{let e=ends(a);return a[e.findIndex(x=>x>t)-1][0]};diff+=at(N)!==at(N2)}
+console.log({same,cyclic,sums:[sum(I),sum(F)],ends:[ends(F),ends(N),ends(N2)],nightDiffHalfyear:diff,normalized:Q,mae,phase,baziExample:63/36});
+const r=Math.PI/180,e=23.4392911*r;function OA(l,p){let x=l*r;return mod((Math.atan2(Math.cos(e)*Math.sin(x),Math.cos(x))-Math.asin(Math.tan(p*r)*Math.tan(Math.asin(Math.sin(e)*Math.sin(x)))))/r)}
+for(let p of [0,20,40,55]){let v=Array.from({length:12},(_,i)=>mod(OA(30*(i+1),p)-OA(30*i,p))/3);let errors=[];for(let d of [1,-1])for(let a=0;a<12;a++){let z=v.map((x,k)=>Math.abs(x-Q[mod(a+d*k,12)]));errors.push({d,a,mae:z.reduce((s,x)=>s+x,0)/12,max:Math.max(...z)})}errors.sort((a,b)=>a.mae-b.mae);console.log({p,v,min:Math.min(...v),max:Math.max(...v),total:v.reduce((a,b)=>a+b),best:errors[0]})}
