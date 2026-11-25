@@ -1,0 +1,396 @@
+{
+  "constants": {
+    "A": 1242,
+    "B": 2263,
+    "G": 46644,
+    "year": 365.24454377840664,
+    "yearByMonths": 365.24454377840664,
+    "yearDifference": 0,
+    "step": 15.21852265743361,
+    "meanLunar": 695.1768557532388,
+    "angleMaxDays": 2.769230769230769,
+    "solarCorrectionMaxDays": 0.20772946859903382
+  },
+  "table": [
+    {
+      "i": 0,
+      "angleIncrement": 28,
+      "angleNode": 0,
+      "timeIncrement": 50,
+      "timeNode": 0
+    },
+    {
+      "i": 1,
+      "angleIncrement": 24,
+      "angleNode": 28,
+      "timeIncrement": 43,
+      "timeNode": 50
+    },
+    {
+      "i": 2,
+      "angleIncrement": 20,
+      "angleNode": 52,
+      "timeIncrement": 36,
+      "timeNode": 93
+    },
+    {
+      "i": 3,
+      "angleIncrement": 20,
+      "angleNode": 72,
+      "timeIncrement": 36,
+      "timeNode": 129
+    },
+    {
+      "i": 4,
+      "angleIncrement": 24,
+      "angleNode": 92,
+      "timeIncrement": 43,
+      "timeNode": 165
+    },
+    {
+      "i": 5,
+      "angleIncrement": 28,
+      "angleNode": 116,
+      "timeIncrement": 50,
+      "timeNode": 208
+    },
+    {
+      "i": 6,
+      "angleIncrement": -28,
+      "angleNode": 144,
+      "timeIncrement": -50,
+      "timeNode": 258
+    },
+    {
+      "i": 7,
+      "angleIncrement": -24,
+      "angleNode": 116,
+      "timeIncrement": -43,
+      "timeNode": 208
+    },
+    {
+      "i": 8,
+      "angleIncrement": -20,
+      "angleNode": 92,
+      "timeIncrement": -36,
+      "timeNode": 165
+    },
+    {
+      "i": 9,
+      "angleIncrement": -20,
+      "angleNode": 72,
+      "timeIncrement": -36,
+      "timeNode": 129
+    },
+    {
+      "i": 10,
+      "angleIncrement": -24,
+      "angleNode": 52,
+      "timeIncrement": -43,
+      "timeNode": 93
+    },
+    {
+      "i": 11,
+      "angleIncrement": -28,
+      "angleNode": 28,
+      "timeIncrement": -50,
+      "timeNode": 50
+    },
+    {
+      "i": 12,
+      "angleIncrement": -28,
+      "angleNode": 0,
+      "timeIncrement": -50,
+      "timeNode": 0
+    },
+    {
+      "i": 13,
+      "angleIncrement": -24,
+      "angleNode": -28,
+      "timeIncrement": -43,
+      "timeNode": -50
+    },
+    {
+      "i": 14,
+      "angleIncrement": -20,
+      "angleNode": -52,
+      "timeIncrement": -36,
+      "timeNode": -93
+    },
+    {
+      "i": 15,
+      "angleIncrement": -20,
+      "angleNode": -72,
+      "timeIncrement": -36,
+      "timeNode": -129
+    },
+    {
+      "i": 16,
+      "angleIncrement": -24,
+      "angleNode": -92,
+      "timeIncrement": -43,
+      "timeNode": -165
+    },
+    {
+      "i": 17,
+      "angleIncrement": -28,
+      "angleNode": -116,
+      "timeIncrement": -50,
+      "timeNode": -208
+    },
+    {
+      "i": 18,
+      "angleIncrement": 28,
+      "angleNode": -144,
+      "timeIncrement": 50,
+      "timeNode": -258
+    },
+    {
+      "i": 19,
+      "angleIncrement": 24,
+      "angleNode": -116,
+      "timeIncrement": 43,
+      "timeNode": -208
+    },
+    {
+      "i": 20,
+      "angleIncrement": 20,
+      "angleNode": -92,
+      "timeIncrement": 36,
+      "timeNode": -165
+    },
+    {
+      "i": 21,
+      "angleIncrement": 20,
+      "angleNode": -72,
+      "timeIncrement": 36,
+      "timeNode": -129
+    },
+    {
+      "i": 22,
+      "angleIncrement": 24,
+      "angleNode": -52,
+      "timeIncrement": 43,
+      "timeNode": -93
+    },
+    {
+      "i": 23,
+      "angleIncrement": 28,
+      "angleNode": -28,
+      "timeIncrement": 50,
+      "timeNode": -50
+    }
+  ],
+  "rates": [
+    {
+      "angle": 20,
+      "numerator": 1240,
+      "value": 35.67437522517731,
+      "nearest": 36
+    },
+    {
+      "angle": 20,
+      "numerator": 1242,
+      "value": 35.73191454005663,
+      "nearest": 36
+    },
+    {
+      "angle": 24,
+      "numerator": 1240,
+      "value": 42.80925027021277,
+      "nearest": 43
+    },
+    {
+      "angle": 24,
+      "numerator": 1242,
+      "value": 42.878297448067954,
+      "nearest": 43
+    },
+    {
+      "angle": 28,
+      "numerator": 1240,
+      "value": 49.94412531524823,
+      "nearest": 50
+    },
+    {
+      "angle": 28,
+      "numerator": 1242,
+      "value": 50.02468035607927,
+      "nearest": 50
+    }
+  ],
+  "epoch": {
+    "am": "12477679",
+    "leap": "236",
+    "p": "293",
+    "winterFromMid": 10.545407769488037,
+    "winter": "1432255738655/3887",
+    "anchorResidual": "0/1",
+    "yearDrift": 0
+  },
+  "grid": {
+    "n": 22022,
+    "identity": 22022,
+    "actualSpanMAE": 387.83938096359543,
+    "actualSpanMax": 753.4188395057218,
+    "actualSpan10MAE": 1.3036455070522175,
+    "actualSpan10Max": 2.3136716349280366,
+    "endpoint": [
+      {
+        "i": 0,
+        "K": 16,
+        "literalScaledByRealDaysError": 126.6154529039396,
+        "tenthsProbeError": 2.144220313475095
+      },
+      {
+        "i": 1,
+        "K": 16,
+        "literalScaledByRealDaysError": 60.37631261504035,
+        "tenthsProbeError": 1.82030628458517
+      },
+      {
+        "i": 2,
+        "K": 16,
+        "literalScaledByRealDaysError": 340.6584357714819,
+        "tenthsProbeError": 1.6658435771481863
+      },
+      {
+        "i": 3,
+        "K": 16,
+        "literalScaledByRealDaysError": 687.1796992168227,
+        "tenthsProbeError": 1.8352948986011277
+      },
+      {
+        "i": 4,
+        "K": 16,
+        "literalScaledByRealDaysError": 753.4188395057218,
+        "tenthsProbeError": 2.159208927491053
+      },
+      {
+        "i": 6,
+        "K": 17,
+        "literalScaledByRealDaysError": 137.43825787995922,
+        "tenthsProbeError": 0.7109672711432792
+      },
+      {
+        "i": 7,
+        "K": 17,
+        "literalScaledByRealDaysError": 75.5073023139364,
+        "tenthsProbeError": 0.6040628277455616
+      },
+      {
+        "i": 8,
+        "K": 17,
+        "literalScaledByRealDaysError": 318.50205719668884,
+        "tenthsProbeError": 0.5497942803311188
+      },
+      {
+        "i": 9,
+        "K": 17,
+        "literalScaledByRealDaysError": 623.427767645464,
+        "tenthsProbeError": 0.6024301763143936
+      },
+      {
+        "i": 10,
+        "K": 17,
+        "literalScaledByRealDaysError": 685.3587232114869,
+        "tenthsProbeError": 0.7093346197121111
+      },
+      {
+        "i": 11,
+        "K": 17,
+        "literalScaledByRealDaysError": 442.3639683287345,
+        "tenthsProbeError": 0.763603167126554
+      },
+      {
+        "i": 12,
+        "K": 17,
+        "literalScaledByRealDaysError": 137.43825787995922,
+        "tenthsProbeError": 0.7109672711432792
+      },
+      {
+        "i": 13,
+        "K": 17,
+        "literalScaledByRealDaysError": 75.5073023139364,
+        "tenthsProbeError": 0.6040628277455616
+      },
+      {
+        "i": 14,
+        "K": 17,
+        "literalScaledByRealDaysError": 318.50205719668884,
+        "tenthsProbeError": 0.5497942803311188
+      },
+      {
+        "i": 15,
+        "K": 17,
+        "literalScaledByRealDaysError": 623.427767645464,
+        "tenthsProbeError": 0.6024301763143936
+      },
+      {
+        "i": 16,
+        "K": 17,
+        "literalScaledByRealDaysError": 685.3587232114869,
+        "tenthsProbeError": 0.7093346197121111
+      },
+      {
+        "i": 18,
+        "K": 16,
+        "literalScaledByRealDaysError": 126.6154529039396,
+        "tenthsProbeError": 2.144220313475095
+      },
+      {
+        "i": 19,
+        "K": 16,
+        "literalScaledByRealDaysError": 60.37631261504035,
+        "tenthsProbeError": 1.82030628458517
+      },
+      {
+        "i": 20,
+        "K": 16,
+        "literalScaledByRealDaysError": 340.6584357714819,
+        "tenthsProbeError": 1.6658435771481863
+      },
+      {
+        "i": 21,
+        "K": 16,
+        "literalScaledByRealDaysError": 687.1796992168227,
+        "tenthsProbeError": 1.8352948986011277
+      },
+      {
+        "i": 22,
+        "K": 16,
+        "literalScaledByRealDaysError": 753.4188395057218,
+        "tenthsProbeError": 2.159208927491053
+      },
+      {
+        "i": 23,
+        "K": 16,
+        "literalScaledByRealDaysError": 473.1367163492804,
+        "tenthsProbeError": 2.3136716349280366
+      }
+    ]
+  },
+  "stats": {
+    "n": 6440,
+    "maskMean": [
+      1169,
+      1170,
+      1166,
+      1166
+    ],
+    "maskSolar": [
+      1168,
+      1161,
+      1165,
+      1165
+    ],
+    "maskChange": 192,
+    "solarDateChange": 664,
+    "quadraticVsLinearDateChange": 2,
+    "quadraticVsLinearMAE": 0.3887436178308202,
+    "max": 0.8749998873492427,
+    "bridge": 6440,
+    "wrongGasDateChange": 651,
+    "wrongGasMAE": 145.48228987845235
+  }
+}
