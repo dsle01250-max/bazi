@@ -1,0 +1,151 @@
+{
+  "constants": {
+    "A": 1242,
+    "B": 2263,
+    "M": 36677,
+    "T": 62356,
+    "synodic": 29.53059581320451,
+    "anomalistic": 27.554573574900573,
+    "delta": 1.9760222383039343,
+    "gcd": 1,
+    "commonDay": 2810646
+  },
+  "quarter": [
+    {
+      "j": 1,
+      "day": 7,
+      "rem": 865,
+      "quarterSeconds": 4643,
+      "seconds": 1160.75,
+      "printed": [
+        7,
+        865,
+        4643
+      ]
+    },
+    {
+      "j": 2,
+      "day": 14,
+      "rem": 1731,
+      "quarterSeconds": 4318,
+      "seconds": 1079.5,
+      "printed": [
+        14,
+        1731,
+        4318
+      ]
+    },
+    {
+      "j": 3,
+      "day": 22,
+      "rem": 334,
+      "quarterSeconds": 3993,
+      "seconds": 998.25,
+      "printed": [
+        22,
+        334,
+        3993
+      ]
+    },
+    {
+      "j": 4,
+      "day": 1,
+      "rem": 2208,
+      "quarterSeconds": 3668,
+      "seconds": 917,
+      "printed": [
+        1,
+        2208,
+        3668
+      ]
+    }
+  ],
+  "synodicPrintMatches": 4,
+  "complements": [
+    {
+      "quarter": 2,
+      "day": 15,
+      "subtractRem": 531,
+      "subtractSeconds": 162.5
+    },
+    {
+      "quarter": 4,
+      "day": 2,
+      "subtractRem": 54,
+      "subtractSeconds": 325
+    }
+  ],
+  "boundaries": [
+    {
+      "day": 7,
+      "r": 2011,
+      "fraction": 0.8886433937251436,
+      "approx": 0.8888888888888888,
+      "differenceB": -0.5555555555555556
+    },
+    {
+      "day": 14,
+      "r": 1759,
+      "fraction": 0.7772867874502872,
+      "approx": 0.7777777777777778,
+      "differenceB": -1.1111111111111112
+    },
+    {
+      "day": 21,
+      "r": 1507,
+      "fraction": 0.6659301811754308,
+      "approx": 0.6666666666666666,
+      "differenceB": -1.6666666666666667
+    },
+    {
+      "day": 28,
+      "r": 1255,
+      "fraction": 0.5545735749005745,
+      "approx": 0.5555555555555556,
+      "differenceB": -2.2222222222222223
+    }
+  ],
+  "epoch": {
+    "N": 1008840,
+    "am": "12477679",
+    "leap": 236,
+    "base": "457643832683",
+    "initial": {
+      "day": 8,
+      "rem": 218,
+      "quarterSeconds": 4292
+    },
+    "meanDay": "368473295",
+    "meanRemainder": 293
+  },
+  "phases": {
+    "phases": 6440,
+    "night": 6440,
+    "by": [
+      1610,
+      1610,
+      1610,
+      1610
+    ],
+    "wrong": 6439,
+    "wrongMeanDays": 0.22551155626550928,
+    "wrongMaxDays": 0.4510801965099838,
+    "shiftRound": 6439,
+    "roundMeanSeconds": 9.54498800640438,
+    "roundMaxSeconds": 19.089703932832524,
+    "cycleQuarterSteps": "309784608"
+  },
+  "roundtrip": {
+    "count": 1242,
+    "near": 1242,
+    "trunc": 1,
+    "nearestMaxSeconds": 19.089703932832524,
+    "truncateMaxSeconds": 38.14866760168303
+  },
+  "synthetic": 9056,
+  "unit": {
+    "BoverA": 1.8220611916264091,
+    "AoverB": 0.5488289880689351
+  },
+  "day法WrongSubstitutionFactor": 0.5488289880689351
+}
