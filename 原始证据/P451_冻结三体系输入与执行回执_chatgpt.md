@@ -1,0 +1,9 @@
+# P451 输入链
+
+实验/历推P441_火星阶段净弧与渐差实算_chatgpt.csv blob ca941ead08be80631248ca95104c6e268890d27d
+实验/历推P446_360相位留逆_chatgpt.csv blob 881a7d9f744ffa82e039c1513475be8403a4909f
+实验/历推P429_印度五星黄纬四窗_chatgpt.py blob 5769cf5077fffcccd2671037ae464dccb0e1e77c
+实验/历推P438_中印五星统一网格_实跑_chatgpt.py blob 485d670957aeabbdc76f1bcf7f6f1b41032f26c6
+实验/历推P437_中印内星地方夜半配对_实跑_chatgpt.py blob 078ce081c78056bcd2e352fa1ea06e76d65194f0
+
+本轮纯内部数学复算无新增外部文献校勘；中国引用P441已保存44周期汇总，不冒逐周期运行。V8同函数两次输出一致。印度六种估计共2160轨迹，扫描根仅数值检验。
