@@ -1,0 +1,3 @@
+# P435 原证与运行记录
+Burgess 1860 II.39–45 p210，https://upload.wikimedia.org/wikipedia/commons/2/2b/Translation_of_the_S%C3%BBrya-Siddh%C3%A2nta%2C_A_Text-Book_of_Hindu_Astronomy%3B_With_Notes%2C_and_an_Appendix_%28IA_jstor-592174%29.pdf?2y5zKfh=AOJhU 电子层L1743–1758，II.46 L2164–2170（时间修正另层）；II.34太阳14°，奇象限减20′，https://www.swaveda.com/texts/surya-siddhanta/2/ 。实际请求PDF截图132失败：44540263字节。未声称目验扫描原字。
+冻结P429 blob 5769cf5077fffcccd2671037ae464dccb0e1e77c，P432 blob 7a72d4bb4257b6bb9259af1439d9bb950590df8a，P434→P435凭证 blob 4cd38cbe866d47b1c1406621c63ad83c937bc443。实执行 /tmp/p435.py；NumPy2.3.5、Swiss2.10.03。例输出: 15493.216666666667 4637.4 10744.183333333332 56.0 2.0 15495.0（角分）。分窗和汇总CSV按实际打印值记录，汇总精度受NumPy打印限制。旧程序P423/P424/P425本轮只回读源代码，未执行。远端保存版手录自实跑脚本，未重新下载执行。
