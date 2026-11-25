@@ -1,0 +1,2033 @@
+{
+  "insideN": 20,
+  "outsideN": 4,
+  "all": [
+    {
+      "name": "K",
+      "a": [
+        [
+          30,
+          9495
+        ],
+        [
+          60,
+          9621
+        ],
+        [
+          90,
+          9805
+        ],
+        [
+          120,
+          9971
+        ],
+        [
+          150,
+          10101
+        ],
+        [
+          180,
+          10155
+        ]
+      ],
+      "slopes": [
+        64,
+        188,
+        180,
+        152,
+        108,
+        0
+      ],
+      "second": [
+        4.96,
+        -0.32,
+        -1.12,
+        -1.76,
+        -4.32
+      ],
+      "results": [
+        {
+          "mode": "linear",
+          "inside": {
+            "n": 20,
+            "mae": 5.95,
+            "rmse": 6.949100661236678,
+            "max": 12.399999999999636,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 35.5,
+            "rmse": 39.86602563587177,
+            "max": 60.79999999999927,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 5.95,
+            "rmse": 6.946221994724902,
+            "max": 12,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "quadraticLeft",
+          "inside": {
+            "n": 20,
+            "mae": 2.7899999999998726,
+            "rmse": 3.0521992071290693,
+            "max": 5.440000000000509,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 12.299999999997908,
+            "rmse": 13.332876658843047,
+            "max": 19.039999999993597,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.7,
+            "rmse": 2.9832867780352594,
+            "max": 5,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "quadraticRight",
+          "inside": {
+            "n": 20,
+            "mae": 3.4300000000002,
+            "rmse": 3.7858790260654382,
+            "max": 6.1200000000008,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 12.299999999997908,
+            "rmse": 13.332876658843047,
+            "max": 19.039999999993597,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 3.4,
+            "rmse": 3.794733192202055,
+            "max": 6,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "quadraticMean",
+          "inside": {
+            "n": 20,
+            "mae": 2.450000000000182,
+            "rmse": 2.796497809761493,
+            "max": 5.440000000000509,
+            "withinHalf": 2,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 12.299999999997908,
+            "rmse": 13.332876658843047,
+            "max": 19.039999999993597,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.4,
+            "rmse": 2.7748873851023217,
+            "max": 5,
+            "withinHalf": 2,
+            "exact": 2
+          }
+        },
+        {
+          "mode": "C1endZero",
+          "inside": {
+            "n": 20,
+            "mae": 2.1700000000000728,
+            "rmse": 2.3537034647551156,
+            "max": 4.359999999998763,
+            "withinHalf": 1,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 14.099999999999909,
+            "rmse": 17.130394041001907,
+            "max": 28.479999999999563,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.15,
+            "rmse": 2.3345235059857505,
+            "max": 4,
+            "withinHalf": 1,
+            "exact": 1
+          }
+        },
+        {
+          "mode": "C1startSecant",
+          "inside": {
+            "n": 20,
+            "mae": 10.65,
+            "rmse": 10.977828564884794,
+            "max": 16.44000000000051,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 35.5,
+            "rmse": 39.86602563587177,
+            "max": 60.79999999999927,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 10.6,
+            "rmse": 10.945318634009702,
+            "max": 16,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "cubicEndZero",
+          "inside": {
+            "n": 20,
+            "mae": 2.396399999999903,
+            "rmse": 2.776682913117785,
+            "max": 5.440000000000509,
+            "withinHalf": 2,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 12.299999999999272,
+            "rmse": 13.33287665884531,
+            "max": 19.039999999999054,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.45,
+            "rmse": 2.80178514522438,
+            "max": 5,
+            "withinHalf": 2,
+            "exact": 2
+          }
+        },
+        {
+          "mode": "cosinePhysical",
+          "inside": {
+            "n": 20,
+            "mae": 2.3655592544876525,
+            "rmse": 2.834944193420425,
+            "max": 5.35692218422264,
+            "withinHalf": 2,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 4.6148486085357945,
+            "rmse": 4.698578309881065,
+            "max": 5.596765878961378,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.35,
+            "rmse": 2.80178514522438,
+            "max": 5,
+            "withinHalf": 2,
+            "exact": 2
+          }
+        }
+      ],
+      "zeroSlope0": {
+        "n": 4,
+        "mae": 5.100000000000364,
+        "rmse": 5.876937978233728,
+        "max": 9.280000000000655,
+        "withinHalf": 0,
+        "exact": 0
+      },
+      "zeroSlope0value": 9463,
+      "predictions": [
+        {
+          "x": 6,
+          "k": 9455,
+          "linear": 9394.2,
+          "quadraticLeft": 9435.960000000006,
+          "quadraticRight": 9435.960000000006,
+          "quadraticMean": 9435.960000000006,
+          "C1endZero": 9483.48,
+          "C1startSecant": 9394.2,
+          "cubicEndZero": 9435.960000000001,
+          "cosinePhysical": 9450.766573106226,
+          "zeroSlope0": 9464.28
+        },
+        {
+          "x": 12,
+          "k": 9462,
+          "linear": 9419.4,
+          "quadraticLeft": 9447.240000000003,
+          "quadraticRight": 9447.240000000003,
+          "quadraticMean": 9447.240000000003,
+          "C1endZero": 9478.92,
+          "C1startSecant": 9419.4,
+          "cubicEndZero": 9447.24,
+          "cosinePhysical": 9456.403234121039,
+          "zeroSlope0": 9468.12
+        },
+        {
+          "x": 18,
+          "k": 9471,
+          "linear": 9444.6,
+          "quadraticLeft": 9460.839999999998,
+          "quadraticRight": 9460.839999999998,
+          "quadraticMean": 9460.839999999998,
+          "C1endZero": 9479.32,
+          "C1startSecant": 9444.6,
+          "cubicEndZero": 9460.840000000002,
+          "cosinePhysical": 9465.729025729974,
+          "zeroSlope0": 9474.52
+        },
+        {
+          "x": 24,
+          "k": 9482,
+          "linear": 9469.8,
+          "quadraticLeft": 9476.76,
+          "quadraticRight": 9476.76,
+          "quadraticMean": 9476.76,
+          "C1endZero": 9484.68,
+          "C1startSecant": 9469.8,
+          "cubicEndZero": 9476.76,
+          "cosinePhysical": 9478.641772608618,
+          "zeroSlope0": 9483.48
+        },
+        {
+          "x": 30,
+          "k": 9495,
+          "linear": 9495,
+          "quadraticLeft": 9495,
+          "quadraticRight": 9495,
+          "quadraticMean": 9495,
+          "C1endZero": 9495,
+          "C1startSecant": 9495,
+          "cubicEndZero": 9495,
+          "cosinePhysical": 9495,
+          "zeroSlope0": null
+        },
+        {
+          "x": 36,
+          "k": 9512,
+          "linear": 9520.2,
+          "quadraticLeft": 9515.560000000001,
+          "quadraticRight": 9515.560000000001,
+          "quadraticMean": 9515.560000000001,
+          "C1endZero": 9510.279999999999,
+          "C1startSecant": 9520.2,
+          "cubicEndZero": 9515.560000000001,
+          "cosinePhysical": 9514.624483741643,
+          "zeroSlope0": null
+        },
+        {
+          "x": 42,
+          "k": 9533,
+          "linear": 9545.4,
+          "quadraticLeft": 9538.44,
+          "quadraticRight": 9538.44,
+          "quadraticMean": 9538.44,
+          "C1endZero": 9530.52,
+          "C1startSecant": 9545.4,
+          "cubicEndZero": 9538.44,
+          "cosinePhysical": 9537.300213882985,
+          "zeroSlope0": null
+        },
+        {
+          "x": 48,
+          "k": 9559,
+          "linear": 9570.6,
+          "quadraticLeft": 9563.64,
+          "quadraticRight": 9563.64,
+          "quadraticMean": 9563.64,
+          "C1endZero": 9555.72,
+          "C1startSecant": 9570.6,
+          "cubicEndZero": 9563.64,
+          "cosinePhysical": 9562.778750379397,
+          "zeroSlope0": null
+        },
+        {
+          "x": 54,
+          "k": 9588,
+          "linear": 9595.8,
+          "quadraticLeft": 9591.16,
+          "quadraticRight": 9591.16,
+          "quadraticMean": 9591.16,
+          "C1endZero": 9585.880000000001,
+          "C1startSecant": 9595.8,
+          "cubicEndZero": 9591.16,
+          "cosinePhysical": 9590.780945053295,
+          "zeroSlope0": null
+        },
+        {
+          "x": 60,
+          "k": 9621,
+          "linear": 9621,
+          "quadraticLeft": 9621,
+          "quadraticRight": 9621,
+          "quadraticMean": 9621,
+          "C1endZero": 9621,
+          "C1startSecant": 9621,
+          "cubicEndZero": 9621,
+          "cosinePhysical": 9621,
+          "zeroSlope0": null
+        },
+        {
+          "x": 66,
+          "k": 9656,
+          "linear": 9657.8,
+          "quadraticLeft": 9653.159999999998,
+          "quadraticRight": 9659.240000000002,
+          "quadraticMean": 9656.2,
+          "C1endZero": 9658.44,
+          "C1startSecant": 9648.52,
+          "cubicEndZero": 9654.376000000002,
+          "cosinePhysical": 9655.320915348106,
+          "zeroSlope0": null
+        },
+        {
+          "x": 72,
+          "k": 9692,
+          "linear": 9694.6,
+          "quadraticLeft": 9687.64,
+          "quadraticRight": 9696.76,
+          "quadraticMean": 9692.2,
+          "C1endZero": 9695.560000000001,
+          "C1startSecant": 9680.68,
+          "cubicEndZero": 9691.288,
+          "cosinePhysical": 9691.281746070019,
+          "zeroSlope0": null
+        },
+        {
+          "x": 78,
+          "k": 9728,
+          "linear": 9731.4,
+          "quadraticLeft": 9724.440000000002,
+          "quadraticRight": 9733.559999999998,
+          "quadraticMean": 9729,
+          "C1endZero": 9732.359999999999,
+          "C1startSecant": 9717.48,
+          "cubicEndZero": 9729.912,
+          "cosinePhysical": 9728.488497779064,
+          "zeroSlope0": null
+        },
+        {
+          "x": 84,
+          "k": 9766,
+          "linear": 9768.2,
+          "quadraticLeft": 9763.560000000001,
+          "quadraticRight": 9769.640000000001,
+          "quadraticMean": 9766.600000000002,
+          "C1endZero": 9768.84,
+          "C1startSecant": 9758.92,
+          "cubicEndZero": 9768.423999999999,
+          "cosinePhysical": 9766.533525517503,
+          "zeroSlope0": null
+        },
+        {
+          "x": 90,
+          "k": 9805,
+          "linear": 9805,
+          "quadraticLeft": 9805,
+          "quadraticRight": 9805,
+          "quadraticMean": 9805,
+          "C1endZero": 9805,
+          "C1startSecant": 9805,
+          "cubicEndZero": 9805,
+          "cosinePhysical": 9805,
+          "zeroSlope0": null
+        },
+        {
+          "x": 96,
+          "k": 9842,
+          "linear": 9838.2,
+          "quadraticLeft": 9839.64,
+          "quadraticRight": 9841.080000000002,
+          "quadraticMean": 9840.36,
+          "C1endZero": 9840.44,
+          "C1startSecant": 9850.359999999999,
+          "cubicEndZero": 9839.928,
+          "cosinePhysical": 9839.703449804862,
+          "zeroSlope0": null
+        },
+        {
+          "x": 102,
+          "k": 9877,
+          "linear": 9871.4,
+          "quadraticLeft": 9873.559999999998,
+          "quadraticRight": 9875.72,
+          "quadraticMean": 9874.64,
+          "C1endZero": 9874.76,
+          "C1startSecant": 9889.64,
+          "cubicEndZero": 9874.423999999999,
+          "cosinePhysical": 9874.026681351495,
+          "zeroSlope0": null
+        },
+        {
+          "x": 108,
+          "k": 9911,
+          "linear": 9904.6,
+          "quadraticLeft": 9906.760000000002,
+          "quadraticRight": 9908.919999999998,
+          "quadraticMean": 9907.84,
+          "C1endZero": 9907.96,
+          "C1startSecant": 9922.84,
+          "cubicEndZero": 9908.056,
+          "cosinePhysical": 9907.593642132482,
+          "zeroSlope0": null
+        },
+        {
+          "x": 114,
+          "k": 9942,
+          "linear": 9937.8,
+          "quadraticLeft": 9939.240000000002,
+          "quadraticRight": 9940.68,
+          "quadraticMean": 9939.960000000001,
+          "C1endZero": 9940.04,
+          "C1startSecant": 9949.960000000001,
+          "cubicEndZero": 9940.392,
+          "cosinePhysical": 9940.036565501166,
+          "zeroSlope0": null
+        },
+        {
+          "x": 120,
+          "k": 9971,
+          "linear": 9971,
+          "quadraticLeft": 9971,
+          "quadraticRight": 9971,
+          "quadraticMean": 9971,
+          "C1endZero": 9971,
+          "C1startSecant": 9971,
+          "cubicEndZero": 9971,
+          "cosinePhysical": 9971,
+          "zeroSlope0": null
+        },
+        {
+          "x": 126,
+          "k": 9999,
+          "linear": 9997,
+          "quadraticLeft": 9999.879999999997,
+          "quadraticRight": 10003.080000000002,
+          "quadraticMean": 10001.48,
+          "C1endZero": 10000.52,
+          "C1startSecant": 9990.6,
+          "cubicEndZero": 10000.52,
+          "cosinePhysical": 10002.178390024377,
+          "zeroSlope0": null
+        },
+        {
+          "x": 132,
+          "k": 10026,
+          "linear": 10023,
+          "quadraticLeft": 10027.32,
+          "quadraticRight": 10032.12,
+          "quadraticMean": 10029.720000000001,
+          "C1endZero": 10028.279999999999,
+          "C1startSecant": 10013.4,
+          "cubicEndZero": 10029.24,
+          "cosinePhysical": 10031.069543259353,
+          "zeroSlope0": null
+        },
+        {
+          "x": 138,
+          "k": 10052,
+          "linear": 10049,
+          "quadraticLeft": 10053.320000000003,
+          "quadraticRight": 10058.12,
+          "quadraticMean": 10055.720000000001,
+          "C1endZero": 10054.28,
+          "C1startSecant": 10039.4,
+          "cubicEndZero": 10056.2,
+          "cosinePhysical": 10057.356922184223,
+          "zeroSlope0": null
+        },
+        {
+          "x": 144,
+          "k": 10077,
+          "linear": 10075,
+          "quadraticLeft": 10077.880000000001,
+          "quadraticRight": 10081.080000000002,
+          "quadraticMean": 10079.480000000001,
+          "C1endZero": 10078.52,
+          "C1startSecant": 10068.6,
+          "cubicEndZero": 10080.44,
+          "cosinePhysical": 10080.752516774495,
+          "zeroSlope0": null
+        },
+        {
+          "x": 150,
+          "k": 10101,
+          "linear": 10101,
+          "quadraticLeft": 10101,
+          "quadraticRight": 10101,
+          "quadraticMean": 10101,
+          "C1endZero": 10101,
+          "C1startSecant": 10101,
+          "cubicEndZero": 10101,
+          "cosinePhysical": 10101,
+          "zeroSlope0": null
+        },
+        {
+          "x": 156,
+          "k": 10120,
+          "linear": 10111.8,
+          "quadraticLeft": 10117.88,
+          "quadraticRight": 10117.88,
+          "quadraticMean": 10117.88,
+          "C1endZero": 10120.44,
+          "C1startSecant": 10130.36,
+          "cubicEndZero": 10118.392000000002,
+          "cosinePhysical": 10120.153503580723,
+          "zeroSlope0": null
+        },
+        {
+          "x": 162,
+          "k": 10134,
+          "linear": 10122.6,
+          "quadraticLeft": 10131.72,
+          "quadraticRight": 10131.72,
+          "quadraticMean": 10131.72,
+          "C1endZero": 10135.560000000001,
+          "C1startSecant": 10150.44,
+          "cubicEndZero": 10133.256,
+          "cosinePhysical": 10135.272766668322,
+          "zeroSlope0": null
+        },
+        {
+          "x": 168,
+          "k": 10145,
+          "linear": 10133.4,
+          "quadraticLeft": 10142.520000000002,
+          "quadraticRight": 10142.520000000002,
+          "quadraticMean": 10142.520000000002,
+          "C1endZero": 10146.359999999999,
+          "C1startSecant": 10161.24,
+          "cubicEndZero": 10144.824,
+          "cosinePhysical": 10146.192139452498,
+          "zeroSlope0": null
+        },
+        {
+          "x": 174,
+          "k": 10152,
+          "linear": 10144.2,
+          "quadraticLeft": 10150.280000000002,
+          "quadraticRight": 10150.280000000002,
+          "quadraticMean": 10150.280000000002,
+          "C1endZero": 10152.84,
+          "C1startSecant": 10162.76,
+          "cubicEndZero": 10152.328,
+          "cosinePhysical": 10152.791987000004,
+          "zeroSlope0": null
+        },
+        {
+          "x": 180,
+          "k": 10155,
+          "linear": 10155,
+          "quadraticLeft": 10155,
+          "quadraticRight": 10155,
+          "quadraticMean": 10155,
+          "C1endZero": 10155,
+          "C1startSecant": 10155,
+          "cubicEndZero": 10155,
+          "cosinePhysical": 10155,
+          "zeroSlope0": null
+        }
+      ]
+    },
+    {
+      "name": "B_print",
+      "a": [
+        [
+          30,
+          9495
+        ],
+        [
+          60,
+          9621
+        ],
+        [
+          90,
+          9802
+        ],
+        [
+          120,
+          9971
+        ],
+        [
+          150,
+          10101
+        ],
+        [
+          180,
+          10154
+        ]
+      ],
+      "slopes": [
+        74,
+        178,
+        184,
+        154,
+        106,
+        0
+      ],
+      "second": [
+        4.16,
+        0.24,
+        -1.2,
+        -1.92,
+        -4.24
+      ],
+      "results": [
+        {
+          "mode": "linear",
+          "inside": {
+            "n": 20,
+            "mae": 6.070000000000073,
+            "rmse": 7.262919523166993,
+            "max": 12.399999999999636,
+            "withinHalf": 1,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 35.5,
+            "rmse": 39.86602563587177,
+            "max": 60.79999999999927,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 6.05,
+            "rmse": 7.262919523166975,
+            "max": 12,
+            "withinHalf": 1,
+            "exact": 1
+          }
+        },
+        {
+          "mode": "quadraticLeft",
+          "inside": {
+            "n": 20,
+            "mae": 3.650000000000273,
+            "rmse": 3.9886739651168885,
+            "max": 6.1599999999980355,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 13.499999999998181,
+            "rmse": 14.698979556415722,
+            "max": 21.19999999999527,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 3.65,
+            "rmse": 3.9937451095431715,
+            "max": 6,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "quadraticRight",
+          "inside": {
+            "n": 20,
+            "mae": 3.4100000000004003,
+            "rmse": 3.702680110407063,
+            "max": 6.240000000001601,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 13.499999999998181,
+            "rmse": 14.698979556415722,
+            "max": 21.19999999999527,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 3.4,
+            "rmse": 3.6742346141747673,
+            "max": 6,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "quadraticMean",
+          "inside": {
+            "n": 20,
+            "mae": 3.0900000000001455,
+            "rmse": 3.3682992741146336,
+            "max": 5.800000000001091,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 13.499999999998181,
+            "rmse": 14.698979556415722,
+            "max": 21.19999999999527,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 3.15,
+            "rmse": 3.427827300200522,
+            "max": 6,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "C1endZero",
+          "inside": {
+            "n": 20,
+            "mae": 1.4700000000001636,
+            "rmse": 1.9629977075891714,
+            "max": 4,
+            "withinHalf": 4,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 6.099999999999909,
+            "rmse": 8.051484335201655,
+            "max": 14.079999999999927,
+            "withinHalf": 1,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 1.6,
+            "rmse": 2.073644135332772,
+            "max": 4,
+            "withinHalf": 4,
+            "exact": 4
+          }
+        },
+        {
+          "mode": "C1startSecant",
+          "inside": {
+            "n": 20,
+            "mae": 9.15,
+            "rmse": 9.463052361685495,
+            "max": 13.400000000001455,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 35.5,
+            "rmse": 39.86602563587177,
+            "max": 60.79999999999927,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 9.15,
+            "rmse": 9.468368391650168,
+            "max": 13,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "cubicEndZero",
+          "inside": {
+            "n": 20,
+            "mae": 2.800000000000182,
+            "rmse": 3.266033680169451,
+            "max": 5.799999999999272,
+            "withinHalf": 2,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 13.500000000000455,
+            "rmse": 14.698979556418847,
+            "max": 21.200000000002547,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.85,
+            "rmse": 3.3391615714128,
+            "max": 6,
+            "withinHalf": 2,
+            "exact": 2
+          }
+        },
+        {
+          "mode": "cosinePhysical",
+          "inside": {
+            "n": 20,
+            "mae": 2.744003244114265,
+            "rmse": 3.223275581542212,
+            "max": 5.35692218422264,
+            "withinHalf": 3,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 4.6148486085357945,
+            "rmse": 4.698578309881065,
+            "max": 5.596765878961378,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.8,
+            "rmse": 3.3166247903554,
+            "max": 5,
+            "withinHalf": 3,
+            "exact": 3
+          }
+        }
+      ],
+      "zeroSlope0": {
+        "n": 4,
+        "mae": 1.7599999999997635,
+        "rmse": 2.447529366524332,
+        "max": 4.479999999999563,
+        "withinHalf": 2,
+        "exact": 0
+      },
+      "zeroSlope0value": 9458,
+      "predictions": [
+        {
+          "x": 6,
+          "k": 9455,
+          "linear": 9394.2,
+          "quadraticLeft": 9433.800000000005,
+          "quadraticRight": 9433.800000000005,
+          "quadraticMean": 9433.800000000005,
+          "C1endZero": 9469.08,
+          "C1startSecant": 9394.2,
+          "cubicEndZero": 9433.799999999997,
+          "cosinePhysical": 9450.766573106226,
+          "zeroSlope0": 9459.48
+        },
+        {
+          "x": 12,
+          "k": 9462,
+          "linear": 9419.4,
+          "quadraticLeft": 9445.800000000003,
+          "quadraticRight": 9445.800000000003,
+          "quadraticMean": 9445.800000000003,
+          "C1endZero": 9469.32,
+          "C1startSecant": 9419.4,
+          "cubicEndZero": 9445.800000000001,
+          "cosinePhysical": 9456.403234121039,
+          "zeroSlope0": 9463.92
+        },
+        {
+          "x": 18,
+          "k": 9471,
+          "linear": 9444.6,
+          "quadraticLeft": 9460,
+          "quadraticRight": 9460,
+          "quadraticMean": 9460,
+          "C1endZero": 9473.72,
+          "C1startSecant": 9444.6,
+          "cubicEndZero": 9460,
+          "cosinePhysical": 9465.729025729974,
+          "zeroSlope0": 9471.32
+        },
+        {
+          "x": 24,
+          "k": 9482,
+          "linear": 9469.8,
+          "quadraticLeft": 9476.4,
+          "quadraticRight": 9476.4,
+          "quadraticMean": 9476.4,
+          "C1endZero": 9482.28,
+          "C1startSecant": 9469.8,
+          "cubicEndZero": 9476.4,
+          "cosinePhysical": 9478.641772608618,
+          "zeroSlope0": 9481.68
+        },
+        {
+          "x": 30,
+          "k": 9495,
+          "linear": 9495,
+          "quadraticLeft": 9495,
+          "quadraticRight": 9495,
+          "quadraticMean": 9495,
+          "C1endZero": 9495,
+          "C1startSecant": 9495,
+          "cubicEndZero": 9495,
+          "cosinePhysical": 9495,
+          "zeroSlope0": null
+        },
+        {
+          "x": 36,
+          "k": 9512,
+          "linear": 9520.2,
+          "quadraticLeft": 9515.800000000001,
+          "quadraticRight": 9515.800000000001,
+          "quadraticMean": 9515.800000000001,
+          "C1endZero": 9511.88,
+          "C1startSecant": 9520.2,
+          "cubicEndZero": 9515.800000000001,
+          "cosinePhysical": 9514.624483741643,
+          "zeroSlope0": null
+        },
+        {
+          "x": 42,
+          "k": 9533,
+          "linear": 9545.4,
+          "quadraticLeft": 9538.800000000001,
+          "quadraticRight": 9538.800000000001,
+          "quadraticMean": 9538.800000000001,
+          "C1endZero": 9532.92,
+          "C1startSecant": 9545.4,
+          "cubicEndZero": 9538.8,
+          "cosinePhysical": 9537.300213882985,
+          "zeroSlope0": null
+        },
+        {
+          "x": 48,
+          "k": 9559,
+          "linear": 9570.6,
+          "quadraticLeft": 9564,
+          "quadraticRight": 9564,
+          "quadraticMean": 9564,
+          "C1endZero": 9558.119999999999,
+          "C1startSecant": 9570.6,
+          "cubicEndZero": 9564,
+          "cosinePhysical": 9562.778750379397,
+          "zeroSlope0": null
+        },
+        {
+          "x": 54,
+          "k": 9588,
+          "linear": 9595.8,
+          "quadraticLeft": 9591.4,
+          "quadraticRight": 9591.4,
+          "quadraticMean": 9591.4,
+          "C1endZero": 9587.480000000001,
+          "C1startSecant": 9595.8,
+          "cubicEndZero": 9591.400000000001,
+          "cosinePhysical": 9590.780945053295,
+          "zeroSlope0": null
+        },
+        {
+          "x": 60,
+          "k": 9621,
+          "linear": 9621,
+          "quadraticLeft": 9621,
+          "quadraticRight": 9621,
+          "quadraticMean": 9621,
+          "C1endZero": 9621,
+          "C1startSecant": 9621,
+          "cubicEndZero": 9621,
+          "cosinePhysical": 9621,
+          "zeroSlope0": null
+        },
+        {
+          "x": 66,
+          "k": 9656,
+          "linear": 9657.2,
+          "quadraticLeft": 9652.799999999997,
+          "quadraticRight": 9658.16,
+          "quadraticMean": 9655.48,
+          "C1endZero": 9656.720000000001,
+          "C1startSecant": 9648.400000000001,
+          "cubicEndZero": 9653.872,
+          "cosinePhysical": 9654.76133520656,
+          "zeroSlope0": null
+        },
+        {
+          "x": 72,
+          "k": 9692,
+          "linear": 9693.4,
+          "quadraticLeft": 9686.8,
+          "quadraticRight": 9694.84,
+          "quadraticMean": 9690.82,
+          "C1endZero": 9692.68,
+          "C1startSecant": 9680.199999999999,
+          "cubicEndZero": 9690.016000000001,
+          "cosinePhysical": 9690.135848036269,
+          "zeroSlope0": null
+        },
+        {
+          "x": 78,
+          "k": 9728,
+          "linear": 9729.6,
+          "quadraticLeft": 9723.000000000002,
+          "quadraticRight": 9731.04,
+          "quadraticMean": 9727.02,
+          "C1endZero": 9728.88,
+          "C1startSecant": 9716.4,
+          "cubicEndZero": 9727.823999999999,
+          "cosinePhysical": 9726.73596792397,
+          "zeroSlope0": null
+        },
+        {
+          "x": 84,
+          "k": 9766,
+          "linear": 9765.8,
+          "quadraticLeft": 9761.400000000001,
+          "quadraticRight": 9766.76,
+          "quadraticMean": 9764.080000000002,
+          "C1endZero": 9765.32,
+          "C1startSecant": 9757,
+          "cubicEndZero": 9765.688,
+          "cosinePhysical": 9764.16069629711,
+          "zeroSlope0": null
+        },
+        {
+          "x": 90,
+          "k": 9805,
+          "linear": 9802,
+          "quadraticLeft": 9802,
+          "quadraticRight": 9802,
+          "quadraticMean": 9802,
+          "C1endZero": 9802,
+          "C1startSecant": 9802,
+          "cubicEndZero": 9802,
+          "cosinePhysical": 9802,
+          "zeroSlope0": null
+        },
+        {
+          "x": 96,
+          "k": 9842,
+          "linear": 9835.8,
+          "quadraticLeft": 9836.759999999998,
+          "quadraticRight": 9838.92,
+          "quadraticMean": 9837.84,
+          "C1endZero": 9838.199999999999,
+          "C1startSecant": 9846.52,
+          "cubicEndZero": 9837.192000000001,
+          "cosinePhysical": 9837.330620584467,
+          "zeroSlope0": null
+        },
+        {
+          "x": 102,
+          "k": 9877,
+          "linear": 9869.6,
+          "quadraticLeft": 9871.039999999999,
+          "quadraticRight": 9874.28,
+          "quadraticMean": 9872.66,
+          "C1endZero": 9873.2,
+          "C1startSecant": 9885.68,
+          "cubicEndZero": 9872.336,
+          "cosinePhysical": 9872.274151496402,
+          "zeroSlope0": null
+        },
+        {
+          "x": 108,
+          "k": 9911,
+          "linear": 9903.4,
+          "quadraticLeft": 9904.840000000002,
+          "quadraticRight": 9908.080000000002,
+          "quadraticMean": 9906.460000000003,
+          "C1endZero": 9907,
+          "C1startSecant": 9919.48,
+          "cubicEndZero": 9906.784,
+          "cosinePhysical": 9906.447744098732,
+          "zeroSlope0": null
+        },
+        {
+          "x": 114,
+          "k": 9942,
+          "linear": 9937.2,
+          "quadraticLeft": 9938.16,
+          "quadraticRight": 9940.32,
+          "quadraticMean": 9939.24,
+          "C1endZero": 9939.6,
+          "C1startSecant": 9947.92,
+          "cubicEndZero": 9939.887999999999,
+          "cosinePhysical": 9939.47698535962,
+          "zeroSlope0": null
+        },
+        {
+          "x": 120,
+          "k": 9971,
+          "linear": 9971,
+          "quadraticLeft": 9971,
+          "quadraticRight": 9971,
+          "quadraticMean": 9971,
+          "C1endZero": 9971,
+          "C1startSecant": 9971,
+          "cubicEndZero": 9971,
+          "cosinePhysical": 9971,
+          "zeroSlope0": null
+        },
+        {
+          "x": 126,
+          "k": 9999,
+          "linear": 9997,
+          "quadraticLeft": 10000.119999999999,
+          "quadraticRight": 10003.160000000002,
+          "quadraticMean": 10001.64,
+          "C1endZero": 10000.84,
+          "C1startSecant": 9992.52,
+          "cubicEndZero": 10000.728000000001,
+          "cosinePhysical": 10002.178390024377,
+          "zeroSlope0": null
+        },
+        {
+          "x": 132,
+          "k": 10026,
+          "linear": 10023,
+          "quadraticLeft": 10027.68,
+          "quadraticRight": 10032.240000000002,
+          "quadraticMean": 10029.960000000001,
+          "C1endZero": 10028.76,
+          "C1startSecant": 10016.279999999999,
+          "cubicEndZero": 10029.504,
+          "cosinePhysical": 10031.069543259353,
+          "zeroSlope0": null
+        },
+        {
+          "x": 138,
+          "k": 10052,
+          "linear": 10049,
+          "quadraticLeft": 10053.680000000002,
+          "quadraticRight": 10058.240000000002,
+          "quadraticMean": 10055.960000000003,
+          "C1endZero": 10054.76,
+          "C1startSecant": 10042.28,
+          "cubicEndZero": 10056.416000000001,
+          "cosinePhysical": 10057.356922184223,
+          "zeroSlope0": null
+        },
+        {
+          "x": 144,
+          "k": 10077,
+          "linear": 10075,
+          "quadraticLeft": 10078.12,
+          "quadraticRight": 10081.160000000002,
+          "quadraticMean": 10079.640000000001,
+          "C1endZero": 10078.84,
+          "C1startSecant": 10070.52,
+          "cubicEndZero": 10080.552,
+          "cosinePhysical": 10080.752516774495,
+          "zeroSlope0": null
+        },
+        {
+          "x": 150,
+          "k": 10101,
+          "linear": 10101,
+          "quadraticLeft": 10101,
+          "quadraticRight": 10101,
+          "quadraticMean": 10101,
+          "C1endZero": 10101,
+          "C1startSecant": 10101,
+          "cubicEndZero": 10101,
+          "cosinePhysical": 10101,
+          "zeroSlope0": null
+        },
+        {
+          "x": 156,
+          "k": 10120,
+          "linear": 10111.6,
+          "quadraticLeft": 10117.759999999998,
+          "quadraticRight": 10117.759999999998,
+          "quadraticMean": 10117.759999999998,
+          "C1endZero": 10120.08,
+          "C1startSecant": 10128.4,
+          "cubicEndZero": 10118.224,
+          "cosinePhysical": 10119.79880906997,
+          "zeroSlope0": null
+        },
+        {
+          "x": 162,
+          "k": 10134,
+          "linear": 10122.2,
+          "quadraticLeft": 10131.439999999999,
+          "quadraticRight": 10131.439999999999,
+          "quadraticMean": 10131.439999999999,
+          "C1endZero": 10134.92,
+          "C1startSecant": 10147.400000000001,
+          "cubicEndZero": 10132.832,
+          "cosinePhysical": 10134.638085804094,
+          "zeroSlope0": null
+        },
+        {
+          "x": 168,
+          "k": 10145,
+          "linear": 10132.8,
+          "quadraticLeft": 10142.04,
+          "quadraticRight": 10142.04,
+          "quadraticMean": 10142.04,
+          "C1endZero": 10145.52,
+          "C1startSecant": 10158,
+          "cubicEndZero": 10144.128,
+          "cosinePhysical": 10145.355247981155,
+          "zeroSlope0": null
+        },
+        {
+          "x": 174,
+          "k": 10152,
+          "linear": 10143.4,
+          "quadraticLeft": 10149.560000000001,
+          "quadraticRight": 10149.560000000001,
+          "quadraticMean": 10149.560000000001,
+          "C1endZero": 10151.88,
+          "C1startSecant": 10160.199999999999,
+          "cubicEndZero": 10151.416000000001,
+          "cosinePhysical": 10151.832876129632,
+          "zeroSlope0": null
+        },
+        {
+          "x": 180,
+          "k": 10155,
+          "linear": 10154,
+          "quadraticLeft": 10154,
+          "quadraticRight": 10154,
+          "quadraticMean": 10154,
+          "C1endZero": 10154,
+          "C1startSecant": 10154,
+          "cubicEndZero": 10154,
+          "cosinePhysical": 10154,
+          "zeroSlope0": null
+        }
+      ]
+    },
+    {
+      "name": "B_90_variant",
+      "a": [
+        [
+          30,
+          9495
+        ],
+        [
+          60,
+          9621
+        ],
+        [
+          90,
+          9805
+        ],
+        [
+          120,
+          9971
+        ],
+        [
+          150,
+          10101
+        ],
+        [
+          180,
+          10154
+        ]
+      ],
+      "slopes": [
+        62,
+        190,
+        178,
+        154,
+        106,
+        0
+      ],
+      "second": [
+        5.12,
+        -0.48,
+        -0.96,
+        -1.92,
+        -4.24
+      ],
+      "results": [
+        {
+          "mode": "linear",
+          "inside": {
+            "n": 20,
+            "mae": 6.05,
+            "rmse": 7.091544260596562,
+            "max": 12.399999999999636,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 35.5,
+            "rmse": 39.86602563587177,
+            "max": 60.79999999999927,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 6.05,
+            "rmse": 7.088723439378913,
+            "max": 12,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "quadraticLeft",
+          "inside": {
+            "n": 20,
+            "mae": 2.870000000000073,
+            "rmse": 3.1129021828512538,
+            "max": 5.440000000000509,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 12.299999999997908,
+            "rmse": 13.332876658843047,
+            "max": 19.039999999993597,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.8,
+            "rmse": 3.0659419433511785,
+            "max": 5,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "quadraticRight",
+          "inside": {
+            "n": 20,
+            "mae": 3.5300000000004728,
+            "rmse": 3.8628176244813788,
+            "max": 6.240000000001601,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 12.299999999997908,
+            "rmse": 13.332876658843047,
+            "max": 19.039999999993597,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 3.5,
+            "rmse": 3.8600518131237567,
+            "max": 6,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "quadraticMean",
+          "inside": {
+            "n": 20,
+            "mae": 2.5400000000004184,
+            "rmse": 2.873958941947833,
+            "max": 5.440000000000509,
+            "withinHalf": 2,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 12.299999999997908,
+            "rmse": 13.332876658843047,
+            "max": 19.039999999993597,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.6,
+            "rmse": 2.949576240750525,
+            "max": 5,
+            "withinHalf": 2,
+            "exact": 2
+          }
+        },
+        {
+          "mode": "C1endZero",
+          "inside": {
+            "n": 20,
+            "mae": 2.362000000000171,
+            "rmse": 2.6648677265486564,
+            "max": 4.8400000000001455,
+            "withinHalf": 2,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 15.699999999999818,
+            "rmse": 18.957151684785988,
+            "max": 31.359999999998763,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.45,
+            "rmse": 2.7658633371878665,
+            "max": 5,
+            "withinHalf": 2,
+            "exact": 2
+          }
+        },
+        {
+          "mode": "C1startSecant",
+          "inside": {
+            "n": 20,
+            "mae": 10.589999999999964,
+            "rmse": 10.907028926339175,
+            "max": 16.280000000000655,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 35.5,
+            "rmse": 39.86602563587177,
+            "max": 60.79999999999927,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 10.55,
+            "rmse": 10.897247358851684,
+            "max": 16,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "cubicEndZero",
+          "inside": {
+            "n": 20,
+            "mae": 2.483599999999933,
+            "rmse": 2.8103209781092016,
+            "max": 5.440000000000509,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 12.299999999999272,
+            "rmse": 13.33287665884531,
+            "max": 19.039999999999054,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.6,
+            "rmse": 2.8809720581775866,
+            "max": 5,
+            "withinHalf": 0,
+            "exact": 0
+          }
+        },
+        {
+          "mode": "cosinePhysical",
+          "inside": {
+            "n": 20,
+            "mae": 2.2631218486926628,
+            "rmse": 2.807561185195912,
+            "max": 5.35692218422264,
+            "withinHalf": 4,
+            "exact": 0
+          },
+          "outside": {
+            "n": 4,
+            "mae": 4.6148486085357945,
+            "rmse": 4.698578309881065,
+            "max": 5.596765878961378,
+            "withinHalf": 0,
+            "exact": 0
+          },
+          "roundedInside": {
+            "n": 20,
+            "mae": 2.25,
+            "rmse": 2.7838821814150108,
+            "max": 5,
+            "withinHalf": 4,
+            "exact": 4
+          }
+        }
+      ],
+      "zeroSlope0": {
+        "n": 4,
+        "mae": 5.799999999999727,
+        "rmse": 6.595271033096037,
+        "max": 10.239999999999782,
+        "withinHalf": 0,
+        "exact": 0
+      },
+      "zeroSlope0value": 9464,
+      "predictions": [
+        {
+          "x": 6,
+          "k": 9455,
+          "linear": 9394.2,
+          "quadraticLeft": 9435.960000000006,
+          "quadraticRight": 9435.960000000006,
+          "quadraticMean": 9435.960000000006,
+          "C1endZero": 9486.359999999999,
+          "C1startSecant": 9394.2,
+          "cubicEndZero": 9435.960000000001,
+          "cosinePhysical": 9450.766573106226,
+          "zeroSlope0": 9465.24
+        },
+        {
+          "x": 12,
+          "k": 9462,
+          "linear": 9419.4,
+          "quadraticLeft": 9447.240000000003,
+          "quadraticRight": 9447.240000000003,
+          "quadraticMean": 9447.240000000003,
+          "C1endZero": 9480.84,
+          "C1startSecant": 9419.4,
+          "cubicEndZero": 9447.24,
+          "cosinePhysical": 9456.403234121039,
+          "zeroSlope0": 9468.96
+        },
+        {
+          "x": 18,
+          "k": 9471,
+          "linear": 9444.6,
+          "quadraticLeft": 9460.839999999998,
+          "quadraticRight": 9460.839999999998,
+          "quadraticMean": 9460.839999999998,
+          "C1endZero": 9480.44,
+          "C1startSecant": 9444.6,
+          "cubicEndZero": 9460.840000000002,
+          "cosinePhysical": 9465.729025729974,
+          "zeroSlope0": 9475.16
+        },
+        {
+          "x": 24,
+          "k": 9482,
+          "linear": 9469.8,
+          "quadraticLeft": 9476.76,
+          "quadraticRight": 9476.76,
+          "quadraticMean": 9476.76,
+          "C1endZero": 9485.16,
+          "C1startSecant": 9469.8,
+          "cubicEndZero": 9476.76,
+          "cosinePhysical": 9478.641772608618,
+          "zeroSlope0": 9483.84
+        },
+        {
+          "x": 30,
+          "k": 9495,
+          "linear": 9495,
+          "quadraticLeft": 9495,
+          "quadraticRight": 9495,
+          "quadraticMean": 9495,
+          "C1endZero": 9495,
+          "C1startSecant": 9495,
+          "cubicEndZero": 9495,
+          "cosinePhysical": 9495,
+          "zeroSlope0": null
+        },
+        {
+          "x": 36,
+          "k": 9512,
+          "linear": 9520.2,
+          "quadraticLeft": 9515.560000000001,
+          "quadraticRight": 9515.560000000001,
+          "quadraticMean": 9515.560000000001,
+          "C1endZero": 9509.96,
+          "C1startSecant": 9520.2,
+          "cubicEndZero": 9515.560000000001,
+          "cosinePhysical": 9514.624483741643,
+          "zeroSlope0": null
+        },
+        {
+          "x": 42,
+          "k": 9533,
+          "linear": 9545.4,
+          "quadraticLeft": 9538.44,
+          "quadraticRight": 9538.44,
+          "quadraticMean": 9538.44,
+          "C1endZero": 9530.039999999999,
+          "C1startSecant": 9545.4,
+          "cubicEndZero": 9538.44,
+          "cosinePhysical": 9537.300213882985,
+          "zeroSlope0": null
+        },
+        {
+          "x": 48,
+          "k": 9559,
+          "linear": 9570.6,
+          "quadraticLeft": 9563.64,
+          "quadraticRight": 9563.64,
+          "quadraticMean": 9563.64,
+          "C1endZero": 9555.240000000002,
+          "C1startSecant": 9570.6,
+          "cubicEndZero": 9563.64,
+          "cosinePhysical": 9562.778750379397,
+          "zeroSlope0": null
+        },
+        {
+          "x": 54,
+          "k": 9588,
+          "linear": 9595.8,
+          "quadraticLeft": 9591.16,
+          "quadraticRight": 9591.16,
+          "quadraticMean": 9591.16,
+          "C1endZero": 9585.56,
+          "C1startSecant": 9595.8,
+          "cubicEndZero": 9591.16,
+          "cosinePhysical": 9590.780945053295,
+          "zeroSlope0": null
+        },
+        {
+          "x": 60,
+          "k": 9621,
+          "linear": 9621,
+          "quadraticLeft": 9621,
+          "quadraticRight": 9621,
+          "quadraticMean": 9621,
+          "C1endZero": 9621,
+          "C1startSecant": 9621,
+          "cubicEndZero": 9621,
+          "cosinePhysical": 9621,
+          "zeroSlope0": null
+        },
+        {
+          "x": 66,
+          "k": 9656,
+          "linear": 9657.8,
+          "quadraticLeft": 9653.159999999998,
+          "quadraticRight": 9659.240000000002,
+          "quadraticMean": 9656.2,
+          "C1endZero": 9658.76,
+          "C1startSecant": 9648.52,
+          "cubicEndZero": 9654.376000000002,
+          "cosinePhysical": 9655.320915348106,
+          "zeroSlope0": null
+        },
+        {
+          "x": 72,
+          "k": 9692,
+          "linear": 9694.6,
+          "quadraticLeft": 9687.64,
+          "quadraticRight": 9696.76,
+          "quadraticMean": 9692.2,
+          "C1endZero": 9696.04,
+          "C1startSecant": 9680.68,
+          "cubicEndZero": 9691.288,
+          "cosinePhysical": 9691.281746070019,
+          "zeroSlope0": null
+        },
+        {
+          "x": 78,
+          "k": 9728,
+          "linear": 9731.4,
+          "quadraticLeft": 9724.440000000002,
+          "quadraticRight": 9733.559999999998,
+          "quadraticMean": 9729,
+          "C1endZero": 9732.84,
+          "C1startSecant": 9717.48,
+          "cubicEndZero": 9729.912,
+          "cosinePhysical": 9728.488497779064,
+          "zeroSlope0": null
+        },
+        {
+          "x": 84,
+          "k": 9766,
+          "linear": 9768.2,
+          "quadraticLeft": 9763.560000000001,
+          "quadraticRight": 9769.640000000001,
+          "quadraticMean": 9766.600000000002,
+          "C1endZero": 9769.16,
+          "C1startSecant": 9758.92,
+          "cubicEndZero": 9768.423999999999,
+          "cosinePhysical": 9766.533525517503,
+          "zeroSlope0": null
+        },
+        {
+          "x": 90,
+          "k": 9805,
+          "linear": 9805,
+          "quadraticLeft": 9805,
+          "quadraticRight": 9805,
+          "quadraticMean": 9805,
+          "C1endZero": 9805,
+          "C1startSecant": 9805,
+          "cubicEndZero": 9805,
+          "cosinePhysical": 9805,
+          "zeroSlope0": null
+        },
+        {
+          "x": 96,
+          "k": 9842,
+          "linear": 9838.2,
+          "quadraticLeft": 9839.64,
+          "quadraticRight": 9841.080000000002,
+          "quadraticMean": 9840.36,
+          "C1endZero": 9840.12,
+          "C1startSecant": 9850.359999999999,
+          "cubicEndZero": 9839.928,
+          "cosinePhysical": 9839.703449804862,
+          "zeroSlope0": null
+        },
+        {
+          "x": 102,
+          "k": 9877,
+          "linear": 9871.4,
+          "quadraticLeft": 9873.559999999998,
+          "quadraticRight": 9875.72,
+          "quadraticMean": 9874.64,
+          "C1endZero": 9874.28,
+          "C1startSecant": 9889.64,
+          "cubicEndZero": 9874.423999999999,
+          "cosinePhysical": 9874.026681351495,
+          "zeroSlope0": null
+        },
+        {
+          "x": 108,
+          "k": 9911,
+          "linear": 9904.6,
+          "quadraticLeft": 9906.760000000002,
+          "quadraticRight": 9908.919999999998,
+          "quadraticMean": 9907.84,
+          "C1endZero": 9907.48,
+          "C1startSecant": 9922.84,
+          "cubicEndZero": 9908.056,
+          "cosinePhysical": 9907.593642132482,
+          "zeroSlope0": null
+        },
+        {
+          "x": 114,
+          "k": 9942,
+          "linear": 9937.8,
+          "quadraticLeft": 9939.240000000002,
+          "quadraticRight": 9940.68,
+          "quadraticMean": 9939.960000000001,
+          "C1endZero": 9939.72,
+          "C1startSecant": 9949.960000000001,
+          "cubicEndZero": 9940.392,
+          "cosinePhysical": 9940.036565501166,
+          "zeroSlope0": null
+        },
+        {
+          "x": 120,
+          "k": 9971,
+          "linear": 9971,
+          "quadraticLeft": 9971,
+          "quadraticRight": 9971,
+          "quadraticMean": 9971,
+          "C1endZero": 9971,
+          "C1startSecant": 9971,
+          "cubicEndZero": 9971,
+          "cosinePhysical": 9971,
+          "zeroSlope0": null
+        },
+        {
+          "x": 126,
+          "k": 9999,
+          "linear": 9997,
+          "quadraticLeft": 9999.879999999997,
+          "quadraticRight": 10003.160000000002,
+          "quadraticMean": 10001.52,
+          "C1endZero": 10000.84,
+          "C1startSecant": 9990.6,
+          "cubicEndZero": 10000.536,
+          "cosinePhysical": 10002.178390024377,
+          "zeroSlope0": null
+        },
+        {
+          "x": 132,
+          "k": 10026,
+          "linear": 10023,
+          "quadraticLeft": 10027.32,
+          "quadraticRight": 10032.240000000002,
+          "quadraticMean": 10029.78,
+          "C1endZero": 10028.76,
+          "C1startSecant": 10013.4,
+          "cubicEndZero": 10029.288,
+          "cosinePhysical": 10031.069543259353,
+          "zeroSlope0": null
+        },
+        {
+          "x": 138,
+          "k": 10052,
+          "linear": 10049,
+          "quadraticLeft": 10053.320000000003,
+          "quadraticRight": 10058.240000000002,
+          "quadraticMean": 10055.780000000002,
+          "C1endZero": 10054.76,
+          "C1startSecant": 10039.4,
+          "cubicEndZero": 10056.272,
+          "cosinePhysical": 10057.356922184223,
+          "zeroSlope0": null
+        },
+        {
+          "x": 144,
+          "k": 10077,
+          "linear": 10075,
+          "quadraticLeft": 10077.880000000001,
+          "quadraticRight": 10081.160000000002,
+          "quadraticMean": 10079.52,
+          "C1endZero": 10078.84,
+          "C1startSecant": 10068.6,
+          "cubicEndZero": 10080.504,
+          "cosinePhysical": 10080.752516774495,
+          "zeroSlope0": null
+        },
+        {
+          "x": 150,
+          "k": 10101,
+          "linear": 10101,
+          "quadraticLeft": 10101,
+          "quadraticRight": 10101,
+          "quadraticMean": 10101,
+          "C1endZero": 10101,
+          "C1startSecant": 10101,
+          "cubicEndZero": 10101,
+          "cosinePhysical": 10101,
+          "zeroSlope0": null
+        },
+        {
+          "x": 156,
+          "k": 10120,
+          "linear": 10111.6,
+          "quadraticLeft": 10117.759999999998,
+          "quadraticRight": 10117.759999999998,
+          "quadraticMean": 10117.759999999998,
+          "C1endZero": 10120.08,
+          "C1startSecant": 10130.32,
+          "cubicEndZero": 10118.224,
+          "cosinePhysical": 10119.79880906997,
+          "zeroSlope0": null
+        },
+        {
+          "x": 162,
+          "k": 10134,
+          "linear": 10122.2,
+          "quadraticLeft": 10131.439999999999,
+          "quadraticRight": 10131.439999999999,
+          "quadraticMean": 10131.439999999999,
+          "C1endZero": 10134.92,
+          "C1startSecant": 10150.28,
+          "cubicEndZero": 10132.832,
+          "cosinePhysical": 10134.638085804094,
+          "zeroSlope0": null
+        },
+        {
+          "x": 168,
+          "k": 10145,
+          "linear": 10132.8,
+          "quadraticLeft": 10142.04,
+          "quadraticRight": 10142.04,
+          "quadraticMean": 10142.04,
+          "C1endZero": 10145.52,
+          "C1startSecant": 10160.88,
+          "cubicEndZero": 10144.128,
+          "cosinePhysical": 10145.355247981155,
+          "zeroSlope0": null
+        },
+        {
+          "x": 174,
+          "k": 10152,
+          "linear": 10143.4,
+          "quadraticLeft": 10149.560000000001,
+          "quadraticRight": 10149.560000000001,
+          "quadraticMean": 10149.560000000001,
+          "C1endZero": 10151.88,
+          "C1startSecant": 10162.12,
+          "cubicEndZero": 10151.416000000001,
+          "cosinePhysical": 10151.832876129632,
+          "zeroSlope0": null
+        },
+        {
+          "x": 180,
+          "k": 10155,
+          "linear": 10154,
+          "quadraticLeft": 10154,
+          "quadraticRight": 10154,
+          "quadraticMean": 10154,
+          "C1endZero": 10154,
+          "C1startSecant": 10154,
+          "cubicEndZero": 10154,
+          "cosinePhysical": 10154,
+          "zeroSlope0": null
+        }
+      ]
+    }
+  ],
+  "b12": {
+    "n": 14,
+    "mae": 0.17857142857142858,
+    "rmse": 0.4008918628686366,
+    "max": 1,
+    "withinHalf": 12,
+    "exact": 11
+  },
+  "k12": {
+    "n": 10,
+    "mae": 1.2,
+    "rmse": 1.396424004376894,
+    "max": 2.5,
+    "withinHalf": 4,
+    "exact": 0
+  },
+  "handbook": [
+    {
+      "x": 90,
+      "handy": 9805,
+      "g": 9738,
+      "b": 9802,
+      "k": 9805
+    },
+    {
+      "x": 180,
+      "handy": 10154,
+      "g": 10149,
+      "b": 10154,
+      "k": 10155
+    }
+  ],
+  "anchorResidual": 0,
+  "c1Counterexample": {
+    "coefficient": 160,
+    "midpointArcmin": 10,
+    "endpointDerivative": 0
+  }
+}
