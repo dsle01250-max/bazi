@@ -1,0 +1,135 @@
+{
+  "execution": "Python Swiss 2.10.03 Moshier and V8 frozen F2x separate cores; integrated entry NOT_RUN",
+  "frozenHead": "d86f1145afec69715f0b6a24bf213ec5da6d763c",
+  "globalDates": 156,
+  "calendarMonths": 878,
+  "localDates": {
+    "yangcheng": [
+      "0822-04-25",
+      "0823-10-08",
+      "0834-03-14",
+      "0837-12-31",
+      "0841-10-18",
+      "0843-03-05",
+      "0844-02-22",
+      "0845-08-07",
+      "0846-12-22",
+      "0848-06-05",
+      "0850-10-09",
+      "0856-12-31",
+      "0860-10-18",
+      "0863-08-18",
+      "0867-06-06",
+      "0869-10-09",
+      "0873-02-01",
+      "0873-07-28",
+      "0876-05-27",
+      "0877-11-09",
+      "0884-01-02",
+      "0885-06-16",
+      "0888-04-15",
+      "0890-08-19",
+      "0891-08-08",
+      "0892-02-02"
+    ],
+    "changanOnly": [
+      "0866-06-16"
+    ]
+  },
+  "order": [
+    "tp",
+    "fp",
+    "fn",
+    "tn"
+  ],
+  "yangcheng": {
+    "near": [
+      26,
+      125,
+      0,
+      727
+    ],
+    "positive": [
+      24,
+      42,
+      2,
+      810
+    ],
+    "onset": [
+      22,
+      7,
+      4,
+      845
+    ],
+    "overlap": [
+      24,
+      11,
+      2,
+      841
+    ]
+  },
+  "changan": {
+    "near": [
+      27,
+      124,
+      0,
+      727
+    ],
+    "positive": [
+      25,
+      41,
+      2,
+      810
+    ],
+    "onset": [
+      23,
+      6,
+      4,
+      845
+    ],
+    "overlap": [
+      25,
+      10,
+      2,
+      841
+    ]
+  },
+  "misses": [
+    {
+      "date": "0873-02-01",
+      "k": "87446551",
+      "M": 0,
+      "modernMagnitude": [
+        0.081874,
+        0.043417
+      ]
+    },
+    {
+      "date": "0891-08-08",
+      "k": "87446780",
+      "M": 0,
+      "modernMagnitude": [
+        0.072401,
+        0.090375
+      ]
+    }
+  ],
+  "deltaTSeconds": [
+    2254.082618,
+    2190.546127,
+    2120.993758
+  ],
+  "sensitivity885VisibleMinutes": {
+    "yangcheng": [
+      35.944,
+      37.782,
+      39.623
+    ],
+    "changan": [
+      51.004,
+      52.87,
+      54.741
+    ]
+  },
+  "warning": "866 Chang'an fixed DeltaT -120s contact ordering invalid; do not use duration. Historical records not adjudicated; CI NOT_RUN."
+}
