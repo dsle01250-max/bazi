@@ -1,0 +1,25 @@
+const fs=require('fs');
+function run(f,m){
+const C=4441519/12160,fac=360/C,g=(x,y=0)=>x+y/760,D0=[g(71,735),214,60,13,31,31,13,60,214,g(71,736)],V0=[g(54,735),136,25,0,-g(8,473),-g(8,473),0,25,136,g(54,736)],sum=a=>a.reduce((s,v)=>s+v,0),mean=a=>sum(a)/a.length,mae=a=>mean(a.map(Math.abs)),mx=a=>Math.max(...a.map(Math.abs)),corr=(a,b)=>{let x=a.map(v=>v-mean(a)),y=b.map(v=>v-mean(b));let d=Math.sqrt(sum(x.map(v=>v*v))*sum(y.map(v=>v*v)));return d>1e-12?sum(x.map((v,i)=>v*y[i]))/d:null},cum=a=>a.reduce((s,x)=>(s.push(s.at(-1)+x),s),[0]),mod=(x,y)=>((x%y)+y)%y,wrap=x=>mod(x+180,360)-180;
+const mr=m.trim().split("\n").slice(1).map(x=>x.split(",").map(Number));
+const specs=[];for(let sign of [1,-1])for(let h of [-2,-1,0,1,2])specs.push({name:`sign${sign}_double${h}`,sign,h,stay:1,day:"base"});specs.push({name:"no_stay",sign:1,h:0,stay:0,day:"base"},{name:"reverse_stay",sign:1,h:0,stay:-1,day:"base"},{name:"triangular",sign:1,h:0,stay:1,day:"triangle"},{name:"triangular_envelope",sign:1,h:0,stay:1,day:"envelope"},{name:"triangular_no_transfer",sign:1,h:0,stay:1,day:"triangle_raw"});
+// Frozen Indian and Greek conditional absolute longitude models from P452.
+const RAD=Math.PI/180,sg=x=>Math.sin(x*RAD),cg=x=>Math.cos(x*RAD),w=x=>mod(x,360),arg=(x,y)=>Math.atan2(y,x)/RAD,BI=1577917828,offset=714402296627,jdK=f.summary.jdK,jg=f.summary.jg;
+function angle(t,r,den=BI){let a=t-jdK,i=Math.floor(a),ff=a-i,n=BigInt(i+offset)*BigInt(r)%BigInt(den);return w(360*(Number(n)+ff*r)/den)}
+function eq(x,u,p,kind){let k=w(u-x),b=3438*sg(k),c=3438*cg(k),per=p[0]+(p[1]-p[0])*Math.abs(b)/3438,bb=b*per/360,cc=c*per/360,H=Math.hypot(3438+cc,bb);return Math.asin((kind==="s"?3438*bb/H:bb)/3438)/RAD}
+function india(t){let m=angle(t,2296832),u=angle(t,4320000),ap=angle(t,204,BI*1000),x=m+eq(m,u,[235,232],"s")/2,y=x+eq(x,ap,[75,72],"m")/2,z=m+eq(y,ap,[75,72],"m"),p=w(360*600*(t-jdK)/BI),aya=-.3*(p<=90?p:p<=270?180-p:p-360);return w(z+eq(z,u,[235,232],"s")+aya)}
+const sex=(...a)=>sum(a.map((x,i)=>x/60**i)),mg=sex(0,31,26,36,53,51,33),ng=sex(0,27,41,40,19,20,58);
+function greek(t){let x=t-jg,M=w(sex(3,32)+x*mg),a=w(sex(327,13)+x*ng),ap=sex(106,40)+x/36525,k=w(M-ap),rho=-6*cg(k)+Math.sqrt(3600-36*sg(k)**2);return w(ap+arg(12+rho*cg(k)+39.5*cg(k+a),rho*sg(k)+39.5*sg(k+a)))}
+let models=specs.map(s=>({s,rows:f.rows.map((r,i)=>{
+let delta=r.D.map((v,j)=>v-D0[j]),d=r.D.slice(),v=V0.map((x,j)=>x===0?0:x+([4,5].includes(j)?s.sign:1)*delta[j]);v[2]+=s.stay*delta[3];v[7]+=s.stay*delta[6];for(let j of [4,5])v[j===4?1:8]+=s.h*(Math.abs(v[j])-Math.abs(V0[j]));
+let a1=-v[4],a2=-v[5],A=a1+a2,A0=-V0[4]-V0[5];
+if(s.day!=="base"){let dur=(s.day==="envelope"?88:62)*Math.sqrt(A/A0)-(s.day==="envelope"?d[3]+d[6]:0);for(let j of [4,5]){let n=dur*(-v[j])/A,change=n-d[j];d[j]=n;if(s.day!=="triangle_raw")d[j===4?1:8]-=change}}
+let strict=d[4]+d[5],arc=A*fac,b=cum(d),ref=mr[i];if(ref[0]!==r.id)throw Error("id");
+let expected=(s.sign-1-s.h*s.sign)*(delta[4]+delta[5])+(s.stay-1)*(delta[3]+delta[6]);
+return {id:r.id,D:d,V:v,strict,arc,half:strict+(d[3]+d[6])/2,timeDelta:sum(d)-sum(r.D),arcDelta:sum(v)-sum(r.V),identity:(sum(v)-sum(r.V))-expected,closeT:sum(d)-(r.cnNext-r.cnStart),trianglePeakMismatch:2*Math.abs(a1/d[4]-a2/d[5])*fac,invalid:d.some(x=>x<=0)||v.some((x,j)=>x*V0[j]<0),first:r.cnStart+(b[3]+b[4])/2,last:r.cnStart+(b[6]+b[7])/2,modern:{days:ref[2]-ref[1],arc:ref[4],first:ref[1],last:ref[2]},india:r.india,greek:r.greek}
+})}));
+let valid=models.filter(m=>m.rows.every(r=>!r.invalid)),gridN=0;for(let i=0;i<f.rows.length;i++){let t=f.rows[i].cnStart,limit=Math.min(f.rows[i].cnNext-t,...valid.map(m=>sum(m.rows[i].D)));let truth=[];for(let u=0;u<limit;u+=5)truth.push([u,wrap(india(t+u)-india(t)),wrap(greek(t+u)-greek(t))]);gridN+=truth.length;for(let m of valid){let r=m.rows[i],B=cum(r.D),V=cum(r.V),errI=[],errG=[];for(let [u,ii,gg] of truth){let j=B.findIndex(x=>x>u)-1,p=fac*(V[j]+r.V[j]*(u-B[j])/r.D[j]);errI.push(Math.abs(wrap(p-ii)));errG.push(Math.abs(wrap(p-gg)))}r.grid={n:truth.length,india:sum(errI),greek:sum(errG)};}}
+let summary={};for(let {s,rows:r} of models){let n=r.filter(x=>x.invalid).length,ds=r.map(x=>x.strict),as=r.map(x=>x.arc);summary[s.name]={invalid:n,meanD:mean(ds),meanA:mean(as),r:corr(ds,as),timeDeltaMAE:mae(r.map(x=>x.timeDelta)),angleDeltaMAE:mae(r.map(x=>x.arcDelta*fac)),timeClosure:mae(r.map(x=>x.closeT)),identityMax:mx(r.map(x=>x.identity)),peakMismatch:mae(r.map(x=>x.trianglePeakMismatch)),refs:Object.fromEntries(["modern","india","greek"].map(k=>[k,{strictMAE:mae(r.map(x=>x.strict-x[k].days)),halfMAE:mae(r.map(x=>x.half-x[k].days)),arcMAE:mae(r.map(x=>x.arc-x[k].arc)),rD:corr(ds,r.map(x=>x[k].days)),rA:corr(as,r.map(x=>x[k].arc)),firstMAE:mae(r.map(x=>x.first-x[k].first)),lastMAE:mae(r.map(x=>x.last-x[k].last))}])),grid:n?null:{n:gridN,india:sum(r.map(x=>x.grid.india))/gridN,greek:sum(r.map(x=>x.grid.greek))/gridN}}}
+return{gridN,summary,models}
+}
+console.log(JSON.stringify(run(JSON.parse(fs.readFileSync(process.argv[2],'utf8')),fs.readFileSync(process.argv[3],'utf8')),null,2));
