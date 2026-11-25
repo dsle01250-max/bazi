@@ -8,7 +8,7 @@ const names=["old","newMixed","newConsistent","literalNewHalfUnscaled"],grids=["
 function init(){return {n:0,zero:0,mae:0,max:0,negative:0,overCap:0,endMismatch:0,endMAE:0,endMax:0};}
 function record(s,res,first,last,expected,sign){s.n++;s.zero+=+(Math.abs(res)<1e-8);s.mae+=Math.abs(res)/U;s.max=Math.max(s.max,Math.abs(res)/U);s.negative+=+(sign*first< -tol||sign*last< -tol);s.overCap+=+(Math.max(Math.abs(first),Math.abs(last))>2.5*U+tol);let e=Math.abs(last-expected)/U;s.endMismatch+=+(e>1e-8);s.endMAE+=e;s.endMax=Math.max(s.endMax,e);}
 function done(s){for(let k of ["mae","endMAE"])s[k]=s.n?s[k]/s.n:null;return s;}
-function variants(D,V,q,h=1){let M=V/D*U,old=q/h,news=old*(D-1)/D;return [[old,old],[news,old],[news,news],[news,q]] .map(([s,b])=>({s,first:M-b*(D-1)/2,expected:M+b*(D-1)/2}));}
+function variants(D,V,q,h=1){let M=V/D,old=q/h,news=old*(D-1)/D;return [[old,old],[news,old],[news,news],[news,q]] .map(([s,b])=>({s,first:M-b*(D-1)/2,expected:M+b*(D-1)/2}));}
 // For integer D, exact BigInt residual for mixed formula = -q*(D-1)/(2*h) ticks.
 // Verify nominal and all integer moving stages using rational algebra, no rounding.
 function exact(D,V,q,h=1){let n=BigInt(D),w=BigInt(V),s=BigInt(q),k=BigInt(h);let den=2n*k*n,mean=2n*k*w,old=mean-s*n*(n-1n),scaled=mean-s*(n-1n)*(n-1n);let oldSum=n*old+s*n*n*(n-1n),mixedSum=n*old+s*n*(n-1n)*(n-1n),scaledSum=n*scaled+s*n*(n-1n)*(n-1n);if(oldSum!==w*den||scaledSum!==w*den||mixedSum-w*den!==-s*n*(n-1n))throw Error("exact identity");}
