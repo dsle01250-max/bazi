@@ -61,7 +61,7 @@ function continuousApprox(k,a){let g=geo(k),ac=a-g.q,f=factor(g.d)/60,v=ep(60,ac
 let errors=Array.from({length:6},()=>[]),maxpoint;
 for(let k=0;k<360;k++)for(let a=0;a<360;a++){let p=exact(k,a),v=[table(k,a).out,table(k,a,synthetic).out,continuousApprox(k,a),table(k,a,rows,1).out,table(k,a,rows,2).out,table(k,a,s6).out];v.forEach((x,i)=>errors[i].push(60*z(x-p)));if(!maxpoint||Math.abs(errors[0].at(-1))>Math.abs(maxpoint.err))maxpoint={k,a,err:errors[0].at(-1)}}
 let ex=table(137+8/60,172+46/60),a14={...ex,lon:w(ex.out+115+32/60),roundedManual:244+18/60-(2+43/60)};
-if(raw.length!==45||errors[0].length!==129600||Math.abs(ex.lon-241.6)>.1)throw Error("regression");
+if(raw.length!==45||errors[0].length!==129600||!Number.isFinite(a14.lon)||Math.abs(a14.lon-241.6)>.1)throw Error("regression");
 return {n:raw.length,columns,factor6,factor3,grid:errors.map(stats),maxpoint,a14,example30:{distance:geo(30).d,factor:factor(geo(30).d),raw:rows.find(r=>r[0]===30)[6]},err}
 }
 const a=run(),b=run();if(JSON.stringify(a)!==JSON.stringify(b))throw Error('repeat');console.log(JSON.stringify(a,null,2));
