@@ -1,0 +1,2 @@
+# P436 实跑回执
+HEAD f9b632a11236fc24ff0e29b0ce4a4dc27d3c0130；P412 blob 7f708eee9effe4fbb47c8b2d0b61a4493812224f；P425 blob 33a7be8383d1662c84e3210b70514b4d214866e8；P435 blob 3360543fec246157dfa8e176d2e17bdbc42fb7e3。实际Python工具手录太阳、数表、events、阶段线性求位与印度核心，执行分窗、汇总和mask断言。CSV保留实际输出，全局均值保留8位。未直接运行远端旧脚本或新wrapper。无新外部原文证据。
