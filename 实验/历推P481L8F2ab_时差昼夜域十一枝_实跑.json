@@ -1,0 +1,721 @@
+{
+  "n": 878,
+  "truth": 26,
+  "rangeL": [
+    20.024647619047617,
+    29.975331845238095
+  ],
+  "slopeMorning": [
+    1.058381338663245,
+    1.087392299394841
+  ],
+  "slopeAfternoon": [
+    1.11676267732649,
+    1.174784598789682
+  ],
+  "deltaAll": [
+    -4.290665630153127,
+    8.266606204077844
+  ],
+  "deltaNear": [
+    -4.175135117991632,
+    7.5418418774163545
+  ],
+  "domain": {
+    "all": {
+      "n": 878,
+      "inputNight": 454,
+      "peakNight": 493,
+      "cross": 39,
+      "midnightSpill": 74,
+      "overlap": 35,
+      "nightPeakOverlap": 4,
+      "nightInputOverlap": 3
+    },
+    "near": {
+      "n": 151,
+      "inputNight": 78,
+      "peakNight": 85,
+      "cross": 7,
+      "midnightSpill": 14,
+      "overlap": 35,
+      "nightPeakOverlap": 4,
+      "nightInputOverlap": 3
+    },
+    "truth": {
+      "n": 26,
+      "inputNight": 0,
+      "peakNight": 1,
+      "cross": 1,
+      "midnightSpill": 0,
+      "overlap": 24,
+      "nightPeakOverlap": 0,
+      "nightInputOverlap": 0
+    }
+  },
+  "stats": [
+    {
+      "name": "base",
+      "a": [
+        24,
+        11,
+        2,
+        841
+      ],
+      "retN": 4,
+      "retS": 7,
+      "nightPeak": 493,
+      "nightInput": 454,
+      "spill": 74,
+      "nearOutside": 0,
+      "positive": 66,
+      "onset": 29
+    },
+    {
+      "name": "noTime",
+      "a": [
+        24,
+        16,
+        2,
+        836
+      ],
+      "retN": 4,
+      "retS": 7,
+      "nightPeak": 454,
+      "nightInput": 454,
+      "spill": 0,
+      "nearOutside": 0,
+      "positive": 67,
+      "onset": 34
+    },
+    {
+      "name": "sym1",
+      "a": [
+        24,
+        12,
+        2,
+        840
+      ],
+      "retN": 4,
+      "retS": 7,
+      "nightPeak": 478,
+      "nightInput": 454,
+      "spill": 54,
+      "nearOutside": 0,
+      "positive": 66,
+      "onset": 30
+    },
+    {
+      "name": "sym2",
+      "a": [
+        24,
+        10,
+        2,
+        842
+      ],
+      "retN": 3,
+      "retS": 7,
+      "nightPeak": 503,
+      "nightInput": 454,
+      "spill": 95,
+      "nearOutside": 0,
+      "positive": 64,
+      "onset": 29
+    },
+    {
+      "name": "reverse",
+      "a": [
+        24,
+        11,
+        2,
+        841
+      ],
+      "retN": 3,
+      "retS": 7,
+      "nightPeak": 488,
+      "nightInput": 454,
+      "spill": 75,
+      "nearOutside": 0,
+      "positive": 64,
+      "onset": 30
+    },
+    {
+      "name": "spaceMean",
+      "a": [
+        24,
+        11,
+        2,
+        841
+      ],
+      "retN": 3,
+      "retS": 7,
+      "nightPeak": 493,
+      "nightInput": 454,
+      "spill": 74,
+      "nearOutside": 0,
+      "positive": 67,
+      "onset": 30
+    },
+    {
+      "name": "clockMean",
+      "a": [
+        24,
+        15,
+        2,
+        837
+      ],
+      "retN": 4,
+      "retS": 7,
+      "nightPeak": 493,
+      "nightInput": 454,
+      "spill": 74,
+      "nearOutside": 0,
+      "positive": 66,
+      "onset": 34
+    },
+    {
+      "name": "gasClip",
+      "a": [
+        24,
+        10,
+        2,
+        842
+      ],
+      "retN": 3,
+      "retS": 7,
+      "nightPeak": 493,
+      "nightInput": 454,
+      "spill": 74,
+      "nearOutside": 0,
+      "positive": 63,
+      "onset": 29
+    },
+    {
+      "name": "timeClip",
+      "a": [
+        24,
+        11,
+        2,
+        841
+      ],
+      "retN": 4,
+      "retS": 7,
+      "nightPeak": 493,
+      "nightInput": 454,
+      "spill": 44,
+      "nearOutside": 0,
+      "positive": 66,
+      "onset": 29
+    },
+    {
+      "name": "bothClip",
+      "a": [
+        24,
+        11,
+        2,
+        841
+      ],
+      "retN": 3,
+      "retS": 7,
+      "nightPeak": 493,
+      "nightInput": 454,
+      "spill": 44,
+      "nearOutside": 0,
+      "positive": 63,
+      "onset": 30
+    },
+    {
+      "name": "twilight",
+      "a": [
+        24,
+        15,
+        2,
+        837
+      ],
+      "retN": 4,
+      "retS": 7,
+      "nightPeak": 449,
+      "nightInput": 398,
+      "spill": 69,
+      "nearOutside": 0,
+      "positive": 65,
+      "onset": 33
+    }
+  ],
+  "samples": [
+    {
+      "month": "87446334",
+      "jdn": 2033545,
+      "truth": false,
+      "u": -29.869530357142857,
+      "L": 29.445626785714285,
+      "base": {
+        "u": -29.869530357142857,
+        "t": -31.644723614375877,
+        "delta": -1.77519325723302,
+        "q": -31.644723614375877,
+        "w": -31.644723614375877,
+        "f": -0.07468330848126126,
+        "y": 2650.2665150106272,
+        "M": 14.97458783413211,
+        "on": -41.4209902432307,
+        "off": -21.868456985521057,
+        "overlap": true,
+        "onset": false,
+        "L": 29.445626785714285
+      },
+      "variants": [
+        {
+          "m": "base",
+          "y": 2650.2665150106272,
+          "overlap": true
+        },
+        {
+          "m": "noTime",
+          "y": 2637.153674691212,
+          "overlap": true
+        },
+        {
+          "m": "sym1",
+          "y": 2650.2665150106272,
+          "overlap": true
+        },
+        {
+          "m": "sym2",
+          "y": 2663.379355330042,
+          "overlap": true
+        },
+        {
+          "m": "reverse",
+          "y": 2663.379355330042,
+          "overlap": true
+        },
+        {
+          "m": "spaceMean",
+          "y": 2637.153674691212,
+          "overlap": true
+        },
+        {
+          "m": "clockMean",
+          "y": 2650.2665150106272,
+          "overlap": true
+        },
+        {
+          "m": "gasClip",
+          "y": 2770.4585118926557,
+          "overlap": true
+        },
+        {
+          "m": "timeClip",
+          "y": 2650.080419689525,
+          "overlap": true
+        },
+        {
+          "m": "bothClip",
+          "y": 2768.8954749765617,
+          "overlap": true
+        },
+        {
+          "m": "twilight",
+          "y": 2783.9970140062883,
+          "overlap": true
+        }
+      ]
+    },
+    {
+      "month": "87446463",
+      "jdn": 2037355,
+      "truth": false,
+      "u": -25.734482738095238,
+      "L": 20.06421220238095,
+      "base": {
+        "u": -25.734482738095238,
+        "t": -27.979043567965373,
+        "delta": -2.2445608298701347,
+        "q": -27.979043567965373,
+        "w": -27.979043567965373,
+        "f": -0.3944750626513607,
+        "y": 2407.795845827067,
+        "M": 13.680658214926517,
+        "on": -36.38483085116522,
+        "off": -19.573256284765524,
+        "overlap": true,
+        "onset": false,
+        "L": 20.06421220238095
+      },
+      "variants": [
+        {
+          "m": "base",
+          "y": 2407.795845827067,
+          "overlap": true
+        },
+        {
+          "m": "noTime",
+          "y": 2179.2331517868656,
+          "overlap": true
+        },
+        {
+          "m": "sym1",
+          "y": 2407.795845827067,
+          "overlap": true
+        },
+        {
+          "m": "sym2",
+          "y": 2636.3585398672685,
+          "overlap": false
+        },
+        {
+          "m": "reverse",
+          "y": 2636.3585398672685,
+          "overlap": false
+        },
+        {
+          "m": "spaceMean",
+          "y": 2179.2331517868656,
+          "overlap": false
+        },
+        {
+          "m": "clockMean",
+          "y": 2407.795845827067,
+          "overlap": true
+        },
+        {
+          "m": "gasClip",
+          "y": 1527.4522380700453,
+          "overlap": false
+        },
+        {
+          "m": "timeClip",
+          "y": 2357.4349225954093,
+          "overlap": true
+        },
+        {
+          "m": "bothClip",
+          "y": 1532.09987346875,
+          "overlap": false
+        },
+        {
+          "m": "twilight",
+          "y": 2040.7401002175047,
+          "overlap": true
+        }
+      ]
+    },
+    {
+      "month": "87446528",
+      "jdn": 2039274,
+      "truth": false,
+      "u": -26.667925595238096,
+      "L": 25.20852023809524,
+      "base": {
+        "u": -26.667925595238096,
+        "t": -28.519238934969177,
+        "delta": -1.851313339731082,
+        "q": -28.519238934969177,
+        "w": -28.519238934969177,
+        "f": -0.13133332165490463,
+        "y": 5045.668516578532,
+        "M": 9.045374958964029,
+        "on": -34.270159114236236,
+        "off": -22.76831875570212,
+        "overlap": true,
+        "onset": false,
+        "L": 25.20852023809524
+      },
+      "variants": [
+        {
+          "m": "base",
+          "y": 5045.668516578532,
+          "overlap": true
+        },
+        {
+          "m": "noTime",
+          "y": 5236.026131792867,
+          "overlap": true
+        },
+        {
+          "m": "sym1",
+          "y": 5045.668516578532,
+          "overlap": true
+        },
+        {
+          "m": "sym2",
+          "y": 4855.310901364195,
+          "overlap": true
+        },
+        {
+          "m": "reverse",
+          "y": 4855.310901364195,
+          "overlap": true
+        },
+        {
+          "m": "spaceMean",
+          "y": 5236.026131792867,
+          "overlap": true
+        },
+        {
+          "m": "clockMean",
+          "y": 5045.668516578532,
+          "overlap": true
+        },
+        {
+          "m": "gasClip",
+          "y": 5073.223670645413,
+          "overlap": true
+        },
+        {
+          "m": "timeClip",
+          "y": 5056.0858594057645,
+          "overlap": true
+        },
+        {
+          "m": "bothClip",
+          "y": 5082.79778125,
+          "overlap": true
+        },
+        {
+          "m": "twilight",
+          "y": 5084.134426197941,
+          "overlap": true
+        }
+      ]
+    },
+    {
+      "month": "87446551",
+      "jdn": 2039953,
+      "truth": true,
+      "u": 13.731571726190474,
+      "L": 21.509820833333333,
+      "base": {
+        "u": 13.731571726190474,
+        "t": 15.965923253990663,
+        "delta": 2.2343515278001886,
+        "q": 15.965923253990663,
+        "w": 15.965923253990663,
+        "f": 0.25773797105512863,
+        "y": -454.6990813363277,
+        "M": 0,
+        "on": 15.965923253990663,
+        "off": 15.965923253990663,
+        "overlap": false,
+        "onset": false,
+        "L": 21.509820833333333
+      },
+      "variants": [
+        {
+          "m": "base",
+          "y": -454.6990813363277,
+          "overlap": false
+        },
+        {
+          "m": "noTime",
+          "y": -784.2708817428181,
+          "overlap": false
+        },
+        {
+          "m": "sym1",
+          "y": -619.484981539573,
+          "overlap": false
+        },
+        {
+          "m": "sym2",
+          "y": -454.6990813363277,
+          "overlap": false
+        },
+        {
+          "m": "reverse",
+          "y": -619.484981539573,
+          "overlap": false
+        },
+        {
+          "m": "spaceMean",
+          "y": -784.2708817428181,
+          "overlap": false
+        },
+        {
+          "m": "clockMean",
+          "y": -454.6990813363277,
+          "overlap": false
+        },
+        {
+          "m": "gasClip",
+          "y": -454.6990813363277,
+          "overlap": false
+        },
+        {
+          "m": "timeClip",
+          "y": -454.6990813363277,
+          "overlap": false
+        },
+        {
+          "m": "bothClip",
+          "y": -454.6990813363277,
+          "overlap": false
+        },
+        {
+          "m": "twilight",
+          "y": -575.8443160504287,
+          "overlap": false
+        }
+      ]
+    },
+    {
+      "month": "87446563",
+      "jdn": 2040308,
+      "truth": false,
+      "u": -19.42915178571429,
+      "L": 20.94930863095238,
+      "base": {
+        "u": -19.42915178571429,
+        "t": -21.052165519674173,
+        "delta": -1.623013733959882,
+        "q": -21.052165519674173,
+        "w": -21.052165519674173,
+        "f": -0.004909798720986069,
+        "y": 1883.6797870987311,
+        "M": 10.702726063060972,
+        "on": -27.08468061707518,
+        "off": -15.019650422273164,
+        "overlap": true,
+        "onset": false,
+        "L": 20.94930863095238
+      },
+      "variants": [
+        {
+          "m": "base",
+          "y": 1883.6797870987311,
+          "overlap": true
+        },
+        {
+          "m": "noTime",
+          "y": 1895.4268012023126,
+          "overlap": true
+        },
+        {
+          "m": "sym1",
+          "y": 1883.6797870987311,
+          "overlap": true
+        },
+        {
+          "m": "sym2",
+          "y": 1871.9327729951497,
+          "overlap": true
+        },
+        {
+          "m": "reverse",
+          "y": 1871.9327729951497,
+          "overlap": true
+        },
+        {
+          "m": "spaceMean",
+          "y": 1895.4268012023126,
+          "overlap": true
+        },
+        {
+          "m": "clockMean",
+          "y": 1883.6797870987311,
+          "overlap": true
+        },
+        {
+          "m": "gasClip",
+          "y": 1876.7524043013022,
+          "overlap": true
+        },
+        {
+          "m": "timeClip",
+          "y": 1883.6797870987311,
+          "overlap": true
+        },
+        {
+          "m": "bothClip",
+          "y": 1876.7524043013022,
+          "overlap": true
+        },
+        {
+          "m": "twilight",
+          "y": 1735.012647354238,
+          "overlap": true
+        }
+      ]
+    },
+    {
+      "month": "87446780",
+      "jdn": 2046715,
+      "truth": true,
+      "u": 26.10084702380952,
+      "L": 28.40496101190476,
+      "base": {
+        "u": 26.10084702380952,
+        "t": 29.316938908077432,
+        "delta": 3.216091884267911,
+        "q": 29.316938908077432,
+        "w": 29.316938908077432,
+        "f": -0.03210628931299908,
+        "y": -987.8956067511685,
+        "M": 0,
+        "on": 29.316938908077432,
+        "off": 29.316938908077432,
+        "overlap": false,
+        "onset": false,
+        "L": 28.40496101190476
+      },
+      "variants": [
+        {
+          "m": "base",
+          "y": -987.8956067511685,
+          "overlap": false
+        },
+        {
+          "m": "noTime",
+          "y": -561.913502790301,
+          "overlap": false
+        },
+        {
+          "m": "sym1",
+          "y": -774.9045547707351,
+          "overlap": false
+        },
+        {
+          "m": "sym2",
+          "y": -987.8956067511685,
+          "overlap": false
+        },
+        {
+          "m": "reverse",
+          "y": -774.9045547707351,
+          "overlap": false
+        },
+        {
+          "m": "spaceMean",
+          "y": -561.913502790301,
+          "overlap": false
+        },
+        {
+          "m": "clockMean",
+          "y": -987.8956067511685,
+          "overlap": false
+        },
+        {
+          "m": "gasClip",
+          "y": -953.2830018133175,
+          "overlap": false
+        },
+        {
+          "m": "timeClip",
+          "y": -987.8956067511685,
+          "overlap": false
+        },
+        {
+          "m": "bothClip",
+          "y": -953.2830018133175,
+          "overlap": false
+        },
+        {
+          "m": "twilight",
+          "y": -864.2274481293218,
+          "overlap": false
+        }
+      ]
+    }
+  ]
+}
