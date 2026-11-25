@@ -6,3 +6,6 @@ Benno van Dalen《Jāmiʿ Zīj》Part IV评论L20338–20348：称Almagest true 
 
 https://classicalliberalarts.com/resources/PTOLEMY_ALMAGEST_ENGLISH.pdf
 https://ptolemaeus.badw.de/files/PAL-Texts_2.pdf?export=
+
+
+[ChatGPT-Web P447a] 2026-11-25｜二手文献节号勘误：《Jāmiʿ Zīj》van Dalen 留点表评论准确为IV.9 pp446–448 Tables38–42，非IV.8；L20341/20352指Ḥabash Yeni Cami 784 fol123r、Berlin Wetzstein I 90 fol61r–v，L20353/54指Mumtaḥan Leipzig Vollers821 fol57v–60r、Nallino II pp138–139；L20346–51报告al-Battānī承Handy Tables、Kūshyār三十度节点与平滑改造。该评论PDF截图445因37.20MB超限失败，未目读。P448先核这些直接数表，区分二手判断与原数值。P447实验不变。
