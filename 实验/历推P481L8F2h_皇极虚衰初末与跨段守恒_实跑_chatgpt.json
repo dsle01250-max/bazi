@@ -1,0 +1,176 @@
+{
+  "special14": {
+    "impliedTotal": 66.95713654441008,
+    "virtualCandidate": 5.0428634555899245,
+    "rawResidual": 9.18840579710145,
+    "removeFiveResidual": 0.07809983896940419,
+    "firstRequired": 51.58992487847989,
+    "lastRequired": 15.367211665930181
+  },
+  "candidates14": [
+    {
+      "name": "raw56_16",
+      "initialResidual": -8.035426731078905,
+      "terminalResidual": -1.1529790660225443,
+      "totalResidual": -9.18840579710145
+    },
+    {
+      "name": "firstMinus5",
+      "initialResidual": 1.0748792270531402,
+      "terminalResidual": -1.1529790660225443,
+      "totalResidual": -0.07809983896940419
+    },
+    {
+      "name": "lastMinus5",
+      "initialResidual": -8.035426731078905,
+      "terminalResidual": 7.957326892109501,
+      "totalResidual": -0.07809983896940419
+    },
+    {
+      "name": "proportional67_exact",
+      "initialResidual": -0.8896940418679549,
+      "terminalResidual": 0.8115942028985508,
+      "totalResidual": -0.07809983896940419
+    },
+    {
+      "name": "proportional67_ninths",
+      "initialResidual": -0.9496332080873143,
+      "terminalResidual": 0.8715333691179101,
+      "totalResidual": -0.07809983896940419
+    }
+  ],
+  "s7": [
+    {
+      "name": "prior_3/4",
+      "end": 503.74376006441224,
+      "residual": 1.2562399355877616
+    },
+    {
+      "name": "tai_as_2/3_limit",
+      "end": 503.8955984970478,
+      "residual": 1.1044015029522276
+    },
+    {
+      "name": "tai_as_2/3_of_1/10",
+      "end": 504.9888352120236,
+      "residual": 0.011164787976382179
+    },
+    {
+      "name": "tai_as_2/3_of_1/A",
+      "end": 505.1093279328011,
+      "residual": -0.10932793280105936
+    },
+    {
+      "name": "zero",
+      "end": 505.110305958132,
+      "residual": -0.11030595813204509
+    }
+  ],
+  "s21": [
+    {
+      "end": -505,
+      "predicted": -504.09963768115944,
+      "residual": -0.9003623188405641
+    },
+    {
+      "end": -504,
+      "predicted": -504.09963768115944,
+      "residual": 0.09963768115943594
+    }
+  ],
+  "s28": {
+    "printedFirst": 38.333333333333336,
+    "printedComplement": 31.666666666666668,
+    "exactFirst": 38.82015024304021,
+    "ninthFirst": 38.888888888888886,
+    "printedEndResidual": 0.15432098765432098,
+    "exactEndResidual": -0.7326892109500805,
+    "ninthEndResidual": -0.8579352299159062
+  },
+  "models": [
+    {
+      "alt": false,
+      "segments": 31,
+      "stress": {
+        "total": 3720,
+        "cross": 3720,
+        "naiveMae": 0.3555455596966969,
+        "naiveMax": 0.8727353071144498
+      },
+      "events": {
+        "terminalNative": {
+          "n": 6440,
+          "cross": 1000,
+          "periodCross": 0,
+          "dateChanged": 26,
+          "mae": 8.19392759925496,
+          "max": 14.780915134812423,
+          "naiveMae": 0.2788864700972293,
+          "naiveMax": 5.186914769771788
+        },
+        "duplicateConvert": {
+          "n": 6440,
+          "cross": 1789,
+          "periodCross": 0,
+          "dateChanged": 42,
+          "mae": 14.937425201304833,
+          "max": 26.93172815075253,
+          "naiveMae": 0.9240284097906569,
+          "naiveMax": 9.651660152150074
+        },
+        "reverse": {
+          "n": 6440,
+          "cross": 1021,
+          "periodCross": 0,
+          "dateChanged": 26,
+          "mae": 8.18891186526236,
+          "max": 14.470501087650312,
+          "naiveMae": 0.28072568030004363,
+          "naiveMax": 5.0930840276576985
+        }
+      }
+    },
+    {
+      "alt": true,
+      "segments": 31,
+      "stress": {
+        "total": 3720,
+        "cross": 3720,
+        "naiveMae": 0.3555455596966976,
+        "naiveMax": 0.8727353071144498
+      },
+      "events": {
+        "terminalNative": {
+          "n": 6440,
+          "cross": 1000,
+          "periodCross": 0,
+          "dateChanged": 27,
+          "mae": 8.190671635814404,
+          "max": 14.780915134812423,
+          "naiveMae": 0.278814273526923,
+          "naiveMax": 5.186914769771788
+        },
+        "duplicateConvert": {
+          "n": 6440,
+          "cross": 1789,
+          "periodCross": 0,
+          "dateChanged": 42,
+          "mae": 14.927108960314456,
+          "max": 26.93172815075253,
+          "naiveMae": 0.9238562171413968,
+          "naiveMax": 9.651660152150074
+        },
+        "reverse": {
+          "n": 6440,
+          "cross": 1021,
+          "periodCross": 0,
+          "dateChanged": 26,
+          "mae": 8.186049286863186,
+          "max": 14.470501087650312,
+          "naiveMae": 0.2805494294492557,
+          "naiveMax": 5.0930840276576985
+        }
+      }
+    }
+  ]
+}
