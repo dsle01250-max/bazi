@@ -1,0 +1,1281 @@
+{
+  "note": "Actual Python outputs transcribed to six decimal places. Per-group common masks; Venus cross-table shared mask separate. event count equals matched lower conjunctions whose two halves valid in these outputs. Node CLI not run; remote JS fetched and rerun via V8 exact.",
+  "v8": {
+    "source": "af2a58db36e92072a4e935190fa43fee64ba87c2",
+    "rows": 768,
+    "mismatch": 0,
+    "max": 0,
+    "detailGroups": 32,
+    "anchors": 795,
+    "ledger": 4.263256414560601e-14
+  },
+  "modernR": {
+    "M": [
+      -0.909926,
+      -0.909625
+    ],
+    "V": [
+      0.923566,
+      0.948337
+    ]
+  },
+  "groups": [
+    {
+      "planet": "M",
+      "table": "raw",
+      "lo": 724,
+      "hi": 762,
+      "grid": 2849,
+      "common": 2582,
+      "events": 123,
+      "rows": [
+        {
+          "model": "split/raw",
+          "mae": 4.569118,
+          "cover": 2762,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "split/L",
+          "mae": 5.166613,
+          "cover": 2762,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "split/SLRT",
+          "mae": 6.314974,
+          "cover": 2812,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "split/SLRTfix",
+          "mae": 6.218754,
+          "cover": 2784,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "split/SLTR",
+          "mae": 5.922985,
+          "cover": 2814,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "split/SLTRfix",
+          "mae": 5.838855,
+          "cover": 2805,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "split/SRTL",
+          "mae": 5.820701,
+          "cover": 2812,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "split/LRTS",
+          "mae": 6.611906,
+          "cover": 2810,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "split/SLRTextra",
+          "mae": 6.282078,
+          "cover": 2819,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/raw",
+          "mae": 4.190909,
+          "cover": 2833,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/L",
+          "mae": 4.429028,
+          "cover": 2761,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/SLRT",
+          "mae": 3.512552,
+          "cover": 2757,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/SLRTfix",
+          "mae": 3.589195,
+          "cover": 2747,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/SLTR",
+          "mae": 3.96557,
+          "cover": 2741,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/SLTRfix",
+          "mae": 3.853717,
+          "cover": 2738,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/SRTL",
+          "mae": 4.091161,
+          "cover": 2757,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/LRTS",
+          "mae": 3.933165,
+          "cover": 2755,
+          "bad": 0,
+          "events": 123
+        },
+        {
+          "model": "same/SLRTextra",
+          "mae": 3.604944,
+          "cover": 2755,
+          "bad": 0,
+          "events": 123
+        }
+      ]
+    },
+    {
+      "planet": "M",
+      "table": "raw",
+      "lo": 820,
+      "hi": 839,
+      "grid": 1461,
+      "common": 1321,
+      "events": 63,
+      "rows": [
+        {
+          "model": "split/raw",
+          "mae": 4.685259,
+          "cover": 1416,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "split/L",
+          "mae": 5.268321,
+          "cover": 1416,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "split/SLRT",
+          "mae": 6.412534,
+          "cover": 1443,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "split/SLRTfix",
+          "mae": 6.305686,
+          "cover": 1426,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "split/SLTR",
+          "mae": 5.990941,
+          "cover": 1437,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "split/SLTRfix",
+          "mae": 5.881243,
+          "cover": 1438,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "split/SRTL",
+          "mae": 5.948491,
+          "cover": 1443,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "split/LRTS",
+          "mae": 6.657021,
+          "cover": 1450,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "split/SLRTextra",
+          "mae": 6.363038,
+          "cover": 1446,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/raw",
+          "mae": 4.264691,
+          "cover": 1453,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/L",
+          "mae": 4.52925,
+          "cover": 1418,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/SLRT",
+          "mae": 3.69961,
+          "cover": 1414,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/SLRTfix",
+          "mae": 3.824339,
+          "cover": 1410,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/SLTR",
+          "mae": 4.113575,
+          "cover": 1403,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/SLTRfix",
+          "mae": 4.030519,
+          "cover": 1405,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/SRTL",
+          "mae": 4.171513,
+          "cover": 1414,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/LRTS",
+          "mae": 4.099763,
+          "cover": 1411,
+          "bad": 0,
+          "events": 63
+        },
+        {
+          "model": "same/SLRTextra",
+          "mae": 3.784878,
+          "cover": 1412,
+          "bad": 0,
+          "events": 63
+        }
+      ]
+    },
+    {
+      "planet": "V",
+      "table": "raw",
+      "lo": 724,
+      "hi": 762,
+      "grid": 2849,
+      "common": 2771,
+      "events": 24,
+      "rows": [
+        {
+          "model": "split/raw",
+          "mae": 3.443324,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/L_all_-1",
+          "mae": 3.417956,
+          "cover": 2833,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_all_-1",
+          "mae": 5.381256,
+          "cover": 2825,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_nearstay_-1",
+          "mae": 4.833835,
+          "cover": 2825,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_nearconj_-1",
+          "mae": 5.156693,
+          "cover": 2825,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_all_1",
+          "mae": 4.283648,
+          "cover": 2825,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/LRS_all_-1",
+          "mae": 5.022751,
+          "cover": 2825,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLRextra",
+          "mae": 5.409515,
+          "cover": 2826,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/raw",
+          "mae": 3.173602,
+          "cover": 2815,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/L_all_-1",
+          "mae": 3.435349,
+          "cover": 2791,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_all_-1",
+          "mae": 5.939684,
+          "cover": 2798,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_nearstay_-1",
+          "mae": 4.663057,
+          "cover": 2798,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_nearconj_-1",
+          "mae": 5.813751,
+          "cover": 2798,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_all_1",
+          "mae": 5.699812,
+          "cover": 2798,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/LRS_all_-1",
+          "mae": 4.683406,
+          "cover": 2798,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLRextra",
+          "mae": 5.980722,
+          "cover": 2797,
+          "bad": 0,
+          "events": 24
+        }
+      ]
+    },
+    {
+      "planet": "V",
+      "table": "raw",
+      "lo": 820,
+      "hi": 839,
+      "grid": 1461,
+      "common": 1251,
+      "events": 12,
+      "rows": [
+        {
+          "model": "split/raw",
+          "mae": 3.332282,
+          "cover": 1440,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/L_all_-1",
+          "mae": 3.231638,
+          "cover": 1451,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_all_-1",
+          "mae": 4.374664,
+          "cover": 1451,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_nearstay_-1",
+          "mae": 4.523338,
+          "cover": 1451,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_nearconj_-1",
+          "mae": 4.273383,
+          "cover": 1451,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_all_1",
+          "mae": 4.041646,
+          "cover": 1451,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/LRS_all_-1",
+          "mae": 4.950067,
+          "cover": 1451,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLRextra",
+          "mae": 4.432093,
+          "cover": 1449,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/raw",
+          "mae": 3.075427,
+          "cover": 1443,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/L_all_-1",
+          "mae": 3.344249,
+          "cover": 1430,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_all_-1",
+          "mae": 5.241094,
+          "cover": 1431,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_nearstay_-1",
+          "mae": 4.289845,
+          "cover": 1431,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_nearconj_-1",
+          "mae": 4.885832,
+          "cover": 1431,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_all_1",
+          "mae": 6.133353,
+          "cover": 1431,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/LRS_all_-1",
+          "mae": 4.289698,
+          "cover": 1431,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLRextra",
+          "mae": 5.309429,
+          "cover": 1257,
+          "bad": 3,
+          "events": 9
+        }
+      ]
+    },
+    {
+      "planet": "V",
+      "table": "7",
+      "lo": 724,
+      "hi": 762,
+      "grid": 2849,
+      "common": 2663,
+      "events": 24,
+      "rows": [
+        {
+          "model": "split/raw",
+          "mae": 2.982146,
+          "cover": 2810,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/L_all_-1",
+          "mae": 3.004819,
+          "cover": 2834,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_all_-1",
+          "mae": 5.134632,
+          "cover": 2829,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_nearstay_-1",
+          "mae": 4.662873,
+          "cover": 2829,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_nearconj_-1",
+          "mae": 4.814467,
+          "cover": 2829,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_all_1",
+          "mae": 4.075201,
+          "cover": 2829,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/LRS_all_-1",
+          "mae": 4.933175,
+          "cover": 2829,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLRextra",
+          "mae": 5.147435,
+          "cover": 2829,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/raw",
+          "mae": 2.674228,
+          "cover": 2824,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/L_all_-1",
+          "mae": 2.986796,
+          "cover": 2798,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_all_-1",
+          "mae": 5.410501,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_nearstay_-1",
+          "mae": 4.321696,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_nearconj_-1",
+          "mae": 5.28768,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_all_1",
+          "mae": 5.7587,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/LRS_all_-1",
+          "mae": 4.244231,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLRextra",
+          "mae": 5.416959,
+          "cover": 2681,
+          "bad": 2,
+          "events": 22
+        }
+      ]
+    },
+    {
+      "planet": "V",
+      "table": "7",
+      "lo": 820,
+      "hi": 839,
+      "grid": 1461,
+      "common": 1254,
+      "events": 12,
+      "rows": [
+        {
+          "model": "split/raw",
+          "mae": 2.849664,
+          "cover": 1441,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/L_all_-1",
+          "mae": 2.797249,
+          "cover": 1457,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_all_-1",
+          "mae": 4.251354,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_nearstay_-1",
+          "mae": 4.478474,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_nearconj_-1",
+          "mae": 3.913691,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_all_1",
+          "mae": 3.956458,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/LRS_all_-1",
+          "mae": 4.969946,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLRextra",
+          "mae": 4.281731,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/raw",
+          "mae": 2.543022,
+          "cover": 1445,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/L_all_-1",
+          "mae": 2.866826,
+          "cover": 1436,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_all_-1",
+          "mae": 4.934304,
+          "cover": 1260,
+          "bad": 3,
+          "events": 9
+        },
+        {
+          "model": "same/SLR_nearstay_-1",
+          "mae": 3.978247,
+          "cover": 1260,
+          "bad": 3,
+          "events": 9
+        },
+        {
+          "model": "same/SLR_nearconj_-1",
+          "mae": 4.553925,
+          "cover": 1260,
+          "bad": 3,
+          "events": 9
+        },
+        {
+          "model": "same/SLR_all_1",
+          "mae": 6.130533,
+          "cover": 1260,
+          "bad": 3,
+          "events": 9
+        },
+        {
+          "model": "same/LRS_all_-1",
+          "mae": 3.946625,
+          "cover": 1260,
+          "bad": 3,
+          "events": 9
+        },
+        {
+          "model": "same/SLRextra",
+          "mae": 4.989437,
+          "cover": 1259,
+          "bad": 3,
+          "events": 9
+        }
+      ]
+    },
+    {
+      "planet": "V",
+      "table": "43",
+      "lo": 724,
+      "hi": 762,
+      "grid": 2849,
+      "common": 2778,
+      "events": 24,
+      "rows": [
+        {
+          "model": "split/raw",
+          "mae": 3.029945,
+          "cover": 2810,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/L_all_-1",
+          "mae": 3.050191,
+          "cover": 2834,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_all_-1",
+          "mae": 5.140182,
+          "cover": 2830,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_nearstay_-1",
+          "mae": 4.614386,
+          "cover": 2830,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_nearconj_-1",
+          "mae": 4.899412,
+          "cover": 2830,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLR_all_1",
+          "mae": 4.073823,
+          "cover": 2830,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/LRS_all_-1",
+          "mae": 4.807583,
+          "cover": 2830,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "split/SLRextra",
+          "mae": 5.175788,
+          "cover": 2829,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/raw",
+          "mae": 2.740679,
+          "cover": 2824,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/L_all_-1",
+          "mae": 3.051892,
+          "cover": 2798,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_all_-1",
+          "mae": 5.651605,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_nearstay_-1",
+          "mae": 4.424408,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_nearconj_-1",
+          "mae": 5.499882,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLR_all_1",
+          "mae": 5.526373,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/LRS_all_-1",
+          "mae": 4.383942,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        },
+        {
+          "model": "same/SLRextra",
+          "mae": 5.680793,
+          "cover": 2799,
+          "bad": 0,
+          "events": 24
+        }
+      ]
+    },
+    {
+      "planet": "V",
+      "table": "43",
+      "lo": 820,
+      "hi": 839,
+      "grid": 1461,
+      "common": 1254,
+      "events": 12,
+      "rows": [
+        {
+          "model": "split/raw",
+          "mae": 2.863486,
+          "cover": 1441,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/L_all_-1",
+          "mae": 2.817141,
+          "cover": 1457,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_all_-1",
+          "mae": 4.212975,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_nearstay_-1",
+          "mae": 4.477273,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_nearconj_-1",
+          "mae": 3.90866,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLR_all_1",
+          "mae": 4.014961,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/LRS_all_-1",
+          "mae": 4.900667,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "split/SLRextra",
+          "mae": 4.240658,
+          "cover": 1452,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/raw",
+          "mae": 2.562509,
+          "cover": 1445,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/L_all_-1",
+          "mae": 2.87059,
+          "cover": 1436,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_all_-1",
+          "mae": 4.875876,
+          "cover": 1434,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_nearstay_-1",
+          "mae": 3.971659,
+          "cover": 1434,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_nearconj_-1",
+          "mae": 4.51946,
+          "cover": 1434,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLR_all_1",
+          "mae": 6.049471,
+          "cover": 1434,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/LRS_all_-1",
+          "mae": 3.94105,
+          "cover": 1434,
+          "bad": 0,
+          "events": 12
+        },
+        {
+          "model": "same/SLRextra",
+          "mae": 4.926786,
+          "cover": 1259,
+          "bad": 3,
+          "events": 9
+        }
+      ]
+    }
+  ],
+  "cross": {
+    "models": [
+      "split/raw",
+      "split/L_all_-1",
+      "split/SLR_all_-1",
+      "split/SLR_nearstay_-1",
+      "split/SLR_nearconj_-1",
+      "same/raw",
+      "same/SLR_all_-1"
+    ],
+    "windows": [
+      {
+        "7": [
+          2.97134,
+          3.00134,
+          5.142052,
+          4.662646,
+          4.819169,
+          2.664866,
+          5.390956
+        ],
+        "43": [
+          2.987505,
+          3.022384,
+          5.12333,
+          4.667937,
+          4.818553,
+          2.687292,
+          5.371476
+        ],
+        "lo": 724,
+        "common": 2657,
+        "raw": [
+          3.433622,
+          3.411095,
+          5.364163,
+          4.89561,
+          5.07905,
+          3.152327,
+          5.695977
+        ]
+      },
+      {
+        "7": [
+          2.835068,
+          2.788121,
+          4.248053,
+          4.470362,
+          3.909977,
+          2.532525,
+          4.917529
+        ],
+        "43": [
+          2.848233,
+          2.80721,
+          4.209768,
+          4.469365,
+          3.904067,
+          2.551696,
+          4.859325
+        ],
+        "lo": 820,
+        "common": 1251,
+        "raw": [
+          3.332282,
+          3.231638,
+          4.374664,
+          4.523338,
+          4.273383,
+          3.075427,
+          5.241094
+        ]
+      }
+    ]
+  },
+  "selected": {
+    "columns": [
+      "mae",
+      "gap",
+      "end",
+      "retroDaysMAE",
+      "retroArcMAE",
+      "rt",
+      "ra",
+      "internalR",
+      "preStayMidMAE",
+      "postStayMidMAE"
+    ],
+    "mercury": {
+      "724": {
+        "same/raw": [
+          4.190909,
+          0.626527,
+          1.93917,
+          1.477319,
+          2.840153,
+          null,
+          null,
+          null,
+          2.756864,
+          3.624205
+        ],
+        "same/SLRT": [
+          3.512552,
+          3.863381,
+          5.016701,
+          1.748272,
+          1.859257,
+          0.807981,
+          0.823656,
+          -0.989222,
+          1.458517,
+          4.68989
+        ],
+        "same/SLRTfix": [
+          3.589195,
+          4.184547,
+          5.016701,
+          1.748272,
+          1.859257,
+          0.807981,
+          0.823656,
+          -0.989222,
+          0.809842,
+          4.68989
+        ],
+        "split/SLRT": [
+          6.314974,
+          1.561624,
+          1.630851,
+          2.417163,
+          4.055781,
+          -0.478007,
+          -0.458253,
+          -0.996765,
+          5.474904,
+          5.155667
+        ]
+      },
+      "820": {
+        "same/raw": [
+          4.264691,
+          0.720902,
+          1.944852,
+          1.482913,
+          2.835928,
+          null,
+          null,
+          null,
+          2.565873,
+          3.983456
+        ],
+        "same/SLRT": [
+          3.69961,
+          3.753491,
+          4.941324,
+          1.735193,
+          1.886554,
+          0.803239,
+          0.80887,
+          -0.99128,
+          1.535767,
+          4.880471
+        ],
+        "same/SLRTfix": [
+          3.824339,
+          3.985535,
+          4.941324,
+          1.735193,
+          1.886554,
+          0.803239,
+          0.80887,
+          -0.99128,
+          0.810247,
+          4.880471
+        ],
+        "split/SLRT": [
+          6.412534,
+          1.620589,
+          1.614874,
+          2.408693,
+          4.042265,
+          -0.433698,
+          -0.439888,
+          -0.994677,
+          5.221977,
+          5.356837
+        ]
+      }
+    },
+    "venusRaw": {
+      "724": {
+        "split/L_all_-1": [
+          3.417956,
+          3.470781,
+          5.058061,
+          10.607573,
+          4.08454,
+          -0.999072,
+          0.910058,
+          -1,
+          3.789312,
+          7.281835
+        ],
+        "split/SLR_all_-1": [
+          5.381256,
+          5.38374,
+          8.947336,
+          10.305079,
+          3.846983,
+          -0.670998,
+          -0.636793,
+          -0.483458,
+          5.114841,
+          7.281835
+        ]
+      },
+      "820": {
+        "split/L_all_-1": [
+          3.231638,
+          3.062841,
+          4.601472,
+          10.21611,
+          3.803883,
+          -0.998595,
+          0.938979,
+          -1,
+          3.153115,
+          5.746591
+        ],
+        "split/SLR_all_-1": [
+          4.374664,
+          4.466361,
+          8.298966,
+          10.041233,
+          3.677192,
+          -0.741889,
+          -0.671975,
+          -0.297568,
+          4.896081,
+          5.746591
+        ]
+      }
+    }
+  }
+}
