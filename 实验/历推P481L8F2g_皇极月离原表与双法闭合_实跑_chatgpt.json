@@ -1,0 +1,934 @@
+{
+  "constants": {
+    "A": 1242,
+    "B": 2263,
+    "T": 62356,
+    "M": 36677,
+    "C": 365.25761083955064,
+    "mean": 695.1768557532388,
+    "meanY": 694.9467597593126
+  },
+  "transcription": {
+    "v": [
+      764,
+      757,
+      749,
+      738,
+      726,
+      713,
+      700,
+      688,
+      674,
+      660,
+      648,
+      639,
+      632,
+      626,
+      628,
+      635,
+      644,
+      655,
+      666,
+      679,
+      693,
+      705,
+      719,
+      732,
+      744,
+      754,
+      761,
+      766
+    ],
+    "q": [
+      -7,
+      -8,
+      -11,
+      -12,
+      -13,
+      -13,
+      -12,
+      -14,
+      -14,
+      -12,
+      -9,
+      -7,
+      -6,
+      2,
+      7,
+      9,
+      11,
+      11,
+      13,
+      14,
+      12,
+      14,
+      13,
+      12,
+      10,
+      7,
+      5,
+      null
+    ],
+    "nodes": [
+      0,
+      123,
+      234,
+      331,
+      408,
+      464,
+      496,
+      505,
+      492,
+      454,
+      391,
+      307,
+      207,
+      94,
+      -28,
+      -148,
+      -256,
+      -347,
+      -419,
+      -471,
+      -500,
+      -505,
+      -487,
+      -446,
+      -381,
+      -293,
+      -188,
+      -70,
+      0
+    ],
+    "limits": [
+      68,
+      61,
+      53,
+      42,
+      31,
+      18,
+      null,
+      -7,
+      -21,
+      -34,
+      -46,
+      -55,
+      -62,
+      null,
+      -66,
+      -59,
+      -50,
+      -39,
+      -29,
+      -16,
+      null,
+      10,
+      23,
+      36,
+      48,
+      58,
+      65,
+      null
+    ],
+    "vRaw": [
+      764,
+      757,
+      749,
+      748,
+      726,
+      713,
+      700,
+      688,
+      674,
+      660,
+      648,
+      639,
+      632,
+      626,
+      628,
+      635,
+      644,
+      655,
+      666,
+      679,
+      693,
+      705,
+      729,
+      731,
+      744,
+      754,
+      761,
+      766
+    ],
+    "qRaw": [
+      -7,
+      -8,
+      -11,
+      -12,
+      -13,
+      -13,
+      -13,
+      -14,
+      -14,
+      -12,
+      -9,
+      -7,
+      -6,
+      2,
+      7,
+      9,
+      11,
+      11,
+      13,
+      14,
+      13,
+      14,
+      13,
+      12,
+      10,
+      7,
+      5,
+      null
+    ],
+    "nRaw": [
+      0,
+      123,
+      244,
+      331,
+      408,
+      464,
+      496,
+      505,
+      492,
+      454,
+      391,
+      307,
+      207,
+      94,
+      -28,
+      -148,
+      -256,
+      -347,
+      -419,
+      -471,
+      -500,
+      -505,
+      -487,
+      -446,
+      -380,
+      -293,
+      -188,
+      -70,
+      0
+    ],
+    "lRaw": [
+      68,
+      61,
+      53,
+      42,
+      31,
+      18,
+      null,
+      -7,
+      -21,
+      -34,
+      -46,
+      -55,
+      -62,
+      null,
+      -66,
+      -59,
+      -50,
+      -39,
+      -29,
+      -16,
+      null,
+      17,
+      23,
+      36,
+      48,
+      58,
+      65,
+      null
+    ],
+    "specialPrinted": [
+      "加五減秒太",
+      "減五十六加十六",
+      "加三減大",
+      "減七十 三十八少終餘 三十一太全餘"
+    ]
+  },
+  "ordinary": {
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "speedCorrected": {
+      "n": 26,
+      "mae": 0,
+      "max": 0,
+      "zero": 26,
+      "within1": 26
+    },
+    "speedRaw": {
+      "n": 26,
+      "mae": 1.6923076923076923,
+      "max": 11,
+      "zero": 19,
+      "within1": 22
+    },
+    "scaled": {
+      "n": 24,
+      "mae": 0.4744699409554482,
+      "max": 1.0499194847020934,
+      "zero": 0,
+      "within1": 23
+    },
+    "unscaled": {
+      "n": 24,
+      "mae": 34.041666666666664,
+      "max": 55,
+      "zero": 0,
+      "within1": 0
+    },
+    "nearest": {
+      "n": 24,
+      "mae": 0.375,
+      "max": 1,
+      "zero": 15,
+      "within1": 24
+    },
+    "rawScaled": {
+      "n": 24,
+      "mae": 1.7799248523886204,
+      "max": 12.975040257648953,
+      "zero": 0,
+      "within1": 20
+    },
+    "rows": [
+      {
+        "day": 1,
+        "delta": 123,
+        "rate": 68,
+        "residualNumerator": -1118,
+        "raw": 55,
+        "rounded": -1
+      },
+      {
+        "day": 2,
+        "delta": 111,
+        "rate": 61,
+        "residualNumerator": -181,
+        "raw": 50,
+        "rounded": 0
+      },
+      {
+        "day": 3,
+        "delta": 97,
+        "rate": 53,
+        "residualNumerator": 535,
+        "raw": 44,
+        "rounded": 0
+      },
+      {
+        "day": 4,
+        "delta": 77,
+        "rate": 42,
+        "residualNumerator": 588,
+        "raw": 35,
+        "rounded": 0
+      },
+      {
+        "day": 5,
+        "delta": 56,
+        "rate": 31,
+        "residualNumerator": -601,
+        "raw": 25,
+        "rounded": 0
+      },
+      {
+        "day": 6,
+        "delta": 32,
+        "rate": 18,
+        "residualNumerator": -990,
+        "raw": 14,
+        "rounded": -1
+      },
+      {
+        "day": 8,
+        "delta": -13,
+        "rate": -7,
+        "residualNumerator": -305,
+        "raw": -6,
+        "rounded": 0
+      },
+      {
+        "day": 9,
+        "delta": -38,
+        "rate": -21,
+        "residualNumerator": 327,
+        "raw": -17,
+        "rounded": 0
+      },
+      {
+        "day": 10,
+        "delta": -63,
+        "rate": -34,
+        "residualNumerator": -1304,
+        "raw": -29,
+        "rounded": -1
+      },
+      {
+        "day": 11,
+        "delta": -84,
+        "rate": -46,
+        "residualNumerator": -230,
+        "raw": -38,
+        "rounded": 0
+      },
+      {
+        "day": 12,
+        "delta": -100,
+        "rate": -55,
+        "residualNumerator": 265,
+        "raw": -45,
+        "rounded": 0
+      },
+      {
+        "day": 13,
+        "delta": -113,
+        "rate": -62,
+        "residualNumerator": -40,
+        "raw": -51,
+        "rounded": 0
+      },
+      {
+        "day": 15,
+        "delta": -120,
+        "rate": -66,
+        "residualNumerator": 318,
+        "raw": -54,
+        "rounded": 0
+      },
+      {
+        "day": 16,
+        "delta": -108,
+        "rate": -59,
+        "residualNumerator": -619,
+        "raw": -49,
+        "rounded": 0
+      },
+      {
+        "day": 17,
+        "delta": -91,
+        "rate": -50,
+        "residualNumerator": 128,
+        "raw": -41,
+        "rounded": 0
+      },
+      {
+        "day": 18,
+        "delta": -72,
+        "rate": -39,
+        "residualNumerator": -1167,
+        "raw": -33,
+        "rounded": -1
+      },
+      {
+        "day": 19,
+        "delta": -52,
+        "rate": -29,
+        "residualNumerator": 1043,
+        "raw": -23,
+        "rounded": 1
+      },
+      {
+        "day": 20,
+        "delta": -29,
+        "rate": -16,
+        "residualNumerator": 190,
+        "raw": -13,
+        "rounded": 0
+      },
+      {
+        "day": 22,
+        "delta": 18,
+        "rate": 10,
+        "residualNumerator": -274,
+        "raw": 8,
+        "rounded": 0
+      },
+      {
+        "day": 23,
+        "delta": 41,
+        "rate": 23,
+        "residualNumerator": -1127,
+        "raw": 18,
+        "rounded": -1
+      },
+      {
+        "day": 24,
+        "delta": 65,
+        "rate": 36,
+        "residualNumerator": -738,
+        "raw": 29,
+        "rounded": -1
+      },
+      {
+        "day": 25,
+        "delta": 88,
+        "rate": 48,
+        "residualNumerator": 672,
+        "raw": 40,
+        "rounded": 1
+      },
+      {
+        "day": 26,
+        "delta": 105,
+        "rate": 58,
+        "residualNumerator": -844,
+        "raw": 47,
+        "rounded": -1
+      },
+      {
+        "day": 27,
+        "delta": 118,
+        "rate": 65,
+        "residualNumerator": -539,
+        "raw": 53,
+        "rounded": 0
+      }
+    ],
+    "rawRows": [
+      {
+        "day": 1,
+        "delta": 123,
+        "rate": 68,
+        "residualNumerator": -1118,
+        "raw": 55,
+        "rounded": -1
+      },
+      {
+        "day": 2,
+        "delta": 121,
+        "rate": 61,
+        "residualNumerator": 12239,
+        "raw": 60,
+        "rounded": 10
+      },
+      {
+        "day": 3,
+        "delta": 87,
+        "rate": 53,
+        "residualNumerator": -11885,
+        "raw": 34,
+        "rounded": -10
+      },
+      {
+        "day": 4,
+        "delta": 77,
+        "rate": 42,
+        "residualNumerator": 588,
+        "raw": 35,
+        "rounded": 0
+      },
+      {
+        "day": 5,
+        "delta": 56,
+        "rate": 31,
+        "residualNumerator": -601,
+        "raw": 25,
+        "rounded": 0
+      },
+      {
+        "day": 6,
+        "delta": 32,
+        "rate": 18,
+        "residualNumerator": -990,
+        "raw": 14,
+        "rounded": -1
+      },
+      {
+        "day": 8,
+        "delta": -13,
+        "rate": -7,
+        "residualNumerator": -305,
+        "raw": -6,
+        "rounded": 0
+      },
+      {
+        "day": 9,
+        "delta": -38,
+        "rate": -21,
+        "residualNumerator": 327,
+        "raw": -17,
+        "rounded": 0
+      },
+      {
+        "day": 10,
+        "delta": -63,
+        "rate": -34,
+        "residualNumerator": -1304,
+        "raw": -29,
+        "rounded": -1
+      },
+      {
+        "day": 11,
+        "delta": -84,
+        "rate": -46,
+        "residualNumerator": -230,
+        "raw": -38,
+        "rounded": 0
+      },
+      {
+        "day": 12,
+        "delta": -100,
+        "rate": -55,
+        "residualNumerator": 265,
+        "raw": -45,
+        "rounded": 0
+      },
+      {
+        "day": 13,
+        "delta": -113,
+        "rate": -62,
+        "residualNumerator": -40,
+        "raw": -51,
+        "rounded": 0
+      },
+      {
+        "day": 15,
+        "delta": -120,
+        "rate": -66,
+        "residualNumerator": 318,
+        "raw": -54,
+        "rounded": 0
+      },
+      {
+        "day": 16,
+        "delta": -108,
+        "rate": -59,
+        "residualNumerator": -619,
+        "raw": -49,
+        "rounded": 0
+      },
+      {
+        "day": 17,
+        "delta": -91,
+        "rate": -50,
+        "residualNumerator": 128,
+        "raw": -41,
+        "rounded": 0
+      },
+      {
+        "day": 18,
+        "delta": -72,
+        "rate": -39,
+        "residualNumerator": -1167,
+        "raw": -33,
+        "rounded": -1
+      },
+      {
+        "day": 19,
+        "delta": -52,
+        "rate": -29,
+        "residualNumerator": 1043,
+        "raw": -23,
+        "rounded": 1
+      },
+      {
+        "day": 20,
+        "delta": -29,
+        "rate": -16,
+        "residualNumerator": 190,
+        "raw": -13,
+        "rounded": 0
+      },
+      {
+        "day": 22,
+        "delta": 18,
+        "rate": 17,
+        "residualNumerator": -16115,
+        "raw": 1,
+        "rounded": -13
+      },
+      {
+        "day": 23,
+        "delta": 41,
+        "rate": 23,
+        "residualNumerator": -1127,
+        "raw": 18,
+        "rounded": -1
+      },
+      {
+        "day": 24,
+        "delta": 66,
+        "rate": 36,
+        "residualNumerator": 504,
+        "raw": 30,
+        "rounded": 0
+      },
+      {
+        "day": 25,
+        "delta": 87,
+        "rate": 48,
+        "residualNumerator": -570,
+        "raw": 39,
+        "rounded": 0
+      },
+      {
+        "day": 26,
+        "delta": 105,
+        "rate": 58,
+        "residualNumerator": -844,
+        "raw": 47,
+        "rounded": -1
+      },
+      {
+        "day": 27,
+        "delta": 118,
+        "rate": 65,
+        "residualNumerator": -539,
+        "raw": 53,
+        "rounded": 0
+      }
+    ],
+    "fit": {
+      "exactMean": {
+        "n": 24,
+        "mae": 0.7525472716430291,
+        "max": 1.176855753238783,
+        "zero": 0,
+        "within1": 16
+      },
+      "roundedMean": {
+        "n": 24,
+        "mae": 0.7083333333333334,
+        "max": 1,
+        "zero": 7,
+        "within1": 24
+      },
+      "mean694": {
+        "n": 24,
+        "mae": 1.0416666666666667,
+        "max": 2,
+        "zero": 8,
+        "within1": 15
+      },
+      "mean695": {
+        "n": 24,
+        "mae": 0.7083333333333334,
+        "max": 1,
+        "zero": 7,
+        "within1": 24
+      },
+      "mean696": {
+        "n": 24,
+        "mae": 0.9583333333333334,
+        "max": 2,
+        "zero": 9,
+        "within1": 16
+      }
+    },
+    "impliedMean": [
+      {
+        "day": 1,
+        "impliedMean": 696
+      },
+      {
+        "day": 2,
+        "impliedMean": 696
+      },
+      {
+        "day": 3,
+        "impliedMean": 696
+      },
+      {
+        "day": 4,
+        "impliedMean": 696
+      },
+      {
+        "day": 5,
+        "impliedMean": 695
+      },
+      {
+        "day": 6,
+        "impliedMean": 695
+      },
+      {
+        "day": 8,
+        "impliedMean": 695
+      },
+      {
+        "day": 9,
+        "impliedMean": 695
+      },
+      {
+        "day": 10,
+        "impliedMean": 694
+      },
+      {
+        "day": 11,
+        "impliedMean": 694
+      },
+      {
+        "day": 12,
+        "impliedMean": 694
+      },
+      {
+        "day": 13,
+        "impliedMean": 694
+      },
+      {
+        "day": 15,
+        "impliedMean": 694
+      },
+      {
+        "day": 16,
+        "impliedMean": 694
+      },
+      {
+        "day": 17,
+        "impliedMean": 694
+      },
+      {
+        "day": 18,
+        "impliedMean": 694
+      },
+      {
+        "day": 19,
+        "impliedMean": 695
+      },
+      {
+        "day": 20,
+        "impliedMean": 695
+      },
+      {
+        "day": 22,
+        "impliedMean": 695
+      },
+      {
+        "day": 23,
+        "impliedMean": 696
+      },
+      {
+        "day": 24,
+        "impliedMean": 696
+      },
+      {
+        "day": 25,
+        "impliedMean": 696
+      },
+      {
+        "day": 26,
+        "impliedMean": 696
+      },
+      {
+        "day": 27,
+        "impliedMean": 696
+      }
+    ]
+  },
+  "special": [
+    {
+      "day": 7,
+      "printedStart": 496,
+      "printedEnd": 505,
+      "delta": 9,
+      "candidate": [
+        5,
+        -0.75
+      ],
+      "predictedDelta": 7.743760064412238,
+      "residual": 1.2562399355877618,
+      "arc": [
+        496,
+        505.110305958132,
+        503.74376006441224
+      ]
+    },
+    {
+      "day": 14,
+      "printedStart": 94,
+      "printedEnd": -28,
+      "delta": -122,
+      "candidate": [
+        -56,
+        -16
+      ],
+      "predictedDelta": -131.18840579710144,
+      "residual": 9.188405797101439,
+      "arc": [
+        94,
+        -8.0354267310789,
+        -37.18840579710144
+      ]
+    },
+    {
+      "day": 21,
+      "printedStart": -500,
+      "printedEnd": -505,
+      "delta": -5,
+      "candidate": [
+        -3,
+        0.75
+      ],
+      "predictedDelta": -4.09963768115942,
+      "residual": -0.90036231884058,
+      "arc": [
+        -500,
+        -505.4661835748792,
+        -504.09963768115944
+      ]
+    },
+    {
+      "day": 28,
+      "printedStart": -70,
+      "printedEnd": 0,
+      "delta": 70,
+      "candidate": [
+        38.82015024304021,
+        0
+      ],
+      "predictedDelta": 70.73268921095008,
+      "residual": -0.7326892109500847,
+      "arc": [
+        -70,
+        0.7326892109500847,
+        0.7326892109500847
+      ]
+    }
+  ],
+  "grid": {
+    "pairs": 20,
+    "n": 45280,
+    "secondDifferenceIdentity": 45280,
+    "missingBaseline": 22630,
+    "meanErrorNumerator": 1275375927760,
+    "maxErrorNumerator": 143392732,
+    "meanErrorNativeCounts": 5.010668276972625,
+    "maxErrorNativeCounts": 25.508856682769725
+  }
+}
