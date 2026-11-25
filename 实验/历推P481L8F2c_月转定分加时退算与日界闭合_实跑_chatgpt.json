@@ -1,0 +1,564 @@
+{
+  "small": {
+    "days": 1,
+    "remaining": 1354,
+    "seconds": 1
+  },
+  "big": {
+    "days": 2,
+    "remaining": 1354,
+    "seconds": 1
+  },
+  "phaseGrid": {
+    "count": 79014,
+    "zero": 39507,
+    "nonzero": 39507,
+    "mae": 0.15389676113360412,
+    "max": 2.5,
+    "by": [
+      {
+        "day": 1,
+        "q": 13,
+        "next": 13,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 2,
+        "q": 13,
+        "next": 13,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 3,
+        "q": 13,
+        "next": 14,
+        "nonzero": 3039,
+        "max": 0.125,
+        "mae": 0.08336074561403499
+      },
+      {
+        "day": 4,
+        "q": 14,
+        "next": 14,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 5,
+        "q": 14,
+        "next": 16,
+        "nonzero": 3039,
+        "max": 0.25,
+        "mae": 0.16672149122806998
+      },
+      {
+        "day": 6,
+        "q": 16,
+        "next": 18,
+        "nonzero": 3039,
+        "max": 0.25,
+        "mae": 0.16672149122806998
+      },
+      {
+        "day": 7,
+        "q": 18,
+        "next": 19,
+        "nonzero": 3039,
+        "max": 0.125,
+        "mae": 0.08336074561403499
+      },
+      {
+        "day": 8,
+        "q": 19,
+        "next": 14,
+        "nonzero": 3039,
+        "max": 0.625,
+        "mae": 0.4168037280701755
+      },
+      {
+        "day": 9,
+        "q": 14,
+        "next": 14,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 10,
+        "q": 14,
+        "next": 14,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 11,
+        "q": 14,
+        "next": 13,
+        "nonzero": 3039,
+        "max": 0.125,
+        "mae": 0.08336074561403499
+      },
+      {
+        "day": 12,
+        "q": 13,
+        "next": 13,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 13,
+        "q": 13,
+        "next": 7,
+        "nonzero": 3039,
+        "max": 0.75,
+        "mae": 0.5001644736842108
+      },
+      {
+        "day": 14,
+        "q": 7,
+        "next": -13,
+        "nonzero": 3039,
+        "max": 2.5,
+        "mae": 1.667214912280702
+      },
+      {
+        "day": 15,
+        "q": -13,
+        "next": -13,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 16,
+        "q": -13,
+        "next": -13,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 17,
+        "q": -13,
+        "next": -14,
+        "nonzero": 3039,
+        "max": 0.125,
+        "mae": 0.08336074561403499
+      },
+      {
+        "day": 18,
+        "q": -14,
+        "next": -14,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 19,
+        "q": -14,
+        "next": -17,
+        "nonzero": 3039,
+        "max": 0.375,
+        "mae": 0.2500822368421054
+      },
+      {
+        "day": 20,
+        "q": -17,
+        "next": -18,
+        "nonzero": 3039,
+        "max": 0.125,
+        "mae": 0.08336074561403499
+      },
+      {
+        "day": 21,
+        "q": -18,
+        "next": -18,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 22,
+        "q": -18,
+        "next": -14,
+        "nonzero": 3039,
+        "max": 0.5,
+        "mae": 0.33344298245613996
+      },
+      {
+        "day": 23,
+        "q": -14,
+        "next": -14,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 24,
+        "q": -14,
+        "next": -14,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      },
+      {
+        "day": 25,
+        "q": -14,
+        "next": -13,
+        "nonzero": 3039,
+        "max": 0.125,
+        "mae": 0.08336074561403499
+      },
+      {
+        "day": 26,
+        "q": -13,
+        "next": -13,
+        "nonzero": 0,
+        "max": 0,
+        "mae": 0
+      }
+    ]
+  },
+  "anchorTests": {
+    "rise": {
+      "n": 39520,
+      "positiveLiteral": 39520,
+      "signedLiteral": 39520,
+      "meanLinear": 13
+    },
+    "fall": {
+      "n": 39520,
+      "positiveLiteral": 13,
+      "signedLiteral": 0,
+      "meanLinear": 13
+    }
+  },
+  "anchorMeanAbsResidual": {
+    "rise": {
+      "mag": 0,
+      "signed": 0,
+      "linear": 1.2051280747256354
+    },
+    "fall": {
+      "mag": 1.8088815789473562,
+      "signed": 3.616573886639677,
+      "linear": 1.205128074725641
+    }
+  },
+  "dayEndResidual": [
+    {
+      "day": 1,
+      "q": 13,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 2,
+      "q": 13,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 3,
+      "q": 13,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 4,
+      "q": 14,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 5,
+      "q": 14,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 6,
+      "q": 16,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 7,
+      "q": 18,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 8,
+      "q": 19,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 9,
+      "q": 14,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 10,
+      "q": 14,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 11,
+      "q": 14,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 12,
+      "q": 13,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 13,
+      "q": 13,
+      "magnitudeLiteral": 0,
+      "signedLiteral": 0
+    },
+    {
+      "day": 15,
+      "q": -13,
+      "magnitudeLiteral": 6.5,
+      "signedLiteral": -6.5
+    },
+    {
+      "day": 16,
+      "q": -13,
+      "magnitudeLiteral": 6.5,
+      "signedLiteral": -6.5
+    },
+    {
+      "day": 17,
+      "q": -13,
+      "magnitudeLiteral": 6.5,
+      "signedLiteral": -6.5
+    },
+    {
+      "day": 18,
+      "q": -14,
+      "magnitudeLiteral": 7,
+      "signedLiteral": -7
+    },
+    {
+      "day": 19,
+      "q": -14,
+      "magnitudeLiteral": 7,
+      "signedLiteral": -7
+    },
+    {
+      "day": 20,
+      "q": -17,
+      "magnitudeLiteral": 8.5,
+      "signedLiteral": -8.5
+    },
+    {
+      "day": 21,
+      "q": -18,
+      "magnitudeLiteral": 9,
+      "signedLiteral": -9
+    },
+    {
+      "day": 22,
+      "q": -18,
+      "magnitudeLiteral": 9,
+      "signedLiteral": -9
+    },
+    {
+      "day": 23,
+      "q": -14,
+      "magnitudeLiteral": 7,
+      "signedLiteral": -7
+    },
+    {
+      "day": 24,
+      "q": -14,
+      "magnitudeLiteral": 7,
+      "signedLiteral": -7
+    },
+    {
+      "day": 25,
+      "q": -14,
+      "magnitudeLiteral": 7,
+      "signedLiteral": -7
+    },
+    {
+      "day": 26,
+      "q": -13,
+      "magnitudeLiteral": 6.5,
+      "signedLiteral": -6.5
+    },
+    {
+      "day": 27,
+      "q": -13,
+      "magnitudeLiteral": 6.5,
+      "signedLiteral": -6.5
+    }
+  ],
+  "periodic": {
+    "fullDaySum": 27480,
+    "terminalLength": 0.5546011513157895,
+    "terminalMeanForced": 924,
+    "printedV28": 924,
+    "flatArc": 368.32172978704983,
+    "periodicArc": 368.32172978704983,
+    "meanMotionTarget": 368.37056071318557,
+    "examples": [
+      {
+        "b0": 0,
+        "b27": 1848,
+        "terminalSlope": -3332.1243484901283,
+        "maxOrdinarySlopeDeviation": 1841,
+        "slopes": [
+          1834,
+          -1808,
+          1834,
+          -1808,
+          1836,
+          -1808,
+          1840,
+          -1804,
+          1842,
+          -1814,
+          1842,
+          -1814,
+          1840,
+          -1814,
+          1828,
+          -1854,
+          1828,
+          -1854,
+          1826,
+          -1854,
+          1820,
+          -1856,
+          1820,
+          -1848,
+          1820,
+          -1848,
+          1822
+        ]
+      },
+      {
+        "b0": 917,
+        "b27": 931,
+        "terminalSlope": -25.243366276440366,
+        "maxOrdinarySlopeDeviation": 13,
+        "slopes": [
+          0,
+          26,
+          0,
+          26,
+          2,
+          26,
+          6,
+          30,
+          8,
+          20,
+          8,
+          20,
+          6,
+          20,
+          -6,
+          -20,
+          -6,
+          -20,
+          -8,
+          -20,
+          -14,
+          -22,
+          -14,
+          -14,
+          -14,
+          -14,
+          -12
+        ]
+      },
+      {
+        "b0": 910.5,
+        "b27": 937.5,
+        "terminalSlope": -48.68363496170642,
+        "maxOrdinarySlopeDeviation": 20,
+        "slopes": [
+          13,
+          13,
+          13,
+          13,
+          15,
+          13,
+          19,
+          17,
+          21,
+          7,
+          21,
+          7,
+          19,
+          7,
+          7,
+          -33,
+          7,
+          -33,
+          5,
+          -33,
+          -1,
+          -35,
+          -1,
+          -27,
+          -1,
+          -27,
+          1
+        ]
+      },
+      {
+        "b0": 923.5,
+        "b27": 924.5,
+        "terminalSlope": -1.803097591174312,
+        "maxOrdinarySlopeDeviation": 26,
+        "slopes": [
+          -13,
+          39,
+          -13,
+          39,
+          -11,
+          39,
+          -7,
+          43,
+          -5,
+          33,
+          -5,
+          33,
+          -7,
+          33,
+          -19,
+          -7,
+          -19,
+          -7,
+          -21,
+          -7,
+          -27,
+          -9,
+          -27,
+          -1,
+          -27,
+          -1,
+          -25
+        ]
+      }
+    ]
+  }
+}
