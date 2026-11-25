@@ -1,0 +1,3 @@
+# P430 原证与实算回执
+Burgess 1860 p229–230 II.56–58 https://upload.wikimedia.org/wikipedia/commons/2/2b/Translation_of_the_S%C3%BBrya-Siddh%C3%A2nta%2C_A_Text-Book_of_Hindu_Astronomy%3B_With_Notes%2C_and_an_Appendix_%28IA_jstor-592174%29.pdf L2379–2404；Sastri1861 p23 https://en.wikisource.org/wiki/Page:English_translation_of_the_Surya_Siddhanta_and_the_Siddhanta_Siromani_by_Sastri,_1861.djvu/33 L97–99。Burgess明确外星第三步接近日心位置；内星慢差为地心量；57沿黄道经圈，58近似加减赤纬。Sastri独立译本确认57–58公式。截图失败，S1未增。
+实算Swiss2.10.03，JD588465.2894907407，P429总表复现（独立手录非逐字执行文件）；最大|D−beta|/|P−beta|角分：水20.036391/21.726632、金42.130831/45.701727、火29.003261/31.852439、木8.607285/9.392004、土14.008007/15.235529。第三慢差绝对最大水267金105火692木306土459角分。三目标符号全同；真实分窗数据见CSV。整合入口未独立运行。
