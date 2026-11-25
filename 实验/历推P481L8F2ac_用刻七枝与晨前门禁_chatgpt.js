@@ -1,0 +1,13 @@
+// P481L8F2ac. node this.js frozen-F2x.js frozen-F2z-summary.json frozen-F2aa-result.json. V8 core executed, CLI independently NOT_RUN.
+function audit(X,dates,geometry){
+const jdn=s=>{let [y,m,d]=s.split("-").map(Number),a=Math.floor((14-m)/12),Y=y+4800-a,M=m+12*a-3;return d+Math.floor((153*M+2)/5)+365*Y+Math.floor(Y/4)-32083};
+const truth=new Set(dates.map(jdn)),night=new Set(geometry.rows.filter(r=>r[2]<=0&&r[4]>0).map(r=>r[0])),space=new Set(geometry.rows.filter(r=>r[2]>0).map(r=>r[0]));const key="anchor/-1/peak/all";const modes=["linear","circle","sqrt","linear_uncorrected","linear_reverse_rate","linear_floor84","linear_half"];
+function calc(e,mode){let b=e.branches[key],m=b.M/15,u=e.c.peak,L=e.c.L,f=1+e.c.rr/8400;let T=18*m*f;if(mode==="circle")T=18*Math.sqrt(2*m-m*m)*f;if(mode==="sqrt")T=18*Math.sqrt(m)*f;if(mode==="linear_uncorrected")T=18*m;if(mode==="linear_reverse_rate")T=18*m*(2-f);if(mode==="linear_floor84")T=Math.floor(T*84)/84;if(mode==="linear_half")T/=2;let on=u-T/2,off=u+T/2;return {M:b.M,u,L,T,on,off,overlap:m>0&&off>=-L&&on<=L,onset:m>0&&on>=-L&&on<=L,visible:m>0?Math.max(0,Math.min(off,L)-Math.max(on,-L)):0};}
+for(let e of X.events){let v=calc(e,"linear"),b=e.branches[key];if(Math.abs(v.on-b.on)>1e-9||v.overlap!==b.overlap)throw Error("baseline");}
+const stats=modes.map(mode=>{let a=[0,0,0,0],nightFP=0,spaceFP=0,onset=0,extra=[];for(let e of X.events){let p=calc(e,mode),g=truth.has(e.jdn);a[g?(p.overlap?0:2):(p.overlap?1:3)]++;nightFP+=+(p.overlap&&night.has(e.jdn));spaceFP+=+(p.overlap&&space.has(e.jdn));onset+=+p.onset;if(p.overlap&&!e.branches[key].overlap)extra.push({k:e.k,jdn:e.jdn,truth:g});}return {mode,a,nightFP,spaceFP,onset,extra};});
+const samples=X.events.filter(e=>night.has(e.jdn)).map(e=>{let q=calc(e,"linear");return {k:e.k,jdn:e.jdn,M:q.M,u:q.u,L:q.L,requiredDuration:2*(-q.L-q.u),requiredRatio:2*(-q.L-q.u)/q.T,linear:q,circle:calc(e,"circle"),half:calc(e,"linear_half")};});
+let max={diff:-1,m:0};for(let i=0;i<=15000;i++){let m=i/15000,d=18*(Math.sqrt(2*m-m*m)-m);if(d>max.diff)max={diff:d,m};}
+return {n:X.n,truth:truth.size,stats,samples,max,rateRange:[Math.min(...X.events.map(e=>e.c.rr)),Math.max(...X.events.map(e=>e.c.rr))],inputs:dates.map(d=>{let e=X.events.find(e=>e.jdn===jdn(d));return [e.jdn,e.branches[key].M,e.c.rr,e.c.peak,e.c.L];})};
+}
+const fs=require('fs');const X=new Function(fs.readFileSync(process.argv[2],'utf8').replace(/console\.log\(JSON\.stringify\(run\(\),null,2\)\);/,'return run();'))().X;
+console.log(JSON.stringify(audit(X,JSON.parse(fs.readFileSync(process.argv[3],'utf8')).localDates.yangcheng,JSON.parse(fs.readFileSync(process.argv[4],'utf8')).geometry),null,2));
