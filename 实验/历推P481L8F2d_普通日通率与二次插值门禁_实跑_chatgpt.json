@@ -1,0 +1,283 @@
+{
+  "pairDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    18,
+    19,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "grid": {
+    "count": 60820,
+    "firstStageIdentity": 60820,
+    "quadraticMonotonic": 60820,
+    "linearEq": 40,
+    "zAsIncrementEndpoints": 10,
+    "zAsIncrementEndpointCount": 40,
+    "linearDeltaMAE": 3.365559210526322,
+    "maxDelta": 5.375,
+    "maxPair": {
+      "day": 19,
+      "r": 1520
+    },
+    "phaseShift": {
+      "tableGainLoss": {
+        "outside": 106,
+        "below": 0,
+        "above": 106
+      },
+      "opposite": {
+        "outside": 310,
+        "below": 204,
+        "above": 106
+      }
+    },
+    "by": [
+      {
+        "day": 1,
+        "rate": [
+          297,
+          259
+        ],
+        "maxDelta": 4.75
+      },
+      {
+        "day": 2,
+        "rate": [
+          259,
+          220
+        ],
+        "maxDelta": 4.875
+      },
+      {
+        "day": 3,
+        "rate": [
+          220,
+          180
+        ],
+        "maxDelta": 5
+      },
+      {
+        "day": 4,
+        "rate": [
+          180,
+          139
+        ],
+        "maxDelta": 5.125
+      },
+      {
+        "day": 5,
+        "rate": [
+          139,
+          97
+        ],
+        "maxDelta": 5.25
+      },
+      {
+        "day": 8,
+        "rate": [
+          -64,
+          -106
+        ],
+        "maxDelta": 5.25
+      },
+      {
+        "day": 9,
+        "rate": [
+          -106,
+          -148
+        ],
+        "maxDelta": 5.25
+      },
+      {
+        "day": 10,
+        "rate": [
+          -148,
+          -189
+        ],
+        "maxDelta": 5.125
+      },
+      {
+        "day": 11,
+        "rate": [
+          -189,
+          -229
+        ],
+        "maxDelta": 5
+      },
+      {
+        "day": 12,
+        "rate": [
+          -229,
+          -267
+        ],
+        "maxDelta": 4.75
+      },
+      {
+        "day": 15,
+        "rate": [
+          -289,
+          -250
+        ],
+        "maxDelta": 4.875
+      },
+      {
+        "day": 16,
+        "rate": [
+          -250,
+          -211
+        ],
+        "maxDelta": 4.875
+      },
+      {
+        "day": 17,
+        "rate": [
+          -211,
+          -171
+        ],
+        "maxDelta": 5
+      },
+      {
+        "day": 18,
+        "rate": [
+          -171,
+          -130
+        ],
+        "maxDelta": 5.125
+      },
+      {
+        "day": 19,
+        "rate": [
+          -130,
+          -87
+        ],
+        "maxDelta": 5.375
+      },
+      {
+        "day": 22,
+        "rate": [
+          73,
+          116
+        ],
+        "maxDelta": 5.375
+      },
+      {
+        "day": 23,
+        "rate": [
+          116,
+          157
+        ],
+        "maxDelta": 5.125
+      },
+      {
+        "day": 24,
+        "rate": [
+          157,
+          198
+        ],
+        "maxDelta": 5.125
+      },
+      {
+        "day": 25,
+        "rate": [
+          198,
+          237
+        ],
+        "maxDelta": 4.875
+      },
+      {
+        "day": 26,
+        "rate": [
+          237,
+          276
+        ],
+        "maxDelta": 4.875
+      }
+    ]
+  },
+  "events": [
+    {
+      "n": 1169,
+      "skipped": 441,
+      "mae": 3.381801707646337,
+      "max": 5.374955215724618,
+      "dateChanged": 2,
+      "advance": 1,
+      "delay": 1,
+      "examples": [
+        {
+          "lunation": 580,
+          "quarter": 0,
+          "turnDay": 4,
+          "phase": 0.7266159539473684,
+          "linearDay": "35414749333",
+          "quadraticDay": "35414749334",
+          "deltaCounts": 4.072226793038746
+        },
+        {
+          "lunation": 1297,
+          "quarter": 0,
+          "turnDay": 16,
+          "phase": 0.22747121710526316,
+          "linearDay": "35414770507",
+          "quadraticDay": "35414770506",
+          "deltaCounts": -3.426697218631311
+        }
+      ]
+    },
+    {
+      "n": 1167,
+      "skipped": 443,
+      "mae": 3.3476034189486024,
+      "max": 5.37351675102255,
+      "dateChanged": 0,
+      "advance": 0,
+      "delay": 0,
+      "examples": []
+    },
+    {
+      "n": 1169,
+      "skipped": 441,
+      "mae": 3.378947545937078,
+      "max": 5.3749783583199875,
+      "dateChanged": 0,
+      "advance": 0,
+      "delay": 0,
+      "examples": []
+    },
+    {
+      "n": 1170,
+      "skipped": 440,
+      "mae": 3.3555265227496993,
+      "max": 5.374967719232871,
+      "dateChanged": 1,
+      "advance": 1,
+      "delay": 0,
+      "examples": [
+        {
+          "lunation": 745,
+          "quarter": 3,
+          "turnDay": 22,
+          "phase": 0.25785361842105264,
+          "linearDay": "35414754228",
+          "quadraticDay": "35414754227",
+          "deltaCounts": -4.11435029259679
+        }
+      ]
+    }
+  ]
+}
