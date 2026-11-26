@@ -1,0 +1,5 @@
+# GZ04 原始证据定位
+2026-11-27，电子文本，未校独立古刻。
+T1299卷上 https://tripitaka.zensoul.org/T/T1299/1 L27、L30–74：十二宫分足、狮子起星4张4翼1，到巨蟹井1鬼4柳4；不空翻译与杨景风修注。L78–141：杨景风明言改演旧为新，列唐月建图，正月至十二月表头明确，30行原始逐字转录见脚本rows（统一繁简）；L144–154 6+12+9。卷上识典电子 https://www.shidianguji.com/zh/book/JS1354/chapter/1m6fe6hua4gsg L12 则27/28及6+12+10有异文，牛字保留，不能归咎译者或判定原刻。乾隆藏电子 https://www.buli.page/view/qianlong/dazangjing/html/1349/ 同样360格。卷下 https://tripitaka.zensoul.org/T/T1299/2 L78–95 月望宿、加13从望宿数、27宿循环及6+12+9。
+《图书编》二十八宿总叙 https://www.shidianguji.com/book/SK1996/chapter/1lbezavu627g3 L6 角木亢金氐土房日心月尾火箕水、各方七宿同序；这是宿配曜，不能当实际月球经度或星期无历元。
+BPHS第46章梵文电子 https://sa.wikisource.org/wiki/बृहत्पाराशरहोराशास्त्रम्/अध्यायः_४६_(दशाध्यायः) L129–141（12–16颂）从Krittika三周九主星、除九、120年及余期；次序及年数用现代解释 https://swarayoga.org/vedic-astrology/dasha 及 https://jatakaveda.com/library/study/vimshottari-dasha/ 对读。该文同章多种行限，不将现行文本年代等于唐。Brihat Jataka I.14 https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english/d/doc1501577.html 九分宫；起点规则现代解释 https://jatakaveda.com/library/study/divisional-charts/ ，仅做理想恒星白羊0的离散模型，不说唐分足原文即navamsa。以娄对应Ashvini、计都=Ketu、罗睺=Rahu为现代条件译名，古中印宿距星及交点名互换仍待校。
