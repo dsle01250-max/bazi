@@ -1,0 +1,78 @@
+{
+  "fixed": 75,
+  "parity": 100,
+  "source": 70,
+  "n": 75,
+  "exceptions": [
+    "乙权火",
+    "丁权木",
+    "己权土",
+    "辛权水",
+    "癸权计"
+  ],
+  "official": [
+    "炁",
+    "水",
+    "罗",
+    "计",
+    "孛",
+    "火",
+    "金",
+    "木",
+    "月",
+    "土"
+  ],
+  "pred": [
+    "炁",
+    "水",
+    "罗",
+    "计",
+    "孛",
+    "火",
+    "金",
+    "木",
+    "月",
+    "土"
+  ],
+  "correct": 10,
+  "physicalPairs": [
+    [
+      "火罗",
+      "甲癸",
+      false,
+      false
+    ],
+    [
+      "木炁",
+      "丙辛",
+      false,
+      true
+    ],
+    [
+      "土计",
+      "戊壬",
+      false,
+      false
+    ],
+    [
+      "水孛",
+      "庚乙",
+      false,
+      true
+    ],
+    [
+      "金月",
+      "丁己",
+      false,
+      false
+    ]
+  ],
+  "affineHistogram": {
+    "0": 30,
+    "1": 10
+  },
+  "maximum": 1,
+  "basePermutations": 3628800,
+  "fixOne": 362880,
+  "fixFivePairs": 3840
+}
