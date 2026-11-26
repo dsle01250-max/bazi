@@ -1,0 +1,113 @@
+{
+  "execution": "Python Fraction notebook core actually run; assembled independent entry not run; CI NOT_RUN",
+  "conversion": {
+    "76_7": {
+      "n": 76,
+      "exact": 4,
+      "max": "1/26600"
+    },
+    "76_15": {
+      "n": 76,
+      "exact": 4,
+      "max": "1/57000"
+    },
+    "76_19": {
+      "n": 76,
+      "exact": 76,
+      "max": "0"
+    },
+    "76_30": {
+      "n": 76,
+      "exact": 4,
+      "max": "1/114000"
+    },
+    "84_7": {
+      "n": 84,
+      "exact": 84,
+      "max": "0"
+    },
+    "84_15": {
+      "n": 84,
+      "exact": 12,
+      "max": "1/63000"
+    },
+    "84_19": {
+      "n": 84,
+      "exact": 12,
+      "max": "1/79800"
+    },
+    "84_30": {
+      "n": 84,
+      "exact": 12,
+      "max": "1/126000"
+    }
+  },
+  "legacy_ratio": "21/19",
+  "mixed": [
+    {
+      "radix": 15,
+      "old": "51059/27000",
+      "old_minus_small": -0.001783068783068783,
+      "new": "25531/27000",
+      "new_minus_half_old": "1/18000",
+      "new_minus_half_target": -0.000835978835978836
+    },
+    {
+      "radix": 19,
+      "old": "21557/11400",
+      "old_minus_small": -0.0018922305764411027,
+      "new": "32339/34200",
+      "new_minus_half_old": "7/68400",
+      "new_minus_half_target": -0.0008437761069340017
+    },
+    {
+      "radix": 30,
+      "old": "12763/6750",
+      "old_minus_small": -0.0020423280423280425,
+      "new": "51061/54000",
+      "new_minus_half_old": "1/6000",
+      "new_minus_half_target": -0.0008544973544973545
+    },
+    {
+      "radix": 60,
+      "old": "102097/54000",
+      "old_minus_small": -0.0021719576719576718,
+      "new": "102121/108000",
+      "new_minus_half_old": "1/4500",
+      "new_minus_half_target": -0.0008637566137566137
+    },
+    {
+      "radix": 84,
+      "old": "20419/10800",
+      "old_minus_small": -0.002208994708994709,
+      "new": "142969/151200",
+      "new_minus_half_old": "1/4200",
+      "new_minus_half_target": -0.0008664021164021164
+    },
+    {
+      "radix": 120,
+      "old": "204187/108000",
+      "old_minus_small": -0.0022367724867724866,
+      "new": "204241/216000",
+      "new_minus_half_old": "1/4000",
+      "new_minus_half_target": -0.0008683862433862434
+    }
+  ],
+  "rebasing": {
+    "scale": "105/38",
+    "divisor_exact": "277515/38",
+    "divisor_nearest": 7303,
+    "ratio": "277515/277514",
+    "relative_ppm": 3.603421809350159,
+    "speed": [
+      12.652289065455921,
+      12.652334656990279
+    ],
+    "slope183": "19215/38",
+    "slope_nearest": 506,
+    "total_threshold_pred": "1341984/625",
+    "total_threshold_old": "7789339/10000",
+    "threshold_naive": "4305/2",
+    "limit_diff": "-4323/380000"
+  }
+}
