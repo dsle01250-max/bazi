@@ -1,0 +1,143 @@
+{
+  "execution": "Python Fraction core executed in analysis; saved assembled CLI not independently executed; CI NOT_RUN; Swiss/2634 eclipse catalog not rerun this turn",
+  "baseline": "86722de1fdce40c52dfcd99884ceecb765712180",
+  "E": {
+    "ordinary": 20,
+    "special": 4,
+    "max_nonlinear": 1.5433948241004172,
+    "max_jump": 0.07152884632171129,
+    "wrong_partial_max": 0.006183988435072294,
+    "wrong_partial_exact": 0
+  },
+  "Q": {
+    "ordinary": 20,
+    "special": 4,
+    "max_nonlinear": 20.287520517043582,
+    "max_jump": 2.027273222248027,
+    "wrong_partial_max": 0.09359001131549353,
+    "wrong_partial_exact": 0,
+    "crossings": [
+      [
+        0,
+        1.267072874377482,
+        14.504241071428572,
+        0.601068440306738,
+        65.60106844030673,
+        0.9487511767656542,
+        -9.911646881531809
+      ],
+      [
+        11,
+        14.347378308845013,
+        15.9328125,
+        -65.80352707034125,
+        -0.8035270703412418,
+        -9.17289913931858,
+        1.0136366111240136
+      ],
+      [
+        12,
+        1.5854341911549878,
+        15.9328125,
+        -0.8035270703412418,
+        -65.80352707034125,
+        -1.0136366111240136,
+        9.17289913931858
+      ],
+      [
+        23,
+        13.237168197051089,
+        14.504241071428572,
+        65.60106844030673,
+        0.601068440306738,
+        9.911646881531809,
+        -0.9487511767656542
+      ]
+    ]
+  },
+  "max_nonlinear_converted_ticks": [
+    3.5503160904826268,
+    17.041517234316608,
+    12.967760180883793
+  ],
+  "table_columns": [
+    "within_one",
+    "exact",
+    "max",
+    "max_cumulative",
+    "year_residual"
+  ],
+  "tables": {
+    "leak": [
+      22,
+      0,
+      84.625,
+      84.625,
+      0
+    ],
+    "leakfix": [
+      24,
+      0,
+      0.625,
+      0.75,
+      0
+    ],
+    "pole": [
+      22,
+      3,
+      10.4,
+      10.4,
+      0
+    ],
+    "polefix": [
+      24,
+      4,
+      0.6,
+      0.4,
+      0
+    ],
+    "mid": [
+      24,
+      0,
+      0.45207347791362046,
+      0.6323278245376912,
+      0
+    ],
+    "leak_literal": [
+      0,
+      0,
+      289.375,
+      1672.5,
+      0
+    ],
+    "mid_literal": [
+      0,
+      0,
+      850.0672482644222,
+      6111.370596547275,
+      0
+    ],
+    "K_leak": [
+      19,
+      0,
+      5964.125,
+      5946.5,
+      -17.5
+    ],
+    "K_pole": [
+      19,
+      3,
+      168,
+      100.6,
+      -84
+    ],
+    "K_mid": [
+      16,
+      0,
+      8399.547926522086,
+      8335.450709590219,
+      63.919886957055965
+    ]
+  },
+  "notes": "Korea missing fractions treated as zero only for literal electronic transcription stress test; no emendation. Ordinary conservation constructed; special inherited-slope exact depends on existing tables, not external observations."
+}
