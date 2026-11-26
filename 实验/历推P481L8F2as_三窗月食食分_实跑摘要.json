@@ -1,0 +1,110 @@
+{
+  "execution": "Python notebook core actually executed; assembled independent CLI not executed; CI NOT_RUN",
+  "windows": [
+    {
+      "w": -1,
+      "n": 878,
+      "catalog": 167,
+      "pen": 59,
+      "umb": 108,
+      "total": 54,
+      "pred": 151,
+      "pred_total": 34,
+      "conf": [
+        108,
+        43,
+        0,
+        727
+      ],
+      "total_conf": [
+        34,
+        0,
+        20,
+        824
+      ],
+      "mae_all": 0.023322397297804415,
+      "mae_union": 0.13560970084418725,
+      "mae_both": 0.10793491258053309,
+      "mae_true": 0.10793491258053309,
+      "old_diff": 0.0006722731611331634,
+      "old_mae": 0.1355608946624732,
+      "mean_time_diff_min": 34.429365709468634,
+      "false_positive_pen": 43,
+      "max_time_diff_min": 113.93557459115982
+    },
+    {
+      "w": 0,
+      "n": 878,
+      "catalog": 161,
+      "pen": 55,
+      "umb": 106,
+      "total": 62,
+      "pred": 151,
+      "pred_total": 24,
+      "conf": [
+        106,
+        45,
+        0,
+        727
+      ],
+      "total_conf": [
+        24,
+        0,
+        38,
+        816
+      ],
+      "mae_all": 0.026236778131510107,
+      "mae_union": 0.15255557085738988,
+      "mae_both": 0.11332618624176048,
+      "mae_true": 0.11332618624176048,
+      "old_diff": 0.0006763104950670007,
+      "old_mae": 0.15249347944405597,
+      "mean_time_diff_min": 32.024308144120695,
+      "false_positive_pen": 45,
+      "max_time_diff_min": 88.55114512145519
+    },
+    {
+      "w": 1,
+      "n": 878,
+      "catalog": 161,
+      "pen": 53,
+      "umb": 108,
+      "total": 59,
+      "pred": 152,
+      "pred_total": 23,
+      "conf": [
+        108,
+        44,
+        0,
+        726
+      ],
+      "total_conf": [
+        23,
+        0,
+        36,
+        819
+      ],
+      "mae_all": 0.023919125676064686,
+      "mae_union": 0.13816442331305787,
+      "mae_both": 0.09352261908067216,
+      "mae_true": 0.09352261908067216,
+      "old_diff": 0.0006741646999816053,
+      "old_mae": 0.13806346258403512,
+      "mean_time_diff_min": 31.209109785116237,
+      "false_positive_pen": 44,
+      "max_time_diff_min": 97.09357649087906
+    }
+  ],
+  "exact_endpoints": {
+    "dayan": {
+      "H_minus_15s": "7789339/10000",
+      "T_minus_H_plus_15s": "661/10000",
+      "right_at_T_plus_1e_minus_4": "13724669/915000"
+    },
+    "xuanming": {
+      "H_minus_15s": "1341984/625",
+      "T_minus_H_plus_15s": "-109/625"
+    },
+    "half_thresholds": "15/15 each exactly, equality wording ambiguous"
+  }
+}
