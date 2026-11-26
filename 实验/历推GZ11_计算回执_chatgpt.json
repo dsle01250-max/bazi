@@ -1,0 +1,343 @@
+{
+  "rows": [
+    {
+      "y": 924,
+      "q": 20,
+      "g": "甲申",
+      "observed": [
+        5,
+        7
+      ],
+      "reset": [
+        5,
+        7
+      ],
+      "modern": [
+        5,
+        1
+      ],
+      "historic784": [
+        2,
+        1
+      ]
+    },
+    {
+      "y": 982,
+      "q": 18,
+      "g": "壬午",
+      "observed": [
+        7,
+        5
+      ],
+      "reset": [
+        7,
+        5
+      ],
+      "modern": [
+        1,
+        5
+      ],
+      "historic784": [
+        7,
+        5
+      ]
+    },
+    {
+      "y": 986,
+      "q": 22,
+      "g": "丙戌",
+      "observed": [
+        3,
+        9
+      ],
+      "reset": [
+        3,
+        9
+      ],
+      "modern": [
+        6,
+        9
+      ],
+      "historic784": [
+        3,
+        9
+      ]
+    }
+  ],
+  "fitReset": {
+    "max": 6,
+    "best": [
+      {
+        "a": 7,
+        "b": 5,
+        "scores": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "score": 6
+      }
+    ],
+    "train924": [
+      {
+        "a": 7,
+        "b": 5,
+        "holdout": 4
+      }
+    ]
+  },
+  "fitContinuous": {
+    "max": 4,
+    "best": [
+      {
+        "a": 2,
+        "b": 1,
+        "scores": [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "score": 4
+      }
+    ],
+    "train924": [
+      {
+        "a": 5,
+        "b": 7,
+        "holdout": 0
+      }
+    ]
+  },
+  "modernScore": 3,
+  "old784Score": 4,
+  "range94": {
+    "uniqueQ": 60,
+    "resetStates": 60,
+    "continuousStates": 94,
+    "repeatedQ": 34,
+    "resetRepeat": 34,
+    "continuousRepeat": 0,
+    "firstPairs": [
+      {
+        "y": 784,
+        "y2": 844,
+        "reset": [
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "modern": [
+          [
+            1,
+            5
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "y": 785,
+        "y2": 845,
+        "reset": [
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "modern": [
+          [
+            9,
+            6
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "y": 786,
+        "y2": 846,
+        "reset": [
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "modern": [
+          [
+            8,
+            7
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    ],
+    "lastPair": {
+      "y": 817,
+      "y2": 877,
+      "reset": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "modern": [
+        [
+          4,
+          2
+        ],
+        [
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "year180": {
+    "resetStates": 60,
+    "continuousStates": 180,
+    "palacePossibilities": [
+      3
+    ],
+    "maleFemaleStates": 9
+  },
+  "testYears": [
+    {
+      "y": 784,
+      "q": 0,
+      "reset": [
+        7,
+        5
+      ],
+      "modern": [
+        1,
+        5
+      ],
+      "historic784": [
+        7,
+        5
+      ]
+    },
+    {
+      "y": 844,
+      "q": 0,
+      "reset": [
+        7,
+        5
+      ],
+      "modern": [
+        4,
+        2
+      ],
+      "historic784": [
+        1,
+        2
+      ]
+    },
+    {
+      "y": 877,
+      "q": 33,
+      "reset": [
+        1,
+        2
+      ],
+      "modern": [
+        7,
+        8
+      ],
+      "historic784": [
+        4,
+        8
+      ]
+    },
+    {
+      "y": 904,
+      "q": 0,
+      "reset": [
+        7,
+        5
+      ],
+      "modern": [
+        7,
+        8
+      ],
+      "historic784": [
+        4,
+        8
+      ]
+    },
+    {
+      "y": 964,
+      "q": 0,
+      "reset": [
+        7,
+        5
+      ],
+      "modern": [
+        1,
+        5
+      ],
+      "historic784": [
+        7,
+        5
+      ]
+    },
+    {
+      "y": 1024,
+      "q": 0,
+      "reset": [
+        7,
+        5
+      ],
+      "modern": [
+        4,
+        2
+      ],
+      "historic784": [
+        1,
+        2
+      ]
+    }
+  ]
+}
