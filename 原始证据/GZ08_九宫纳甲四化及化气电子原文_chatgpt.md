@@ -1,0 +1,5 @@
+# GZ08 原始证据定位（2026-11-27 电子文本）
+1. 《五行大义》卷一第五论九宫数，京都大学人文科学研究所 https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_01_g.html L55–59，坎1坤2震3巽4中5乾6兑7艮8离9；乾甲壬、坤乙癸、震庚子午、巽辛丑未、坎戊寅申、离己卯酉、艮丙辰戌、兑丁巳亥。识典 https://www.shidianguji.com/book/CADAL02094362/chapter/1meo7mgm1nx1m L7–10 兑丁己亥疑字，京都本明确巳。又《云麓漫抄》纳甲例说 https://www.shidianguji.com/book/SK1872/chapter/1m1r4p36qi2p2 L9–14 原文说明乾坤包始终、六子分别纳干支，对冲支为初/四爻之配；现行六爻表起点与顺逆作为现代竞争模型 https://andaoai.github.io/O/concepts/najia ，不冒古籍逐爻表已全部校验。
+2. 《玉枢经籥》卷20 https://www.shidianguji.com/book/HY1377/chapter/1kedoegzynsxf L21/64–68，斗秘七星外加辅弼，九宫定位图按贪狼至右弼1–9。L65–66 八九与闰单双月的说明，未锁逐年配法；九宫定位数字非天体黄经或九曜物理身份。
+3. 《新锓希夷陈先生紫微斗数全书》卷三 https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzooy7dkbhh L192–243，固定化气（太阳贵、天同福、廉贞杀囚、巨门暗、天相印、天梁荫、破军耗、擎羊刑）及禄土权木科水忌水即计都；七杀遇帝为权系条件。维基本 https://zh.wikisource.org/zh/紫微斗數全書/卷二 亦有此句，电子同文不当独立传承。四化表维基及星格转录 https://xingge.tw/ja/quanshu/anming-sihua （庚日武阴同）；南阳堂本粗校电子转录 https://www.chenshupaipan.com/books/1/3212.html （庚日武同相）；未校原版印页，保留版本分支，不选优。
+4. 《星学大成》卷1 https://zh.wikisource.org/zh-hans/星學大成_(四庫全書本)/卷01 ，十干变曜及管库，角色禄暗福耗荫贵刑印囚权；对应星序火孛木金土月水炁计罗。GZ01固定C(y,r)=(y+r) mod10。原文管田宅处重复荫字，不擅校。无“化忌”这一角色，计都是载体之一，不是一固定关系。
