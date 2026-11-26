@@ -1,0 +1,128 @@
+{
+  "execution": "Python Fraction core actually executed in analysis, 10536 quarter intervals; assembled standalone CLI NOT_RUN; Swiss NOT_RUN this turn; CI NOT_RUN",
+  "base_commit": "796e4622af0a34c47dea989d7bd31de599451c9f",
+  "year": "204537/560",
+  "circumference": "920446199/2520000",
+  "difference": 0.01178531746031746,
+  "quarter_residual_ancient_deg": [
+    "0",
+    "0",
+    "0",
+    "1/10080000",
+    "0"
+  ],
+  "degree_mothers": {
+    "Dayan": 76,
+    "Xuanming": 84,
+    "latitude": 120,
+    "ratio_Dayan": "30/19",
+    "ratio_Xuanming": "10/7"
+  },
+  "peak_modern_deg_using_original_circumference": 5.9300804391718716,
+  "quadrant_offset": {
+    "Dayan": "51059/27000",
+    "Xuanming": "817/864",
+    "Dayan_minus_twice_Xuanming": "-7/54000",
+    "four_Xuanming_quarters_total": "78577/216",
+    "two_Dayan_extra_total": "4911059/13500",
+    "Xuanming_historical_cross_degree": "5093/14",
+    "difference": "5/1512",
+    "note": "base120, then base15 twice, 少=1/4 assumed. Four equal extra offsets mathematical test, not fixed interpretation of text."
+  },
+  "window_order": [
+    -1,
+    0,
+    1
+  ],
+  "window_columns": [
+    "n",
+    "min_days",
+    "max_days",
+    "min_daily_c",
+    "max_daily_c",
+    "mean_abs_daily_c",
+    "max_truncated_residual",
+    "min_corrected_daily_rate",
+    "mean_abs_raw_residual",
+    "mean_abs_reverse_residual"
+  ],
+  "windows": [
+    [
+      3512,
+      6,
+      8,
+      -27.855213803223457,
+      22.89238939920988,
+      8.390295437339509,
+      7.995837835991449,
+      1004.58516717724,
+      62.267929725595295,
+      124.53585945119059
+    ],
+    [
+      3512,
+      6,
+      8,
+      -27.581273147829286,
+      21.822060937948294,
+      8.403431565990877,
+      7.999488737498946,
+      1004.5774761180016,
+      62.30345157019445,
+      124.6069031403889
+    ],
+    [
+      3512,
+      6,
+      8,
+      -27.443296546759147,
+      22.808333154760874,
+      8.369815094209512,
+      7.989701643765323,
+      1004.7181872055792,
+      62.10280612511727,
+      124.20561225023454
+    ]
+  ],
+  "exact_closure": [
+    3512,
+    3512,
+    3512
+  ],
+  "twilight_columns": [
+    "n",
+    "max_daycount_residual",
+    "mean_daycount_residual",
+    "max_rate_diff",
+    "max_reference_fraction_shift"
+  ],
+  "twilight": [
+    [
+      3512,
+      0.17553333782432076,
+      0.033970371333742956,
+      0.025098859810640306,
+      0.0072935547728869175
+    ],
+    [
+      3512,
+      0.17619809784372947,
+      0.03393540543453303,
+      0.02466899354916663,
+      0.0072935547728869175
+    ],
+    [
+      3512,
+      0.16823451992268265,
+      0.033890174350452815,
+      0.02401180477641418,
+      0.0072935547728869175
+    ]
+  ],
+  "twilight_exact_closure": [
+    3512,
+    3512,
+    3512
+  ],
+  "notes": "Solar longitude proxy linear in actual 24 solar-term intervals using Z; quarter phase times from frozen t=k*P/4 plus interpolated solar/lunar corrections. Use physical day floor, not civil new moon promotion; raw daily rate from midnight anomaly. Nine-path correction not implemented; twilight prior to full moon dusk and after dawn borrowed from Dayan text, Xuanming choice not locked. Boundary conservation by construction, not external prediction. No eclipse rerun."
+}
