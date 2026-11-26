@@ -1,0 +1,244 @@
+{
+  "execution": "Python notebook core actually executed in current turn, Swiss 2.10.03; assembled CLI not separately run; CI NOT_RUN",
+  "confusion_order": [
+    "TP_umb",
+    "FP_umb",
+    "FN_umb",
+    "selected_pen"
+  ],
+  "soft_limit": [
+    {
+      "w": -1,
+      "n": 878,
+      "catalog": 167,
+      "results": {
+        "original": [
+          108,
+          43,
+          0,
+          43
+        ],
+        "xuan13": [
+          108,
+          27,
+          0,
+          27
+        ],
+        "dayan13_same_input": [
+          108,
+          27,
+          0,
+          27
+        ],
+        "phase13_modern_deg": [
+          108,
+          22,
+          0,
+          22
+        ],
+        "phase13_ancient_deg": [
+          108,
+          19,
+          0,
+          19
+        ]
+      },
+      "excluded": [
+        16,
+        16,
+        21,
+        24
+      ],
+      "d_range_excluded": [
+        8681.2279,
+        9568.112625
+      ]
+    },
+    {
+      "w": 0,
+      "n": 878,
+      "catalog": 161,
+      "results": {
+        "original": [
+          106,
+          45,
+          0,
+          45
+        ],
+        "xuan13": [
+          106,
+          37,
+          0,
+          37
+        ],
+        "dayan13_same_input": [
+          106,
+          37,
+          0,
+          37
+        ],
+        "phase13_modern_deg": [
+          106,
+          32,
+          0,
+          32
+        ],
+        "phase13_ancient_deg": [
+          106,
+          28,
+          0,
+          28
+        ]
+      },
+      "excluded": [
+        8,
+        8,
+        13,
+        17
+      ],
+      "d_range_excluded": [
+        8667.522425,
+        9400.632425
+      ]
+    },
+    {
+      "w": 1,
+      "n": 878,
+      "catalog": 161,
+      "results": {
+        "original": [
+          108,
+          44,
+          0,
+          44
+        ],
+        "xuan13": [
+          108,
+          37,
+          0,
+          37
+        ],
+        "dayan13_same_input": [
+          108,
+          37,
+          0,
+          37
+        ],
+        "phase13_modern_deg": [
+          108,
+          31,
+          0,
+          31
+        ],
+        "phase13_ancient_deg": [
+          108,
+          30,
+          0,
+          30
+        ]
+      },
+      "excluded": [
+        7,
+        7,
+        13,
+        14
+      ],
+      "d_range_excluded": [
+        8647.48055,
+        9736.22655
+      ]
+    }
+  ],
+  "signs_order": "rows yang,yin; columns before,after; symmetric gate is diagnostic only, not native solar eligibility",
+  "signs": [
+    {
+      "w": -1,
+      "all": [
+        [
+          226,
+          213
+        ],
+        [
+          226,
+          213
+        ]
+      ],
+      "symmetric_gate": [
+        [
+          36,
+          38
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "sign_ok": 876,
+      "sign_gate": 149,
+      "gate": 151
+    },
+    {
+      "w": 0,
+      "all": [
+        [
+          222,
+          215
+        ],
+        [
+          224,
+          217
+        ]
+      ],
+      "symmetric_gate": [
+        [
+          37,
+          37
+        ],
+        [
+          39,
+          38
+        ]
+      ],
+      "sign_ok": 877,
+      "sign_gate": 150,
+      "gate": 151
+    },
+    {
+      "w": 1,
+      "all": [
+        [
+          218,
+          221
+        ],
+        [
+          221,
+          218
+        ]
+      ],
+      "symmetric_gate": [
+        [
+          39,
+          38
+        ],
+        [
+          37,
+          38
+        ]
+      ],
+      "sign_ok": 876,
+      "sign_gate": 150,
+      "gate": 152
+    }
+  ],
+  "coefficient": {
+    "dayan": "343/87380",
+    "xuan_hypothetical": "101/25730",
+    "difference": "-1/224828740",
+    "relative_ppm": -1.1330944014938718
+  },
+  "threshold": {
+    "xuan": "94939/11",
+    "dayan_rebased": "3607695/418",
+    "difference": 0.03110047846889952
+  }
+}
