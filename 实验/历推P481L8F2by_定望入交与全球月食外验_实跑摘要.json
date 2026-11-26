@@ -1,0 +1,413 @@
+{
+  "execution": "Actual Python analysis, Swiss Ephemeris 2.10.03 Moshier with automatic Delta T, global lunar eclipse catalogue; saved assembled CLI NOT_RUN independently; CI NOT_RUN",
+  "base": "774afca4f43e02e4384779c77fa4d75032e19533",
+  "window_order": [
+    -1,
+    0,
+    1,
+    2
+  ],
+  "full_moons": [
+    878,
+    878,
+    878,
+    879
+  ],
+  "actual_columns": [
+    "umbral",
+    "total",
+    "penumbral_only"
+  ],
+  "actual": [
+    [
+      108,
+      54,
+      59
+    ],
+    [
+      106,
+      62,
+      55
+    ],
+    [
+      108,
+      59,
+      53
+    ],
+    [
+      110,
+      50,
+      59
+    ]
+  ],
+  "constant_residuals": [
+    "0",
+    "0",
+    "109/625"
+  ],
+  "counts_columns": [
+    "TP",
+    "FP",
+    "FN"
+  ],
+  "models": {
+    "corrected": {
+      "counts": [
+        [
+          108,
+          43,
+          0
+        ],
+        [
+          106,
+          45,
+          0
+        ],
+        [
+          108,
+          44,
+          0
+        ],
+        [
+          110,
+          42,
+          0
+        ]
+      ],
+      "totality": [
+        [
+          34,
+          0,
+          20
+        ],
+        [
+          24,
+          0,
+          38
+        ],
+        [
+          23,
+          0,
+          36
+        ],
+        [
+          29,
+          0,
+          21
+        ]
+      ],
+      "mag_mae": [
+        0.107934913,
+        0.113326186,
+        0.093522619,
+        0.085631178
+      ],
+      "pooled_mag": 0.09997550624770551,
+      "dur_mae": [
+        [
+          51.840812,
+          51.830091,
+          52.059582
+        ],
+        [
+          54.294494,
+          53.643831,
+          55.141606
+        ],
+        [
+          54.635764,
+          54.844282,
+          55.176818
+        ],
+        [
+          49.41968,
+          49.922402,
+          49.974529
+        ]
+      ]
+    },
+    "mean": {
+      "counts": [
+        [
+          108,
+          42,
+          0
+        ],
+        [
+          106,
+          43,
+          0
+        ],
+        [
+          108,
+          42,
+          0
+        ],
+        [
+          110,
+          40,
+          0
+        ]
+      ],
+      "totality": [
+        [
+          34,
+          0,
+          20
+        ],
+        [
+          31,
+          2,
+          31
+        ],
+        [
+          28,
+          4,
+          31
+        ],
+        [
+          28,
+          7,
+          22
+        ]
+      ],
+      "pooled_mag": 0.1278986454859065
+    },
+    "solar_only": {
+      "counts": [
+        [
+          108,
+          43,
+          0
+        ],
+        [
+          106,
+          45,
+          0
+        ],
+        [
+          108,
+          43,
+          0
+        ],
+        [
+          110,
+          42,
+          0
+        ]
+      ],
+      "totality": [
+        [
+          36,
+          0,
+          18
+        ],
+        [
+          25,
+          0,
+          37
+        ],
+        [
+          27,
+          0,
+          32
+        ],
+        [
+          29,
+          0,
+          21
+        ]
+      ],
+      "pooled_mag": 0.09898089462261044
+    },
+    "full_time": {
+      "counts": [
+        [
+          106,
+          45,
+          2
+        ],
+        [
+          105,
+          44,
+          1
+        ],
+        [
+          107,
+          44,
+          1
+        ],
+        [
+          108,
+          48,
+          2
+        ]
+      ],
+      "totality": [
+        [
+          33,
+          6,
+          21
+        ],
+        [
+          38,
+          3,
+          24
+        ],
+        [
+          36,
+          6,
+          23
+        ],
+        [
+          34,
+          10,
+          16
+        ]
+      ],
+      "pooled_mag": 0.19390745258032993
+    },
+    "reverse_lunar": {
+      "counts": [
+        [
+          108,
+          43,
+          0
+        ],
+        [
+          106,
+          46,
+          0
+        ],
+        [
+          108,
+          43,
+          0
+        ],
+        [
+          110,
+          43,
+          0
+        ]
+      ],
+      "totality": [
+        [
+          35,
+          0,
+          19
+        ],
+        [
+          28,
+          0,
+          34
+        ],
+        [
+          29,
+          0,
+          30
+        ],
+        [
+          32,
+          0,
+          18
+        ]
+      ],
+      "pooled_mag": 0.10095366405738905
+    }
+  },
+  "corrected_fp_penumbra": [
+    43,
+    45,
+    44,
+    42
+  ],
+  "pooled_mag_bias": 0.037020531716560355,
+  "time_mae_windows": [
+    35.750634456053376,
+    32.909124886511634,
+    26.54918524126212,
+    23.997913197698917
+  ],
+  "pooled_time_mae": 29.76045883571108,
+  "pooled_dur_bias": 52.21781677882065,
+  "pooled_dur_mae_raw_plus_minus": [
+    52.52511879774531,
+    52.54292264117522,
+    53.064211900706475
+  ],
+  "near_total_n": 110,
+  "near_total_duration_mean": [
+    292.5163636363636,
+    218.66211497478864
+  ],
+  "ranges_min_max_median": {
+    "total": [
+      106.123725,
+      3753.24875,
+      2190.81415
+    ],
+    "partial": [
+      2562.1364,
+      8061.158625,
+      5878.379425
+    ],
+    "penumbral": [
+      6321.086475,
+      12071.566325,
+      8364.3219375
+    ]
+  },
+  "asymmetric_front": [
+    {
+      "width": "5585734/625",
+      "counts": [
+        [
+          108,
+          42,
+          0
+        ],
+        [
+          106,
+          43,
+          0
+        ],
+        [
+          108,
+          42,
+          0
+        ],
+        [
+          110,
+          40,
+          0
+        ]
+      ]
+    },
+    {
+      "width": "12171439/1250",
+      "counts": [
+        [
+          108,
+          43,
+          0
+        ],
+        [
+          106,
+          45,
+          0
+        ],
+        [
+          108,
+          44,
+          0
+        ],
+        [
+          110,
+          42,
+          0
+        ]
+      ]
+    }
+  ],
+  "notes": "Nearest time node, global catalogue; match nearest ancient full moon within 2 days and unique indices per window. No visibility criterion, no solar local correction. 4th window 879 full moons per floor bounds. 606 predicted umbral candidates are distinct from 606 solar near-node samples. Magnitudes clipped at 1, durations partial contacts U1-U4, not totality or P1-P4. Plus/minus rate is frozen F2bc split rate proxy, not exact historical rounding. Asymmetric front is explicit interpretation test of two witnesses, not unique reconstruction."
+}
