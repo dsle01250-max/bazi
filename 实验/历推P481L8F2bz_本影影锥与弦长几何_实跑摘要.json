@@ -1,0 +1,217 @@
+{
+  "execution": "Actual Python analysis with Swiss Ephemeris 2.10.03 Moshier; independently recreated F2by core, 3513 full moons and 658 global lunar eclipse records. Saved assembled CLI not independently executed; CI NOT_RUN.",
+  "base": "f1db28cc7120b7c0affbd687811869fac0d9509d",
+  "windows": [
+    -1,
+    0,
+    1,
+    2
+  ],
+  "full_moons": [
+    878,
+    878,
+    878,
+    879
+  ],
+  "catalog": [
+    167,
+    161,
+    161,
+    169
+  ],
+  "umbral": [
+    108,
+    106,
+    108,
+    110
+  ],
+  "total": [
+    54,
+    62,
+    59,
+    50
+  ],
+  "constants": {
+    "RE_km": 6378.137,
+    "RM_km": 1737.4,
+    "RS_km": 695700,
+    "AU_km": 149597870.7,
+    "mean_moon_km": 384400,
+    "inclination_deg": 5.145
+  },
+  "mean_geometry": {
+    "umbra_km": 4606.886360553565,
+    "penumbra_km": 8182.165590781272,
+    "threshold_order": [
+      "total",
+      "umbral",
+      "penumbral"
+    ],
+    "threshold_ancient_units": [
+      3031.7679353246644,
+      6732.971971775504,
+      10615.229457694531
+    ],
+    "ancient_threshold_beta_deg": [
+      0.30305406127149265,
+      1.3589832970144342
+    ],
+    "mean_speed_km_day": 82174.65111970984
+  },
+  "ratio": {
+    "ancient_implied": 1.5657314013759684,
+    "modern_catalog_mean": 2.662511733132036,
+    "modern_umbra_range_km": [
+      4475.060673509613,
+      4760.75317120724
+    ]
+  },
+  "count_order": [
+    "TP",
+    "FP",
+    "FN"
+  ],
+  "all_3513": {
+    "fixedU": [
+      380,
+      5,
+      52
+    ],
+    "fixedT": [
+      202,
+      13,
+      23
+    ],
+    "fixedP": [
+      626,
+      2,
+      32
+    ],
+    "dynU": [
+      393,
+      5,
+      39
+    ],
+    "dynT": [
+      203,
+      9,
+      22
+    ],
+    "dynP": [
+      636,
+      1,
+      22
+    ]
+  },
+  "catalog_658": {
+    "geomU": [
+      423,
+      0,
+      9
+    ],
+    "geomT": [
+      219,
+      0,
+      6
+    ],
+    "geomP_count": 652,
+    "ancU": [
+      393,
+      5,
+      39
+    ],
+    "ancT": [
+      203,
+      9,
+      22
+    ],
+    "ancP_count": 635
+  },
+  "duration_columns": [
+    "n",
+    "MAE_min",
+    "bias_min"
+  ],
+  "duration": {
+    "ancient": [
+      432,
+      52.525118797745314,
+      52.217816778820655
+    ],
+    "ancient_plus": [
+      432,
+      52.542922641175224,
+      51.56174284907914
+    ],
+    "ancient_minus": [
+      432,
+      53.06421190070648,
+      52.87389070856217
+    ],
+    "modern_chord": [
+      432,
+      4.1076655424015565,
+      -4.1076655424015565
+    ],
+    "ancient_phase_modern_speed_chord": [
+      432,
+      13.137896969034355,
+      -10.104461355682055
+    ],
+    "modern_cone_root": [
+      423,
+      3.7108582282002938,
+      -3.7108582282002938
+    ],
+    "fixed_chord": [
+      432,
+      17.923204025075798,
+      -11.807300285054104
+    ]
+  },
+  "other_contact_MAE": {
+    "P1_P4": [
+      652,
+      3.2680433940005265
+    ],
+    "U2_U3": [
+      219,
+      3.3839531686820394
+    ]
+  },
+  "magnitude_MAE": {
+    "ancient": 0.09997550624770551,
+    "fixed_geometry": 0.05567694440671647,
+    "ancient_phase_modern_distance_at_max": 0.04572261689384459,
+    "modern_geometry_at_max": 0.0088193319087819
+  },
+  "fixed_U_windows": [
+    [
+      102,
+      3,
+      6
+    ],
+    [
+      90,
+      0,
+      16
+    ],
+    [
+      90,
+      2,
+      18
+    ],
+    [
+      98,
+      0,
+      12
+    ]
+  ],
+  "fixed_duration_mae_windows": [
+    15.167893515120193,
+    16.88346072417156,
+    19.956427890153936,
+    19.634096275463218
+  ],
+  "notes": "Modern apparent geocentric vectors, approximate cone cross-sections, no atmospheric enlargement or fit; catalogue-only modern geometry is positive control, not independent prospective prediction. Fixed model takes ancient phase plus independent modern mean physical inputs, no event-specific modern ephemeris. Dynamic model uses modern distance at ancient time. Ancient-phase modern-speed chord uses catalogue maximum epoch and modern event-specific speed. Zero chord for missed contacts retained in all 432 comparisons; root MAE conditioned on 423 successful geometric U contacts. P/T root errors conditioned on detected contact. Saved script assembled from actually executed core, not standalone-verified."
+}
