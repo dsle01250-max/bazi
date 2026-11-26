@@ -1,0 +1,184 @@
+{
+  "comparisons": 24,
+  "triplicityExact": 24,
+  "orderedStates": 8,
+  "unorderedStates": 3,
+  "branches": [
+    {
+      "name": "年支",
+      "branch": "寅",
+      "day": "日木土",
+      "night": "木日土",
+      "matchesDay": false
+    },
+    {
+      "name": "月支",
+      "branch": "戌",
+      "day": "日木土",
+      "night": "木日土",
+      "matchesDay": false
+    },
+    {
+      "name": "日支",
+      "branch": "巳",
+      "day": "金月火",
+      "night": "月金火",
+      "matchesDay": false
+    },
+    {
+      "name": "时支",
+      "branch": "申",
+      "day": "土水木",
+      "night": "水土木",
+      "matchesDay": false
+    },
+    {
+      "name": "命宫房",
+      "branch": "卯",
+      "day": "金火月",
+      "night": "火金月",
+      "matchesDay": true
+    },
+    {
+      "name": "原载太阳天秤",
+      "branch": "辰",
+      "day": "土水木",
+      "night": "水土木",
+      "matchesDay": false
+    },
+    {
+      "name": "原载太阴处女",
+      "branch": "巳",
+      "day": "金月火",
+      "night": "月金火",
+      "matchesDay": false
+    },
+    {
+      "name": "真实月摩羯",
+      "branch": "丑",
+      "day": "金月火",
+      "night": "月金火",
+      "matchesDay": false
+    },
+    {
+      "name": "条件上升水瓶",
+      "branch": "子",
+      "day": "土水木",
+      "night": "水土木",
+      "matchesDay": false
+    },
+    {
+      "name": "条件上升双鱼",
+      "branch": "亥",
+      "day": "金火月",
+      "night": "火金月",
+      "matchesDay": true
+    },
+    {
+      "name": "条件上升白羊",
+      "branch": "戌",
+      "day": "日木土",
+      "night": "木日土",
+      "matchesDay": false
+    }
+  ],
+  "matchingDayBranch": [
+    "卯",
+    "未",
+    "亥"
+  ],
+  "stems": [
+    {
+      "label": "年干庚",
+      "star": "水"
+    },
+    {
+      "label": "月干丙",
+      "star": "木"
+    },
+    {
+      "label": "日干己",
+      "star": "月"
+    },
+    {
+      "label": "时干壬（五鼠遁）",
+      "star": "计"
+    }
+  ],
+  "stemIntersection": 1,
+  "yearGengRole": [
+    {
+      "s": "金",
+      "r": "印"
+    },
+    {
+      "s": "火",
+      "r": "荫"
+    },
+    {
+      "s": "月",
+      "r": "权"
+    }
+  ],
+  "profections": [
+    {
+      "age": 42,
+      "obs": "白羊",
+      "forward": "白羊",
+      "back": "双子",
+      "year0": "金牛",
+      "ruler": "火"
+    },
+    {
+      "age": 43,
+      "obs": "金牛",
+      "forward": "金牛",
+      "back": "金牛",
+      "year0": "双子",
+      "ruler": "计"
+    },
+    {
+      "age": 44,
+      "obs": "双子",
+      "forward": "双子",
+      "back": "白羊",
+      "year0": "巨蟹",
+      "ruler": "月"
+    },
+    {
+      "age": 45,
+      "obs": "巨蟹",
+      "forward": "巨蟹",
+      "back": "双鱼",
+      "year0": "狮子",
+      "ruler": "木"
+    },
+    {
+      "age": 46,
+      "obs": "狮子",
+      "forward": "狮子",
+      "back": "水瓶",
+      "year0": "处女",
+      "ruler": "罗"
+    },
+    {
+      "age": 47,
+      "obs": "处女",
+      "forward": "处女",
+      "back": "摩羯",
+      "year0": "天秤",
+      "ruler": "土"
+    }
+  ],
+  "forward": 6,
+  "back": 1,
+  "zeroBased": 0,
+  "combinedStates": 36,
+  "ageStarsPerPalace": [
+    3
+  ],
+  "possibleStarts": [
+    "天蝎"
+  ],
+  "note": "934 etc not tested; ages 42–47 from Ge 2025 transcription; no modern physical rerun"
+}
