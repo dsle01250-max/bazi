@@ -1,0 +1,138 @@
+{
+  "execution": "Actual Python notebook Swiss 2.10.03 Moshier + independent integer calendar and speed integral; metrics transcribed at printed precision; saved CLI NOT_RUN",
+  "frozen": "71a987fcb1b916982d1f47a984e782f03347b2a4",
+  "n": 878,
+  "global": 156,
+  "near": 151,
+  "rootCount": 878,
+  "period": 27.554546428571427,
+  "jperiod": 27.21222038095238,
+  "cross": 363.7857142857143,
+  "clippedAnomalyIntegral": 368.3780433248299,
+  "nominal28dIntegral": 374.3333333333333,
+  "meanCrossDaily": 13.368468621559149,
+  "columns": [
+    "mode",
+    "allSineMAE",
+    "globalSineMAE",
+    "allRawTableMAE",
+    "allNormalizedTableMAE",
+    "globalNormalizedTableMAE",
+    "allSineSign",
+    "globalSineSign"
+  ],
+  "rows": [
+    [
+      "time",
+      0.094858,
+      0.051249,
+      0.568771,
+      0.07780267,
+      0.05171619,
+      877,
+      155
+    ],
+    [
+      "mean_raw",
+      0.253222,
+      0.326134,
+      0.637312,
+      0.24815487,
+      0.32725768,
+      858,
+      136
+    ],
+    [
+      "mean_closed",
+      0.250584,
+      0.321784,
+      0.636722,
+      0.2454525,
+      0.32272669,
+      859,
+      137
+    ],
+    [
+      "def_raw",
+      0.254171,
+      0.326462,
+      0.638439,
+      0.2489466,
+      0.3276532,
+      858,
+      136
+    ],
+    [
+      "def_closed",
+      0.251298,
+      0.321821,
+      0.637625,
+      0.24611942,
+      0.32278917,
+      859,
+      137
+    ],
+    [
+      "halfclosed",
+      0.131233,
+      0.062321,
+      0.569038,
+      0.12500604,
+      0.06287699,
+      877,
+      155
+    ],
+    [
+      "unequal",
+      0.252456,
+      0.325578,
+      0.63776,
+      0.24775115,
+      0.32676353,
+      858,
+      136
+    ]
+  ],
+  "rateResiduals": {
+    "forward": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "retro": [
+      0,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0
+    ],
+    "join": 0
+  },
+  "wholeRange": [
+    363.3491106729024,
+    364.25382951303857
+  ],
+  "halfRange": [
+    171.7026494963506,
+    192.10141477636057
+  ],
+  "warning": "Raw stepwise integration uses base 衰历分, not historical 历定分. No original night-half anchoring, true 定程, or quadrant fractions reconstructed. F2ae baseline reproduced. No fitted model selected."
+}
