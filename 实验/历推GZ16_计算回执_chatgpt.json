@@ -1,0 +1,543 @@
+{
+  "exrows": [
+    {
+      "s": "日",
+      "z": "白羊",
+      "b": "戌",
+      "dom": "火",
+      "degreeOwn": false,
+      "tenIndex": -1
+    },
+    {
+      "s": "月",
+      "z": "金牛",
+      "b": "酉",
+      "dom": "金",
+      "degreeOwn": false,
+      "tenIndex": 5
+    },
+    {
+      "s": "金",
+      "z": "双鱼",
+      "b": "亥",
+      "dom": "木",
+      "degreeOwn": false,
+      "tenIndex": 3
+    },
+    {
+      "s": "木",
+      "z": "巨蟹",
+      "b": "未",
+      "dom": "月",
+      "degreeOwn": false,
+      "tenIndex": 2
+    },
+    {
+      "s": "水",
+      "z": "处女",
+      "b": "巳",
+      "dom": "水",
+      "degreeOwn": true,
+      "tenIndex": 6
+    },
+    {
+      "s": "火",
+      "z": "摩羯",
+      "b": "丑",
+      "dom": "土",
+      "degreeOwn": false,
+      "tenIndex": 0
+    },
+    {
+      "s": "土",
+      "z": "天秤",
+      "b": "辰",
+      "dom": "金",
+      "degreeOwn": false,
+      "tenIndex": 4
+    },
+    {
+      "s": "炁",
+      "z": "双鱼",
+      "b": "亥",
+      "dom": "木",
+      "degreeOwn": false,
+      "tenIndex": 7
+    },
+    {
+      "s": "孛",
+      "z": "巨蟹",
+      "b": "未",
+      "dom": "月",
+      "degreeOwn": false,
+      "tenIndex": 1
+    },
+    {
+      "s": "罗",
+      "z": "射手",
+      "b": "寅",
+      "dom": "木",
+      "degreeOwn": false,
+      "tenIndex": 9
+    },
+    {
+      "s": "计",
+      "z": "处女",
+      "b": "巳",
+      "dom": "水",
+      "degreeOwn": false,
+      "tenIndex": 8
+    }
+  ],
+  "greekAgreement": 7,
+  "distinctEx": 8,
+  "exClusters": [
+    {
+      "sign": "巨蟹",
+      "s": [
+        "木",
+        "孛"
+      ]
+    },
+    {
+      "sign": "处女",
+      "s": [
+        "水",
+        "计"
+      ]
+    },
+    {
+      "sign": "双鱼",
+      "s": [
+        "金",
+        "炁"
+      ]
+    }
+  ],
+  "exDominionOwn": 1,
+  "pairrows": [
+    {
+      "x": "火",
+      "y": "罗",
+      "ex": [
+        "摩羯",
+        "射手"
+      ],
+      "same": false,
+      "dist": 11,
+      "Aoffset": 9
+    },
+    {
+      "x": "木",
+      "y": "炁",
+      "ex": [
+        "巨蟹",
+        "双鱼"
+      ],
+      "same": false,
+      "dist": 8,
+      "Aoffset": 5
+    },
+    {
+      "x": "土",
+      "y": "计",
+      "ex": [
+        "天秤",
+        "处女"
+      ],
+      "same": false,
+      "dist": 11,
+      "Aoffset": 4
+    },
+    {
+      "x": "水",
+      "y": "孛",
+      "ex": [
+        "处女",
+        "巨蟹"
+      ],
+      "same": false,
+      "dist": 10,
+      "Aoffset": 5
+    },
+    {
+      "x": "金",
+      "y": "月",
+      "ex": [
+        "双鱼",
+        "金牛"
+      ],
+      "same": false,
+      "dist": 2,
+      "Aoffset": 2
+    }
+  ],
+  "counts": {
+    "火": 6,
+    "日": 5,
+    "金": 5,
+    "水": 5,
+    "月": 5,
+    "土": 5,
+    "木": 5
+  },
+  "decans": [
+    {
+      "sign": "白羊",
+      "rulers": [
+        "火",
+        "日",
+        "金"
+      ],
+      "dom": "火",
+      "match": 1
+    },
+    {
+      "sign": "金牛",
+      "rulers": [
+        "水",
+        "月",
+        "土"
+      ],
+      "dom": "金",
+      "match": 0
+    },
+    {
+      "sign": "双子",
+      "rulers": [
+        "木",
+        "火",
+        "日"
+      ],
+      "dom": "水",
+      "match": 0
+    },
+    {
+      "sign": "巨蟹",
+      "rulers": [
+        "金",
+        "水",
+        "月"
+      ],
+      "dom": "月",
+      "match": 1
+    },
+    {
+      "sign": "狮子",
+      "rulers": [
+        "土",
+        "木",
+        "火"
+      ],
+      "dom": "日",
+      "match": 0
+    },
+    {
+      "sign": "处女",
+      "rulers": [
+        "日",
+        "金",
+        "水"
+      ],
+      "dom": "水",
+      "match": 1
+    },
+    {
+      "sign": "天秤",
+      "rulers": [
+        "月",
+        "土",
+        "木"
+      ],
+      "dom": "金",
+      "match": 0
+    },
+    {
+      "sign": "天蝎",
+      "rulers": [
+        "火",
+        "日",
+        "金"
+      ],
+      "dom": "火",
+      "match": 1
+    },
+    {
+      "sign": "射手",
+      "rulers": [
+        "水",
+        "月",
+        "土"
+      ],
+      "dom": "木",
+      "match": 0
+    },
+    {
+      "sign": "摩羯",
+      "rulers": [
+        "木",
+        "火",
+        "日"
+      ],
+      "dom": "土",
+      "match": 0
+    },
+    {
+      "sign": "水瓶",
+      "rulers": [
+        "金",
+        "水",
+        "月"
+      ],
+      "dom": "土",
+      "match": 0
+    },
+    {
+      "sign": "双鱼",
+      "rulers": [
+        "土",
+        "木",
+        "火"
+      ],
+      "dom": "木",
+      "match": 1
+    }
+  ],
+  "decansDomAgreement": 5,
+  "stemDecan": [
+    {
+      "stem": "甲",
+      "s": "火",
+      "decans": [
+        "火",
+        "水",
+        "木",
+        "金"
+      ],
+      "match": 1
+    },
+    {
+      "stem": "乙",
+      "s": "孛",
+      "decans": [
+        "日",
+        "月",
+        "火",
+        "水"
+      ],
+      "match": 0
+    },
+    {
+      "stem": "丙",
+      "s": "木",
+      "decans": [
+        "金",
+        "土",
+        "日",
+        "月"
+      ],
+      "match": 0
+    },
+    {
+      "stem": "丁",
+      "s": "金",
+      "decans": [
+        "水",
+        "木",
+        "金",
+        "土"
+      ],
+      "match": 1
+    },
+    {
+      "stem": "戊",
+      "s": "土",
+      "decans": [
+        "月",
+        "火",
+        "水",
+        "木"
+      ],
+      "match": 0
+    },
+    {
+      "stem": "己",
+      "s": "月",
+      "decans": [
+        "土",
+        "日",
+        "月",
+        "火"
+      ],
+      "match": 1
+    },
+    {
+      "stem": "庚",
+      "s": "水",
+      "decans": [
+        "木",
+        "金",
+        "土"
+      ],
+      "match": 0
+    },
+    {
+      "stem": "辛",
+      "s": "炁",
+      "decans": [
+        "火",
+        "水",
+        "木"
+      ],
+      "match": 0
+    },
+    {
+      "stem": "壬",
+      "s": "计",
+      "decans": [
+        "日",
+        "月",
+        "火"
+      ],
+      "match": 0
+    },
+    {
+      "stem": "癸",
+      "s": "罗",
+      "decans": [
+        "金",
+        "土",
+        "日"
+      ],
+      "match": 0
+    }
+  ],
+  "alignMax": 5,
+  "annualStemDecanStates": 70,
+  "shiftScores": [
+    {
+      "k": 0,
+      "known": 0,
+      "normalized": 0
+    },
+    {
+      "k": 1,
+      "known": 0,
+      "normalized": 0
+    },
+    {
+      "k": 2,
+      "known": 9,
+      "normalized": 10
+    },
+    {
+      "k": 3,
+      "known": 0,
+      "normalized": 0
+    },
+    {
+      "k": 4,
+      "known": 0,
+      "normalized": 0
+    },
+    {
+      "k": 5,
+      "known": 0,
+      "normalized": 0
+    },
+    {
+      "k": 6,
+      "known": 0,
+      "normalized": 0
+    },
+    {
+      "k": 7,
+      "known": 0,
+      "normalized": 0
+    },
+    {
+      "k": 8,
+      "known": 0,
+      "normalized": 0
+    },
+    {
+      "k": 9,
+      "known": 0,
+      "normalized": 0
+    }
+  ],
+  "differences": [
+    {
+      "stem": "甲",
+      "v1": "罗",
+      "v25": "木",
+      "v25Candidate": "木",
+      "v1Fu": "木"
+    },
+    {
+      "stem": "乙",
+      "v1": "火",
+      "v25": "金",
+      "v25Candidate": "金",
+      "v1Fu": "金"
+    },
+    {
+      "stem": "丙",
+      "v1": "孛",
+      "v25": "土",
+      "v25Candidate": "土",
+      "v1Fu": "土"
+    },
+    {
+      "stem": "丁",
+      "v1": "木",
+      "v25": "月",
+      "v25Candidate": "月",
+      "v1Fu": "月"
+    },
+    {
+      "stem": "戊",
+      "v1": "金",
+      "v25": "水",
+      "v25Candidate": "水",
+      "v1Fu": "水"
+    },
+    {
+      "stem": "己",
+      "v1": "土",
+      "v25": "炁",
+      "v25Candidate": "炁",
+      "v1Fu": "炁"
+    },
+    {
+      "stem": "庚",
+      "v1": "月",
+      "v25": "?",
+      "v25Candidate": "计",
+      "v1Fu": "计"
+    },
+    {
+      "stem": "辛",
+      "v1": "水",
+      "v25": "罗",
+      "v25Candidate": "罗",
+      "v1Fu": "罗"
+    },
+    {
+      "stem": "壬",
+      "v1": "炁",
+      "v25": "火",
+      "v25Candidate": "火",
+      "v1Fu": "火"
+    },
+    {
+      "stem": "癸",
+      "v1": "计",
+      "v25": "孛",
+      "v25Candidate": "孛",
+      "v1Fu": "孛"
+    }
+  ],
+  "vol1QuanAgreement": 0,
+  "vol1FuAgreement": 9
+}
