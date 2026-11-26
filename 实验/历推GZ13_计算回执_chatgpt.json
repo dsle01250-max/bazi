@@ -1,0 +1,168 @@
+{
+  "J": [
+    "罗",
+    "土",
+    "水",
+    "金",
+    "日",
+    "火",
+    "计",
+    "月",
+    "木"
+  ],
+  "J7": [
+    "土",
+    "水",
+    "金",
+    "日",
+    "火",
+    "月",
+    "木"
+  ],
+  "commonA": [
+    "火",
+    "木",
+    "金",
+    "土",
+    "月",
+    "水",
+    "计",
+    "罗"
+  ],
+  "commonJ": [
+    "罗",
+    "土",
+    "水",
+    "金",
+    "火",
+    "计",
+    "月",
+    "木"
+  ],
+  "rawAges": 98,
+  "rawAgesMatch": 98,
+  "missing": [
+    70
+  ],
+  "modernJapan": 9,
+  "anchors": [
+    {
+      "age": 5,
+      "s": "日",
+      "pred": "日"
+    },
+    {
+      "age": 64,
+      "s": "罗",
+      "pred": "罗"
+    }
+  ],
+  "Vfit": {
+    "n": 9,
+    "tests": 54,
+    "best": 3,
+    "bestModels": [
+      {
+        "a": 1,
+        "b": 7,
+        "matches": 3
+      }
+    ],
+    "dihedralMax": 3,
+    "dihedralTests": 18
+  },
+  "weekFit": {
+    "n": 7,
+    "tests": 42,
+    "best": 4,
+    "bestModels": [
+      {
+        "a": 2,
+        "b": 1,
+        "matches": 4
+      }
+    ],
+    "dihedralMax": 3,
+    "dihedralTests": 14
+  },
+  "sphereFit": {
+    "n": 7,
+    "tests": 42,
+    "best": 4,
+    "bestModels": [
+      {
+        "a": 6,
+        "b": 6,
+        "matches": 4
+      }
+    ],
+    "dihedralMax": 4,
+    "dihedralTests": 14
+  },
+  "Afit": {
+    "n": 8,
+    "tests": 32,
+    "best": 3,
+    "bestModels": [
+      {
+        "a": 3,
+        "b": 7,
+        "matches": 3
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "matches": 3
+      }
+    ],
+    "dihedralMax": 2,
+    "dihedralTests": 16
+  },
+  "sameFiveElement": [
+    {
+      "s": "土",
+      "i": 2,
+      "element": "土",
+      "same": true
+    },
+    {
+      "s": "水",
+      "i": 3,
+      "element": "木",
+      "same": false
+    },
+    {
+      "s": "金",
+      "i": 4,
+      "element": "木",
+      "same": false
+    },
+    {
+      "s": "火",
+      "i": 6,
+      "element": "金",
+      "same": false
+    },
+    {
+      "s": "木",
+      "i": 9,
+      "element": "火",
+      "same": false
+    }
+  ],
+  "stemAgePairs": 90,
+  "stemToAge": [
+    9
+  ],
+  "qToAge": [
+    3
+  ],
+  "cycleAgeYear": 180,
+  "Vperiod": 120,
+  "idealIndian360": {
+    "min": 38,
+    "max": 42,
+    "shifts": 120,
+    "base": 40
+  }
+}
