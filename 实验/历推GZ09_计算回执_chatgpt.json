@@ -1,0 +1,212 @@
+{
+  "rows": [
+    {
+      "y": 0,
+      "target": "土",
+      "monthChen": 4,
+      "hourChen": 4,
+      "A_pair": [
+        "火",
+        "月"
+      ],
+      "classical": [
+        "火"
+      ],
+      "match": false,
+      "physicalMatch": false
+    },
+    {
+      "y": 1,
+      "target": "金",
+      "monthChen": 6,
+      "hourChen": 6,
+      "A_pair": [
+        "孛",
+        "水"
+      ],
+      "classical": [
+        "水"
+      ],
+      "match": false,
+      "physicalMatch": false
+    },
+    {
+      "y": 2,
+      "target": "水",
+      "monthChen": 8,
+      "hourChen": 8,
+      "A_pair": [
+        "木",
+        "炁"
+      ],
+      "classical": [
+        "木"
+      ],
+      "match": false,
+      "physicalMatch": false
+    },
+    {
+      "y": 3,
+      "target": "木",
+      "monthChen": 0,
+      "hourChen": 0,
+      "A_pair": [
+        "金",
+        "计"
+      ],
+      "classical": [
+        "金"
+      ],
+      "match": false,
+      "physicalMatch": false
+    },
+    {
+      "y": 4,
+      "target": "火",
+      "monthChen": 2,
+      "hourChen": 2,
+      "A_pair": [
+        "土",
+        "罗"
+      ],
+      "classical": [
+        "土"
+      ],
+      "match": false,
+      "physicalMatch": true
+    }
+  ],
+  "tenStemFiveCombineMatches": 10,
+  "sameMonthHour": 100,
+  "mismatchBranches": [
+    0,
+    1
+  ],
+  "candidates": [
+    4,
+    5
+  ],
+  "monthCandidates": [
+    4,
+    5
+  ],
+  "A_literal_matches": 0,
+  "A_physical_conditional_matches": 1,
+  "lunarPairs": [
+    {
+      "pair": [
+        6,
+        7
+      ],
+      "sameElement": true,
+      "fiveCombine": false,
+      "stars": [
+        "水",
+        "炁"
+      ]
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "sameElement": true,
+      "fiveCombine": false,
+      "stars": [
+        "金",
+        "木"
+      ]
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "sameElement": true,
+      "fiveCombine": false,
+      "stars": [
+        "火",
+        "孛"
+      ]
+    }
+  ],
+  "lunarGeometry": [
+    {
+      "day": 3,
+      "stem": 6,
+      "elongation": 36,
+      "hourAngle": 54
+    },
+    {
+      "day": 8,
+      "stem": 3,
+      "elongation": 96,
+      "hourAngle": -6
+    },
+    {
+      "day": 15,
+      "stem": 0,
+      "elongation": 180,
+      "hourAngle": -90
+    },
+    {
+      "day": 16,
+      "stem": 7,
+      "elongation": 192,
+      "hourAngle": 78
+    },
+    {
+      "day": 23,
+      "stem": 2,
+      "elongation": 276,
+      "hourAngle": -6
+    },
+    {
+      "day": 30,
+      "stem": 1,
+      "elongation": 0,
+      "hourAngle": -90
+    }
+  ],
+  "kanLi": [
+    {
+      "stem": 4,
+      "source": "月",
+      "A": "土"
+    },
+    {
+      "stem": 5,
+      "source": "日",
+      "A": "月"
+    }
+  ],
+  "planetaryWeek": [
+    "土",
+    "日",
+    "月",
+    "火",
+    "水",
+    "木",
+    "金"
+  ],
+  "weekdayMatches": 7,
+  "dayStateCounts": [
+    7
+  ],
+  "hourStateCounts": [
+    7
+  ],
+  "pairStateCounts": [
+    7
+  ],
+  "distinctRulersPerAlignedDoubleHour": 168,
+  "training": [
+    {
+      "a": 1,
+      "b": 2,
+      "holdout": 2
+    }
+  ],
+  "fullBest": 5,
+  "periodDays": 420
+}
