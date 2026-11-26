@@ -1,0 +1,180 @@
+{
+  "execution": "Actual independent Python notebook with Swiss Ephemeris 2.10.03 Moshier, automatic Delta T, geocentric/topocentric at same ancient proxy eclipse instant; assembled CLI NOT_RUN; CI NOT_RUN",
+  "base": "7e945ca6f11bfd7ac1b4b15716b593a96b298ab7",
+  "n": [
+    151,
+    151,
+    152
+  ],
+  "daylight_modern": [
+    62,
+    64,
+    75
+  ],
+  "daylight_proxy": 204,
+  "scale": 0.00013810379599625696,
+  "relative_horizontal_parallax": 0.9482780499119977,
+  "baseline": -0.4915066892699561,
+  "actual_all_mean": -0.487871716818226,
+  "actual_all_range": [
+    -0.8627810480622735,
+    -0.15115527757875813
+  ],
+  "columns": [
+    "zero",
+    "unbased",
+    "baseline",
+    "g",
+    "c",
+    "a",
+    "gc",
+    "gca",
+    "reverse_g",
+    "reverse_c",
+    "reverse_a",
+    "reverse_all",
+    "projection_exact_pi0"
+  ],
+  "MAE": {
+    "all": [
+      0.48787172,
+      0.51517719,
+      0.19986182,
+      0.1356304,
+      0.23279578,
+      0.20729097,
+      0.1806888,
+      0.18219342,
+      0.31228436,
+      0.38801865,
+      0.18845938,
+      0.45895542,
+      0.021272995051260533
+    ],
+    "proxy_daylight": [
+      0.48300603,
+      0.50828352,
+      0.20278762,
+      0.14011488,
+      0.13687658,
+      0.20106957,
+      0.06126157,
+      0.05916925,
+      0.21447293,
+      0.25419121,
+      0.06335388,
+      0.37259283,
+      null
+    ],
+    "modern_daylight": [
+      0.47727427,
+      0.50835695,
+      0.20116695,
+      0.13762272,
+      0.13810301,
+      0.19942325,
+      0.06135409,
+      0.05923055,
+      0.21686282,
+      0.24809624,
+      0.06347764,
+      0.36821486,
+      0.02063997337205304
+    ]
+  },
+  "modern_daylight_correlation": {
+    "g": 0.695507,
+    "c": 0.663361,
+    "gc": 0.956488,
+    "gca": 0.959133,
+    "reverse_g": 0.137168,
+    "reverse_c": -0.114471,
+    "reverse_a": 0.950664
+  },
+  "windows_daylight": {
+    "columns": [
+      "n",
+      "baseline_MAE",
+      "gca_MAE",
+      "gca_corr",
+      "rounded_pi_projection_MAE",
+      "lon_shift_MAE"
+    ],
+    "rows": [
+      [
+        62,
+        0.20222253,
+        0.05603345,
+        0.967647,
+        0.01880963,
+        0.34542361
+      ],
+      [
+        64,
+        0.18611042,
+        0.06430117,
+        0.947556,
+        0.01951735,
+        0.32864898
+      ],
+      [
+        75,
+        0.21314256,
+        0.05754655,
+        0.963556,
+        0.02316281,
+        0.38492746
+      ]
+    ]
+  },
+  "all_windows": {
+    "columns": [
+      "baseline_MAE",
+      "gca_MAE",
+      "gca_corr"
+    ],
+    "rows": [
+      [
+        0.19488846,
+        0.17541328,
+        0.642007
+      ],
+      [
+        0.19606754,
+        0.18340656,
+        0.672849
+      ],
+      [
+        0.20857179,
+        0.1877238,
+        0.635892
+      ]
+    ]
+  },
+  "longitude": {
+    "columns": [
+      "zero_MAE",
+      "negative_rate_times_shift_MAE",
+      "positive_rate_times_shift_MAE",
+      "negative_rate_times_shift_corr"
+    ],
+    "all": [
+      0.46479807,
+      0.36328141,
+      0.75968873,
+      0.615659
+    ],
+    "modern_daylight": [
+      0.49426806,
+      0.35482268,
+      0.63430126,
+      0.948563
+    ]
+  },
+  "limits_scaled": [
+    0.3645940214301184,
+    0.8369090037373171,
+    1.2015030251674355
+  ],
+  "notes": "B0 independent modern fixed mean distances, latitude and 23.44 deg; scale fixed modern 5.145-degree amplitude times six-line first slope and 11/7303. No fitting; prior proxy qf retained, including 100-ke civil timing and interpolated seasonal rates, not exact original daily calculation. Reverse A is sign-only control, not full Goryeo alternative. Exact pi0 modern projection reported for all and modern-daylight; per-window rounded 0.948 projection clearly marked. Same previous diagnostic windows, no new holdout, no event classification rerun."
+}
