@@ -1,0 +1,23 @@
+// P481L8F2al: standalone node, V8 core actually executed. Table source ecliptiqc.ca/Almageste_Livre5.php L319-363; columns 3-6; inferred origin row.
+function audit(){
+const rad=Math.PI/180,deg=x=>x/rad,sin=x=>Math.sin(x*rad),cos=x=>Math.cos(x*rad),atan=(y,x)=>deg(Math.atan2(y,x)),asin=x=>deg(Math.asin(x));
+const e=10+19/60,R=60-e,r=5.25;
+function rho(c){return Math.sqrt(R*R-(e*sin(c))**2)+e*cos(c)}
+function c3(c){return atan(e*sin(c),rho(c)+e*cos(c))}
+function eq(a,d,radius=r){return atan(radius*sin(a),d+radius*cos(a))}
+function c4(a){return eq(a,60)}
+function c5(a){return eq(a,R-e)-c4(a)}
+function c6(c){return (asin(r/rho(c))-(5+1/60))/(7+40/60-(5+1/60))}
+function norm6(c){return (asin(r/rho(c))-asin(r/60))/(asin(r/(R-e))-asin(r/60))}
+const rows=[[6,53,29,14,12],[12,106,57,28,24],[18,159,85,42,80],[24,211,113,56,136],[30,263,139,70,204],[36,315,164,83,272],[42,367,188,95,385],[48,418,211,105,498],[54,468,231,114,622],[60,516,248,123,746],[66,562,264,131,905],[72,606,278,138,1064],[78,648,289,145,1234],[84,687,296,151,1404],[90,720,299,155,1596],[93,735,300,157,1692],[96,748,301,158,1789],[99,759,300,159,1885],[102,768,299,159,1981],[105,776,297,159,2077],[108,783,293,158,2174],[111,786,289,158,2270],[114,789,284,157,2366],[117,787,278,155,2462],[120,784,272,152,2558],[123,779,265,148,2643],[126,770,256,144,2728],[129,756,247,140,2813],[132,736,237,136,2898],[135,714,226,131,2972],[138,689,215,125,3045],[141,662,203,118,3119],[144,633,190,111,3192],[147,600,177,103,3243],[150,562,163,95,3294],[153,518,148,87,3345],[156,468,133,79,3396],[159,416,117,71,3435],[162,363,101,62,3475],[165,308,85,52,3515],[168,251,69,42,3544],[171,192,52,31,3566],[174,131,35,21,3577],[177,67,18,10,3589],[180,0,0,0,3600]];
+const table=[[0,0,0,0,0],...rows];function tab(a,j){let w=(a%360+360)%360,sg=w>180?-1:1,x=w>180?360-w:w,i=1;while(i<table.length-1&&x>table[i][0])i++;let l=table[i-1],h=table[i];return (l[j]+(h[j]-l[j])*(x-l[0])/(h[0]-l[0]))/(j===4?3600:60)*(j===4?1:sg)}
+const P=(a,d,mode)=>{const c=2*d;if(mode==="printed"){let b=a+tab(c,1);return tab(b,2)+tab(b,3)*tab(c,4)}let b=a+c3(c);if(mode==="geometry")return eq(b,rho(c));return c4(b)+c5(b)*(mode==="normalized"?norm6(c):c6(c))};
+const I=(a,d)=>-(2+29/60)*cos(a-d)*sin(d),M=(a,d)=>-2.548*cos(a-d)*sin(d);
+function metric(v){return {n:v.length,mae:v.reduce((s,x)=>s+Math.abs(x),0)/v.length,bias:v.reduce((s,x)=>s+x,0)/v.length,rmse:Math.sqrt(v.reduce((s,x)=>s+x*x,0)/v.length),max:Math.max(...v.map(Math.abs))}}
+let col=[[],[],[],[]];for(let [a,b,c,d,f] of rows){col[0].push(b/60-c3(a));col[1].push(c/60-c4(a));col[2].push(d/60-c5(a));col[3].push(f/3600-c6(a))}
+let all={printed_geom:[],normalized_geom:[],formula_geom:[],india_modern:[],ptolemy_modern:[],ptolemy_india:[],printed_formula:[]},slices={},peak={abs:0};for(let d=0;d<180;d++){let t=Object.fromEntries(Object.keys(all).map(k=>[k,[]]));let maxP=0,maxI=0,maxM=0;for(let a=0;a<360;a++){let g=P(a,d,"geometry"),p=P(a,d,"printed"),n=P(a,d,"normalized"),f=P(a,d,"formula"),delta=-(g-c4(a)),i=I(a,d),m=M(a,d);let vals={printed_geom:p-g,normalized_geom:n-g,formula_geom:f-g,india_modern:i-m,ptolemy_modern:delta-m,ptolemy_india:delta-i,printed_formula:p-f};for(let [k,v] of Object.entries(vals)){all[k].push(v);t[k].push(v)}maxP=Math.max(maxP,Math.abs(delta));maxI=Math.max(maxI,Math.abs(i));maxM=Math.max(maxM,Math.abs(m));if(Math.abs(delta)>peak.abs)peak={a,d,abs:Math.abs(delta),delta};}
+if([0,15,30,45,60,75,90,105,120,135,150,165].includes(d))slices[d]={maxP,maxI,maxM,...Object.fromEntries(Object.entries(t).map(([k,v])=>[k,metric(v)]))};}
+const kr=5+1/60+14/3600+23/216000,ks=11+7/60;const ar=[{c:18,a:43,center:2.5,w:1/60,actual:3+15/60,muk:[3+13/60+25/3600,3+16/60+58/3600],f:.5},{c:67,a:95,center:9+20/60,w:15/60,actual:5+27/60,muk:[5+27/60+3/3600,5+26/60+26/3600],f:1/3},{c:174,a:303,center:2,w:1,actual:5+48/60,muk:[5+48/60,5+48/60],f:0}].map(o=>{let a=o.a+o.center;let calc=eq(a,60,kr)+(eq(a,60-2*ks,kr)-eq(a,60,kr))*o.w;let mu=o.muk[0]+(o.muk[1]-o.muk[0])*o.f;return {...o,trueAnomaly:a,interpolated:mu,roundMatch:Math.round(mu*60)===Math.round(o.actual*60),geometryMagnitude:Math.abs(calc),geometryErrorArcmin:(Math.abs(calc)-o.actual)*60}});
+return {n:64800,rows,rowsUnits:["argument_deg","c3_arcmin","c4_arcmin","c5_arcmin","c6_hundred? see note: sexagesimal minutes converted to integer sixtieths, divide 3600 for dimensionless weight"],colErrors:col.map(metric),global:Object.fromEntries(Object.entries(all).map(([k,v])=>[k,metric(v)])),slices,peak,arabic:ar,parameters:{e,R,r,kr,ks},endpoints:{c6_0:c6(0),c6_180:c6(180),norm0:norm6(0),norm180:norm6(180)},sample:[[0,45],[90,45],[180,45],[270,45]].map(([a,d])=>[a,d,-(P(a,d,"geometry")-c4(a)),I(a,d),M(a,d)])};
+}
+console.log(JSON.stringify(audit(),null,2));
