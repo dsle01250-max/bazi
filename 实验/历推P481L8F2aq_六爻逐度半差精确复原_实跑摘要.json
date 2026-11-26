@@ -1,0 +1,159 @@
+{
+  "execution": "Python Fraction notebook actually executed; saved assembled CLI not independently run; CI NOT_RUN",
+  "R": [
+    187,
+    171,
+    147,
+    115,
+    75,
+    27
+  ],
+  "B": [
+    193,
+    181,
+    161,
+    133,
+    97,
+    53,
+    1
+  ],
+  "midpoint_edges": [
+    0,
+    187,
+    358,
+    505,
+    620,
+    695,
+    722
+  ],
+  "left_peak": "3642/5",
+  "right_peak": "3578/5",
+  "rounding": {
+    "floor": {
+      "edges": [
+        0,
+        180,
+        343,
+        483,
+        590,
+        658,
+        678
+      ],
+      "max_cumulative_error": 44
+    },
+    "nearest": {
+      "edges": [
+        0,
+        187,
+        358,
+        505,
+        621,
+        696,
+        722
+      ],
+      "max_cumulative_error": "56/25"
+    },
+    "ceil": {
+      "edges": [
+        0,
+        195,
+        373,
+        528,
+        650,
+        732,
+        767
+      ],
+      "max_cumulative_error": 45
+    },
+    "cumulative_nearest": {
+      "edges": [
+        0,
+        187,
+        358,
+        505,
+        620,
+        695,
+        722
+      ],
+      "max_cumulative_error": "12/25"
+    }
+  },
+  "cross": {
+    "unsigned": {
+      "B5": 63,
+      "B6": -9,
+      "residuals": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      "peak": 727,
+      "min_rate": "-11/25"
+    },
+    "signed": {
+      "B5": "105/2",
+      "B6": "3/2",
+      "residuals": [
+        0,
+        0,
+        0,
+        0,
+        "-1/4",
+        0
+      ],
+      "peak": "2887/4",
+      "min_rate": "16/75"
+    },
+    "reflected": {
+      "B5": 53,
+      "B6": 1,
+      "residuals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak": 722,
+      "min_rate": "41/225"
+    }
+  },
+  "zero_peak": [
+    192,
+    182,
+    160,
+    134,
+    96,
+    54,
+    0
+  ],
+  "quarter_vertices": [
+    0,
+    722,
+    0,
+    -722,
+    0
+  ],
+  "peak_derivative_jump": "2/15",
+  "native_amp": 5.9300804391718716,
+  "nominal_720_amp": 5.913653623550897,
+  "shape_grid_n": 9001,
+  "shape_metrics": {
+    "normalized": {
+      "mae": 0.020075243614737254,
+      "max": 0.04134385759737125
+    },
+    "native": {
+      "mae": 0.47810913148478407,
+      "max": 0.7850804391718729
+    },
+    "piecewise_linear": {
+      "mae": 0.03781425215272096,
+      "max": 0.07340652484609578
+    }
+  }
+}
