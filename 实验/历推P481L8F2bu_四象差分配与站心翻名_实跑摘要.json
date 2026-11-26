@@ -1,0 +1,386 @@
+{
+  "execution": "Actual Python Fraction, Swiss 2.10.03 Moshier automatic Delta T in analysis; independently reconstructed core; assembled CLI NOT_RUN",
+  "base": "c7c08d1ed6a78b5995c0050e7f77cdb109a6717d",
+  "n": [
+    878,
+    878,
+    878
+  ],
+  "gate": [
+    151,
+    151,
+    152
+  ],
+  "D": "51059/27000",
+  "d": "817/864",
+  "difference": "-7/54000",
+  "J_minus_360_minus_4d": "5/1512",
+  "width_sums": {
+    "equal": "360",
+    "all_extra": "78577/216",
+    "small_double": "78577/216",
+    "small_single": "156337/432",
+    "dayan_small": "4911059/13500"
+  },
+  "columns": [
+    "n_all",
+    "MAE_all",
+    "n_gate",
+    "MAE_gate"
+  ],
+  "partition": {
+    "time": {
+      "equal": {
+        "stretch": [
+          2634,
+          0.077887709,
+          454,
+          0.049469234
+        ]
+      },
+      "all_extra": {
+        "stretch": [
+          2634,
+          0.077887709,
+          454,
+          0.049469234
+        ],
+        "plateau": [
+          2634,
+          0.094960834,
+          454,
+          0.051437178
+        ],
+        "strict": [
+          2614,
+          0.095698787,
+          449,
+          0.089706161
+        ]
+      },
+      "small_double": {
+        "stretch": [
+          2634,
+          0.075343871,
+          454,
+          0.043953222
+        ],
+        "plateau": [
+          2634,
+          0.094960834,
+          454,
+          0.051437178
+        ],
+        "strict": [
+          2584,
+          0.093938131,
+          454,
+          0.051437178
+        ]
+      },
+      "small_single": {
+        "stretch": [
+          2634,
+          0.076340204,
+          454,
+          0.046594601
+        ],
+        "plateau": [
+          2634,
+          0.086198378,
+          454,
+          0.050355847
+        ],
+        "strict": [
+          2603,
+          0.0854657,
+          454,
+          0.050355847
+        ]
+      },
+      "dayan_small": {
+        "stretch": [
+          2634,
+          0.075343971,
+          454,
+          0.043953566
+        ],
+        "plateau": [
+          2634,
+          0.094959604,
+          454,
+          0.051437014
+        ],
+        "strict": [
+          2584,
+          0.093936876,
+          454,
+          0.051437014
+        ]
+      }
+    },
+    "integral_norm": {
+      "equal": {
+        "stretch": [
+          2634,
+          0.233184844,
+          454,
+          0.304675265
+        ]
+      },
+      "all_extra": {
+        "stretch": [
+          2634,
+          0.233184844,
+          454,
+          0.304675265
+        ],
+        "plateau": [
+          2634,
+          0.239143086,
+          454,
+          0.309369174
+        ],
+        "strict": [
+          2615,
+          0.239806943,
+          444,
+          0.313426868
+        ]
+      },
+      "small_double": {
+        "stretch": [
+          2634,
+          0.232074307,
+          454,
+          0.303176185
+        ],
+        "plateau": [
+          2634,
+          0.239143086,
+          454,
+          0.309369174
+        ],
+        "strict": [
+          2615,
+          0.23965057,
+          454,
+          0.309369174
+        ]
+      },
+      "small_single": {
+        "stretch": [
+          2634,
+          0.232426959,
+          454,
+          0.303877012
+        ],
+        "plateau": [
+          2634,
+          0.23594779,
+          454,
+          0.306985769
+        ],
+        "strict": [
+          2625,
+          0.236168613,
+          454,
+          0.306985769
+        ]
+      },
+      "dayan_small": {
+        "stretch": [
+          2634,
+          0.232074329,
+          454,
+          0.303176274
+        ]
+      }
+    },
+    "integral_raw": {
+      "equal": {
+        "stretch": [
+          2601,
+          0.270583022,
+          421,
+          0.400591818
+        ]
+      },
+      "all_extra": {
+        "stretch": [
+          2634,
+          0.235431451,
+          454,
+          0.308793336
+        ],
+        "plateau": [
+          2634,
+          0.241315932,
+          454,
+          0.313737538
+        ],
+        "strict": [
+          2615,
+          0.241670726,
+          445,
+          0.314852343
+        ]
+      },
+      "small_double": {
+        "stretch": [
+          2634,
+          0.234287336,
+          454,
+          0.307524486
+        ],
+        "plateau": [
+          2634,
+          0.241315932,
+          454,
+          0.313737538
+        ],
+        "strict": [
+          2615,
+          0.241839204,
+          454,
+          0.313737538
+        ]
+      },
+      "small_single": {
+        "stretch": [
+          2627,
+          0.24660267,
+          447,
+          0.349538071
+        ],
+        "plateau": [
+          2627,
+          0.250856035,
+          447,
+          0.352949534
+        ],
+        "strict": [
+          2617,
+          0.251157281,
+          447,
+          0.352949534
+        ]
+      },
+      "dayan_small": {
+        "stretch": [
+          2634,
+          0.234287462,
+          454,
+          0.307525859
+        ]
+      }
+    }
+  },
+  "label_mismatch_stretch": {
+    "time": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "integral_norm": [
+      49,
+      49,
+      49,
+      49
+    ],
+    "integral_raw": [
+      50,
+      50,
+      50,
+      46
+    ],
+    "order": [
+      "equal",
+      "all_extra",
+      "small_double",
+      "small_single"
+    ]
+  },
+  "local": {
+    "columns": [
+      "unadjusted",
+      "signed_adjusted",
+      "zero_clip",
+      "preserve_side"
+    ],
+    "all": {
+      "n": 454,
+      "gt": [
+        0.05630695,
+        0.28292026,
+        0.2660636,
+        0.25433607
+      ],
+      "tp": [
+        0.48788663,
+        0.51696635,
+        0.51224226,
+        0.50922254
+      ],
+      "tr": [
+        0.49162087,
+        0.52004213,
+        0.51456456,
+        0.51151478
+      ]
+    },
+    "proxy_daylight": {
+      "n": 204,
+      "gt": [
+        0.05502527,
+        0.1675813,
+        0.16475844,
+        0.16238876
+      ],
+      "tp": [
+        0.48359649,
+        0.5082776,
+        0.50576431,
+        0.50325103
+      ],
+      "tr": [
+        0.48422365,
+        0.50890475,
+        0.50639147,
+        0.50387819
+      ]
+    },
+    "flip": {
+      "n": 47,
+      "gt": [
+        0.04973217,
+        0.43303884,
+        0.27021066,
+        0.15692773
+      ],
+      "tp": [
+        0.45987405,
+        0.54926248,
+        0.50362978,
+        0.47446056
+      ],
+      "tr": [
+        0.479049,
+        0.57571579,
+        0.52280473,
+        0.49334521
+      ]
+    },
+    "flips_by_window": [
+      15,
+      19,
+      13
+    ],
+    "correction_range": [
+      -5076.9107078738425,
+      5846.257593060289
+    ]
+  },
+  "notes": "All latitude diagnostics fixed modern amplitude 5.145, not original amplitude, no fitting, same prior windows. Strict masks differ, no comparisons across different coverage. Full-cycle integral begins at frozen dt-z; no half-node reanchor, deliberately probes fixed angular boundary assumption. Local corrections are prior interpolation proxy and signed q=sg*di, not proven historical operator. gt=geocentric latitude difference at ancient proxy eclipse instant, tp=topocentric at same instant, tr=topocentric longitude-equality root. Daylight mask from proxy only. No new catalog or eclipse classification."
+}
