@@ -1,0 +1,10 @@
+const N=[..."角亢氐房心尾箕斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸"],mod=(x,m)=>((x%m)+m)%m,w=h=>mod(h-3,7);
+const scale=1000000n,Y=365242409n;
+const rows=[0,82080,85920].map(n=>{let d=BigInt(n)*Y,j=Number(d/scale),r=Number(d%(28n*scale))/1e6,y=mod(n+2,28),day=mod(j+22,28),wa=w(y),wd=w(day);return {n,d:String(d),r,sex:Number(d%(60n*scale))/1e6,year:N[y],day:N[day],monthGZ43:N[mod(12*wa,28)],monthXuBase:N[mod(10+12*wa,28)],hourGZ43:N[mod(10+12*wd,28)],hourXuBase:N[mod(22+4*wd,28)],hourEpochFloor:N[mod(14+12*j,28)],hourEpochNext:N[mod(14+12*(j+1),28)],hourAtSolstice:N[mod(14+Number(d*12n/scale),28)],eightForward:Array.from({length:8},(_,i)=>N[mod(22+4*wd+i,28)]).join(""),eightBackward:Array.from({length:8},(_,i)=>N[mod(22+4*wd-i,28)]).join("")}});
+const J0=2336118-Number(85920n*Y/scale),Y0=1684-85920;
+const t=Array.from({length:7},(_,i)=>({i,GZ43:N[mod(10+12*i,28)],xu:N[mod(22+4*i,28)],match:mod(10+12*i,28)===mod(22+4*i,28)}));
+const yrs=[1129,1133,1170,1171,1624,1684,1744,1804,1842].map(y=>[y,N[mod(y-Y0+2,28)]]);
+const monthCount=1062682,monthEpoch=N[mod(26+monthCount,28)];
+const out={rows,J0,Y0,yearPhase:mod(2-Y0,28),dayPhase:mod(22-J0,28),ganPhase:mod(-J0,60),t,yrs,monthCount,monthEpoch,monthFixed12:N[mod(26+85920*12,28)]};
+if(out.yearPhase!==14||out.dayPhase!==11||out.ganPhase!==49||rows[1].r!==.93072||rows[2].r!==11.78128||rows[2].sex!==7.78128||t.filter(r=>r.match).length!==1)throw Error("regression");
+console.log(JSON.stringify(out,null,2));
