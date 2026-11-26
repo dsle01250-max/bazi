@@ -1,0 +1,177 @@
+{
+  "execution": "Actual Python Fraction and frozen integer phase core executed in analysis, 10536 quarter intervals; assembled CLI NOT_RUN; Swiss NOT_RUN; CI NOT_RUN",
+  "base_commit": "eed157aa99a2f7f98e935678584b4444f049b0f9",
+  "Z": "920446199/2520000",
+  "red_sum": "920446199/2520000",
+  "yellow_sum": "920446199/2520000",
+  "interpolation_tests": 95,
+  "exact": 95,
+  "peak": "3/2",
+  "window_order": [
+    -1,
+    0,
+    1
+  ],
+  "intervals": [
+    3512,
+    3512,
+    3512
+  ],
+  "anchor_changes": [
+    1906,
+    1905,
+    1906
+  ],
+  "distinct_anchors": [
+    1907,
+    1906,
+    1907
+  ],
+  "same_anchor": [
+    1606,
+    1607,
+    1606
+  ],
+  "columns": [
+    "max_abs_offset_difference_ancient_deg",
+    "mean_abs_offset_difference_crossing_only",
+    "mean_abs_daily_extra_ticks_all",
+    "max_abs_daily_extra_ticks",
+    "nonzero_intervals"
+  ],
+  "windows": [
+    {
+      "base_only": [
+        0.6879480028092976,
+        0.3826592603562979,
+        2.3788356636159698,
+        8.619319718566372,
+        1906
+      ],
+      "second_only": [
+        4.2820323730819405,
+        1.7213759360919931,
+        10.688143409581222,
+        59.94845322314717,
+        1906
+      ],
+      "two_stage": [
+        4.545824973631121,
+        1.7561947031613707,
+        10.90334337191991,
+        61.288371281302126,
+        1906
+      ],
+      "folded": [
+        2.0376581906188753,
+        0.9448116378103386,
+        5.87292821289291,
+        27.365729793996564,
+        1906
+      ],
+      "both_signed": [
+        7.046089589994975,
+        3.491401782310314,
+        21.682156604508396,
+        98.60611384441093,
+        1906
+      ],
+      "reverse_parity": [
+        4.520770900134529,
+        1.755947852835682,
+        10.903827184704372,
+        63.29079260188341,
+        1906
+      ]
+    },
+    {
+      "base_only": [
+        0.6831115084074239,
+        0.38258031912223245,
+        2.3731722267016733,
+        8.850680142915945,
+        1905
+      ],
+      "second_only": [
+        4.257019924940823,
+        1.72038190921552,
+        10.681536200030338,
+        59.24270033194357,
+        1905
+      ],
+      "two_stage": [
+        4.528169953581666,
+        1.7548840052655768,
+        10.897575212588249,
+        61.424653499244165,
+        1905
+      ],
+      "folded": [
+        2.0471159899783866,
+        0.9451654236024681,
+        5.867932349800747,
+        27.521699062949285,
+        1905
+      ],
+      "both_signed": [
+        7.046751523686579,
+        3.490228888162905,
+        21.670622449510372,
+        98.14338578065525,
+        1905
+      ],
+      "reverse_parity": [
+        4.512806054387426,
+        1.7551543491044557,
+        10.894798642673072,
+        61.50952957500169,
+        1905
+      ]
+    },
+    {
+      "base_only": [
+        0.6854301980412588,
+        0.38256166981188267,
+        2.3718625791208168,
+        8.546614950550406,
+        1906
+      ],
+      "second_only": [
+        4.276834023173369,
+        1.7213159608050967,
+        10.683465636325899,
+        59.26112347077541,
+        1906
+      ],
+      "two_stage": [
+        4.518799112238174,
+        1.7559981052783615,
+        10.893760214950438,
+        63.03008131650102,
+        1906
+      ],
+      "folded": [
+        2.0217899836961233,
+        0.9454061609391935,
+        5.862688595946988,
+        27.807823271736336,
+        1906
+      ],
+      "both_signed": [
+        7.034868934108563,
+        3.491394722039926,
+        21.66563425995908,
+        98.03261531611953,
+        1906
+      ],
+      "reverse_parity": [
+        4.535399094418582,
+        1.756099643129048,
+        10.900093616910334,
+        61.03603321087749,
+        1906
+      ]
+    }
+  ],
+  "notes": "Stress test only: preceding corrected half-draconic node kJ/2+lm, sun longitude from frozen 24 qi linear proxy, C fixed winter-based quadrant hump, polarity parity convention not identified with ancient yin/yang, 72 hou counted by equal angle, no exact mansion-distance origin or historical node name determination. Red/yellow sums checked but mansion widths not used to choose anchor phase. Daily extra is hypothetical difference/physical calendar-day count, not actual new 历定分. Exact telescoping and same-anchor zero verified. No modern ephemeris or eclipse classification rerun."
+}
