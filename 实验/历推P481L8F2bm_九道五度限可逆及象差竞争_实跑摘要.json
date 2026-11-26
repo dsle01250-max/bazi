@@ -1,0 +1,113 @@
+{
+  "execution": "Python Fraction core actually executed in current turn; assembled standalone entry not separately executed, Swiss NOT_RUN, CI NOT_RUN",
+  "base_commit": "444a17b3807ce06418f34f5502dac48772efff11",
+  "rates": [
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4
+  ],
+  "acc": [
+    "0",
+    "1/4",
+    "23/48",
+    "11/16",
+    "7/8",
+    "25/24",
+    "19/16",
+    "21/16",
+    "17/12",
+    "3/2"
+  ],
+  "inverse": {
+    "quarter_candidates": [
+      "90",
+      "920446199/10080000",
+      "5093/56",
+      "78577/864"
+    ],
+    "multipliers": [
+      0,
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "tests_per_quarter": [
+      185,
+      195,
+      195,
+      195
+    ],
+    "total": 770,
+    "exact": 770,
+    "slope_bounds_by_abs_multiplier": {
+      "0": [
+        "1",
+        "1"
+      ],
+      "1": [
+        "19/20",
+        "21/20"
+      ],
+      "2": [
+        "9/10",
+        "11/10"
+      ]
+    },
+    "notes": "Candidate cumulative correction rises on first nine five-degree cells, plateaus for q−90, falls on next nine. No claim historical unique phase or sign."
+  },
+  "plateau_candidates": {
+    "solar_quarter": "13246199/10080000",
+    "cross_quarter": "53/56",
+    "offset_quarter": "817/864"
+  },
+  "seasonal": {
+    "preceding_solstice_max": "35/18",
+    "nearest_solstice_max": "1",
+    "max_correction_diff_at_72_integer_hou": "17/6"
+  },
+  "remainder_units": {
+    "common_24": "1/10",
+    "Dayan_20": "1/12",
+    "Korea_12": "1/20"
+  },
+  "layouts": {
+    "equal": {
+      "total": 363.7857142857143,
+      "residual": 0,
+      "peak": 90.94642857142857,
+      "fold_max": 0
+    },
+    "four_D": {
+      "total": 363.7824074074074,
+      "residual": -0.0033068783068783067,
+      "peak": 90.94642857142857,
+      "fold_max": 0
+    },
+    "two_small_2D": {
+      "total": 363.7824074074074,
+      "residual": -0.0033068783068783067,
+      "peak": 91.89203901905138,
+      "fold_max": "73530/78577"
+    },
+    "two_small_D": {
+      "total": 361.8912037037037,
+      "residual": -1.894510582010582,
+      "peak": 91.4217046234371,
+      "fold_max": "73530/156337"
+    },
+    "two_small_old": {
+      "total": 363.78214814814817,
+      "residual": -0.003566137566137566,
+      "peak": 91.89197487751623,
+      "fold_max": "4595310/4911059"
+    }
+  },
+  "notes": "Normalized peak and fold comparison uses common Jdeg domain as diagnostic, not historical stretching. Old Dayan small offset is used against Xuanming Jdeg only as cross-calendar diagnostic. Full 28-mansion width table, initial fractional phase, seasonal folding, signs not locked. No new eclipse or quarter sample rerun."
+}
