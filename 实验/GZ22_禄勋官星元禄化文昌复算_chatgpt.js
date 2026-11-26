@@ -1,0 +1,10 @@
+const S="甲乙丙丁戊己庚辛壬癸",B="子丑寅卯辰巳午未申酉戌亥",A="火孛木金土月水炁计罗",Z="月土火木水计日月罗炁金孛",D="土土木火金水日月水金火木",R="禄暗福耗荫贵刑印囚权",L=[2,3,5,6,5,6,8,9,11,0];
+const h=(y,b)=>(2*(y%5)+2+(b-2+12)%12)%10;
+const raw="火?计日计日罗炁孛月",lu=L.map((b,i)=>[S[i],B[b],A[i],Z[b],D[b]]);
+const O=[7,6,9,8,1,0,3,2,5,4],official=O.map(i=>A[i]).join(""),officialRaw="炁水罗计孛火金木月土",officialYuanRaw="辛?癸壬乙甲丁丙己?";
+const w=L.map((b,y)=>{const j=(b+3)%12;return A[h(y,j)]+Z[j]});
+const obs=[[0,8,"福"],[1,6,"贵"],[2,9,"耗"],[5,7,"囚"],[7,3,"荫"],[8,0,"囚"],[9,2,"印"]];
+const rev=obs.map(([y,f,r])=>({birth:S[y],flow:S[f],star:A[y],wc:w[f],member:w[f].includes(A[y]),role:R[(y-f+10)%10],expected:r,roleMatch:R[(y-f+10)%10]===r}));
+const pairs=[...A].map((p,y)=>[S[y],p,w.flatMap((v,f)=>v.includes(p)?[S[f]+R[(y-f+10)%10]]:[])]);
+const palace=[...B].map((s,b)=>[s,B[(b+2)%12],B[(b+8)%12]]);
+console.log(JSON.stringify({lu,raw,clear:[...raw].filter(x=>x!=="?").length,match:lu.filter((r,i)=>r[3]===raw[i]).length,standard:lu.filter((r,i)=>r[4]===raw[i]).length,coincide:lu.filter(r=>r[2]===r[3]).length,distinctLu:new Set(lu.map(r=>r[3])).size,official,officialMatch:[...official].filter((v,i)=>v===officialRaw[i]).length,officialYuanMatch:O.filter((v,i)=>S[v]===officialYuanRaw[i]).length,officialRoles:O.map((v,i)=>R[(v-i+10)%10]),w,rev,pairs,memberTotal:pairs.reduce((n,p)=>n+p[2].length,0),palace},null,2));
