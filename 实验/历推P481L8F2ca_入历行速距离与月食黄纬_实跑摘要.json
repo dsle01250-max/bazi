@@ -1,0 +1,377 @@
+{
+  "execution": "Actual Python Swiss Ephemeris 2.10.03 Moshier: 3513 opposition roots and 658 global eclipse records, 432 umbral, 225 total. Assembled repo CLI not independently run.",
+  "base": "faff5a3f24dcd2ec2cf0296968a0bfa9e9959c88",
+  "window_order": [
+    -1,
+    0,
+    1,
+    2
+  ],
+  "n": [
+    878,
+    878,
+    878,
+    879
+  ],
+  "catalog": [
+    167,
+    161,
+    161,
+    169
+  ],
+  "vmean": 13.176652815967575,
+  "norm": 1.0015081175898026,
+  "raw_peak": 5.9300804391718716,
+  "conditional_e": 0.04954249551812112,
+  "distance_range": [
+    366151.8253366545,
+    404323.0746142995
+  ],
+  "modern_range": [
+    356364.8658640404,
+    406526.3802422439
+  ],
+  "v_columns": [
+    "MAE_deg_day",
+    "corr"
+  ],
+  "distance_columns": [
+    "MAE_km",
+    "corr"
+  ],
+  "v_all": [
+    [
+      0.4217503708485826,
+      0.9930422932333849
+    ],
+    [
+      0.40039530650318855,
+      0.9920362185236385
+    ]
+  ],
+  "distance_all": [
+    [
+      15969.515449239974,
+      null
+    ],
+    [
+      5494.163281679175,
+      0.9934978452402222
+    ],
+    [
+      26534.604676703562,
+      -0.9937702699189552
+    ]
+  ],
+  "distance_by_window": [
+    [
+      15959.95478953864,
+      5489.035367155194,
+      0.9934958486465746
+    ],
+    [
+      15976.29099267826,
+      5512.016898945275,
+      0.9935003544918869
+    ],
+    [
+      15954.630065031337,
+      5493.540133412365,
+      0.993533409399361
+    ],
+    [
+      15987.165846753214,
+      5482.074495752758,
+      0.9934637857506573
+    ]
+  ],
+  "latitude_columns": [
+    "sine",
+    "equal_raw",
+    "ratio_raw",
+    "equal_shape",
+    "ratio_shape"
+  ],
+  "latitude_MAE": {
+    "all": [
+      0.09526269454495818,
+      0.5684256085921101,
+      0.4699618468181888,
+      0.07824298749929418,
+      0.054994761502659084
+    ],
+    "gate606": [
+      0.05053762501066583,
+      0.13070969489875087,
+      0.09906577619376976,
+      0.05105875020489815,
+      0.04936927905209508
+    ],
+    "umbral432": [
+      0.05188407531460847,
+      0.10559920923595528,
+      0.08339897886612908,
+      0.05254301507245301,
+      0.04924210512419499
+    ]
+  },
+  "thresholds": {
+    "columns": [
+      "phase_angle",
+      "ratio_angle",
+      "sine_beta",
+      "equal_raw_beta",
+      "ratio_raw_beta",
+      "ratio_shape_beta"
+    ],
+    "d2147": [
+      3.381358978655507,
+      3.2338764891140626,
+      0.30305406127149265,
+      0.3548350131451883,
+      0.339462871407109,
+      0.2945215484519595
+    ],
+    "d9737": [
+      15.335296732265743,
+      14.666427276461727,
+      1.3589832970144342,
+      1.5690969621509163,
+      1.502823012561919,
+      1.3038650114349613
+    ]
+  },
+  "geometry_columns": [
+    "U_TP_FP_FN",
+    "T_TP_FP_FN",
+    "P_TP_FP_FN",
+    "mag_MAE",
+    "duration_MAE_min",
+    "duration_bias_min"
+  ],
+  "geometry": {
+    "sine_fixed_mean": [
+      [
+        380,
+        5,
+        52
+      ],
+      [
+        202,
+        13,
+        23
+      ],
+      [
+        626,
+        2,
+        32
+      ],
+      0.05565702433453677,
+      17.915617358855304,
+      -11.78972913202141
+    ],
+    "sine_fixed_table": [
+      [
+        380,
+        5,
+        52
+      ],
+      [
+        202,
+        13,
+        23
+      ],
+      [
+        626,
+        2,
+        32
+      ],
+      0.05565702433453677,
+      18.124625412555538,
+      -11.04394910501128
+    ],
+    "sine_kepler_mean": [
+      [
+        385,
+        2,
+        47
+      ],
+      [
+        202,
+        7,
+        23
+      ],
+      [
+        625,
+        0,
+        33
+      ],
+      0.04888835472211567,
+      21.46227708724136,
+      -10.65764446681321
+    ],
+    "sine_kepler_table": [
+      [
+        385,
+        2,
+        47
+      ],
+      [
+        202,
+        7,
+        23
+      ],
+      [
+        625,
+        0,
+        33
+      ],
+      0.04888835472211567,
+      14.575882782665248,
+      -10.683086668939579
+    ],
+    "sine_kepler_table_project": [
+      [
+        387,
+        2,
+        45
+      ],
+      [
+        203,
+        8,
+        22
+      ],
+      [
+        625,
+        0,
+        33
+      ],
+      0.048094655824489047,
+      14.298464534113778,
+      -10.036534513417745
+    ],
+    "sine_reverse_table": [
+      [
+        376,
+        9,
+        56
+      ],
+      [
+        207,
+        17,
+        18
+      ],
+      [
+        623,
+        4,
+        35
+      ],
+      0.062496101391469834,
+      25.521563547724142,
+      -10.36400263506589
+    ],
+    "equal_raw_kepler_table": [
+      [
+        331,
+        0,
+        101
+      ],
+      [
+        173,
+        0,
+        52
+      ],
+      [
+        595,
+        0,
+        63
+      ],
+      0.1051117055201587,
+      29.481529278456946,
+      -29.03955762404167
+    ],
+    "ratio_raw_kepler_table": [
+      [
+        338,
+        0,
+        94
+      ],
+      [
+        186,
+        0,
+        39
+      ],
+      [
+        603,
+        0,
+        55
+      ],
+      0.08651498510998315,
+      25.66860334515714,
+      -25.02124407279941
+    ],
+    "equal_shape_kepler_table": [
+      [
+        383,
+        2,
+        49
+      ],
+      [
+        200,
+        5,
+        25
+      ],
+      [
+        625,
+        0,
+        33
+      ],
+      0.050688518801614,
+      15.063837607476875,
+      -11.821574757344509
+    ],
+    "ratio_shape_kepler_table": [
+      [
+        399,
+        9,
+        33
+      ],
+      [
+        207,
+        9,
+        18
+      ],
+      [
+        646,
+        8,
+        12
+      ],
+      0.04461854435558946,
+      12.7411919384206,
+      -5.432577714400444
+    ]
+  },
+  "duration_windows": [
+    [
+      15.16025643288476,
+      10.789267318045926,
+      9.550456597011227
+    ],
+    [
+      16.877616402459854,
+      13.187126613762041,
+      12.818135902414141
+    ],
+    [
+      19.952147710611136,
+      16.215072028354633,
+      13.76509253289659
+    ],
+    [
+      19.621633753338084,
+      18.022520833103176,
+      14.794483688288693
+    ]
+  ],
+  "notes": "Earth/moon/sun radii and mean distance, inclination and two-body angular momentum are modern fixed priors, not historical. Latitude reference is Moon latitude PLUS Sun latitude at longitude opposition. Raw six-line table corrected by cumulative closure; quadratic interpolation and direct angle 11/7303 across whole cycle are diagnostic, not original full operator. b=r*sin(beta), local latitude derivative uses phase cosine, not fixed node derivative or tan(beta) from F2bz; baseline re-evaluated and slightly different. Zero durations for missed events retained. No event-specific modern position in geometry predictions. Mean distance from modern constant, not recovered from source. No fit, no new held-out window, no historical attribution."
+}
