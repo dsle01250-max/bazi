@@ -1,0 +1,74 @@
+{
+  "predecessor": "e5e1ef8ba715ddbd207ecec54b1280c8f41d4123",
+  "yearEncoding": {
+    "ordered": 60,
+    "unordered": 47,
+    "alternativeZiOrdered": 60,
+    "alternativeZiUnordered": 48,
+    "standardOrdered": 60,
+    "standardUnordered": 49,
+    "originalExample": "甲子火司天月司地"
+  },
+  "polarity": {
+    "stem": 10,
+    "branch": 6,
+    "yearSame": 30,
+    "altYearSame": 35
+  },
+  "n": 518400,
+  "counts": {
+    "W": {
+      "whole": 74176,
+      "stem": 217692,
+      "branch": 159030,
+      "bothAnywhere": 94767,
+      "either": 281955,
+      "bothDifferentOnly": 20591,
+      "eitherNotWhole": 207779,
+      "yearWhole": 17280,
+      "monthWhole": 43200,
+      "dayWhole": 8640,
+      "hourWhole": 8640,
+      "other3Whole": 58842
+    },
+    "S": {
+      "whole": 58908,
+      "stem": 219780,
+      "branch": 119100,
+      "bothAnywhere": 76910,
+      "either": 261970,
+      "bothDifferentOnly": 18002,
+      "eitherNotWhole": 203062,
+      "yearWhole": 0,
+      "monthWhole": 43200,
+      "dayWhole": 8640,
+      "hourWhole": 8640,
+      "other3Whole": 58908
+    }
+  },
+  "example": {
+    "W": {
+      "target": "己巳",
+      "pillars": [
+        "甲子",
+        "丙子",
+        "辛巳",
+        "己丑"
+      ]
+    },
+    "S": {
+      "target": "丙寅",
+      "pillars": [
+        "甲子",
+        "丙子",
+        "乙丑",
+        "戊寅"
+      ]
+    }
+  },
+  "sampleType": "formal combinations, not calendar-screened",
+  "executed": "V8 core",
+  "CLI": "NOT_RUN",
+  "CI": "NOT_RUN",
+  "E5": "OPEN"
+}
