@@ -1,0 +1,195 @@
+{
+  "execution": "Actual Python analysis, Swiss Ephemeris 2.10.03 Moshier automatic Delta T; 606 roots and bounded minima with 33 point grid each, zero failures. Assembled CLI not separately run.",
+  "base": "ea6e69e27b5f38f341f36865b8455c4af2a49719",
+  "window_order": [
+    -1,
+    0,
+    1,
+    2
+  ],
+  "n": [
+    151,
+    151,
+    152,
+    152
+  ],
+  "day": [
+    62,
+    64,
+    75,
+    70
+  ],
+  "minimum_day_count": 230,
+  "columns": [
+    "shift_vs_topo_root_min",
+    "shift_vs_min_distance_min",
+    "absolute_vs_topo_root_min",
+    "absolute_vs_min_distance_min"
+  ],
+  "day_targets": {
+    "zero": [
+      64.78671767161231,
+      68.99523896855952,
+      70.56950051722382,
+      73.15941446010586
+    ],
+    "original147": [
+      48.78313531001858,
+      53.797040511373865,
+      56.74874221088152,
+      59.47829885607606
+    ],
+    "symmetric": [
+      53.84789164274351,
+      58.60803389379317,
+      61.29920210950488,
+      63.94752134173778
+    ],
+    "reverse": [
+      80.86939451761457,
+      84.8784008456409,
+      85.21540505598502,
+      87.75902005043088
+    ],
+    "half": [
+      56.749887662752585,
+      61.27111946364442,
+      63.44968187729261,
+      66.09088018110428
+    ],
+    "double": [
+      34.20978753941053,
+      40.62525201086879,
+      45.74168390357296,
+      48.833983013083355
+    ],
+    "denom100": [
+      51.310952113935066,
+      56.13828855341885,
+      58.832158148701126,
+      61.55940047558054
+    ],
+    "h_plus2_5": [
+      50.19896102070115,
+      55.117944996524024,
+      57.89763264014382,
+      60.63905016206397
+    ]
+  },
+  "all_targets": {
+    "zero": [
+      56.87682803646468,
+      58.754256001609086,
+      61.148698030795785,
+      62.4869132884732
+    ],
+    "original147": [
+      42.31919966640271,
+      44.31038657352166,
+      47.60606710107462,
+      48.622364545665164
+    ],
+    "symmetric": [
+      42.98408973025815,
+      45.13893751975619,
+      49.82947848128652,
+      50.81421204538333
+    ],
+    "reverse": [
+      93.55131924878346,
+      95.57186228318916,
+      95.82802242590206,
+      97.19325019397063
+    ],
+    "double": [
+      53.25631617759198,
+      56.05359885517674,
+      59.150756162840246,
+      60.28334087664538
+    ]
+  },
+  "day_geocentric_error_min": 30.041033372118026,
+  "day_root_minimum_separation_MAE_min": 18.86994927379258,
+  "day_root_minimum_separation_max_min": 135.4882237315178,
+  "day_shift_corr": [
+    0.9183829392162262,
+    0.8417022602643962
+  ],
+  "all_shift_corr": [
+    0.6605535230646963,
+    0.6337776565104213
+  ],
+  "day_shift_range_min": [
+    -23.666001934257707,
+    43.70561871991583
+  ],
+  "all_shift_range_min": [
+    -60.46179721331529,
+    119.0924671881591
+  ],
+  "window_day_columns": [
+    "geo_error_min",
+    "zero_shift_root_MAE",
+    "147_shift_root_MAE",
+    "double_shift_root_MAE",
+    "root_minimum_MAE",
+    "corr_147_root"
+  ],
+  "window_day": [
+    [
+      37.76338515803218,
+      59.86000591648683,
+      46.267851218861324,
+      34.3405754578144,
+      20.610025474020553,
+      0.8871970078308115
+    ],
+    [
+      30.135183227830566,
+      63.080476591712795,
+      47.21008992178219,
+      34.126657822873746,
+      16.914224257925525,
+      0.8931632915029095
+    ],
+    [
+      25.040867462754253,
+      69.38279169201851,
+      51.762121593735905,
+      34.26940244848357,
+      18.871196012198926,
+      0.9465883081854329
+    ],
+    [
+      28.472476825118065,
+      65.78600347733924,
+      49.257400270305475,
+      34.10607800707962,
+      19.11549457694803,
+      0.9315536331623284
+    ]
+  ],
+  "old_day_147": [
+    48.617968408426144,
+    53.72766550844025,
+    56.23252701792699,
+    59.03265612616913
+  ],
+  "new_day_147": [
+    49.257400270305475,
+    53.9962458769403,
+    58.231017264936646,
+    60.757930123380255
+  ],
+  "day_morning_n": 148,
+  "day_afternoon_n": 123,
+  "day_mean_angle_proxy_min_deg": [
+    0.9495286999401126,
+    0.7797082724345447
+  ],
+  "day_abs_lon_geo_top_deg": [
+    0.30018516684188407,
+    0.4009591760499111
+  ],
+  "notes": "All shifts computed from frozen physical ancient conjunction small remainder, not true civil label or newly restored daily leakage. Comparison with modern geocentric-root offsets separates shift error from absolute prediction, but the ancient small remainder drives predictions. Daylight fixed at original147 proxy, not at minimum (230/606 at minimum). Local minima within ±0.35 days of topocentric longitude root; no actual eclipse maximum or catalog rerun. Factor 2 deliberately diagnostic, not a source-supported replacement. No tuning."
+}
