@@ -1,0 +1,7 @@
+// GZ110 pure algebra and finite exhaustive tests
+const mod=(x,m)=>((x%m)+m)%m,B=b=>Math.min(b,12-b),planet=["月","火","水","木","金","土","日"],dom=["土","土","木","火","金","水","日","月","水","金","火","木"];
+let a=[];
+for(let s of [1,-1])for(let c=0;c<12;c++){let exact=0,partition=0;for(let b=0;b<12;b++){if(planet[B(b)]===dom[mod(s*b+c,12)])exact++;for(let d=0;d<12;d++)if((B(b)===B(d))===(dom[mod(s*b+c,12)]===dom[mod(s*d+c,12)]))partition++;}a.push({s,c,exact,partition});}
+console.log({same:dom.filter((v,b)=>v===planet[B(b)]).length,max:Math.max(...a.map(x=>x.exact)),partitionScores:[...new Set(a.map(x=>x.partition))]});
+console.log(Array.from({length:7},(_,k)=>{let n=0;for(let d=0;d<84;d++)if(B(d%12)===(d+k)%7)n++;return n}));
+for(let p of [0,1]){let pairs=Array.from({length:60},(_,i)=>[i%10,i%12]);console.log({p,unchanged:pairs.filter(([s,b])=>s%2===mod(2-p-b,12)%2).length,offsets:Array.from({length:10},(_,c)=>({c,valid:pairs.filter(([s,b])=>mod(c-s,10)%2===mod(2-p-b,12)%2).length})),lifts:Array.from({length:60},(_,c)=>c).filter(c=>c%12===2-p)});let rows=[];for(let y=0;y<10;y++)for(let m=0;m<12;m++){let b=mod(m+2,12),s=mod(2*y+2+m,10),g=mod(2-p-b,12),mp=mod(g-2,12),sp=mod(2*y+2+mp,10);rows.push({y,m,c:mod(s+sp,10)});}console.log({p,hist:Array.from({length:10},(_,c)=>rows.filter(r=>r.c===c).length),year0:rows.filter(r=>r.y===0).map(r=>r.c)});}
