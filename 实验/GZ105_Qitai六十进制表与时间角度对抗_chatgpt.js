@@ -1,0 +1,10 @@
+// GZ105: time-angle conversion, idealized root sensitivity, Qitai table check.
+const P=365.25,Y=365.2450,M=29.5306,r=P/M,vm=r+P/Y;
+const models=[["月",3844,1,700],["日",8281,2/9,3300]].map(([name,k,c,d])=>({name,dt:k*c/10000,implied:10000/(c*d),predD:10000/(c*r),angular:k/d,timeAngular:k*c*r/10000,ratio:10000/(c*d*r),modernAngle:k/d*360/P,modernTimeAngle:k*c/10000*360/M}));
+const mod=(a,m)=>(a%m+m)%m,q=(x,h,d)=>{let a=mod(x,2*h),u=a%h;return(a<h?1:-1)*u*(h-u)/d};
+let n=0,mae=0,sq=0,max=0,exactMax=0;for(let i=0;i<364;i+=2)for(let m=0;m<248;m+=2){let s=q(i,182,3300),l=q(m,124,700),dt0=(s-l)/r;let lo=-1,hi=1;for(let k=0;k<40;k++){let mid=(lo+hi)/2,f=r*mid+q(m+9*mid,124,700)-q(i+mid,182,3300);if(f>0)hi=mid;else lo=mid}let d=(lo+hi)/2,e=d-dt0;n++;mae+=Math.abs(e);sq+=e*e;max=Math.max(max,Math.abs(e));exactMax=Math.max(exactMax,Math.abs(d))}
+const raw=["0:0","2:3","4:4","6:3","8:0","9:55","11:48","13:39","15:28","17:15","19:0","20:43","22:24","24:3","25:40","27:15","28:48","30:19","31:48","33:15","34:40","36:3","37:24","38:43","40:0","41:15","42:28","43:39","44:48","45:55","47:0","48:3","49:4","50:3","51:0","51:55","52:48","53:39","54:28","55:15","56:0","56:43","57:24","58:3","58:40","59:15","59:48","1:0:19","1:0:48","1:1:15","1:1:40","1:2:3","1:2:24","1:2:43","1:3:0","1:3:15","1:3:28","1:3:39","1:3:48","1:3:55","1:4:0","1:4:3","1:4:4"],table=raw.map((s,i)=>({i,obs:s.split(":").reduce((a,b)=>60*a+Number(b),0),pred:i*(124-i)}));
+const periods=[27.5544,27.5546].map(t=>({t,driftPerCycle:248/9-t,drift155:155*365.25*(248/9-t)/(248/9),drift837:837*365.25*(248/9-t)/(248/9)}));
+const exactAdvance=(9*295306-2480000)/10000,roundedAdvance=(9*(295306-275556))/10000;
+if(table.length!==63||table.some(x=>x.obs!==x.pred)||exactAdvance!==17.7754||roundedAdvance!==17.775||n!==22568)throw Error("GZ105 regression");
+console.log(JSON.stringify({r,vm,models,rootSensitivity:{n,maeMinutes:mae/n*1440,rmseMinutes:Math.sqrt(sq/n)*1440,maxMinutes:max*1440,exactMax},periods,table,exactAdvance,roundedAdvance},null,2));
