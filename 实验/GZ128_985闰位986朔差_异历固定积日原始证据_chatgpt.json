@@ -16144,5 +16144,76 @@
     2081089,
     2081119,
     2081148
-  ]
+  ],
+  "fixedNominal": {
+    "schema": "Actual Python Swiss Ephemeris 2.10.03 Moshier, noon fixed UTC+8, JDN Julian date, geocentric apparent tropical longitude. Pair central -> local. 986 only four shifted months common valid days. 985 normal ninth month common days 1..29; lunar mansion sign comparison uses 30-degree tropical bins, not actual ancient lodges.",
+    "r986": {
+      "n": 117,
+      "shifts": [
+        -1
+      ],
+      "N_same": 58,
+      "same_g": 0,
+      "same_x": 0,
+      "same_w": 0,
+      "moon_range": [
+        -15.104046225666764,
+        -13.050398593769216,
+        -11.785002165899925
+      ],
+      "moon_mae": 13.162291935184763,
+      "sun_range": [
+        -1.018068856825039,
+        -0.9746391682382978,
+        -0.95636005630152
+      ],
+      "phase_range": [
+        -14.085977368841725,
+        -12.03946736146844,
+        -10.771099057727952
+      ],
+      "same_moon_equal30": 65
+    },
+    "r985": {
+      "n": 29,
+      "shifts": [
+        30
+      ],
+      "N_same": 29,
+      "same_g": 0,
+      "same_x": 0,
+      "same_w": 0,
+      "moon_range": [
+        32.639621742411435,
+        35.09378953361772,
+        38.84982745389195
+      ],
+      "moon_mae": 35.43855190955109,
+      "sun_range": [
+        29.905670636317268,
+        30.126967274504437,
+        30.31815267565554
+      ],
+      "phase_range": [
+        2.4912785427666506,
+        5.0586857951012405,
+        8.927565447281324
+      ],
+      "same_moon_equal30": 0
+    },
+    "example985": {
+      "JDN": [
+        2081089,
+        2081119
+      ],
+      "moon": [
+        176.01208184994243,
+        214.6203168066718
+      ],
+      "sun": [
+        179.2500665399157,
+        209.15573717623298
+      ]
+    }
+  }
 }
