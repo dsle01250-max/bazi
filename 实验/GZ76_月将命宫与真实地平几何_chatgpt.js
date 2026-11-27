@@ -31,6 +31,7 @@ const seasons=[0,90,180,270].flatMap(l=>[0,20,40,55].map(phi=>{
 }));
 const models=[0,20,40,55].flatMap(phi=>[0,24].map(o=>sample(phi,o)));
 const ideal=sample(0,0,0);
-const out={models,ideal,seasons,textExample:{m:2,h:10,A:B[mod(14-2-10,12)],B:B[mod(15-2-10,12)]}};
-if(ideal.fixed!==4320||models.some(x=>x.horizonMax>1e-10)||seasons.some(x=>Math.abs(x.riseResidual)>1e-8)||out.textExample.B!=="卯")throw Error("GZ76 regression");
+const offsetBridge=[-30,-15,0,15,24,30].map(o=>{let s=sample(0,o);return {offset:o,A:s.AvFixed,B:s.BvFixed,n:s.n}});
+const out={models,ideal,seasons,offsetBridge,textExample:{m:2,h:10,A:B[mod(14-2-10,12)],B:B[mod(15-2-10,12)]}};
+if(offsetBridge.find(x=>x.offset===-15).A!==4320||offsetBridge.find(x=>x.offset===15).B!==4320||ideal.fixed!==4320||models.some(x=>x.horizonMax>1e-10)||seasons.some(x=>Math.abs(x.riseResidual)>1e-8)||out.textExample.B!=="卯")throw Error("GZ76 regression");
 console.log(JSON.stringify(out,null,2));
