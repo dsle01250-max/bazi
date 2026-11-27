@@ -1,5 +1,6 @@
 # GZ129: actual Python core, consolidated for replay. Use same directory JSON.
 import json
+from itertools import groupby
 from pathlib import Path
 import numpy as np
 import swisseph as swe
@@ -36,10 +37,10 @@ def sweep(x,delta):
             if l<r:ev.extend([(l,1),(r,-1)])
             else:base+=1;ev.extend([(l,1),(r,-1)])
     v=base;lo=hi=v
-    for a,inc in sorted(ev):
-        v+=inc;lo=min(lo,v);hi=max(hi,v)
+    for a,group in groupby(sorted(ev),lambda e:round(e[0],10)):
+        v+=sum(inc for _,inc in group);lo=min(lo,v);hi=max(hi,v)
     assert v==base
-    return lo,hi,len(ev)
+    return lo,hi,len(ev),len({round(a,10) for a,_ in ev})
 for k in [28,420]:
     a=np.arange(n);b=a+k
     delta=wrap(moon[b]-moon[a]);absd=np.abs(delta)
@@ -50,3 +51,5 @@ for k in [28,420]:
         aa=np.array([h3(labels[i],p) for i in a]);bb=np.array([h3(labels[i],p) for i in b]);d3=aa!=bb
         print("policy",p,"H3 same",np.sum(~d3,axis=0),"H1 same H3 diff",np.sum((~changed)[:,None]&d3,axis=0),"H1 diff H3 same",np.sum(changed[:,None]&~d3,axis=0))
     if k==28:print("full phase sweep",sweep(moon[a],delta))
+
+print('historical mean motion', [wrap(13.36875*k*360/C) for k in [28,420]])
