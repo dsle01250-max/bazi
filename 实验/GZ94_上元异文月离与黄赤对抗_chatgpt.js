@@ -1,0 +1,11 @@
+// GZ94 exact integer epoch alternatives; geometric comparison, not ephemeris
+const S=4441372n,D=4441519n,U=12160,mod=(x,m)=>(x%m+m)%m,P=Number(D)/U;
+const a=[26,8,12,10+779.75/3040,17,16,9,16,12,14,11,17,1,10,33,3,15,7,18,18,17,12,9,15,5,5,18,11],names="斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸角亢氐房心尾箕",B=a.map((v,i)=>a.slice(0,i).reduce((x,y)=>x+y,0));
+const epochs=[];for(const N of [96661740n,96961740n])for(const k of [0,206])for(const origin of [54,55]){let n=N+BigInt(k),r=Number(mod(n*S,D))/U,x=(origin+r)%P,i=B.findLastIndex(z=>z<=x);epochs.push({N:String(N),year:724+k,origin,r,x,lodge:names[i],local:x-B[i],day:Number(mod(n*S,60n*BigInt(U)))/U});if(mod(n*S,D)!==mod(-147n*n,D))throw Error("epoch identity")}
+const rate=[917,930,943,956,970,984,1000,1018,1037,1051,1065,1079,1092,1105,1112,1099,1086,1073,1059,1045,1028,1010,992,978,964,950,937,924], raw=[[0,0],[12,5],[24,23],[36,54],[49,22],[62,4],[75,0],[88,12],[101,42],[115,15],[129,2],[143,3],[157,18],[171,46],[186,11],[200,59],[215,18],[229,40],[243,49],[257,44],[271,25],[284,65],[298,11],[311,15],[324,5],[336,57],[349,19],[361,44]];
+let sum=0,errors=[];for(let i=0;i<28;i++){let d=raw[i][0]*76+raw[i][1]-sum;if(d)errors.push([i+1,d]);sum+=rate[i]}if(errors.length)throw Error("lunar table residual");
+const rad=Math.PI/180,eps=23.7*rad,inc=5.145*rad,wrap=x=>((x+180)%360+360)%360-180;
+const exact=(x,e,origin)=>{let a=(x+origin)*rad;return wrap(Math.atan2(Math.sin(a)/Math.cos(e),Math.cos(a))/rad-origin-x)};
+const approx=x=>{let t=x%90,k=Math.floor(t/5),f=t-5*k,s=0;for(let j=0;j<k;j++)s+=(j<9?-(12-j):(4+j-9))*5/120;s+=(k<9?-(12-k):(4+k-9))*f/120;return Math.floor(x/90)%2===0?s:-s};
+let n=0,sq=0,mae=0,max=0,geo=0,lun=0;for(let j=0;j<3600;j++){let x=(j+.5)/10,e=exact(x,eps,270),d=approx(x)-e;n++;sq+=d*d;mae+=Math.abs(d);max=Math.max(max,Math.abs(d));geo=Math.max(geo,Math.abs(e));lun=Math.max(lun,Math.abs(exact(x,inc,0)))}
+console.log(JSON.stringify({epochs,redSum:a.reduce((x,y)=>x+y,0),P,lunar:{exact:28-errors.length,errors,rate,raw},geometry:{n,mae:mae/n,rmse:Math.sqrt(sq/n),max,geo,lun}},null,2));
