@@ -1,0 +1,9 @@
+// GZ97 phase non-injectivity, not an actual planetary ephemeris
+const rates=[["木",15556504],["火",30417536],["土",14745446],["金",22772196],["水",4519184]],U=39000,mod=(x,m)=>(x%m+m)%m,gcd=(a,b)=>b?gcd(b,a%b):a;
+const rows=rates.map(([s,r])=>({s,r,days:r/U,shift60:360*mod(60*U,r)/r,shift420:360*mod(420*U,r)/r,order420:r/gcd(r,420*U)}));
+let checks=0;for(let n=2;n<=70;n++)for(let k=1;k<=n;k++){let a=123,d=-3,sum=0;for(let j=0;j<k;j++)sum+=a+j*d;if(2*sum!==k*(2*a+(k-1)*d))throw Error("sum");checks++}
+function jdn(y,m,d){let a=Math.floor((14-m)/12),Y=y+4800-a,M=m+12*a-3;return d+Math.floor((153*M+2)/5)+365*Y+Math.floor(Y/4)-Math.floor(Y/100)+Math.floor(Y/400)-32045}
+const stems="甲乙丙丁戊己庚辛壬癸",branches="子丑寅卯辰巳午未申酉戌亥",gan=i=>stems[mod(i,10)]+branches[mod(i,12)],rad=Math.PI/180;
+const dates=[[1960,5,28],[2020,5,13]].map(([y,m,d])=>{let J=jdn(y,m,d),T=(J-.5+4/24-2451545)/36525,L=mod(280.46646+36000.76983*T+.0003032*T*T,360),M=mod(357.52911+35999.05029*T-.0001537*T*T,360),C=(1.914602-.004817*T-.000014*T*T)*Math.sin(M*rad)+(.019993-.000101*T)*Math.sin(2*M*rad)+.000289*Math.sin(3*M*rad),lon=mod(L+C,360),year=mod(y-1984,60),mi=Math.floor(mod(lon-315,360)/30),day=mod(J+49,60),hour=6;return {date:[y,m,d],J,lon,monthIndex:mi,pillars:[gan(year),stems[mod((year%10)*2+2+mi,10)]+branches[(2+mi)%12],gan(day),stems[mod((day%10)*2+hour,10)]+branches[hour]]}});
+const delta=dates[1].J-dates[0].J,moonPhase=360*mod(delta*3040,89773)/89773,phase=rates.map(([s,r])=>[s,360*mod(delta*U,r)/r]);
+if(checks!==2484||delta!==21900||dates[0].pillars.join()!==dates[1].pillars.join()||rows.some(r=>r.shift420===0))throw Error("GZ97 regression");console.log(JSON.stringify({rows,checks,dates,delta,moonPhase,phase},null,2));
