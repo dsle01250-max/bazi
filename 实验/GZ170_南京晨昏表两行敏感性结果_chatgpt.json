@@ -1,0 +1,788 @@
+{
+  "changes": [
+    {
+      "i": 82,
+      "raw": 216366,
+      "candidate": 217367,
+      "left": 216715,
+      "right": 218018
+    },
+    {
+      "i": 85,
+      "raw": 219020,
+      "candidate": 219320,
+      "left": 218668,
+      "right": 219972
+    }
+  ],
+  "groups": {
+    "none/floor/mixed/train": {
+      "original": {
+        "regular": 7787,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 1,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7787,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 1,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "noncross": [
+        3,
+        3
+      ],
+      "minDelta": [
+        0.9983479999937117,
+        0.9986689999932423
+      ],
+      "maxDelta": [
+        1.0023020000080578,
+        1.0013309999999933
+      ]
+    },
+    "none/floor/phaseDay/train": {
+      "original": {
+        "regular": 7787,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 1,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7787,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 1,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "noncross": [
+        3,
+        3
+      ],
+      "minDelta": [
+        0.9983479999937117,
+        0.9986689999932423
+      ],
+      "maxDelta": [
+        1.0016520000062883,
+        1.0013299999991432
+      ]
+    },
+    "none/floor/dailyMidnight/train": {
+      "original": {
+        "regular": 7786,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 2,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7786,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 2,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "noncross": [
+        3,
+        3
+      ],
+      "minDelta": [
+        0.9983479999937117,
+        0.9993339999928139
+      ],
+      "maxDelta": [
+        1.0016520000062883,
+        1.000666000007186
+      ]
+    },
+    "none/linear/mixed/train": {
+      "original": {
+        "regular": 7788,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7788,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "noncross": [
+        2,
+        2
+      ],
+      "minDelta": [
+        0.9984050639031921,
+        0.9986784533975879
+      ],
+      "maxDelta": [
+        1.0015714893015684,
+        1.001306483260123
+      ]
+    },
+    "none/linear/phaseDay/train": {
+      "original": {
+        "regular": 7788,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7788,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "noncross": [
+        2,
+        2
+      ],
+      "minDelta": [
+        0.998519953165669,
+        0.9987473249020695
+      ],
+      "maxDelta": [
+        1.0016279644514725,
+        1.001229683170095
+      ]
+    },
+    "none/linear/dailyMidnight/train": {
+      "original": {
+        "regular": 7788,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7788,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "noncross": [
+        2,
+        2
+      ],
+      "minDelta": [
+        0.9984050639031921,
+        0.9993340569490101
+      ],
+      "maxDelta": [
+        1.0015714893015684,
+        1.0006659244390903
+      ]
+    },
+    "none/floor/mixed/holdout": {
+      "original": {
+        "regular": 273669,
+        "crossRegular": 5724,
+        "repeat": 68,
+        "skipNoncross": 61,
+        "skip27": 4584,
+        "skip0": 4,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273669,
+        "crossRegular": 5725,
+        "repeat": 68,
+        "skipNoncross": 61,
+        "skip27": 4583,
+        "skip0": 4,
+        "other": 0
+      },
+      "noncross": [
+        99,
+        99
+      ],
+      "minDelta": [
+        0.9976979999919422,
+        0.9986689999932423
+      ],
+      "maxDelta": [
+        1.0023020000080578,
+        1.0013310000067577
+      ]
+    },
+    "none/floor/phaseDay/holdout": {
+      "original": {
+        "regular": 273667,
+        "crossRegular": 5722,
+        "repeat": 70,
+        "skipNoncross": 61,
+        "skip27": 4585,
+        "skip0": 5,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273668,
+        "crossRegular": 5722,
+        "repeat": 70,
+        "skipNoncross": 60,
+        "skip27": 4585,
+        "skip0": 5,
+        "other": 0
+      },
+      "noncross": [
+        99,
+        99
+      ],
+      "minDelta": [
+        0.9976979999992182,
+        0.9986689999932423
+      ],
+      "maxDelta": [
+        1.0023020000080578,
+        1.0013310000067577
+      ]
+    },
+    "none/floor/dailyMidnight/holdout": {
+      "original": {
+        "regular": 273668,
+        "crossRegular": 5725,
+        "repeat": 68,
+        "skipNoncross": 62,
+        "skip27": 4584,
+        "skip0": 3,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273667,
+        "crossRegular": 5726,
+        "repeat": 68,
+        "skipNoncross": 63,
+        "skip27": 4583,
+        "skip0": 3,
+        "other": 0
+      },
+      "noncross": [
+        99,
+        99
+      ],
+      "minDelta": [
+        0.9983479999937117,
+        0.9993339999928139
+      ],
+      "maxDelta": [
+        1.0016520000062883,
+        1.000666000007186
+      ]
+    },
+    "none/linear/mixed/holdout": {
+      "original": {
+        "regular": 273663,
+        "crossRegular": 5723,
+        "repeat": 70,
+        "skipNoncross": 65,
+        "skip27": 4584,
+        "skip0": 5,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273663,
+        "crossRegular": 5723,
+        "repeat": 70,
+        "skipNoncross": 65,
+        "skip27": 4584,
+        "skip0": 5,
+        "other": 0
+      },
+      "noncross": [
+        103,
+        103
+      ],
+      "minDelta": [
+        0.9979462502778915,
+        0.9986707037605811
+      ],
+      "maxDelta": [
+        1.002272201832966,
+        1.0013293297306518
+      ]
+    },
+    "none/linear/phaseDay/holdout": {
+      "original": {
+        "regular": 273666,
+        "crossRegular": 5722,
+        "repeat": 69,
+        "skipNoncross": 63,
+        "skip27": 4583,
+        "skip0": 7,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273666,
+        "crossRegular": 5722,
+        "repeat": 69,
+        "skipNoncross": 63,
+        "skip27": 4583,
+        "skip0": 7,
+        "other": 0
+      },
+      "noncross": [
+        103,
+        103
+      ],
+      "minDelta": [
+        0.9981151670217514,
+        0.9986957843902928
+      ],
+      "maxDelta": [
+        1.0020933681807946,
+        1.0013027417080593
+      ]
+    },
+    "none/linear/dailyMidnight/holdout": {
+      "original": {
+        "regular": 273665,
+        "crossRegular": 5722,
+        "repeat": 71,
+        "skipNoncross": 62,
+        "skip27": 4585,
+        "skip0": 5,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273665,
+        "crossRegular": 5722,
+        "repeat": 71,
+        "skipNoncross": 62,
+        "skip27": 4585,
+        "skip0": 5,
+        "other": 0
+      },
+      "noncross": [
+        98,
+        98
+      ],
+      "minDelta": [
+        0.9983499538939213,
+        0.9993340019427706
+      ],
+      "maxDelta": [
+        1.001643232499191,
+        1.0006659912469331
+      ]
+    },
+    "india/floor/mixed/train": {
+      "original": {
+        "regular": 7783,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 1,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7783,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 1,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "noncross": [
+        3,
+        3
+      ],
+      "minDelta": [
+        0.9983479999937117,
+        0.9986689999932423
+      ],
+      "maxDelta": [
+        1.0023020000080578,
+        1.0013309999994817
+      ]
+    },
+    "india/floor/phaseDay/train": {
+      "original": {
+        "regular": 7783,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 1,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7783,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 1,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "noncross": [
+        3,
+        3
+      ],
+      "minDelta": [
+        0.9983479999937117,
+        0.9986689999932423
+      ],
+      "maxDelta": [
+        1.0023020000080578,
+        1.0013299999991432
+      ]
+    },
+    "india/floor/dailyMidnight/train": {
+      "original": {
+        "regular": 7782,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 2,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7782,
+        "crossRegular": 159,
+        "repeat": 2,
+        "skipNoncross": 2,
+        "skip27": 131,
+        "skip0": 0,
+        "other": 0
+      },
+      "noncross": [
+        3,
+        3
+      ],
+      "minDelta": [
+        0.9983479999937117,
+        0.9993339999928139
+      ],
+      "maxDelta": [
+        1.0016520000062883,
+        1.000666000007186
+      ]
+    },
+    "india/linear/mixed/train": {
+      "original": {
+        "regular": 7784,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7784,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "noncross": [
+        2,
+        2
+      ],
+      "minDelta": [
+        0.9984050639031921,
+        0.9986748530172918
+      ],
+      "maxDelta": [
+        1.0015716554771643,
+        1.0012991761032026
+      ]
+    },
+    "india/linear/phaseDay/train": {
+      "original": {
+        "regular": 7784,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7784,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "noncross": [
+        2,
+        2
+      ],
+      "minDelta": [
+        0.9984857446252136,
+        0.9987871899356833
+      ],
+      "maxDelta": [
+        1.0016293776525345,
+        1.0012488930733525
+      ]
+    },
+    "india/linear/dailyMidnight/train": {
+      "original": {
+        "regular": 7784,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 7784,
+        "crossRegular": 158,
+        "repeat": 2,
+        "skipNoncross": 0,
+        "skip27": 131,
+        "skip0": 1,
+        "other": 0
+      },
+      "noncross": [
+        2,
+        2
+      ],
+      "minDelta": [
+        0.9984050639031921,
+        0.9993340569490101
+      ],
+      "maxDelta": [
+        1.0015714893015684,
+        1.0006659244390903
+      ]
+    },
+    "india/floor/mixed/holdout": {
+      "original": {
+        "regular": 273674,
+        "crossRegular": 5726,
+        "repeat": 68,
+        "skipNoncross": 63,
+        "skip27": 4580,
+        "skip0": 3,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273674,
+        "crossRegular": 5727,
+        "repeat": 68,
+        "skipNoncross": 63,
+        "skip27": 4579,
+        "skip0": 3,
+        "other": 0
+      },
+      "noncross": [
+        101,
+        101
+      ],
+      "minDelta": [
+        0.9976979999919422,
+        0.9986689999932423
+      ],
+      "maxDelta": [
+        1.0023020000080578,
+        1.0013310000067577
+      ]
+    },
+    "india/floor/phaseDay/holdout": {
+      "original": {
+        "regular": 273672,
+        "crossRegular": 5724,
+        "repeat": 70,
+        "skipNoncross": 63,
+        "skip27": 4581,
+        "skip0": 4,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273673,
+        "crossRegular": 5724,
+        "repeat": 70,
+        "skipNoncross": 62,
+        "skip27": 4581,
+        "skip0": 4,
+        "other": 0
+      },
+      "noncross": [
+        101,
+        101
+      ],
+      "minDelta": [
+        0.9976979999992182,
+        0.9986689999932423
+      ],
+      "maxDelta": [
+        1.0023020000080578,
+        1.0013310000067577
+      ]
+    },
+    "india/floor/dailyMidnight/holdout": {
+      "original": {
+        "regular": 273675,
+        "crossRegular": 5725,
+        "repeat": 68,
+        "skipNoncross": 62,
+        "skip27": 4581,
+        "skip0": 3,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273674,
+        "crossRegular": 5726,
+        "repeat": 68,
+        "skipNoncross": 63,
+        "skip27": 4580,
+        "skip0": 3,
+        "other": 0
+      },
+      "noncross": [
+        100,
+        100
+      ],
+      "minDelta": [
+        0.9983479999937117,
+        0.9993339999928139
+      ],
+      "maxDelta": [
+        1.0016520000062883,
+        1.000666000007186
+      ]
+    },
+    "india/linear/mixed/holdout": {
+      "original": {
+        "regular": 273670,
+        "crossRegular": 5723,
+        "repeat": 70,
+        "skipNoncross": 65,
+        "skip27": 4581,
+        "skip0": 5,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273670,
+        "crossRegular": 5723,
+        "repeat": 70,
+        "skipNoncross": 65,
+        "skip27": 4581,
+        "skip0": 5,
+        "other": 0
+      },
+      "noncross": [
+        104,
+        104
+      ],
+      "minDelta": [
+        0.9979400868760422,
+        0.9986700921945157
+      ],
+      "maxDelta": [
+        1.002174918728997,
+        1.001327477642917
+      ]
+    },
+    "india/linear/phaseDay/holdout": {
+      "original": {
+        "regular": 273674,
+        "crossRegular": 5721,
+        "repeat": 69,
+        "skipNoncross": 62,
+        "skip27": 4582,
+        "skip0": 6,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273674,
+        "crossRegular": 5721,
+        "repeat": 69,
+        "skipNoncross": 62,
+        "skip27": 4582,
+        "skip0": 6,
+        "other": 0
+      },
+      "noncross": [
+        104,
+        104
+      ],
+      "minDelta": [
+        0.9979742669092957,
+        0.9986874158785213
+      ],
+      "maxDelta": [
+        1.0020591377469827,
+        1.0013181057292968
+      ]
+    },
+    "india/linear/dailyMidnight/holdout": {
+      "original": {
+        "regular": 273672,
+        "crossRegular": 5722,
+        "repeat": 71,
+        "skipNoncross": 62,
+        "skip27": 4582,
+        "skip0": 5,
+        "other": 0
+      },
+      "alternative": {
+        "regular": 273672,
+        "crossRegular": 5722,
+        "repeat": 71,
+        "skipNoncross": 62,
+        "skip27": 4582,
+        "skip0": 5,
+        "other": 0
+      },
+      "noncross": [
+        99,
+        99
+      ],
+      "minDelta": [
+        0.9983499538939213,
+        0.9993340019427706
+      ],
+      "maxDelta": [
+        1.001643232499191,
+        1.0006659912469331
+      ]
+    }
+  }
+}
