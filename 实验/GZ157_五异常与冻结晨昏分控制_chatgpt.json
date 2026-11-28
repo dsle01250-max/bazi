@@ -1,0 +1,133 @@
+{
+  "scope": "Derived directly from executed GZ157 summary: frozen clock control for five non-wrap exceptions only, not all annual windows; normal excludes those five, post hoc diagnostic.",
+  "results": {
+    "none": {
+      "normalN": 1089,
+      "normalSkipRMSE": 0.000425893319879246,
+      "normalSkipMax": 0.0039424241802064565,
+      "fiveShareSquared": 0.999999334217592,
+      "twoShareSequentialSquared": 0.8614723034837987,
+      "frozenClockExceptions": [
+        {
+          "N": 0,
+          "Rp": 20.205,
+          "phase": 20,
+          "n": 7,
+          "actualM": 8,
+          "fixedM": 7,
+          "extraMinutes": 7.675277573266612,
+          "u0": 2.9975308024154046,
+          "u1": 10.002860856285729
+        },
+        {
+          "N": 19,
+          "Rp": 20.185,
+          "phase": 9,
+          "n": 7,
+          "actualM": 8,
+          "fixedM": 7,
+          "extraMinutes": 8.202691953774774,
+          "u0": 0.997599408010629,
+          "u1": 8.003295721867417
+        },
+        {
+          "N": 313,
+          "Rp": 20.205,
+          "phase": 48,
+          "n": 8,
+          "actualM": 7,
+          "fixedM": 8,
+          "extraMinutes": -7.484510885551572,
+          "u0": 5.000895601958227,
+          "u1": 12.995698024954372
+        },
+        {
+          "N": 47,
+          "Rp": 20.185,
+          "phase": 33,
+          "n": 8,
+          "actualM": 7,
+          "fixedM": 8,
+          "extraMinutes": -6.376318051479757,
+          "u0": 7.004115758656674,
+          "u1": 14.999687760009813
+        },
+        {
+          "N": 287,
+          "Rp": 20.205,
+          "phase": 30,
+          "n": 8,
+          "actualM": 9,
+          "fixedM": 8,
+          "extraMinutes": 5.704803743865341,
+          "u0": 8.997047979444659,
+          "u1": 17.001009648711232
+        }
+      ]
+    },
+    "india": {
+      "normalN": 1089,
+      "normalSkipRMSE": 0.00034950595547438864,
+      "normalSkipMax": 0.0039424241802064565,
+      "fiveShareSquared": 0.9999995516265232,
+      "twoShareSequentialSquared": 0.8667191328097699,
+      "frozenClockExceptions": [
+        {
+          "N": 0,
+          "Rp": 20.205,
+          "phase": 20,
+          "n": 7,
+          "actualM": 8,
+          "fixedM": 7,
+          "extraMinutes": 7.675277573266612,
+          "u0": 2.9975308024154046,
+          "u1": 10.002860856285729
+        },
+        {
+          "N": 19,
+          "Rp": 20.185,
+          "phase": 9,
+          "n": 7,
+          "actualM": 8,
+          "fixedM": 7,
+          "extraMinutes": 8.202691953774774,
+          "u0": 0.997599408010629,
+          "u1": 8.003295721867417
+        },
+        {
+          "N": 313,
+          "Rp": 20.205,
+          "phase": 48,
+          "n": 8,
+          "actualM": 7,
+          "fixedM": 8,
+          "extraMinutes": -7.484510885551572,
+          "u0": 5.000895601958227,
+          "u1": 12.995698024954372
+        },
+        {
+          "N": 47,
+          "Rp": 20.185,
+          "phase": 33,
+          "n": 8,
+          "actualM": 7,
+          "fixedM": 8,
+          "extraMinutes": -6.376318051479757,
+          "u0": 7.004115758656674,
+          "u1": 14.999687760009813
+        },
+        {
+          "N": 287,
+          "Rp": 20.205,
+          "phase": 30,
+          "n": 8,
+          "actualM": 9,
+          "fixedM": 8,
+          "extraMinutes": 5.704803743865341,
+          "u0": 8.997047979444659,
+          "u1": 17.001009648711232
+        }
+      ]
+    }
+  }
+}
