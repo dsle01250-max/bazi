@@ -1,0 +1,153 @@
+{
+  "rates": [
+    13.176388888888889,
+    24.38149074074074,
+    13.065000000000001,
+    0.053000000000000005
+  ],
+  "periods": [
+    27.321597976177927,
+    29.530597930047875,
+    27.554535017221582
+  ],
+  "closureArcsec": -0.6333333333358837,
+  "results": [
+    {
+      "f": "L",
+      "small": 1327,
+      "large": 2117,
+      "annual": 20667,
+      "source": [
+        1327,
+        2117,
+        20667
+      ],
+      "cycleError": 16,
+      "dayAndYear": {
+        "lo": 790.5833333333334,
+        "hi": 790.5833333333334,
+        "positiveWidth": false,
+        "closedNonempty": true
+      },
+      "dayYearCycle": {
+        "lo": 790.5836233656288,
+        "hi": 790.5833333333334,
+        "positiveWidth": false,
+        "closedNonempty": false
+      },
+      "altNode": null,
+      "rate840": 13.176394786585501,
+      "roundBlockResidual": -5,
+      "resid840": [
+        -105.33333334326744,
+        -224.52685850858688,
+        70.04043316841125
+      ],
+      "cycleResidual": 0.1785714291036129
+    },
+    {
+      "f": "2D",
+      "small": 20824,
+      "large": 687,
+      "annual": 21063,
+      "source": [
+        20824,
+        687,
+        21063
+      ],
+      "cycleError": 3,
+      "dayAndYear": {
+        "lo": 1462.888418079096,
+        "hi": 1462.8912429378531,
+        "positiveWidth": true,
+        "closedNonempty": true
+      },
+      "dayYearCycle": {
+        "lo": 1462.8896152760794,
+        "hi": 1462.8897093406076,
+        "positiveWidth": true,
+        "closedNonempty": true
+      },
+      "altNode": null,
+      "rate840": 24.38149481973205,
+      "roundBlockResidual": -8,
+      "resid840": [
+        -72.85111111402512,
+        -16.900551855564117,
+        -16.84236568212509
+      ],
+      "cycleResidual": 0.28571428544819355
+    },
+    {
+      "f": "A",
+      "small": 1133,
+      "large": 1917,
+      "annual": 18300,
+      "source": [
+        1133,
+        1917,
+        18300
+      ],
+      "cycleError": -3,
+      "dayAndYear": {
+        "lo": 783.8968926553672,
+        "hi": 783.8997175141243,
+        "positiveWidth": true,
+        "closedNonempty": true
+      },
+      "dayYearCycle": {
+        "lo": 783.898645470793,
+        "hi": 783.8987395353213,
+        "positiveWidth": true,
+        "closedNonempty": true
+      },
+      "altNode": null,
+      "rate840": 13.064978488338237,
+      "roundBlockResidual": -5,
+      "resid840": [
+        384.2000000178814,
+        78.07931596040726,
+        null
+      ],
+      "cycleResidual": 0.17857142817229033
+    },
+    {
+      "f": "N",
+      "small": 92,
+      "large": 95,
+      "annual": 1125,
+      "source": [
+        92,
+        95,
+        1125
+      ],
+      "cycleError": 5,
+      "dayAndYear": {
+        "lo": 3.176553672316384,
+        "hi": 3.1666666666666665,
+        "positiveWidth": false,
+        "closedNonempty": false
+      },
+      "dayYearCycle": {
+        "lo": 3.1772646035180134,
+        "hi": 3.1666666666666665,
+        "positiveWidth": false,
+        "closedNonempty": false
+      },
+      "altNode": {
+        "lo": 3.1772646035180134,
+        "hi": 3.1773586680462795,
+        "positiveWidth": true,
+        "closedNonempty": true
+      },
+      "rate840": 0.05295586581919006,
+      "roundBlockResidual": -12,
+      "resid840": [
+        788.2400000001071,
+        null,
+        null
+      ],
+      "cycleResidual": 0.428571428572468
+    }
+  ]
+}
