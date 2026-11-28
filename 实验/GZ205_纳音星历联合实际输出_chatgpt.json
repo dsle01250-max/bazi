@@ -1,0 +1,176 @@
+{
+  "grid": {
+    "n": 720,
+    "alt": {
+      "sameStage": 576,
+      "samePass": 672,
+      "bothPass": 156
+    },
+    "fire": {
+      "sameStage": 576,
+      "samePass": 648,
+      "bothPass": 144
+    },
+    "stem": {
+      "sameStage": 120,
+      "samePass": 488,
+      "bothPass": 64
+    },
+    "byStem": [
+      {
+        "s": 0,
+        "n": 0
+      },
+      {
+        "s": 1,
+        "n": 8
+      },
+      {
+        "s": 2,
+        "n": 24
+      },
+      {
+        "s": 3,
+        "n": 0
+      },
+      {
+        "s": 4,
+        "n": 24
+      },
+      {
+        "s": 5,
+        "n": 4
+      },
+      {
+        "s": 6,
+        "n": 24
+      },
+      {
+        "s": 7,
+        "n": 4
+      },
+      {
+        "s": 8,
+        "n": 24
+      },
+      {
+        "s": 9,
+        "n": 8
+      }
+    ]
+  },
+  "samples": [
+    {
+      "policy": "fixed",
+      "baseRows": 1248,
+      "sameFour": 201,
+      "sameStage": 6,
+      "changedPass": 182,
+      "sameG": 17,
+      "sameGChanged": 15,
+      "witness": {
+        "a": {
+          "j": 2280343,
+          "enc": {
+            "pillars": "辛卯 辛卯 丙申 戊子",
+            "yi": 27,
+            "m": 1,
+            "mb": 3,
+            "g": 10,
+            "d": 32,
+            "weekday": 2,
+            "nayin": 2
+          },
+          "e": "木",
+          "p": "气",
+          "b": "丑",
+          "stage": 2,
+          "ok": false,
+          "direction": 1
+        },
+        "b": {
+          "j": 2302243,
+          "enc": {
+            "pillars": "辛卯 辛卯 丙申 戊子",
+            "yi": 27,
+            "m": 1,
+            "mb": 3,
+            "g": 10,
+            "d": 32,
+            "weekday": 6,
+            "nayin": 2
+          },
+          "e": "木",
+          "p": "气",
+          "b": "亥",
+          "stage": 0,
+          "ok": true,
+          "direction": 1
+        },
+        "g": true
+      },
+      "counts": [
+        19,
+        182,
+        0,
+        0
+      ]
+    },
+    {
+      "policy": "annual",
+      "baseRows": 1248,
+      "sameFour": 201,
+      "sameStage": 6,
+      "changedPass": 182,
+      "sameG": 17,
+      "sameGChanged": 15,
+      "witness": {
+        "a": {
+          "j": 2280343,
+          "enc": {
+            "pillars": "辛卯 辛卯 丙申 戊子",
+            "yi": 27,
+            "m": 1,
+            "mb": 3,
+            "g": 10,
+            "d": 32,
+            "weekday": 2,
+            "nayin": 2
+          },
+          "e": "木",
+          "p": "气",
+          "b": "丑",
+          "stage": 2,
+          "ok": false,
+          "direction": 1
+        },
+        "b": {
+          "j": 2302243,
+          "enc": {
+            "pillars": "辛卯 辛卯 丙申 戊子",
+            "yi": 27,
+            "m": 1,
+            "mb": 3,
+            "g": 10,
+            "d": 32,
+            "weekday": 6,
+            "nayin": 2
+          },
+          "e": "木",
+          "p": "气",
+          "b": "亥",
+          "stage": 0,
+          "ok": true,
+          "direction": 1
+        },
+        "g": true
+      },
+      "counts": [
+        19,
+        182,
+        0,
+        0
+      ]
+    }
+  ]
+}
