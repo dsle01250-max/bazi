@@ -1,0 +1,194 @@
+{
+  "rows": [
+    {
+      "year": "甲",
+      "b": "寅",
+      "F": "丙寅",
+      "H": "丙寅",
+      "nayin": "火",
+      "star": "木",
+      "ordinary": "火",
+      "nextL": "巳",
+      "C": "己"
+    },
+    {
+      "year": "乙",
+      "b": "卯",
+      "F": "己卯",
+      "H": "己卯",
+      "nayin": "土",
+      "star": "月",
+      "ordinary": "土",
+      "nextL": "午",
+      "C": "庚"
+    },
+    {
+      "year": "丙",
+      "b": "巳",
+      "F": "癸巳",
+      "H": "癸巳",
+      "nayin": "水",
+      "star": "罗",
+      "ordinary": "水",
+      "nextL": "子",
+      "C": "辛"
+    },
+    {
+      "year": "丁",
+      "b": "午",
+      "F": "丙午",
+      "H": "丙午",
+      "nayin": "水",
+      "star": "木",
+      "ordinary": "火",
+      "nextL": "巳",
+      "C": "壬"
+    },
+    {
+      "year": "戊",
+      "b": "巳",
+      "F": "丁巳",
+      "H": "丁巳",
+      "nayin": "土",
+      "star": "金",
+      "ordinary": "火",
+      "nextL": "午",
+      "C": "癸"
+    },
+    {
+      "year": "己",
+      "b": "午",
+      "F": "庚午",
+      "H": "庚午",
+      "nayin": "土",
+      "star": "水",
+      "ordinary": "金",
+      "nextL": "申",
+      "C": "甲"
+    },
+    {
+      "year": "庚",
+      "b": "申",
+      "F": "甲申",
+      "H": "甲申",
+      "nayin": "水",
+      "star": "火",
+      "ordinary": "木",
+      "nextL": "寅",
+      "C": "乙"
+    },
+    {
+      "year": "辛",
+      "b": "酉",
+      "F": "丁酉",
+      "H": "丁酉",
+      "nayin": "火",
+      "star": "金",
+      "ordinary": "火",
+      "nextL": "午",
+      "C": "丙"
+    },
+    {
+      "year": "壬",
+      "b": "亥",
+      "F": "辛亥",
+      "H": "辛亥",
+      "nayin": "金",
+      "star": "气",
+      "ordinary": "金",
+      "nextL": "酉",
+      "C": "丁"
+    },
+    {
+      "year": "癸",
+      "b": "子",
+      "F": "甲子",
+      "H": "壬子",
+      "nayin": "金",
+      "star": "火",
+      "ordinary": "木",
+      "nextL": "寅",
+      "C": "戊"
+    }
+  ],
+  "ex": [
+    {
+      "year": "甲",
+      "b": "寅",
+      "expected": "丙",
+      "F": "丙",
+      "H": "丙",
+      "pass": true,
+      "passH": true
+    },
+    {
+      "year": "戊",
+      "b": "巳",
+      "expected": "丁",
+      "F": "丁",
+      "H": "丁",
+      "pass": true,
+      "passH": true
+    },
+    {
+      "year": "戊",
+      "b": "寅",
+      "expected": "甲",
+      "F": "甲",
+      "H": "甲",
+      "pass": true,
+      "passH": true
+    },
+    {
+      "year": "丁",
+      "b": "午",
+      "expected": "丙",
+      "F": "丙",
+      "H": "丙",
+      "pass": true,
+      "passH": true
+    },
+    {
+      "year": "壬",
+      "b": "亥",
+      "expected": "辛",
+      "F": "辛",
+      "H": "辛",
+      "pass": true,
+      "passH": true
+    },
+    {
+      "year": "癸",
+      "b": "子",
+      "expected": "甲",
+      "F": "甲",
+      "H": "壬",
+      "pass": true,
+      "passH": false
+    },
+    {
+      "year": "甲",
+      "b": "申",
+      "expected": "壬",
+      "F": "壬",
+      "H": "壬",
+      "pass": true,
+      "passH": true
+    }
+  ],
+  "summary": {
+    "exF": 7,
+    "exH": 6,
+    "FH": 100,
+    "luFH": 9,
+    "luThree": 4,
+    "sky": 1440,
+    "same": 1440,
+    "before": 1440,
+    "after": 0,
+    "matchMonth": 160,
+    "samePair": 120,
+    "lu": 120,
+    "luNayin": 312
+  }
+}
