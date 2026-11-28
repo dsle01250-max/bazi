@@ -1,0 +1,215 @@
+{
+  "engine": "Actual Python Swiss Ephemeris 2.10.03 Moshier + Brent; same 5720 samples as GZ147",
+  "n": 5720,
+  "modelOrder": [
+    "old",
+    "syzygy_india",
+    "corrected_all_india",
+    "corrected_all_modern"
+  ],
+  "rmse": [
+    1.3638409043063087,
+    0.6771745678375418,
+    0.645315568522788,
+    0.6476795325356581
+  ],
+  "maxError": [
+    3.6634809022751256,
+    1.8938322989938285,
+    1.7820064180685335,
+    1.737707257006889
+  ],
+  "matchColumns": [
+    "mansion_fixed",
+    "mansion_moving",
+    "mansion_historical_rate",
+    "mansion_ra_beta0",
+    "mansion_ra_truebeta",
+    "palace_fixed",
+    "palace_moving",
+    "palace_historical_rate",
+    "palace_ra_beta0",
+    "palace_ra_truebeta"
+  ],
+  "match": [
+    [
+      5258,
+      5247,
+      5235,
+      5127,
+      5252,
+      5508,
+      5496,
+      5509,
+      5461,
+      5522
+    ],
+    [
+      5477,
+      5512,
+      5505,
+      5272,
+      5480,
+      5625,
+      5616,
+      5618,
+      5549,
+      5636
+    ],
+    [
+      5477,
+      5519,
+      5501,
+      5281,
+      5494,
+      5634,
+      5620,
+      5621,
+      5555,
+      5634
+    ],
+    [
+      5478,
+      5516,
+      5499,
+      5280,
+      5493,
+      5630,
+      5620,
+      5620,
+      5551,
+      5635
+    ]
+  ],
+  "distanceBinsDeg": [
+    "0-.25",
+    ".25-.5",
+    ".5-1",
+    "1-2",
+    "2+"
+  ],
+  "mansionBinN": [
+    234,
+    239,
+    383,
+    861,
+    4003
+  ],
+  "mansionBinErrors": [
+    [
+      109,
+      86,
+      106,
+      136,
+      36
+    ],
+    [
+      87,
+      57,
+      55,
+      9,
+      0
+    ],
+    [
+      90,
+      50,
+      54,
+      7,
+      0
+    ],
+    [
+      90,
+      52,
+      55,
+      7,
+      0
+    ]
+  ],
+  "palaceBinN": [
+    105,
+    118,
+    175,
+    362,
+    4960
+  ],
+  "palaceBinErrors": [
+    [
+      49,
+      46,
+      41,
+      67,
+      21
+    ],
+    [
+      50,
+      34,
+      15,
+      5,
+      0
+    ],
+    [
+      47,
+      31,
+      18,
+      4,
+      0
+    ],
+    [
+      46,
+      31,
+      18,
+      5,
+      0
+    ]
+  ],
+  "epochShiftRange": [
+    0.0001233128705392199,
+    4.470399076682643
+  ],
+  "truthLabelChanges": {
+    "mansionEpoch": 988,
+    "palaceEpoch": 410,
+    "mansionRateChoice": 46,
+    "palaceRateChoice": 32,
+    "mansionLatitude": 384,
+    "palaceLatitude": 163,
+    "consistentProjectViolations": 0,
+    "boundViolations": 0
+  },
+  "latitudeRaShift": {
+    "rmse": 0.980120895467318,
+    "max": 2.086206858104447
+  },
+  "betaModels": {
+    "zero": {
+      "beta_rmse": 3.640292429458896,
+      "beta_max": 5.300962895883376,
+      "ra_rmse": 1.2079724667705005,
+      "mansion_match": 5281,
+      "palace_match": 5555
+    },
+    "mean_node": {
+      "beta_rmse": 0.32828089425177714,
+      "beta_max": 0.83285391882148,
+      "ra_rmse": 0.6512745041165452,
+      "mansion_match": 5494,
+      "palace_match": 5633
+    },
+    "node_lunar": {
+      "beta_rmse": 0.14348350785429395,
+      "beta_max": 0.3947489783978303,
+      "ra_rmse": 0.6430475941266128,
+      "mansion_match": 5496,
+      "palace_match": 5637
+    },
+    "true": {
+      "beta_rmse": 0,
+      "beta_max": 0,
+      "ra_rmse": 0.6515885116644355,
+      "mansion_match": 5494,
+      "palace_match": 5634
+    }
+  },
+  "reversedSignBetaRMSE": 7.274341401678338,
+  "scope": "uniform precession sensitivity; historical widths fixed; RA projections of ecliptic boundaries are not actual historical RA mansion boundaries; beta formula is conditional proxy, not historical white-path reconstruction"
+}
