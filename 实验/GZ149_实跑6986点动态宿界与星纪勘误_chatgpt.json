@@ -1,0 +1,272 @@
+{
+  "engine": "Actual Python 3, Swiss Ephemeris 2.10.03 Moshier, scipy Brent, numpy; core executed in current turn",
+  "windows": {
+    "old": [
+      0,
+      19,
+      313,
+      166,
+      319,
+      95,
+      241,
+      47,
+      287
+    ],
+    "new": [
+      62,
+      222
+    ],
+    "versions": 2,
+    "n": [
+      5720,
+      1266,
+      6986
+    ]
+  },
+  "base": {
+    "C": 365.2575,
+    "Rwinter": 78.8,
+    "mansionWidthRMSEOld": 0.003703220771824015,
+    "palaceOldRMSE": 0.3016344087831763,
+    "palaceCorrectedRMSE": 0.007807926290703935,
+    "palaceCorrectedMax": 0.014573066715399818,
+    "starJi": {
+      "wrong": 2.7685,
+      "correct": 3.7685
+    },
+    "oldTruthChanged": 4,
+    "oldPredictionChanged": 11
+  },
+  "modelOrder": [
+    "old",
+    "syzygy_india",
+    "corrected_all_india",
+    "corrected_all_modern"
+  ],
+  "longitudeRMSE": {
+    "old": [
+      1.3638409043063087,
+      0.6771745678375418,
+      0.645315568522788,
+      0.6476795325356581
+    ],
+    "new": [
+      1.4121130024025406,
+      0.6871304767844931,
+      0.6459058341096102,
+      0.6483959937775752
+    ]
+  },
+  "betaRMSE": {
+    "old": 0.14348350785429395,
+    "new": 0.14483613650542895
+  },
+  "comparisonOrder": [
+    "dynamic",
+    "uniform_same_shift",
+    "previous_modern_corrected",
+    "spherical"
+  ],
+  "old": {
+    "n": 5720,
+    "mansion": {
+      "labelChanges": [
+        0,
+        58,
+        66,
+        46
+      ],
+      "match": [
+        5499,
+        5495,
+        5519,
+        5514
+      ]
+    },
+    "palace": {
+      "labelChanges": [
+        0,
+        28,
+        36,
+        16
+      ],
+      "match": [
+        5624,
+        5620,
+        5623,
+        5631
+      ]
+    }
+  },
+  "new": {
+    "n": 1266,
+    "mansion": {
+      "labelChanges": [
+        0,
+        10,
+        12,
+        14
+      ],
+      "match": [
+        1220,
+        1218,
+        1216,
+        1218
+      ]
+    },
+    "palace": {
+      "labelChanges": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "match": [
+        1244,
+        1248,
+        1251,
+        1241
+      ]
+    }
+  },
+  "all": {
+    "n": 6986,
+    "mansion": {
+      "labelChanges": [
+        0,
+        68,
+        78,
+        60
+      ],
+      "match": [
+        6719,
+        6713,
+        6735,
+        6732
+      ],
+      "boundaryRMSE": [
+        0,
+        0.15896916077503254,
+        0.2462853368424447,
+        0.1397293902890027
+      ],
+      "boundaryMax": [
+        0,
+        0.4132575410089885,
+        0.7580423981893887,
+        0.20979507705641254
+      ],
+      "nativeRAZeroBetaChange": 60,
+      "nativeRATrueBetaChange": 462,
+      "nativeRAPredMatch": 6716,
+      "maxWidthChange": 0.20662279906252934
+    },
+    "palace": {
+      "labelChanges": [
+        0,
+        30,
+        38,
+        20
+      ],
+      "match": [
+        6868,
+        6868,
+        6874,
+        6872
+      ],
+      "boundaryRMSE": [
+        0,
+        0.1689729538815327,
+        0.2652125298326321,
+        0.13046064727068835
+      ],
+      "boundaryMax": [
+        0,
+        0.39838178515026357,
+        0.7565169581532132,
+        0.1991424500730261
+      ],
+      "nativeRAZeroBetaChange": 20,
+      "nativeRATrueBetaChange": 184,
+      "nativeRAPredMatch": 6870,
+      "maxWidthChange": 0.3657741164362278
+    },
+    "consistentTransformMismatch": 0,
+    "annualShiftMaxDeg": 4.810447424071866
+  },
+  "centurySensitivity": {
+    "mansion": {
+      "rmse": 0.04778940756758397,
+      "max": 0.10247988263370189,
+      "labelChanges": 12
+    },
+    "palace": {
+      "rmse": 0.04787763276929606,
+      "max": 0.10192182186398213,
+      "labelChanges": 10
+    }
+  },
+  "GZ148PalaceAudit": {
+    "order": [
+      "before",
+      "after"
+    ],
+    "old": {
+      "fixed": [
+        5508,
+        5508
+      ],
+      "modern": [
+        5496,
+        5494
+      ],
+      "historical": [
+        5509,
+        5505
+      ]
+    },
+    "syzygy_india": {
+      "fixed": [
+        5625,
+        5628
+      ],
+      "modern": [
+        5616,
+        5617
+      ],
+      "historical": [
+        5618,
+        5618
+      ]
+    },
+    "corrected_all_india": {
+      "fixed": [
+        5634,
+        5633
+      ],
+      "modern": [
+        5620,
+        5623
+      ],
+      "historical": [
+        5621,
+        5620
+      ]
+    },
+    "corrected_all_modern": {
+      "fixed": [
+        5630,
+        5629
+      ],
+      "modern": [
+        5620,
+        5620
+      ],
+      "historical": [
+        5620,
+        5619
+      ]
+    }
+  },
+  "scope": "conditional common ancient equatorial widths, regenerated P274 table; no historical sky truth, no full white path; saved standalone entry not rerun"
+}
