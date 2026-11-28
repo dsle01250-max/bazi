@@ -1,0 +1,5 @@
+# GZ204 原始证据（2026-11-29）
+- 《五行精纪》卷15 https://zh.wikisource.org/wiki/五行精紀 turn227067view0 L4324–26 禄盈天府；L4347–53 天禄贵神；L4355–58 阎东叟祿堂。卷17 turn872764view0 L4732–49 禄马交驰、飞天禄；原署吾东叟书，L4788 真官署阎东叟书。不得自动校吾为阎。识典清代海虞瞿氏恬裕斋抄本录文 https://www.shidianguji.com/book/7533808921945833506/chapter/1l9qoajj1byge turn644883view2 L13–16 禄马交驰无引名、飞天禄前接玉霄宝鉴，维基则署理愚歌；电子转录对读，不声称原刻图像双校。
+- 《古今图书集成》艺术典568 https://zh.wikisource.org/zh-hans/钦定古今图书集成/博物汇编/艺术典/第568卷 turn218739view0 L362–370、422–438 两套天马地驿及普通支五行，L438 己巳/丁巳，turn360544view0 L918 十二年支双曜表；turn360544view3 L149–179 年干变曜/当生年纳音长生临官帝旺。并读 https://shuyuan.zhiming.life/read/张果星宗/2 turn360544view1 L280–289；https://www.001h.cn/dianji/张果星宗/第1段/ turn485673search0；https://www.diancangwang.cn/xuanxuewushu/86f516880393/dec528ad65e4.html turn485673search3。平行电子本非独立版本。
+- 《星学大成》四库卷1 https://zh.wikisource.org/zh-hans/星学大成_(四库全书本)/卷01 turn227067search3 同样要求禄主在出生年纳音长生临官帝旺。现存文本支持联合输入，不定唐宋传承方向。
+- 复算规则：甲寅年寅命诸家水金、古禄命申遁壬（本水、化计代理计水）、果老己巳→午火、巳马亥水。巳的逆禄干丙/戊取丙由木火表固定，属于同源复核。土支本五行不等于宫主D，D作负控。无天文位置输入，本轮不声称复原宫主实际飞入。
