@@ -1,0 +1,725 @@
+{
+  "scope": "V8 actual numerical experiment; ancient lunar/solar formulas and GZ153 dates regenerated. Ecliptic->red assumes beta=0; white map and stitched offsets are conditional proxies. Direct same-model white path is internal reference, not true Moon. Daily interpolation uses original 28-day rate array, approximate twilight fraction, no exact historical active-quadrant index table. Corrected India shape is modern historical proxy, not original Shoushi.",
+  "nodeRegen": 296,
+  "nodeMax": 1.4210854715202004e-14,
+  "models": {
+    "none": {
+      "fixedGrid": 6986,
+      "segments": 1094,
+      "dailyPoints": 6986,
+      "crossSegments": 292,
+      "tableCrossDays": 255,
+      "oldVsCorrectedCivilDays": 0,
+      "anchorClassSwitch": 0,
+      "tableSelectDifferent": 61,
+      "tableSelectMonthIndexDifferent": 3789,
+      "periodMixed": {
+        "mansion": 5,
+        "palace": 2
+      },
+      "classInvariant": {
+        "mansion": 0,
+        "palace": 0
+      },
+      "wrongBounds": {
+        "mansion": 963,
+        "palace": 385
+      },
+      "oldTableBounds": {
+        "mansion": 16,
+        "palace": 5
+      },
+      "crossClassErrors": {
+        "mansion": 0,
+        "palace": 0
+      },
+      "localMonotonicViolations": 0,
+      "stitchedMonotonicViolations": 0,
+      "invalidLocalDays": 0,
+      "quadrantCrossCounts": [
+        245,
+        253,
+        267,
+        212
+      ],
+      "twoOrMoreQuarterSteps": 0,
+      "offsets": {
+        "n": 296,
+        "rmse": 0.20488255960051097,
+        "max": 0.4126982130266095,
+        "bias": -0.10868853730133589
+      },
+      "jump": {
+        "n": 296,
+        "rmse": 0.021634424524776607,
+        "max": 0.02804618083582432,
+        "bias": 0.011934552073115457
+      },
+      "switchIndexDifference": [],
+      "activeLengths": [],
+      "dailyResidual": {
+        "raw": {
+          "n": 6986,
+          "rmse": 1.1523301906801007,
+          "max": 4.574186966587631,
+          "bias": 0.03881901887593063
+        },
+        "linear": {
+          "n": 6986,
+          "rmse": 1.1680968328761605,
+          "max": 3.1675414491368077,
+          "bias": 0.00660593546471183
+        },
+        "table": {
+          "n": 6986,
+          "rmse": 0.5668325445616543,
+          "max": 1.89644839589465,
+          "bias": 0.029794257566168218
+        },
+        "integral": {
+          "n": 6986,
+          "rmse": 0.5177617668980213,
+          "max": 1.2737237837306739,
+          "bias": -0.0016783522505327433
+        },
+        "shape": {
+          "n": 6986,
+          "rmse": 0.5174604092797975,
+          "max": 1.27758348066623,
+          "bias": -0.001405561453350603
+        },
+        "rawCross": {
+          "n": 1912,
+          "rmse": 1.045084630537665,
+          "max": 4.141710207755554,
+          "bias": 0.05801293999020347
+        },
+        "tableCross": {
+          "n": 1912,
+          "rmse": 0.539270658299875,
+          "max": 1.89644839589465,
+          "bias": 0.12703265933868702
+        },
+        "integralCross": {
+          "n": 1912,
+          "rmse": 0.5232242279961538,
+          "max": 1.2728727973417473,
+          "bias": 0.027335307338466446
+        },
+        "shapeCross": {
+          "n": 1912,
+          "rmse": 0.5229287591222886,
+          "max": 1.2617998439547238,
+          "bias": 0.029054175030988075
+        },
+        "rawNonCross": {
+          "n": 5074,
+          "rmse": 1.1902386757645251,
+          "max": 4.574186966587631,
+          "bias": 0.03158630756917277
+        },
+        "tableNonCross": {
+          "n": 5074,
+          "rmse": 0.5768769970042119,
+          "max": 1.7528302063914503,
+          "bias": -0.006847410583034758
+        },
+        "integralNonCross": {
+          "n": 5074,
+          "rmse": 0.5156883762320831,
+          "max": 1.2737237837306739,
+          "bias": -0.012611367058212314
+        },
+        "shapeNonCross": {
+          "n": 5074,
+          "rmse": 0.51538475835954,
+          "max": 1.27758348066623,
+          "bias": -0.012883491322892538
+        }
+      },
+      "segmentClosure": {
+        "raw": {
+          "n": 1094,
+          "rmse": 1.805287542105096,
+          "max": 4.941150648120439,
+          "bias": 0.033798133531172544
+        },
+        "table": {
+          "n": 1094,
+          "rmse": 1.192481061884392e-14,
+          "max": 2.8012608625272424e-14,
+          "bias": 9.85818493668181e-16
+        },
+        "integral": {
+          "n": 1094,
+          "rmse": 7.978643739404529e-15,
+          "max": 2.8012608625272424e-14,
+          "bias": -6.529447165854179e-16
+        },
+        "shape": {
+          "n": 1094,
+          "rmse": 7.796770414276898e-15,
+          "max": 2.8012608625272424e-14,
+          "bias": -2.1764823886180591e-16
+        }
+      },
+      "classMismatch": {
+        "linear": [
+          529,
+          236
+        ],
+        "table": [
+          260,
+          116
+        ],
+        "integral": [
+          236,
+          113
+        ],
+        "shape": [
+          236,
+          112
+        ]
+      },
+      "crossSamples": 1912,
+      "nonCrossSamples": 5074,
+      "windows": [
+        {
+          "N": 0,
+          "Rp": 20.185,
+          "n": 319,
+          "crossSegments": 13,
+          "crossDays": 11,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 0,
+          "Rp": 20.205,
+          "n": 319,
+          "crossSegments": 13,
+          "crossDays": 11,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 19,
+          "Rp": 20.185,
+          "n": 320,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 19,
+          "Rp": 20.205,
+          "n": 320,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 313,
+          "Rp": 20.185,
+          "n": 319,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 313,
+          "Rp": 20.205,
+          "n": 319,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 166,
+          "Rp": 20.185,
+          "n": 313,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 166,
+          "Rp": 20.205,
+          "n": 313,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 319,
+          "Rp": 20.185,
+          "n": 318,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 319,
+          "Rp": 20.205,
+          "n": 318,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 95,
+          "Rp": 20.185,
+          "n": 319,
+          "crossSegments": 12,
+          "crossDays": 11,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 95,
+          "Rp": 20.205,
+          "n": 319,
+          "crossSegments": 12,
+          "crossDays": 11,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 241,
+          "Rp": 20.185,
+          "n": 319,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 241,
+          "Rp": 20.205,
+          "n": 319,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 47,
+          "Rp": 20.185,
+          "n": 320,
+          "crossSegments": 15,
+          "crossDays": 13,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 47,
+          "Rp": 20.205,
+          "n": 320,
+          "crossSegments": 15,
+          "crossDays": 13,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 287,
+          "Rp": 20.185,
+          "n": 313,
+          "crossSegments": 13,
+          "crossDays": 11,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 287,
+          "Rp": 20.205,
+          "n": 313,
+          "crossSegments": 13,
+          "crossDays": 11,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 62,
+          "Rp": 20.185,
+          "n": 313,
+          "crossSegments": 12,
+          "crossDays": 10,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 62,
+          "Rp": 20.205,
+          "n": 313,
+          "crossSegments": 12,
+          "crossDays": 10,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 222,
+          "Rp": 20.185,
+          "n": 320,
+          "crossSegments": 13,
+          "crossDays": 11,
+          "phaseCivilChanges": 0
+        },
+        {
+          "N": 222,
+          "Rp": 20.205,
+          "n": 320,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 0
+        }
+      ]
+    },
+    "india": {
+      "fixedGrid": 6986,
+      "segments": 1094,
+      "dailyPoints": 6982,
+      "crossSegments": 292,
+      "tableCrossDays": 259,
+      "oldVsCorrectedCivilDays": 89,
+      "anchorClassSwitch": 0,
+      "tableSelectDifferent": 62,
+      "tableSelectMonthIndexDifferent": 3792,
+      "periodMixed": {
+        "mansion": 8,
+        "palace": 2
+      },
+      "classInvariant": {
+        "mansion": 0,
+        "palace": 0
+      },
+      "wrongBounds": {
+        "mansion": 926,
+        "palace": 391
+      },
+      "oldTableBounds": {
+        "mansion": 15,
+        "palace": 3
+      },
+      "crossClassErrors": {
+        "mansion": 0,
+        "palace": 0
+      },
+      "localMonotonicViolations": 0,
+      "stitchedMonotonicViolations": 0,
+      "invalidLocalDays": 0,
+      "quadrantCrossCounts": [
+        244,
+        263,
+        262,
+        213
+      ],
+      "twoOrMoreQuarterSteps": 0,
+      "offsets": {
+        "n": 296,
+        "rmse": 0.2036625638148189,
+        "max": 0.41253707314795046,
+        "bias": -0.10859261125764683
+      },
+      "jump": {
+        "n": 296,
+        "rmse": 0.02152396235515136,
+        "max": 0.028165321728146474,
+        "bias": 0.011872625722059889
+      },
+      "switchIndexDifference": [],
+      "activeLengths": [],
+      "dailyResidual": {
+        "raw": {
+          "n": 6982,
+          "rmse": 1.5115550038799657,
+          "max": 6.011032244043484,
+          "bias": 0.10472533565619063
+        },
+        "linear": {
+          "n": 6982,
+          "rmse": 1.406621868390045,
+          "max": 3.767040688580081,
+          "bias": 0.004632203258300029
+        },
+        "table": {
+          "n": 6982,
+          "rmse": 0.6755865878101888,
+          "max": 2.463195113202097,
+          "bias": 0.03574892388122776
+        },
+        "integral": {
+          "n": 6982,
+          "rmse": 0.6219650971635774,
+          "max": 1.9818877638093304,
+          "bias": -0.003397309233991076
+        },
+        "shape": {
+          "n": 6982,
+          "rmse": 0.5229568405292397,
+          "max": 1.329114303793541,
+          "bias": -0.0017185321000188886
+        },
+        "rawCross": {
+          "n": 1922,
+          "rmse": 1.2948130680782954,
+          "max": 5.35557159091356,
+          "bias": 0.30633687143598193
+        },
+        "tableCross": {
+          "n": 1922,
+          "rmse": 0.6408131031167114,
+          "max": 2.299638531509747,
+          "bias": 0.06810826380286095
+        },
+        "integralCross": {
+          "n": 1922,
+          "rmse": 0.6156149384570457,
+          "max": 1.8799304546842894,
+          "bias": -0.04280933384405216
+        },
+        "shapeCross": {
+          "n": 1922,
+          "rmse": 0.5280467360067632,
+          "max": 1.3240345675347225,
+          "bias": 0.025280338361809682
+        },
+        "rawNonCross": {
+          "n": 5060,
+          "rmse": 1.5861400533883938,
+          "max": 6.011032244043484,
+          "bias": 0.028144827401495303
+        },
+        "tableNonCross": {
+          "n": 5060,
+          "rmse": 0.6883348066593662,
+          "max": 2.463195113202097,
+          "bias": 0.023457490812180164
+        },
+        "integralNonCross": {
+          "n": 5060,
+          "rmse": 0.6243602284334864,
+          "max": 1.9818877638093304,
+          "bias": 0.011573028967696242
+        },
+        "shapeNonCross": {
+          "n": 5060,
+          "rmse": 0.521010454264986,
+          "max": 1.329114303793541,
+          "bias": -0.011973834279393246
+        }
+      },
+      "segmentClosure": {
+        "raw": {
+          "n": 1094,
+          "rmse": 2.3917257826111262,
+          "max": 6.474803145750469,
+          "bias": 0.024442799804713398
+        },
+        "table": {
+          "n": 1094,
+          "rmse": 1.140993597125215e-14,
+          "max": 2.8012608625272424e-14,
+          "bias": 8.961986306074364e-16
+        },
+        "integral": {
+          "n": 1094,
+          "rmse": 7.68091299917017e-15,
+          "max": 2.8012608625272424e-14,
+          "bias": -1.2802837580106178e-17
+        },
+        "shape": {
+          "n": 1094,
+          "rmse": 7.551417063670028e-15,
+          "max": 2.8012608625272424e-14,
+          "bias": -1.7923972612148714e-16
+        }
+      },
+      "classMismatch": {
+        "linear": [
+          607,
+          276
+        ],
+        "table": [
+          270,
+          121
+        ],
+        "integral": [
+          237,
+          121
+        ],
+        "shape": [
+          215,
+          109
+        ]
+      },
+      "crossSamples": 1922,
+      "nonCrossSamples": 5060,
+      "windows": [
+        {
+          "N": 0,
+          "Rp": 20.185,
+          "n": 319,
+          "crossSegments": 13,
+          "crossDays": 10,
+          "phaseCivilChanges": 6
+        },
+        {
+          "N": 0,
+          "Rp": 20.205,
+          "n": 319,
+          "crossSegments": 13,
+          "crossDays": 10,
+          "phaseCivilChanges": 5
+        },
+        {
+          "N": 19,
+          "Rp": 20.185,
+          "n": 320,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 3
+        },
+        {
+          "N": 19,
+          "Rp": 20.205,
+          "n": 320,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 3
+        },
+        {
+          "N": 313,
+          "Rp": 20.185,
+          "n": 319,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 4
+        },
+        {
+          "N": 313,
+          "Rp": 20.205,
+          "n": 319,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 5
+        },
+        {
+          "N": 166,
+          "Rp": 20.185,
+          "n": 312,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 3
+        },
+        {
+          "N": 166,
+          "Rp": 20.205,
+          "n": 312,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 4
+        },
+        {
+          "N": 319,
+          "Rp": 20.185,
+          "n": 318,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 6
+        },
+        {
+          "N": 319,
+          "Rp": 20.205,
+          "n": 318,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 4
+        },
+        {
+          "N": 95,
+          "Rp": 20.185,
+          "n": 318,
+          "crossSegments": 12,
+          "crossDays": 11,
+          "phaseCivilChanges": 1
+        },
+        {
+          "N": 95,
+          "Rp": 20.205,
+          "n": 318,
+          "crossSegments": 12,
+          "crossDays": 11,
+          "phaseCivilChanges": 1
+        },
+        {
+          "N": 241,
+          "Rp": 20.185,
+          "n": 319,
+          "crossSegments": 14,
+          "crossDays": 12,
+          "phaseCivilChanges": 4
+        },
+        {
+          "N": 241,
+          "Rp": 20.205,
+          "n": 319,
+          "crossSegments": 14,
+          "crossDays": 11,
+          "phaseCivilChanges": 5
+        },
+        {
+          "N": 47,
+          "Rp": 20.185,
+          "n": 320,
+          "crossSegments": 15,
+          "crossDays": 14,
+          "phaseCivilChanges": 1
+        },
+        {
+          "N": 47,
+          "Rp": 20.205,
+          "n": 320,
+          "crossSegments": 15,
+          "crossDays": 14,
+          "phaseCivilChanges": 5
+        },
+        {
+          "N": 287,
+          "Rp": 20.185,
+          "n": 313,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 6
+        },
+        {
+          "N": 287,
+          "Rp": 20.205,
+          "n": 313,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 4
+        },
+        {
+          "N": 62,
+          "Rp": 20.185,
+          "n": 313,
+          "crossSegments": 12,
+          "crossDays": 11,
+          "phaseCivilChanges": 5
+        },
+        {
+          "N": 62,
+          "Rp": 20.205,
+          "n": 313,
+          "crossSegments": 12,
+          "crossDays": 11,
+          "phaseCivilChanges": 5
+        },
+        {
+          "N": 222,
+          "Rp": 20.185,
+          "n": 320,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 5
+        },
+        {
+          "N": 222,
+          "Rp": 20.205,
+          "n": 320,
+          "crossSegments": 13,
+          "crossDays": 12,
+          "phaseCivilChanges": 4
+        }
+      ]
+    }
+  }
+}
