@@ -1,0 +1,47 @@
+{
+  "scope": "synthetic node phase / K cosine; old chart extension is comparison reference, not historical observation",
+  "invalid": 0,
+  "changed": {
+    "trunc": 224,
+    "nearest": 93
+  },
+  "E": {
+    "sameSpan": {
+      "n": 3960,
+      "rmse": 0.1414380360887856,
+      "max": 0.1739340676407717
+    },
+    "newOnly": {
+      "n": 3960,
+      "rmse": 0.28287539986498966,
+      "max": 0.34786182544472805
+    },
+    "shared": {
+      "n": 3960,
+      "rmse": 0.02967147817459213,
+      "max": 0.08629942079508518
+    },
+    "sharedTrunc": {
+      "n": 3960,
+      "rmse": 0.02912255537322288,
+      "max": 0.08470279574346053
+    },
+    "sharedNearest": {
+      "n": 3960,
+      "rmse": 0.02912836701535961,
+      "max": 0.08470279574346053
+    }
+  },
+  "stepEffect": {
+    "trunc": {
+      "n": 3960,
+      "rmse": 0.01028303703732627,
+      "max": 0.08566296172510075
+    },
+    "nearest": {
+      "n": 3960,
+      "rmse": 0.006471280324439425,
+      "max": 0.08566296172510075
+    }
+  }
+}
