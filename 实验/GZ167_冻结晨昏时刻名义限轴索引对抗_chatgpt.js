@@ -90,7 +90,7 @@ function audit(result,V,A){
  let err=(sum(skip.slice(0,x.n))-base)*k/1e4;
  endpointChanges+=+(i!==policies.physical(x.u)) + +(j!==policies.physical(x.w));
  coverage+=+covered;hist[flag]=(hist[flag]??0)+1;a.push(err);
- let z={N:x.N,Rp:x.Rp,phase:x.phase,n:x.n,m,flag,c,idx:[i,j],phase:[mod(x.u,T),mod(x.w,T)],err};
+ let z={N:x.N,Rp:x.Rp,phase:x.phase,n:x.n,m,flag,c,idx:[i,j],phaseTime:[mod(x.u,T),mod(x.w,T)],err};
  if(flag!==0&&!c)anomalies.push(z);else ordinaryErrors.push(err);
  if((x.N===19&&x.Rp===20.205&&x.phase===37)||(x.N===241&&x.Rp===20.205&&x.phase===18))old.push(z);
  if(Math.abs(flag)>1)extra.push(z);
