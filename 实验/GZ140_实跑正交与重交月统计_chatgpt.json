@@ -1,0 +1,143 @@
+{
+  "n": 82,
+  "all_nearest_direction": "descending",
+  "epoch_local": 2188925.56,
+  "lon_assumed": 116.5,
+  "normal_step_old": -1.46310256875,
+  "double_step_old": -1.4640804,
+  "difference_old": 0.00097783125,
+  "rows": [
+    {
+      "N": 0,
+      "version": "initial",
+      "count": 14,
+      "rawMAE": 289.82907386532725,
+      "correctedMAE": 107.9838387614378,
+      "implicitMAE": 108.10372125633737,
+      "lonMAE": 1.0245162965502723,
+      "double": [
+        9,
+        9
+      ],
+      "changed": 0,
+      "rawBias": 287.3871180885461,
+      "correctedBias": 63.3658956235087,
+      "correctedMax": 266.22089212316496
+    },
+    {
+      "N": 0,
+      "version": "revised",
+      "count": 14,
+      "rawMAE": 265.12607957961256,
+      "correctedMAE": 96.92285136767669,
+      "implicitMAE": 96.98747551002478,
+      "lonMAE": 1.0245162965503292,
+      "double": [
+        9,
+        9
+      ],
+      "changed": 0,
+      "rawBias": 258.56695808854573,
+      "correctedBias": 10.212472754107958,
+      "correctedMax": 222.7966520861719
+    },
+    {
+      "N": 19,
+      "version": "initial",
+      "count": 14,
+      "rawMAE": 679.832479889332,
+      "correctedMAE": 188.17653471431444,
+      "implicitMAE": 188.37754416429172,
+      "lonMAE": 1.0292558007598782,
+      "double": [
+        8,
+        9
+      ],
+      "changed": 1,
+      "rawBias": 679.832479889332,
+      "correctedBias": 118.32948890951229,
+      "correctedMax": 416.368962055858
+    },
+    {
+      "N": 19,
+      "version": "revised",
+      "count": 14,
+      "rawMAE": 651.0123198884269,
+      "correctedMAE": 178.46473854056967,
+      "implicitMAE": 178.65084904615028,
+      "lonMAE": 1.0292558007590986,
+      "double": [
+        8,
+        9
+      ],
+      "changed": 1,
+      "rawBias": 651.0123198884269,
+      "correctedBias": 88.5770275784619,
+      "correctedMax": 398.2924889138667
+    },
+    {
+      "N": 313,
+      "version": "initial",
+      "count": 13,
+      "rawMAE": 680.4196263699291,
+      "correctedMAE": 195.81523119042126,
+      "implicitMAE": 196.4496882014478,
+      "lonMAE": 1.0616660316622568,
+      "double": [
+        11,
+        11
+      ],
+      "changed": 0,
+      "rawBias": 680.4196263699291,
+      "correctedBias": 121.80374422146437,
+      "correctedMax": 416.0135919833556
+    },
+    {
+      "N": 313,
+      "version": "revised",
+      "count": 13,
+      "rawMAE": 651.5994663781917,
+      "correctedMAE": 189.61056773461257,
+      "implicitMAE": 189.9762042479303,
+      "lonMAE": 1.0631965385289823,
+      "double": [
+        11,
+        11
+      ],
+      "changed": 0,
+      "rawBias": 651.5994663781917,
+      "correctedBias": 97.27198062697425,
+      "correctedMax": 397.0580721879378
+    }
+  ],
+  "initial_double_mean_julian": [
+    [
+      "1281-08-17",
+      "1281-09-13"
+    ],
+    [
+      "1300-07-20",
+      "1300-08-16"
+    ],
+    [
+      "1594-10-06",
+      "1594-11-02"
+    ]
+  ],
+  "corrected_switch_N19": {
+    "initial": [
+      1300,
+      8,
+      15,
+      20.98788108676672
+    ],
+    "revised": [
+      1300,
+      8,
+      15,
+      20.566606666892767
+    ]
+  },
+  "allEvents": "regenerate by script; summary only",
+  "ci": "NOT_RUN"
+}
