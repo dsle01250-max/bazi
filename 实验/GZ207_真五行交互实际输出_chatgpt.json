@@ -1,0 +1,424 @@
+{
+  "self": [
+    {
+      "s": "甲",
+      "c": "己",
+      "L": "午",
+      "legal": true,
+      "ordinary": "木",
+      "hua": "土",
+      "star": "火",
+      "physical": "火",
+      "P": "子",
+      "Plegal": true,
+      "stemAtL": "庚"
+    },
+    {
+      "s": "乙",
+      "c": "庚",
+      "L": "申",
+      "legal": false,
+      "ordinary": "木",
+      "hua": "金",
+      "star": "孛",
+      "physical": "水",
+      "P": "辰",
+      "Plegal": false,
+      "stemAtL": "甲"
+    },
+    {
+      "s": "丙",
+      "c": "辛",
+      "L": "酉",
+      "legal": false,
+      "ordinary": "火",
+      "hua": "水",
+      "star": "木",
+      "physical": "木",
+      "P": "酉",
+      "Plegal": false,
+      "stemAtL": "丁"
+    },
+    {
+      "s": "丁",
+      "c": "壬",
+      "L": "亥",
+      "legal": true,
+      "ordinary": "火",
+      "hua": "木",
+      "star": "金",
+      "physical": "金",
+      "P": "巳",
+      "Plegal": true,
+      "stemAtL": "辛"
+    },
+    {
+      "s": "戊",
+      "c": "癸",
+      "L": "子",
+      "legal": true,
+      "ordinary": "土",
+      "hua": "火",
+      "star": "土",
+      "physical": "土",
+      "P": "申",
+      "Plegal": true,
+      "stemAtL": "甲"
+    },
+    {
+      "s": "己",
+      "c": "甲",
+      "L": "寅",
+      "legal": false,
+      "ordinary": "土",
+      "hua": "土",
+      "star": "月",
+      "physical": "水",
+      "P": "寅",
+      "Plegal": false,
+      "stemAtL": "丙"
+    },
+    {
+      "s": "庚",
+      "c": "乙",
+      "L": "卯",
+      "legal": false,
+      "ordinary": "金",
+      "hua": "金",
+      "star": "水",
+      "physical": "水",
+      "P": "亥",
+      "Plegal": false,
+      "stemAtL": "己"
+    },
+    {
+      "s": "辛",
+      "c": "丙",
+      "L": "巳",
+      "legal": true,
+      "ordinary": "金",
+      "hua": "水",
+      "star": "气",
+      "physical": "木",
+      "P": "卯",
+      "Plegal": true,
+      "stemAtL": "癸"
+    },
+    {
+      "s": "壬",
+      "c": "丁",
+      "L": "午",
+      "legal": true,
+      "ordinary": "水",
+      "hua": "木",
+      "star": "计",
+      "physical": "土",
+      "P": "戌",
+      "Plegal": true,
+      "stemAtL": "丙"
+    },
+    {
+      "s": "癸",
+      "c": "戊",
+      "L": "巳",
+      "legal": true,
+      "ordinary": "水",
+      "hua": "火",
+      "star": "罗",
+      "physical": "火",
+      "P": "丑",
+      "Plegal": true,
+      "stemAtL": "丁"
+    }
+  ],
+  "sourceSelf": [
+    "壬午",
+    "丁亥",
+    "戊子",
+    "甲午",
+    "辛巳",
+    "癸巳"
+  ],
+  "predSelf": [
+    "甲午",
+    "丁亥",
+    "戊子",
+    "辛巳",
+    "壬午",
+    "癸巳"
+  ],
+  "predP": [
+    "甲子",
+    "丁巳",
+    "戊申",
+    "辛卯",
+    "壬戌",
+    "癸丑"
+  ],
+  "selfHit": 6,
+  "pSelfHit": 0,
+  "examples": [
+    {
+      "a": "辛亥",
+      "b": "丁巳",
+      "left": true,
+      "right": true,
+      "pLeft": false,
+      "pRight": false,
+      "leftH": "水",
+      "rightH": "木"
+    },
+    {
+      "a": "丁巳",
+      "b": "癸亥",
+      "left": true,
+      "right": true,
+      "pLeft": false,
+      "pRight": false,
+      "leftH": "木",
+      "rightH": "火"
+    },
+    {
+      "a": "戊午",
+      "b": "壬子",
+      "left": true,
+      "right": true,
+      "pLeft": false,
+      "pRight": false,
+      "leftH": "火",
+      "rightH": "木"
+    },
+    {
+      "a": "丙申",
+      "b": "乙酉",
+      "left": true,
+      "right": true,
+      "pLeft": true,
+      "pRight": false,
+      "leftH": "水",
+      "rightH": "金"
+    },
+    {
+      "a": "庚寅",
+      "b": "己卯",
+      "left": true,
+      "right": true,
+      "pLeft": false,
+      "pRight": true,
+      "leftH": "金",
+      "rightH": "土"
+    }
+  ],
+  "pp": [
+    {
+      "pair": "甲己",
+      "ordinary": [
+        "木",
+        "土"
+      ],
+      "hua": "土",
+      "stars": [
+        "火",
+        "月"
+      ],
+      "physical": [
+        "火",
+        "水"
+      ],
+      "starSame": false,
+      "bothMatchH": false
+    },
+    {
+      "pair": "乙庚",
+      "ordinary": [
+        "木",
+        "金"
+      ],
+      "hua": "金",
+      "stars": [
+        "孛",
+        "水"
+      ],
+      "physical": [
+        "水",
+        "水"
+      ],
+      "starSame": true,
+      "bothMatchH": false
+    },
+    {
+      "pair": "丙辛",
+      "ordinary": [
+        "火",
+        "金"
+      ],
+      "hua": "水",
+      "stars": [
+        "木",
+        "气"
+      ],
+      "physical": [
+        "木",
+        "木"
+      ],
+      "starSame": true,
+      "bothMatchH": false
+    },
+    {
+      "pair": "丁壬",
+      "ordinary": [
+        "火",
+        "水"
+      ],
+      "hua": "木",
+      "stars": [
+        "金",
+        "计"
+      ],
+      "physical": [
+        "金",
+        "土"
+      ],
+      "starSame": false,
+      "bothMatchH": false
+    },
+    {
+      "pair": "戊癸",
+      "ordinary": [
+        "土",
+        "水"
+      ],
+      "hua": "火",
+      "stars": [
+        "土",
+        "罗"
+      ],
+      "physical": [
+        "土",
+        "火"
+      ],
+      "starSame": false,
+      "bothMatchH": false
+    }
+  ],
+  "rules": [
+    {
+      "s": "甲",
+      "n": 360,
+      "lf": "午",
+      "neighbors": [
+        "未",
+        "戌",
+        "寅"
+      ],
+      "counts": {
+        "direct": 115,
+        "half": 140,
+        "fallback": 35,
+        "ordinary": 70
+      }
+    },
+    {
+      "s": "乙",
+      "n": 360,
+      "lf": "申",
+      "neighbors": [
+        "巳",
+        "子",
+        "辰"
+      ],
+      "counts": {
+        "direct": 60,
+        "half": 115,
+        "fallback": 74,
+        "ordinary": 111
+      }
+    }
+  ],
+  "cross": {
+    "n": 3600,
+    "both": 26,
+    "direct": 360,
+    "bothAndDirect": 2,
+    "bothAndNotDirect": 24,
+    "atLeastOne": 574,
+    "bothP": 26,
+    "bothPAndL": 2
+  },
+  "physicalH": 1,
+  "ordinaryPhysical": 1,
+  "allF": [
+    {
+      "b": "子",
+      "H": 0,
+      "physical": 4,
+      "partner": 1
+    },
+    {
+      "b": "丑",
+      "H": 0,
+      "physical": 0,
+      "partner": 1
+    },
+    {
+      "b": "寅",
+      "H": 0,
+      "physical": 4,
+      "partner": 1
+    },
+    {
+      "b": "卯",
+      "H": 0,
+      "physical": 0,
+      "partner": 1
+    },
+    {
+      "b": "辰",
+      "H": 10,
+      "physical": 2,
+      "partner": 1
+    },
+    {
+      "b": "巳",
+      "H": 10,
+      "physical": 0,
+      "partner": 1
+    },
+    {
+      "b": "午",
+      "H": 0,
+      "physical": 2,
+      "partner": 1
+    },
+    {
+      "b": "未",
+      "H": 0,
+      "physical": 2,
+      "partner": 1
+    },
+    {
+      "b": "申",
+      "H": 0,
+      "physical": 2,
+      "partner": 1
+    },
+    {
+      "b": "酉",
+      "H": 0,
+      "physical": 0,
+      "partner": 1
+    },
+    {
+      "b": "戌",
+      "H": 0,
+      "physical": 0,
+      "partner": 1
+    },
+    {
+      "b": "亥",
+      "H": 0,
+      "physical": 8,
+      "partner": 1
+    }
+  ]
+}
