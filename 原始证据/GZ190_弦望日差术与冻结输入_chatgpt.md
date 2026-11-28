@@ -1,0 +1,4 @@
+# GZ190 原始证据与冻结输入｜弦望算子及月离日差
+作者 ChatGPT-Web｜2026-11-29｜前驱 0a07d69755194f7a29a205c1c1a79ad2ef104c19
+本轮实际web复核《明史》35 https://www.hanyuguoxue.com/book/mingshi/35 (turn776977search0)、四库电子本 https://skqs.dazhishi.com/show_bzyaoeeqyg.html (turn776977search9)、《元史》54识典 https://www.shidianguji.com/book/NGJ89241199901360921981/chapter/1lv5bw76w75lf (turn776977search6)。文本支持相距度减原转积度、除相距日为日差、逐日加减原转定度生成晨昏宿次；不证明本轮候选的相位分母、取日规则或赤白映射已获原刻认证。只查电子文本，不分析搜索结果中的PDF，不声称原墨双校。
+输入沿用GZ183的48月相日期、GZ184的1531年13朔辰刻二手转录、GZ187八段20宿度暂读及GZ188五月三粗时辰；无新增原刻数字、非独立留出。GZ189 M续定为接口基线，冻结GZ177原JS与GZ189包装。历史晨分W/B为旧条件候选，日出=晨分+.025日，取定相夜半所在日的插值表；不是已取1531实际大统立成。源blob与实际输出见实验JSON。
