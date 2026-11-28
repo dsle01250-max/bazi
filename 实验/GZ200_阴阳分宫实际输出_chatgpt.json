@@ -1,0 +1,826 @@
+{
+  "p": [
+    {
+      "stem": "甲",
+      "branch": "寅",
+      "lord": "木",
+      "star": "火",
+      "a": "火",
+      "reflected": "亥",
+      "reflectStar": "孛",
+      "reflectedIndex": 1,
+      "beforeIndex": 5,
+      "oppositeIndex": 9
+    },
+    {
+      "stem": "乙",
+      "branch": "亥",
+      "lord": "木",
+      "star": "孛",
+      "a": "孛",
+      "reflected": "寅",
+      "reflectStar": "火",
+      "reflectedIndex": 0,
+      "beforeIndex": 2,
+      "oppositeIndex": 8
+    },
+    {
+      "stem": "丙",
+      "branch": "卯",
+      "lord": "火",
+      "star": "木",
+      "a": "木",
+      "reflected": "戌",
+      "reflectStar": "金",
+      "reflectedIndex": 3,
+      "beforeIndex": 1,
+      "oppositeIndex": 7
+    },
+    {
+      "stem": "丁",
+      "branch": "戌",
+      "lord": "火",
+      "star": "金",
+      "a": "金",
+      "reflected": "卯",
+      "reflectStar": "木",
+      "reflectedIndex": 2,
+      "beforeIndex": 6,
+      "oppositeIndex": 6
+    },
+    {
+      "stem": "戊",
+      "branch": "丑",
+      "lord": "土",
+      "star": "土",
+      "a": "土",
+      "reflected": "子",
+      "reflectStar": "月",
+      "reflectedIndex": 5,
+      "beforeIndex": 4,
+      "oppositeIndex": -1
+    },
+    {
+      "stem": "己",
+      "branch": "子",
+      "lord": "土",
+      "star": "月",
+      "a": "月",
+      "reflected": "丑",
+      "reflectStar": "土",
+      "reflectedIndex": 4,
+      "beforeIndex": 0,
+      "oppositeIndex": -1
+    },
+    {
+      "stem": "庚",
+      "branch": "辰",
+      "lord": "金",
+      "star": "水",
+      "a": "水",
+      "reflected": "酉",
+      "reflectStar": "气",
+      "reflectedIndex": 7,
+      "beforeIndex": 3,
+      "oppositeIndex": 3
+    },
+    {
+      "stem": "辛",
+      "branch": "酉",
+      "lord": "金",
+      "star": "气",
+      "a": "气",
+      "reflected": "辰",
+      "reflectStar": "水",
+      "reflectedIndex": 6,
+      "beforeIndex": 8,
+      "oppositeIndex": 2
+    },
+    {
+      "stem": "壬",
+      "branch": "巳",
+      "lord": "水",
+      "star": "计",
+      "a": "计",
+      "reflected": "申",
+      "reflectStar": "罗",
+      "reflectedIndex": 9,
+      "beforeIndex": 7,
+      "oppositeIndex": 1
+    },
+    {
+      "stem": "癸",
+      "branch": "申",
+      "lord": "水",
+      "star": "罗",
+      "a": "罗",
+      "reflected": "巳",
+      "reflectStar": "计",
+      "reflectedIndex": 8,
+      "beforeIndex": -1,
+      "oppositeIndex": 0
+    }
+  ],
+  "graph": [
+    {
+      "stem": "甲",
+      "star": "火",
+      "yinYang": "孛",
+      "combine": "月",
+      "gen": [
+        "木",
+        "金"
+      ],
+      "control": [
+        "土",
+        "月"
+      ],
+      "physicalFamily": "火",
+      "transformedElement": "木"
+    },
+    {
+      "stem": "乙",
+      "star": "孛",
+      "yinYang": "火",
+      "combine": "水",
+      "gen": [
+        "木",
+        "金"
+      ],
+      "control": [
+        "土",
+        "月"
+      ],
+      "physicalFamily": "水",
+      "transformedElement": "木"
+    },
+    {
+      "stem": "丙",
+      "star": "木",
+      "yinYang": "金",
+      "combine": "气",
+      "gen": [
+        "土",
+        "月"
+      ],
+      "control": [
+        "水",
+        "气"
+      ],
+      "physicalFamily": "木",
+      "transformedElement": "火"
+    },
+    {
+      "stem": "丁",
+      "star": "金",
+      "yinYang": "木",
+      "combine": "计",
+      "gen": [
+        "土",
+        "月"
+      ],
+      "control": [
+        "水",
+        "气"
+      ],
+      "physicalFamily": "金",
+      "transformedElement": "火"
+    },
+    {
+      "stem": "戊",
+      "star": "土",
+      "yinYang": "月",
+      "combine": "罗",
+      "gen": [
+        "水",
+        "气"
+      ],
+      "control": [
+        "计",
+        "罗"
+      ],
+      "physicalFamily": "土",
+      "transformedElement": "土"
+    },
+    {
+      "stem": "己",
+      "star": "月",
+      "yinYang": "土",
+      "combine": "火",
+      "gen": [
+        "水",
+        "气"
+      ],
+      "control": [
+        "计",
+        "罗"
+      ],
+      "physicalFamily": "水",
+      "transformedElement": "土"
+    },
+    {
+      "stem": "庚",
+      "star": "水",
+      "yinYang": "气",
+      "combine": "孛",
+      "gen": [
+        "计",
+        "罗"
+      ],
+      "control": [
+        "火",
+        "孛"
+      ],
+      "physicalFamily": "水",
+      "transformedElement": "金"
+    },
+    {
+      "stem": "辛",
+      "star": "气",
+      "yinYang": "水",
+      "combine": "木",
+      "gen": [
+        "计",
+        "罗"
+      ],
+      "control": [
+        "火",
+        "孛"
+      ],
+      "physicalFamily": "木",
+      "transformedElement": "金"
+    },
+    {
+      "stem": "壬",
+      "star": "计",
+      "yinYang": "罗",
+      "combine": "金",
+      "gen": [
+        "火",
+        "孛"
+      ],
+      "control": [
+        "木",
+        "金"
+      ],
+      "physicalFamily": "土",
+      "transformedElement": "水"
+    },
+    {
+      "stem": "癸",
+      "star": "罗",
+      "yinYang": "计",
+      "combine": "土",
+      "gen": [
+        "火",
+        "孛"
+      ],
+      "control": [
+        "木",
+        "金"
+      ],
+      "physicalFamily": "火",
+      "transformedElement": "水"
+    }
+  ],
+  "reflections": [
+    {
+      "h": 0,
+      "v": [
+        5,
+        2,
+        1,
+        6,
+        4,
+        0,
+        3,
+        8,
+        7,
+        -1
+      ],
+      "valid": 9,
+      "commuteN": 0,
+      "commuteC": 2,
+      "genEdges": 2,
+      "controlEdges": 2
+    },
+    {
+      "h": 1,
+      "v": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6,
+        9,
+        8
+      ],
+      "valid": 10,
+      "commuteN": 10,
+      "commuteC": 0,
+      "genEdges": 20,
+      "controlEdges": 20
+    }
+  ],
+  "pairs": {
+    "yinYang": [
+      {
+        "stems": "甲乙",
+        "stars": "火孛",
+        "samePhysical": false,
+        "sameTransformed": true,
+        "palacePair": "寅亥"
+      },
+      {
+        "stems": "丙丁",
+        "stars": "木金",
+        "samePhysical": false,
+        "sameTransformed": true,
+        "palacePair": "卯戌"
+      },
+      {
+        "stems": "戊己",
+        "stars": "土月",
+        "samePhysical": false,
+        "sameTransformed": true,
+        "palacePair": "丑子"
+      },
+      {
+        "stems": "庚辛",
+        "stars": "水气",
+        "samePhysical": false,
+        "sameTransformed": true,
+        "palacePair": "辰酉"
+      },
+      {
+        "stems": "壬癸",
+        "stars": "计罗",
+        "samePhysical": false,
+        "sameTransformed": true,
+        "palacePair": "巳申"
+      }
+    ],
+    "fiveCombine": [
+      {
+        "stems": "甲己",
+        "stars": "火月",
+        "samePhysical": false,
+        "sameTransformed": false,
+        "palacePair": "寅子"
+      },
+      {
+        "stems": "乙庚",
+        "stars": "孛水",
+        "samePhysical": true,
+        "sameTransformed": false,
+        "palacePair": "亥辰"
+      },
+      {
+        "stems": "丙辛",
+        "stars": "木气",
+        "samePhysical": true,
+        "sameTransformed": false,
+        "palacePair": "卯酉"
+      },
+      {
+        "stems": "丁壬",
+        "stars": "金计",
+        "samePhysical": false,
+        "sameTransformed": false,
+        "palacePair": "戌巳"
+      },
+      {
+        "stems": "戊癸",
+        "stars": "土罗",
+        "samePhysical": false,
+        "sameTransformed": false,
+        "palacePair": "丑申"
+      }
+    ],
+    "opposite": [
+      {
+        "stems": "甲癸",
+        "stars": "火罗",
+        "samePhysical": true,
+        "sameTransformed": false,
+        "palacePair": "寅申"
+      },
+      {
+        "stems": "乙壬",
+        "stars": "孛计",
+        "samePhysical": false,
+        "sameTransformed": false,
+        "palacePair": "亥巳"
+      },
+      {
+        "stems": "丙辛",
+        "stars": "木气",
+        "samePhysical": true,
+        "sameTransformed": false,
+        "palacePair": "卯酉"
+      },
+      {
+        "stems": "丁庚",
+        "stars": "金水",
+        "samePhysical": false,
+        "sameTransformed": false,
+        "palacePair": "戌辰"
+      }
+    ]
+  },
+  "pairNonCommute": 10,
+  "groupSize": 10,
+  "productOrder": 5,
+  "orient": [
+    {
+      "m": 0,
+      "match": 10,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 10
+    },
+    {
+      "m": 1,
+      "match": 8,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 8
+    },
+    {
+      "m": 2,
+      "match": 8,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 8
+    },
+    {
+      "m": 3,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 4,
+      "match": 8,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 8
+    },
+    {
+      "m": 5,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 6,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 7,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 8,
+      "match": 8,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 8
+    },
+    {
+      "m": 9,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 10,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 11,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 12,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 13,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 14,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 15,
+      "match": 2,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 2
+    },
+    {
+      "m": 16,
+      "match": 8,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 8
+    },
+    {
+      "m": 17,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 18,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 19,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 20,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 21,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 22,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 23,
+      "match": 2,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 2
+    },
+    {
+      "m": 24,
+      "match": 6,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 6
+    },
+    {
+      "m": 25,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 26,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 27,
+      "match": 2,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 2
+    },
+    {
+      "m": 28,
+      "match": 4,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 4
+    },
+    {
+      "m": 29,
+      "match": 2,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 2
+    },
+    {
+      "m": 30,
+      "match": 2,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 2
+    },
+    {
+      "m": 31,
+      "match": 0,
+      "gen": 20,
+      "control": 20,
+      "sameParity": 0
+    }
+  ],
+  "automorphisms": {
+    "total": 160,
+    "genControl": 160,
+    "withFive": [
+      {
+        "rot": 0,
+        "mask": 0,
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gen": 20,
+        "control": 20,
+        "five": 10,
+        "fixFire": 1,
+        "fixP": 10
+      },
+      {
+        "rot": 1,
+        "mask": 0,
+        "perm": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ],
+        "gen": 20,
+        "control": 20,
+        "five": 10,
+        "fixFire": 0,
+        "fixP": 0
+      },
+      {
+        "rot": 2,
+        "mask": 0,
+        "perm": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ],
+        "gen": 20,
+        "control": 20,
+        "five": 10,
+        "fixFire": 0,
+        "fixP": 0
+      },
+      {
+        "rot": 3,
+        "mask": 0,
+        "perm": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "gen": 20,
+        "control": 20,
+        "five": 10,
+        "fixFire": 0,
+        "fixP": 0
+      },
+      {
+        "rot": 4,
+        "mask": 0,
+        "perm": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "gen": 20,
+        "control": 20,
+        "five": 10,
+        "fixFire": 0,
+        "fixP": 0
+      }
+    ],
+    "withFiveAndFire": 1
+  },
+  "alternate": {
+    "labels": [
+      "火",
+      "孛",
+      "木",
+      "金",
+      "土",
+      "计",
+      "水",
+      "气",
+      "计",
+      "罗"
+    ],
+    "unique": 9,
+    "gen": 16,
+    "control": 16,
+    "collision": [
+      "己",
+      "壬"
+    ],
+    "collisionTargets": [
+      {
+        "stem": "己",
+        "gen": [
+          "水",
+          "气"
+        ],
+        "control": [
+          "计",
+          "罗"
+        ],
+        "combine": "火"
+      },
+      {
+        "stem": "壬",
+        "gen": [
+          "火",
+          "孛"
+        ],
+        "control": [
+          "木",
+          "金"
+        ],
+        "combine": "金"
+      }
+    ]
+  },
+  "fullEdges": [
+    20,
+    20
+  ]
+}
