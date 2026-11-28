@@ -1,0 +1,347 @@
+{
+  "engine": "Python Swiss Ephemeris 2.10.03 Moshier, scipy Brent, numpy; actual core executed, saved integrated entry not rerun",
+  "base": {
+    "rate": {
+      "rmse": 0.00011267834360140848,
+      "max": 0.0006858627590560218,
+      "maxIndex": 73
+    },
+    "source": {
+      "winterY": 77.76461736887364,
+      "widthRMSE": 0.003695326313984268,
+      "palaceRMSE": 0.008583232527628765
+    },
+    "generated": {
+      "winterY": 77.76473997438421,
+      "widthRMSE": 0.003703220771823758,
+      "palaceRMSE": 0.00861256844888489
+    },
+    "legacyWinterY": 77.75173872789551
+  },
+  "old": {
+    "n": 5720,
+    "windowCounts": [
+      319,
+      319,
+      320,
+      320,
+      319,
+      319,
+      313,
+      313,
+      318,
+      318,
+      319,
+      319,
+      319,
+      319,
+      320,
+      320,
+      313,
+      313
+    ],
+    "rmse": [
+      1.3638409043063087,
+      0.6771745678370282,
+      0.6453155685218362,
+      0.6476795325362267
+    ],
+    "truthChanged": 4,
+    "predictionChanged": 11,
+    "columns": [
+      "model",
+      "fixed_old",
+      "fixed_corrected",
+      "modern_old",
+      "modern_corrected",
+      "historical_old",
+      "historical_corrected"
+    ],
+    "rows": [
+      [
+        "syzygy/none",
+        5542,
+        5542,
+        5541,
+        5537,
+        5549,
+        5544
+      ],
+      [
+        "newmoon/none",
+        5527,
+        5525,
+        5517,
+        5518,
+        5525,
+        5521
+      ],
+      [
+        "all/none",
+        5508,
+        5508,
+        5496,
+        5494,
+        5509,
+        5505
+      ],
+      [
+        "corrected_all/none",
+        5508,
+        5508,
+        5496,
+        5494,
+        5509,
+        5505
+      ],
+      [
+        "corrected_syzygy/none",
+        5542,
+        5542,
+        5541,
+        5537,
+        5549,
+        5544
+      ],
+      [
+        "corrected_newmoon/none",
+        5527,
+        5525,
+        5517,
+        5518,
+        5525,
+        5521
+      ],
+      [
+        "syzygy/india",
+        5625,
+        5628,
+        5616,
+        5617,
+        5618,
+        5618
+      ],
+      [
+        "newmoon/india",
+        5601,
+        5605,
+        5600,
+        5610,
+        5606,
+        5610
+      ],
+      [
+        "all/india",
+        5558,
+        5558,
+        5558,
+        5557,
+        5554,
+        5552
+      ],
+      [
+        "corrected_all/india",
+        5634,
+        5633,
+        5620,
+        5623,
+        5621,
+        5620
+      ],
+      [
+        "corrected_syzygy/india",
+        5631,
+        5633,
+        5616,
+        5619,
+        5615,
+        5615
+      ],
+      [
+        "corrected_newmoon/india",
+        5613,
+        5617,
+        5608,
+        5618,
+        5605,
+        5609
+      ],
+      [
+        "syzygy/modern",
+        5625,
+        5628,
+        5613,
+        5615,
+        5616,
+        5617
+      ],
+      [
+        "newmoon/modern",
+        5603,
+        5607,
+        5599,
+        5610,
+        5606,
+        5610
+      ],
+      [
+        "all/modern",
+        5560,
+        5558,
+        5558,
+        5557,
+        5554,
+        5552
+      ],
+      [
+        "corrected_all/modern",
+        5630,
+        5629,
+        5620,
+        5620,
+        5620,
+        5619
+      ],
+      [
+        "corrected_syzygy/modern",
+        5628,
+        5631,
+        5616,
+        5619,
+        5614,
+        5614
+      ],
+      [
+        "corrected_newmoon/modern",
+        5613,
+        5617,
+        5602,
+        5612,
+        5604,
+        5608
+      ],
+      [
+        "syzygy/ptolemy",
+        5627,
+        5631,
+        5608,
+        5610,
+        5614,
+        5612
+      ],
+      [
+        "newmoon/ptolemy",
+        5604,
+        5606,
+        5600,
+        5607,
+        5605,
+        5607
+      ],
+      [
+        "all/ptolemy",
+        5546,
+        5546,
+        5537,
+        5532,
+        5541,
+        5538
+      ],
+      [
+        "corrected_all/ptolemy",
+        5619,
+        5621,
+        5618,
+        5616,
+        5621,
+        5619
+      ],
+      [
+        "corrected_syzygy/ptolemy",
+        5625,
+        5628,
+        5610,
+        5610,
+        5614,
+        5612
+      ],
+      [
+        "corrected_newmoon/ptolemy",
+        5606,
+        5609,
+        5604,
+        5610,
+        5602,
+        5604
+      ]
+    ],
+    "ra": {
+      "zero": [
+        5555,
+        5552
+      ],
+      "mean_node": [
+        5633,
+        5630
+      ],
+      "node_lunar": [
+        5637,
+        5634
+      ],
+      "true": [
+        5634,
+        5631
+      ]
+    }
+  },
+  "dynamic": {
+    "n": 6986,
+    "mansion": {
+      "fixedC": {
+        "rmse": 0.04778793135081466,
+        "max": 0.1024798984260542,
+        "truthChanges": 12,
+        "match": 6719
+      },
+      "generatedRate": {
+        "rmse": 0.00008958257229467364,
+        "max": 0.0007018294905947187,
+        "truthChanges": 0,
+        "match": 6723
+      },
+      "rescaleDriftOnly": {
+        "rmse": 0.0000020328094394931607,
+        "max": 0.000004376871402200777,
+        "truthChanges": 0,
+        "match": 6723
+      },
+      "native": {
+        "match": 6723
+      }
+    },
+    "palace": {
+      "fixedC": {
+        "rmse": 0.04787661296825044,
+        "max": 0.10191517937482786,
+        "truthChanges": 8,
+        "match": 6869
+      },
+      "generatedRate": {
+        "rmse": 0.00007598846959519054,
+        "max": 0.00022950753304940008,
+        "truthChanges": 0,
+        "match": 6866
+      },
+      "rescaleDriftOnly": {
+        "rmse": 0.0000020365665983188557,
+        "max": 0.000004352752512204461,
+        "truthChanges": 0,
+        "match": 6866
+      },
+      "native": {
+        "match": 6866
+      }
+    }
+  },
+  "scope": "source and generated rate compare same physical dates and shared canonical source palace anchor; variable C in modulo only; not full historical degree/width adjustment or white-path algorithm"
+}
