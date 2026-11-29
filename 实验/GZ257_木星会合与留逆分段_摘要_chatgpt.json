@@ -1,0 +1,123 @@
+{
+  "version": "2.10.03",
+  "count": 22,
+  "firstConjunctionJulian": [
+    100,
+    1,
+    25,
+    22.388615403324366
+  ],
+  "lastConjunctionJulian": [
+    124,
+    2,
+    5,
+    0.8351959437131882
+  ],
+  "periods": {
+    "three": "35975680/90231",
+    "four": "6903225/17308",
+    "threeDays": 398.70643127084924,
+    "fourDays": 398.845909406055,
+    "deltaHours": 3.347475244937731
+  },
+  "stages": {
+    "three": {
+      "visibleDays": 365.2501624431449,
+      "invisibleDays": 33.45626882770436,
+      "exactClosure": true,
+      "alternateInvisArcError": "2/7308711"
+    },
+    "four": {
+      "invisibleEach": 16.4229547030275,
+      "visibleDays": 366,
+      "visibleArc": 28,
+      "visibilityThresholdAncientDeg": 13.625,
+      "exactClosure": true
+    }
+  },
+  "stats": {
+    "period": [
+      395.5249144011177,
+      398.91372458435677,
+      402.7811917725485
+    ],
+    "first": [
+      132.99176085810177,
+      139.0796854978279,
+      145.79854854475707
+    ],
+    "second": [
+      256.19887402513996,
+      259.7045494100523,
+      263.4290329932701
+    ],
+    "retro": [
+      117.6206233324483,
+      120.62486391222443,
+      123.50961199169978
+    ],
+    "arc": [
+      -10.073154271824023,
+      -9.943112742079675,
+      -9.829083469609088
+    ],
+    "visibility": [
+      360.89905732520856,
+      363.49326750249816,
+      366.29708794434555
+    ],
+    "rise": [
+      16.923494237009436,
+      17.7050452594095,
+      18.557853495003656
+    ],
+    "set": [
+      16.97864676755853,
+      17.715411822449163,
+      18.498746991856024
+    ]
+  },
+  "windows": {
+    "four": {
+      "first": [
+        132.4229547030275,
+        157.4229547030275
+      ],
+      "second": [
+        241.4229547030275,
+        266.4229547030275
+      ],
+      "hits": [
+        22,
+        22
+      ]
+    },
+    "three_symmetric_proxy": {
+      "first": [
+        137.7281344138522,
+        162.7281344138522
+      ],
+      "second": [
+        246.7281344138522,
+        270.7281348243213
+      ],
+      "hits": [
+        12,
+        22
+      ]
+    }
+  },
+  "babylon": {
+    "years": 427,
+    "rotations": 36,
+    "synodic": 391,
+    "days": 398.8861452685422,
+    "meanArc": 33.14578005115089
+  },
+  "limitations": [
+    "Each simulated cycle reset to true conjunction; not historical calendar prediction",
+    "Threshold is longitude difference proxy, not observed visibility",
+    "Three-system conjunction midpoint of total invisibility is researcher assumption",
+    "No independent Chinese historical observation matched"
+  ]
+}
