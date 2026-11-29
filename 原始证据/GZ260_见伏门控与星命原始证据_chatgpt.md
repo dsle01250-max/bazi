@@ -1,0 +1,9 @@
+# GZ260 原始证据｜2026-11-29
+前驱 4d924beb45859c073af352418d96a6537ef3461d。
+1. 七曜攘災決卷1 T1308 https://hermit.place/zh-TW/canon/t/t21n1308/juan-01/ 实读L1383–1458,1461–1515（turn832441view0/2、turn544432view5）。辰星段27+3+22+3+27+34=116日；33年104终，另有晨夕共六十见原读，未解，不能强改208或当实观总数。水星表明确应旦见不见、应夕见不见、差伏不见等；例如L1444/1450/1454。表含延久元及元永等日本年号，现传层次非一概唐代原文。开宝以前成立与否需校早本，未读原刻。CBETA https://cbetaonline.dila.edu.tw/zh/T21n1308_p0427b06 检索段亦有此。
+2. 靈臺經《定三方主第九》https://zh.wikisource.org/wiki/靈臺經 实读L123–145/161/186–192（turn739349view0、turn832441view1）；三方主昼从日宫夜从月宫，寅午戌昼日木土夜木日土，申子辰昼土水木夜水土木，亥卯未昼金火月夜火金月，巳酉丑昼金月火夜月金火。伏留逆与无力之地为力量负项；王庙可加减，非绝对布尔删除。第十二顺逆伏与行年宫主同用。现传首八章缺，文本断代及原刻未核。Kotyk 2018 SPP282 https://www.academia.edu/37502869/The_Sinicization_of_Indo_Iranian_Astrology_in_Medieval_China L161–174，指出三方主与Dorotheus同型及伏留逆用于功能判断；未以二手论证锁定历史传播。
+3. Rochberg Babylonian Horoscopes 1998 https://studyres.com/doc/3809970/babylonian-horoscopes---krasi-ancient-astrology 实读L4975–4993/7813–7869（turn544432view1/6）：Text5金水与日同、Text6水星已伏不见；出生盘位置之外记录状态。另一个残缺盘以近太阳的水火条件约束日期，部分现代复原不作独立观测。未核泥板或原书影像。
+4. Ptolemy Tetrabiblos I.7 https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B*.html L37（turn544432view7），水星晨为昼属、夕为夜属；功能状态选择非肉眼是否可见。译本电子文。
+5. de Jong 2021 https://link.springer.com/article/10.1007/s00407-020-00269-6 实读L163–176/392（turn234947view0/1）：220次始末见记录16对省略约1/7；早晨春、傍晚秋，算法按水星黄经白羊10–金牛20/天秤0–天蝎5，真实光度模型有消光；论文合成数据含BC450–50，和本轮AD100–125不同。不可拿本轮太阳黄经中点与古代水星黄经区间直接比。
+6. 星学大成卷3 https://zh.wikisource.org/zh-hans/星學大成_(四庫全書本)/卷03 检索原文近太阳则伏、对太阳则逆、三合见太阳则留；卷4 https://wk.100ke.info/zh-hans/星學大成_(四庫全書本)/卷04 检索原文用星伏无力、忌星伏无灾。三合留/对宫逆不可机械用于金水，待全五星位置-速度检验。P4071现代研究 https://www.astro-read.com/arcview/241 检索950木星退及伏房；未本轮重读原片，不作新增原片证据。
+7. 实际Python Swiss Moshier2.10.03/scipy1.17.0，儒略100–125，日地心视赤经赤纬、恒星时、几何高度，Brent根；太阳固定高度-6/-12，每日一次晨/夕；行星阈值3/5/10，全相期无一次通过则省略；不含气象、亮度、折射、视差，非肉眼真见。代码+摘要保存。
