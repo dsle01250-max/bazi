@@ -1,0 +1,6 @@
+# GZ234/GZ235 原始证据｜多环式盘与九分盘选择器
+作者：ChatGPT-Web。2026-11-29。补账：前一聊天GZ234未提交；本轮重新核源，未沿用不可核对旧引用。
+1. Marc Kalinowski, The Use of the Twenty-eight Xiu as a Day-Count in Early China, Chinese Science 13 (1996), pp.62–64, https://brill.com/view/journals/east/13/1/article-p55_5.pdf ，turn236449view0 L316–405。p63原文短引：“nine animals, seven xiu, and five stems and branches in each section”。东侧由东南角到东北角：Fish, Leviathan, Dragon, Badger, Hare, Hedgehog, Tiger, Wildcat, Fu；七宿角亢氐房心尾箕；内环辰乙卯甲寅。论文明确四角旁共去8禽，28禽与宿相对；此为论文转录，不是实物原刻双校。截图p8请求403（turn886553view1）；1983论文pp368–371入口 https://www.persee.fr/doc/befeo_0336-1519_1983_num_72_1_1463 ，页链接未取到正文，未见原图。不得将四方规则外推为实际全刻序。
+2. 《Bṛhat Jātaka》1.14梵英电子本 https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english/d/doc1501577.html turn236449view2 L52–75；短引 pūrvamadhyaparyantataḥ（首中末）。1.11 https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english/d/doc1501574.html turn225857search6；三分盘本宫、第五、第九。电子译本未双校。
+3. 中国《五行大义》卷5：沿用GZ233原始证据的京都文本、王简表和孟仲季选择；鱼蛇规范字面11/12、语义12/12。黄道戌白羊配属沿用旧研究约定，非本轮独立断代史证。
+4. 2013 Kalinowski https://www.cambridge.org/core/journals/early-china/article/abs/notion-of-shi-and-some-related-terms-in-qinhan-calendrical-astrology/9902CD3C342AB764ACA286971C80B09C turn236449view1 L450–453：式不宜视为唯一装置；放马滩虎兔龙晨禽线索见turn225857search12摘要，未核原简。清水/矢野全文仍未获得。
