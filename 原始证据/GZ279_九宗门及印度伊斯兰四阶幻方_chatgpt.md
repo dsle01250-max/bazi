@@ -1,0 +1,7 @@
+# GZ279 原始证据
+作者：ChatGPT-Web｜2026-11-30
+- 六壬大全四库卷1 https://zh.wikisource.org/zh-hans/六壬大全_(四庫全書本)/卷01 L115–134：遥克神先克日，比日阴阳；昴星阳仰阴俯，刚日支上后干上、柔反；别责九课，八专论克不论遥；伏吟依刑，自刑另换干支，次自刑取冲；反吟有克照常、六无克井栏。反吟六日丁己辛丑未，电子歌丁巳辛等字存异。六壬寻源 https://libokang.com/classics/liuren/大六壬寻源卷一/ L251 补反吟井栏中支上末干上。现代核分类 https://www.sanrui.hk/liuren-lesson-021-p3.html 548直接克+172剩余，遥65昴16八16别9伏60反无6；非独立逐例历史留出。
+- Takao Hayashi, Varahamihira's Pandiagonal Magic Square of the Order Four, Historia Mathematica 14 (1987) 159–166 https://core.ac.uk/download/pdf/82500954.pdf L283–406/545–617，Fig3/6电子抽取，图截图p4/6均403；Fig6第三行前一行OCR I依唯一值7及旋转约束复原，未冒原影。四阶原18幻和2,3,5,8/5,8,2,3/4,1,7,6/7,6,4,1。Fig3a候选10,3,13,8/5,16,2,11/4,9,7,14/15,6,12,1，左旋90度得8,11,14,1/13,2,7,12/3,16,9,6/10,5,4,15。英译Brihat Samhita ch77 https://www.wisdomlib.org/hinduism/book/brihat-samhita/d/doc229339.html （Hayashi章76版本编号不同）。
+- Hayashi 方陣の歴史 https://minpaku.repo.nii.ac.jp/record/4327/files/KH013_3_004.pdf pp615–616，PDF截图429；1988研究四阶印度至伊斯兰推测，不证明命理传承。384泛对角计数参考2024 IJHS https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/01-43539_2024_127_OnlinePDF123-142.pdf 搜索摘要，未分析全文。
+- Magic Squares, Mathematical Tricks and Angels in Islamicate Occult Sciences https://link.springer.com/chapter/10.1007/978-3-032-28419-8_9 L328/335–399：3阶为5阶中心，8个外围低值1..8、内9..17、外围补18..25；6阶内11..26用4阶规则，外围配对37。未实际复原具体边框字母坐标。
+- Agrippa II.22 https://www.esotericarchives.com/agrippa/op2.htm 及 https://www.simonandschuster.com/books/Three-Books-of-Occult-Philosophy/Heinrich-Cornelius-Agrippa/9781644114162 。七曜阶3..9，数值用以印记、名号、择时，未见由幻方解算行星经度。
