@@ -1,0 +1,103 @@
+{
+  "periods": [
+    7,
+    210,
+    2520
+  ],
+  "jointPeriod": 2520,
+  "exact": [
+    2520,
+    2520,
+    2520
+  ],
+  "boundary": 7,
+  "fibers": {
+    "keys": 343,
+    "fibers": {
+      "4": 70,
+      "5": 28,
+      "8": 175,
+      "10": 70
+    }
+  },
+  "withSexagenary": {
+    "keys": 2520,
+    "fibers": {
+      "1": 2520
+    }
+  },
+  "dayAndSexagenary": {
+    "keys": 420,
+    "fibers": {
+      "6": 420
+    }
+  },
+  "dayAndSexagenaryAndYear": {
+    "keys": 2520,
+    "fibers": {
+      "1": 2520
+    }
+  },
+  "dayAndSexagenaryAndMonth": {
+    "keys": 420,
+    "fibers": {
+      "6": 420
+    }
+  },
+  "monthYear": {
+    "keys": 49,
+    "fibers": {
+      "30": 14,
+      "60": 35
+    }
+  },
+  "monthOnly": {
+    "keys": 7,
+    "fibers": {
+      "360": 7
+    }
+  },
+  "yearOnly": {
+    "keys": 7,
+    "fibers": {
+      "360": 7
+    }
+  },
+  "four": {
+    "yearStartMatches": 21,
+    "yearStartTotal": 80,
+    "monthStartMatches": 160,
+    "monthStartTotal": 960,
+    "yearDaily": 7374,
+    "monthDaily": 4216,
+    "total": 29220
+  },
+  "chinese": {
+    "yearClassToYearLord": {
+      "keys": 5,
+      "sizes": {
+        "7": 5
+      }
+    },
+    "monthPillarToMonthLord": {
+      "keys": 60,
+      "sizes": {
+        "7": 60
+      }
+    },
+    "yearLordToYearClass": {
+      "keys": 7,
+      "sizes": {
+        "5": 7
+      }
+    },
+    "hourPillarToFirstHora": {
+      "keys": 60,
+      "sizes": {
+        "7": 60
+      }
+    }
+  },
+  "day16Step": 2,
+  "day24Step": 3
+}
