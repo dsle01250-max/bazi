@@ -1,0 +1,248 @@
+{
+  "periodSums": {
+    "Valens": 211,
+    "Vimshottari": 120,
+    "Firdaria": 75
+  },
+  "firstResidual": {
+    "samples": 6480,
+    "normalizedMatches": 6480,
+    "absoluteMatches": 720,
+    "method": "360 midpoints in ideal normalized interval; equal fractions, nine weights, two directions; rational cross multiplication, tautology conditional on chosen fractions"
+  },
+  "dayun": {
+    "n": 120,
+    "branch120": 120,
+    "stem120": 0,
+    "both120": 0,
+    "both600": 120
+  },
+  "dashaSubperiodNumeratorsDen120": [
+    [
+      36,
+      60,
+      42,
+      108,
+      96,
+      114,
+      102,
+      42,
+      120
+    ],
+    [
+      60,
+      100,
+      70,
+      180,
+      160,
+      190,
+      170,
+      70,
+      200
+    ],
+    [
+      42,
+      70,
+      49,
+      126,
+      112,
+      133,
+      119,
+      49,
+      140
+    ],
+    [
+      108,
+      180,
+      126,
+      324,
+      288,
+      342,
+      306,
+      126,
+      360
+    ],
+    [
+      96,
+      160,
+      112,
+      288,
+      256,
+      304,
+      272,
+      112,
+      320
+    ],
+    [
+      114,
+      190,
+      133,
+      342,
+      304,
+      361,
+      323,
+      133,
+      380
+    ],
+    [
+      102,
+      170,
+      119,
+      306,
+      272,
+      323,
+      289,
+      119,
+      340
+    ],
+    [
+      42,
+      70,
+      49,
+      126,
+      112,
+      133,
+      119,
+      49,
+      140
+    ],
+    [
+      120,
+      200,
+      140,
+      360,
+      320,
+      380,
+      340,
+      140,
+      400
+    ]
+  ],
+  "dashaRowsClose": 9,
+  "firdariaSevenEqual": [
+    {
+      "parentYears": 10,
+      "childYearsNumerator": 10,
+      "denominator": 7
+    },
+    {
+      "parentYears": 8,
+      "childYearsNumerator": 8,
+      "denominator": 7
+    },
+    {
+      "parentYears": 13,
+      "childYearsNumerator": 13,
+      "denominator": 7
+    },
+    {
+      "parentYears": 9,
+      "childYearsNumerator": 9,
+      "denominator": 7
+    },
+    {
+      "parentYears": 11,
+      "childYearsNumerator": 11,
+      "denominator": 7
+    },
+    {
+      "parentYears": 12,
+      "childYearsNumerator": 12,
+      "denominator": 7
+    },
+    {
+      "parentYears": 7,
+      "childYearsNumerator": 7,
+      "denominator": 7
+    }
+  ],
+  "valens": [
+    {
+      "sign": "白羊",
+      "parentMonths": 180,
+      "childCircuitMonths": 211,
+      "exceeds": false
+    },
+    {
+      "sign": "金牛",
+      "parentMonths": 96,
+      "childCircuitMonths": 211,
+      "exceeds": false
+    },
+    {
+      "sign": "双子",
+      "parentMonths": 240,
+      "childCircuitMonths": 211,
+      "exceeds": true
+    },
+    {
+      "sign": "巨蟹",
+      "parentMonths": 300,
+      "childCircuitMonths": 211,
+      "exceeds": true
+    },
+    {
+      "sign": "狮子",
+      "parentMonths": 228,
+      "childCircuitMonths": 211,
+      "exceeds": true
+    },
+    {
+      "sign": "处女",
+      "parentMonths": 240,
+      "childCircuitMonths": 211,
+      "exceeds": true
+    },
+    {
+      "sign": "天秤",
+      "parentMonths": 96,
+      "childCircuitMonths": 211,
+      "exceeds": false
+    },
+    {
+      "sign": "天蝎",
+      "parentMonths": 180,
+      "childCircuitMonths": 211,
+      "exceeds": false
+    },
+    {
+      "sign": "人马",
+      "parentMonths": 144,
+      "childCircuitMonths": 211,
+      "exceeds": false
+    },
+    {
+      "sign": "摩羯",
+      "parentMonths": 324,
+      "childCircuitMonths": 211,
+      "exceeds": true
+    },
+    {
+      "sign": "宝瓶",
+      "parentMonths": 360,
+      "childCircuitMonths": 211,
+      "exceeds": true
+    },
+    {
+      "sign": "双鱼",
+      "parentMonths": 144,
+      "childCircuitMonths": 211,
+      "exceeds": false
+    }
+  ],
+  "valensExample": {
+    "parentYears": 15,
+    "firstChildMonths": 15,
+    "dashaEqualParentChildYears": "15*6/120=3/4",
+    "firdariaEqualParentChildYears": "15/7",
+    "note": "15-year artificial common parent comparison, not an actual Firdaria or Vimshottari major period"
+  },
+  "dayunTextExample": {
+    "doubleHours": 63,
+    "idealDays": 630,
+    "idealMonths": 21,
+    "idealYears": "7/4"
+  },
+  "E5": "OPEN",
+  "CI": "NOT_RUN"
+}
