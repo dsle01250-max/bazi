@@ -1,0 +1,7 @@
+# GZ265 原始证据｜2026-11-30
+前驱 9a31ddfce7c5758232cfd7c73d8ddf14efffbda1。本轮实际网页：
+1. Sūrya Siddhānta 1.51–52 梵文及英译 https://www.siva.sh/surya-siddhanta/1/51-55 L15–41（turn699707view0）：积日除7；理想月年商分别乘2、3，加1除7。Burgess 1860英译及注 https://www.swaveda.com/texts/surya-siddhanta/1/ L109–117/304–324（turn216339view0、turn699707view1、turn880180view0）：30/360 civil days无置闰用于星命主宰，先以阴阳历转换求积日；计算层与真实年长不同。Sastri/Wilkinson英译 https://pustakalaya-org.github.io/rare-texts/surya-siddhanta-wilkinson-text/part-i-the-surya-siddhanta.html L151–173（turn216339view1）明确商舍余与30/360。原文含首及零余值的具体绝对锚仍未由历史算例校验；本轮使用太阳零基共同原点。不同译本电子转录非独立古手稿。
+2. 同书12.78–79 同一Pustakalaya电子 L987–998（turn528800view0）：行星从土星向下每第四个为日主、每第三个年主、月主从月亮向上、时主按下降序；译注明确月/年首日首时即主宰，并用Lanka夜半日界；Burgess https://www.swaveda.com/texts/surya-siddhanta/12/ （turn528800search0可见段）明确统一时主机制。顺序文本的“从土/月”不是自动等于实际历元首年/月的身份；步长与锚点拆分。
+3. 《开元占经》104 https://www.wenlinshe.com/chapter/skqs_zibu/tang-kai-yuan-zhan-jing/juan-104.html （turn528800search3检索正文）及 https://www.zhonghuashu.com/wiki/唐開元占經_(四庫全書本)/卷104 （turn528800search5）：积日除60庚申含首、除7一算荧惑。此在GZ90–91、P312已有，非本轮新增。657儒略3/20零日仍为候选。未发现此段月年主规则，不代表全书无此。
+4. 《宿曜经》卷下 https://www.shidianguji.com/zh/book/JS1354/chapter/1m6fe6z3dbjfm L17–19（turn919149view0）：七曜顺序、每日昼8夜8及平明起曜，另有五月五日取曜作岁占、七曜与27宿联合择日。不是360日年主公式；16时逐格星主未给。P312已证若匀步同日序16k≡3 mod7则k5，不重复声称新发现。P312/GZ09的24时/五鼠比较亦已做。
+5. 实际V8整数穷举代码及JSON，2520日理想历、80年四分历平太阳月487/16民日floor（共同形式锚，非真实节月）、35年/日形式五虎五鼠交积。未做独立古籍盲验、原刻、真实星历、CLI/CI。
