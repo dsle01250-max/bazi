@@ -1,0 +1,9 @@
+const g=["中孚","复","屯","谦","睽","升","临","小过","蒙","益","渐","泰","需","随","晋","解","大壮","豫","讼","蛊","革","夬","旅","师","比","小畜","乾","大有","家人","井","咸","姤","鼎","丰","涣","履","遁","恒","节","同人","损","否","巽","萃","大畜","贲","观","归妹","无妄","明夷","困","剥","艮","既济","噬嗑","大过","坤","未济","蹇","颐"],groups="中:中孚 周:复 礥闲:屯 少:谦 戾:睽 上干:升 𤕠羡:临 差:小过 童:蒙 增:益 锐:渐 达交:泰 耎傒:需 从:随 进:晋 释:解 格夷:大壮 乐:豫 争:讼 务事:蛊 更:革 断毅:夬 装:旅 众:师 密亲:比 敛:小畜 彊晬:乾 盛:大有 居:家人 法:井 应:离 迎:咸 遇:姤 灶:鼎 大廓:丰 文:涣 礼:履 逃唐:遁 常:恒 度:节 永:恒 昆:同人 减:损 唫守:否 翕:巽 聚:萃 积:大畜 饰:贲 疑:震 视:观 沈:兑 内:归妹 去:无妄 晦瞢:明夷 穷:困 割:剥 止坚:艮 成:既济 䦯:噬嗑 失剧:大过 驯:坤 将:未济 难:蹇 勤:坎 养:颐",delta=[["应","咸"],["永","同人"],["疑","贲"],["沈","观"],["勤","蹇"]];
+const rows=groups.split(" ").flatMap(x=>{let [h,q]=x.split(":");return Array.from(h).map(name=>({name,q}))}).map((x,i)=>({...x,i}));
+function pred(i,a,b,mode,u){const k=BigInt(2*i+mode),num=u?k*60n:k*9n*60n*b,den=u?162n:4n*a;return g[Number((num-(mode===2?1n:0n))/den)%60]}
+const test=rows.filter(x=>x.i>=6&&g.includes(x.q));const scores=[];for(const [a,b] of [[1461n,4n],[562120n,1539n]])for(const u of [false,true])scores.push({year:String(a)+"/"+String(b),uniform:u,holdout:[0,1,2].map(m=>test.filter(x=>pred(x.i,a,b,m,u)===x.q).length)});
+const examples=rows.filter(x=>delta.some(d=>d[0]===x.name)).map(x=>({...x,sima:delta.find(d=>d[0]===x.name)[1],prediction:[0,1,2].map(m=>pred(x.i,1461n,4n,m,false))}));
+const hist={};for(const x of rows.filter(x=>g.includes(x.q)))hist[x.q]=(hist[x.q]||0)+1;
+const counts={};for(const n of Object.values(hist))counts[n]=(counts[n]||0)+1;
+const result={n:rows.length,holdout:test.length,counts,scores,examples,midMiss:test.filter(x=>pred(x.i,1461n,4n,1,false)!==x.q).map(x=>[x.i+1,x.name,x.q,pred(x.i,1461n,4n,1,false)]),endMiss:test.filter(x=>pred(x.i,1461n,4n,2,false)!==x.q).map(x=>[x.i+1,x.name,x.q,pred(x.i,1461n,4n,2,false)]),yearDifference:"1/6156",seconds:86400/6156,rows};
+console.log(JSON.stringify(result,null,2));
