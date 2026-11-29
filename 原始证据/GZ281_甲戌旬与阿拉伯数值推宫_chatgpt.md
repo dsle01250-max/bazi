@@ -1,0 +1,5 @@
+# GZ281 原始证据
+作者：ChatGPT-Web｜2026-11-30
+- 《太白兵备统宗宝鉴》甲戌旬 https://www.shidianguji.com/book/SDZJ0646/chapter/1kg32r7axqjvf L8–43；120条电子原读保存在实验raw；戊寅标题月、己卯标题已等照录语义定位，不直接修三传疑字。己卯2–4局保留，尚无影像对校。下一旬入口页末Next。
+- Johannes Thomann, Scientific and Archaic Arabic Numerals, SCIAMVS 19 (2018), pp167–200 https://sciamvs.org/files/SCIAMVS_19_167-200_Thomann.pdf，§VIII pp182 L448–457两套赋值，§X pp188–191 L656–731，Fig6 p190原纸实际截图零基23、p189译文截图22。作者估10世纪埃及，译文parents?保留。模12余1..12配白羊至双鱼，再火金水月日水金火木土土木宫主。残纸字母表末三字次序有异，实验用§VIII一般表，不是强行恢复残字。没有真实姓名历史算例，形式字母序列不是人口样本。
+- Jean-Charles Coulon, Magic Squares, Mathematical Tricks and Angels in Islamicate Occult Sciences (2026), §9.3.3 https://link.springer.com/chapter/10.1007/978-3-032-28419-8_9 L450–460 al-Mālaqī指出由数入三阶推黄道宫/月宿，未给宫宿明确算法。L484–494记747作幻和、111作中宫、1185铜印幻和；本实验以洛书方向代入平移，验证8条线，不声称原图位置相同；历史著者对部分文本归属及年代有保留。
