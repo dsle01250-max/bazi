@@ -1,0 +1,213 @@
+{
+  "note": "Actual Python output transcribed; V8 exact counts below. No new historic observation.",
+  "algebra": {
+    "match": 24,
+    "primary": 9,
+    "any": 18,
+    "third": 0,
+    "candidates": [
+      {
+        "e": -1,
+        "a": 2,
+        "hits": 24
+      },
+      {
+        "e": -1,
+        "a": 6,
+        "hits": 24
+      },
+      {
+        "e": -1,
+        "a": 10,
+        "hits": 24
+      }
+    ],
+    "tajika": {
+      "first": 8,
+      "member": 24,
+      "third": 8
+    }
+  },
+  "ephemeris": {
+    "Mercury": {
+      "n": 9132,
+      "max_elong": 27.76601054327614,
+      "station_n": 158,
+      "station_min": 14.572091959347176,
+      "station_max": 21.80324577311694,
+      "station_within_5deg_trine": 0,
+      "whole_sign_trine": {
+        "pred": 0,
+        "truth": 20,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "whole_sign_opposition": {
+        "pred": 0,
+        "truth": 1754,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1754
+      },
+      "angle_trine": {
+        "pred": 0,
+        "truth": 20,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20
+      },
+      "angle_opposition": {
+        "pred": 0,
+        "truth": 1754,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1754
+      }
+    },
+    "Venus": {
+      "n": 9132,
+      "max_elong": 47.17079891079794,
+      "station_n": 32,
+      "station_min": 28.281986242087527,
+      "station_max": 29.255864580188927,
+      "station_within_5deg_trine": 0,
+      "whole_sign_trine": {
+        "pred": 0,
+        "truth": 16,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "whole_sign_opposition": {
+        "pred": 0,
+        "truth": 676,
+        "tp": 0,
+        "fp": 0,
+        "fn": 676
+      },
+      "angle_trine": {
+        "pred": 0,
+        "truth": 16,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16
+      },
+      "angle_opposition": {
+        "pred": 0,
+        "truth": 676,
+        "tp": 0,
+        "fp": 0,
+        "fn": 676
+      }
+    },
+    "Mars": {
+      "n": 9132,
+      "max_elong": 179.9521345020761,
+      "station_n": 24,
+      "station_min": 129.1034155070554,
+      "station_max": 146.35233894473015,
+      "station_within_5deg_trine": 0,
+      "whole_sign_trine": {
+        "pred": 1016,
+        "truth": 38,
+        "tp": 21,
+        "fp": 995,
+        "fn": 17
+      },
+      "whole_sign_opposition": {
+        "pred": 225,
+        "truth": 887,
+        "tp": 225,
+        "fp": 0,
+        "fn": 662
+      },
+      "angle_trine": {
+        "pred": 310,
+        "truth": 38,
+        "tp": 0,
+        "fp": 310,
+        "fn": 38
+      },
+      "angle_opposition": {
+        "pred": 89,
+        "truth": 887,
+        "tp": 89,
+        "fp": 0,
+        "fn": 798
+      }
+    },
+    "Jupiter": {
+      "n": 9132,
+      "max_elong": 179.9437026131876,
+      "station_n": 46,
+      "station_min": 114.01901584392334,
+      "station_max": 117.25291921440095,
+      "station_within_5deg_trine": 30,
+      "whole_sign_trine": {
+        "pred": 1394,
+        "truth": 285,
+        "tp": 266,
+        "fp": 1128,
+        "fn": 19
+      },
+      "whole_sign_opposition": {
+        "pred": 652,
+        "truth": 2776,
+        "tp": 652,
+        "fp": 0,
+        "fn": 2124
+      },
+      "angle_trine": {
+        "pred": 459,
+        "truth": 285,
+        "tp": 170,
+        "fp": 289,
+        "fn": 115
+      },
+      "angle_opposition": {
+        "pred": 206,
+        "truth": 2776,
+        "tp": 206,
+        "fp": 0,
+        "fn": 2570
+      }
+    },
+    "Saturn": {
+      "n": 9132,
+      "max_elong": 179.97927751536855,
+      "station_n": 49,
+      "station_min": 108.48443148970017,
+      "station_max": 109.23264901358255,
+      "station_within_5deg_trine": 0,
+      "whole_sign_trine": {
+        "pred": 1428,
+        "truth": 564,
+        "tp": 344,
+        "fp": 1084,
+        "fn": 220
+      },
+      "whole_sign_opposition": {
+        "pred": 682,
+        "truth": 3310,
+        "tp": 682,
+        "fp": 0,
+        "fn": 2628
+      },
+      "angle_trine": {
+        "pred": 483,
+        "truth": 564,
+        "tp": 0,
+        "fp": 483,
+        "fn": 564
+      },
+      "angle_opposition": {
+        "pred": 228,
+        "truth": 3310,
+        "tp": 228,
+        "fp": 0,
+        "fn": 3082
+      }
+    }
+  }
+}
