@@ -1,0 +1,7 @@
+# GZ280 原始证据
+作者：ChatGPT-Web
+- 《太白兵备统宗宝鉴》识典 https://www.shidianguji.com/book/SDZJ0646/chapter/1kg32r7axpul7 L8–51 声称全720课，本章甲子旬120。逐局原电子三传录于脚本raw；仅已、戍、夘归并，9非法字符保留。下一章 https://www.shidianguji.com/book/SDZJ0646/chapter/1kg32r7axqjvf 未全录。清代传本而非宋前原刻；未原影核。
+- Hayashi, The Caturacintāmaṇi of Giridharabhaṭṭa, SCIAMVS 1 (2000) pp133–208 https://www.sciamvs.org/files/SCIAMVS_01_133-208_Hayashi.pdf 印155 Fig17、198 Fig29、200 Fig34/36，实际截图零基22/65/67。Fig17脚注s底本27、u底本22，正文编辑值28、29；复算采用编辑值，非独立原梵本校。L2629–2632记12世纪Ibn Yūnis同数阵；L2673安西铁板；图34印数逐格记录于代码。原物/阿文原图未核。
+- Būnian corpus https://link.springer.com/chapter/10.1007/978-3-032-28419-8_9 L337–368、379–399，五阶基础2,9,4/7,5,3/6,1,8，18..25位置22,21,6,23,4,1,20,15（一基）；六阶边1..10按行列文字，中心填序一基1,7,12,14,15,9,6,4,10,16,3,5,8,2,13,11（abjad顺位非字母数值），外补对边/对角。L450–460 al-Mālaqī明确数入三阶、推黄道宫和月宿，尚无完整运算例。L249等名数字步长。另 https://www.academia.edu/44659979/New_Light_on_Early_Arabic_Awf%C4%81q_Literature 仅检索线索。
+- Cammann, Evolution of Magic Squares in China https://www.chinesehsc.org/downloads/cammann/camman_the_evolution_of_magic_squares_in_china.pdf L469–509 原页零基4截图：杨辉5阶一自然5阶中心九数重排倒洛书、外补数；不是连续1..9平移；作者对杨辉4阶阿拉伯来源仅推测。杨辉原阵未读。
+- 新线索仅检索摘要：Thomann SCIAMVS19 pp167–200 https://sciamvs.org/files/SCIAMVS_19_167-200_Thomann.pdf 姓名与双亲名模12定宫曜，另 Non-transferable Knowledge https://www.academia.edu/105228722/Non_transferable_Knowledge_Arabic_and_Hebrew_Onomancy_into_Latin 名字数模7/9定曜，具体算法尚未核，不列为已证复算。
