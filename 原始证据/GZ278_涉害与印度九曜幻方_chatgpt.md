@@ -1,0 +1,5 @@
+# GZ278 原始证据
+作者：ChatGPT-Web
+- 六壬大全涉害课 https://www.shidianguji.com/book/SK1599/chapter/1m1g2evjvmoez L7–29；丁卯丑加卯历乙一、亥加丑五；庚子午、庚戌辰、甲午辰，后者涉害两候各一。卷1 https://zh.wikisource.org/zh-hans/六壬大全_(四庫全書本)/卷01 L115–134。指南卷1 https://shuyuan.zhiming.life/read/大六壬指南/1 井栏六日丁己辛丑未，卷5大全四日列表异文 https://zh.wikisource.org/zh-hans/六壬大全_(四庫全書本)/卷05，留冲突。
+- 乾凿度卷下 https://www.shidianguji.com/book/CADAL06210534/chapter/1lmdypxt8bcis L15–17 太一九宫四正四维合十五。胡渭易图明辨卷4 https://www.shidianguji.com/book/CADAL08000254/chapter/1l3ffqmx0jn6r 质疑今本层次，不能用全部今本锁汉年代。
+- R.C. Gupta IJHS 42(2), https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol42_2_4_RCGupta.pdf 印168 Fig4 原页实际截图零基5：[[6+x,1+x,8+x],[7+x,5+x,3+x],[2+x,9+x,4+x]]，日月火水木金土罗计 x=0..8。注24引Rāmadīna Bṛhaddaivajña-rañjanam (1897), pp96–97；注25作者未在其所查Yantra-cintāmaṇi找到所引偈。原印度古本未读，Garga归属不当年代证据。日本国立民族学博物馆方陣の歴史 https://minpaku.repo.nii.ac.jp/records/4327 搜索摘要可见，打开429；未深入引用。
