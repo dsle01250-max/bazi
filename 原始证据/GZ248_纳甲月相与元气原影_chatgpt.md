@@ -1,0 +1,6 @@
+# GZ248 原始证据｜ChatGPT-Web
+- 参同契考异识典 https://www.shidianguji.com/book/DZ1001/chapter/DZ1001_2 L60–75，六节五日及十二节二日半并列，月体震庚/兑丁/乾甲/巽辛/艮丙/坤乙，三十日；虞翻周易注卷1 https://www.shidianguji.com/book/NA00507/chapter/1kctm50pvfsax L28明二十九日坤。勿混六节、实际天文相位及民日。
+- 参同契发挥 https://www.shidianguji.com/book/DZ1005/chapter/1jld5capnlz49 L61–66，明确四季日出没变化及合朔先后使固定日、方位非恒；黄宗羲易学象数论卷1 https://zh.wikisource.org/zh/易學象數論_(四庫全書本)/卷1 L490–553另批方位、爻数及48地址余12，L528–543纳支顺逆和内外拼接。此为史载竞争解释非现代测量。
+- 京氏易传四部丛刊卷上 https://zh.wikisource.org/zh-hant/京氏易傳_(四部叢刊本)/卷上 L124–161明乾内甲子寅辰外壬午申戌；《周易启蒙翼传》外篇转录 https://www.taijizhidian.com/book/read/11627.html L53–54沈括及项平庵解释各卦初爻及阴阳方向，非京氏原文。完整表由黄本和此处规则生成，未逐一核京氏全384爻。
+- NLC416-13jh000625-42999 河洛理数 https://upload.wikimedia.org/wikipedia/commons/4/4a/NLC416-13jh000625-42999_%E6%B2%B3%E6%B4%9B%E7%90%86%E6%95%B8.pdf 原影实截图零基31印20 turn445961view0 元气戊子坎、己午离、庚卯震，电子L626错误；32印21 turn494298view0 元气相反配表及纳音另取；33印22 turn845702view0 化工冬至—春分坎、春分—夏至震、夏至—秋分离、秋分—冬至兑，季月坤艮各旺十八日；34印23 turn845702view1 反例。印20同时明三至尊坎屯蹇九五及上六换卦门控。影本未双校，十八日精确边界待定。
+- 实际Python星历为 Moshier 推算（pyswisseph 2.10.03），脚本及实测摘要独立归档。1000/2025为推算格里历、UTC+8人工民日、114E三纬度；不作历史可见性或古历记录的复原。
