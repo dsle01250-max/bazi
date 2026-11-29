@@ -1,0 +1,5 @@
+# GZ244 原始证据｜ChatGPT-Web 2026-11-29
+- 识典《太乙统宗宝鉴》卷十九 L249–278 https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i （turn425944view0）：「以所生之月建加当生之年支，数至当生之时，其下即为命宫」；求身宫所加亦同，视日支。甲子丙寅戊辰庚申阳男命午身寅，乙丑戊寅丙子丙申阴男命未身卯；两例宫序正逆。乙例日干丙阳而称阴男，支持年干方向异于GZ243日干方向，第二例OCR原影待校。
+- 台湾NCL 06613 卷十九 https://upload.wikimedia.org/wikipedia/commons/1/12/NCL-06613_09_%E5%A4%AA%E4%B9%99%E7%B5%B1%E5%AE%97%E5%AF%B6%E9%91%91.pdf （turn879646view1 L96–152）电子抽取甲子例身酉、乙丑例丙午日身酉；第一例缺完整日柱，保留与识典身寅冲突，不作独立史例。截图p3因51MB失败。另 https://upload.wikimedia.org/wikipedia/commons/c/ca/CNTS-00047979419_8_%E5%A4%AA%E4%B9%99%E7%B5%B1%E5%AE%97%E5%AF%B6%E9%91%91.pdf 搜索摘要甲子四柱及午寅，截图未取得，仅线索。识典OCR与各本底层印本尚未双读。
+- GZ243 原始证据、脚本重读，艺术典698戊辰丁巳辛未庚寅命未身辰，日干定方向。未重构全部历日。
+- 徐道龄注电子序 https://zh.wikisource.org/zh/太上玄靈北斗本命延生真經註 ，find 命宮无匹配不等于全书不存在；玄元注未核。E4无新增/E5 OPEN。
