@@ -1,0 +1,328 @@
+{
+  "note": "Actual Python output compacted: for each site, columns sun altitude -6 then -12, planet thresholds 3,5,10; pairs morning/evening omitted; Mercury n=78 each; Venus n=15 each. Minmax = minimum of phase maximum altitudes. Midphase tropical solar longitude not Mercury longitude; not historical observation.",
+  "sites": {
+    "Equator": {
+      "Mercury": {
+        "counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            49,
+            50
+          ]
+        ],
+        "minmax": [
+          [
+            10.029,
+            10.278
+          ],
+          [
+            4.106,
+            4.184
+          ]
+        ]
+      },
+      "Venus": {
+        "counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "minmax": [
+          [
+            36.401,
+            34.939
+          ],
+          [
+            30.054,
+            29.192
+          ]
+        ]
+      }
+    },
+    "Babylon": {
+      "Mercury": {
+        "counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            28,
+            33
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            36,
+            38
+          ],
+          [
+            78,
+            69
+          ]
+        ],
+        "minmax": [
+          [
+            5.606,
+            5.016
+          ],
+          [
+            -1.066,
+            -0.646
+          ]
+        ]
+      },
+      "Venus": {
+        "counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "minmax": [
+          [
+            24.039,
+            18.165
+          ],
+          [
+            17.075,
+            12.826
+          ]
+        ]
+      }
+    },
+    "HighLat": {
+      "Mercury": {
+        "counts": [
+          [
+            16,
+            19
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            40,
+            44
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            78,
+            78
+          ]
+        ],
+        "minmax": [
+          [
+            0.252,
+            0.358
+          ],
+          [
+            -6.855,
+            -5.57
+          ]
+        ]
+      },
+      "Venus": {
+        "counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "minmax": [
+          [
+            19.118,
+            12.259
+          ],
+          [
+            12.027,
+            5.183
+          ]
+        ]
+      }
+    },
+    "Changan": {
+      "Mercury": {
+        "counts": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            31,
+            35
+          ],
+          [
+            27,
+            30
+          ],
+          [
+            38,
+            40
+          ],
+          [
+            78,
+            71
+          ]
+        ],
+        "minmax": [
+          [
+            4.913,
+            4.403
+          ],
+          [
+            -1.797,
+            -1.279
+          ]
+        ]
+      },
+      "Venus": {
+        "counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "minmax": [
+          [
+            23.363,
+            17.354
+          ],
+          [
+            16.381,
+            11.786
+          ]
+        ]
+      }
+    }
+  },
+  "BabylonSunMinus12Planet3": {
+    "morningMidphaseSolarLongitudeRange": [
+      4.91,
+      110.11
+    ],
+    "eveningMidphaseSolarLongitudeRange": [
+      123.98,
+      234.87
+    ]
+  },
+  "runtime_s": 43.287678241729736
+}
