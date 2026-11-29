@@ -1,0 +1,8 @@
+# GZ261 原始证据｜ChatGPT-Web 2026-11-29
+前驱 abbaa60301e070acea92d716f40eca076637e31e。
+1. 《灵台经》 https://zh.wikisource.org/wiki/靈臺經 L124–133（turn299438view0、turn881386view2），四组三方主昼夜交换前二、第三不变；日/月取宫；阳阴宫向背、伏留逆、王庙与实际主曜落点加减；卯辰巳/午未/申酉及北面戌亥/子/丑寅分段；寿期三分；条件细则存在语义不确定，不强行冻结数值评分。识典 https://www.shidianguji.com/zh/book/DZ0288/chapter/DZ0288_1 检索同。电子本非原刻。
+2. Dorotheus Carmen Astrologicum I.1 §§2–3 https://unifiedastrology.wordpress.com/sources/hellenistic-sources/carmen-astrologicum-of-dorotheus-book-one/ L45–64（turn881386view0、turn967722view0）英译四组三方主24/24对应，Virgo另水星有份，保留不抹去。L143/162及389–392（turn299438view1、turn706854view1）日夜星及初中主强弱对应早晚；未证同一寿期三等分或同权重。英译非希腊原件，未直接校阿拉伯文本。
+3. Hāyanaratna 2.7 https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500935.html L59–87（turn299438view2）Tejaḥsiṃha、Maṇittha的12宫表从白羊四宫、狮子四宫、人马四宫：第一段昼夜正常，第二段反置，第三段恒定第三主。Samarasiṃha另取当值主和恒主中强者，独立竞争机制。不可与早期印度原生体系统称同一种。未校梵文手稿。
+4. 《淮南子·天文训》 https://zh.wikisource.org/zh-hant/淮南子/天文訓 （turn706854search0/3）四行生壮死三辰；土另列午戌寅，详GZ206。隋《五行大义》 https://libokang.com/zh-hant/classics/zonghe/五行大義/ L369–376,491（turn706854view0/2）生旺墓位置，四组与三方主共分区不证源流；本轮使用前驱宫序 b=10-z，未重新校古宫位对应原刻。
+5. 《星学大成》四库卷4 https://zh.wikisource.org/zh-hant/星學大成_(四庫全書本)/卷04 L164–166（turn881386view3）留为不行、逆为退、近日伏/三合留/对宫逆诗；上下文另论退有力/无力、功能修正；不能把口诀当全部天文模型。识典卷3太阳论 https://www.shidianguji.com/zh/book/SK1609/chapter/1m1qpv95srkfa 检索有同类句。
+6. 实际V8穷举24宫昼夜及24旋反；实际Python Swiss Moshier2.10.03，儒略100–125年，每日UT0共9132个样本/星，速度绝对值≤0.01度/日为研究留阈值；Brent求连续留点。黄经差±5°、整宫为竞争代理，非古原术逐日重建。输出为实际摘要手工转存，完整可复算。七曜水星33年与60见本轮未校。
