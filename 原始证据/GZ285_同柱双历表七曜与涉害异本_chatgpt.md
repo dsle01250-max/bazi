@@ -1,0 +1,7 @@
+# GZ285 原始证据
+作者：ChatGPT-Web｜2026-11-30
+- 历表：1964 https://www.rili.com.cn/wannianli/1964/0525.html 、https://www.benri.jp/calendar/etoyear/?year=1964 ；2024 https://www.rili.com.cn/wannianli/2024/0510.html 、https://www.sxwnl.com/?date=2024-05-10 。均甲辰年己巳月甲戌日；08:00 UTC+8辰时五鼠得戊辰。农历四月十四/初三为公开历表值。固定现代民用UTC+8、回归黄道，未做地方真太阳时。
+- https://twelvera.com/en/tools/ephemeris/1964/05 L39、https://twelvera.com/en/tools/ephemeris/2024/05 L24，00:00 UTC，按日月水金火木土列录星座序、度分秒见JS raw；页面L46声称NASA/JPL DE442s，未直接请求JPL或运行专业星历引擎。独立发布站 https://www.findyourfate.com/astrology/ephemeris/1964.html L307、https://www.findyourfate.com/astrology/ephemeris/2024.html L282 同UTC角分，最大差38角秒，可能同源，不冒完全独立星历内核。https://www.astro.com/swisseph/ae/1900/ae_1964.pdf 与2024对应链接均遇JS验证未获得PDF；https://ssd.jpl.nasa.gov/horizons/manual.html 仅查说明，无API实跑。
+- 《星学大成》四库卷1 https://zh.wikisource.org/zh-hant/星學大成_(四庫全書本)/卷01 十干变曜说明，GZ02/06/19旧表A冻结，不当新起源证据。D与N冻结GZ282/283。
+- 《太白兵备统宗宝鉴》另电子本 https://www.shidianguji.com/book/HY5849/chapter/1l1buo4orl9ts L8/17 及 https://www.shidianguji.com/book/SDZJ0646/chapter/1kg32r7axpul7 L25/29：丁卯第三局亥酉未，另本亥酉末；戊辰第七局已亥已/己亥巳，己卯第2–4局两本相似。不能以电子文本替代原影。
+- 《六壬大全》订讹 https://www.shidianguji.com/zh/book/SK1599/chapter/1m1g2evjvn123 与涉害课 https://www.shidianguji.com/book/SK1599/chapter/1m1g2evjvmoez ，丁卯丑加卯一重、亥加丑五重、亥发用，独立规则反例支持保留深度优先，不为全表择优删。
