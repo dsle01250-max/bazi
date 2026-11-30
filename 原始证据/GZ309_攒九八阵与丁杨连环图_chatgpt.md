@@ -1,0 +1,6 @@
+# GZ309 原始证据与来源限制
+- 杨辉《续古摘奇筭法》https://www.shidianguji.com/book/SDZJ0556/chapter/1lct9fgd6dwkm L55–70；图13攒九两次超时，图14八阵、图15连环实际目读图形（未逐字全转录）。包头师范学院课件 https://jpkc.bttc.edu.cn/__local/A/B9/50/2C3543ED215C04076FCE53EB969_E88F9FDD_12AA3E.pdf?e=.pdf 零基12截图33数读出。八阵数列表及攒九复核 https://zh.wikipedia.org/wiki/幻圆 L141–192（现代二手，不锁环实际方位）。
+- 丁易东《大衍索隐》https://www.shidianguji.com/book/SK1582/chapter/1l9md0ro6iud2 L27 明九宫八卦72位与292、876，图22/23均403。四库本卷二 https://zh.wikisource.org/zh-hans/大衍索隱_(四庫全書本)/卷二 L156–188 49位、对数50、环200、径325，且自述六爻八卦象；非天文精确算法。丁72转录 https://www.zhengjian.org/node/59356 L24–56（只用数阵，不采网站宗教解释），李俨《中国算学史》印117 https://zjh-space.oss-cn-hangzhou.aliyuncs.com/space/post/330000/2024/08/13/66bacc162eeee/1723517974_192_59868.pdf L3742–3763 部分机器文字层有错字，不以其为独立全阵校验，原影未获得。
+- 杨72转录《數術舊錄暨籌算土香》印55 https://www.sciencehistory.url.tw/wp-content/uploads/2022/03/數術舊錄暨籌算土香_全本20220106_compressed-1.pdf L2889–2905（按12×6数位，截图59/60超时）；文内13队总和2628表述混同9基本环总数，按实算13×292=3796，独立数和2628。
+- 平山諭《楊輝算法の連環図》https://www.wasan.jp/kinkikaisi/wasan050.pdf L10–46，截图1/2超时。作者区分丁/杨13环及4数146性质，丁5/12、杨12/12；本轮统一代理槽规则丁6/12，须核真实四数组，不能当作该论文的复现。作者关于前后继承的判断并非独立断代证据。
+- 罗见今《王文素〈算学宝鉴〉幻图的组合意义》https://www.math.sinica.edu.tw/media/pdf/d402/40206.pdf L17–68（截图2返回403），花王字、古珞钱、连环等以互补数对为基本元，区组设计为下一阶段。
