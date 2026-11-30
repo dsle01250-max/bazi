@@ -1,0 +1,6 @@
+// GZ348 formal enumeration; no dependencies.
+function run(){const legal=[],illegal=[],all=[];for(let g=0;g<10;g++)for(let b=0;b<12;b++)for(let x=5;x<=9;x++){let d={g,b,x,s:18-g%5-b%6+x};all.push(d);((g+b)%2?illegal:legal).push(d)}
+const hist=r=>Array.from({length:14},(_,i)=>r.filter(d=>d.s===i+14).length);const A=Array.from({length:14},(_,i)=>i+14);let models=[];for(let k=1;k<=9;k++)for(let dir of [0,1]){let rr=A.flatMap(a=>A.map(m=>({a,m,R:dir?(3*m)%(k*a):(k*a)%(3*m)})));let vals=[...new Set(rr.map(r=>r.R))].sort((a,b)=>a-b);models.push({k,dir:dir?"M%(kA)":"(kA)%M",distinct:vals.length,min:vals[0],max:vals.at(-1),in42to81:vals.filter(x=>x>=42&&x<=81).length,hit44:rr.filter(r=>r.R===44).length,examples:rr.filter(r=>r.R===44),hit81:rr.filter(r=>r.R===81).length,allThree:vals.every(x=>x%3===0)})}
+const diagonal=[];for(let k=1;k<=9;k++)for(let dir of [0,1]){let vals=A.map(a=>dir?3*a%(k*a):k*a%(3*a));diagonal.push({k,dir:dir?"M%(kA)":"(kA)%M",hit44:vals.filter(r=>r===44).length,distinct:new Set(vals).size,max:Math.max(...vals)})}
+return {legal:hist(legal),illegal:hist(illegal),all:hist(all),counts:{legal:legal.length,illegal:illegal.length,all:all.length},models,diagonal,simultaneous44and81:models.filter(m=>m.hit44&&m.hit81).length}}
+console.log(JSON.stringify(run(),null,2));
