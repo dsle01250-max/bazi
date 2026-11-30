@@ -1,0 +1,6 @@
+# GZ313 原始证据
+- 普济方 https://www.shidianguji.com/book/SK1479/chapter/1lem84h3uj67b L7–9，图233–241全部实际重新打开，235–241上方3宫首日独立转录21格，见实验JSON。只读这些位置，不冒称全315格，原图其余字形未完成双校。
+- 2022《〈针灸避忌太一之图〉与〈灵枢·九针论〉“天忌日”研究》中华中医药杂志37(10)，转载 https://www.sohu.com/a/616996078_121119379 L61–79；表2实际目读 https://p2.itc.cn/q_70/images03/20221214/05f26724c0ad49a0b8ee88c63dc98bd2.png ，图3 https://p0.itc.cn/q_70/images03/20221214/b54b0cf7566d46379f1b43a4fe90d49c.png 。十三项原/订数完整转录，作者按日游规律校订，非独立验证。图3来自1955版p32，非与普济方同版；作者L72推论46日重复首日，对照GZ312孙2014废日模型。此研究只分析历史运算，不支持临床效验。
+- NCL05917《新刊补注铜人腧穴针灸图经》 https://upload.wikimedia.org/wikipedia/commons/d/d2/NCL-05917_%E6%96%B0%E5%88%8A%E8%A3%9C%E8%A8%BB%E9%8A%85%E4%BA%BA%E8%85%A7%E7%A9%B4%E9%8D%BC%E7%81%B8%E5%9C%96%E7%B6%93.pdf 已定位，冬至/避忌find失败，未核相关页。
+- 国家梵语教育机构2017 Narapati Jayacarya第11课 https://sanskrit.nic.in/msp/upload/digitized_slm_pdf/Acharya/2nd_year/FJA_II_03_02_Path_11_15.pdf L398–424，印15起，Aṃśa-cakra造图、宿足、面对读取、教材Krittika第一足至Shravana第四足例；零基14截图超时，未校原图。112格反射是依据教材规则建立的现代竞争模型，不是原文完整逐格输出。均匀宿序+14与真实黄经180°不能混同。
+- Coulon 2026 https://link.springer.com/chapter/10.1007/978-3-032-28419-8_9 L323–330、450–460：al-Mālaqī所述数值、三阶方、Great Abjad、星宫及月宿读出声明；具体格位读出神名不能代用为宫宿算法。仍未取得历史宫宿完整数例。GZ305原证已有，非新首证。
