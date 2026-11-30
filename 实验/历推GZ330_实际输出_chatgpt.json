@@ -1,0 +1,358 @@
+{
+  "tiger": [
+    {
+      "s": "甲",
+      "t": "丙",
+      "direct": "土",
+      "gen": "土",
+      "chen": "土"
+    },
+    {
+      "s": "乙",
+      "t": "戊",
+      "direct": "金",
+      "gen": "金",
+      "chen": "金"
+    },
+    {
+      "s": "丙",
+      "t": "庚",
+      "direct": "水",
+      "gen": "水",
+      "chen": "水"
+    },
+    {
+      "s": "丁",
+      "t": "壬",
+      "direct": "木",
+      "gen": "木",
+      "chen": "木"
+    },
+    {
+      "s": "戊",
+      "t": "甲",
+      "direct": "火",
+      "gen": "火",
+      "chen": "火"
+    },
+    {
+      "s": "己",
+      "t": "丙",
+      "direct": "土",
+      "gen": "土",
+      "chen": "土"
+    },
+    {
+      "s": "庚",
+      "t": "戊",
+      "direct": "金",
+      "gen": "金",
+      "chen": "金"
+    },
+    {
+      "s": "辛",
+      "t": "庚",
+      "direct": "水",
+      "gen": "水",
+      "chen": "水"
+    },
+    {
+      "s": "壬",
+      "t": "壬",
+      "direct": "木",
+      "gen": "木",
+      "chen": "木"
+    },
+    {
+      "s": "癸",
+      "t": "甲",
+      "direct": "火",
+      "gen": "火",
+      "chen": "火"
+    }
+  ],
+  "tigerGen": 10,
+  "tigerChen": 10,
+  "exact": [
+    {
+      "m": 1,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 2,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 3,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 4,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 5,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 6,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 7,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 8,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 9,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 10,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 11,
+      "life": true,
+      "death": true,
+      "offset": 20
+    },
+    {
+      "m": 12,
+      "life": true,
+      "death": true,
+      "offset": 20
+    }
+  ],
+  "compassCoverage": 24,
+  "stemPairs": [
+    {
+      "pair": "甲己",
+      "shortArcDeg": 60
+    },
+    {
+      "pair": "乙庚",
+      "shortArcDeg": 150
+    },
+    {
+      "pair": "丙辛",
+      "shortArcDeg": 120
+    },
+    {
+      "pair": "丁壬",
+      "shortArcDeg": 150
+    },
+    {
+      "pair": "戊癸",
+      "shortArcDeg": 60
+    }
+  ],
+  "sky": [
+    {
+      "name": "丹",
+      "indices": [
+        8,
+        9,
+        13,
+        14
+      ],
+      "uniformOpposite": 0
+    },
+    {
+      "name": "黅",
+      "indices": [
+        4,
+        5,
+        0,
+        27
+      ],
+      "uniformOpposite": 0
+    },
+    {
+      "name": "苍",
+      "indices": [
+        11,
+        12,
+        23,
+        22
+      ],
+      "uniformOpposite": 0
+    },
+    {
+      "name": "素",
+      "indices": [
+        1,
+        2,
+        17,
+        18
+      ],
+      "uniformOpposite": 0
+    },
+    {
+      "name": "玄",
+      "indices": [
+        25,
+        26,
+        15,
+        16
+      ],
+      "uniformOpposite": 0
+    }
+  ],
+  "skyCoverage": 20,
+  "skyExcluded": [
+    "房",
+    "箕",
+    "斗",
+    "虚",
+    "觜",
+    "参",
+    "井",
+    "星"
+  ],
+  "partitions": [
+    {
+      "parts": [
+        5,
+        6
+      ],
+      "intervals": 10,
+      "commonInterior": 0
+    },
+    {
+      "parts": [
+        5,
+        24
+      ],
+      "intervals": 28,
+      "commonInterior": 0
+    },
+    {
+      "parts": [
+        6,
+        24
+      ],
+      "intervals": 24,
+      "commonInterior": 5
+    },
+    {
+      "parts": [
+        5,
+        6,
+        24
+      ],
+      "intervals": 28,
+      "commonInterior": 0
+    },
+    {
+      "parts": [
+        5,
+        72
+      ],
+      "intervals": 76,
+      "commonInterior": 0
+    },
+    {
+      "parts": [
+        6,
+        72
+      ],
+      "intervals": 72,
+      "commonInterior": 5
+    }
+  ],
+  "fiveSixCounts": {
+    "1/1": 5,
+    "1/2": 1,
+    "2/2": 4,
+    "2/3": 2,
+    "3/3": 3,
+    "3/4": 3,
+    "4/4": 2,
+    "4/5": 4,
+    "5/5": 1,
+    "5/6": 5
+  },
+  "dayOffsets": [
+    {
+      "k": 1,
+      "exact": 12.175,
+      "ceil": 13
+    },
+    {
+      "k": 2,
+      "exact": 24.35,
+      "ceil": 25
+    },
+    {
+      "k": 3,
+      "exact": 36.525,
+      "ceil": 37
+    },
+    {
+      "k": 4,
+      "exact": 48.7,
+      "ceil": 49
+    }
+  ],
+  "karanaCounts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    1,
+    1,
+    1,
+    1
+  ],
+  "lunarKeys": 39,
+  "buildKarana": 16,
+  "calendar12": 144,
+  "calendarKeys": 12,
+  "sectorChecks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "spatialKeys": 36,
+  "spatialFibers": [
+    40
+  ],
+  "firstGuests": [
+    5,
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}
