@@ -1,0 +1,9 @@
+# GZ375 原始证据｜2026-12-01
+前驱 579ec69883f1daa317d8b9211b340c33ea2c4fb3，回读GZ374凭证。
+1. P3398电子释文 https://www.shidianguji.com/book/PC3398/chapter/1lvwb6vy4tiqu L67–86：子条五月一、十月（标点和一字疑）、午条五月十月；寅正七、卯二八、未六十二、酉二八、戌三九。戌白帝仍原样保留。丑巳申亥残损/错序、辰无小厄，不补。清楚大厄丑未、卯酉、子午、未丑未、申寅申、酉卯酉；其他疑读不统计。
+2. 《敦煌文献与唐代社会文化研究》第四节电子检索段 https://big5.quanben.io/amp/n/dunhuangwenxianyutangdaishehuiwenhuayanjiu/55.html 午条五月十一月、大厄子午，列P3398/P4058/S6157但引用具体底本未明确；打开无正文行，故仅二手检索异文，不视作独立古写本。GZ374反例未被消除。
+3. 数字藏经洞 P4058V https://cave17.e-dunhuang.com/item/FRA.BNF.Pel@4058V@WX.Chs.html L0–38：二十八宿计日、推十二相属法、诸色入破历算会稿等并列；站内AI内容不采。BnF原本彩色影像目录 https://commons.wikimedia.org/wiki/Category:Pelliot_chinois_4058_-_btv1b83025999 ，另替代本R25748 btv1b10096908h，非独立写本。
+实际目读彩色3/8（春秋）、5/8（大集经）、6/8（右侧宿日表，左残损相属段）、7/8（右残段左账目）、8/8（账目残片）；替代本9/9账目。6/8原影 https://upload.wikimedia.org/wikipedia/commons/f/ff/Pelliot_chinois_4058_-_btv1b83025999_%286_of_8%29.jpg 右侧可辨一日室二日壁（壁异体）三日奎四日娄及廿九室卅壁；以常序补全中间作为形式候选，不宣称30字逐字双校。相属字段仍不可可靠读，不能据此校戌/子午。BnF目录直连403。
+4. 汪小虎《中国古代历书之纪年表初探》https://www.sohu.com/a/882330883_523187 L12–36：877 S.P.6 六十甲子宫宿法实际784–877共94年；978 S612 60年含闰月、纳音、岁数、相属。924/982/986九宫序言可见，未重做旧GZ研究。https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=213516685&knowledgeId=334558940&rtag= 877历并列十二相属灾厄法与七曜、宫宿、小运、游年等。BnF https://heritage.bnf.fr/france-chine/calendriers-dunhuang 亦列877 Or.8210/P.6。877原灾厄图尚未读。
+5. 陈践2017摘要 https://xzmz.cbpt.cnki.net/portal/journal/portal/client/paper/9fe30d02781eb5e5c155abf744240b65 与Yoeli-Tlalim2019 https://www.academia.edu/127443500/The_Silk_Roads_as_a_Model_for_Exploring_Eurasian_Transmissions_of_Medical_Knowledge_Views_from_the_Tibetan_Medical_Manuscripts_of_Dunhuang 保留；OTDO Pt_0127/ITJ_0748打不开。S6157未取。陈于柱博士论文目录 https://www.xueweilunwen.com/doc/1525718 标示P4058v(3) pp203–204及汉藏本研究pp73–85，全文未获。
+E4无新增/E5 OPEN。
