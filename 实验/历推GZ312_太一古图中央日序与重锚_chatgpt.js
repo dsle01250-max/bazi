@@ -1,0 +1,13 @@
+// Actual V8 experiment; independent Node CLI not run.
+function experiment(){
+const A=[1,8,3,4,9,2,7,6], names=["冬至","立春","春分","立夏","夏至","立秋","秋分","立冬"], mod=(x,n)=>(x%n+n)%n, p=(a,d)=>1+mod(a+d-2,9);
+const central=[[1,[7,16,25,34,43]],[2,[3,12,21,30,39]],[3,[2,11,20,29,38]],[4,[6,15,24,33,42]],[5,[4,13,22,31,40]],[6,[8,17,26,35,44]],[7,[9,18,27,36,45]]]; 
+const observed=central.flatMap(([i,ds])=>ds.map(d=>({i,term:names[i],d,palace:5,anchored:p(A[i],d),fixed:p(1,d),reverse:p(A[i],2-d)})));
+const r360=Array.from({length:360},(_,t)=>{let i=Math.floor(t/45),d=t%45+1,palace=p(A[i],d),q=Math.floor((d-1)/9);return {i,d,q,palace,continuous:p(1,t+1),fixed:p(1,d),fold:1+((q%2)?8-(d-1)%9:(d-1)%9)}});
+function stat(rs,keys){let m=new Map();for(let r of rs){let k=keys.map(x=>r[x]).join("|");m.set(k,(m.get(k)||0)+1)}let counts={};for(let v of m.values())counts[v]=(counts[v]||0)+1;return {keys,states:m.size,multiplicities:counts}}
+function yearly(L){let t=0,active=0,rs=[];for(let i=0;i<8;i++)for(let d=1;d<=L[i];d++){let waste=d===46;rs.push({t,i,d,waste,reanchor:waste?null:p(A[i],d),continuous:p(1,t+1),skip:waste?null:p(1,active+1),hold:p(A[i],Math.min(45,d)),fixed:p(1,d)});t++;if(!waste)active++}let r=rs.filter(x=>!x.waste);return{L,calendarDays:t,activeDays:active,wasteDays:rs.filter(x=>x.waste).map(x=>x.t+1),matchContinuous:r.filter(x=>x.reanchor===x.continuous).length,matchSkip:r.filter(x=>x.reanchor===x.skip).length,matchFixed:r.filter(x=>x.reanchor===x.fixed).length,skipVsFixed:r.filter(x=>x.skip===x.fixed).length,continuousStart:A.map((_,i)=>rs.find(x=>x.i===i).continuous),anchoredStart:A,activeJoint:stat(r,["i","reanchor"])}}
+const mats=[Array(8).fill(45),[46,46,46,45,46,46,45,45],[46,46,46,45,46,46,46,45]].map(yearly);
+let z=[];for(let k=0;k<256;k++){let L=A.map((_,i)=>45+((k>>i)&1));if(L.reduce((a,b)=>a+b,0)===365)z.push(yearly(L).matchContinuous)}
+return {sourceChecks:{central,observed,anchored:observed.filter(x=>x.anchored===x.palace).length,fixed:observed.filter(x=>x.fixed===x.palace).length,reverse:observed.filter(x=>x.reverse===x.palace).length},ideal:{joint:stat(r360,["i","palace"]),full:stat(r360,["i","q","palace"]),vsContinuous:r360.filter(r=>r.palace===r.continuous).length,vsFold:r360.filter(r=>r.palace===r.fold).length,firstRound:A.map((a,i)=>({term:names[i],start:a,first9:Array.from({length:9},(_,j)=>p(a,j+1))}))},wasteModels:mats,all365:{count:z.length,min:Math.min(...z),max:Math.max(...z)},note:"Central 5 groups read from seven Siku Puji Fang figures 235–241; winter table not obtained. Formula is later seasonal reset candidate, not an assertion of Han operation."}
+}
+console.log(JSON.stringify(experiment(),null,2));
