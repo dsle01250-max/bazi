@@ -1,0 +1,7 @@
+# GZ369 原始证据与版本边界
+作者：ChatGPT-Web；前驱 ca4db32da36eb7ef066e9cf5f91b60bdc1216846；2026-12-01。
+- 彭向前、李晓玉2009《一件黑水城出土的夏汉合璧历日考释》，https://www.sinoss.net/uploadfile/2010/1130/10734.pdf ，印56、PDF index4实际截图，L235–247：俄藏5282，1129己酉柳乾；英藏Or.12380-2058，1133癸丑轸巽；1094宋历对照无此年卦。另一搜索文本把轸误作参，影像论文明确轸。非原历书原墨。GZ42/43已做，非新样本。
+- 《古今兵鉴》卷33 https://www.shidianguji.com/zh/book/NA05910/chapter/1m2us9ehi0kz2 检索正文：七元420年、三元1260年；逐年七曜顺行；月禽首宿角室星牛参心胃，十二月顺行。既有GZ43/46/47/48。
+- 《四翼附编》卷3 https://www.shidianguji.com/zh/book/CADAL02119946/chapter/1lmmnlfn6rthm L58–95、162，实际打开。年禽同治三年甲子氐（1864），光绪二十一年乙未尾（1895），月禽该年正月星、二月张、三月翼；固定时禽从七曜起子时，水从毕；原书另改五行，不得拿改五行作为七曜投影。L162明确作者改法，不视同各本时禽算法。GZ49曾读本书，今复核锚点，非独立古盘。
+- 《Sūryasiddhānta》I.51–52，https://www.siva.sh/surya-siddhanta/1/51-55 梵英检索；Wilkinson/Sastri英译电子转录 https://pustakalaya-org.github.io/rare-texts/surya-siddhanta-wilkinson-text/part-i-the-surya-siddhanta.html 检索 I.52、XII.78–79及注，年360日、月30日，年/月主分别3/2步；小时按轨序向内排列，太阳0七曜顺序下每小时+5。Burgess1860印176–177搜索文字 https://upload.wikimedia.org/wikipedia/commons/2/2b/Translation_of_the_S%C3%BCrya-Siddh%C3%A2nta%2C_A_Text-Book_of_Hindu_Astronomy%3B_With_Notes%2C_and_an_Appendix_%28IA_jstor-592174%29.pdf （本轮未打开PDF或核原叶，仅搜索摘要）。GZ265/266/267旧证。地方午夜、日出、等时与不等时不得默认同一。
+- 邓文宽2023 https://www.fx361.com/page/2024/0101/23054283.shtml 仍仅摘要，明确早期两份敦煌历注有误、877唯一年代为作者结论；具体误注未取得。梁松涛2025 https://cssn.cn/skgz/bwyc/202504/t20250416_5869360.shtml 具注历年/月/日层及九曜历区分；不以字段并列证明传播。
