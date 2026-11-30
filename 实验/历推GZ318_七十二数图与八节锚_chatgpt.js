@@ -1,0 +1,12 @@
+function run(){
+ const L=[4,9,2,3,5,7,8,1,6],ring=p=>[p,36+p,55-p,54+p,73-p,37-p,18+p,19-p],off=[[0,0],[0,1],[0,2],[1,2],[2,2],[2,1],[2,0],[1,0]];
+ const A=Array.from({length:9},()=>Array(9).fill(null));L.forEach((p,i)=>ring(p).forEach((v,k)=>{let [r,c]=off[k];A[3*Math.floor(i/3)+r][3*(i%3)+c]=v}));
+ const source=[[4,40,51,9,45,46,2,38,53],[15,null,58,10,null,63,17,null,56],[22,33,69,27,28,64,20,35,71],[3,39,52,5,41,50,7,43,48],[16,null,57,14,null,59,12,null,61],[21,34,70,23,32,68,25,30,66],[8,44,47,1,37,54,6,42,49],[11,null,62,18,null,55,13,null,60],[26,29,65,19,36,72,24,31,67]];
+ const sum=x=>x.reduce((a,b)=>a+(b??0),0), lines=[L.slice(0,3),L.slice(3,6),L.slice(6,9),[L[0],L[3],L[6]],[L[1],L[4],L[7]],[L[2],L[5],L[8]],[L[0],L[4],L[8]],[L[2],L[4],L[6]]];
+ let windows=[];for(let r=0;r<7;r++)for(let c=0;c<7;c++){let cells=A.slice(r,r+3).flatMap(x=>x.slice(c,c+3));windows.push({r,c,n:cells.filter(x=>x!==null).length,sum:sum(cells),blocks:new Set(Array.from({length:9},(_,k)=>`${Math.floor((r+Math.floor(k/3))/3)},${Math.floor((c+k%3)/3)}`)).size})}
+ const groups=[[3,4,5],[5,6,7],[1,2,3],[7,0,1]],choices=groups.map(g=>[[g[0],g[1]],[g[0],g[2]],[g[1],g[2]]]);let joins=[];for(let a=0;a<3;a++)for(let b=0;b<3;b++)for(let c=0;c<3;c++)for(let d=0;d<3;d++){let ids=[a,b,c,d],s=[];for(let r=0;r<2;r++)for(let col=0;col<2;col++){let i=3*r+col,ps=[L[i],L[i+1],L[i+3],L[i+4]];s.push(sum(ps.flatMap((p,i)=>choices[i][ids[i]].map(k=>ring(p)[k]))))}joins.push({ids,s})}
+ const anchors=Array.from({length:9},(_,i)=>({label:`${i+1}${i+1}`,target:365.25*i/8,err81:365.25*10*i/81-365.25*i/8,err45:45*i-365.25*i/8}));
+ const common=Array.from({length:72},(_,i)=>i).filter(i=>(i*80)%72===0),near=Array.from({length:72},(_,i)=>Math.abs(5*i-4.5*Math.round(5*i/4.5)));
+ return {A,match:A.flat().filter((v,i)=>v!==null&&v===source.flat()[i]).length,unique:new Set(A.flat().filter(v=>v!==null)).size,opposite:L.flatMap(p=>ring(p).slice(0,4).map((v,k)=>v+ring(p)[k+4])),macro:lines.map(l=>sum(l.flatMap(ring))),layerLineSums:lines.map(l=>Array.from({length:8},(_,k)=>sum(l.map(p=>ring(p)[k])))),rawRowSums:A.map(sum),rawColSums:A[0].map((_,c)=>sum(A.map(r=>r[c]))),window4:windows.filter(x=>x.blocks===4),windowMatch:windows.filter(x=>x.sum===292),joins:joins.filter(x=>x.s.every(v=>v===292)),joinCount:joins.length,anchors,common72_80:common,nearestMaxDegrees:Math.max(...near)};
+}
+console.log(JSON.stringify(run(),null,2));
