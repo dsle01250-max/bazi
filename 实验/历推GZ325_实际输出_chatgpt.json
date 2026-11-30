@@ -1,0 +1,553 @@
+{
+  "ages": [
+    {
+      "i": 1,
+      "a": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 10,
+      "expected": 10,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 19,
+      "expected": 19,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 28,
+      "expected": 28,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 37,
+      "expected": 37,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 46,
+      "expected": 46,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 55,
+      "expected": 55,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 64,
+      "expected": 64,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 73,
+      "expected": 73,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 82,
+      "expected": 82,
+      "match": true
+    },
+    {
+      "i": 1,
+      "a": 91,
+      "expected": 91,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 2,
+      "expected": 2,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 11,
+      "expected": 11,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 20,
+      "expected": 20,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 29,
+      "expected": 29,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 38,
+      "expected": 38,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 47,
+      "expected": 47,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 56,
+      "expected": 56,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 65,
+      "expected": 65,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": 74,
+      "expected": 74,
+      "match": true
+    },
+    {
+      "i": 2,
+      "a": null,
+      "expected": 83,
+      "match": null
+    },
+    {
+      "i": 2,
+      "a": 92,
+      "expected": 92,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 12,
+      "expected": 12,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 21,
+      "expected": 21,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 30,
+      "expected": 30,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 39,
+      "expected": 39,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 48,
+      "expected": 48,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 57,
+      "expected": 57,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 66,
+      "expected": 66,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 75,
+      "expected": 75,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 84,
+      "expected": 84,
+      "match": true
+    },
+    {
+      "i": 3,
+      "a": 93,
+      "expected": 93,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 4,
+      "expected": 4,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 13,
+      "expected": 13,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 22,
+      "expected": 22,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 31,
+      "expected": 31,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 40,
+      "expected": 40,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 49,
+      "expected": 49,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 58,
+      "expected": 58,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 67,
+      "expected": 67,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 76,
+      "expected": 76,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 85,
+      "expected": 85,
+      "match": true
+    },
+    {
+      "i": 4,
+      "a": 94,
+      "expected": 94,
+      "match": true
+    }
+  ],
+  "clear": 43,
+  "match": 43,
+  "ambiguous": [
+    {
+      "i": 2,
+      "a": null,
+      "expected": 83,
+      "match": null
+    }
+  ],
+  "star": [
+    "罗睺",
+    "土星",
+    "水星",
+    "金星",
+    "太阳",
+    "火星",
+    "计都",
+    "太阴",
+    "木星"
+  ],
+  "lines": [
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15
+  ],
+  "taboo": [
+    {
+      "b": "子",
+      "g": "神后",
+      "months": [
+        5,
+        11
+      ]
+    },
+    {
+      "b": "丑",
+      "g": "大吉",
+      "months": [
+        6,
+        12
+      ]
+    },
+    {
+      "b": "寅",
+      "g": "功曹",
+      "months": [
+        1,
+        7
+      ]
+    },
+    {
+      "b": "卯",
+      "g": "太冲",
+      "months": [
+        2,
+        8
+      ]
+    },
+    {
+      "b": "辰",
+      "g": "天罡",
+      "months": [
+        3,
+        9
+      ]
+    },
+    {
+      "b": "巳",
+      "g": "太一",
+      "months": [
+        4,
+        10
+      ]
+    },
+    {
+      "b": "午",
+      "g": "胜先",
+      "months": [
+        5,
+        11
+      ]
+    },
+    {
+      "b": "未",
+      "g": "小吉",
+      "months": [
+        6,
+        12
+      ]
+    },
+    {
+      "b": "申",
+      "g": "传送",
+      "months": [
+        1,
+        7
+      ]
+    },
+    {
+      "b": "酉",
+      "g": "从魁",
+      "months": [
+        2,
+        8
+      ]
+    },
+    {
+      "b": "戌",
+      "g": "河魁",
+      "months": [
+        3,
+        9
+      ]
+    },
+    {
+      "b": "亥",
+      "g": "登明",
+      "months": [
+        4,
+        10
+      ]
+    }
+  ],
+  "example": [
+    {
+      "sex": "男",
+      "a": 10,
+      "source": "丙子",
+      "computed": "乙亥",
+      "match": false
+    },
+    {
+      "sex": "男",
+      "a": 21,
+      "source": "丙戌",
+      "computed": "丙戌",
+      "match": true
+    },
+    {
+      "sex": "男",
+      "a": 22,
+      "source": "丁亥",
+      "computed": "丁亥",
+      "match": true
+    },
+    {
+      "sex": "男",
+      "a": 23,
+      "source": "戊子",
+      "computed": "戊子",
+      "match": true
+    },
+    {
+      "sex": "女",
+      "a": 11,
+      "source": "壬戌",
+      "computed": "壬戌",
+      "match": true
+    },
+    {
+      "sex": "女",
+      "a": 22,
+      "source": "辛亥",
+      "computed": "辛亥",
+      "match": true
+    },
+    {
+      "sex": "女",
+      "a": 23,
+      "source": "庚戌",
+      "computed": "庚戌",
+      "match": true
+    }
+  ],
+  "external64": {
+    "a": 64,
+    "star": "罗睺"
+  },
+  "external54": {
+    "a": 54,
+    "star": "木星"
+  },
+  "periods": {
+    "ninePlusBirth9": 9,
+    "ninePlusBranch12": 36,
+    "ninePlusSexagenary60": 180
+  },
+  "fixedYearMapping": [
+    {
+      "a": 1,
+      "y": 978,
+      "star": 1,
+      "M": 2,
+      "F": 1,
+      "smallM": 2,
+      "smallF": 8,
+      "gzM": 2
+    },
+    {
+      "a": 2,
+      "y": 977,
+      "star": 2,
+      "M": 3,
+      "F": 9,
+      "smallM": 3,
+      "smallF": 7,
+      "gzM": 3
+    },
+    {
+      "a": 3,
+      "y": 976,
+      "star": 3,
+      "M": 4,
+      "F": 8,
+      "smallM": 4,
+      "smallF": 6,
+      "gzM": 4
+    },
+    {
+      "a": 4,
+      "y": 975,
+      "star": 4,
+      "M": 5,
+      "F": 7,
+      "smallM": 5,
+      "smallF": 5,
+      "gzM": 5
+    },
+    {
+      "a": 5,
+      "y": 974,
+      "star": 5,
+      "M": 6,
+      "F": 6,
+      "smallM": 6,
+      "smallF": 4,
+      "gzM": 6
+    },
+    {
+      "a": 6,
+      "y": 973,
+      "star": 6,
+      "M": 7,
+      "F": 5,
+      "smallM": 7,
+      "smallF": 3,
+      "gzM": 7
+    },
+    {
+      "a": 7,
+      "y": 972,
+      "star": 7,
+      "M": 8,
+      "F": 4,
+      "smallM": 8,
+      "smallF": 2,
+      "gzM": 8
+    },
+    {
+      "a": 8,
+      "y": 971,
+      "star": 8,
+      "M": 9,
+      "F": 3,
+      "smallM": 9,
+      "smallF": 1,
+      "gzM": 9
+    },
+    {
+      "a": 9,
+      "y": 970,
+      "star": 9,
+      "M": 1,
+      "F": 2,
+      "smallM": 10,
+      "smallF": 0,
+      "gzM": 10
+    }
+  ]
+}
