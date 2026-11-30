@@ -1,0 +1,6 @@
+# GZ331 原始证据
+- https://www.shidianguji.com/zh/book/NA06403/chapter/1m3riw3o1w1f6 上卷L45–60正缝针/八卦三山与平分盈缩；L74–77辛亥正亥、丙子正壬、己亥五乾五亥、甲子七壬三亥、甲子纯坎；L87–108穿山/透地用途争论、48常用、天地纪/盘非一；L110–137先天支与正针锚、顺排错排及节候拆分；L142–145批等宽宿配；L229–258经纬星及星家太阳命主、日月金水；L273–283测地开禧、查日授时、360/365.25；L315–345正五行、纳甲、双山三合与隔八律。电子OCR有异，不冒原刻。
+- https://www.shidianguji.com/zh/book/NA06403/chapter/1m3riwb4phy5v 下卷L130–177八宅九星及辅弼；L1101–1124穿山本卦去四正、节气各二龙半、左/右半戊子、大雪/冬至不同起卦、五亥具体配比。https://www.shidianguji.com/book/CADAL02055458/chapter/1l85mtrtiyaly 检索另一OCR，外卦与60卦去坎离震兑、内卦甲子坎等线索。
+- https://www.shidianguji.com/mid-page/7479176550311559205 L12/25 四库提要33层及批不同60/72/平分胎骨分法，不把馆录批评当唯一正确算法。
+- https://www.gujicanglan.com/3423.html L17–19 完整目录。https://old.shuge.org/ebook/luo-jing-ding-men-zhen/ L58–80 定位普林斯顿本；https://catalog.princeton.edu/catalog/4007142 打开challenge；https://cdn.shuge.org/uploads/2018/11/luo-jing-ding-men-zhen11.jpg 实际目读上卷卷首题署和问答二十四条，并非目标罗盘图。全文原色1.01G/黑白63.7M仅目录，未下载。
+- https://divyachadhava.com/en/sanatan-sahitya/bphs-chapter-6-the-sixteen-divisions-of-a-r-i L160–165/281 D30不等五段与偶逆，D60每宫半度及忽略原宫取余、偶宫仅名称逆序。英译转载未梵文对校。https://zh.wikisource.org/zh-hans/夢溪筆談/卷05 及 https://www.shidianguji.com/book/SDZJ0238/chapter/1k0gpn6r91n3m 检索沈括60律及磁偏，未完成其余五虎原文校对。
