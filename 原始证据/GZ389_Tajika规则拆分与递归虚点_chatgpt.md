@@ -1,0 +1,9 @@
+# GZ389 原始证据｜2026-12-01
+前驱 1b6330a6460475f8f44c6a657dc690d171b2b8f8。回读GZ388凭证、AGENTS关键词Sahl/Samarasi/Tajika/Sahama，GZ261旧三方主不重复。
+实际web：
+1. Gansten & Wikander 2011 Annals of Science 68 pp531–546，https://www.tandfonline.com/doi/full/10.1080/00033790.2010.533349 ，实际读取检索摘要；隆德大学条目 https://lup.lub.lu.se/search/publication/682bf01a-31d6-41f3-ad8e-98df6f6d46bc ；全文转载检索段 https://pdfcoffee.com/sahl-and-the-tajika-yogas-indian-transfo-pdf-free.html 明Sahl第13复合短语中wa被拆分。Gansten 2019 https://doi.org/10.1163%2F25425552-12340005 检索段明确Karmaprakāśa第14 tambīra及最后月亮条件独立项不存。未打开分析PDF，不冒原阿拉伯/梵文校勘。
+2. Gansten2020 Hāyanaratna导论 https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500869.html L90–112完整对照：Sahl1–12→Tajika1–12，13→13/14，14→15，15→16，16月亮状态失独立编号并入弱项。作者推测早期译者Samarasiṃha，非本轮新历史发现。部分保留条目定义亦发生改造，不能把1–12同序当算法全同。L115–123三点投射、此前算出点/星体可作锚、Samarasiṃha两种等价算法及30°修正的竞争读法。此传播链为有文献证据正控，不能外推中国历史归属。
+3. 同书第四章3节 https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500923.html L55–67 昼F=A+M−S，教师/知识为反向，名誉=A+J−F，朋友=V+D−F，夜反转差项，另有有向弧加宫修正；L70–95 能力的主星替代、投射锚非恒上升点及日月锚；L97–113 母/水同一、争执/宽忍同一、统治/父同一、教师/知识同一（原条明列），Instruction用水星投射。以上功能中文为工作译名。未核原梵文。
+4. 比鲁尼§476 Wright1934转录 https://www.skyscript.co.uk/alparts.html L23–59/87–131，友爱与11宫荣耀/友敌均昼A+D−F、夜反；困厄与交易昼A+F−D、夜反；12宫厄运同昼表达式但昼夜固定，故只昼同，不能忽略昼夜标志。投射不一定A（如第8宫死亡点以土星作锚），原Wright扫描未核。朋友点功能词相似，但印度明确V锚，不是该阿拉伯A锚的等价表达。
+5. 实际搜索中国七政“福点/日月相减/加命宫”、神煞“命宫加减/飞宫”，仅获现代排盘/综述与星宗其他术语，未定位同一递归连续虚点原术。https://lhttjdr.github.io/calendar/docs/folk/qizheng 搜索段神煞年干命宫五虎遁等已属GZ83/204旧结果。https://guolaoxing.com/archives/4928 搜索段三辰三层，非福点。负检索不等于古文不存在，不新增中国传承证据。
+E4无新增/E5 OPEN。
