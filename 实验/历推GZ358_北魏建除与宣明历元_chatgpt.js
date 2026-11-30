@@ -1,0 +1,20 @@
+function run(){
+const branch="子丑寅卯辰巳午未申酉戌亥",stem="甲乙丙丁戊己庚辛壬癸",off="建除滿平定執破危成收開閉",mod=(n,m)=>(n%m+m)%m;
+const rows=[
+[450,"正",30,"壬戌","收",9,2],[450,"二",29,"壬辰","滿",10,3],[450,"三",30,"辛酉","破",11,4],[450,"四",29,"辛卯","閉",12,5],[450,"五",30,"庚申","平",13,6],[450,"六",29,"庚寅","成",14,7],[450,"七",30,"己未","建",15,8],[450,"閏七",29,"己丑","執",15,9],[450,"八",30,"戊午","收",17,10],[450,"九",29,"戊子","滿",17,11],[450,"十",30,"丁巳","破",19,0],[450,"十一",29,"丁亥","閉",19,1],[450,"十二",30,"丙辰","平",21,2],
+[451,"正",29,"丙戌","成",21,3],[451,"二",30,"乙卯","建",22,4],[451,"三",30,"乙酉","執",23,5],[451,"四",29,"乙卯","開",23,6],[451,"五",30,"甲申","滿",25,7],[451,"六",29,"甲寅","危",25,8],[451,"七",30,"水未","開",27,9],[451,"八",29,"水丑","定",27,10],[451,"九",30,"壬午","成",29,11],[451,"十",29,"壬子","除",29,0],[451,"十一",30,"辛巳","執",30,1],[451,"十二",29,"辛亥","開",null,null]];
+let pos=0,m=1;const records=rows.map(([year,month,len,g,o,j,next])=>{const gNorm=g.replace("水","癸"),b=branch.indexOf(gNorm[1]),s=stem.indexOf(gNorm[0]),idx=Array.from({length:60},(_,i)=>i).find(i=>i%12===b&&i%10===s),prediction=off[mod(b-m,12)],lunarM=month==="閏七"?8:mod(["正","二","三","四","五","六","七","八","九","十","十一","十二"].indexOf(month)+2,12),lunarPred=off[mod(b-lunarM,12)],r={year,month,len,g,gNorm,idx,pos,observed:o,m,b,prediction,lunarPred,nextJie:j==null?null:pos+j-1,nextM:next};pos+=len;if(next!==null)m=next;return r});
+const match=(key)=>records.filter(r=>r[key]===r.observed).length;
+const gaps=records.slice(1).map((r,i)=>({year:r.year,month:r.month,delta:mod(r.idx-records[i].idx,60),expected:records[i].len,match:mod(r.idx-records[i].idx,60)===records[i].len}));
+const D=8400,Y=3068055,M=248057,L=24*D,R=Y-360*D,V=30*D-M;
+const qDays=[7,22,37,52,67,83,98,113,128,144,159,174],obsSolar=[0,70,139],obsLunar=[2,65,128];
+let candidates=0,lo=L,hi=-1,sets=new Map(),all3=0,nTrain=0,nTest=0;
+const train=[0,1,2,3,4,5],test=[6,7,8,9,10,11];
+for(let r=0;r<L;r++){let q=qDays.map((_,j)=>7+Math.floor((r+j*Y)/L));if(train.every(j=>q[j]===qDays[j])){nTrain++;if(test.every(j=>q[j]===qDays[j]))nTest++}if(!q.every((v,j)=>v===qDays[j]))continue;candidates++;lo=Math.min(lo,r);hi=Math.max(hi,r);let tags=[];for(let j=-1;j<12;j++){let a=7*L+r+j*Y,d=Math.floor(a/L),frac=mod(a,L),len=Math.floor((a+Y)/L)-d;if(len===16){let t=d+Math.floor((Y-15*frac)/R);if(t>=0&&t<178)tags.push(t)}}const key=tags.join(",");sets.set(key,(sets.get(key)||0)+1);if(obsSolar.every(x=>tags.includes(x)))all3++}
+const lunarSets=new Map();let lunarFit=0,lunarAll=0;
+for(let r=0;r<D;r++){let tags=[];for(let j=-1;j<7;j++){let a=r+j*M,d=Math.floor(a/D),frac=mod(a,D),len=Math.floor((a+M)/D)-d;if(len===29){let t=d+Math.floor(30*frac/V);if(t>=0&&t<178)tags.push(t)}}if(!tags.includes(2))continue;lunarFit++;const key=tags.join(",");lunarSets.set(key,(lunarSets.get(key)||0)+1);if(obsLunar.every(x=>tags.includes(x)))lunarAll++}
+const d=BigInt(D),y=BigInt(Y),mm=BigInt(M),l=BigInt(L),rr=BigInt(R),v=BigInt(V),epoch=7070138n+176n;
+const epochRun=n=>{let a=(24n*n+15n)*y,origin=a/l-7n,q=[],s=[],tags=[];for(let j=-1n;j<12n;j++){let b=a+j*y,day=b/l,r=b%l;if(j>=0n)q.push(Number(day-origin));if((b+y)/l-day===16n){let x=Number(day+(y-15n*r)/rr-origin);if(x>=0&&x<178)s.push(x)}}let k=origin*d/mm;for(let i=k-1n;i<k+9n;i++){let b=i*mm,day=b/d,r=b%d;if((b+mm)/d-day===29n){let x=Number(day+30n*r/v-origin);if(x>=0&&x<178)tags.push(x)}}let moonStarts=Array.from({length:8},(_,i)=>Number((k+BigInt(i))*mm/d-origin));return {n:String(n),phase:String(a%l),origin:String(origin),ganzhi:Number(origin%60n),q,s,tags,moonStarts,matchQ:q.filter((x,i)=>x===qDays[i]).length,matchS:obsSolar.filter(x=>s.includes(x)).length,matchL:obsLunar.filter(x=>tags.includes(x)).length}};
+return {records,gaps,match:{solar:match("prediction"),lunar:match("lunarPred"),gaps:gaps.filter(x=>x.match).length},qDays,obsSolar,obsLunar,phase:{candidates,lo,hi,nTrain,nTest,all3,sets:[...sets]},lunarPhase:{lunarFit,lunarAll,sets:[...lunarSets]},civilMonthStarts:[0,30,60,89,119,149,178],meanMonthStartMaxError:149-5*M/D,epoch:[epochRun(epoch-1n),epochRun(epoch),epochRun(epoch+1n)]};
+}
+console.log(JSON.stringify(run(),null,2));
