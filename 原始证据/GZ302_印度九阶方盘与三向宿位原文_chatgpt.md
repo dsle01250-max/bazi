@@ -1,0 +1,6 @@
+# GZ302 原始证据
+1. Sastri 1950 Phaladeepika 26.48注 印310–315 https://www.wisdomlib.org/uploads/ocr/essays/phaladeepika/phaladeepika-2nd-ed-1950-by-v-subrahmanya-sastri-text.pdf L6420–6472；IGNCA https://ignca.gov.in/Asi_data/6945.pdf L6762–6818。截图325/326均因文件过大失败，未目读原图。OCR两本在字母、元音、月日脚注有错异，不能据OCR强裁。正文一节只提vedha；完整规则在Sastri引Horaratna/Rajavijaya注，分层归属。三例宿Krittika/Rohini/Mrigashira；三向、逆右/快左/中前、日月左交点右；前线只取宿端为与Vyas一致的复原选择，不视为所有版本。角界与太阳季度另门控。
+2. https://www.livepanditji.com/blog/sarvatobhadra-chakra-how-to-make-vedha/ 2026-11-02，L55–169，现代转录自Vyas1972 Trailokya Dipika，列偈4–17、19–52及81格、字母、日组、28条三向列表；未独立获得Vyas原书。采用该文明确格位。其64/81/144三种方盘仅转述，待原文；日月及交点三方向 vs Sastri单向，保留异文。Purna角界加值非基本射线。Abhijit范围摩羯6°40'–10°53'20''为该文引注，未独立校原书。
+3. PVR Narasimha Rao Vedic Astrology https://storage.yandexcloud.net/j108/library/rptviqw0/P.V.R._Narasimha_Rao_-_Vedic_Astrology_-_An_Integrated_Approach.pdf L8172–8195 现代三线全取竞争模型，非Sastri原版；未依此文生成历史格位。
+4. 中国方地盘及旋转天盘：Cambridge https://www.cambridge.org/core/journals/journal-of-chinese-history/article/becoming-an-astronomer-in-late-medieval-china/175166F3E9991B23E0C579163B43643A ；MPIWG https://www.mpiwg-berlin.mpg.de/feature-story/chinese-maps-cosmographs 汝阴侯墓165 BCE实物；Brill Dice and Gods on the Silk Road 2021检索段。未取得本轮实物逐刻数据，不比较具体宿名传播。
+5. 数学全部由实验JS输出；不证明占星预测效验或历史同源。
