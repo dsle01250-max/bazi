@@ -1,0 +1,129 @@
+{
+  "version": "2.10.03",
+  "dates": [
+    {
+      "year": 1246,
+      "k": 9,
+      "flat": "04-30 14.916923",
+      "day": 8,
+      "true": "04-29 03.119195",
+      "trueDay": 7
+    },
+    {
+      "year": 1247,
+      "k": 7,
+      "flat": "03-31 10.264615",
+      "day": 43,
+      "true": "03-29 10.295470",
+      "trueDay": 41
+    },
+    {
+      "year": 1247,
+      "k": 15,
+      "flat": "07-31 04.209231",
+      "day": 45,
+      "true": "08-01 12.214917",
+      "trueDay": 46
+    }
+  ],
+  "holdout": {
+    "rules": [
+      "current",
+      "next"
+    ],
+    "thresholds": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "leaps": [
+      11,
+      11,
+      23,
+      23,
+      35
+    ],
+    "matches": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ]
+  },
+  "rows": 600,
+  "internalExternal": {
+    "0": 478,
+    "1": 92,
+    "-1": 30
+  },
+  "trueMean": {
+    "0": 542,
+    "1": 5,
+    "-1": 53
+  },
+  "monthMismatch": 65,
+  "generalMismatch": 30,
+  "keys": [
+    {
+      "keys": 82,
+      "ambiguousKeys": 11,
+      "ambiguousDays": 117
+    },
+    {
+      "keys": 109,
+      "ambiguousKeys": 3,
+      "ambiguousDays": 15
+    },
+    {
+      "keys": 93,
+      "ambiguousKeys": 0,
+      "ambiguousDays": 0
+    },
+    {
+      "keys": 112,
+      "ambiguousKeys": 0,
+      "ambiguousDays": 0
+    }
+  ],
+  "trigram": {
+    "same": [
+      6,
+      7,
+      1,
+      5,
+      2,
+      0,
+      3,
+      4
+    ],
+    "variants": [
+      [
+        "geo",
+        "k",
+        72,
+        8
+      ],
+      [
+        "geo",
+        "p",
+        72,
+        72
+      ],
+      [
+        "name",
+        "k",
+        72,
+        2
+      ],
+      [
+        "name",
+        "p",
+        72,
+        18
+      ]
+    ]
+  }
+}
