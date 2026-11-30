@@ -1,0 +1,12 @@
+# GZ389 递归修正与离角信息损失
+前驱 1b6330a6460475f8f44c6a657dc690d171b2b8f8。冻结GZ388 L(a,u,v)=a+v−u mod360，T=L+30I((a−u)mod360>(v−u)mod360)，闭区间，零弧候选。原文昼F=L(A,S,M)、D=L(A,M,S)、R=L(A,F,J)、K=L(V,F,D)。夜反差项，本轮未另跑夜。令delta=M−S，则R=J−delta、K=V−2delta，参照A消去；已知V,K，delta mod180唯一，mod360两解；Z12对应乘2为6类每2前像。递归消元仅对L有效，T须保留分支。
+实际V8固定A0、S/M各360整数度，投射锚v=0,30,...330，名誉取J=v、朋友取V=v（各自实验非声称真实J/V同宫），各1555200组。模型A全L、B仅末级T、C每级T；朋友C−A模360直方0:356938,30:361960,60:417430,330:418872；名誉0:975780,30:230670,330:348750。C=B朋友134949、名誉788175；B=A朋友777600、名誉842400；上游D_T−F_T与D−F相同1078/129600（719端点+359退化），正常弧差±30。不同修正阶段不可合并。均匀形式网格非人口或天文样本。
+另实际V8按每个v，建立单朋友点/单名誉点/联合键→delta集合，联合条件刻意J=V=v，非真实星历。v0朋友180键（15两解138六解27七解），名誉360键（1单359双），联合706键（350单356双）；v30朋友166键（1单138六解27七解），名誉330键（300双30三），联合691键（334单357双）；v60朋友165键（4五解131六解30七解），名誉330键，联合690键（334单356双）；v90/120/150/240/270/300/330同v60；v180朋友180键（15双1五137六27七），联合705（349单356双）；v210朋友165键（1五137六27七），联合690。最大朋友离角歧义7；联结名誉不保证唯一。不可据此判实际占断效度。
+原文明确教师/知识、统治/父、母/水、争执/宽忍四对同算式；只计这4对示例，不冒75点全表审计。比鲁尼不同名同表达式亦有，必须将功能标签与算子/昼夜政策分开。对Sahl16→Tajika16，保留13前项分裂13/14及后2顺延，末月亮独立项并入，作为有学者文献链正控，不以此证明中国二十七/二十八宿、七/九/十一曜已有同类拆分。
+实际V8核心：
+```js
+const m=x=>(x%360+360)%360,L=(a,u,v)=>m(a+v-u),T=(a,u,v)=>m(a+v-u+(m(a-u)>m(v-u)?30:0));let hist={friend:{},renown:{}},nested={friend:0,renown:0},only={friend:0,renown:0},n=0,eqFD=0;
+for(let s=0;s<360;s++)for(let moon=0;moon<360;moon++){let f=L(0,s,moon),d=L(0,moon,s),ft=T(0,s,moon),dt=T(0,moon,s);if(m(dt-ft)===m(d-f))eqFD++;for(let v=0;v<360;v+=30){let p=[["friend",L(v,f,d),T(v,f,d),T(v,ft,dt)],["renown",L(0,f,v),T(0,f,v),T(0,ft,v)]];for(let [k,b,c,r] of p){let z=m(r-b);hist[k][z]=(hist[k][z]||0)+1;nested[k]+=+(r===c);only[k]+=+(c===b)}n++}}console.log(n,hist,nested,only,eqFD);
+for(let v=0;v<360;v+=30){let a=new Map(),b=new Map(),c=new Map();for(let s=0;s<360;s++)for(let moon=0;moon<360;moon++){let delta=m(moon-s),f=T(0,s,moon),d=T(0,moon,s),k=T(v,f,d),r=T(0,f,v);for(let [map,key] of [[a,k],[b,r],[c,k+":"+r]]){let set=map.get(key)||new Set();set.add(delta);map.set(key,set)}}let hist=map=>[...map.values()].reduce((o,v)=>(o[v.size]=(o[v.size]||0)+1,o),{});console.log(v,hist(a),hist(b),hist(c))}
+```
+实际分块运行，独立CLI/CI NOT_RUN。中国递归虚点原术本轮未取。GZ390转向27/28宿及七/九/十一曜的具体结构变更正控：先查GZ34/90/236等旧账，优先明确历史原表与局部增删的字段证据（不同于仅做循环重排）；若已有则转希腊81/95/497独立古盘或319主宰竞争。原刻与新独立实盘未取，E4无新增/E5 OPEN。
