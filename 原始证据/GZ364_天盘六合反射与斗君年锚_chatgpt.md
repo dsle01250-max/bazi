@@ -1,0 +1,6 @@
+# GZ364 原始证据：天盘反射、斗君与年锚
+前驱73749cbb1ec8d62efd873d796a30239c4d77d531；2026-12-01。
+1. 紫微斗数全书卷二 https://zh.wikisource.org/zh-hant/紫微斗數全書/卷二 L137–147 安命身从寅起正月顺月，逆时安命、顺时安身；另闰月正月按二月（本轮仅非闰月），全览 https://zh.wikisource.org/zh-hant/紫微斗數全書/全覽 L1212–1216 明称斗君月将星、流年太岁逆生月顺生时，L1239–1245 大小限各有方向，不能混同。
+2. 六壬指南卷1 https://zh.wikisource.org/zh-hant/六壬指南/1 L124–128 月将即日宿太阳，完整十二中气后入宫，亥将加午例再以子加未；天盘随时转。唐顺之论太乙六壬诸法（清集成辑录）https://www.shidianguji.com/zh/book/GJTS02/chapter/1lp6efspd61wu L8–10 斗建顺/日逆，斗柄丑日子、寅日亥，六合，月将加时。另 https://zh.wikisource.org/zh-hant/欽定古今圖書集成/曆象彙編/歲功典/第103卷 。检索得新刊唐荆川文集卷60–61影印线索，未开PDF、未目校原刻。淮南子天文训识典 https://www.shidianguji.com/zh/book/SBCK089/chapter/1j713d3s4tatv_7 检索全文斗杓正月建寅月左行十二辰、15日次序，仅早期分区证据，不锁后世具体平定气。
+3. 太乙人道命法二 https://wk.100ke.info/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第698卷 L194–208/217–231：生月支加生时支，天盘一律逆布；巳月寅时则丑地午天、子地未天、亥地申天、卯地辰天；另定命/身不同方向且日干阴阳控制，戊辰丁巳辛未庚寅阴男命未身辰。L277–285 大游真限取时支六合，分段不等，不混为天盘变换。太乙统宗宝鉴卷19 https://www.shidianguji.com/book/NGJ892411999009267118912/chapter/1lny53isdq04i L249–278：甲子丙寅戊辰庚申阳男命午身寅；乙丑戊寅丙子丙申阴男命未身卯，方向与GZ243文本有别；见GZ244模型。均为电子转录非独立原刻。傅洞真北斗经注另本搜索未定位生月时原段，GZ243旧证不升级。
+4. NAOJ https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/caldb_s.cgi?year=1018 L29–33，儒略11/1立冬、11/16小雪、12/1大雪；https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5BFA5D9A1BCA5B9.html 1018十月11/10己丑→11/11庚寅避四大。用历书节气民日0时作为代理，未锁历史真实过宫时刻；未得十月原影。
