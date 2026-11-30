@@ -1,0 +1,6 @@
+# GZ316 原始证据
+- 杨辉《续古摘奇筭法》https://www.shidianguji.com/book/SDZJ0556/chapter/1lct9fgd6dwkm L27–49，实际图4（上阳五方清楚，下阴未转录）、图8/9（九九右5列、左4列）。图5超时、6返回403；未目读六/七原阵。图4上读1 23 16 4 21等，与Joseph图6.13c同。九图左四列首行31 76 13 36，右五列81 18 29 74 11，转绘完整矩阵见JSON。
+- George Gheverghese Joseph, The Crest of the Peacock, https://www.ms.uky.edu/~sohum/ma330/files/crest_of_the_peacock.pdf L4025–4071，零基242/243实际截图印212/213，图6.13/14。作者的5阶构造复原不是杨辉自述。七阶A按图读，不因完美递归推断必为古本。
+- 数学会议资料 https://conferences.famnit.upr.si/event/2/attachments/8/28/Slovenia_4.pdf 零基3实际截图7阶B及9阶全图；零基4安西拓片/转绘；零基9 al-Antaaki 15阶多层转绘未逐数。7阶B与A内部异文，不能称两古本。9阶L264–275与古图裁片核对。
+- Schuyler Cammann, The Evolution of Magic Squares in China, https://chinesehsc.org/downloads/cammann/camman_the_evolution_of_magic_squares_in_china.pdf L522–529,598–615,681–693,715–722。七阶内层不全为文字层证据，截图零基6为下一页（10阶等），不能当该段图核。对传播路线的作者判断另待核。
+- SOAS论文 https://eprints.soas.ac.uk/28890/1/10673061.pdf L3297–3425 六阶九个2×2洛书块及图3-20/22；L3430–3533七阶A同型转录。截图零基106/107均DisabledError。六阶顶左四数按文字13,22;31,4，但没有完整可信图矩阵，未作六阶全图复算。
