@@ -1,0 +1,5 @@
+# GZ304 原始证据
+1. Jean-Charles Coulon, 2026, Magic Squares, Mathematical Tricks and Angels in Islamicate Occult Sciences, DOI https://doi.org/10.1007/978-3-032-28419-8_9 ，章节PDF https://link.springer.com/content/pdf/10.1007/978-3-032-28419-8_9.pdf?pdf=inline+link ，52页。实际截图零基16、18、19（印235、237、238），目读Fig9.13、9.17、9.20。逐格抄入JS/JSON。图为论文作者复原，并非中世纪原手稿。HTML L187–250说明高数起、低数起、王格、rook对侧补数及姓名数的最小项、公差。L188中5与13自相矛盾；Fig9.13中心13校定论文图，不宣称手稿原读。L426–457八基础及al-Mālaqī宫宿推定声明、特定格位读取；完整宫宿输入输出仍缺。GZ297口诀3/4异位与Fig9.13并非同一图，不据此校订。
+2. Narapatijayacaryā 6.13–19, https://vedicreader.com/s/shl?s=372548da585 L146–216，6.15五颗以火为首的行星，逆右快左中前；6.16–18太阳相对宫序，6.19日月与交点三向。电子梵本与英译，方向计数先前双模型保留。6.21–26文字双联、三联及角界另门控，下一轮拆分。
+3. Sūrya Siddhānta 2.12–13 https://karmasakha.com/texts/surya-siddhanta L861–888，八种gati含两逆一停五顺的校本读法；异文vakrānuvakrā及其他释义保留。https://www.swaveda.com/texts/surya-siddhanta/2/ L179–240，2.50–51按修正日运动和变斜边求速度正负，2.56内外行星节点校正不同。非原刻校勘，非现代距离门控的文本证据。
+4. 本轮真实星历：pyswisseph 2.10.03 Moshier、地心回归黄经及速度/距离，100–124儒略训练、2020–24推算格里历留出，逐日00UT。拟合每星阈值而非原文阈值。距离<太阳距离是现代近侧/远侧代理，不等价完整上下合或古代可观测变量。混淆顺序TP FP FN TN；用平衡准确率避免类别不均。
