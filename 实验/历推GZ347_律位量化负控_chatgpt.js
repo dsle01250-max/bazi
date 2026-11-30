@@ -1,0 +1,11 @@
+// GZ347: replay frozen GZ341 values. n=0 is 甲子; x=third draw weight, not proof of actual clock.
+// Node.js dependency-free. The 25 known time weights are copied from GZ341 output;
+// index>=14 as pm is a formal proxy only (historical 旦夕 rule does not partition all 28).
+const raw=[9,8,7,7,8,6,5,5,9,8,null,7,6,6,5,9,8,7,7,6,null,5,6,8,7,6,5,null];
+const L=[81,76,72,68,64,60,57,54,51,48,45,42],mod=(x,m)=>(x%m+m)%m,W=n=>18-n%5-n%6,T=n=>(Math.floor(n%10/2)+Math.floor(n%12/2)%3)%5,Q=(N,e)=>{if(N===44)return 11;let ds=L.map(v=>Math.abs(v-N)),d=Math.min(...ds);return e?ds.lastIndexOf(d):ds.indexOf(d)};
+const stats=(r,k)=>{let m=Array.from({length:12},()=>Array(12).fill(0));for(let d of r)m[d.b][d[k]]++;let circ=[];for(let e of [1,-1])for(let a=0;a<12;a++)circ.push({e,a,hit:m.reduce((s,row,b)=>s+row[mod(e*b+a,12)],0)});return {m,diag:m.reduce((s,row,b)=>s+row[b],0),best:circ.sort((a,b)=>b.hit-a.hit)[0],any:m.reduce((s,row)=>s+Math.max(...row),0),counts:m.map(row=>row.filter(x=>x).length),pairs:m.flat().filter(x=>x).length}};
+const freq=(r,f)=>{let m=new Map;for(let d of r){let k=f(d);m.set(k,(m.get(k)||0)+1)}return {keys:m.size,counts:[...new Set(m.values())].sort((a,b)=>a-b),unique:[...m.values()].filter(x=>x===1).length}};
+const rows=Array.from({length:60},(_,n)=>Array.from({length:5},(_,i)=>({n,b:n%12,t:T(n),x:i+5,N:3*(W(n)+i+5),am:Q(3*(W(n)+i+5),0),pm:Q(3*(W(n)+i+5),1)}))).flat();
+const times=Array.from({length:60},(_,n)=>raw.map((x,i)=>({n,b:n%12,t:T(n),x,i,q:x==null?null:Q(3*(W(n)+x),+(i>=14))})).filter(r=>r.q!==null)).flat();
+const summary={am:stats(rows,"am"),pm:stats(rows,"pm"),time:stats(times,"q"),timeRows:times.length,daysEachMulti:[0,1].map(e=>Array.from({length:60},(_,n)=>new Set(rows.filter(r=>r.n===n).map(r=>e?r.pm:r.am)).size).reduce((m,x)=>(m[x]=(m[x]||0)+1,m),{})),joint:{amQT:freq(rows,d=>[d.am,d.t].join()),pmQT:freq(rows,d=>[d.pm,d.t].join()),amQTX:freq(rows,d=>[d.am,d.t,d.x].join()),pmQTX:freq(rows,d=>[d.pm,d.t,d.x].join()),amQTB:freq(rows,d=>[d.am,d.t,d.b].join())},oppositeMatch:rows.filter(r=>{let p=rows[((r.n+30)%60)*5+r.x-5];return p.am===r.am&&p.pm===r.pm&&p.t===r.t&&p.b===(r.b+6)%12}).length};
+console.log(JSON.stringify(summary,null,2));
