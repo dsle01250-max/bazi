@@ -1,0 +1,12 @@
+// GZ292 exact tick Datong mean qi; local day, not UTC.
+const D=240000,E=Math.round(2188925.56*D),Y=Math.round(365.2425*D),Q=Y/24;
+const term=(y,k)=>E+(y-1-1280)*Y+k*Q, civil=t=>Math.floor((t+D/2)/D), date=j=>new Date((j-2440588)*864e5).toISOString().slice(0,10), ds=j=>(j+49)%60,slot=t=>Math.floor(((t+D/2)*12+D/2)/D);
+const parts=[[1596,3,12,1],[1596,4,27,4],[1596,5,42,6],[1598,4,null,10],[1598,23,null,null],[1599,13,0,0],[1599,18,16,1],[1601,11,40,1]].map(([y,k,sourceDay,sourceBranch])=>{let t=term(y,k),j=civil(t);return {y,k,date:date(j),day:ds(j),hour:(t+D/2-j*D)/D*24,branch:slot(t)%12,sourceDay,sourceBranch}});
+const A=Array.from({length:90},(_,k)=>civil(term(1598,k))),a0=A[4]-7,targets={23:A[23]-11,37:A[37],42:A[42]-1,83:A[83]-10},expectedLeaps=[23,83],stats=[];
+for(let rule of ["current","next"])for(let h=8;h<=12;h++){let a=a0,leaps=[],pred={};for(let k=4;k<=83;k++){if(targets[k]!==undefined)pred[k]={pred:date(a),expected:date(targets[k]),diff:a-targets[k],day:ds(a)};let v=rule==="current"?A[k]-a:A[k+1]-(a+15);if(k%12===11&&v>=h){leaps.push({k,offset:v,repeat:date(a+15)});a+=15}a+=15}stats.push({rule,h,startMatches:Object.values(pred).filter(x=>x.diff===0).length,leapMatches:expectedLeaps.filter(k=>leaps.some(x=>x.k===k&&x.repeat===date(targets[k]+15))).length,extraLeaps:leaps.filter(x=>!expectedLeaps.includes(x.k)).length,pred,leaps})}
+const b=Array.from({length:25},(_,k)=>slot(term(1596,k))),d=b.slice(1).map((v,i)=>v-b[i]),freq=a=>Object.fromEntries([...new Set(a)].map(x=>[x,a.filter(y=>y===x).length]));
+const examples=[[35,28,12,1],[32,30,27,4],[30,33,42,6]].map(([r,c,day,h])=>{const phases=Array.from({length:r+c},(_,i)=>(day*12+h+i)%60),counts=freq(phases);return {r,c,unique:Object.keys(counts).length,duplicate:Object.entries(counts).filter(x=>x[1]>1).map(x=>Number(x[0])),extra:r+c-60}});
+const yr=Array.from({length:500},(_,i)=>slot(term(1596+i,24))-slot(term(1596+i,0)));
+const result={parts,explicitDayMatches:parts.filter(x=>x.sourceDay!==null&&x.day===x.sourceDay).length,explicitBranchMatches:parts.filter(x=>x.sourceBranch!==null&&x.branch===x.sourceBranch).length,a0:date(a0),a0Day:ds(a0),targets:Object.fromEntries(Object.entries(targets).map(([k,j])=>[k,{date:date(j),ds:ds(j)}])),stats,threeTermIntervals:d.slice(3,6),year1596:{lengths:d,freq:freq(d),total:b[24]-b[0],extra:b[24]-b[0]-4320},examples,year500:freq(yr),sum:yr.reduce((a,b)=>a+b,0),ideal:500*365.2425*12};
+
+console.log(JSON.stringify(result,null,2));

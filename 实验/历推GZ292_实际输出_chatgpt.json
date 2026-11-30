@@ -1,0 +1,617 @@
+{
+  "parts": [
+    {
+      "y": 1596,
+      "k": 3,
+      "date": "1596-02-06",
+      "day": 12,
+      "hour": 2.4675000000000002,
+      "branch": 1,
+      "sourceDay": 12,
+      "sourceBranch": 1
+    },
+    {
+      "y": 1596,
+      "k": 4,
+      "date": "1596-02-21",
+      "day": 27,
+      "hour": 7.709999999999999,
+      "branch": 4,
+      "sourceDay": 27,
+      "sourceBranch": 4
+    },
+    {
+      "y": 1596,
+      "k": 5,
+      "date": "1596-03-07",
+      "day": 42,
+      "hour": 12.9525,
+      "branch": 6,
+      "sourceDay": 42,
+      "sourceBranch": 6
+    },
+    {
+      "y": 1598,
+      "k": 4,
+      "date": "1598-02-20",
+      "day": 37,
+      "hour": 19.35,
+      "branch": 10,
+      "sourceDay": null,
+      "sourceBranch": 10
+    },
+    {
+      "y": 1598,
+      "k": 23,
+      "date": "1598-12-06",
+      "day": 26,
+      "hour": 22.9575,
+      "branch": 11,
+      "sourceDay": null,
+      "sourceBranch": null
+    },
+    {
+      "y": 1599,
+      "k": 13,
+      "date": "1599-07-08",
+      "day": 0,
+      "hour": 0.3525,
+      "branch": 0,
+      "sourceDay": 0,
+      "sourceBranch": 0
+    },
+    {
+      "y": 1599,
+      "k": 18,
+      "date": "1599-09-22",
+      "day": 16,
+      "hour": 2.565,
+      "branch": 1,
+      "sourceDay": 16,
+      "sourceBranch": 1
+    },
+    {
+      "y": 1601,
+      "k": 11,
+      "date": "1601-06-07",
+      "day": 40,
+      "hour": 1.5074999999999998,
+      "branch": 1,
+      "sourceDay": 40,
+      "sourceBranch": 1
+    }
+  ],
+  "explicitDayMatches": 6,
+  "explicitBranchMatches": 7,
+  "a0": "1598-02-13",
+  "a0Day": 30,
+  "targets": {
+    "23": {
+      "date": "1598-11-25",
+      "ds": 15
+    },
+    "37": {
+      "date": "1599-07-08",
+      "ds": 0
+    },
+    "42": {
+      "date": "1599-09-21",
+      "ds": 15
+    },
+    "83": {
+      "date": "1601-05-28",
+      "ds": 30
+    }
+  },
+  "stats": [
+    {
+      "rule": "current",
+      "h": 8,
+      "startMatches": 3,
+      "leapMatches": 1,
+      "extraLeaps": 1,
+      "pred": {
+        "23": {
+          "pred": "1598-12-10",
+          "expected": "1598-11-25",
+          "diff": 15,
+          "day": 30
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 11,
+          "offset": 9,
+          "repeat": "1598-06-13"
+        },
+        {
+          "k": 83,
+          "offset": 10,
+          "repeat": "1601-06-12"
+        }
+      ]
+    },
+    {
+      "rule": "current",
+      "h": 9,
+      "startMatches": 3,
+      "leapMatches": 1,
+      "extraLeaps": 1,
+      "pred": {
+        "23": {
+          "pred": "1598-12-10",
+          "expected": "1598-11-25",
+          "diff": 15,
+          "day": 30
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 11,
+          "offset": 9,
+          "repeat": "1598-06-13"
+        },
+        {
+          "k": 83,
+          "offset": 10,
+          "repeat": "1601-06-12"
+        }
+      ]
+    },
+    {
+      "rule": "current",
+      "h": 10,
+      "startMatches": 4,
+      "leapMatches": 2,
+      "extraLeaps": 0,
+      "pred": {
+        "23": {
+          "pred": "1598-11-25",
+          "expected": "1598-11-25",
+          "diff": 0,
+          "day": 15
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 23,
+          "offset": 11,
+          "repeat": "1598-12-10"
+        },
+        {
+          "k": 83,
+          "offset": 10,
+          "repeat": "1601-06-12"
+        }
+      ]
+    },
+    {
+      "rule": "current",
+      "h": 11,
+      "startMatches": 4,
+      "leapMatches": 1,
+      "extraLeaps": 0,
+      "pred": {
+        "23": {
+          "pred": "1598-11-25",
+          "expected": "1598-11-25",
+          "diff": 0,
+          "day": 15
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 23,
+          "offset": 11,
+          "repeat": "1598-12-10"
+        }
+      ]
+    },
+    {
+      "rule": "current",
+      "h": 12,
+      "startMatches": 4,
+      "leapMatches": 0,
+      "extraLeaps": 1,
+      "pred": {
+        "23": {
+          "pred": "1598-11-25",
+          "expected": "1598-11-25",
+          "diff": 0,
+          "day": 15
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 35,
+          "offset": 14,
+          "repeat": "1599-06-08"
+        }
+      ]
+    },
+    {
+      "rule": "next",
+      "h": 8,
+      "startMatches": 3,
+      "leapMatches": 1,
+      "extraLeaps": 1,
+      "pred": {
+        "23": {
+          "pred": "1598-12-10",
+          "expected": "1598-11-25",
+          "diff": 15,
+          "day": 30
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 11,
+          "offset": 9,
+          "repeat": "1598-06-13"
+        },
+        {
+          "k": 83,
+          "offset": 10,
+          "repeat": "1601-06-12"
+        }
+      ]
+    },
+    {
+      "rule": "next",
+      "h": 9,
+      "startMatches": 3,
+      "leapMatches": 1,
+      "extraLeaps": 1,
+      "pred": {
+        "23": {
+          "pred": "1598-12-10",
+          "expected": "1598-11-25",
+          "diff": 15,
+          "day": 30
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 11,
+          "offset": 9,
+          "repeat": "1598-06-13"
+        },
+        {
+          "k": 83,
+          "offset": 10,
+          "repeat": "1601-06-12"
+        }
+      ]
+    },
+    {
+      "rule": "next",
+      "h": 10,
+      "startMatches": 4,
+      "leapMatches": 2,
+      "extraLeaps": 0,
+      "pred": {
+        "23": {
+          "pred": "1598-11-25",
+          "expected": "1598-11-25",
+          "diff": 0,
+          "day": 15
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 23,
+          "offset": 12,
+          "repeat": "1598-12-10"
+        },
+        {
+          "k": 83,
+          "offset": 10,
+          "repeat": "1601-06-12"
+        }
+      ]
+    },
+    {
+      "rule": "next",
+      "h": 11,
+      "startMatches": 4,
+      "leapMatches": 1,
+      "extraLeaps": 0,
+      "pred": {
+        "23": {
+          "pred": "1598-11-25",
+          "expected": "1598-11-25",
+          "diff": 0,
+          "day": 15
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 23,
+          "offset": 12,
+          "repeat": "1598-12-10"
+        }
+      ]
+    },
+    {
+      "rule": "next",
+      "h": 12,
+      "startMatches": 4,
+      "leapMatches": 1,
+      "extraLeaps": 0,
+      "pred": {
+        "23": {
+          "pred": "1598-11-25",
+          "expected": "1598-11-25",
+          "diff": 0,
+          "day": 15
+        },
+        "37": {
+          "pred": "1599-07-08",
+          "expected": "1599-07-08",
+          "diff": 0,
+          "day": 0
+        },
+        "42": {
+          "pred": "1599-09-21",
+          "expected": "1599-09-21",
+          "diff": 0,
+          "day": 15
+        },
+        "83": {
+          "pred": "1601-05-28",
+          "expected": "1601-05-28",
+          "diff": 0,
+          "day": 30
+        }
+      },
+      "leaps": [
+        {
+          "k": 23,
+          "offset": 12,
+          "repeat": "1598-12-10"
+        }
+      ]
+    }
+  ],
+  "threeTermIntervals": [
+    183,
+    182,
+    183
+  ],
+  "year1596": {
+    "lengths": [
+      183,
+      183,
+      182,
+      183,
+      182,
+      183,
+      183,
+      182,
+      183,
+      183,
+      182,
+      183,
+      182,
+      183,
+      183,
+      182,
+      183,
+      183,
+      182,
+      183,
+      182,
+      183,
+      183,
+      182
+    ],
+    "freq": {
+      "182": 9,
+      "183": 15
+    },
+    "total": 4383,
+    "extra": 63
+  },
+  "examples": [
+    {
+      "r": 35,
+      "c": 28,
+      "unique": 60,
+      "duplicate": [
+        25,
+        26,
+        27
+      ],
+      "extra": 3
+    },
+    {
+      "r": 32,
+      "c": 30,
+      "unique": 60,
+      "duplicate": [
+        28,
+        29
+      ],
+      "extra": 2
+    },
+    {
+      "r": 30,
+      "c": 33,
+      "unique": 60,
+      "duplicate": [
+        30,
+        31,
+        32
+      ],
+      "extra": 3
+    }
+  ],
+  "year500": {
+    "4382": 45,
+    "4383": 455
+  },
+  "sum": 2191455,
+  "ideal": 2191455
+}
