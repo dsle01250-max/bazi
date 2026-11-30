@@ -1,0 +1,19 @@
+// GZ301. Independent V8/Node enumeration. No historical astrology efficacy claim.
+function experiment(){
+const mod=(x,n)=>(x%n+n)%n;
+const P=[10,3,13,8,5,16,2,11,4,9,7,14,15,6,12,1],Y=[16,2,3,13,5,11,10,8,9,7,6,12,4,14,15,1],I=Y.map(x=>17-x),V=[2,3,5,8,5,8,2,3,4,1,7,6,7,6,4,1],N=[30,16,18,36,10,44,22,24,32,14,20,34,28,26,40,6];
+const at=(a,i,j)=>a[mod(i,4)*4+mod(j,4)];
+function sums(a){let out={rows:[],cols:[],diagPlus:[],diagMinus:[],blocks:[],opp:[],knightXor:0};for(let i=0;i<4;i++){out.rows.push([0,1,2,3].reduce((s,j)=>s+at(a,i,j),0));out.cols.push([0,1,2,3].reduce((s,j)=>s+at(a,j,i),0));out.diagPlus.push([0,1,2,3].reduce((s,j)=>s+at(a,j,i+j),0));out.diagMinus.push([0,1,2,3].reduce((s,j)=>s+at(a,j,i-j),0));for(let j=0;j<4;j++){out.blocks.push(at(a,i,j)+at(a,i+1,j)+at(a,i,j+1)+at(a,i+1,j+1));out.opp.push(at(a,i,j)+at(a,i+2,j+2));let b=at(a,i,j)-1;let k=[[1,2],[-1,2],[2,1],[2,-1]].map(([u,v])=>(at(a,i+u,j+v)-1)^b).sort((x,y)=>x-y);out.knightXor+=k.join()==="1,2,4,8";}}return out;}
+const ispan=z=>[...z.rows,...z.cols,...z.diagPlus,...z.diagMinus].every(x=>x===34);
+let variants=[],regular=[];for(let m=0;m<65536;m++){let a=V.map((v,i)=>v+((m>>i)&1)*8);if(new Set(a).size!==16)continue;let z=sums(a);if([...z.rows,...z.cols,z.diagPlus[0],z.diagMinus[3]].every(x=>x===34))regular.push(a);if(ispan(z))variants.push(a);}
+let rows=[];for(let a=1;a<=16;a++)for(let b=1;b<=16;b++)for(let c=1;c<=16;c++){let d=34-a-b-c;if(d>=1&&d<=16&&new Set([a,b,c,d]).size===4)rows.push([a,b,c,d]);}
+// Completeness uses P1/P2 of Reddy et al. 2024: all toroidal 2x2 sums 34 and (2,2) complements 17.
+let pan=[],count={candidate:0,pan:0,knightXor:0,block:0,opp:0};for(const r of rows)for(const s of rows){if(new Set([...r,...s]).size!==8)continue;if(r.some((v,i)=>v+r[(i+1)%4]+s[i]+s[(i+1)%4]!==34))continue;const a=[...r,...s,17-r[2],17-r[3],17-r[0],17-r[1],17-s[2],17-s[3],17-s[0],17-s[1]];if(new Set(a).size!==16)continue;count.candidate++;let z=sums(a);if(!ispan(z))continue;pan.push(a);count.pan++;count.knightXor+=z.knightXor===16;count.block+=z.blocks.every(x=>x===34);count.opp+=z.opp.every(x=>x===17);}
+const orbit=a=>{let s=new Set();for(let k=0;k<8;k++)for(let i=0;i<4;i++)for(let j=0;j<4;j++){let b=[];for(let x=0;x<4;x++)for(let y=0;y<4;y++){let u=x,v=y;if(k&1)[u,v]=[v,u];if(k&2)u=-u;if(k&4)v=-v;b.push(at(a,u+i,v+j));}s.add(b.join(","));}return s};
+let set=new Set(pan.map(a=>a.join(","))),all=new Set(set),orbits=[];while(set.size){let a=[...set][0].split(",").map(Number),o=orbit(a);orbits.push(o.size);for(let k of o)set.delete(k);}
+let ps=[];function perm(a,p=[]){if(!a.length){ps.push(p);return}a.forEach((x,i)=>perm(a.filter((_,j)=>i!==j),[...p,x]));}perm([0,1,2,3]);let bit=(v,p)=>p.reduce((s,b,i)=>s+(((v>>i)&1)<<b),0);let squares=new Set();for(let p of ps)for(let mask=0;mask<16;mask++)squares.add(P.map(v=>(bit(v-1,p)^mask)+1).join());
+const annual=(y,m)=>mod(7-12*y-m,9)+1,wrong=(y,m)=>mod(7-12*(y%10)-m,9)+1;let agree=0,first=null,byYear=[],wrongJoint=new Set(),joint=new Set(),map=new Map(),starMonth=new Set();
+for(let y=0;y<15;y++){let hit=0;for(let m=0;m<12;m++){let t=y*12+m,c=(t+2)%60,star=annual(y,m),s=wrong(y,m);if(star===s){agree++;hit++;}else if(!first)first=[y,m,star,s];if(!map.has(c))map.set(c,new Set());map.get(c).add(star);joint.add([c,star].join());wrongJoint.add([c,s].join());starMonth.add([m,star].join());}byYear.push(hit);}
+return {count,orderedFirstRows:rows.length,orbits,bitCount:squares.size,bitOverlap:[...squares].filter(k=>all.has(k)).length,variants,regular,source:{P:sums(P),Y:sums(Y),I:sums(I),V:sums(V),N:sums(N)},month:{agree,first,byYear,keys:map.size,each:[...new Set([...map.values()].map(x=>x.size))],joint:joint.size,wrongJoint:wrongJoint.size,starMonth:starMonth.size,firstPillar:[...map.get(2)],starts:Array.from({length:15},(_,y)=>annual(y,0)),wrongStarts:Array.from({length:15},(_,y)=>wrong(y,0))}};
+}
+console.log(JSON.stringify(experiment(),null,2));
