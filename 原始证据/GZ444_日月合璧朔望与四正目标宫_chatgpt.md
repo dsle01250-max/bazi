@@ -1,0 +1,7 @@
+# GZ444 原始证据
+2026-12-02｜前驱 4a06136b7b2725bc58755b8f5645d1cd0c41333a。远端已含GZ443，非重复GZ443。
+- E2 完孝录卷2第三十四章 https://www.shidianguji.com/zh/book/DZ1471/chapter/1k1pzrzmygz6i L14、L20–23，明确三方、四正、坐向、拱夹不同类别；四正亦望。CTEXT https://ctext.org/wiki.pl?chapter=835051&if=gb 可见初十、二十断句。转载电子PDF https://pdf.fengshui86.com/wzpdf/8531437.pdf#page=25 L860–876 亦明确初十、二十，非原刻；零基24页截图502 Bad Gateway，未目读。原书称详观图式，未取得相应图，不能宣称确认夹照图。
+- E2 完孝录卷3 https://www.shidianguji.com/zh/book/DZ1471/chapter/1k1pzs0x5ik95 L167–173 天盘干维界支各7.5度、月序交会（七月电子作再，未修），L219–221 日月/金木/福德/用星照四正，三合与对照对五星四余权重不同；L229 夹身命及福德、官魁等目标。说明目标宫/多星身份条件另于二星角距，未给图式必要充分条件。
+- E2 明万民英《星学大成》卷23 https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷23 L115–129，所收丁无咎《紫府珍藏星命总龟续集》合璧：同宫或对照或三合；注举绍兴甲寅(1134)十一月朔夜半日斗一度、月斗四度，称晦夕已交；嘉定辛未(1211)正月朔，太阳先过子宫、日女六度、月牛二度，批评见初一卯时便判合宫。为明书所收宋年例，不等于独立宋代原始观测，丁本断代及旧宿度/历元未核。L118 万氏考订质疑合璧纳入三合及旧岁星数据，记录作者层级。L128五星连珠可顺布五位或虚拱一位，目标宫参与。
+- E2 Ptolemy Tetrabiblos I.13 https://penelope.uchicago.edu/thayer/e/roman/texts/ptolemy/tetrabiblos/1b%2A.html 二星相位180/120/90/60；II.4–9 https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/2B%2A.html 注释四角为ASC/MC/DESC/IC（译者术语说明，非原文直接等同中国四正）；III.1–9 https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3A%2A.html 另论星在四角及相位。区别角度关系与相对于盘的地位，不证传播。
+- E1 Swiss Ephemeris Moshier 2.10.03实际Python运行：1600/2024公历年内起朔且可取得下一个朔，共12+13月；东经114地方平太阳时，0/20/40/55纬，圆心无折射几何日出；半日扫描、相位有向过零40次二分，朔所在民日=1，日出月日取事件之前最近一次日出时的floor(日月差/12)+1。不是古颁历或印度地区日历。日出4纬同月相关，不能当100独立朔望月。JSON为实跑汇总手工转录，源代码合并两次实际执行（相位、形式目标宫枚举），非重新执行合并脚本；未全仓CLI。
