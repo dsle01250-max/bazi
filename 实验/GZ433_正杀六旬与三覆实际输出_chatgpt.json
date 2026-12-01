@@ -1,0 +1,1142 @@
+{
+  "rows": [
+    {
+      "s": "宫",
+      "g": "戊辰",
+      "G": 4,
+      "quality": "clear electronic transcription",
+      "words": [
+        "乙丑",
+        "己巳",
+        "癸酉"
+      ],
+      "v": [
+        1,
+        5,
+        9
+      ],
+      "xun": [
+        0
+      ],
+      "offset": [
+        -3,
+        1,
+        5
+      ],
+      "sameXun": true,
+      "stride4": true,
+      "oppositePrediction": [
+        "乙未",
+        "己亥",
+        "癸卯"
+      ]
+    },
+    {
+      "s": "商",
+      "g": "辛丑",
+      "G": 37,
+      "quality": "Yingyuan electronic transcription",
+      "words": [
+        "甲午",
+        "戊戌",
+        "壬寅"
+      ],
+      "v": [
+        30,
+        34,
+        38
+      ],
+      "xun": [
+        3
+      ],
+      "offset": [
+        -7,
+        -3,
+        1
+      ],
+      "sameXun": true,
+      "stride4": true,
+      "oppositePrediction": [
+        "甲子",
+        "戊辰",
+        "壬申"
+      ]
+    },
+    {
+      "s": "角",
+      "g": "乙未",
+      "G": 31,
+      "quality": "甲辰 conditional from Dili PDF extraction; Yingyuan OCR 甲衣",
+      "words": [
+        "丙申",
+        "庚子",
+        "甲辰"
+      ],
+      "v": [
+        32,
+        36,
+        40
+      ],
+      "xun": [
+        3,
+        4
+      ],
+      "offset": [
+        1,
+        5,
+        9
+      ],
+      "sameXun": false,
+      "stride4": true,
+      "oppositePrediction": [
+        "丙寅",
+        "庚午",
+        "甲戌"
+      ]
+    },
+    {
+      "s": "徵",
+      "g": "丙戌",
+      "G": 22,
+      "quality": "clear electronic transcription",
+      "words": [
+        "丁亥",
+        "辛卯",
+        "乙未"
+      ],
+      "v": [
+        23,
+        27,
+        31
+      ],
+      "xun": [
+        2,
+        3
+      ],
+      "offset": [
+        1,
+        5,
+        9
+      ],
+      "sameXun": false,
+      "stride4": true,
+      "oppositePrediction": [
+        "丁巳",
+        "辛酉",
+        "乙丑"
+      ]
+    },
+    {
+      "s": "羽",
+      "g": "壬辰",
+      "G": 28,
+      "quality": "unreadable",
+      "words": null,
+      "xun": null,
+      "offset": null,
+      "sameXun": null,
+      "stride4": null,
+      "oppositePrediction": null
+    }
+  ],
+  "singleXun": 2,
+  "known": 4,
+  "stride4": 4,
+  "summary": {
+    "阳": {
+      "coarse": 60,
+      "same": 10,
+      "gang": 5,
+      "kui": 5,
+      "yearDistribution": {
+        "0": 22,
+        "1": 6,
+        "2": 2
+      }
+    },
+    "阴": {
+      "coarse": 60,
+      "same": 11,
+      "gang": 5,
+      "kui": 6,
+      "yearDistribution": {
+        "0": 22,
+        "1": 5,
+        "2": 3
+      }
+    }
+  },
+  "coarse": 120,
+  "same": 21,
+  "examples": [
+    {
+      "year": "甲子",
+      "rows": [
+        {
+          "month": 2,
+          "pillar": "丁卯",
+          "kind": "罡",
+          "same": true
+        },
+        {
+          "month": 8,
+          "pillar": "癸酉",
+          "kind": "魁",
+          "same": true
+        }
+      ]
+    },
+    {
+      "year": "乙丑",
+      "rows": [
+        {
+          "month": 3,
+          "pillar": "庚辰",
+          "kind": "魁",
+          "same": false
+        },
+        {
+          "month": 9,
+          "pillar": "丙戌",
+          "kind": "罡",
+          "same": false
+        }
+      ]
+    }
+  ],
+  "all": [
+    {
+      "y": 0,
+      "m": 2,
+      "p": 3,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 0,
+      "m": 8,
+      "p": 9,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 1,
+      "m": 3,
+      "p": 16,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 1,
+      "m": 9,
+      "p": 22,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 2,
+      "m": 4,
+      "p": 29,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 2,
+      "m": 10,
+      "p": 35,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 3,
+      "m": 5,
+      "p": 42,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 3,
+      "m": 11,
+      "p": 48,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 4,
+      "m": 6,
+      "p": 55,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 4,
+      "m": 12,
+      "p": 1,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 5,
+      "m": 1,
+      "p": 2,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 5,
+      "m": 7,
+      "p": 8,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 6,
+      "m": 2,
+      "p": 15,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 6,
+      "m": 8,
+      "p": 21,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 7,
+      "m": 3,
+      "p": 28,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 7,
+      "m": 9,
+      "p": 34,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 8,
+      "m": 4,
+      "p": 41,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 8,
+      "m": 10,
+      "p": 47,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 9,
+      "m": 5,
+      "p": 54,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 9,
+      "m": 11,
+      "p": 0,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 10,
+      "m": 6,
+      "p": 7,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 10,
+      "m": 12,
+      "p": 13,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 11,
+      "m": 1,
+      "p": 14,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 11,
+      "m": 7,
+      "p": 20,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 12,
+      "m": 2,
+      "p": 27,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 12,
+      "m": 8,
+      "p": 33,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 13,
+      "m": 3,
+      "p": 40,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 13,
+      "m": 9,
+      "p": 46,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 14,
+      "m": 4,
+      "p": 53,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 14,
+      "m": 10,
+      "p": 59,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 15,
+      "m": 5,
+      "p": 6,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 15,
+      "m": 11,
+      "p": 12,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 16,
+      "m": 6,
+      "p": 19,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 16,
+      "m": 12,
+      "p": 25,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 17,
+      "m": 1,
+      "p": 26,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 17,
+      "m": 7,
+      "p": 32,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 18,
+      "m": 2,
+      "p": 39,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 18,
+      "m": 8,
+      "p": 45,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 19,
+      "m": 3,
+      "p": 52,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 19,
+      "m": 9,
+      "p": 58,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 20,
+      "m": 4,
+      "p": 5,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 20,
+      "m": 10,
+      "p": 11,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 21,
+      "m": 5,
+      "p": 18,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 21,
+      "m": 11,
+      "p": 24,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 22,
+      "m": 6,
+      "p": 31,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 22,
+      "m": 12,
+      "p": 37,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 23,
+      "m": 1,
+      "p": 38,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 23,
+      "m": 7,
+      "p": 44,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 24,
+      "m": 2,
+      "p": 51,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 24,
+      "m": 8,
+      "p": 57,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 25,
+      "m": 3,
+      "p": 4,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 25,
+      "m": 9,
+      "p": 10,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 26,
+      "m": 4,
+      "p": 17,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 26,
+      "m": 10,
+      "p": 23,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 27,
+      "m": 5,
+      "p": 30,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 27,
+      "m": 11,
+      "p": 36,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 28,
+      "m": 6,
+      "p": 43,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 28,
+      "m": 12,
+      "p": 49,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 29,
+      "m": 1,
+      "p": 50,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 29,
+      "m": 7,
+      "p": 56,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 30,
+      "m": 2,
+      "p": 3,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 30,
+      "m": 8,
+      "p": 9,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 31,
+      "m": 3,
+      "p": 16,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 31,
+      "m": 9,
+      "p": 22,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 32,
+      "m": 4,
+      "p": 29,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 32,
+      "m": 10,
+      "p": 35,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 33,
+      "m": 5,
+      "p": 42,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 33,
+      "m": 11,
+      "p": 48,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 34,
+      "m": 6,
+      "p": 55,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 34,
+      "m": 12,
+      "p": 1,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 35,
+      "m": 1,
+      "p": 2,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 35,
+      "m": 7,
+      "p": 8,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 36,
+      "m": 2,
+      "p": 15,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 36,
+      "m": 8,
+      "p": 21,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 37,
+      "m": 3,
+      "p": 28,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 37,
+      "m": 9,
+      "p": 34,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 38,
+      "m": 4,
+      "p": 41,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 38,
+      "m": 10,
+      "p": 47,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 39,
+      "m": 5,
+      "p": 54,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 39,
+      "m": 11,
+      "p": 0,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 40,
+      "m": 6,
+      "p": 7,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 40,
+      "m": 12,
+      "p": 13,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 41,
+      "m": 1,
+      "p": 14,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 41,
+      "m": 7,
+      "p": 20,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 42,
+      "m": 2,
+      "p": 27,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 42,
+      "m": 8,
+      "p": 33,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 43,
+      "m": 3,
+      "p": 40,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 43,
+      "m": 9,
+      "p": 46,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 44,
+      "m": 4,
+      "p": 53,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 44,
+      "m": 10,
+      "p": 59,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 45,
+      "m": 5,
+      "p": 6,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 45,
+      "m": 11,
+      "p": 12,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 46,
+      "m": 6,
+      "p": 19,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 46,
+      "m": 12,
+      "p": 25,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 47,
+      "m": 1,
+      "p": 26,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 47,
+      "m": 7,
+      "p": 32,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 48,
+      "m": 2,
+      "p": 39,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 48,
+      "m": 8,
+      "p": 45,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 49,
+      "m": 3,
+      "p": 52,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 49,
+      "m": 9,
+      "p": 58,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 50,
+      "m": 4,
+      "p": 5,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 50,
+      "m": 10,
+      "p": 11,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 51,
+      "m": 5,
+      "p": 18,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 51,
+      "m": 11,
+      "p": 24,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 52,
+      "m": 6,
+      "p": 31,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 52,
+      "m": 12,
+      "p": 37,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 53,
+      "m": 1,
+      "p": 38,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 53,
+      "m": 7,
+      "p": 44,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 54,
+      "m": 2,
+      "p": 51,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 54,
+      "m": 8,
+      "p": 57,
+      "kind": "罡",
+      "same": true
+    },
+    {
+      "y": 55,
+      "m": 3,
+      "p": 4,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 55,
+      "m": 9,
+      "p": 10,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 56,
+      "m": 4,
+      "p": 17,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 56,
+      "m": 10,
+      "p": 23,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 57,
+      "m": 5,
+      "p": 30,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 57,
+      "m": 11,
+      "p": 36,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 58,
+      "m": 6,
+      "p": 43,
+      "kind": "魁",
+      "same": false
+    },
+    {
+      "y": 58,
+      "m": 12,
+      "p": 49,
+      "kind": "罡",
+      "same": false
+    },
+    {
+      "y": 59,
+      "m": 1,
+      "p": 50,
+      "kind": "魁",
+      "same": true
+    },
+    {
+      "y": 59,
+      "m": 7,
+      "p": 56,
+      "kind": "罡",
+      "same": true
+    }
+  ],
+  "combo": [
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "s": 0,
+      "majority": false,
+      "unanimity": false,
+      "firstGate": false
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "s": 1,
+      "majority": false,
+      "unanimity": false,
+      "firstGate": false
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "s": 1,
+      "majority": false,
+      "unanimity": false,
+      "firstGate": false
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "s": 2,
+      "majority": true,
+      "unanimity": false,
+      "firstGate": true
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "s": 1,
+      "majority": false,
+      "unanimity": false,
+      "firstGate": false
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "s": 2,
+      "majority": true,
+      "unanimity": false,
+      "firstGate": true
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "s": 2,
+      "majority": true,
+      "unanimity": false,
+      "firstGate": false
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "s": 3,
+      "majority": true,
+      "unanimity": true,
+      "firstGate": true
+    }
+  ],
+  "majorityVsUnanimity": 3,
+  "majorityVsFirstGate": 1,
+  "scope": "E1 month-pillar convention and three-bit candidates; no claim historical vote rule; positive Sha offsets are descriptive, not uniquely identified"
+}
