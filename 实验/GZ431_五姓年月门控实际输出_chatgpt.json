@@ -1,0 +1,354 @@
+{
+  "phase": [
+    {
+      "s": "宫",
+      "A": 0,
+      "birth": 8,
+      "birthMatches": true,
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "s": "商",
+      "A": 9,
+      "birth": 5,
+      "birthMatches": true,
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "s": "角",
+      "A": 3,
+      "birth": 11,
+      "birthMatches": true,
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "s": "徵",
+      "A": 6,
+      "birth": 2,
+      "birthMatches": true,
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "s": "羽",
+      "A": 0,
+      "birth": 8,
+      "birthMatches": true,
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "phaseMatches": 20,
+  "annual": [
+    {
+      "s": "宫",
+      "sp6": "D",
+      "qing": [
+        "S"
+      ],
+      "binary": true,
+      "gradeCompatible": false,
+      "graveMonths": [
+        3,
+        9
+      ],
+      "graveMatch": true
+    },
+    {
+      "s": "商",
+      "sp6": "S",
+      "qing": [
+        "D"
+      ],
+      "binary": true,
+      "gradeCompatible": false,
+      "graveMonths": [
+        6,
+        12
+      ],
+      "graveMatch": true
+    },
+    {
+      "s": "角",
+      "sp6": "V",
+      "qing": [
+        "W",
+        "G"
+      ],
+      "binary": true,
+      "gradeCompatible": true,
+      "graveMonths": [
+        6,
+        12
+      ],
+      "graveMatch": true
+    },
+    {
+      "s": "徵",
+      "sp6": "C",
+      "qing": [
+        "C"
+      ],
+      "binary": true,
+      "gradeCompatible": true,
+      "graveMonths": [
+        3,
+        9
+      ],
+      "graveMatch": true
+    },
+    {
+      "s": "羽",
+      "sp6": "D",
+      "qing": [
+        "S"
+      ],
+      "binary": true,
+      "gradeCompatible": false,
+      "graveMonths": [
+        3,
+        9
+      ],
+      "graveMatch": true
+    }
+  ],
+  "binary": 5,
+  "gradeCompatible": 2,
+  "graveMatch": 5,
+  "comparisons": {
+    "14_15": {
+      "n": 20,
+      "match": 17,
+      "mismatch": [
+        {
+          "s": "羽",
+          "stem": "丙",
+          "left": 4,
+          "right": 1,
+          "match": false
+        },
+        {
+          "s": "宫",
+          "stem": "辛",
+          "left": 5,
+          "right": 11,
+          "match": false
+        },
+        {
+          "s": "徵",
+          "stem": "辛",
+          "left": 10,
+          "right": 11,
+          "match": false
+        }
+      ]
+    },
+    "14_16": {
+      "n": 2,
+      "match": 0,
+      "mismatch": [
+        {
+          "s": "角",
+          "stem": "壬",
+          "left": 6,
+          "right": 3,
+          "match": false
+        },
+        {
+          "s": "角",
+          "stem": "癸",
+          "left": 7,
+          "right": 11,
+          "match": false
+        }
+      ]
+    },
+    "15_16": {
+      "n": 0,
+      "match": 0,
+      "mismatch": []
+    }
+  },
+  "spatial": [
+    {
+      "table": 14,
+      "n": 22,
+      "good": 10,
+      "grave": 5,
+      "graveRows": [
+        {
+          "s": "徵",
+          "stem": "丙",
+          "month": 9,
+          "qing": [
+            "M"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "宫",
+          "stem": "丁",
+          "month": 9,
+          "qing": [
+            "m"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "羽",
+          "stem": "丁",
+          "month": 9,
+          "qing": [
+            "m"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "角",
+          "stem": "壬",
+          "month": 6,
+          "qing": [
+            "M"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "徵",
+          "stem": "癸",
+          "month": 3,
+          "qing": [
+            "m"
+          ],
+          "grave": true,
+          "allowed": false
+        }
+      ],
+      "notGood": 12
+    },
+    {
+      "table": 15,
+      "n": 29,
+      "good": 15,
+      "grave": 6,
+      "graveRows": [
+        {
+          "s": "商",
+          "stem": "甲",
+          "month": 6,
+          "qing": [
+            "m"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "徵",
+          "stem": "丙",
+          "month": 9,
+          "qing": [
+            "M"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "宫",
+          "stem": "丁",
+          "month": 9,
+          "qing": [
+            "m"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "羽",
+          "stem": "丁",
+          "month": 9,
+          "qing": [
+            "m"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "宫",
+          "stem": "壬",
+          "month": 3,
+          "qing": [
+            "M"
+          ],
+          "grave": true,
+          "allowed": false
+        },
+        {
+          "s": "徵",
+          "stem": "癸",
+          "month": 3,
+          "qing": [
+            "m"
+          ],
+          "grave": true,
+          "allowed": false
+        }
+      ],
+      "notGood": 14
+    },
+    {
+      "table": 16,
+      "n": 7,
+      "good": 3,
+      "grave": 1,
+      "graveRows": [
+        {
+          "s": "角",
+          "stem": "乙",
+          "month": 6,
+          "qing": [
+            "M"
+          ],
+          "grave": true,
+          "allowed": false
+        }
+      ],
+      "notGood": 4
+    }
+  ],
+  "gates": {
+    "n": 720,
+    "year": 336,
+    "month": 336,
+    "and": 160,
+    "or": 512,
+    "monthGraveWhenYearGood": 56,
+    "yearGraveWhenMonthGood": 56
+  },
+  "scope": "V=generic veto, not G; null=blank/unreadable; E1 synthetic annual/month gates; E2 published transcription only; no historical AND rule inferred"
+}

@@ -1,0 +1,17 @@
+// GZ431. 子=0; D/S=大/小通, X/W=绝/胎白虎, M/m=大/小墓, C/G=害财/鬼贼, V=一般否决. 月编号m→支(m+1)%12为条件映射。
+function run(){
+ const names=["宫","商","角","徵","羽"],A=[0,9,3,6,0],birth=[8,5,11,2,8],mod=n=>(n%12+12)%12;
+ const sets=[{D:[1,7],S:[8,9],X:[5],W:[6],M:[4],m:[10],C:[11,0],G:[2,3]},{D:[8,9],S:[4,10,11,0],X:[2],W:[3],M:[1],m:[7],C:[],G:[5,6]},{D:[2,3],S:[5,6,11,0],X:[8],W:[9],M:[7],m:[1],C:[4,10],G:[8,9]},{D:[5,6],S:[2,3,1,7],X:[11],W:[0],M:[10],m:[4],C:[8,9],G:[11,0]},{D:[11,0],S:[2,3,8,9],X:[5],W:[6],M:[4],m:[10],C:[],G:[1,7]}];
+ const t14=[[null,null,null,6,10],[null,null,null,12,6],[null,null,null,9,4],[9,9,null,1,9],[null,null,null,4,null],[5,null,null,10,12],[null,null,6,7,8],[7,3,7,3,7]],t15=[[11,6,null,6,10],[6,7,null,12,6],[null,11,null,9,1],[9,9,null,1,9],[null,4,null,4,4],[11,null,null,11,12],[3,7,null,7,8],[7,3,null,3,7]],t16=[[null,null,3,null,null],[null,null,6,null,null],[null,null,9,null,null],[null,null,2,null,null],[null,null,4,null,null],[null,null,null,null,null],[null,null,3,null,null],[null,null,11,null,null]];
+ const stems=["甲","乙","丙","丁","庚","辛","壬","癸"],label=(i,b)=>Object.keys(sets[i]).filter(k=>sets[i][k].includes(b)),good=(i,b)=>label(i,b).some(k=>k==="D"||k==="S"),grave=(i,b)=>label(i,b).some(k=>k==="M"||k==="m");
+ const phase=names.map((s,i)=>({s,A:A[i],birth:birth[i],birthMatches:birth[i]===mod(A[i]+8),match:[sets[i].M[0]===mod(A[i]+4),sets[i].m[0]===mod(A[i]-2),sets[i].X[0]===mod(A[i]+5),sets[i].W[0]===mod(A[i]+6)]}));
+ const sp6=["D","S","V","C","D"],oldGraves=[[3,9],[6,12],[6,12],[3,9],[3,9]];
+ const annual=names.map((s,i)=>({s,sp6:sp6[i],qing:label(i,9),binary:(sp6[i]==="D"||sp6[i]==="S")===good(i,9),gradeCompatible:sp6[i]==="V"?!good(i,9):label(i,9).includes(sp6[i]),graveMonths:oldGraves[i],graveMatch:oldGraves[i].every(m=>grave(i,mod(m+1)))}));
+ const comp=(x,y)=>{let rows=[];for(let j=0;j<8;j++)for(let i=0;i<5;i++)if(x[j][i]!==null&&y[j][i]!==null)rows.push({s:names[i],stem:stems[j],left:x[j][i],right:y[j][i],match:x[j][i]===y[j][i]});return {n:rows.length,match:rows.filter(x=>x.match).length,mismatch:rows.filter(x=>!x.match)}};
+ const spatial=[t14,t15,t16].map((t,k)=>{let rows=[];for(let j=0;j<8;j++)for(let i=0;i<5;i++){let m=t[j][i];if(m!==null)rows.push({s:names[i],stem:stems[j],month:m,qing:label(i,mod(m+1)),grave:grave(i,mod(m+1)),allowed:good(i,mod(m+1))})}return {table:14+k,n:rows.length,good:rows.filter(x=>x.allowed).length,grave:rows.filter(x=>x.grave).length,graveRows:rows.filter(x=>x.grave),notGood:rows.filter(x=>!x.allowed).length}});
+ let gates={n:0,year:0,month:0,and:0,or:0,monthGraveWhenYearGood:0,yearGraveWhenMonthGood:0};for(let i=0;i<5;i++)for(let y=0;y<12;y++)for(let b=0;b<12;b++){let u=good(i,y),v=good(i,b);gates.n++;gates.year+=+u;gates.month+=+v;gates.and+=+(u&&v);gates.or+=+(u||v);gates.monthGraveWhenYearGood+=+(u&&grave(i,b));gates.yearGraveWhenMonthGood+=+(v&&grave(i,y))}
+ const out={phase,phaseMatches:phase.flatMap(x=>x.match).filter(Boolean).length,annual,binary:annual.filter(x=>x.binary).length,gradeCompatible:annual.filter(x=>x.gradeCompatible).length,graveMatch:annual.filter(x=>x.graveMatch).length,comparisons:{"14_15":comp(t14,t15),"14_16":comp(t14,t16),"15_16":comp(t15,t16)},spatial,gates,scope:"V=generic veto, not G; null=blank/unreadable; E1 synthetic annual/month gates; E2 published transcription only; no historical AND rule inferred"};
+ if(out.phaseMatches!==20||out.binary!==5||out.graveMatch!==5||out.comparisons["14_15"].match!==17||gates.and!==160)throw Error("regression");
+ return out;
+}
+console.log(JSON.stringify(run(),null,2));
