@@ -1,0 +1,5 @@
+# GZ412 原证：厌建、大小会、阴阳不将
+前驱 d317d1e66034f63c5c7c4ff932a49d638ea2a1c0；远读GZ411接续及实际源码。
+- 张婷、程少轩2023《堪舆八会异说考辨》https://ccsndb.ncl.edu.tw/nclccs/pdf/01_041_004_01_10.pdf 本轮实际目读零基25/26/27（印330/331/332）：马王堆阴阳五行甲堪舆图转绘、仪征刘集联营漆盘照片（天干在对应地支旁）；汝阴侯六壬式盘、乐浪王盱墓复原图（天干在地支上的空隙）；六朝铜盘拓、武威磨咀子式盘（干在支间）。不能等同现代二十四山精确角度；仪征2007发掘报告未独立目校。本文数学模型是后世标准24位的离散嵌入，不反称原盘24山全刻。
+- 协纪卷4 https://zh.wikisource.org/zh-hans/欽定協紀辨方書_(四庫全書本)/卷04 L183–190 天宝历阴阳不将、戊寄艮己寄坤，历例12月原表150项，八月癸己原读；L193–201大会、癸亥重复；L203–210小会古表8地址26条；L212行狠了戾孤辰；L213–242单阴纯阳等、交破击冲与月宿门控，L269清编者指出小会2/8月与阴道冲阳互误并称立成已改。小会领日并非后世校正后仍同样的月归属，须区分。清文明确质疑领日吉凶，但可复算算法。
+- 识典地火 https://www.shidianguji.com/book/SK1619/chapter/1l9llprtui2pg 搜索原文亦作癸己，不校为癸巳，电子同源可能；识典小会 https://www.shidianguji.com/book/SK1619/chapter/1l9llprtujh9w 与末按 https://www.shidianguji.com/book/SK1619/chapter/1l9llprtuqi44 。卷9 https://zh.wikisource.org/zh-hans/欽定協紀辨方書_(四庫全書本)/卷09 L157月神从厌建起者表格未文字化。NLC892-GBZX0301011955-284829第6册Wikimedia扫描（https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-GBZX0301011955-284829_%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_%E4%B8%89%E5%8D%81%E5%85%AD%E5%8D%B7_%E7%AC%AC6%E5%86%8A.pdf）打开报52MB超限，未目校立成或癸亥、癸己原刻。
