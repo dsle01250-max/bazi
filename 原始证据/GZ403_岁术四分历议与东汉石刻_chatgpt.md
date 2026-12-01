@@ -1,0 +1,9 @@
+# GZ403 岁星太岁与干支纪年脱耦原证
+前驱 73c2977c974c0e0be6090333db333d1b67f69546。已读GZ402接续/GZ400备忘，先前GZ253–257状态摘要已做章统元与岁术，非新常数。
+- 后汉书卷92 https://zh.wikisource.org/zh-hans/後漢書/卷92 L143–158：L149–151 汉安二年(143)边韶议后虞恭宗欣驳超辰，四分仲纪文帝后元三庚辰、上45汉兴乙未、上275获麟庚申，太初丁丑，三统993超；太阳一周一岁，岁无由超辰。注意该辩论在143而非85；L155–158蔡邕175回述太初丁丑、四分庚申元、元和二年(85)二月甲寅诏改四分，诏未直接写废干支超辰；四分历争论并非废除实际木星天文计算。
+- 汉书律历志下 https://ctext.org/han-shu/lv-li-zhi-xia/ens 可见搜索正文太初距上元143127、前十一月困敦；英机器译误143327，中文为准。https://www.shidianguji.com/book/CADAL01034111/chapter/1mgz6vp4ntdds L1060–1137 补注分岁星右旋、太岁左旋及干支随积次，注家非汉原证；L1135电子“一千四百四十”与计算144120不合，保留原读。https://www.ziyexing.com/Files-5/hanshu/hanshu_25.htm 岁术原文检索见145/144和mod12/60。岁术末“太岁日也”与补注“太岁所在也”不可强混，岁名可能与太岁日/岁首别义。https://www.shidianguji.com/book/7487174338253160463/chapter/1lnaojha1dk4r 刘师培《古历管窥》检索有秦十月岁首解释太初前十一月丙子及高祖乙未/太岁午，竞争一年前移，不能当已证。
+- 史记卷26 https://zh.wikisource.org/zh-hans/史記/卷026 L153–703：历术甲子篇76个年名按四组各19转录，游兆/端蒙等映射采用L703及通行尔雅岁阳阴别名，协/汁洽、彊梧、淹/阉茂归并。太初甲寅至建始四己巳；末年超过司马迁生年范围，非76观测。
+- 中研院文物图象研究室《汉代石刻集成》 https://w9.ihp.sinica.edu.tw/wenwu/posts/291 L77–87 #15三老讳字忌日记载建武17辛丑、28壬子；L180–183 #35 延平元年丙午；L290–292 #51永建五庚午；L403–405 #63武斑建和元年丁亥二月辛巳朔23癸卯，L429–433 #64武氏石阙同年三月庚戌朔4癸丑。两件武氏同年非独立年；同碑三老两年也非独立碑。另金石补正 https://www.shidianguji.com/book/CADAL02090611/chapter/1lct9w9fon5mb 支持永建五，另检索金石记PDF抽取为三年二月22，未打开分析PDF、不作原刻证据。未目校拓片。
+- 西泠印社 https://www.xlys.org.cn/scjh/2988.jhtml 约刻于52年；台湾国立历史博物馆拓本09954 https://tcmb.culture.tw/zh-tw/detail?id=14000102636&indexCode=MOCCOLLECTIONS 无刻石年月，据52年当后不远。故前85实践是强线索，不能以绝对断代证明早于85。
+- 隶释 https://www.shidianguji.com/book/SBCK426/chapter/SBCK426_12 永寿二年青龙在涒叹(申)，仅支，非完整丙申原载。辛德勇对刘福碑辨伪 https://m.thepaper.cn/wifiKey_detail.jsp?contid=12371308&from=wifiKey 与争议 https://www.thepaper.cn/newsDetail_forward_23647606 仅作研究史，不纳入争议碑样本。
+- 早期历谱线索 https://www.jianbo.sdu.edu.cn/info/1012/2137.htm 张家山汉初17年、银雀山、敦煌、尹湾；年序与月朔干支不等干支纪年。GZ404优先原简明确双字段及年度天文观测独立外验。原刻/逐月历谱/实际天文未核，CLI/CI NOT_RUN。
