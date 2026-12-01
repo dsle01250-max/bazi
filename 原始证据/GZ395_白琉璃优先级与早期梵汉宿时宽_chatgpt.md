@@ -1,0 +1,7 @@
+# GZ395 原始证据｜2026-12-01
+前驱 a64b9677a7e12f8e116fe73a3414e85c412ae5a9。实读GZ394凭证、AGENTS 精确检索舍头谏/摩登伽/白琉璃等未命中（非全仓无）。
+1. 《白琉璃》第33章俄译工作稿 https://errarium.com/ru/library/white-beryl/read/ch33 L40–44说明工作稿；L716–742四大曜宿组合十类，组合结果可改变单曜单宿判断（L732）；L1516列曜、宿、日期、元素、组合强弱及特殊条件优先，但仍有未译短句。两个段落适用范围不能强合为全局优先级；未取藏文德格原页或P3288V原影，不能直接裁决GZ394各派表18个冲突。该现代译稿非古文独立校勘。
+2. 矢野道雄 The Nakṣatra system of the Atharvaveda-Pariśiṣṭa, J Indological Studies 28–29 (2016–17), https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_2017_JIT.pdf L41–94/100–115/138–181，实际截图零基5印70 Table2/3；零基4截图UnexpectedStatusCode。表3 SKA/Ch1摩登伽/Ch2舍头谏/NK的28宿时宽。SKA梵文摘录L93，30 muhūrta=1昼夜。表Ch1牛1m而原经单条一时、总结半日，保留矛盾；Ch2翼壁35校45、房缺补30，非原值。表2三类月前/月后/月俱与SKA术语，BS27连续6/12/9与第二制时宽不等同。矢野已指出SKA总831、27.7日长于恒星月27.321662日，本轮不冒首见。
+3. T1300卷上 https://tripitaka.zensoul.org/T/T1300/1 L75 完整28名录、四方每7、牛三星梵天、女三星毘纽、虚四星婆藪、危一星水神。单条牛一时、总结牛半日；井危等逐条与总结异，另本https://www.shidianguji.com/zh/book/QLZ0641/chapter/1kx6x4rp2x2d2 可交叉电子读。原文功能组七最胜/三凶/四和/五柔/五常定/四速疾合28条但柳觜重复，轸奎缺。卷下 https://tripitaka.zensoul.org/T/T1300/2 L22–24 出生28宿含牛，城邑27项缺牛（雨占另有合列，不计）。原刻未核。
+4. T1301 https://zh.wikisource.org/zh/舍頭諫太子二十八宿經 L267–268/271/274–329，名录28项；逐宿段第15悦可（房）缺描述，其他27可见；西方段自尊长至耳聪仅6项却称7。无容（牛）三星、6须臾、梵天；耳聪（女）三星30；贪财（虚）四星30；百毒（危）一星15。翼壁单条35、总结45；生眚前鱼善元尊长百毒15（柳为30），与SKA五短中柳替换箕，Yano表3校补详记。出生与城邑条目仍含悦可及无容，城邑次序另有异。识典https://www.shidianguji.com/zh/book/QLZ0642/chapter/1k5bafeh6a4nd 检索名录。译者年代争议见Kotyk2023 https://www.mdpi.com/2077-1444/14/10/1276 L241–242，不径认传统230为确定。
+5. 本轮未取得白琉璃原刻、P3288V原图或新独立古盘/Swiss，E4无新增/E5 OPEN。
