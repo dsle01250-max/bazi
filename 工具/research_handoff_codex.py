@@ -63,7 +63,7 @@ def inspect(root=ROOT, ref="HEAD"):
         raise HandoffError(f"状态增量和接续凭证不匹配：{receipt}")
 
     evidence = [path for path in files if path.startswith(f"原始证据/GZ{completed}_")
-                and path.endswith("_chatgpt.md")]
+                and path.endswith(("_chatgpt.md", "_codex.md"))]
     memo = re.compile(rf"^备忘/增量备忘_\d{{8}}_GZ{completed}_.+_chatgpt\.md$")
     analysis = [path for path in files if path != status
                 and (memo.fullmatch(path) or (path.startswith(f"研究整理/GZ{completed}_")

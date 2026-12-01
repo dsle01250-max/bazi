@@ -66,15 +66,17 @@ class HandoffTests(unittest.TestCase):
         with self.assertRaisesRegex(HandoffError, "接续凭证不匹配"):
             inspect(self.root)
 
-    def test_memo_format_finds_unique_receipt_without_explicit_path(self):
+    def test_memo_format_accepts_codex_evidence_and_finds_unique_receipt(self):
         self.write(self.state, "# GZ396 增量\n继续 GZ397")
         self.write(self.receipt, "handoff")
-        self.write(self.evidence, "evidence")
+        codex_evidence = self.evidence.replace("_chatgpt.md", "_codex.md")
+        self.write(codex_evidence, "evidence")
         self.write("备忘/增量备忘_20261201_GZ396_实验_chatgpt.md", "analysis")
         self.write("实验/GZ396_实验_chatgpt.js", "console.log('fixture')")
         self.commit()
         actual = inspect(self.root)
         self.assertEqual(actual["receipt"], self.receipt)
+        self.assertEqual(actual["evidence"], [codex_evidence])
         self.assertTrue(actual["analysis"][0].startswith("备忘/"))
         self.assertEqual(len(actual["experiments"]), 1)
 
