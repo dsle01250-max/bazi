@@ -67,4 +67,4 @@ while frontier:
  for v in [a,b]:
   n=comp(v,p)
   if n not in group:group.add(n);frontier.append(n)
-print(a,b,len(group),sum(x==y for x,y in zip(comp(a,b),comp(b,a)))
+print(a,b,len(group),sum(x==y for x,y in zip(comp(a,b),comp(b,a))))
