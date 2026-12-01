@@ -285,7 +285,7 @@ def validate_registry() -> None:
     assert by_key("liao_daming").accumulated_years == 51939
     assert by_key("jin_daming_yangji").accumulated_years == 383768657
     assert by_key("jin_daming_zhaozhiwei").accumulated_years == 88639656
-    assert by_key("jin_yelulv_yiwei").status == "未曾行用"
+    assert by_key("jin_yelulv_yiwei").adoption == "未曾行用"
     assert by_key("song_jiyuan").accumulated_years == 28613460
     assert by_key("song_tongtian").accumulated_years == 3830
     assert by_key("xixia_1094").accumulated_years is None
