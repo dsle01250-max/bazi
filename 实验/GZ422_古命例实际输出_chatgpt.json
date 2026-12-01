@@ -1,0 +1,302 @@
+{
+  "note": "Actual Python interactive output copied as structured rows; archived consolidated script not separately run. sourceMoonReverse and Japan15 sourceSunRot derived directly from frozen formula; no inferred birth location is historical fact.",
+  "version": "2.10.03",
+  "sampleColumns": [
+    "localApparentHour",
+    "JD_UT",
+    "sunLongitude",
+    "moonLongitude",
+    "ascLongitude",
+    "sunPal",
+    "moonPal",
+    "ascPal",
+    "descPal"
+  ],
+  "cases": [
+    {
+      "name": "P4071",
+      "date": [
+        930,
+        10,
+        3
+      ],
+      "locationProxy": [
+        40.14,
+        94.66
+      ],
+      "jdn": 2061016,
+      "dayGz": "己巳",
+      "weekdayMon0": 6,
+      "sourceH": "申",
+      "sourceSun": "辰",
+      "sourceMoon": "巳",
+      "sourceM": "卯",
+      "sourceS": "酉",
+      "sample": [
+        [
+          15,
+          2061015.8536944687,
+          194.66628621546377,
+          294.6226537100395,
+          310.3503525157171,
+          "辰",
+          "丑",
+          "子",
+          "午"
+        ],
+        [
+          16,
+          2061015.8953539808,
+          194.7078454176719,
+          295.11600326162636,
+          332.364086791349,
+          "辰",
+          "丑",
+          "亥",
+          "巳"
+        ],
+        [
+          17,
+          2061015.937013501,
+          194.74940545117568,
+          295.60919811148403,
+          357.5238694965585,
+          "辰",
+          "丑",
+          "亥",
+          "巳"
+        ]
+      ],
+      "minuteCounts": {
+        "子": 54,
+        "亥": 66
+      },
+      "models": {
+        "Jhistoric": "辰",
+        "Khistoric": "丑",
+        "historicAsc": "亥",
+        "rotSun": "亥",
+        "rotHistorical": "亥",
+        "sunSourceRot": "亥",
+        "bodyOpp": "巳",
+        "moonBody": "丑",
+        "moonReverse": "子",
+        "moonReverseHistoric": "子",
+        "sourceMoonReverse": "辰",
+        "ziweiM": "寅",
+        "ziweiS": "午",
+        "baziRaw": "亥"
+      }
+    },
+    {
+      "name": "Japan1113_Julian14",
+      "date": [
+        1113,
+        1,
+        14
+      ],
+      "locationProxy": [
+        35.01,
+        135.77
+      ],
+      "jdn": 2127595,
+      "dayGz": "戊申",
+      "weekdayMon0": 1,
+      "sourceH": "丑",
+      "sourceSun": "丑",
+      "sourceMoon": "寅",
+      "sourceM": "卯",
+      "sample": [
+        [
+          1,
+          2127594.173572199,
+          300.2608599286445,
+          227.68101607997025,
+          219.3283369038367,
+          "子",
+          "卯",
+          "卯",
+          "酉"
+        ],
+        [
+          2,
+          2127594.215247006,
+          300.3031498975562,
+          228.2009075202871,
+          231.60911122736974,
+          "子",
+          "卯",
+          "卯",
+          "酉"
+        ],
+        [
+          3,
+          2127594.2569217975,
+          300.3454394417993,
+          228.72140651859323,
+          243.94965417149663,
+          "子",
+          "卯",
+          "寅",
+          "申"
+        ]
+      ],
+      "minuteCounts": {
+        "卯": 101,
+        "寅": 19
+      },
+      "models": {
+        "Jhistoric": "子",
+        "Khistoric": "卯",
+        "historicAsc": "卯",
+        "rotSun": "寅",
+        "rotHistorical": "寅",
+        "sunSourceRot": "卯",
+        "bodyOpp": "申",
+        "moonBody": "卯",
+        "moonReverse": "未",
+        "moonReverseHistoric": "未",
+        "sourceMoonReverse": "午",
+        "ziweiM": "子",
+        "ziweiS": "寅",
+        "baziRaw": "卯"
+      }
+    },
+    {
+      "name": "Japan1113_Julian15",
+      "date": [
+        1113,
+        1,
+        15
+      ],
+      "locationProxy": [
+        35.01,
+        135.77
+      ],
+      "jdn": 2127596,
+      "dayGz": "己酉",
+      "weekdayMon0": 2,
+      "sourceH": "丑",
+      "sourceSun": "丑",
+      "sourceMoon": "寅",
+      "sourceM": "卯",
+      "sample": [
+        [
+          1,
+          2127595.173763266,
+          301.2756993765963,
+          240.33619782245106,
+          220.19060988651964,
+          "子",
+          "寅",
+          "卯",
+          "酉"
+        ],
+        [
+          2,
+          2127595.2154376977,
+          301.3179788269628,
+          240.87200838570564,
+          232.47004846280444,
+          "子",
+          "寅",
+          "卯",
+          "酉"
+        ],
+        [
+          3,
+          2127595.257112114,
+          301.36025783332155,
+          241.40853558108788,
+          244.8222147244141,
+          "子",
+          "寅",
+          "寅",
+          "申"
+        ]
+      ],
+      "minuteCounts": {
+        "卯": 97,
+        "寅": 23
+      },
+      "models": {
+        "Jhistoric": "子",
+        "Khistoric": "卯",
+        "historicAsc": "卯",
+        "rotSun": "寅",
+        "rotHistorical": "寅",
+        "sunSourceRot": "卯",
+        "bodyOpp": "申",
+        "moonBody": "寅",
+        "moonReverse": "午",
+        "moonReverseHistoric": "未",
+        "sourceMoonReverse": "午",
+        "ziweiM": "子",
+        "ziweiS": "寅",
+        "baziRaw": "卯"
+      }
+    }
+  ],
+  "algebra": {
+    "n": 144,
+    "reflected": 144,
+    "rawSameBody": 0,
+    "rawSameMing": 0,
+    "monthDiff": [
+      [
+        0,
+        144
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        11,
+        0
+      ]
+    ],
+    "body": {
+      "n": 1728,
+      "opp": 144,
+      "moon": 144,
+      "same": 144
+    }
+  }
+}
