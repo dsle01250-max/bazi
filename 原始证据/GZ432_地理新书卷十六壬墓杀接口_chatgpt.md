@@ -1,0 +1,6 @@
+# GZ432 证据登记
+2026-12-02｜前驱 1be9eabe20f2844f5dcc02ded2f871e774f6cf63。
+- E2：《重校正地理新书》第3册卷十，NLC892-411999013107-101999，https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC892-411999013107-101999_重校正地理新書_第3冊.pdf#page=33，PDF电子抽取L937–954、L1017–1020；L1108–1149、L1153–1166（约PDF第37页）。大小墓受杀以河魁加岁月建，巳酉丑金神三杀临墓；大墓针对开夫墓祔妻，小墓针对开妻墓祔夫，另造墓的这一条禁忌不适用。电子表宫、商、角、羽大墓首字分别作己、吳、甲、己，原字不裁；依三合组条件规范为巳、寅、申、巳，严格清楚6组，规范化10组。宫例正杀大墓己巳癸酉乙丑、小墓己亥癸卯乙未（L1140）。PDF零基32、36截图均失败（16,854,157字节超限）；非原影核字。
+- E2：识典同题卷十 https://www.shidianguji.com/zh/book/CADAL02094296/chapter/1lb2rq3mvclqy L187–230、L232–279；OCR亦乱，核对加临结构，不独立版本证明。目录 https://www.shidianguji.com/book/CADAL02094296/chapter/1lb2rpkvo1tmb L16。L1116、1122、1128、1130 PDF抽取分别天罡加岁月建功曹传送，河魁加岁月建太乙登明，天罡加岁月建胜先神后，传送加岁月建天罡/河魁。L1164三覆多数门控文字待原影校读。
+- E2：《协纪辨方书》论修山 https://www.shidianguji.com/book/SK1619/chapter/1l9lm18lh52ci L7–10，先定中宫、方位、年、月、日，区分不可修与可制之煞；卷34 https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷34 L275–280权法、清明修墓、岁官交承；清代操作规则不回填宋代。
+- E2目录：IDP Or.8210/S.612 https://idp.bl.uk/collection/5734A69469EE46E09A55E2BF6596FDE7/ 检索摘要确认978；打开Cloudflare拦截。馆方展览 https://idp.bl.uk/discover/exhibitions/a-silk-road-oasis-life-in-ancient-dunhuang/exhibition-highlights/ 。Bridgeman 7316079 V.1、7316096 R.1图像目录非原文核读。推修造月具体数值未取得。陈于柱2007《敦煌写本〈宅经·五姓同忌法〉研究》https://ccj.pku.edu.cn/Article/info?aid=286661862 摘要L73–75，未读全文。
