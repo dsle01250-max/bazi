@@ -1,0 +1,867 @@
+{
+  "months": [
+    {
+      "month": 1,
+      "build": "寅",
+      "yin": "戌",
+      "general": "亥",
+      "priorGeneral": "子",
+      "pred": "甲戌",
+      "obs": "甲戌",
+      "legal": true
+    },
+    {
+      "month": 2,
+      "build": "卯",
+      "yin": "酉",
+      "general": "戌",
+      "priorGeneral": "亥",
+      "pred": "乙酉",
+      "obs": "乙酉",
+      "legal": true
+    },
+    {
+      "month": 3,
+      "build": "辰",
+      "yin": "申",
+      "general": "酉",
+      "priorGeneral": "戌",
+      "pred": "申",
+      "obs": "申",
+      "legal": null
+    },
+    {
+      "month": 4,
+      "build": "巳",
+      "yin": "未",
+      "general": "申",
+      "priorGeneral": "酉",
+      "pred": "未",
+      "obs": "未",
+      "legal": null
+    },
+    {
+      "month": 5,
+      "build": "午",
+      "yin": "午",
+      "general": "未",
+      "priorGeneral": "申",
+      "pred": "丙午",
+      "obs": "丙午",
+      "legal": true
+    },
+    {
+      "month": 6,
+      "build": "未",
+      "yin": "巳",
+      "general": "午",
+      "priorGeneral": "未",
+      "pred": "丁巳",
+      "obs": "丁巳",
+      "legal": true
+    },
+    {
+      "month": 7,
+      "build": "申",
+      "yin": "辰",
+      "general": "巳",
+      "priorGeneral": "午",
+      "pred": "庚辰",
+      "obs": "庚辰",
+      "legal": true
+    },
+    {
+      "month": 8,
+      "build": "酉",
+      "yin": "卯",
+      "general": "辰",
+      "priorGeneral": "巳",
+      "pred": "辛卯",
+      "obs": "辛卯",
+      "legal": true
+    },
+    {
+      "month": 9,
+      "build": "戌",
+      "yin": "寅",
+      "general": "卯",
+      "priorGeneral": "辰",
+      "pred": "寅",
+      "obs": "寅",
+      "legal": null
+    },
+    {
+      "month": 10,
+      "build": "亥",
+      "yin": "丑",
+      "general": "寅",
+      "priorGeneral": "卯",
+      "pred": "丑",
+      "obs": "丑",
+      "legal": null
+    },
+    {
+      "month": 11,
+      "build": "子",
+      "yin": "子",
+      "general": "丑",
+      "priorGeneral": "寅",
+      "pred": "壬子",
+      "obs": "壬子",
+      "legal": true
+    },
+    {
+      "month": 12,
+      "build": "丑",
+      "yin": "亥",
+      "general": "子",
+      "priorGeneral": "丑",
+      "pred": "癸亥",
+      "obs": "癸亥",
+      "legal": true
+    }
+  ],
+  "source": [
+    {
+      "a": "甲戌",
+      "d": [
+        "癸亥",
+        "甲子",
+        "乙丑",
+        "丙寅",
+        "丁卯",
+        "戊辰",
+        "己巳",
+        "庚午",
+        "辛未",
+        "壬申",
+        "癸酉"
+      ]
+    },
+    {
+      "a": "庚辰",
+      "d": [
+        "甲戌",
+        "乙亥",
+        "丙子",
+        "丁丑",
+        "戊寅",
+        "己卯"
+      ]
+    },
+    {
+      "a": "乙酉",
+      "d": [
+        "庚辰",
+        "辛巳",
+        "壬午",
+        "癸未",
+        "甲申"
+      ]
+    },
+    {
+      "a": "辛卯",
+      "d": [
+        "乙酉",
+        "丙戌",
+        "丁亥",
+        "戊子",
+        "己丑",
+        "庚寅"
+      ]
+    },
+    {
+      "a": "丙午",
+      "d": [
+        "辛卯",
+        "壬辰",
+        "癸巳",
+        "甲午",
+        "乙未",
+        "丙申",
+        "丁酉",
+        "戊戌",
+        "己亥",
+        "庚子",
+        "辛丑",
+        "壬寅",
+        "癸卯",
+        "甲辰",
+        "乙巳"
+      ]
+    },
+    {
+      "a": "壬子",
+      "d": [
+        "丙午",
+        "丁未",
+        "戊申",
+        "己酉",
+        "庚戌",
+        "辛亥"
+      ]
+    },
+    {
+      "a": "丁巳",
+      "d": [
+        "壬子",
+        "癸丑",
+        "甲寅",
+        "乙卯",
+        "丙辰"
+      ]
+    },
+    {
+      "a": "癸亥",
+      "d": [
+        "丁巳",
+        "戊午",
+        "己未",
+        "庚申",
+        "辛酉",
+        "壬戌",
+        "癸亥"
+      ]
+    }
+  ],
+  "pred": [
+    {
+      "day": "甲子",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "乙丑",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "丙寅",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "丁卯",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "戊辰",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "己巳",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "庚午",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "辛未",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "壬申",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "癸酉",
+      "literal": [
+        "甲戌"
+      ],
+      "strict": "甲戌",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "甲戌",
+      "literal": [
+        "庚辰"
+      ],
+      "strict": "庚辰",
+      "inclusive": "甲戌"
+    },
+    {
+      "day": "乙亥",
+      "literal": [
+        "庚辰"
+      ],
+      "strict": "庚辰",
+      "inclusive": "庚辰"
+    },
+    {
+      "day": "丙子",
+      "literal": [
+        "庚辰"
+      ],
+      "strict": "庚辰",
+      "inclusive": "庚辰"
+    },
+    {
+      "day": "丁丑",
+      "literal": [
+        "庚辰"
+      ],
+      "strict": "庚辰",
+      "inclusive": "庚辰"
+    },
+    {
+      "day": "戊寅",
+      "literal": [
+        "庚辰"
+      ],
+      "strict": "庚辰",
+      "inclusive": "庚辰"
+    },
+    {
+      "day": "己卯",
+      "literal": [
+        "庚辰"
+      ],
+      "strict": "庚辰",
+      "inclusive": "庚辰"
+    },
+    {
+      "day": "庚辰",
+      "literal": [
+        "乙酉"
+      ],
+      "strict": "乙酉",
+      "inclusive": "庚辰"
+    },
+    {
+      "day": "辛巳",
+      "literal": [
+        "乙酉"
+      ],
+      "strict": "乙酉",
+      "inclusive": "乙酉"
+    },
+    {
+      "day": "壬午",
+      "literal": [
+        "乙酉"
+      ],
+      "strict": "乙酉",
+      "inclusive": "乙酉"
+    },
+    {
+      "day": "癸未",
+      "literal": [
+        "乙酉"
+      ],
+      "strict": "乙酉",
+      "inclusive": "乙酉"
+    },
+    {
+      "day": "甲申",
+      "literal": [
+        "乙酉"
+      ],
+      "strict": "乙酉",
+      "inclusive": "乙酉"
+    },
+    {
+      "day": "乙酉",
+      "literal": [
+        "辛卯"
+      ],
+      "strict": "辛卯",
+      "inclusive": "乙酉"
+    },
+    {
+      "day": "丙戌",
+      "literal": [
+        "辛卯"
+      ],
+      "strict": "辛卯",
+      "inclusive": "辛卯"
+    },
+    {
+      "day": "丁亥",
+      "literal": [
+        "辛卯"
+      ],
+      "strict": "辛卯",
+      "inclusive": "辛卯"
+    },
+    {
+      "day": "戊子",
+      "literal": [
+        "辛卯"
+      ],
+      "strict": "辛卯",
+      "inclusive": "辛卯"
+    },
+    {
+      "day": "己丑",
+      "literal": [
+        "辛卯"
+      ],
+      "strict": "辛卯",
+      "inclusive": "辛卯"
+    },
+    {
+      "day": "庚寅",
+      "literal": [
+        "辛卯"
+      ],
+      "strict": "辛卯",
+      "inclusive": "辛卯"
+    },
+    {
+      "day": "辛卯",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "辛卯"
+    },
+    {
+      "day": "壬辰",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "癸巳",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "甲午",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "乙未",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "丙申",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "丁酉",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "戊戌",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "己亥",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "庚子",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "辛丑",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "壬寅",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "癸卯",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "甲辰",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "乙巳",
+      "literal": [
+        "丙午"
+      ],
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "丙午",
+      "literal": [
+        "壬子"
+      ],
+      "strict": "壬子",
+      "inclusive": "丙午"
+    },
+    {
+      "day": "丁未",
+      "literal": [
+        "壬子"
+      ],
+      "strict": "壬子",
+      "inclusive": "壬子"
+    },
+    {
+      "day": "戊申",
+      "literal": [
+        "壬子"
+      ],
+      "strict": "壬子",
+      "inclusive": "壬子"
+    },
+    {
+      "day": "己酉",
+      "literal": [
+        "壬子"
+      ],
+      "strict": "壬子",
+      "inclusive": "壬子"
+    },
+    {
+      "day": "庚戌",
+      "literal": [
+        "壬子"
+      ],
+      "strict": "壬子",
+      "inclusive": "壬子"
+    },
+    {
+      "day": "辛亥",
+      "literal": [
+        "壬子"
+      ],
+      "strict": "壬子",
+      "inclusive": "壬子"
+    },
+    {
+      "day": "壬子",
+      "literal": [
+        "丁巳"
+      ],
+      "strict": "丁巳",
+      "inclusive": "壬子"
+    },
+    {
+      "day": "癸丑",
+      "literal": [
+        "丁巳"
+      ],
+      "strict": "丁巳",
+      "inclusive": "丁巳"
+    },
+    {
+      "day": "甲寅",
+      "literal": [
+        "丁巳"
+      ],
+      "strict": "丁巳",
+      "inclusive": "丁巳"
+    },
+    {
+      "day": "乙卯",
+      "literal": [
+        "丁巳"
+      ],
+      "strict": "丁巳",
+      "inclusive": "丁巳"
+    },
+    {
+      "day": "丙辰",
+      "literal": [
+        "丁巳"
+      ],
+      "strict": "丁巳",
+      "inclusive": "丁巳"
+    },
+    {
+      "day": "丁巳",
+      "literal": [
+        "癸亥"
+      ],
+      "strict": "癸亥",
+      "inclusive": "丁巳"
+    },
+    {
+      "day": "戊午",
+      "literal": [
+        "癸亥"
+      ],
+      "strict": "癸亥",
+      "inclusive": "癸亥"
+    },
+    {
+      "day": "己未",
+      "literal": [
+        "癸亥"
+      ],
+      "strict": "癸亥",
+      "inclusive": "癸亥"
+    },
+    {
+      "day": "庚申",
+      "literal": [
+        "癸亥"
+      ],
+      "strict": "癸亥",
+      "inclusive": "癸亥"
+    },
+    {
+      "day": "辛酉",
+      "literal": [
+        "癸亥"
+      ],
+      "strict": "癸亥",
+      "inclusive": "癸亥"
+    },
+    {
+      "day": "壬戌",
+      "literal": [
+        "癸亥"
+      ],
+      "strict": "癸亥",
+      "inclusive": "癸亥"
+    },
+    {
+      "day": "癸亥",
+      "literal": [
+        "甲戌",
+        "癸亥"
+      ],
+      "strict": "甲戌",
+      "inclusive": "癸亥"
+    }
+  ],
+  "tests": [
+    {
+      "d": "辛卯",
+      "a": "丙午",
+      "strict": "丙午",
+      "inclusive": "辛卯"
+    },
+    {
+      "d": "戊寅",
+      "a": "庚辰",
+      "strict": "庚辰",
+      "inclusive": "庚辰"
+    },
+    {
+      "d": "甲辰",
+      "a": "丙午",
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "d": "壬寅",
+      "a": "丙午",
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "d": "辛丑",
+      "a": "丙午",
+      "strict": "丙午",
+      "inclusive": "丙午"
+    },
+    {
+      "d": "丙午",
+      "a": "壬子",
+      "strict": "壬子",
+      "inclusive": "丙午"
+    },
+    {
+      "d": "壬子",
+      "a": "丁巳",
+      "strict": "丁巳",
+      "inclusive": "壬子"
+    }
+  ],
+  "cycle": [
+    "甲戌",
+    "庚辰",
+    "乙酉",
+    "辛卯",
+    "丙午",
+    "壬子",
+    "丁巳",
+    "癸亥",
+    "甲戌"
+  ],
+  "count": {
+    "甲戌": 11,
+    "庚辰": 6,
+    "乙酉": 5,
+    "辛卯": 6,
+    "丙午": 15,
+    "壬子": 6,
+    "丁巳": 5,
+    "癸亥": 6
+  },
+  "literalCount": 61,
+  "strictMatch": 60,
+  "inclusiveMatch": 53,
+  "duplicate": [
+    {
+      "day": "癸亥",
+      "literal": [
+        "甲戌",
+        "癸亥"
+      ],
+      "strict": "甲戌",
+      "inclusive": "癸亥"
+    }
+  ],
+  "small": [
+    "己酉",
+    "戊辰",
+    "己巳",
+    "戊午",
+    "己卯",
+    "戊戌",
+    "己亥",
+    "戊子"
+  ],
+  "newOld": [
+    [
+      "甲申",
+      "缭戾",
+      "行狠"
+    ],
+    [
+      "丁未",
+      "缭戾",
+      "了戾"
+    ],
+    [
+      "庚寅",
+      "缭戾",
+      "行狠"
+    ],
+    [
+      "癸丑",
+      "缭戾",
+      "了戾"
+    ],
+    [
+      "壬寅",
+      "亢狠",
+      "了戾"
+    ],
+    [
+      "辛丑",
+      "亢狠",
+      "行狠"
+    ],
+    [
+      "乙未",
+      "亢狠",
+      "行狠"
+    ],
+    [
+      "丙申",
+      "亢狠",
+      "了戾"
+    ]
+  ],
+  "card": [
+    {
+      "m": 2,
+      "y": "酉",
+      "diagram": "房",
+      "shuo": "奎"
+    },
+    {
+      "m": 5,
+      "y": "午",
+      "diagram": "星",
+      "shuo": "井"
+    },
+    {
+      "m": 8,
+      "y": "卯",
+      "diagram": "昴",
+      "shuo": "角"
+    },
+    {
+      "m": 11,
+      "y": "子",
+      "diagram": "虚",
+      "shuo": "斗"
+    }
+  ]
+}
