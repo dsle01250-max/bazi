@@ -1,0 +1,6 @@
+# GZ397 原始证据｜2026-12-01
+前驱 c7e959abcf2fe892d54019ff6bf5adf77559b747。实读GZ396凭证、AGENTS P273/P308/P383，元史黄赤宿宽、增牛切割、共锚等分27对28已有，不重做。
+1. T397卷41 CBETA电子 https://tripitaka.zensoul.org/T/T0397/41 L155–211 昴起28宿逐项时宽；L278校注62斗“四”宋元明宫“三”，即45/35时。L211总结五个45时毕参氐斗辟，对45读法一致，对35读法冲突，不擅校。维基 https://zh.wikisource.org/zh-hans/大方等大集经/卷41 L218–269同逐项数，属同一文本传统而非独立古刻。按上一轮冻结30时/昼夜解释为条件模型；原句一日一夜行15/45有语义歧义，不声称已恢复完整天文算法。T397字面觜15/参45/井15/翼15/角15与SKA30/15/45/45/30不同。
+2. Sewell & Dikshit 1896 The Indian Calendar 印21–22 https://en.wikisource.org/wiki/Page:Sewell_Dikshit_The_Indian_Calendar_(1896)_proc.djvu/37 L100–108；/38 L101–133逐宿三体系边界。独立于佛经时宽转录；Garga角宽长毕井翼氐斗壁、短胃参柳亢心危，其他15常宽13°20′；Brahma以13°10′35″作基准，按相同比例累加，牛补余4°14′15″。表中半角秒与基准文字有微差（例如末360°0′0.5″），不把表格末半秒视精密测量，采用文字所列精确基准及闭合定义。Garga表井比例栏标½而实际连续边界73°20′至93°20′是20°，以角度边界为准，保留异读。Sewell 1912 Indian Chronography https://en.wikisource.org/wiki/Page:Sewell_Indian_chronography.pdf/57 L96–107重述并称862 Deogarh碑可证不等宿使用，未亲核碑文。
+3. Bhāskara Siddhāntaśiromaṇi 英译PDF https://www.vpmthane.org/bhaskara900/books/Arkasomayaji-Siddhanta%20Shiromani-part-3.pdf L257–265 71–75颂文本抽取列长短六宿、黄经逐宿扣减及余度按行速折时；零基13截图实际超时，未目读PDF，不作独立古文验证，角度实验冻结依据1896 HTML表。译注牛254′18″与Sewell 254′15″差3″留存；原Brahmagupta/Garga梵文未取得。
+4. Python实际Swiss2.10.03 Moshier/Lahiri 2000–2019，固定娄0，Garga/Brahma不等宿边界，不以现代月球拟合。不等角度表自身有日平均运动及传统比例基础，不是独立观测恒星间距，不用结果冒历史传承/天文观测验证。详整理。无新原墨/独立古盘，E4无新增/E5 OPEN。
