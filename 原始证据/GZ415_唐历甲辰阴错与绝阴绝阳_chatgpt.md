@@ -1,0 +1,8 @@
+# GZ415 原始证据
+前驱 b94adf6e6cd1f12657bc67716d178ca08dae70c8，已实际远读GZ414凭证及汉志数组。
+1. 吴羽2021《唐宋曆日祭祀吉日鋪注的變化與適用範圍》https://www1.ihp.sinica.edu.tw/storage/publish2L/92-2-4%E5%90%B3%E7%BE%BD.pdf 本轮实看PDF零基13/14（印410/411）截图，L241引邓文宽录文：P.2583末三月八日甲辰阴错；L242说明引用邓录。L299注36称经敦煌、正仓院及御堂关白记比较，所引大唐阴阳书绝阴绝阳日期正确；印411表二三月癸亥至丁卯，四月戊辰，九月辛卯至丁酉，十月戊戌。此为吴羽综合表，并非本轮独立核对大唐阴阳书原抄本及所有古历。
+2. 黄一农敦煌断代论电子转录 https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=213516685&knowledgeId=334558942&rtag= L227–240，P2583自二月28乙未、29丙申，三月丁酉朔30日丙寅，四月丁卯朔，己酉谷雨；821最可能但席/邓原断代有不确定性。L225另一809 P3900v甚至有855年竞争，GZ414不应视809绝对纪年锁定。 
+3. 法国国家图书馆数字件 https://gallica.bnf.fr/ark:/12148/btv1b10095982s ，web直开f13失败。IDP馆藏目录 https://idp.bl.uk/references/PelliotChinois_II/?page=4 搜索返回P2583 recto 2 calendrier, ff13–11逆向书写、35栏，2月28至4月1；打开403。Wikimedia BnF替代影像 R5392 https://commons.wikimedia.org/wiki/File:Pelliot_chinois_2583_-_btv1b10095982s_(13_of_26).jpg 3840px实际打开并目读版面，12/26原图实际打开，11/26仅目录未目读。影像倒置，未可靠辨认8日甲辰旁阴/阳字，不称原件异文裁定。另 https://lhttjdr.github.io/calendar/docs/appendix/benji-checks 为现代复核项目引邓1996三四月同朔，非独立古历证。
+4. 协纪卷4 https://zh.wikisource.org/zh-hans/欽定協紀辨方書_(四庫全書本)/卷04 L232–246、269：阳错三月甲辰，阴错三月庚申，绝阴移三月小会所领日至四月，绝阳移九月至十月，清编者疑后世附会而删领日；GZ412小会领日原表已独立转录，三月/四月/九月/十月14项，本轮不改。清解释仅明写移月领日，未穷尽其他版本的绝日，故负控仅针对严格文字模型，非声称所有清代历表0。
+5. 龙首经卷上第四至第六法 https://ctext.org/wiki.pl?chapter=510023&if=en 与 https://zh.wikisource.org/zh-hans/黃帝龍首經；识典 https://www.shidianguji.com/zh/book/LSDZ0288/chapter/1m69806qevu3f 支持昴字。第四法12朔宿同GZ408 B；第五法春三月四方七宿岁位/岁前/岁对/岁后，第六法天罡临月建，天仓天府等；此处后两法仅新检索线索，不生成表。沿用GZ414汉志整数365宿宽及中度，原汉志本轮未重校。
+6. 《大唐阴阳书》书目线索 https://nagoya.repo.nii.ac.jp/record/31104/files/k13377_thesis.pdf#page=111 搜索摘要见日本中世抄本、卷32/33。未打开分析PDF正文，不声称原抄本校验。658/679全历未取得。
