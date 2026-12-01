@@ -1,0 +1,7 @@
+# GZ451 原始证据
+2026-12-02｜前驱 e0fd5a84ce1e982a73ba10e7d76690b29bafe836。
+- E2 《星学大成》四库本卷23 https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷23 L124–129；日月合璧1134斗1/4、1211女6牛2；1186闰七月五星双女、1168戊子丑月水申金酉火戌木亥土丑。GZ450电子缺字现以四库电子本文字补证火戌，不称原刻校勘。CTEXT https://ctext.org/wiki.pl?chapter=841505&if=en&remap=gb OCR亦有相应火戌候选（尺/戍）。连珠文明确五星不必同宫，五位相续、虚拱一位及命居其中等另有条件；不是现代五行星严格合相。
+- E2 《宋史》卷56 https://zh.wikisource.org/zh-hans/宋史/卷056 L449–461，淳熙十三闰七月戊午五星皆伏、八月乙亥七曜聚轸；乾道四年二月壬子、六月辛丑、八月己亥五星俱见，非丑月星位记录。孝宗本纪异文己未，见 https://zh.wikisource.org/zh/欽定古今圖書集成/曆象彙編/庶徵典/第051卷 ，戊午/己未两日均算，不冒称实际观测五星可见。官史天文志与星命文不同文类，可能共享历算来源，不保证独立观测。
+- E2 https://www.chengxua.com/lishi/LiaoJinYuan_calendars_simp.html L3986–3999 1186闰七月丙午儒略8-17至9-14、八月乙亥9-15；L3688–3717 1168十二月戊子12-31至1169-1-29、下一朔1-30。丑月并列阴历十二月与太阳黄经285..315两模型；不默认所有术数同一月界。固定120E地方平时仅比较基准。
+- E2 Rigord编年史英译 https://sourcebooks.fordham.edu/source/Rigord-transHyams.asp 1186年九月天秤星聚预报（Toledo letter）；与中国文献同一次天象的跨文明记录候选，不是同一时刻/同一观测或传承证据。未读PDF原影，不使用Roger逐星表数值。双女=巳=Virgo的对照沿用本项目逆宫编号；现代网页辅助 https://yimatrix.com/hans/academy/books/29/chapter/10560 ，不可当宋代实际宫界。
+- E1 潘鼐距星1744.0今测计算值转录 https://lhttjdr.github.io/calendar/docs/appendix/checks/6 L293–328，轸γ Crv RA180.66944 Dec−16.11861、角α Vir RA197.93556 Dec−9.81611；IAU1976岁差反推，忽略自行与宋代不同距星版本。Swiss Ephemeris 2.10.03 Moshier地心无章动，Lahiri现代恒星黄道作竞争模型，不称宋代采用Lahiri。每小时采样，非精确进出宫时刻；七曜聚轸按赤经距星区间，非球面角距或黄道同宿。原影未核。
