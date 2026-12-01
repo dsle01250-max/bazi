@@ -1,0 +1,357 @@
+{
+  "note": "Actual Python stdout transcribed at aggregate/cohort level; script regenerates per-month counts and examples, which are not copied here. Both 女1 and 女2 runs executed.",
+  "version": "2.10.03",
+  "primary": {
+    "widths": [
+      31,
+      33,
+      32,
+      30,
+      28,
+      29,
+      30,
+      33,
+      32,
+      30,
+      29,
+      28
+    ],
+    "edges": [
+      [
+        "子",
+        "女2",
+        356,
+        0
+      ],
+      [
+        "亥",
+        "危13",
+        22,
+        31
+      ],
+      [
+        "戌",
+        "奎2",
+        55,
+        64
+      ],
+      [
+        "酉",
+        "胃4",
+        87,
+        96
+      ],
+      [
+        "申",
+        "毕7",
+        117,
+        126
+      ],
+      [
+        "未",
+        "井9",
+        145,
+        154
+      ],
+      [
+        "午",
+        "柳4",
+        174,
+        183
+      ],
+      [
+        "巳",
+        "张15",
+        204,
+        213
+      ],
+      [
+        "辰",
+        "轸10",
+        237,
+        246
+      ],
+      [
+        "卯",
+        "氐2",
+        269,
+        278
+      ],
+      [
+        "寅",
+        "尾3",
+        299,
+        308
+      ],
+      [
+        "丑",
+        "斗4",
+        328,
+        337
+      ]
+    ],
+    "cohorts": [
+      {
+        "year": 600,
+        "stats": {
+          "months": 117,
+          "days": 3456,
+          "fine_eq_equal": 2480,
+          "28_fine_hit": 1301,
+          "28_equal_hit": 1908,
+          "33_fine_hit": 1211,
+          "33_equal_hit": 1145,
+          "34_fine_hit": 1151,
+          "34_equal_hit": 1054,
+          "labels": 1357,
+          "fine_label_hit": 539,
+          "equal_label_hit": 517,
+          "28_label_hit": 541,
+          "33_label_hit": 1139,
+          "34_label_hit": 971,
+          "excluded_months": 6
+        }
+      },
+      {
+        "year": 1000,
+        "stats": {
+          "months": 121,
+          "days": 3574,
+          "fine_eq_equal": 2563,
+          "28_fine_hit": 1254,
+          "28_equal_hit": 1863,
+          "33_fine_hit": 1209,
+          "33_equal_hit": 1156,
+          "34_fine_hit": 1166,
+          "34_equal_hit": 1096,
+          "labels": 1403,
+          "fine_label_hit": 533,
+          "equal_label_hit": 524,
+          "28_label_hit": 566,
+          "33_label_hit": 1179,
+          "34_label_hit": 1006,
+          "excluded_months": 3
+        }
+      },
+      {
+        "year": 1500,
+        "stats": {
+          "months": 120,
+          "days": 3542,
+          "fine_eq_equal": 2534,
+          "28_fine_hit": 1207,
+          "28_equal_hit": 1846,
+          "33_fine_hit": 1222,
+          "33_equal_hit": 1193,
+          "34_fine_hit": 1177,
+          "34_equal_hit": 1095,
+          "labels": 1391,
+          "fine_label_hit": 543,
+          "equal_label_hit": 539,
+          "28_label_hit": 560,
+          "33_label_hit": 1168,
+          "34_label_hit": 995,
+          "excluded_months": 4
+        }
+      },
+      {
+        "year": 1800,
+        "stats": {
+          "months": 120,
+          "days": 3542,
+          "fine_eq_equal": 2553,
+          "28_fine_hit": 1322,
+          "28_equal_hit": 1918,
+          "33_fine_hit": 1239,
+          "33_equal_hit": 1198,
+          "34_fine_hit": 1168,
+          "34_equal_hit": 1095,
+          "labels": 1392,
+          "fine_label_hit": 554,
+          "equal_label_hit": 539,
+          "28_label_hit": 560,
+          "33_label_hit": 1171,
+          "34_label_hit": 996,
+          "excluded_months": 4
+        }
+      }
+    ],
+    "aggregate": {
+      "months": 478,
+      "days": 14114,
+      "fine_eq_equal": 10130,
+      "28_fine_hit": 5084,
+      "28_equal_hit": 7535,
+      "33_fine_hit": 4881,
+      "33_equal_hit": 4692,
+      "34_fine_hit": 4662,
+      "34_equal_hit": 4340,
+      "labels": 5543,
+      "fine_label_hit": 2169,
+      "equal_label_hit": 2119,
+      "28_label_hit": 2227,
+      "33_label_hit": 4657,
+      "34_label_hit": 3968,
+      "excluded_months": 17
+    },
+    "cross": [
+      [
+        "危",
+        "子",
+        {
+          "子": 13,
+          "亥": 3
+        },
+        3
+      ],
+      [
+        "奎",
+        "戌",
+        {
+          "亥": 2,
+          "戌": 16
+        },
+        2
+      ],
+      [
+        "胃",
+        "酉",
+        {
+          "戌": 4,
+          "酉": 12
+        },
+        4
+      ],
+      [
+        "毕",
+        "酉",
+        {
+          "酉": 7,
+          "申": 9
+        },
+        9
+      ],
+      [
+        "井",
+        "未",
+        {
+          "申": 9,
+          "未": 22
+        },
+        9
+      ],
+      [
+        "柳",
+        "午",
+        {
+          "未": 4,
+          "午": 9
+        },
+        4
+      ],
+      [
+        "张",
+        "午",
+        {
+          "午": 15,
+          "巳": 3
+        },
+        3
+      ],
+      [
+        "轸",
+        "巳",
+        {
+          "巳": 10,
+          "辰": 8
+        },
+        8
+      ],
+      [
+        "氐",
+        "卯",
+        {
+          "辰": 2,
+          "卯": 14
+        },
+        2
+      ],
+      [
+        "尾",
+        "寅",
+        {
+          "卯": 3,
+          "寅": 15
+        },
+        3
+      ],
+      [
+        "斗",
+        "丑",
+        {
+          "寅": 4,
+          "丑": 19
+        },
+        4
+      ],
+      [
+        "女",
+        "子",
+        {
+          "丑": 2,
+          "子": 9
+        },
+        2
+      ]
+    ],
+    "crossTotal": 53
+  },
+  "sensitivity": {
+    "widths": [
+      32,
+      33,
+      32,
+      30,
+      28,
+      29,
+      30,
+      33,
+      32,
+      30,
+      29,
+      27
+    ],
+    "aggregate": {
+      "months": 478,
+      "days": 14114,
+      "fine_eq_equal": 10170,
+      "28_fine_hit": 5115,
+      "28_equal_hit": 7535,
+      "33_fine_hit": 4890,
+      "33_equal_hit": 4692,
+      "34_fine_hit": 4664,
+      "34_equal_hit": 4340,
+      "labels": 5543,
+      "fine_label_hit": 2185,
+      "equal_label_hit": 2119,
+      "28_label_hit": 2227,
+      "33_label_hit": 4657,
+      "34_label_hit": 3968,
+      "excluded_months": 17
+    }
+  },
+  "sourceDays": [
+    30,
+    32,
+    33,
+    31,
+    30,
+    30,
+    32,
+    32,
+    33,
+    29,
+    27,
+    27
+  ]
+}
