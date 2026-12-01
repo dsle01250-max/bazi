@@ -1,0 +1,2 @@
+# GZ399 增量
+前驱 8ce9d8d1aeeb36073b3dac23908e8ad2af484df5。IA XVII/BS VIII实查，旧四铭文A3/4 B/C4/4；新Swiss9/11° A/B2/4 C3/4、13/15均2/4，183次晨出代理年名跳跃与重复实算。未原碑/旧历表/实际可见性；CLI/CI NOT_RUN，E4无新增/E5 OPEN。接续凭证/GZ399转GZ400_木星平年与岁星超辰接口_chatgpt.md。根状态日志未覆盖。
