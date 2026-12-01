@@ -1,0 +1,8 @@
+# GZ401 BS8.22 梵文、译注及复算
+2026-12-01 前驱 5379b1009f7728b1ed7ce810bdf8096addde569a。实读GZ400原证/接续。
+1. 梵文 https://www.wisdomlib.org/hinduism/book/brihat-samhita-sanskrit/d/doc1218416.html L52–56；https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_८ L134–153。核心 ekaikam abdeṣu navāhateṣu dattvā pṛthag dvādaśakaṃ krameṇa，四除、Vasu神宿起。梵文本支持有额外十二分之一操作的读法；不独断商/分数，电子本未校古刻。
+2. Iyer https://www.wisdomlib.org/hinduism/book/brihat-samhita/d/doc226724.html L85–96 和附录 https://www.wisdomlib.org/hinduism/book/brihat-samhita/d/doc226725.html L51–89。明定义平木星过一宫为一年，12年回原，再9/4乘余数；这是有明确天文定义的竞争解释。附录亦承认按Aryabhata常数推出8626而非原8589，逆推Varaha 364190000每kalpa是假说，不锁原数。附录L86的24为显示问题（随后2¼）。
+3. Kern https://zodiac.stream/library/brihat-samhita/8-jupiter-s-course/ L34–42/102–108；22颂每12年加一，注14所引Utpala抄本情况不佳，英文注中乘4除9与2¼量纲反向，不当已校定。注12另Davis 4892误与4294.5/4291；注16明确pada解释。未取得Utpala完整校本。
+4. 马拉地语 https://www.transliteral.org/pages/z150218035356/view L133–135/155–160；22颂先六十余数，两份分别乘9、除12再相加。未明舍入。
+5. M. Ramakrishna Bhat, Bṛhat Saṃhitā 印88–90，https://sanskrit.nic.in/books_archive/61_Brihat_Sanhita_of_M_Ramakrishna_Bhatta.pdf L3408–3435（截图零基139超时，仅抽取文字，原页未目校）；明确J=57，57×9+57÷12=517.75，129.4375宿，mod27后22nd Anuradha，1971-03-27。正文另Aṅgirasa/年份与式不一致，注的21126及余数印读异常，保留而非按错误重算；原BS常数8589得J57。注南北木星年制分离，南制太阳年取消85–86年省年，待查Dikshit/Shastri原文。
+6. 365日、真太阳/恒星历日、北南岁首均未锁；现代Lahiri非历史Dhanistha真实界。Bhat为既有近代算例而非古史观测。原刻/Utpala/独立铭文未完成，CLI/CI NOT_RUN（本轮Python实际运行）。
