@@ -1,0 +1,401 @@
+{
+  "version": "2.10.03",
+  "lunations": [
+    {
+      "year": 1550,
+      "season": "spring",
+      "new": 2287271.908698,
+      "days": 30,
+      "newLocal": [
+        1550,
+        3,
+        28,
+        17.408755626529455
+      ]
+    },
+    {
+      "year": 1550,
+      "season": "summer",
+      "new": 2287360.374257,
+      "days": 29,
+      "newLocal": [
+        1550,
+        6,
+        25,
+        4.582160789519548
+      ]
+    },
+    {
+      "year": 1550,
+      "season": "autumn",
+      "new": 2287477.743034,
+      "days": 30,
+      "newLocal": [
+        1550,
+        10,
+        20,
+        13.432804863899946
+      ]
+    },
+    {
+      "year": 1550,
+      "season": "winter",
+      "new": 2287566.430264,
+      "days": 29,
+      "newLocal": [
+        1551,
+        1,
+        17,
+        5.926343467086554
+      ]
+    },
+    {
+      "year": 2025,
+      "season": "spring",
+      "new": 2460763.956843,
+      "days": 30,
+      "newLocal": [
+        2025,
+        3,
+        29,
+        18.564235132187605
+      ]
+    },
+    {
+      "year": 2025,
+      "season": "summer",
+      "new": 2460851.938624,
+      "days": 30,
+      "newLocal": [
+        2025,
+        6,
+        25,
+        18.126981865614653
+      ]
+    },
+    {
+      "year": 2025,
+      "season": "autumn",
+      "new": 2460970.017478,
+      "days": 30,
+      "newLocal": [
+        2025,
+        10,
+        21,
+        20.019477870315313
+      ]
+    },
+    {
+      "year": 2025,
+      "season": "winter",
+      "new": 2461059.327797,
+      "days": 29,
+      "newLocal": [
+        2026,
+        1,
+        19,
+        3.46713013574481
+      ]
+    }
+  ],
+  "total": {
+    "rise": {
+      "n": 916,
+      "hit": 0,
+      "within1": 0,
+      "mae": 5.340611
+    },
+    "set": {
+      "n": 916,
+      "hit": 428,
+      "within1": 867,
+      "mae": 0.58952
+    },
+    "mixed": {
+      "n": 940,
+      "hit": 160,
+      "within1": 425,
+      "mae": 2.921277
+    },
+    "setTithi": {
+      "n": 916,
+      "hit": 342,
+      "within1": 849,
+      "mae": 0.707424
+    },
+    "tithiSame": 404,
+    "n": 948
+  },
+  "byYear": {
+    "1550": {
+      "rise": {
+        "n": 456,
+        "hit": 0,
+        "within1": 0,
+        "mae": 5.346491
+      },
+      "set": {
+        "n": 456,
+        "hit": 233,
+        "within1": 450,
+        "mae": 0.502193
+      },
+      "mixed": {
+        "n": 466,
+        "hit": 83,
+        "within1": 228,
+        "mae": 2.851931
+      },
+      "setTithi": {
+        "n": 456,
+        "hit": 172,
+        "within1": 436,
+        "mae": 0.666667
+      },
+      "tithiSame": 240,
+      "n": 472
+    },
+    "2025": {
+      "rise": {
+        "n": 460,
+        "hit": 0,
+        "within1": 0,
+        "mae": 5.334783
+      },
+      "set": {
+        "n": 460,
+        "hit": 195,
+        "within1": 417,
+        "mae": 0.676087
+      },
+      "mixed": {
+        "n": 474,
+        "hit": 77,
+        "within1": 197,
+        "mae": 2.989451
+      },
+      "setTithi": {
+        "n": 460,
+        "hit": 170,
+        "within1": 413,
+        "mae": 0.747826
+      },
+      "tithiSame": 164,
+      "n": 476
+    }
+  },
+  "byLat": {
+    "0": {
+      "rise": {
+        "n": 229,
+        "hit": 0,
+        "within1": 0,
+        "mae": 5.502183
+      },
+      "set": {
+        "n": 229,
+        "hit": 122,
+        "within1": 229,
+        "mae": 0.467249
+      },
+      "mixed": {
+        "n": 236,
+        "hit": 49,
+        "within1": 115,
+        "mae": 2.936441
+      },
+      "setTithi": {
+        "n": 229,
+        "hit": 81,
+        "within1": 229,
+        "mae": 0.646288
+      },
+      "tithiSame": 97,
+      "n": 237
+    },
+    "20": {
+      "rise": {
+        "n": 229,
+        "hit": 0,
+        "within1": 0,
+        "mae": 5.458515
+      },
+      "set": {
+        "n": 229,
+        "hit": 122,
+        "within1": 229,
+        "mae": 0.467249
+      },
+      "mixed": {
+        "n": 236,
+        "hit": 47,
+        "within1": 116,
+        "mae": 2.898305
+      },
+      "setTithi": {
+        "n": 229,
+        "hit": 92,
+        "within1": 226,
+        "mae": 0.611354
+      },
+      "tithiSame": 99,
+      "n": 237
+    },
+    "40": {
+      "rise": {
+        "n": 229,
+        "hit": 0,
+        "within1": 0,
+        "mae": 5.340611
+      },
+      "set": {
+        "n": 229,
+        "hit": 105,
+        "within1": 218,
+        "mae": 0.58952
+      },
+      "mixed": {
+        "n": 236,
+        "hit": 36,
+        "within1": 106,
+        "mae": 2.936441
+      },
+      "setTithi": {
+        "n": 229,
+        "hit": 92,
+        "within1": 210,
+        "mae": 0.681223
+      },
+      "tithiSame": 105,
+      "n": 237
+    },
+    "55": {
+      "rise": {
+        "n": 229,
+        "hit": 0,
+        "within1": 0,
+        "mae": 5.061135
+      },
+      "set": {
+        "n": 229,
+        "hit": 79,
+        "within1": 191,
+        "mae": 0.834061
+      },
+      "mixed": {
+        "n": 232,
+        "hit": 28,
+        "within1": 88,
+        "mae": 2.913793
+      },
+      "setTithi": {
+        "n": 229,
+        "hit": 77,
+        "within1": 184,
+        "mae": 0.89083
+      },
+      "tithiSame": 103,
+      "n": 237
+    }
+  },
+  "byHalf": {
+    "bright": {
+      "rise": {
+        "n": 480,
+        "hit": 0,
+        "within1": 0,
+        "mae": 5.41875
+      },
+      "set": {
+        "n": 448,
+        "hit": 207,
+        "within1": 419,
+        "mae": 0.607143
+      },
+      "mixed": {
+        "n": 473,
+        "hit": 153,
+        "within1": 413,
+        "mae": 0.928118
+      },
+      "setTithi": {
+        "n": 448,
+        "hit": 158,
+        "within1": 411,
+        "mae": 0.738839
+      },
+      "tithiSame": 182,
+      "n": 480
+    },
+    "dark": {
+      "rise": {
+        "n": 436,
+        "hit": 0,
+        "within1": 0,
+        "mae": 5.254587
+      },
+      "set": {
+        "n": 468,
+        "hit": 221,
+        "within1": 448,
+        "mae": 0.57265
+      },
+      "mixed": {
+        "n": 467,
+        "hit": 7,
+        "within1": 12,
+        "mae": 4.940043
+      },
+      "setTithi": {
+        "n": 468,
+        "hit": 184,
+        "within1": 438,
+        "mae": 0.67735
+      },
+      "tithiSame": 222,
+      "n": 468
+    }
+  },
+  "phase": {
+    "conj": {
+      "n": 8,
+      "noonMAE": 3.192028,
+      "noonWithin6": 8,
+      "dayWithin1": 8,
+      "dayWithin6": 8,
+      "dayMAE": 0.158736
+    },
+    "opp": {
+      "n": 8,
+      "noonMAE": 11.466764,
+      "noonWithin6": 3,
+      "dayWithin1": 3,
+      "dayWithin6": 4,
+      "dayMAE": 6.281793
+    },
+    "trine": {
+      "n": 16,
+      "noonMAE": 10.51995,
+      "noonWithin6": 6,
+      "dayWithin1": 7,
+      "dayWithin6": 9,
+      "dayMAE": 5.569375
+    },
+    "clip60": {
+      "n": 32,
+      "noonMAE": 7.353912,
+      "noonWithin6": 16,
+      "dayWithin1": 17,
+      "dayWithin6": 26,
+      "dayMAE": 2.756356
+    },
+    "clip30": {
+      "n": 32,
+      "noonMAE": 9.455831,
+      "noonWithin6": 12,
+      "dayWithin1": 15,
+      "dayWithin6": 21,
+      "dayMAE": 4.398852
+    }
+  }
+}

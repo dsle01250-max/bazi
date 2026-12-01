@@ -1,0 +1,6 @@
+# GZ443 原始证据
+2026-12-02｜前驱 4be42c5b78b06e8e1dfa40ff5f1a655dc5dbfcb7。
+- E2 《完孝录》卷二33–35章 https://www.shidianguji.com/zh/book/DZ1471/chapter/1k1pzrzmygz6i L11–17。本轮重读L14，日月合照多在朔、对照多在望、三方“初十二十日”、四正亦望、支干夹初五六廿五六、贴身夹初二三廿八九。原文“多在”非必然，三方断为初十/二十仍待原影。第35章沿GZ441冻结表。半时四山例无新增留出。
+- E2 Sūrya Siddhānta Wilkinson译本电子全文 https://pustakalaya-org.github.io/rare-texts/surya-siddhanta-wilkinson-text/part-i-the-surya-siddhanta.html L157、344 tithi为月的三十分之一、日月黄经差720角分一段，L354 karana半tithi；L797–810 第10章1–3，日落后白半月月落、黑半月月出，偕日见伏另为阈值。ETH图书馆1858年电子页 https://www.e-rara.ch/zut/content/pagetext/25255187 L141–146 白半月月落互证，电子OCR，未核刻印图。另Burgess译文第10章与第14章仅搜索索引，未打开PDF，不当原刻证据。实验混合模型按现代升落事件实现，不声称复现古历迭代术。
+- E2 Ptolemy Tetrabiblos I.13 Robbins译文 https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B%2A.html 四相位对冲180、三合120、四分90、六合60；相邻30度不列标准四相位。对照中国日月格局仅角距结构，不作传播结论，30度贴身夹暂未找到直接同构文证。
+- E1 Python 实际使用 swisseph 2.10.03 Moshier，现代天文反算1550及2025每个季节近似公历日期后第一朔，各4个月（冬季跨次年），公历逆推、固定114E、地方平太阳时UTC+7.6、北纬0/20/40/55，海平面，月/日圆心几何地平、无折射，swe.rise_trans。朔日所在民日为初一，非明代颁历或历史地方时证明。每个民日内无月出/落的32组分别不记分；混合模型取日落后24h内对应事件，可能跨民日，分母不同。角度按每日正午和逐小时25点(含次日0时)最近采样计算，非精确事件根。6度/1度是研究阈值，不是古文容许度。实验源码与实际汇总输出见同轮；实际输出由Python工具结果转录为JSON，未作独立逐字复核或全仓运行。未打开PDF。
