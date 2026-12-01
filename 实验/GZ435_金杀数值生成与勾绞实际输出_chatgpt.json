@@ -1,0 +1,1623 @@
+{
+  "num": [
+    {
+      "r": 0,
+      "bs": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "weights": [
+        9,
+        6,
+        9,
+        6
+      ],
+      "sum": 30,
+      "inclusive": 5,
+      "zeroBased": 6,
+      "expected": 5
+    },
+    {
+      "r": 1,
+      "bs": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "weights": [
+        8,
+        5,
+        8,
+        5
+      ],
+      "sum": 26,
+      "inclusive": 1,
+      "zeroBased": 2,
+      "expected": 1
+    },
+    {
+      "r": 2,
+      "bs": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "weights": [
+        7,
+        4,
+        7,
+        4
+      ],
+      "sum": 22,
+      "inclusive": 9,
+      "zeroBased": 10,
+      "expected": 9
+    }
+  ],
+  "rows": [
+    {
+      "b": 0,
+      "g": 5,
+      "a": 7,
+      "triple": [
+        5,
+        6,
+        7
+      ],
+      "cang": 9,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 1,
+      "g": 1,
+      "a": 4,
+      "triple": [
+        2,
+        3,
+        4
+      ],
+      "cang": 6,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 2,
+      "g": 9,
+      "a": 1,
+      "triple": [
+        11,
+        0,
+        1
+      ],
+      "cang": 3,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 3,
+      "g": 5,
+      "a": 10,
+      "triple": [
+        8,
+        9,
+        10
+      ],
+      "cang": 0,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 4,
+      "g": 1,
+      "a": 7,
+      "triple": [
+        5,
+        6,
+        7
+      ],
+      "cang": 9,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 5,
+      "g": 9,
+      "a": 4,
+      "triple": [
+        2,
+        3,
+        4
+      ],
+      "cang": 6,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 6,
+      "g": 5,
+      "a": 1,
+      "triple": [
+        11,
+        0,
+        1
+      ],
+      "cang": 3,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 7,
+      "g": 1,
+      "a": 10,
+      "triple": [
+        8,
+        9,
+        10
+      ],
+      "cang": 0,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 8,
+      "g": 9,
+      "a": 7,
+      "triple": [
+        5,
+        6,
+        7
+      ],
+      "cang": 9,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 9,
+      "g": 5,
+      "a": 4,
+      "triple": [
+        2,
+        3,
+        4
+      ],
+      "cang": 6,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 10,
+      "g": 1,
+      "a": 1,
+      "triple": [
+        11,
+        0,
+        1
+      ],
+      "cang": 3,
+      "gOK": true,
+      "aOK": true
+    },
+    {
+      "b": 11,
+      "g": 9,
+      "a": 10,
+      "triple": [
+        8,
+        9,
+        10
+      ],
+      "cang": 0,
+      "gOK": true,
+      "aOK": true
+    }
+  ],
+  "jointKeys": 12,
+  "goldMatches": 12,
+  "annualMatches": 12,
+  "goldEqualsAnnual": [
+    "戌"
+  ],
+  "goldInTriple": [
+    "子",
+    "戌",
+    "亥"
+  ],
+  "joint": {
+    "total": 720,
+    "branchGold": 60,
+    "fixed": 36,
+    "both": 12,
+    "branchOnly": 48,
+    "fixedOnly": 24,
+    "goldTriad": 180
+  },
+  "goujiao": {
+    "coarse": 120,
+    "unordered": 120,
+    "maleLabel": 120,
+    "femaleLabel": 0,
+    "same": 21,
+    "examples": [
+      {
+        "y": 0,
+        "b": 3,
+        "m": 2,
+        "p": 3,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true,
+        "year": "甲子",
+        "month": "丁卯"
+      },
+      {
+        "y": 0,
+        "b": 9,
+        "m": 8,
+        "p": 9,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true,
+        "year": "甲子",
+        "month": "癸酉"
+      },
+      {
+        "y": 1,
+        "b": 10,
+        "m": 9,
+        "p": 22,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true,
+        "year": "乙丑",
+        "month": "丙戌"
+      },
+      {
+        "y": 1,
+        "b": 4,
+        "m": 3,
+        "p": 16,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true,
+        "year": "乙丑",
+        "month": "庚辰"
+      }
+    ],
+    "all": [
+      {
+        "y": 0,
+        "b": 3,
+        "m": 2,
+        "p": 3,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 0,
+        "b": 9,
+        "m": 8,
+        "p": 9,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 1,
+        "b": 10,
+        "m": 9,
+        "p": 22,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 1,
+        "b": 4,
+        "m": 3,
+        "p": 16,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 2,
+        "b": 5,
+        "m": 4,
+        "p": 29,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 2,
+        "b": 11,
+        "m": 10,
+        "p": 35,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 3,
+        "b": 0,
+        "m": 11,
+        "p": 48,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 3,
+        "b": 6,
+        "m": 5,
+        "p": 42,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 4,
+        "b": 7,
+        "m": 6,
+        "p": 55,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 4,
+        "b": 1,
+        "m": 12,
+        "p": 1,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 5,
+        "b": 2,
+        "m": 1,
+        "p": 2,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 5,
+        "b": 8,
+        "m": 7,
+        "p": 8,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 6,
+        "b": 9,
+        "m": 8,
+        "p": 21,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 6,
+        "b": 3,
+        "m": 2,
+        "p": 15,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 7,
+        "b": 4,
+        "m": 3,
+        "p": 28,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 7,
+        "b": 10,
+        "m": 9,
+        "p": 34,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 8,
+        "b": 11,
+        "m": 10,
+        "p": 47,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 8,
+        "b": 5,
+        "m": 4,
+        "p": 41,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 9,
+        "b": 6,
+        "m": 5,
+        "p": 54,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 9,
+        "b": 0,
+        "m": 11,
+        "p": 0,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 10,
+        "b": 1,
+        "m": 12,
+        "p": 13,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 10,
+        "b": 7,
+        "m": 6,
+        "p": 7,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 11,
+        "b": 8,
+        "m": 7,
+        "p": 20,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 11,
+        "b": 2,
+        "m": 1,
+        "p": 14,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 12,
+        "b": 3,
+        "m": 2,
+        "p": 27,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 12,
+        "b": 9,
+        "m": 8,
+        "p": 33,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 13,
+        "b": 10,
+        "m": 9,
+        "p": 46,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 13,
+        "b": 4,
+        "m": 3,
+        "p": 40,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 14,
+        "b": 5,
+        "m": 4,
+        "p": 53,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 14,
+        "b": 11,
+        "m": 10,
+        "p": 59,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 15,
+        "b": 0,
+        "m": 11,
+        "p": 12,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 15,
+        "b": 6,
+        "m": 5,
+        "p": 6,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 16,
+        "b": 7,
+        "m": 6,
+        "p": 19,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 16,
+        "b": 1,
+        "m": 12,
+        "p": 25,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 17,
+        "b": 2,
+        "m": 1,
+        "p": 26,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 17,
+        "b": 8,
+        "m": 7,
+        "p": 32,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 18,
+        "b": 9,
+        "m": 8,
+        "p": 45,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 18,
+        "b": 3,
+        "m": 2,
+        "p": 39,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 19,
+        "b": 4,
+        "m": 3,
+        "p": 52,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 19,
+        "b": 10,
+        "m": 9,
+        "p": 58,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 20,
+        "b": 11,
+        "m": 10,
+        "p": 11,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 20,
+        "b": 5,
+        "m": 4,
+        "p": 5,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 21,
+        "b": 6,
+        "m": 5,
+        "p": 18,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 21,
+        "b": 0,
+        "m": 11,
+        "p": 24,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 22,
+        "b": 1,
+        "m": 12,
+        "p": 37,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 22,
+        "b": 7,
+        "m": 6,
+        "p": 31,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 23,
+        "b": 8,
+        "m": 7,
+        "p": 44,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 23,
+        "b": 2,
+        "m": 1,
+        "p": 38,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 24,
+        "b": 3,
+        "m": 2,
+        "p": 51,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 24,
+        "b": 9,
+        "m": 8,
+        "p": 57,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 25,
+        "b": 10,
+        "m": 9,
+        "p": 10,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 25,
+        "b": 4,
+        "m": 3,
+        "p": 4,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 26,
+        "b": 5,
+        "m": 4,
+        "p": 17,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 26,
+        "b": 11,
+        "m": 10,
+        "p": 23,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 27,
+        "b": 0,
+        "m": 11,
+        "p": 36,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 27,
+        "b": 6,
+        "m": 5,
+        "p": 30,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 28,
+        "b": 7,
+        "m": 6,
+        "p": 43,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 28,
+        "b": 1,
+        "m": 12,
+        "p": 49,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 29,
+        "b": 2,
+        "m": 1,
+        "p": 50,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 29,
+        "b": 8,
+        "m": 7,
+        "p": 56,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 30,
+        "b": 9,
+        "m": 8,
+        "p": 9,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 30,
+        "b": 3,
+        "m": 2,
+        "p": 3,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 31,
+        "b": 4,
+        "m": 3,
+        "p": 16,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 31,
+        "b": 10,
+        "m": 9,
+        "p": 22,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 32,
+        "b": 11,
+        "m": 10,
+        "p": 35,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 32,
+        "b": 5,
+        "m": 4,
+        "p": 29,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 33,
+        "b": 6,
+        "m": 5,
+        "p": 42,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 33,
+        "b": 0,
+        "m": 11,
+        "p": 48,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 34,
+        "b": 1,
+        "m": 12,
+        "p": 1,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 34,
+        "b": 7,
+        "m": 6,
+        "p": 55,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 35,
+        "b": 8,
+        "m": 7,
+        "p": 8,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 35,
+        "b": 2,
+        "m": 1,
+        "p": 2,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 36,
+        "b": 3,
+        "m": 2,
+        "p": 15,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 36,
+        "b": 9,
+        "m": 8,
+        "p": 21,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 37,
+        "b": 10,
+        "m": 9,
+        "p": 34,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 37,
+        "b": 4,
+        "m": 3,
+        "p": 28,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 38,
+        "b": 5,
+        "m": 4,
+        "p": 41,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 38,
+        "b": 11,
+        "m": 10,
+        "p": 47,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 39,
+        "b": 0,
+        "m": 11,
+        "p": 0,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 39,
+        "b": 6,
+        "m": 5,
+        "p": 54,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 40,
+        "b": 7,
+        "m": 6,
+        "p": 7,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 40,
+        "b": 1,
+        "m": 12,
+        "p": 13,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 41,
+        "b": 2,
+        "m": 1,
+        "p": 14,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 41,
+        "b": 8,
+        "m": 7,
+        "p": 20,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 42,
+        "b": 9,
+        "m": 8,
+        "p": 33,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 42,
+        "b": 3,
+        "m": 2,
+        "p": 27,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 43,
+        "b": 4,
+        "m": 3,
+        "p": 40,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 43,
+        "b": 10,
+        "m": 9,
+        "p": 46,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 44,
+        "b": 11,
+        "m": 10,
+        "p": 59,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 44,
+        "b": 5,
+        "m": 4,
+        "p": 53,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 45,
+        "b": 6,
+        "m": 5,
+        "p": 6,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 45,
+        "b": 0,
+        "m": 11,
+        "p": 12,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 46,
+        "b": 1,
+        "m": 12,
+        "p": 25,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 46,
+        "b": 7,
+        "m": 6,
+        "p": 19,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 47,
+        "b": 8,
+        "m": 7,
+        "p": 32,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 47,
+        "b": 2,
+        "m": 1,
+        "p": 26,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 48,
+        "b": 3,
+        "m": 2,
+        "p": 39,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 48,
+        "b": 9,
+        "m": 8,
+        "p": 45,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 49,
+        "b": 10,
+        "m": 9,
+        "p": 58,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 49,
+        "b": 4,
+        "m": 3,
+        "p": 52,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 50,
+        "b": 5,
+        "m": 4,
+        "p": 5,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 50,
+        "b": 11,
+        "m": 10,
+        "p": 11,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 51,
+        "b": 0,
+        "m": 11,
+        "p": 24,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 51,
+        "b": 6,
+        "m": 5,
+        "p": 18,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 52,
+        "b": 7,
+        "m": 6,
+        "p": 31,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 52,
+        "b": 1,
+        "m": 12,
+        "p": 37,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 53,
+        "b": 2,
+        "m": 1,
+        "p": 38,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 53,
+        "b": 8,
+        "m": 7,
+        "p": 44,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 54,
+        "b": 9,
+        "m": 8,
+        "p": 57,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 54,
+        "b": 3,
+        "m": 2,
+        "p": 51,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 55,
+        "b": 4,
+        "m": 3,
+        "p": 4,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 55,
+        "b": 10,
+        "m": 9,
+        "p": 10,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 56,
+        "b": 11,
+        "m": 10,
+        "p": 23,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 56,
+        "b": 5,
+        "m": 4,
+        "p": 17,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 57,
+        "b": 6,
+        "m": 5,
+        "p": 30,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 57,
+        "b": 0,
+        "m": 11,
+        "p": 36,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 58,
+        "b": 1,
+        "m": 12,
+        "p": 49,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 58,
+        "b": 7,
+        "m": 6,
+        "p": 43,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": false,
+        "unordered": true
+      },
+      {
+        "y": 59,
+        "b": 8,
+        "m": 7,
+        "p": 56,
+        "kuigang": "罡",
+        "male": "绞",
+        "female": "勾",
+        "same": true,
+        "unordered": true
+      },
+      {
+        "y": 59,
+        "b": 2,
+        "m": 1,
+        "p": 50,
+        "kuigang": "魁",
+        "male": "勾",
+        "female": "绞",
+        "same": true,
+        "unordered": true
+      }
+    ]
+  },
+  "limits": "day-branch vs day-hour is synthetic normalized comparison; not historical input identity"
+}
