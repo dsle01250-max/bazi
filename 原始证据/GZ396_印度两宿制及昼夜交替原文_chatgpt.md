@@ -1,0 +1,6 @@
+# GZ396 原始证据
+前驱 77506ecce2efc68093f0776782482a5ccbb2ff32。已读GZ395研究及凭证，AGENTS关键词检索未见直接旧账，非全库断言。
+1. Michio Yano, The Nakṣatra system of the Atharvaveda-Pariśiṣṭa, JIS28–29 (2016–17), https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_2017_JIT.pdf 实际PDF打开，截图零基2/3/6/7/8（印67/68/71/72/73）均成功。L73–117 SKA牛犊比喻三类、BS4.7以奎始连续6/12/9（去牛）；Yano把三类解释为月过宿长于/等于/短于一日，同时明确不等于实际宿间距。L119–146 SKA第二制六45、五15、牛6、余16个30；L135–141与L282–295讨论胃30→15修复昼夜衔接、牛6→1，属于Yano已有解释，非本轮首见。L253–259 NK四类，图1将牛排在斗女间的边界特殊位；牛另加1须臾，严格连续实际昼夜不因这个插段闭合，本文闭合仅27个常规宿半日状态。L306–314 NK亦有27宿三组，不能全局只28。L231–238 Utpala引Garga大/中/小6/15/6，Brahmagupta类似，未独立查原章；L232 大集经数字传本有讹，下轮可核。L363–373 Pingree1989、Zenba1952书目已定位，未取两者原文；Morrissey未独立核。
+2. BS IV.7 Iyer/Kern等电子译本可对照，https://zodiac.stream/library/brihat-samhita/4-the-moon-s-course/ 搜索段与Yano所列宿名一致；https://vedicpupil.in/library/books/brihat-samhita/chapter-4 搜索段。未逐字校梵刻。NK电子梵文 https://vedicpupil.in/library/books/atharvaveda-parishishta/chapter-1 L566–617（现代整理编号1.13–18，对应Yano NK5.1–7，不锁编号、英语解释）；夜分六常规宿及牛特殊须臾；六十二九另一分类并列。
+3. T1299卷1 https://book.bshf.org.cn/reader/T1299/1 与卷2 https://tripitaka.zensoul.org/T/T1299/2 搜索段明确宽狭、前合/随合/并合与奎起6/12/9；并非新发现历史传播，Yano L159–185已对照SKA/汉译。卷2月为母、宿为犊，概念与时间宽模型区分。
+4. 现代真实月过宿：实际Python Swiss Ephemeris2.10.03 Moshier/Lahiri，2000-01-01至2020-01-01 12UT，6小时初网、Brent根，720? 详研究整理（实得7219根、7218完整间隔），真实星历配现代等分27宿，非古宿界，不拟合。未获得新独立古盘，E4无新增/E5 OPEN。
