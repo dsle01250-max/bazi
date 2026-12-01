@@ -1,0 +1,7 @@
+# GZ421 原始证据及校读
+前驱 7f9b18c20cdfe55b5d9dc6d89378c21ee156c253，实际远读GZ420接续及输出。此轮原始古籍及实验为既有命宫研究增量，不冒称第一次提出日出几何。
+- 三命通会四库卷2 https://zh.wikisource.org/zh-hans/三命通会_(四库全书本)/卷02 论坐命宫；识典国家图书馆藏本 https://www.shidianguji.com/ens/book/NGJ89241199902970167139/chapter/1lvoreq7zrx9y L326–333 电子断句“上起，正月亥上，二月戍…”与示例矛盾。四库识典 https://www.shidianguji.com/book/SK1610/chapter/1kf5v6ol1v50l 同。若将无标点字序读为“从子上起正月，亥上二月，戌三，酉四…”（标点为本轮解释），则例三月戌时加戌、逢卯为卯完全一致。GZ420“正文正月亥”的定读应降级为另一断句竞争；并非已证明每一早刻均如此。原明万历1578影印线索 https://docs.myfate.org/books/sanming-tonghui/ （97.2MB/18.1MB），未取得对应原叶，网页文本不算原刻校勘。原文未明月界（节/中气/朔），不可直接代入现代节月。
+- 袁树珊《命理探源》推命宫法 https://asklingxi.com/en/books/mingli-tanyuan/02-qili/13-tui-minggong 原文子起正月、逆数生月、加生时、顺数卯；另按语“交过中气，即作次月推”且表达存疑。 https://tianjihq.com/zh-CN/learn/books/mingli-tanyuan/2 同。仅若输入节月且过中气进一月，才有A'=J；若朔望月等其他输入则不必然。非证明明代即用中气。
+- 《张果星宗》卷八 https://guolaoxing.com/archives/4920 L296–298 太阳度加生时逢卯安命，以度主为重；后世电子本，未校古刻；https://www.qiwentop.com/yizang/shu-shu/zhang-guo-xing-zong/1/ 另本同语。不能据电子本确定唐张果本人著作，不能把太阳度直接等同真实地平升点。
+- 《神峰通考》国图藏影印本 https://upload.wikimedia.org/wikipedia/commons/6/67/NLC511-027032013020556-10360_神峰通考_第1卷.pdf 本轮实际目读零基12（卷一首页）“逢卯安命，逢酉安身”、卯东方木、酉西方金；明确命身两端，但未指定同一太阳锚，不能默认其身宫必为命宫+6，或等同紫微身宫。电子 https://www.mingyisidao.cn/zh-hant/classics/bazi/神峰通考/ L231–252。馆藏版本年代未核。
+- 倪月培《中西星要》书商所引序 https://www.xinyi.hk/goods-491.html?from=rss 讨论古原躔安命与真实地平升点，明确纬度、季节差，追溯耶律楚材为转引而非直接元文，未取得序原叶。研究者早已指出相关问题；本轮不称首次发现纬度误差。 

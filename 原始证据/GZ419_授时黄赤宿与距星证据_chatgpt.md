@@ -1,0 +1,7 @@
+# GZ419 原证
+前驱 84f1b884fc86e60d34d591cf2c675a238f9d6371。实读GZ418凭证、Python、汇总；本轮在Python真实执行独立重建（归档脚本引用前驱模块以减少重复，未以独立文件形式再执行）。
+- 元史四库卷54 https://zh.wikisource.org/zh-hans/元史_(四庫全書本)/卷054 L208–210/219–242/258–273/288–295，周天365.2575，赤道宿实测，黄道宿由赤道积度黄赤率求。电子箕“一”与东方79.20矛盾，柳黄道分未列，采用公开对照表逐项补足；黄道四方78.12/94.1075/83.95/109.08共365.2575。识典 https://www.shidianguji.com/book/HY2140/chapter/1mbccetsdwetv L253–289/379–387 同样记黄赤道换算与朔弦望日月宿度。未目校元史原刻。
+- 历象考成七政宿度 https://www.shidianguji.com/book/SK1530/chapter/1la1uvjpyqx3d L8 黄道、赤道宿钤分别以恒星对应经度计算，赤道用于日月交食；古宫定宿与今宿历宫的基准变迁另作专题，非本轮已证七政四余全法。
+- 李勇2015《两汉五行志中的日食记录研究》天文学报56(5) p501 https://pmo.cas.cn/xscbw/twxb/xbll/2003_2018/2015_56/2015_56_5/201510/P020151016688105340459.pdf 实看零基10表4，角1950赤经200.625、赤纬−0.733。用本轮1744角星位置回推1950得到200.64182457、−10.89925704，两者赤经近、赤纬差10.166度，故不采用该表作为主要星表；尚不能断言原始错误原因。
+- 采用公开复算项目 https://lhttjdr.github.io/calendar/docs/appendix/checks/6 L293–328 潘鼐表9.1.4 1744距星“今测”RA/Dec 28项固定输入，未独立取得潘书原页/Hipparcos原数据；采用IAU1976岁差、1744 Julian epoch近似、无自行。L625–667 该项目已有同期距星Vondrák模型唐投影0.723 vs 黄经2.242、元0.113 vs2.448古度RMSE（既有结果非本轮发现）。授时黄道精确宽度转录该表，与四库L261–272合计互校。
+- 黄一农《清前期对觜参两宿先后次序的争执》 https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=213516685&knowledgeId=334558958&rtag= L99–100/137–153 唐宋旧距星φ1 Ori/δ Ori，元测+0.05古度理论−0.02。测试替代两星J2000坐标取 https://damodev.csdn.net/69251f823fd22d0453440f1e.html L188–190（个人转载，未对原Hipparcos独立核查）；旧配对仅局部敏感性，不作全套元距星。另 https://lhttjdr.github.io/calendar/docs/astronomy/stars 说明历代体系变化，https://www.kotenmon.com/star/catalog/gen_4.html 元星表线索未完整复核。 
