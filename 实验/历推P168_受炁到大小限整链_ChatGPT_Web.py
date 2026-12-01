@@ -145,7 +145,7 @@ class Checks(unittest.TestCase):
         self.assertEqual(limit_positions("庚",30,10,"BIRTH_YEAR")["minor"],"子")
     def test_P168_G_hypothetical_not_attested(self):
         x=limit_positions("壬",30,10)
-        self.assertEqual((x["element"],x["start"],x["major"],x["within"],x["minor"]),("木","亥","寅",7,"申")
+        self.assertEqual((x["element"],x["start"],x["major"],x["within"],x["minor"]),("木","亥","寅",7,"申"))
         y=limit_positions("壬",30,3)
         self.assertEqual((y["major"],y["within"]),("申",3))
 

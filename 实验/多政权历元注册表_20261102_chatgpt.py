@@ -254,6 +254,13 @@ SHOUSHI_INTERVAL_VARIANTS = (
         "elapsed_years": 819,
         "status": "后世反算采用819年",
     },
+    {
+        "source": "《续通志》历术考验段",
+        "start": "宋大明壬寅（462）",
+        "endpoint": "原文称“距至今”",
+        "elapsed_years": 819,
+        "status": "后世编纂文本同见819；可能承同一计算传统，不能视为独立实测",
+    },
 )
 
 
@@ -289,7 +296,7 @@ def validate_registry() -> None:
     assert by_key("liao_daming").accumulated_years == 51939
     assert by_key("jin_daming_yangji").accumulated_years == 383768657
     assert by_key("jin_daming_zhaozhiwei").accumulated_years == 88639656
-    assert by_key("jin_yelulv_yiwei").status == "未曾行用"
+    assert by_key("jin_yelulv_yiwei").adoption == "未曾行用"
     assert by_key("song_jiyuan").accumulated_years == 28613460
     assert by_key("song_tongtian").accumulated_years == 3830
     assert by_key("xixia_1094").accumulated_years is None
@@ -302,7 +309,7 @@ def validate_registry() -> None:
     assert SHOUSHI_CALIBRATION["measured_solstice_anchors"] == 6
     assert SHOUSHI_CALIBRATION["derived_year_length_days_yuanshi"] == 365.2425
     assert SHOUSHI_CALIBRATION["derived_precession_rate_years_per_degree_yuanshi"] == 66
-    assert tuple(x["elapsed_years"] for x in SHOUSHI_INTERVAL_VARIANTS) == (816, 810, 819)
+    assert tuple(x["elapsed_years"] for x in SHOUSHI_INTERVAL_VARIANTS) == (816, 810, 819, 819)
 
 
 def main() -> None:

@@ -64,11 +64,11 @@ result=dict(
     delta_window_f_advance_x_no_advance=[float(lo),float(hi)],
     difference_minutes=float(gap*1440),
     direct_equation_18hr_in_8400_parts=6300,
-    2024_presentation_caption_18hr_6400_is_inconsistent=True,
     intervals=cases,
     historical_adoption_1018="OPEN",
     same_epoch_time_zero_already_proven=False,
     remote_ci="NOT_RUN"
 )
+result["2024_presentation_caption_18hr_6400_is_inconsistent"] = True
 if __name__=="__main__":
     print(json.dumps(result,ensure_ascii=False,indent=2))

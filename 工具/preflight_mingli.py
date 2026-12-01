@@ -54,19 +54,20 @@ def gate(name, fn):
 
 
 # ── P1 跨实现复算 ───────────────────────────────────────────────
-def p1():
+def p1(kernel_path=None):
     try:
         import ephem
         from skyfield.api import load_file, load
     except Exception as e:
         print('   依赖缺失(%s)⇒ 未测到' % e); return None
     # ★候选回退=惰性保险:de422.bsp 在宿主机器;本候选列表 2026-08-27 宿主追认保留。
-    bsp = None
-    for cand in ('de422.bsp', 'de440.bsp'):
-        p = os.path.join(ENGINE, cand)
-        if os.path.exists(p):
-            bsp = p
-            break
+    bsp = kernel_path
+    if bsp is None:
+        for cand in ('de422.bsp', 'de440.bsp'):
+            p = os.path.join(ENGINE, cand)
+            if os.path.isfile(p):
+                bsp = p
+                break
     if bsp is None:
         print('   de422.bsp/de440.bsp 均不在 ⇒ 未测到'); return None
     print('   使用星历核:%s' % os.path.basename(bsp))
@@ -301,6 +302,8 @@ def p6(memos):
 
 # ── P7 收工三件套(CLAUDE.md §6)────────────────────────────────
 def p7():
+    from research_handoff_codex import HandoffError, inspect
+
     def git(*a):
         return subprocess.run(['git', '-C', REPO] + list(a),
                               capture_output=True, text=True)
@@ -315,6 +318,18 @@ def p7():
         print('   git status 执行失败(exit=%d):%s' % (status_result.returncode, err[:240]))
     print('   git 工作树:%s' % ('干净 ✓' if judge_git(status_result)
                                else '无法确认或有未提交改动 ✗'))
+    try:
+        handoff = inspect(REPO)
+    except HandoffError as exc:
+        print('   GZ 接续检查失败:%s' % exc)
+        return False
+    if handoff is not None:
+        print('   %s → %s（%s）：%s' % (
+            handoff['round'], handoff['next_round'], handoff['snapshot'][:12], handoff['receipt']))
+        if handoff['warning']:
+            print('   ' + handoff['warning'])
+        return judge_git(status_result)
+
     log = io.open(os.path.join(REPO, 'research-log.md'), encoding='utf-8').read()
     st = io.open(os.path.join(REPO, '状态.md'), encoding='utf-8').read()
     def latest_log_entry(text):
@@ -325,22 +340,26 @@ def p7():
     actor, log_date, seq = last if last else ('?', '?', '?')
     print('   research-log 末条:%s %s (%s续) %s' %
           (actor, log_date, seq, '✓' if ok_log else '✗'))
-    def judge_state(state_text):           # ★续号、日期、作者必须共同进入顶部交接块
+    def judge_state(state_text, entry):
+        if entry is None:
+            return False
+        log_actor, date, sequence = entry
         top = state_text[:4000]
-        marker = '%s续' % seq
+        marker = '%s续' % sequence
         at = top.find(marker)
         if at < 0:
             return False
         block = top[max(0, at - 240):at + len(marker) + 240]
-        return log_date in block and actor in block
-    in_state = judge_state(st)
+        return date in block and log_actor in block
+    in_state = judge_state(st, last)
     print('   状态.md 顶部指针含该续号:%s' % ('✓' if in_state else '✗ 指针落后'))
-    neg = judge_state('（空的假状态文本）')
-    partial = judge_state('顶部指针:%s续,但作者日期缺失。' % seq)
-    pos = judge_state('顶部指针:%s续 %s %s。' % (seq, log_date, actor))
+    control = ('Codex', '2026-08-11', '八三')
+    neg = judge_state('（空的假状态文本）', control)
+    partial = judge_state('顶部指针:八三续,但作者日期缺失。', control)
+    pos = judge_state('顶部指针:八三续 2026-08-11 Codex。', control)
     print('   ★翻面canary(走同一 judge_state):假空 ⇒ %s·仅续号 ⇒ %s(均应 False)·完整身份 ⇒ %s(应 True)'
           % (neg, partial, pos))
-    if neg or partial or not pos:
+    if neg or partial or not pos or judge_state('顶部指针:?续', None):
         print('   ✗ canary 失败'); return False
     # Git canary must exercise the same judge_git path. An execution failure with
     # empty stdout is NOT a clean tree; this was previously a vacuous green.
@@ -409,15 +428,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--memo', nargs='*', default=[],
                     help='本次结论文本(备忘/短文),供 P5/P6 扫描')
+    ap.add_argument('--ephemeris', help='P1 使用的本地 JPL 星历核路径')
     a = ap.parse_args()
+    if a.ephemeris and not os.path.isfile(a.ephemeris):
+        ap.error('--ephemeris 文件不存在：' + a.ephemeris)
     memos = []
     for m in a.memo:
-        memos.extend(glob.glob(m))
+        matches = [path for path in glob.glob(m) if os.path.isfile(path)]
+        if not matches:
+            ap.error('--memo 未匹配到文件：' + m)
+        memos.extend(matches)
     print('█' * 70)
     print('  过闸(命理项目版) —— 八道机械闸 · 每道配翻面 canary')
     print('  扫描文本:%s' % (', '.join(os.path.basename(m) for m in memos) or '(未指定)'))
     print('█' * 70)
-    gate('P1 跨实现复算(pyephem vs DE422)', p1)
+    gate('P1 跨实现复算(pyephem vs JPL 星历)', lambda: p1(a.ephemeris))
     gate('P2 分类计数闭合', p2)
     gate('P3 零结果注入式 canary', p3)
     gate('P4 结构零具名', p4)
