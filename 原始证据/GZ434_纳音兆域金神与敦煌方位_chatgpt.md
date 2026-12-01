@@ -1,0 +1,7 @@
+# GZ434 证据登记
+2026-12-02｜前驱 f8c0b919c6be8d3083b19a0ee402a0bc49cee1d8。
+- E2 《重校正地理新书》第3册PDF第31页检索抽取 https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC892-411999013107-101999_重校正地理新書_第3冊.pdf#page=31 ，明确先年后月及另卜兆域太岁纳音与姓相生。整PDF打开16,854,157字节超限，未取得原影；卷次具体页界待校，不以摘要确定版本。铁颜颜2023文章 https://www.sohu.com/a/719077005_121687419 亦述该规则，不是独立原典。
+- E2 《茔原总录》卷三 https://www.shidianguji.com/book/NGJ892003026777118836/chapter/1lngxp3uny8sm L10–14、40–69，沿GZ433四姓正杀、羽缺，角甲辰条件校读；五龙胎忌宫乙卯乙亥乙未、商丙寅丙午丙戌、角辛酉辛巳辛丑、徵壬子壬申壬辰，首尾OCR姓名残缺但组内干支可辨，商/徵支字按三合规范，羽未裁。L61–65支干俱克、德神不胜。卷十 https://www.shidianguji.com/zh/book/CADAL02094296/chapter/1lb2rq3mvclqy L224–230 宫正杀同组。
+- E2 《三命通会》金神 https://www.shidianguji.com/book/SK1610/chapter/1kf5v7gd68mx5 L6，六甲日三时，六己日亦作金神，电子本已已/巳巳依合法干支及甲己日起甲子规范为己巳；火局等另为条件，不混同墓杀。宫大墓三干支同集合，非历史传承证明。
+- E2 《景祐六壬神定经》上卷 https://www.diancangwang.cn/xuanxuewushu/44c81407488e/393205032ab7.html L334–349，金神三杀：四孟酉、四仲巳、四季丑；另有年月三杀，二者分开。ctext链接https://ctext.org/wiki.pl?chapter=1897245&if=en&remap=gb打开403。国图PDF第25页搜索索引 https://upload.wikimedia.org/wikipedia/commons/3/39/NLC511-023031404036960-39139_景祐六王神定經及其他一種.pdf#page=25 未核原影。
+- E2 P.Ch.3647《葬经》识典 https://www.shidianguji.com/zh/book/PC3647/chapter/1lkmqracy97hu L6；日本论文《敦煌文書ペリオ3647文書の術数と訳注》 https://hyogo-u.repo.nii.ac.jp/record/871/files/AA112829850090002.pdf L208–221、251–262、287–309，四方对宫三合禁忌、五姓墓位、先姓再喪主年命再日时。PDF截图零基4/5报429，依电子译注非原墨；行年不等于出生年，具体算法暂不裁。馆藏入口 https://cave17.e-dunhuang.com/item/FRA.BNF.Pel%403647%40WX.Chs.html 已打开目录，不当原图核验。

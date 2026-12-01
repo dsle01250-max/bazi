@@ -1,0 +1,415 @@
+{
+  "phase": [
+    {
+      "s": "宫",
+      "gN": "木",
+      "elements": [
+        "金",
+        "木",
+        "金"
+      ],
+      "relative": "131",
+      "relativeToGrave": "303",
+      "matching": [
+        1
+      ],
+      "gmatching": [
+        1
+      ],
+      "ratWindow": [
+        0
+      ],
+      "tigerWindow": [],
+      "offset": 0
+    },
+    {
+      "s": "商",
+      "gN": "土",
+      "elements": [
+        "金",
+        "木",
+        "金"
+      ],
+      "relative": "020",
+      "relativeToGrave": "131",
+      "matching": [
+        30
+      ],
+      "gmatching": [
+        30
+      ],
+      "ratWindow": [],
+      "tigerWindow": [],
+      "offset": 29
+    },
+    {
+      "s": "角",
+      "gN": "金",
+      "elements": [
+        "火",
+        "土",
+        "火"
+      ],
+      "relative": "121",
+      "relativeToGrave": "343",
+      "matching": [
+        32
+      ],
+      "gmatching": [
+        32
+      ],
+      "ratWindow": [],
+      "tigerWindow": [],
+      "offset": 31
+    },
+    {
+      "s": "徵",
+      "gN": "土",
+      "elements": [
+        "土",
+        "木",
+        "金"
+      ],
+      "relative": "142",
+      "relativeToGrave": "031",
+      "matching": [
+        23
+      ],
+      "gmatching": [
+        23
+      ],
+      "ratWindow": [],
+      "tigerWindow": [],
+      "offset": 22
+    }
+  ],
+  "newGrave": [
+    {
+      "s": "宫",
+      "strict": 12,
+      "symmetric": 24,
+      "withSame": 36,
+      "strictByBranch": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "coarseLarge": 15,
+      "strictAndLarge": 3,
+      "exactAndStrict": [],
+      "strictAndLargeIsStride4": false,
+      "strictAndLargeIndices": [
+        25,
+        33,
+        41
+      ]
+    },
+    {
+      "s": "商",
+      "strict": 12,
+      "symmetric": 24,
+      "withSame": 36,
+      "strictByBranch": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "coarseLarge": 15,
+      "strictAndLarge": 3,
+      "exactAndStrict": [],
+      "strictAndLargeIsStride4": false,
+      "strictAndLargeIndices": [
+        6,
+        14,
+        22
+      ]
+    },
+    {
+      "s": "角",
+      "strict": 12,
+      "symmetric": 24,
+      "withSame": 36,
+      "strictByBranch": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "coarseLarge": 15,
+      "strictAndLarge": 3,
+      "exactAndStrict": [],
+      "strictAndLargeIsStride4": false,
+      "strictAndLargeIndices": [
+        12,
+        20,
+        28
+      ]
+    },
+    {
+      "s": "徵",
+      "strict": 12,
+      "symmetric": 24,
+      "withSame": 36,
+      "strictByBranch": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "coarseLarge": 15,
+      "strictAndLarge": 3,
+      "exactAndStrict": [
+        27
+      ],
+      "strictAndLargeIsStride4": false,
+      "strictAndLargeIndices": [
+        19,
+        27,
+        35
+      ]
+    },
+    {
+      "s": "羽",
+      "strict": 12,
+      "symmetric": 24,
+      "withSame": 36,
+      "strictByBranch": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "coarseLarge": 15,
+      "strictAndLarge": 3,
+      "exactAndStrict": null,
+      "strictAndLargeIsStride4": false,
+      "strictAndLargeIndices": [
+        1,
+        9,
+        17
+      ]
+    }
+  ],
+  "direction": [
+    {
+      "d": "东",
+      "e": "木",
+      "opposite": [
+        1,
+        5,
+        9
+      ],
+      "incoming": [
+        1,
+        5,
+        9
+      ],
+      "outgoing": [],
+      "observed": [
+        1,
+        5,
+        9
+      ],
+      "oppMatch": true,
+      "incomingMatch": true,
+      "outgoingMatch": false
+    },
+    {
+      "d": "南",
+      "e": "火",
+      "opposite": [
+        0,
+        4,
+        8
+      ],
+      "incoming": [
+        0,
+        4,
+        8
+      ],
+      "outgoing": [
+        1,
+        5,
+        9
+      ],
+      "observed": [
+        0,
+        4,
+        8
+      ],
+      "oppMatch": true,
+      "incomingMatch": true,
+      "outgoingMatch": false
+    },
+    {
+      "d": "西",
+      "e": "金",
+      "opposite": [
+        3,
+        7,
+        11
+      ],
+      "incoming": [
+        2,
+        6,
+        10
+      ],
+      "outgoing": [
+        3,
+        7,
+        11
+      ],
+      "observed": [
+        3,
+        7,
+        11
+      ],
+      "oppMatch": true,
+      "incomingMatch": false,
+      "outgoingMatch": true
+    },
+    {
+      "d": "北",
+      "e": "水",
+      "opposite": [
+        2,
+        6,
+        10
+      ],
+      "incoming": [],
+      "outgoing": [
+        2,
+        6,
+        10
+      ],
+      "observed": [
+        2,
+        6,
+        10
+      ],
+      "oppMatch": true,
+      "incomingMatch": false,
+      "outgoingMatch": true
+    }
+  ],
+  "fetus": [
+    {
+      "s": "宫",
+      "obs": [
+        "乙卯",
+        "乙亥",
+        "乙未"
+      ],
+      "pred": [
+        "乙亥",
+        "乙未",
+        "乙卯"
+      ],
+      "match": true,
+      "overlapWithZhengSha": 0
+    },
+    {
+      "s": "商",
+      "obs": [
+        "丙寅",
+        "丙午",
+        "丙戌"
+      ],
+      "pred": [
+        "丙寅",
+        "丙戌",
+        "丙午"
+      ],
+      "match": true,
+      "overlapWithZhengSha": 0
+    },
+    {
+      "s": "角",
+      "obs": [
+        "辛酉",
+        "辛巳",
+        "辛丑"
+      ],
+      "pred": [
+        "辛巳",
+        "辛丑",
+        "辛酉"
+      ],
+      "match": true,
+      "overlapWithZhengSha": 0
+    },
+    {
+      "s": "徵",
+      "obs": [
+        "壬子",
+        "壬申",
+        "壬辰"
+      ],
+      "pred": [
+        "壬申",
+        "壬辰",
+        "壬子"
+      ],
+      "match": true,
+      "overlapWithZhengSha": 0
+    }
+  ],
+  "branchNayinKeys": 60,
+  "signatureCounts": [
+    15,
+    15,
+    15,
+    15
+  ],
+  "gold": {
+    "prototype": [
+      1,
+      5,
+      9
+    ],
+    "match": 1
+  },
+  "scope": "new grave 相生 strict incoming vs symmetric vs same inclusive; directional opposite independent from incoming/outgoing; signatures post hoc not predictions"
+}
