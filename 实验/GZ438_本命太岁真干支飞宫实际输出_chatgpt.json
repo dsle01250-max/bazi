@@ -1,0 +1,1331 @@
+{
+  "examples": [
+    {
+      "base": "甲子",
+      "anchor": "乙丑",
+      "target": "丙寅",
+      "expected": 6,
+      "exact": 6,
+      "branch": 6
+    },
+    {
+      "base": "甲子",
+      "anchor": "乙丑",
+      "target": "辛未",
+      "expected": 2,
+      "exact": 2,
+      "branch": 2
+    },
+    {
+      "base": "甲子",
+      "anchor": "乙丑",
+      "target": "丁丑",
+      "expected": 8,
+      "exact": 8,
+      "branch": 5
+    },
+    {
+      "base": "甲子",
+      "anchor": "丁卯",
+      "target": "丙寅",
+      "expected": 1,
+      "exact": 1,
+      "branch": 7
+    },
+    {
+      "base": "乙丑",
+      "anchor": "己卯",
+      "target": "丁亥",
+      "expected": 4,
+      "exact": 4,
+      "branch": 4
+    },
+    {
+      "base": "乙丑",
+      "anchor": "庚辰",
+      "target": "己卯",
+      "expected": 1,
+      "exact": 1,
+      "branch": 7
+    },
+    {
+      "base": "乙丑",
+      "anchor": "庚辰",
+      "target": "丁亥",
+      "expected": 3,
+      "exact": 3,
+      "branch": 3
+    },
+    {
+      "base": "乙丑",
+      "anchor": "癸未",
+      "target": "甲申",
+      "expected": 6,
+      "exact": 6,
+      "branch": 6
+    },
+    {
+      "base": "乙丑",
+      "anchor": "癸未",
+      "target": "戊子",
+      "expected": 1,
+      "exact": 1,
+      "branch": 1
+    }
+  ],
+  "branchExamples": [
+    {
+      "a": "卯",
+      "t": "寅",
+      "expected": 7,
+      "actual": 7
+    },
+    {
+      "a": "卯",
+      "t": "卯",
+      "expected": 5,
+      "actual": 5
+    },
+    {
+      "a": "卯",
+      "t": "亥",
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "a": "辰",
+      "t": "卯",
+      "expected": 7,
+      "actual": 7
+    },
+    {
+      "a": "辰",
+      "t": "亥",
+      "expected": 3,
+      "actual": 3
+    }
+  ],
+  "domain": {
+    "n": 2880,
+    "same": 1536,
+    "different": 1344,
+    "diffs": {
+      "0": 1536,
+      "1": 0,
+      "2": 0,
+      "3": 1344,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "1830",
+      "birth": "己巳",
+      "pillars": "庚寅 乙酉 己丑 甲子",
+      "sit": "酉",
+      "face": "卯",
+      "scope": [
+        7,
+        3,
+        5
+      ],
+      "reported": [
+        "贵",
+        "三合"
+      ],
+      "execution": "day_and_sit",
+      "natal": [
+        {
+          "tag": "禄",
+          "branch": "午",
+          "true": "庚午",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 9,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "亥",
+          "true": "乙亥",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 5,
+          "arrival": true,
+          "branchArrival": true
+        },
+        {
+          "tag": "阳贵",
+          "branch": "子",
+          "true": "丙子",
+          "direct": [
+            "甲子"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 6,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "申",
+          "true": "壬申",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 2,
+          "branchFly": 2,
+          "arrival": false,
+          "branchArrival": false
+        }
+      ],
+      "annual": [
+        {
+          "tag": "禄",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [],
+          "full": [],
+          "reverse": [
+            "甲子"
+          ],
+          "fly": 1,
+          "branchFly": 7,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "马",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [],
+          "full": [],
+          "reverse": [
+            "甲子"
+          ],
+          "fly": 1,
+          "branchFly": 7,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "阳贵",
+          "branch": "丑",
+          "true": "己丑",
+          "direct": [
+            "己丑"
+          ],
+          "full": [
+            "己丑"
+          ],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 9,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "未",
+          "true": "癸未",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        }
+      ],
+      "natalSummary": {
+        "direct": [
+          "阳贵"
+        ],
+        "full": [],
+        "reverse": [],
+        "fly": [
+          "马"
+        ],
+        "branchFly": [
+          "马"
+        ]
+      },
+      "annualSummary": {
+        "direct": [
+          "阳贵"
+        ],
+        "full": [
+          "阳贵"
+        ],
+        "reverse": [
+          "禄",
+          "马"
+        ],
+        "fly": [],
+        "branchFly": [
+          "禄",
+          "马"
+        ]
+      },
+      "heavenEarthJoin": [],
+      "conditionalCorrection": null
+    },
+    {
+      "id": "1835初择",
+      "birth": "庚戌",
+      "pillars": "乙未 辛巳 乙卯 甲申",
+      "sit": "甲",
+      "face": "庚",
+      "scope": [
+        3,
+        7,
+        5
+      ],
+      "reported": [
+        "禄",
+        "马",
+        "贵"
+      ],
+      "execution": "proposal",
+      "natal": [
+        {
+          "tag": "禄",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "甲申"
+          ],
+          "full": [
+            "甲申"
+          ],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "甲申"
+          ],
+          "full": [
+            "甲申"
+          ],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阳贵",
+          "branch": "丑",
+          "true": "己丑",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 2,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "未",
+          "true": "癸未",
+          "direct": [
+            "乙未"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 8,
+          "branchFly": 5,
+          "arrival": false,
+          "branchArrival": true
+        }
+      ],
+      "annual": [
+        {
+          "tag": "禄",
+          "branch": "卯",
+          "true": "己卯",
+          "direct": [
+            "乙卯"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "巳",
+          "true": "辛巳",
+          "direct": [
+            "辛巳"
+          ],
+          "full": [
+            "辛巳"
+          ],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 5,
+          "arrival": true,
+          "branchArrival": true
+        },
+        {
+          "tag": "阳贵",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "甲申"
+          ],
+          "full": [
+            "甲申"
+          ],
+          "reverse": [
+            "甲申"
+          ],
+          "fly": 8,
+          "branchFly": 8,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "子",
+          "true": "戊子",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 3,
+          "branchFly": 3,
+          "arrival": true,
+          "branchArrival": true
+        }
+      ],
+      "natalSummary": {
+        "direct": [
+          "禄",
+          "马",
+          "阴贵"
+        ],
+        "full": [
+          "禄",
+          "马"
+        ],
+        "reverse": [],
+        "fly": [
+          "阳贵"
+        ],
+        "branchFly": [
+          "阴贵"
+        ]
+      },
+      "annualSummary": {
+        "direct": [
+          "禄",
+          "马",
+          "阳贵"
+        ],
+        "full": [
+          "马",
+          "阳贵"
+        ],
+        "reverse": [
+          "阳贵"
+        ],
+        "fly": [
+          "马",
+          "阴贵"
+        ],
+        "branchFly": [
+          "马",
+          "阴贵"
+        ]
+      },
+      "heavenEarthJoin": [
+        "乙卯"
+      ],
+      "conditionalCorrection": null
+    },
+    {
+      "id": "1835改山同日",
+      "birth": "庚戌",
+      "pillars": "乙未 辛巳 乙卯 甲申",
+      "sit": "乙",
+      "face": "辛",
+      "scope": [
+        3,
+        7,
+        5
+      ],
+      "reported": [
+        "禄",
+        "马",
+        "贵"
+      ],
+      "execution": "proposal",
+      "natal": [
+        {
+          "tag": "禄",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "甲申"
+          ],
+          "full": [
+            "甲申"
+          ],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "甲申"
+          ],
+          "full": [
+            "甲申"
+          ],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阳贵",
+          "branch": "丑",
+          "true": "己丑",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 2,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "未",
+          "true": "癸未",
+          "direct": [
+            "乙未"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 8,
+          "branchFly": 5,
+          "arrival": false,
+          "branchArrival": true
+        }
+      ],
+      "annual": [
+        {
+          "tag": "禄",
+          "branch": "卯",
+          "true": "己卯",
+          "direct": [
+            "乙卯"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "巳",
+          "true": "辛巳",
+          "direct": [
+            "辛巳"
+          ],
+          "full": [
+            "辛巳"
+          ],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 5,
+          "arrival": true,
+          "branchArrival": true
+        },
+        {
+          "tag": "阳贵",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "甲申"
+          ],
+          "full": [
+            "甲申"
+          ],
+          "reverse": [
+            "甲申"
+          ],
+          "fly": 8,
+          "branchFly": 8,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "子",
+          "true": "戊子",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 3,
+          "branchFly": 3,
+          "arrival": true,
+          "branchArrival": true
+        }
+      ],
+      "natalSummary": {
+        "direct": [
+          "禄",
+          "马",
+          "阴贵"
+        ],
+        "full": [
+          "禄",
+          "马"
+        ],
+        "reverse": [],
+        "fly": [
+          "阳贵"
+        ],
+        "branchFly": [
+          "阴贵"
+        ]
+      },
+      "annualSummary": {
+        "direct": [
+          "禄",
+          "马",
+          "阳贵"
+        ],
+        "full": [
+          "马",
+          "阳贵"
+        ],
+        "reverse": [
+          "阳贵"
+        ],
+        "fly": [
+          "马",
+          "阴贵"
+        ],
+        "branchFly": [
+          "马",
+          "阴贵"
+        ]
+      },
+      "heavenEarthJoin": [
+        "乙卯"
+      ],
+      "conditionalCorrection": null
+    },
+    {
+      "id": "1835后改日",
+      "birth": "庚戌",
+      "pillars": "乙未 辛巳 戊申 乙未",
+      "sit": "乙",
+      "face": "辛",
+      "scope": [
+        3,
+        7,
+        5
+      ],
+      "reported": [
+        "禄",
+        "马",
+        "贵"
+      ],
+      "execution": "day_and_sit",
+      "natal": [
+        {
+          "tag": "禄",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "戊申"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "戊申"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阳贵",
+          "branch": "丑",
+          "true": "己丑",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 2,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "未",
+          "true": "癸未",
+          "direct": [
+            "乙未",
+            "乙未"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 8,
+          "branchFly": 5,
+          "arrival": false,
+          "branchArrival": true
+        }
+      ],
+      "annual": [
+        {
+          "tag": "禄",
+          "branch": "卯",
+          "true": "己卯",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "巳",
+          "true": "辛巳",
+          "direct": [
+            "辛巳"
+          ],
+          "full": [
+            "辛巳"
+          ],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 5,
+          "arrival": true,
+          "branchArrival": true
+        },
+        {
+          "tag": "阳贵",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "戊申"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 8,
+          "branchFly": 8,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "子",
+          "true": "戊子",
+          "direct": [],
+          "full": [],
+          "reverse": [
+            "戊申"
+          ],
+          "fly": 3,
+          "branchFly": 3,
+          "arrival": true,
+          "branchArrival": true
+        }
+      ],
+      "natalSummary": {
+        "direct": [
+          "禄",
+          "马",
+          "阴贵"
+        ],
+        "full": [],
+        "reverse": [],
+        "fly": [
+          "阳贵"
+        ],
+        "branchFly": [
+          "阴贵"
+        ]
+      },
+      "annualSummary": {
+        "direct": [
+          "马",
+          "阳贵"
+        ],
+        "full": [
+          "马"
+        ],
+        "reverse": [
+          "阴贵"
+        ],
+        "fly": [
+          "马",
+          "阴贵"
+        ],
+        "branchFly": [
+          "马",
+          "阴贵"
+        ]
+      },
+      "heavenEarthJoin": [],
+      "conditionalCorrection": {
+        "candidate": "乙卯",
+        "heavenEarthJoin": true
+      }
+    },
+    {
+      "id": "1849",
+      "birth": "丁亥",
+      "pillars": "己酉 丙子 壬辰 辛丑",
+      "sit": "酉",
+      "face": "卯",
+      "scope": [
+        7,
+        3,
+        5
+      ],
+      "reported": [
+        "贵",
+        "禄"
+      ],
+      "execution": "named_lunar_day_and_sit",
+      "natal": [
+        {
+          "tag": "禄",
+          "branch": "午",
+          "true": "丙午",
+          "direct": [],
+          "full": [],
+          "reverse": [
+            "壬辰"
+          ],
+          "fly": 8,
+          "branchFly": 5,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "马",
+          "branch": "巳",
+          "true": "乙巳",
+          "direct": [],
+          "full": [],
+          "reverse": [
+            "己酉",
+            "辛丑"
+          ],
+          "fly": 7,
+          "branchFly": 4,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "阳贵",
+          "branch": "亥",
+          "true": "辛亥",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 7,
+          "branchFly": 7,
+          "arrival": true,
+          "branchArrival": true
+        },
+        {
+          "tag": "阴贵",
+          "branch": "酉",
+          "true": "己酉",
+          "direct": [
+            "己酉"
+          ],
+          "full": [
+            "己酉"
+          ],
+          "reverse": [
+            "丙子"
+          ],
+          "fly": 5,
+          "branchFly": 5,
+          "arrival": true,
+          "branchArrival": true
+        }
+      ],
+      "annual": [
+        {
+          "tag": "禄",
+          "branch": "午",
+          "true": "庚午",
+          "direct": [],
+          "full": [],
+          "reverse": [
+            "辛丑"
+          ],
+          "fly": 5,
+          "branchFly": 2,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "亥",
+          "true": "乙亥",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 1,
+          "branchFly": 7,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "阳贵",
+          "branch": "子",
+          "true": "丙子",
+          "direct": [
+            "丙子"
+          ],
+          "full": [
+            "丙子"
+          ],
+          "reverse": [
+            "丙子"
+          ],
+          "fly": 5,
+          "branchFly": 5,
+          "arrival": true,
+          "branchArrival": true
+        },
+        {
+          "tag": "阴贵",
+          "branch": "申",
+          "true": "壬申",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 7,
+          "branchFly": 4,
+          "arrival": true,
+          "branchArrival": false
+        }
+      ],
+      "natalSummary": {
+        "direct": [
+          "阴贵"
+        ],
+        "full": [
+          "阴贵"
+        ],
+        "reverse": [
+          "禄",
+          "马",
+          "阴贵"
+        ],
+        "fly": [
+          "马",
+          "阳贵",
+          "阴贵"
+        ],
+        "branchFly": [
+          "禄",
+          "阳贵",
+          "阴贵"
+        ]
+      },
+      "annualSummary": {
+        "direct": [
+          "阳贵"
+        ],
+        "full": [
+          "阳贵"
+        ],
+        "reverse": [
+          "禄",
+          "阳贵"
+        ],
+        "fly": [
+          "禄",
+          "阳贵",
+          "阴贵"
+        ],
+        "branchFly": [
+          "马",
+          "阳贵"
+        ]
+      },
+      "heavenEarthJoin": [],
+      "conditionalCorrection": null
+    },
+    {
+      "id": "1856",
+      "birth": "庚戌",
+      "pillars": "丙辰 己亥 乙未 甲申",
+      "sit": "子",
+      "face": "午",
+      "scope": [
+        1,
+        9,
+        5
+      ],
+      "reported": [
+        "贵",
+        "禄"
+      ],
+      "execution": "named_lunar_day_and_sit",
+      "natal": [
+        {
+          "tag": "禄",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "甲申"
+          ],
+          "full": [
+            "甲申"
+          ],
+          "reverse": [],
+          "fly": 6,
+          "branchFly": 9,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "马",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [
+            "甲申"
+          ],
+          "full": [
+            "甲申"
+          ],
+          "reverse": [],
+          "fly": 6,
+          "branchFly": 9,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "阳贵",
+          "branch": "丑",
+          "true": "己丑",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 2,
+          "branchFly": 5,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "阴贵",
+          "branch": "未",
+          "true": "癸未",
+          "direct": [
+            "乙未"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 8,
+          "arrival": true,
+          "branchArrival": false
+        }
+      ],
+      "annual": [
+        {
+          "tag": "禄",
+          "branch": "巳",
+          "true": "癸巳",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 2,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "寅",
+          "true": "庚寅",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 2,
+          "branchFly": 8,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阳贵",
+          "branch": "酉",
+          "true": "丁酉",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 9,
+          "branchFly": 6,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "亥",
+          "true": "己亥",
+          "direct": [
+            "己亥"
+          ],
+          "full": [
+            "己亥"
+          ],
+          "reverse": [],
+          "fly": 5,
+          "branchFly": 5,
+          "arrival": true,
+          "branchArrival": true
+        }
+      ],
+      "natalSummary": {
+        "direct": [
+          "禄",
+          "马",
+          "阴贵"
+        ],
+        "full": [
+          "禄",
+          "马"
+        ],
+        "reverse": [],
+        "fly": [
+          "阴贵"
+        ],
+        "branchFly": [
+          "禄",
+          "马",
+          "阳贵"
+        ]
+      },
+      "annualSummary": {
+        "direct": [
+          "阴贵"
+        ],
+        "full": [
+          "阴贵"
+        ],
+        "reverse": [],
+        "fly": [
+          "禄",
+          "阳贵",
+          "阴贵"
+        ],
+        "branchFly": [
+          "阴贵"
+        ]
+      },
+      "heavenEarthJoin": [],
+      "conditionalCorrection": null
+    },
+    {
+      "id": "1863",
+      "birth": "庚寅",
+      "pillars": "癸亥 戊午 癸丑 甲寅",
+      "sit": "壬",
+      "face": "丙",
+      "scope": [
+        1,
+        9,
+        5
+      ],
+      "reported": [
+        "贵"
+      ],
+      "execution": "unverified",
+      "natal": [
+        {
+          "tag": "禄",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [],
+          "full": [],
+          "reverse": [
+            "甲寅"
+          ],
+          "fly": 8,
+          "branchFly": 5,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "马",
+          "branch": "申",
+          "true": "甲申",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 8,
+          "branchFly": 5,
+          "arrival": false,
+          "branchArrival": true
+        },
+        {
+          "tag": "阳贵",
+          "branch": "丑",
+          "true": "己丑",
+          "direct": [
+            "癸丑"
+          ],
+          "full": [],
+          "reverse": [],
+          "fly": 4,
+          "branchFly": 7,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "未",
+          "true": "癸未",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 7,
+          "branchFly": 4,
+          "arrival": false,
+          "branchArrival": false
+        }
+      ],
+      "annual": [
+        {
+          "tag": "禄",
+          "branch": "子",
+          "true": "甲子",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 2,
+          "branchFly": 2,
+          "arrival": false,
+          "branchArrival": false
+        },
+        {
+          "tag": "马",
+          "branch": "巳",
+          "true": "丁巳",
+          "direct": [],
+          "full": [],
+          "reverse": [
+            "癸丑"
+          ],
+          "fly": 1,
+          "branchFly": 7,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "阳贵",
+          "branch": "巳",
+          "true": "丁巳",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 1,
+          "branchFly": 7,
+          "arrival": true,
+          "branchArrival": false
+        },
+        {
+          "tag": "阴贵",
+          "branch": "卯",
+          "true": "乙卯",
+          "direct": [],
+          "full": [],
+          "reverse": [],
+          "fly": 8,
+          "branchFly": 5,
+          "arrival": false,
+          "branchArrival": true
+        }
+      ],
+      "natalSummary": {
+        "direct": [
+          "阳贵"
+        ],
+        "full": [],
+        "reverse": [
+          "禄"
+        ],
+        "fly": [],
+        "branchFly": [
+          "禄",
+          "马"
+        ]
+      },
+      "annualSummary": {
+        "direct": [],
+        "full": [],
+        "reverse": [
+          "马"
+        ],
+        "fly": [
+          "马",
+          "阳贵"
+        ],
+        "branchFly": [
+          "阴贵"
+        ]
+      },
+      "heavenEarthJoin": [],
+      "conditionalCorrection": null
+    }
+  ],
+  "notes": "both noble branches retained; sit/facing/center candidate scope, not unique verified arrival; 1835 raw anomaly retained; no absolute solar-term verification"
+}
