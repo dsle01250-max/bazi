@@ -1,0 +1,8 @@
+# GZ439 证据登记
+前驱 d6da7d0155187f00f3004ddfb5693aae5ff1c189。2026-12-02。
+- E2 《协纪辨方书》卷2 https://www.shidianguji.com/book/SK1619/chapter/1l9llp3chybky 及 https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷02 ，24山、正五行、双山（三合、格龙/消砂纳水，中缝针差15度、相对正针±7.5度）、洪范五行，原文己/巳按合法山名巳。洪范正运一词在下述中国文献与朝鲜档案含义不同。
+- E2 同卷墓龙变运 https://www.shidianguji.com/zh/book/SK1619/chapter/1l9llp3fvhhyg L8–63 20格（5年干组×4墓），https://www.shidianguji.com/zh/book/SK1619/chapter/1l9llp3fvhulk L7–9 冬至起算与七政同义、丑金墓冬至后重变、仅新建新墓而非附葬、24节气配山。不得从后世解释倒推唐宋来源。
+- E2 《承政院日记》1830 https://wk.100ke.info/zh/承政院日記/純祖/三十年/六月 延庆墓酉坐洪正运丁丑水、八月初四己丑、月乙酉；1835初择 https://wk.100ke.info/wiki/承政院日記/憲宗/卽位年/十二月 甲山洪庚辰金正癸未木、四月廿六乙卯、太阳照坐；改择 https://wk.100ke.info/zh-hant/承政院日記/憲宗/元年/三月 乙山洪丙戌土正癸未木、四月十九戊申、月辛巳、乙未水异文保留；1849 https://wk.100ke.info/zh/承政院日記/哲宗/卽位年/七月 择日原称肅陵、酉山洪正乙丑金、十月廿八壬辰、丙子月；1856 https://zh.wikisource.org/zh-hant/承政院日記/哲宗/七年/二月 子山洪正壬辰水、十月十一乙未、己亥月；1864新增 https://zh.wikisource.org/zh-hant/承政院日記/高宗/卽位年/十二月 睿陵预择甲子年子山洪正戊辰木。六行方案，1835同一事件相关，非六个独立陵墓。搜索摘录/电子文本，未核原墨。
+- E2 实际执行志文：1830 https://zh.wikisource.org/wiki/綏陵誌狀 （延庆墓，八月初四己丑）；1835 https://zh.wikisource.org/wiki/仁陵誌狀 （四月十九戊申）；1849 https://zh.wikisource.org/zh/列聖誌狀通紀/卷二十八 L204 十月廿八壬辰葬宪宗于景陵（GZ438肅陵为择案原称，实际景陵，非简单抄误，分阶段）；1856 https://zh.wikisource.org/zh-hans/列圣志状通纪/卷二十五 L300–304 十月十一乙未、子坐，新增日柱独立文献确认。时辰无独立核验。
+- E1 历日算法：korean_lunar_calendar 0.3.1，https://github.com/usingsky/korean_lunar_calendar_py ，作者称遵循KARI标准，非本轮查询官方19世纪原历；Swiss Ephemeris 2.10.03 Moshier地心视太阳黄经（默认视黄道），首尔经度126.98°近似地方平太阳日0/12/24时，非历史钟制考证。JDN+49 mod60为已知校准常数非新推导。四例均非闰月、且年首边界之外。
+- E2 后续太阳照山：《协纪辨方书》卷33 https://eluc.app/read/KR3g0051/33 ，要求以台历日躔宫度为准，明星日月、金水照山向与补龙为不同模块，另卷7 https://zh.wikisource.org/zh-hant/欽定協紀辨方書_(四庫全書本)/卷07 24时、月将加时及双山接口。GZ440 冻结太阳宫度/对照月将/24山方向，未作太阳照山具体模型裁定。
