@@ -1,0 +1,9 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I47.daily.prefix,YES,YES,YES,YES,E2电子及E1恒等,PARTIAL,整数日N-1
+I47.daily.denominator,YES,YES,YES,YES,E2电子,PARTIAL,错N全357失配
+I47.daily.fraction,YES,PARTIAL,OPEN,NO,E2电子,OPEN,分数日民日接口
+I47.daily.pre,YES,PARTIAL,CONDITIONAL,YES,E2及星历诊断,OPEN,日权恶化
+I47.daily.post,YES,PARTIAL,CONDITIONAL,YES,E2及星历诊断,PARTIAL,端点误差
+I47.leave.angle,YES,PARTIAL,CONDITIONAL,YES,E2电子,PARTIAL,仅前迟局部
+I47.leave.start,YES,PARTIAL,OPEN,YES,E1反例,OPEN,150/294早于窗
+I47.retro.factor,YES,PARTIAL,OPEN,NO,E2电子缺倍率,OPEN,未校原影
