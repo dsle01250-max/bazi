@@ -1,0 +1,9 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I51.node.period,YES,YES,YES,YES,E1及E2电子,PARTIAL,交中尾差
+I51.node.direction,YES,YES,CONDITIONAL,YES,E3条件,PARTIAL,初中正交名称未裁
+I51.node.correction,YES,PARTIAL,CONDITIONAL,YES,E3条件,OPEN,原生朔望两级未接
+I51.node.longitude,YES,PARTIAL,CONDITIONAL,YES,E3条件,PARTIAL,单Spica旧宿表
+I51.moon.latitude,YES,PARTIAL,CONDITIONAL,YES,E3条件,PARTIAL,六古度幅值偏大
+I51.nine_tracks.geometry,YES,YES,CONDITIONAL,YES,E1几何,OPEN,非原生九道
+I51.nine_tracks.host,YES,PARTIAL,OPEN,NO,E2电子,OPEN,117限及季节门控待接
+I51.four_others.identity,YES,PARTIAL,OPEN,NO,OPEN,OPEN,四余历史定义未核
