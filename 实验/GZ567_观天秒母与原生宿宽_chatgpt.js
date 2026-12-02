@@ -1,0 +1,13 @@
+// GZ567 actual V8 numerical experiment consolidated; standalone CLI NOT_RUN.
+const U=12030,A=5944808,Y=4393880/U,C=365.2564,Rw=[12,9,15,5,5,18,11,26,8,12,10.2564,17,16,9,16,12,14,11,17,1,10,33,3,15,7,18,18,17],Hw=[13,9.5,15.5,5,4.75,17,10,23.5,7.5,11.5,10.2564,17.75,17.25,9.75,17.75,12.75,14.5,11.75,16,1,9.25,30,2.75,14.25,7,18.75,19.5,18.75],sum=a=>a.reduce((s,x)=>s+x,0),cum=a=>[0,...a.map((_,i)=>sum(a.slice(0,i+1)))],R=cum(Rw),mod=(a,b)=>((a%b)+b)%b,mae=a=>sum(a.map(Math.abs))/a.length;
+const idx=[7,9,11,14,16,18,21,23,25,27,2,5],obs=[9,6.25,15.25,3.5,5.5,10.5,12,7.5,17.25,12,3.25,8],D=d=>3*d*(400-3*d)/12000;
+const fixed=Hw.slice();fixed[17]-=1;
+function phase(w){let p=obs.map((x,i)=>mod(R[idx[i]]+x*Rw[idx[i]]/w[idx[i]]-(R[10]-C/8+i*C/12)+C/2,C)-C/2),off=sum(p.slice(0,6))/6;return {off,hold:mae(p.slice(6).map(x=>x-off)),spread:Math.max(...p)-Math.min(...p)}}
+function model(sec,n,qmode){let T=4394034*sec+57,P=154*sec+57,c=T/(U*sec),pre=P/(U*sec),z=mod(125-Number((BigInt(A+n)*BigInt(P))%BigInt(T))/(U*sec),c),Q=qmode==="C/4"?C/4:qmode==="printed"?91.3109:Y/4;
+function corr(x){let u=mod(x-z,C),j=Math.floor(u/Q),d=u-j*Q;d=Math.min(d,Q-d);return (j%2===0?-1:1)*D(d)}
+let H=R.map(x=>x+corr(x)-corr(0)),w=H.slice(1).map((x,i)=>x-H[i]),round=w.map(x=>Math.round(x*4)/4);round[10]+=.0064;
+return {sec,n,qmode,c,pre,z,w,round,rawMAE:mae(w.map((x,i)=>x-Hw[i])),fixedMAE:mae(w.map((x,i)=>x-fixed[i])),roundRawMAE:mae(round.map((x,i)=>x-Hw[i])),roundFixedMAE:mae(round.map((x,i)=>x-fixed[i])),matches:round.filter((x,i)=>Math.abs(x-Hw[i])<1e-9).length,fixedMatches:round.filter((x,i)=>Math.abs(x-fixed[i])<1e-9).length,roundSum:sum(round),phase:phase(w),phaseRounded:phase(round),phaseFixed:phase(fixed)}}
+for(let sec of [36,100,10000])for(let qmode of ["C/4","printed","Y/4"])console.log(model(sec,0,qmode));
+for(let n of [-1,0,1,2])console.log(model(100,n,"C/4"));
+let z=model(100,0,"C/4").z;console.log({winterYellow:z-R[7]-D(z-R[7]),rawSum:sum(Hw),fixedSum:sum(fixed),groupRaw:[0,7,14,21].map(i=>sum(Hw.slice(i,i+7))),groupFixed:[0,7,14,21].map(i=>sum(fixed.slice(i,i+7)))});
+for(let n of [-1,0,1,2]){let z=model(100,n,"C/4").z;let H=R.map(x=>{let u=mod(x-z,C),len=u<Y/2?Y/2:C-Y/2,t=u<Y/2?u:u-Y/2,k=t<len/2?0:1,d=t-k*len/2;d=Math.min(d,len/2-d);return x+(-1)**(k+1)*D(d)}),w=H.slice(1).map((x,i)=>x-H[i]);console.log({n,twoSolstice:true,widthMAE:mae(w.map((x,i)=>x-fixed[i])),phase:phase(w)})}
