@@ -1,0 +1,7 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I51.solar.limit.identity,YES,YES,YES,YES,E1及E2电子,PARTIAL,.15原读保留
+I51.solar.cardinal.date,YES,YES,CONDITIONAL,YES,E3条件星历,PARTIAL,秋分残约.8日
+I51.solar.advance1836,YES,PARTIAL,OPEN,YES,E1竞争反例,OPEN,直接替I失败且原生位值未裁
+I51.solar.daily.relative,YES,YES,CONDITIONAL,YES,E3条件,PARTIAL,非绝对宿度
+I51.solar.cardinal.midnight,YES,YES,CONDITIONAL,YES,E1内部,PARTIAL,非原生民日整数率
+I51.solar.cardinal.absolute,YES,PARTIAL,OPEN,NO,E2电子,OPEN,岁差限数及宿表待裁
