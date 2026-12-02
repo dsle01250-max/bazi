@@ -1,0 +1,5 @@
+# GZ547 原始证据
+前驱8b6c061d29ca1c10ffc598065b0e433336ad2e90。实际回读GZ546实验、接续、规范及GZ510路线。
+邢云路《古今律历考》四余篇维基 https://zh.wikisource.org/zh-hans/古今律历考_(四库全书本)/卷58 （turn364039search0）及ctext https://ctext.org/wiki.pl?chapter=732672&if=gb （turn364039search3）均乙亥、318。识典同书日躔篇 https://www.shidianguji.com/book/SK1520/chapter/1laz2g892auqu （turn480187view1 L7–11）己亥、318、中积116147.0196、冬至42.0796、闰余23.402331完全同四余古例；同书历议 https://www.shidianguji.com/book/SK1520/chapter/1l94ykpjx12jn （turn364039search10）庚辰至己亥318。支持1599候选，不改乙亥原读；积年纪法仍分庚辰/辛巳，不称古刻校定。
+《明史》卷36汉川草庐 https://www.sidneyluo.net/a/a24/036.htm （turn142940search0,turn518299search0,turn536346search0），殆知阁 https://daizhige.org/史藏/正史/明史/卷036.html （turn518299search1,turn536346search1），均为本轮实际检索返回长节选。汉川直开及find失败(turn480187view0/2/3)，殆知阁open返回498行但相关find不命中(turn686934view0/1/2,turn725368view0/1/2)，故不声称全文原影。拼合检索节选取得紫气28行、罗计28行、月孛21行，共77行；月孛未取得觜参井鬼柳星张7行。第一行累计空，取本宿全日为下一行起始。全日与累计原读完整保存于实验，月孛前13行整度/零分另存。紫气女零12分、虚64秒，奎全日510.36而分项476+24.36；房零时13.48但全日153.44。月孛虚栏64分但零日.0567（与64秒相容），亢全日84.9516，胃交宫1210.1905；罗计井累计2303.3876、房累计552.3935，女零12分，均保留原读。殆知阁及汉川并不一定独立版本。未取原刻，未分析PDF。
+实际Python Fraction运行逐行累计、原R乘积、累计反演、胃宫双表交叉及整度/零分舍入诊断。未使用现代星历；上传组合为等价重写，未独立CLI运行。
