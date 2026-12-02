@@ -1,0 +1,8 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I50.red.anchor,YES,YES,CONDITIONAL,YES,E2电子+E1复算,PARTIAL,原影缺
+I50.red.equal,YES,YES,CONDITIONAL,YES,E2电子+E1复算,PARTIAL,11行残差最大.00085
+I50.red.missing,YES,YES,CONDITIONAL,YES,E1推导,OPEN,巳原字未校
+I50.ecliptic.ratio,YES,YES,OPEN,YES,E2电子+E1诊断,OPEN,异时代理戌辰大残差
+I50.ecliptic.table,YES,PARTIAL,OPEN,YES,E2电子,OPEN,观天逐项多1度
+I50.ecliptic.equal,YES,YES,CONDITIONAL,YES,E1代理反证,OPEN,等宽分类失配
+I50.solar.crossing,YES,PARTIAL,OPEN,NO,E2电子,OPEN,具体年度定气及过宫未实算
