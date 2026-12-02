@@ -1,0 +1,143 @@
+{
+  "experiment": "GZ466",
+  "engine": "node",
+  "caseKind": "received_text_worked_examples_not_event_records",
+  "retainedAddress": [
+    {
+      "section": "中·天遁（阳）",
+      "days": "乙庚",
+      "text": "乙酉",
+      "fixed": [
+        "乙酉",
+        "乙酉"
+      ],
+      "hourOnly": "癸酉"
+    },
+    {
+      "section": "中·天遁（阴）",
+      "days": "戊癸",
+      "text": "庚申",
+      "fixed": [
+        "庚申",
+        "庚申"
+      ],
+      "hourOnly": "壬申"
+    },
+    {
+      "section": "中·地遁",
+      "days": "丙辛",
+      "text": "辛卯",
+      "fixed": [
+        "辛卯",
+        "辛卯"
+      ],
+      "hourOnly": "丁卯"
+    },
+    {
+      "section": "中·人遁",
+      "days": "乙庚",
+      "text": "丙子",
+      "fixed": [
+        "丙子",
+        "丙子"
+      ],
+      "hourOnly": "甲子"
+    },
+    {
+      "section": "中·太白入荧惑",
+      "days": "乙庚",
+      "text": "戊寅",
+      "fixed": [
+        "戊寅",
+        "戊寅"
+      ],
+      "hourOnly": "丙寅"
+    },
+    {
+      "section": "中·六仪击刑",
+      "days": "甲己",
+      "text": "庚午",
+      "fixed": [
+        "庚午",
+        "庚午"
+      ],
+      "hourOnly": "庚午"
+    },
+    {
+      "section": "上·九天九地（阳遁）",
+      "days": "甲己",
+      "text": "丙寅",
+      "fixed": [
+        "丙寅",
+        "丙寅"
+      ],
+      "hourOnly": "丙寅"
+    },
+    {
+      "section": "上·九天九地（阴遁）",
+      "days": "甲己",
+      "text": "丙寅",
+      "fixed": [
+        "丙寅",
+        "丙寅"
+      ],
+      "hourOnly": "丙寅"
+    }
+  ],
+  "seasonalPlates": [
+    {
+      "season": "冬至阳遁",
+      "address": "乙丑",
+      "gate": "休",
+      "gatePalace": 2,
+      "starPalace": 9
+    },
+    {
+      "season": "夏至阴遁",
+      "address": "乙丑",
+      "gate": "景",
+      "gatePalace": 8,
+      "starPalace": 1
+    }
+  ],
+  "boundary": {
+    "day": "甲子",
+    "citedTermHour": "巳",
+    "lastFullPriorBin": {
+      "address": "戊辰",
+      "layout": "阴遁大雪上局"
+    },
+    "atTerm": {
+      "address": "己巳",
+      "layout": "阳遁天元上局"
+    },
+    "exactTermResetsBothCounters": {
+      "address": "甲子",
+      "layout": "阳遁天元上局"
+    },
+    "qiStemResetKeepingSiBranchIsCanonical": false
+  },
+  "phase": {
+    "events": 720,
+    "anchorWindows": 720,
+    "anchoredCells": 43200,
+    "anchoredDisagreements": 0,
+    "gapCellsIfClockPaused": 21960,
+    "gapCellsByDelayDays": {
+      "1": 936,
+      "2": 2664,
+      "3": 4392,
+      "4": 6120,
+      "5": 7848
+    },
+    "siProbeCells": 43200,
+    "siProbeDisagreements": 34560,
+    "siProbeOffsetAtAnchor": {
+      "甲子": 144,
+      "戊子": 144,
+      "壬子": 144,
+      "丙子": 144,
+      "庚子": 144
+    }
+  }
+}
