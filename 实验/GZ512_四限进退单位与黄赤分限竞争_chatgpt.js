@@ -1,0 +1,12 @@
+// GZ512 actual V8 experiments (final corrected sector boundary version).
+const U=10100,S=3688970,C=3689088.99,K=24543,J=1836,Y=S/U,B=298259/U;
+const rows=[[1215,12.03],[1230,12.18],[1249,12.37],[1271,12.59],[1293,12.81],[1315,12.02],[1338,12.72],[1362,13.49],[1383,13.72],[1407,13.94],[1429,14.15],[1451,14.37],[1470,14.56],[1485,14.71],[1485,14.71],[1470,14.56],[1451,14.37],[1429,14.15],[1407,13.94],[1385,13.72],[1362,13.49],[1338,13.25],[1315,13.02],[1293,12.81],[1271,12.10],[1249,12.37],[1230,12.18],[1215,12.03]];
+const tab=[];for(let den of [100,101,10100])for(let mode of ["ceil","round","floor"]){let e=rows.map(([x,y])=>Math[mode](x/den*100-1e-10)/100-y);tab.push({den,mode,exact:e.filter(x=>Math.abs(x)<1e-8).length,fail:e.map((v,i)=>[i+1,v]).filter(x=>Math.abs(x[1])>1e-8)})}
+const rel=(C/U)/B,mean=(C/U)*(1/B+1/Y);
+console.log({quarter:[S/4-K,S/4+K],Kday:K/U,Jday:J/U,ratio:K/J,syn:B,rel,mean,expectedJmoon:K/mean,expectedJrel:K/rel,table:tab});
+const R=[12,9,15,5,5,18,11,26,8,12,10+2588.99/U,17,16,9,16,12,14,11,17,1,10,33,3,15,7,18,18,17],H=[13,9.5,15.5,5,4.75,17,10,23.5,7.5,11.5,10.5,17.75,16.75,10,17.5,12.75,14.75,11,16.25,1,9.25,30,2.75,14.25,6.75,18.75,19.25,18.75];
+const names=[..."角亢氐房心尾箕斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸"],cycle=R.reduce((a,b)=>a+b,0),z=82.63908910891,mod=(x,n)=>(x%n+n)%n;
+function pieces(a,b,den,initial){let edges=[a,b];for(let j=-6;j<=6;j++){let anchor=z+j*cycle/4;for(let k=-9;k<=9;k++){let v=anchor+k*5;if(v>a&&v<b)edges.push(v)}let m=anchor+cycle/8;if(m>a&&m<b)edges.push(m)}edges.sort((a,b)=>a-b);let corr=0;for(let i=0;i<edges.length-1;i++){let x=edges[i],y=edges[i+1],q=mod((x+y)/2-z,cycle),near=Math.round(q/(cycle/4)),dist=Math.abs(q-near*cycle/4),rate=initial-10*Math.min(8,Math.floor(dist/5));corr+=(y-x)*(near%2?1:-1)*rate/den}return (b-a)+corr}
+for(let ini of [107,117])for(let den of [101,1010,1000,10100]){let a=0,pred=R.map(w=>{let v=pieces(a,a+w,den,ini);a+=w;return v}),errs=pred.map((v,i)=>Math.round(v*4)/4-H[i]),mae=errs.reduce((s,v)=>s+Math.abs(v),0)/28;console.log({ini,den,mae,match:errs.filter(x=>Math.abs(x)<1e-9).length,rawMAE:pred.reduce((s,v,i)=>s+Math.abs(v-H[i]),0)/28,anchor:190.0156850778+(74.75+pieces(75,z,den,ini))*360/365.25,dou:pred[7],widthSum:pred.reduce((s,x)=>s+x,0),negative:pred.filter(v=>v<0).length,fail:ini===107&&den===1010?errs.map((v,i)=>[names[i],v,pred[i],H[i]]).filter(x=>x[1]):undefined})}
+// The epsilon floor control may lose .01 for exact decimal values (den100); exact-match count 0 unaffected.
+// Not historical fixed-point code; no modern ephemeris used for model selection.
