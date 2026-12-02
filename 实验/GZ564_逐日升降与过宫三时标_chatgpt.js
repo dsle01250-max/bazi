@@ -1,0 +1,15 @@
+// GZ564 actual V8 blocks consolidated; standalone CLI NOT_RUN.
+const S=[7347,6021,4696,3396,2070,775,-757,-2070,-3396,-4696,-6021,-7347,-7347,-6021,-4696,-3396,-2070,-757,757,2070,3396,4696,6021,7347],E=[0,7347,13568,18064,21460,23530,24287,23530,21460,18064,13367,7347,0,-7347,-13568,-18064,-21460,-23530,-24287,-23530,-21460,-18064,-12368,-7347,0],U=10590,Y=3867940/U,C=3868065.02/U,q=Y/24,q0=487/32,mod=(a,b)=>((a%b)+b)%b,mae=a=>a.reduce((s,x)=>s+Math.abs(x),0)/a.length;
+const Sc=S.slice();Sc[5]=757;let Ec=[0];for(let a of Sc)Ec.push(Ec.at(-1)+a);console.log({q,q0,correctedS:Sc,Ec,changedE:E.map((x,i)=>[i,x,Ec[i]]).filter(x=>x[1]!==x[2]),sum:Ec.at(-1),rawdiff:S.map((s,i)=>E[i+1]-E[i]-s)});
+const rates=(s,kind)=>{let m=s.map(a=>a/q0);return m.map((x,i)=>{let prev=m[mod(i-1,24)],next=m[(i+1)%24],dif=next-x,a=x-dif/2,b=dif/q0;if(i%6===5&&kind!=="ordinary"){a=(prev+x)/2;if(kind==="prior")b=(x-prev)/q0;else b=((next+(next-m[(i+2)%24])/2)-a)/q0}return {a,b,end:a+b*q,area:a*q+b*q*q/2,first:a+b/2}})};
+for(const [name,s] of [["raw",S],["closure",Sc]])for(const kind of ["ordinary","prior","bridge"]){let r=rates(s,kind),jump=r.map((x,i)=>r[(i+1)%24].a-x.end);console.log({name,kind,areaMAE:mae(r.map((x,i)=>x.area-s[i])),areaSum:r.reduce((s,x)=>s+x.area,0),jumpMAE:mae(jump),jumpMax:Math.max(...jump.map(Math.abs))})}
+const f=Number((97556360n*3867940n)%10590n)/U;
+const Rwidth=[12,9,15,5,5,18,11,26,8,12,10+C-365,17,16,9,16,12,14,11,17,1,10,33,3,15,7,18,18,17];let R=[0];for(const v of Rwidth)R.push(R.at(-1)+v);
+const Z=mod(128-97556360*(125.02/U),C),Q=C/4,G=x=>{let u=mod(x-Z,C),j=Math.floor(u/Q),d=u-j*Q;d=Math.min(d,Q-d);return x+(j%2===0?-1:1)*d*(125-d)/1200};
+const H=R.map(x=>G(x)-G(0)),idx=[7,9,11,14,16,18,21,23,25,27,1,5],v=[5.84,5.92,15.49,2.04,1.53,5.96,8.4,5.28,12.23,4.93,4.46,.5],o=idx.map((j,i)=>H[7]+v[0]+mod(H[j]+v[i]-H[7]-v[0],C)),d1=[4,1,1,3,5,5,6,3,4,8,10,8],d2=[4,1,2,3,5,5,6,3,7,8,10,8],rb=Array.from({length:12},(_,i)=>G(128-C/8+i*C/12)-G(0)),yb=rb.map((_,i)=>i*C/12);
+function advance(r,i,t,den){if(t>=0){let a=r[2*i];return t+(a.a*t+a.b*t*t/2)/den}let a=r[mod(2*i-1,24)];return t+(a.end*t+a.b*t*t/2)/den}
+function fit(b,p){let e=b.map((x,i)=>x-p[i]),off=e.slice(0,6).reduce((s,x)=>s+x,0)/6;return {off,train:mae(e.slice(0,6).map(x=>x-off)),test:mae(e.slice(6).map(x=>x-off)),max:Math.max(...e.slice(6).map(x=>Math.abs(x-off)))}}
+const raw=rates(S,"prior"),r=rates(Sc,"prior");
+for(const [name,d] of [["first",d1],["second",d2]])for(const den of [U,10000,Infinity])for(const [type,p] of [["red",rb],["yellow",yb]])console.log({name,den,type,...fit(o.map((x,i)=>x+advance(raw,i,d[i],den)),p)});
+for(const [name,d] of [["first",d1],["second",d2]])for(const clock of ["common","fixed","civilMid"])for(const [type,p] of [["red",rb],["yellow",yb]])console.log({name,clock,type,...fit(o.map((x,i)=>x+advance(r,i,d[i]+(clock==="fixed"?-Ec[2*i]/U:clock==="civilMid"?.5-mod(f+2*i*q,1):0),10000)),p)});
+console.log(Array.from({length:12},(_,i)=>{let frac=mod(f+2*i*q,1),x=raw[2*i];return {i,frac,redPost:1-frac,yellowPre:-frac*(1+x.first/10000),wrongRaw:-frac*(1+S[2*i]/10000),diff:-frac*(x.first-S[2*i])/10000}}));
