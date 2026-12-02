@@ -1,0 +1,7 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I49.partial.block,YES,YES,CONDITIONAL,YES,E2电子及E1,PARTIAL,逆推非原术
+I49.gap.time,YES,YES,CONDITIONAL,YES,E1诊断,OPEN,缺槽未恢复
+I49.gap.angle,YES,YES,CONDITIONAL,YES,E1诊断,OPEN,端点净差非真实弧
+I49.angle.multiplier,YES,PARTIAL,CONDITIONAL,YES,E3条件,PARTIAL,位值与符号未裁
+I49.daily.absolute,YES,PARTIAL,CONDITIONAL,YES,E3条件,PARTIAL,120日缺值
+I51.joint.date,YES,PARTIAL,CONDITIONAL,YES,E3条件,PARTIAL,单日5/5非严格
