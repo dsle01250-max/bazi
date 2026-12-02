@@ -1,0 +1,8 @@
+# GZ545 原始证据
+前驱a103085059eee68f9087f19da968e6648defbac8。实际回读GZ544凭证及证据。
+《宋史》卷69 https://www.hanyuguoxue.com/book/songshi/69 L113–117（turn942032view0）：冬阴夏阳青、冬阳夏阴白、春阳秋阴朱、春阴秋阳黑，四序八节、72候、五度限、半交六度、仪天117减10终27、101除及90乘泛差、加减依应天。原文另有宿距候数、交初中半交及宿宽、太半少舍入等依赖；不把现代季节等分或抽象积分当原术。 
+《明史》卷35 https://www.hanyuguoxue.com/book/mingshi/35 L35–39、59–61、101–104（turn984084view1），洪武十七年甲子为元，岁周3652425分、日周10000、朔策295305.93分、中积为距年减一乘岁周。卷36 https://www.hanyuguoxue.com/book/mingshi/36 L762–799（turn984084view0）、维基电子 https://zh.wikisource.org/zh-hans/明史/卷36 L848–885（turn984084view2）：紫气周日10227.1792、度率28、至后策81949623；月孛3231.9684、8.848492、12204659；罗计6793.4432、18.59910776、罗53336217、计19369001；中积加至后策取周余，气孛顺罗计逆，入宿初末日及交宫依立成。两个电子本均省略宿次日分立成，未校原影。Cming=365.2564由紫气周日/28推得，不能称独立源证。
+《图书编》明章潢、万尚烈 https://www.shidianguji.com/book/SK1996/chapter/1lbezbosvjrbd L7–17（turn863072view1）：天首罗、天尾计，交初/交终，孛为月最迟，气源于闰，28年10闰。《新法算书》卷31 https://www.shidianguji.com/book/SK1525/chapter/1lasu82hntixz L142–195（turn165162view0）：罗计两交、月孛远地点，月平均/距最高/距交三率差分，紫气非物理天体并质疑闰法。作为历史争论证据而非照单全收。
+Sūrya-Siddhānta Sastri 1861英译第1章33/37节 https://en.wikisource.org/wiki/Page:English_translation_of_the_Surya_Siddhanta_and_the_Siddhanta_Siromani_by_Sastri,_1861.djvu/16 L100–115（turn453335view1），488203次月远地点、232238次升交逆行、1577917828民用日，译页校对未validated。
+An inquiry into the astronomical meaning of Rāhu and Ketu https://www.sciencedirect.com/science/article/pii/027510629500033O 摘要检索（turn942032search1），依据七曜攘灾诀表认为唐罗升交、计远地点；全文打开失败(turn863072view0)，未独立重算原表，不把唐解释升级至E3。未取得任何新原影，未分析PDF。
+实际运行Python Fraction及NumPy、Swiss Ephemeris2.10.03：四余周期及1566相位点、144门控、1461日远地点候选与180度负控。上传组合尚未独立复跑。
