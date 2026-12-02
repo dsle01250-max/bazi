@@ -1,0 +1,7 @@
+# GZ558 原始证据
+2026-12-03 前驱bf1ea1a59029825c68ce21da7c463be074b8eb0a。实际回读GZ557凭证、实验及证据；RET-007和长期规范沿前轮。
+本轮实际web 《宿曜经》卷1 https://hermit.place/zh-TW/canon/t/t21n1299/juan-01/ L319–336 (turn558894view1)，先指出宿有宽狭而四足均分、验天与说差异，再列前/并/随6/12/9，牛异文10。杨景风明确西前东后；前合宿西月东，故月−星东增为正，另验反号；偈未到与西前解释的运动时序关系未裁，不凭术语猜测。识典检索turn558894search6/9/10、古今图书集成turn558894search4同段。未取新原影。
+Indian Astronomy: A Source-Book, ch12 https://www.wisdomlib.org/hinduism/book/indian-astronomy-a-source-book/d/doc1621552.html L70–89 (turn438905view0/1,turn596966view0/2/3)，Lalla SiDhV 11.1–3各宿内量×10角分加前800角分，Bhaskara I Laghubhaskariya 8.1–4间隔整数累计、7宿+30角分（Bharaṇī, Maghā, Mūla, Pūrvāṣāḍhā, Uttarāṣāḍhā, Śravaṇa, Dhaniṣṭhā）。OCR明确警告未校，逐数冻结于脚本；后表Bhaskara I异本OCR亦杂乱，不当原刻。Brahmagupta另一表OCR混入Abhijit与末端12 signs，暂不使用。27宿名匹配使用GZ556宫足序的娄胃昴…奎与印度Aśvinī起点，不当不同传统的代表星同一。
+https://pustakalaya-org.github.io/vol12_jyotisa/chapter04_nakshatra_system.html L103–149、161–184 (turn480700view0,turn596966view1/4)现代二手表列候选yogatara及极黄经、极黄纬定义，星身份部分不确定；特别Arcturus例极黄经199与实际转换黄经182.7不同。Sūryasiddhānta第8章梵文电子 https://surya-siddhanta.vidhyamitra.com/8/ L159–220 (turn539619view0)，星合算法及各代表星选择规则另立，非简单取最近星；Burgess PDF尝试open失败(turn547616view0)，未取得可分析PDF或截图，不称原页核定。
+李虚中气交检索turn558894search1/7，ctext open失败(turn846982view0)，无新增明确节/中气边界；不重复登记GZ557原术为新发现。 
+实际Python Fraction全27宿两表、双阈值枚举；Swiss Ephemeris2.10.03 Moshier NONUT：尝试27个现代固定星名仅Spica可用，其余26查找报错，故不用臆造星历；实际月亮759/930两年各1460六小时时刻，逐点两坐标Spica锚，历史表对照；RET-007形式月号变更144格×5。此为现代月亮与旧表的条件诊断，不是古代观测或三合法原生复装。上传合并脚本未独立CLI运行。
