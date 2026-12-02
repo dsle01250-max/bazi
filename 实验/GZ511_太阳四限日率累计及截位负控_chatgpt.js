@@ -1,0 +1,13 @@
+// GZ511 actual V8 numerical experiment; candidate interpretation, not exact historical integer algorithm.
+const U=10100,K=24543,S=3688970,L1=897699.5/U,L2=946785.5/U,Y=S/U;
+const mod=(x,n)=>(x%n+n)%n;
+const Q=(x,mode)=>mode==="floor"?Math.floor(x*100+1e-9)/100:mode==="round"?Math.round(x*100)/100:x;
+function rate(L,fall,mode,stages){let a=K/L;if(stages)a=Q(a,mode);let d=2*a/L;if(stages)d=Q(d,mode);let v=fall?2*a-d/2:d/2;if(stages)v=Q(v,mode);return {a,d,v,sign:fall?-1:1}}
+function calc(x,L,fall,mode="exact",stages=false,partial="linear"){let {a,d,v,sign}=rate(L,fall,mode,stages),n=Math.floor(x),f=x-n;let sum=0;for(let i=0;i<n;i++)sum+=Q(v+sign*i*d,mode);let vf=Q(v+sign*n*d,mode);sum+=f*vf;if(partial==="midpoint")sum+=sign*d*f*(f-1)/2;return sum}
+function q(d,mode="exact",stages=false,partial="linear"){let x=mod(d,Y);let lens=[L1,L2,L2,L1],sign=[1,-1,-1,1],fall=[true,false,true,false];let v=0;for(let i=0;i<4;i++){let t=Math.min(x,lens[i]);v+=sign[i]*calc(t,lens[i],fall[i],mode,stages,partial);x-=t;if(x<=1e-12)break}return v/U}
+function prev(x){let a=L1,b=946785.15/U,k=K/U;x=mod(x,2*(a+b));if(x<a)return k*(2*x/a-(x/a)**2);if(x<a+b)return k*(1-((x-a)/b)**2);if(x<a+2*b){let u=(x-a-b)/b;return -k*(2*u-u*u)}let u=(x-a-2*b)/a;return -k*(1-u*u)}
+let results=[];for(let mode of ["exact","floor","round"])for(let stages of (mode==="exact"?[false]:[false,true]))for(let partial of ["linear","midpoint"]){if(mode!=="exact"&&partial==="midpoint")continue;let c=[calc(L1,L1,true,mode,stages,partial),calc(L2,L2,false,mode,stages,partial),calc(L2,L2,true,mode,stages,partial),calc(L1,L1,false,mode,stages,partial)];let mx=0,mean=0,n=0;for(let j=0;j<36525;j++){let x=j/100,d=Math.abs(q(x,mode,stages,partial)-prev(x));mx=Math.max(mx,d);mean+=d;n++}results.push({mode,stages,partial,rate1:rate(L1,true,mode,stages),rate2:rate(L2,false,mode,stages),segmentResidual:c.map(v=>v-K),closure:c[0]-c[1]-c[2]+c[3],maxVsPrevSec:mx*86400,meanVsPrevSec:mean/n*86400})}
+let max=0,wrong=0,n=0;for(let L of [L1,L2])for(let fall of [true,false]){let {v,d,sign}=rate(L,fall,"exact",false);for(let j=0;j<=Math.floor(L);j++){let a=calc(j,L,fall),b=j*(2*v+sign*(j-1)*d)/2,c=j*(2*v+sign*j*d)/2;max=Math.max(max,Math.abs(a-b));wrong+=Math.abs(a-c)>1e-8;n++}}
+let event=[["木",235.97914415841583,4.68521144,5.758905],["土",241.3054108910891,7.46323138,8.706849]].map(([n,d,f,truth])=>({n,x:d+f,prev:prev(d+f),exact:q(d+f),round:q(d+f,"round",true),floor:q(d+f,"floor",true),candidateResidual:f-q(d+f)-truth}));
+console.log({L1,L2,Y,half:Y/2,scaleLiteral:100*K/U,K:K/U,results,integerCheck:{n,max,wrong},event});
+if(n!==366||wrong!==362||max>1e-8||results.length!==6)throw Error("unexpected");
