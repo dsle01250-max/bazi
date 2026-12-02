@@ -1,0 +1,6 @@
+# GZ575 原始证据
+前驱7b247b3c6b39dc54943c93d8329cd2dc6b273f7a。
+实际web《宋史》78 https://zh.wikisource.org/zh-hans/宋史/卷078 L133–200：交终分327361秒9944、交终日27余2551秒9944、交中13余7290秒9972、朔差2余3831秒56、大小月步进余9478秒56、秒母10000；入交定日、阴阳历、九而一分百为度、月去黄道度128、月食定分3700/11700/800。四库 https://zh.wikisource.org/zh-hans/宋史_(四庫全書本)/卷078 与 https://hhl.cnkgraph.com/Book/2462/KR2a0032_078 电子L6–75 同载9944及冗余常数，但月去黄道度分母138；识典 https://www.shidianguji.com/book/SK0729/chapter/1l9zcihiaxvk9 检索原文同9944。
+原影追查：书库卷78第1a/1b/4a图链接 WYG0281-0488a/b、0489c 实际打开，图像却是卷77发敛/五运/赤道入度文字，页文错接，不能作78原字证据。第三图实见卷77“盈缩分盈加缩减常气约余”，只支持已存定气异义，不混入本次交终裁决。PDF https://upload.wikimedia.org/wikipedia/commons/7/74/SSID-12310378_宋史_卷74-78.pdf 抽取L27745–27795有大量OCR讹字；截图零基163失败，不采用OCR确认原字。未取得78对应原刻。
+独立留出：NASA Fred Espenak solar catalog https://eclipse.gsfc.nasa.gov/SEcat5/SE1101-1200.html L108–111，1101-04-30/10-24、1102-04-19/10-13四次全球日食；lunar catalog https://eclipse.gsfc.nasa.gov/LEcat5/LE1101-1200.html L116–121，1101-04-15/05-14/10-09/11-07均半影，1102-04-05/09-28均偏食。使用现代儒略日期最近同类型朔望匹配，非历史官历/当地食甚、初亏；NASA和Moshier均属现代模型，非独立古实观。
+实际Python Swiss Ephemeris2.10.03 MOSEPH，沿用GZ574实际公式和参数，未更改原值；GZ574新太阳朏朒符号、27日原朏积1116；无原刻改读。
