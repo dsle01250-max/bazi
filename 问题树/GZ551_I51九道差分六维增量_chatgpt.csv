@@ -1,0 +1,7 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I51.nine_tracks.rate,YES,PARTIAL,CONDITIONAL,YES,E2电子,OPEN,107与117分离但原生限序未定
+I51.nine_tracks.seam,YES,YES,CONDITIONAL,YES,E1,OPEN,72五度不等C且原读缺.75
+I51.nine_tracks.width,YES,YES,CONDITIONAL,YES,E1构造反例,PARTIAL,逐宿取率非守恒且原算子未锁
+I51.nine_tracks.rounding,YES,YES,CONDITIONAL,YES,E1构造反例,OPEN,逐宿舍入476/648不闭
+I51.nine_tracks.scale,YES,PARTIAL,CONDITIONAL,YES,E1几何负控,OPEN,固定尺度及方向不能稳定改善
+I51.nine_tracks.native_interpolation,YES,PARTIAL,OPEN,NO,E2电子,OPEN,总差及二至乘数未裁
