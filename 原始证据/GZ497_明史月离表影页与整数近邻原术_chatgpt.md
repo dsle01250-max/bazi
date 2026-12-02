@@ -1,0 +1,6 @@
+# GZ497 原始证据
+2026-12-02 ChatGPT-Web；前驱 69e6efd28f87ed3caa0abc6d5840ddb52e020d09。
+本轮实际打开百衲本《明史》9 PDF https://upload.wikimedia.org/wikipedia/commons/5/5d/SSID-12460608_%E7%99%BE%E8%A1%B2%E6%9C%AC%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E6%98%8E%E5%8F%B2_9.pdf （turn845873view0）并截图零基60–64：turn889119view0、turn244096view0、turn889119view1、turn244096view1、turn244096view2。62页左半初宫第二差/远近度，按引数顺0..30与远近列逐行定位，15°远近度初读0°30′，与GZ496使用R15=0′不同；63页左缘三宫首行第二差初读4°49′，支持GZ496 289′而非GZ492 299′；64页右缘三宫远近首行2°27′。61页一宫比敷分42°为7，同版复核不是新独立版本。密集影页仍须二人/异版转录，不覆盖旧表。未完成181节点。
+《明史》四库卷37 https://zh.wikisource.org/zh-hans/明史_(四庫全書本)/卷037 实见turn845873view1 L133–138：F按相邻差比例、前半加本轮；第二差和远近度按本轮定度比例；比敷分倍离零分≥30取下度；汎差分母60；最终本轮前半减。该规则要求比数整数邻行，不是先对连续权重直接取整。
+225.pdf https://www.kotenmon.com/dld/papers/225.pdf 本轮open/find均失败 turn503317view0/1；作者论文目录 https://www.kotenmon.com/ronbun.html turn845873view2 L21–27 确认2016《数学史研究》225号p1–48与内阁文库周相重刊本入口。目录L34–35另有2020《渋川春海と七政四余》研究出生占星文书，未读正文，仅供真实历史盘待核线索。GZ496 15°表及31–44比数继承其存档，不冒称本轮重新读论文或完整原表。七政推步目录线索 turn302068search4，卷二、三涉及太阴第一、第二立成；未取得新逐度表。
+实际Python Swiss Ephemeris 2.10.03 MOSEPH/numpy运行，见实验、研究。
