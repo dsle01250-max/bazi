@@ -1,0 +1,7 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I51.nine_tracks.prefix,YES,YES,CONDITIONAL,YES,E2电子及E1候选,OPEN,原九道差表缺
+I51.nine_tracks.fixedpoint,YES,PARTIAL,CONDITIONAL,YES,E1,OPEN,输出量纲与K未锁
+I51.nine_tracks.round,YES,YES,CONDITIONAL,YES,E1,OPEN,取舍顺序189差
+I51.nine_tracks.tail,YES,YES,CONDITIONAL,YES,E1,OPEN,候与限不可混
+I11.red_yellow.scale,YES,PARTIAL,CONDITIONAL,YES,E2及E1同表诊断,PARTIAL,1010仅赤黄控制
+I51.nine_tracks.diff_history,YES,YES,CONDITIONAL,NO,E2明天历,OPEN,后历算子不可直接移植
