@@ -1,0 +1,5 @@
+# GZ509 原始证据及审计基线
+前驱 f30ecbef09a38cf95fa8aaa70cb106623c4d9f09。实际远端读取README、规范、GZ508凭证及目标/长期记忆、总览、状态、research-log、看板、AGENTS、工具/research_handoff_codex.py、工具/preflight_mingli.py、GZ508候选和试点CSV、结论台账。根历史状态有GZ373等旧记载，README已约定新状态增量优先；不称根文件被删或全仓已扫描。
+1. 工具/research_handoff_codex.py blob e4d48c9843501fa7c5a5423537feabdb367681cf，STATE只接受研究整理/GZ数字_状态(与)日志增量_chatgpt.md，标题# GZ数字；NEXT要求唯一接续且数字+1。GZ508状态实际命名为备忘/GZ508_状态与日志增量_原子化前置审计_chatgpt.md，且首行[ChatGPT-Web GZ508]。旧快照不满足现有格式。新轮规范命名，未修改共享Codex脚本；V8复现其格式检查（夹具，非实际Python全树CLI）。
+2. 实取P269程序blob c63d4f897a8142549bcb4ecec545fdf7f766b098，bazi_ming(m,h) position_of_month=(1-m)%12; return (h+3-position_of_month)%12; ziwei_shen(m,h)=(m+1+h)%12。看板P269摘要可互证。实读四库本三命通会卷2 L230–231 https://zh.wikisource.org/zh-hans/三命通會_(四庫全書本)/卷02 ，先逆排生月、出生时加该宫、顺布至卯；原例三月戌时卯。电子文本非原刻。V8独立逐格：旧模型24/144，新模型144/144；两式原例都对。正月丑时原术寅、旧辰、新寅，紫微身卯。月序口径未裁。原P269其他真ASC数值未重跑，不能全盘撤回或全盘保留。
+3. 六维验收台账由GZ508 290候选及73试点实际读取展开363行（两命名空间重叠，不是363个独立新算子）；118条声明必需边均待查真实产出及类型。14项缺口登记。V8实际检查行数、唯一ID、边端点及形式反例；Python全树/CLI/CI未运行。
