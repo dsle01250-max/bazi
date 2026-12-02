@@ -1,0 +1,6 @@
+# GZ490 原始证据（ChatGPT-Web，2026-12-02）
+前驱 1bc995f3031992356d73b9b8cd9d2b15cb2d7173，GZ489。
+1. 百衲本《明史》9 PDF https://upload.wikimedia.org/wikipedia/commons/5/5d/SSID-12460608_%E7%99%BE%E8%A1%B2%E6%9C%AC%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2_%E6%98%8E%E5%8F%B2_9.pdf ，本轮实际截图零基60/61/62/63/64，turn220033view0/turn369914view0/turn369914view1/turn220033view1/turn220033view2。60–62第一表，62–64第二表；正引数及逆引数按镜像共用数值列，第二表的加减及远近度亦同列。人工初读第一表比敷分整数（分母60）：X=0/30/60/90/120/150/180，w=0/3/13/27/43/55/60；0在60页初宫，30/60/90在61页一/二/三宫首行，120在62页右缘四宫，150/180在62页五宫首/末行。0处空白比数按0读，180末行初读60。非完整逐格转录；密集影印、单人初读须第二版独立校对，若异读重跑。
+2. 《世宗实录·七政算外篇》https://zh.wikisource.org/zh-hans/七政算內篇 本轮实际读取 L2277–2353 turn276884view0/1：第一差依X插值，初至五宫加、六至十一宫减；比敷分30分上下取本/次行（边界重叠）；第二差本轮定度前半减后半加；远近度另插值，汎差乘比敷分，合定差。图表本身电子版仅图占位。L2383–2414另载计都月距与南北纬度，不混月经度。
+3. 《七政推步》四库卷1 https://zh.wikisource.org/zh-hans/七政推步_(四庫全書本)/卷1 检索摘要turn841032search11，30′以上取后行；未全文复核，作下轮线索。
+4. Mathematical tables in Ptolemy's Almagest DOI 10.1016/j.hm.2013.10.004 检索摘要turn668070search3提到双变量表及Ptolemaic interpolation；全文打开失败，非已核具体同源证据。韩国学术条目 https://www.riss.kr/search/detail/ssoSkipDetailView.do?control_no=14b68bb0da6c82b1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09 turn841032search8，目录列第1差与比敷分等计算，未取得全文或代码。韩国原实录图未打开；不宣称全表及原始绝对历元已恢复。
