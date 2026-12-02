@@ -1,0 +1,9 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I50.scale.identity,YES,YES,YES,YES,E2电子及E1整数恒等,PARTIAL,跨历法尚未检验
+I50.scale.rounding,YES,YES,YES,YES,E2电子及E1,PARTIAL,公布小数与精确分母分离
+I50.annual.seam,YES,YES,CONDITIONAL,YES,E2电子及E1恒等,PARTIAL,非历史观测
+I50.host.transition,YES,PARTIAL,CONDITIONAL,YES,E2电子及E1,OPEN,混原点残.950014古度
+I50.global.inverse,YES,YES,CONDITIONAL,YES,E1竞争,PARTIAL,三个模型均可逆
+I50.ecliptic.annual,YES,PARTIAL,CONDITIONAL,YES,E1代理,OPEN,原表分辨率不足
+I50.daily.midnight,YES,PARTIAL,OPEN,NO,E2电子,OPEN,尚未实算
+I50.bazi.historicalcase,YES,PARTIAL,OPEN,NO,OPEN,OPEN,缺确定交节命例
