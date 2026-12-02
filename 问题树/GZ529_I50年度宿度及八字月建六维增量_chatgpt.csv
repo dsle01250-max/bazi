@@ -1,0 +1,10 @@
+id,拆解,理解,前置,实算,历史证据,复装,失败条件
+I50.ecliptic.annual,YES,YES,CONDITIONAL,YES,E2电子+E1实算,PARTIAL,象限异文及四分取整
+I50.palace.ratio,YES,PARTIAL,OPEN,YES,E2电子+E1诊断,OPEN,戌辰离群
+I50.winter,YES,YES,CONDITIONAL,YES,E2电子+星历,PARTIAL,地方时代理
+I50.solar.crossing,YES,PARTIAL,CONDITIONAL,YES,E2电子+星历,PARTIAL,节点插值非原生逐日
+I50.month.ra,YES,YES,CONDITIONAL,YES,E1几何+星历,OPEN,与现代定气非等价
+I50.month.mean,YES,YES,CONDITIONAL,YES,E2电子+星历,PARTIAL,古实际交节例待验
+I50.month.general,YES,PARTIAL,OPEN,YES,E2明代文献,OPEN,过宫与中气不可混
+I50.hour.angle,YES,PARTIAL,OPEN,NO,E1结构,OPEN,时角不等赤经
+I50.life.palace,YES,PARTIAL,OPEN,NO,E2电子,OPEN,原文起点歧义
