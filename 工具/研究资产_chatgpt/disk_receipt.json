@@ -1,0 +1,35 @@
+{
+  "runtime": "Node v22.16.0, local isolated fixture; final source blobs verified against GitHub",
+  "coreBlob": "082c3c8f85d3a25b3f0a398164334aab890b813f",
+  "cliBlob": "e94b685ea4e8899ef739f2dc1d13aa1fde1be48e",
+  "priorCliBlob": "c1c96cb74d1ced9148c929a69b6054e6d6b3ac7a",
+  "csvSha256": "8f3f89cc387f7e82194e8426454828ae2d7b2e04664aa447d474eac03acfcf13",
+  "remoteSeedBlob": "f2ac98a489a4e55c05ac63e62fc16e8dde2e7412",
+  "remoteSeedRecords": 17,
+  "tests11": [
+    "committed-style seed cached-only raw",
+    "committed-style seed cached-only small",
+    "committed-style seed cached-only whole",
+    "empty blocked",
+    "reason required",
+    "publish allowed",
+    "published file exists",
+    "published reuse",
+    "publish blocked without permission",
+    "unicode Git search",
+    "corrupt disk reject"
+  ],
+  "finalCliTests3": [
+    "gate blocked exit 2",
+    "semantic lookup by Chinese keyword",
+    "cached-only raw still zero new"
+  ],
+  "keyAndResultHashMatchRemote": true,
+  "limitations": [
+    "local seed fixture reconstructed from disk results, not full remote seed checkout; 3 queried keys/result hashes compared to actual remote",
+    "lookup/gate local fixture tests use small semantic index with same structure",
+    "whole-repository CI not run",
+    "separate test runner added; individual test assertions executed, runner not yet executed"
+  ],
+  "regressionExecution": "One-time 226 modern root migration in Python; later tests do not recompute modern astronomy. Cold disk tests explicitly re-run historical algorithms only."
+}
