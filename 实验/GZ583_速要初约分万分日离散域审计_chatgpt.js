@@ -1,0 +1,7 @@
+// Static frozen-table comparison; NOT a production historical calendrical operator.
+const D=7290n, defs=[{d:7,L:6478n,B:89n,p:11n,q:-1n},{d:14,L:5666n,B:78n,p:-103n,q:-30n},{d:21,L:4854n,B:67n,p:-7n,q:3n},{d:28,L:4043n,B:55n,p:75n,q:null}];
+const abs=a=>a<0n?-a:a,frac=(n,d)=>({n,d}),sub=(a,b)=>frac(a.n*b.d-b.n*a.d,a.d*b.d),val=a=>Number(a.n)/Number(a.d);
+const results=[];
+for(const x of defs){let mis=[],max=null,at=null,valid=0,undefinedApprox=0,maxInput=null,atInput=null;for(let r=0n;r<=(x.d===28?4043n:D-1n);r++){const z=r*10000n/D,b=x.B*100n,e=r<=x.L,f=z<=b;if(e!==f)mis.push(Number(r));if(!f&&x.q===null){undefinedApprox++;continue}const u=e?frac(x.p*r,x.L):frac(x.p*(D-x.L)+x.q*(r-x.L),D-x.L),v=f?frac(x.p*z,b):frac(x.p*(10000n-b)+x.q*(z-b),10000n-b);const err=sub(v,u);if(max===null||abs(err.n)*max.d>abs(max.n)*err.d){max=err;at=Number(r)}const unquant=r*10000n,vv=unquant<=b*D?frac(x.p*unquant,b*D):x.q===null?null:frac(x.p*(10000n-b)*D+x.q*(unquant-b*D),(10000n-b)*D);if(vv){const e2=sub(v,vv);if(maxInput===null||abs(e2.n)*maxInput.d>abs(maxInput.n)*e2.d){maxInput=e2;atInput=Number(r)}}valid++}results.push({day:x.d,mis:mis.length?{count:mis.length,first:mis[0],last:mis.at(-1)}:null,valid,undefinedApprox,maxErrorCentidu:max?val(max):null,at,maxInputErrorCentidu:maxInput?val(maxInput):null,atInput});}
+const result={domain:"integer original day-law parts; day28 0..4043 inclusive; continuous fractional output; no missing tail invented",results};
+console.log(JSON.stringify(result,null,2));
