@@ -24,3 +24,5 @@
 2026-12-03 GZ583继续：前驱 e73372f158e3728220c61461b574f2cdb7fd5313 CI47117485512 success；704路径697blob，工具/研究资产_chatgpt/inventory/GZ583_search_delta_e73372f1.json，工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v6.json累计65、余639路径。原始证据/GZ583_月离双编码反向近整及潜变量区间手算_chatgpt.md：28行手核反向近整28/28、正向25/28、共同双近整28/28、双截尾27/28，原表不改，非生产运行；工具/研究资产_chatgpt/semantic_context_packets.mjs与CI新步骤机械提取全文上下文待真实回执；保持严格语义审核门禁，不跳GZ584。
 
 2026-12-03 GZ583续：前驱 5943032c49524725ff212571ab5b1eb1f66d5002 CI47120600886 success，709路径702blob上下文零缺项，38实际完整匹配审核；工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v7.json累计103余606。原始证据/GZ583_月离统一递推及十三十九日异文候选_chatgpt.md、实验/GZ583_月离电子原表静态合同与两处异文候选审计_chatgpt.js、原始证据/GZ583_月离原表静态合同实际校核输出_chatgpt.json真实静态源表QA；13/19候选非原刻，首日与真实短末日未裁，原表不变，生产正交/速要未授权。不跳GZ584。
+
+2026-12-03 GZ583续：前驱 42931a12c4853d8df9e391c236a03ac95c7a404d CI47122754959 success，715路径708blob零缺项，工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v8.json累计107余608；原始证据/GZ583_月离四分反射与明天授时函数结构对照_chatgpt.md、实验/GZ583_纪元月离冻结节点七形状静态判别_chatgpt.js、原始证据/GZ583_月离七形状冻结节点实际输出_chatgpt.json；静态28节点/27差分七形状（后加明天/授时两文献候选），正弦精确生成否定，授时归一三次近似最小而非精确或传播证明，三反射仅插值。保持历史生产门禁，不转GZ584。

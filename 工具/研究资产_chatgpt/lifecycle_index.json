@@ -24,7 +24,9 @@
     "jiyuan.moon.time-to-angle-rounding": "jiyuan.moon.time-to-angle-rounding@1",
     "jiyuan.moon.latent-quantizer-intersection": "jiyuan.moon.latent-quantizer-intersection@1",
     "jiyuan.moon.daily-table-contract": "jiyuan.moon.daily-table-contract@1",
-    "jiyuan.moon.two-emendations": "jiyuan.moon.two-emendations@1"
+    "jiyuan.moon.two-emendations": "jiyuan.moon.two-emendations@1",
+    "jiyuan.moon.fixed-sine-exact-table": "jiyuan.moon.fixed-sine-exact-table@1",
+    "jiyuan.moon.normalized-polynomial-shape": "jiyuan.moon.normalized-polynomial-shape@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -443,6 +445,46 @@
         "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
         "原始证据/GZ583_月离原表静态合同实际校核输出_chatgpt.json",
         "实验/GZ583_月离电子原表静态合同与两处异文候选审计_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.fixed-sine-exact-table@1",
+      "status": "REFUTED",
+      "statement": "固定原转周和四分极值的纯正弦经百分度近整能精确生成纪元迟疾表",
+      "scope": "特定固定幅度周期单谐波模型，非否定所有正弦级数或历史几何",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_月离四分反射与明天授时函数结构对照_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_月离七形状冻结节点实际输出_chatgpt.json",
+        "实验/GZ583_纪元月离冻结节点七形状静态判别_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.normalized-polynomial-shape@1",
+      "status": "SUPPORTED",
+      "statement": "归一化授时三次式在已比较七种固定候选中最接近纪元表，节点/差分MAE .019971951/.009911320；明天二次 .057169261/.045541978",
+      "scope": "源表静态探索性比较；后两形状事后追加；无历史生成及传播结论",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_月离四分反射与明天授时函数结构对照_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_月离七形状冻结节点实际输出_chatgpt.json",
+        "实验/GZ583_纪元月离冻结节点七形状静态判别_chatgpt.js"
       ],
       "dependsOn": [
         "jiyuan.moon.daily-table-contract@1"

@@ -841,5 +841,101 @@
         "sha256": "f3f084e9fb59f0cf6c93cf27110cf0e716fd5853427154ca2b65b39c2a304473"
       }
     ]
+  },
+  {
+    "id": "jiyuan.moon.fixed-sine-exact-table@1",
+    "claimId": "jiyuan.moon.fixed-sine-exact-table",
+    "version": 1,
+    "prev": null,
+    "action": "REFUTE",
+    "status": "REFUTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "固定原转周和四分极值的纯正弦经百分度近整能精确生成纪元迟疾表",
+    "scope": "特定固定幅度周期单谐波模型，非否定所有正弦级数或历史几何",
+    "discriminator": "第2日1.243306 vs1.31；28节点MAE .053003978",
+    "reason": "电子表节点直接反例，不需拟合",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.daily-table-contract@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_月离四分反射与明天授时函数结构对照_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "b0f5bae6aecd54ded46b3e8d0b0215a811fe1f52b3666acdf874b9e47bbf64ab"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "42931a12c4853d8df9e391c236a03ac95c7a404d",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_月离七形状冻结节点实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "5359df4afaa513f2a7bbc59a42034202fa1b4e3a3dd56cee74cd063c6827527c"
+      },
+      {
+        "path": "实验/GZ583_纪元月离冻结节点七形状静态判别_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "3445bc3b6e91ff85f981db9d1fafc7d0e5386bad71fd34d45d9be4044bb5aa7f"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.moon.normalized-polynomial-shape@1",
+    "claimId": "jiyuan.moon.normalized-polynomial-shape",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "归一化授时三次式在已比较七种固定候选中最接近纪元表，节点/差分MAE .019971951/.009911320；明天二次 .057169261/.045541978",
+    "scope": "源表静态探索性比较；后两形状事后追加；无历史生成及传播结论",
+    "discriminator": "固定T与四分端值，全部28节点与27相邻差，不拟合",
+    "reason": "不能以较小残差证明历史同源，仍超过量化；明天明文和授时既存公式分账",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.daily-table-contract@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_月离四分反射与明天授时函数结构对照_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "b0f5bae6aecd54ded46b3e8d0b0215a811fe1f52b3666acdf874b9e47bbf64ab"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "42931a12c4853d8df9e391c236a03ac95c7a404d",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_月离七形状冻结节点实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "5359df4afaa513f2a7bbc59a42034202fa1b4e3a3dd56cee74cd063c6827527c"
+      },
+      {
+        "path": "实验/GZ583_纪元月离冻结节点七形状静态判别_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "3445bc3b6e91ff85f981db9d1fafc7d0e5386bad71fd34d45d9be4044bb5aa7f"
+      }
+    ]
   }
 ]
