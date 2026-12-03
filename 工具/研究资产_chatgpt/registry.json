@@ -55,7 +55,18 @@
       "dependencies": [],
       "source": "GZ575/GZ576 migration",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "registered CSV exact SHA256",
+      "outputContract": "226 rows {j,year,split,jd TT day,trueDeg,beta deg}",
+      "limits": "frozen data; no ephemeris solve",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.epoch.v1": {
       "version": 1,
@@ -69,7 +80,18 @@
       "dependencies": [],
       "source": "GZ571",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "U, A, Yf, Sf, AnTicks; integers or tick string",
+      "outputContract": "{base string,R fraction,t0,Y,S,An,x0 days}",
+      "limits": "exact integer remainder plus binary64 display",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.phase.inputs.v1": {
       "version": 1,
@@ -83,7 +105,18 @@
       ],
       "source": "GZ575",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "phase index array j, epoch, original units",
+      "outputContract": "{j,t days relative to winter solstice,x anomalistic day}[]",
+      "limits": "known range j=96..546 step2 cached; negative j not accepted in current CLI",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.solar.ppo.v1": {
       "version": 1,
@@ -99,7 +132,18 @@
       ],
       "source": "GZ574",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "phase inputs, epoch, original solar L and sign version",
+      "outputContract": "signed solar correction U fraction[]",
+      "limits": "GZ574 preferred sign; old sign retained",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.lunar.ppo.v1": {
       "version": 1,
@@ -112,7 +156,18 @@
       ],
       "source": "GZ571/573",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "phase inputs, table version",
+      "outputContract": "signed lunar correction U fraction[]",
+      "limits": "original GZ571 or closure_1790",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.true.phase.v1": {
       "version": 1,
@@ -126,7 +181,18 @@
       ],
       "source": "GZ574",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "phase inputs + solar/lunar fractions",
+      "outputContract": "{j,t,x,q corrected day}[]",
+      "limits": "implemented but no seed for this operator yet",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "IMPLEMENTED_NOT_SEEDED",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.node.phase.v1": {
       "version": 1,
@@ -146,7 +212,18 @@
       ],
       "source": "GZ575/576",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "phase inputs, solar/lunar correction, J ticks, rate, orientation deg",
+      "outputContract": "{j,raw day,cor day,phi deg}[]",
+      "limits": "three candidates explicit; no historical choice",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.node.compare.v1": {
       "version": 1,
@@ -157,7 +234,18 @@
       ],
       "source": "GZ575/576",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "node phase and frozen modern reference, join by j",
+      "outputContract": "train and prior_holdout summaries + all rows",
+      "limits": "historical holdout label is already seen; regression only",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.mean.month.v1": {
       "version": 1,
@@ -171,7 +259,18 @@
       ],
       "source": "GZ582",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "epoch and original year/month constants",
+      "outputContract": "37 {i,k,r,c,t} rows, days",
+      "limits": "fixed i0..36 as GZ582; not general civil calendar",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.pingjiao.v1": {
       "version": 1,
@@ -186,7 +285,18 @@
       ],
       "source": "GZ582",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "mean month rows, epoch, J ticks",
+      "outputContract": "37 {i,k,z,phase} rows, days",
+      "limits": "mean node zero without orientation; not all continuous nodes",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     },
     "gt.zhengjiao.v1": {
       "version": 1,
@@ -202,7 +312,18 @@
       ],
       "source": "GZ582",
       "status": "CONDITIONAL_REUSE",
-      "implementation": "core.mjs"
+      "implementation": "core.mjs",
+      "inputContract": "pingjiao rows, epoch, lunar table, node rate",
+      "outputContract": "37 {i,k,z,phase,x,cor,tc} rows, days",
+      "limits": "GZ582 original rate; no nine-road or absolute historical acceptance",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_IN_PILOT",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "PILOT_ONLY"
+      }
     }
   },
   "history": "Historical truth not accepted; old sign, original/1790 table, raw/small/whole J explicit; no default historical claim.",
@@ -213,5 +334,40 @@
     "GT nine roads",
     "GT eclipse full local geometry",
     "Ji Yuan and other calendar adapters"
-  ]
+  ],
+  "parameterSets": {
+    "raw": {
+      "J": "3273619944",
+      "orientation": 0,
+      "solarSign": "GZ574_reversed",
+      "historical": "original J; absolute node FAIL"
+    },
+    "small": {
+      "J": "3273619954",
+      "orientation": 0,
+      "solarSign": "GZ574_reversed",
+      "historical": "GZ575 candidate; not original text"
+    },
+    "whole": {
+      "J": "3273629944",
+      "orientation": 180,
+      "solarSign": "GZ574_reversed",
+      "historical": "external correction + modern node direction diagnostic; not original text"
+    },
+    "whole0": {
+      "J": "3273629944",
+      "orientation": 0,
+      "solarSign": "GZ574_reversed",
+      "historical": "ancient raw orientation candidate; not seeded"
+    },
+    "old": {
+      "J": "3273619944",
+      "orientation": 0,
+      "solarSign": "GZ571_old",
+      "historical": "retained regression only; old solar sign not preferred"
+    }
+  },
+  "sourceIndex": "semantic_index.json",
+  "inventory": "inventory/summary.json",
+  "activeGate": "migration_status.json"
 }
