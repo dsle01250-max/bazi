@@ -17,6 +17,8 @@ export function diskStore(seed,dir,reason,publishedDir=null){
 function main(argv){
  const [cmd,id,preset="raw",...opts]=argv;
  if(cmd==="gate"){let g=JSON.parse(fs.readFileSync(path.join(here,"migration_status.json"),"utf8"));console.log(JSON.stringify(g,null,2));if(g.mode!=="RESEARCH_ALLOWED")process.exitCode=2;return}
+ function textHits(q){let g=spawnSync("git",["-C",repo,"grep","-l","-I","-F","-i","-e",q,"HEAD","--","实验","原始证据","研究整理","凭证","问题树","备忘","数据","工具",":(exclude)工具/研究资产_chatgpt/**"],{encoding:"utf8",maxBuffer:32*1024*1024});if(g.status===1)return [];if(g.status!==0)throw Error("BLOCKED git content search failed: "+g.stderr);return g.stdout.split("\n").filter(Boolean)}
+ if(cmd==="textsearch"){let q=argv.slice(1).join(" ");if(!q)throw Error("textsearch requires exact keyword");console.log(JSON.stringify(textHits(q),null,2));return}
  if(cmd==="lookup"||cmd==="preflight"){
   let q=argv.slice(1).join(" ").toLowerCase();if(!q)throw Error("lookup needs topic or round");
   const read=n=>JSON.parse(fs.readFileSync(path.join(here,n),"utf8")),matches=x=>JSON.stringify(x).toLowerCase().includes(q),semantic=read("semantic_index.json"),rounds=read("inventory/GZ563-582.json"),archives=read("archive_index.json"),external=read("external_registry.json");
@@ -27,7 +29,7 @@ function main(argv){
   const legacy=read("legacy/summary.json");for(const s of legacy.sources){let a=read("legacy/"+s.group+".json").records.filter(matches);out.push(...a.slice(0,30).map(x=>({type:"legacy_candidate",...x})));if(a.length>30)out.push({id:s.group,type:"more_legacy_matches",count:a.length-30})}
   let d=read("existing_data_index.json"),found=new Map();for(let x of [...d.structured,...d.resultNamed])if(matches(x))found.set(x.path,x);out.push(...[...found.values()].slice(0,35).map(x=>({type:"existing_file",...x})));if(found.size>35)out.push({type:"more_existing_files",count:found.size-35});
   let r=spawnSync("git",["-C",repo,"ls-tree","-rz","--name-only","HEAD"],{encoding:"utf8",maxBuffer:32*1024*1024});if(r.status===0){let a=r.stdout.split("\0").filter(s=>s&&s.toLowerCase().includes(q));out.push(...a.slice(0,35).map(path=>({type:"live_path",path})));if(a.length>35)out.push({type:"more_live_paths",count:a.length-35})}
-  if(cmd==="preflight"){console.log(JSON.stringify({query:q,status:"LOOKUP_COMPLETE_NOT_AUTHORIZATION",matches:out,required:["identify existing result/version","declare specific NEW/REUSE/REGRESSION/BLOCKED","persist results before next GZ","unresolved historical evidence remains OPEN"]},null,2));return}
+  if(cmd==="preflight"){let content=textHits(q);console.log(JSON.stringify({query:q,status:"LOOKUP_COMPLETE_NOT_AUTHORIZATION",matches:out,contentMatchCount:content.length,contentMatches:content.slice(0,50),required:["identify existing result/version","declare specific NEW/REUSE/REGRESSION/BLOCKED","persist results before next GZ","unresolved historical evidence remains OPEN"]},null,2));return}
   console.log(JSON.stringify(out,null,2));return
  }
  if(cmd==="archive"){let ix=JSON.parse(fs.readFileSync(path.join(here,"archive_index.json"),"utf8")),r=ix.entries.find(x=>x.id===id||x.id==="archive."+id+".v1");if(!r)throw Error("BLOCKED archive not registered");let d=JSON.parse(fs.readFileSync(path.join(repo,r.path),"utf8"));if(d.outputSha256!==r.resultHash||sha256(JSON.stringify(d.output))!==r.resultHash)throw Error("archive checksum mismatch");console.log(JSON.stringify(d,null,2));if(d.status==="BLOCKED_ARCHIVE_REPLAY")process.exitCode=2;return}
@@ -35,7 +37,7 @@ function main(argv){
  if(cmd==="list"){console.log(JSON.stringify(registry,null,2));return}
  if(cmd==="impact"){console.log(JSON.stringify(impact(argv.slice(1)),null,2));return}
  if(cmd==="search"){let q=argv.slice(1).join(" ").toLowerCase();if(!q)throw Error("search needs keyword");let r=spawnSync("git",["-C",repo,"ls-tree","-rz","--name-only","HEAD"],{encoding:"utf8",maxBuffer:32*1024*1024});if(r.status!==0)throw Error(r.stderr);console.log(r.stdout.split("\0").filter(s=>s.toLowerCase().includes(q)).join("\n"));return}
- if(!["run","plan"].includes(cmd)||!defs[id]||!(preset in presets))throw Error("usage: gate | lookup <topic> | preflight <topic> | archive <id> | data <keyword> | list | impact <parameter> | search <keyword> | run <operator> [raw|small|whole|whole0|old] [--allow-new --reason <why>] [--publish] [--full]");
+ if(!["run","plan"].includes(cmd)||!defs[id]||!(preset in presets))throw Error("usage: gate | lookup <topic> | preflight <topic> | archive <id> | data <keyword> | list | impact <parameter> | search <keyword> | textsearch <keyword> | run <operator> [raw|small|whole|whole0|old] [--allow-new --reason <why>] [--publish] [--full]");
  const arg=k=>{let i=opts.indexOf(k);if(i<0)return null;if(!opts[i+1]||opts[i+1].startsWith("--"))throw Error("missing "+k);return opts[i+1]};
  const allowNew=cmd==="run"&&opts.includes("--allow-new"),reason=arg("--reason");if(allowNew&&!reason?.trim())throw Error("--allow-new requires --reason");
  const seed=opts.includes("--no-seed")?[]:["cache_seed.json","cache_m02.json","cache_m02_variants.json"].flatMap(n=>JSON.parse(fs.readFileSync(path.join(here,n),"utf8")));if(new Set(seed.map(x=>x[0])).size!==seed.length)throw Error("duplicate seed keys");
