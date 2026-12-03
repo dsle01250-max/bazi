@@ -1,0 +1,316 @@
+{
+  "schema": 1,
+  "scope": "existing engines on ChatGPT branch baseline; original source pinned; no execution claims from registration",
+  "operators": {
+    "external.qizheng.chart.v022": {
+      "path": "工具/七政四余复原引擎/qizheng_engine.py",
+      "function": "chart",
+      "arity": [
+        8,
+        9
+      ],
+      "packages": [
+        "ephem"
+      ],
+      "sources": [
+        {
+          "path": "工具/七政四余复原引擎/qizheng_engine.py",
+          "gitBlob": "f452463095a96c102c6ade5aa40edad99799c877"
+        }
+      ],
+      "contract": "Proleptic Gregorian datetime, local fixed integer UTC offset, site; PyEphem modern of-date positions and derived mean nodes; text. NOT Song native calendar; ziqi NULL without epoch.",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.frame.ascendant.v01": {
+      "path": "工具/传承引擎/core_frame.py",
+      "function": "ascendant",
+      "arity": [
+        8,
+        8
+      ],
+      "packages": [
+        "ephem"
+      ],
+      "sources": [
+        {
+          "path": "工具/传承引擎/core_frame.py",
+          "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+        }
+      ],
+      "contract": "Gregorian datetime/site/fixed timezone -> ascendant degrees, tropical sign; not discrete Minggong",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.frame.houses.v01": {
+      "path": "工具/传承引擎/core_frame.py",
+      "function": "houses",
+      "arity": [
+        1,
+        2
+      ],
+      "packages": [
+        "ephem"
+      ],
+      "sources": [
+        {
+          "path": "工具/传承引擎/core_frame.py",
+          "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+        }
+      ],
+      "contract": "tropical sign index -> whole-sign houses; not all historical palace systems",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.bazi.chart.v01": {
+      "path": "工具/传承引擎/bazi_gen.py",
+      "function": "bazi",
+      "arity": [
+        8,
+        9
+      ],
+      "packages": [
+        "ephem"
+      ],
+      "sources": [
+        {
+          "path": "工具/传承引擎/bazi_gen.py",
+          "gitBlob": "0974f9543fc579d74e0b329ed186bb133d83d986"
+        },
+        {
+          "path": "工具/传承引擎/core_frame.py",
+          "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+        }
+      ],
+      "contract": "Gregorian local timestamp/site -> existing conditional structural chart text; no predictive interpretation",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.ziwei.chart.v01": {
+      "path": "工具/传承引擎/ziwei_gen.py",
+      "function": "chart",
+      "arity": [
+        8,
+        9
+      ],
+      "packages": [
+        "ephem",
+        "lunardate"
+      ],
+      "sources": [
+        {
+          "path": "工具/传承引擎/ziwei_gen.py",
+          "gitBlob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+        },
+        {
+          "path": "工具/传承引擎/core_frame.py",
+          "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+        },
+        {
+          "path": "工具/传承引擎/bazi_gen.py",
+          "gitBlob": "0974f9543fc579d74e0b329ed186bb133d83d986"
+        }
+      ],
+      "contract": "Uses lunardate supported range and next-month leap policy, NOT ancient 1094 native calendar; text",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.ziwei.bureau.v01": {
+      "path": "工具/传承引擎/ziwei_gen.py",
+      "function": "wuxing_ju",
+      "arity": [
+        2,
+        2
+      ],
+      "packages": [
+        "ephem",
+        "lunardate"
+      ],
+      "sources": [
+        {
+          "path": "工具/传承引擎/ziwei_gen.py",
+          "gitBlob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+        },
+        {
+          "path": "工具/传承引擎/core_frame.py",
+          "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+        },
+        {
+          "path": "工具/传承引擎/bazi_gen.py",
+          "gitBlob": "0974f9543fc579d74e0b329ed186bb133d83d986"
+        }
+      ],
+      "contract": "year stem 0..9 + ming branch 0..11 -> bureau, element, stem-branch; equivalent JS adapter symbol.ziwei.bureau.v1",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.ziwei.anchor.v01": {
+      "path": "工具/传承引擎/ziwei_gen.py",
+      "function": "an_ziwei",
+      "arity": [
+        2,
+        2
+      ],
+      "packages": [
+        "ephem",
+        "lunardate"
+      ],
+      "sources": [
+        {
+          "path": "工具/传承引擎/ziwei_gen.py",
+          "gitBlob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+        },
+        {
+          "path": "工具/传承引擎/core_frame.py",
+          "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+        },
+        {
+          "path": "工具/传承引擎/bazi_gen.py",
+          "gitBlob": "0974f9543fc579d74e0b329ed186bb133d83d986"
+        }
+      ],
+      "contract": "lunar day, bureau -> branch; equivalent JS adapter symbol.ziwei.anchors.v1",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.vedic.chart.v01": {
+      "path": "工具/传承引擎/vedic_gen.py",
+      "function": "chart",
+      "arity": [
+        8,
+        8
+      ],
+      "packages": [
+        "ephem"
+      ],
+      "sources": [
+        {
+          "path": "工具/传承引擎/vedic_gen.py",
+          "gitBlob": "cd8d56ee069644ae9b624b1c170fa9537d134d5d"
+        },
+        {
+          "path": "工具/传承引擎/core_frame.py",
+          "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+        }
+      ],
+      "contract": "existing modern sidereal/ayanamsa candidate; not historical Sanskrit source proof",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.western.chart.v01": {
+      "path": "工具/传承引擎/western_gen.py",
+      "function": "chart",
+      "arity": [
+        8,
+        9
+      ],
+      "packages": [
+        "ephem"
+      ],
+      "sources": [
+        {
+          "path": "工具/传承引擎/western_gen.py",
+          "gitBlob": "d1afadc2c2db30c38e5c66221ef674412c6954de"
+        },
+        {
+          "path": "工具/传承引擎/core_frame.py",
+          "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+        }
+      ],
+      "contract": "existing modern tropical whole-sign candidate; not historical Greek planetary table",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.jiuzhi.jya.v01": {
+      "path": "工具/传承引擎/jiuzhi_九执历.py",
+      "function": "jya",
+      "arity": [
+        1,
+        1
+      ],
+      "packages": [],
+      "sources": [
+        {
+          "path": "工具/传承引擎/jiuzhi_九执历.py",
+          "gitBlob": "8f1754dcfd54c52e629572baa8439a4a7185ac38"
+        }
+      ],
+      "contract": "original jya table linear interpolation; input degrees; output original table units",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.jiuzhi.rahu.v01": {
+      "path": "工具/传承引擎/jiuzhi_九执历.py",
+      "function": "rahu_longitude",
+      "arity": [
+        2,
+        2
+      ],
+      "packages": [],
+      "sources": [
+        {
+          "path": "工具/传承引擎/jiuzhi_九执历.py",
+          "gitBlob": "8f1754dcfd54c52e629572baa8439a4a7185ac38"
+        }
+      ],
+      "contract": "explicit epoch and date as supported by original function; no new implicit epoch choice",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required"
+    },
+    "external.bazi.semantics.v01": {
+      "path": "工具/传承引擎/bazi_semantics_codex.py",
+      "function": "analyze",
+      "arity": [
+        1,
+        1
+      ],
+      "packages": [],
+      "sources": [
+        {
+          "path": "工具/传承引擎/bazi_semantics_codex.py",
+          "gitBlob": "1eba956455196a063904998514a96d839d502bcc"
+        }
+      ],
+      "contract": "four supplied pillars -> diagnostic structure; weights not predictive",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required",
+      "adapter": "parse_pillars"
+    },
+    "external.bazi.qualitative.v01": {
+      "path": "工具/qualitative_state_engine_codex/engine.py",
+      "function": "evaluate",
+      "arity": [
+        1,
+        1
+      ],
+      "packages": [],
+      "sources": [
+        {
+          "path": "工具/qualitative_state_engine_codex/engine.py",
+          "gitBlob": "82e6bdd617436c4a0dcab91beb6c4e0bcaab155c"
+        },
+        {
+          "path": "工具/qualitative_state_engine_codex/rules.json",
+          "gitBlob": "0f37ed0be7401d787851048333c0baee1cde4ff7"
+        }
+      ],
+      "contract": "explicit qualitative case -> candidate state transitions; no automatic prediction",
+      "implementation": "original Python module, no rewrite",
+      "status": "REGISTERED_EXTERNAL; local dependency/version check required",
+      "adapter": "QualitativeStateEngine"
+    }
+  },
+  "indexOnly": [
+    {
+      "path": "工具/skills/mingli-paipan/scripts/paipan.py",
+      "gitBlob": "7800fc3692526795163f6aa639f21b0388016a2a",
+      "reason": "existing multi-engine orchestrator; call named cached producer rather than rerun all charts"
+    },
+    {
+      "path": "凭证/Bazi_Core_河洛干支研究_codex/README.md",
+      "gitBlob": "86b7642f09619523ff6b1fd01658d6fcf92056cd",
+      "reason": "research axioms, hypotheses and evidence, not numerical engine"
+    }
+  ],
+  "environmentObservation": "current Python 3.13.5 probe: ephem/lunardate absent; swisseph/scipy present. Do not fake runtime validation. Use actual original dependencies in local repo."
+}
