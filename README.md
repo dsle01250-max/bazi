@@ -9,6 +9,9 @@
 - [Claude 工作分支](https://github.com/dsle01250-max/bazi/tree/claude-a/work) 保存独立校勘与复核。[Codex 工作分支](https://github.com/dsle01250-max/bazi/tree/codex/work) 保存早期独立工件。[PR](https://github.com/dsle01250-max/bazi/pulls)承载待复核修改。
 - [默认分支 `main`](https://github.com/dsle01250-max/bazi/tree/main) 保存独立同步和历法补证。看 GitHub 首页时，先确认当前分支。
 
+## 当前强制任务：研究资产迁移（2026-12-03）
+**先完成复用基础设施，GZ583 HOLD。** ChatGPT研究分支先读取[活动门禁](工具/研究资产_chatgpt/migration_status.json)、[研究资产入口](工具/研究资产_chatgpt/README.md)及[迁移接续](凭证/研究资产迁移接续_chatgpt.md)，再读历史GZ凭证；历史研究快照不删除。Node 22+：`node 工具/研究资产_chatgpt/cli.mjs gate`，退出2代表暂停新GZ；`lookup`/`search`定位旧成果，`run`默认只复用已有结果。未闭模块继续迁移，不能绕开门禁重复生成天文真值。
+
 ## 接续 ChatGPT 的 GZ 研究
 
 在研究分支的提交页打开最近一轮的 `状态与日志增量`，再读同一轮 `凭证/` 下的接续稿。证据位于 `原始证据/`，分析位于 `研究整理/` 或 `备忘/`，独立程序和结果位于 `实验/`。最新一轮如果只提交了部分文件，等状态增量和接续稿齐备后再接下一轮。根 `状态.md` 和 `research-log.md` 可追溯早期记录。
