@@ -33,7 +33,9 @@
     "jiyuan.moon.two-stage-rate-quantization-witness": "jiyuan.moon.two-stage-rate-quantization-witness@1",
     "jiyuan.moon.single-cubic-angle-quarter-boundary": "jiyuan.moon.single-cubic-angle-quarter-boundary@1",
     "jiyuan.moon.special-shared-daily-rate": "jiyuan.moon.special-shared-daily-rate@1",
-    "jiyuan.moon.special-boundary-interface": "jiyuan.moon.special-boundary-interface@1"
+    "jiyuan.moon.special-boundary-interface": "jiyuan.moon.special-boundary-interface@1",
+    "jiyuan.moon.progress-independent-rounding-witness": "jiyuan.moon.progress-independent-rounding-witness@1",
+    "jiyuan.moon.joint-rounding-complete-table": "jiyuan.moon.joint-rounding-complete-table@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -632,6 +634,46 @@
       "dependsOn": [
         "jiyuan.moon.daily-table-contract@1",
         "jiyuan.node.special-turn-dispatch@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.progress-independent-rounding-witness@1",
+      "status": "SUPPORTED",
+      "statement": "进退衰与转定分两字段可以由同一潜在速度循环独立近整生成",
+      "scope": "仅两字段数学见证，非历史参数",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_进退衰联合舍位与三处疑读分型_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_进退衰三字段区间判别实际输出_chatgpt.json",
+        "实验/GZ583_进退衰与角时共同母量舍位静态判别_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.joint-rounding-complete-table@1",
+      "status": "REFUTED",
+      "statement": "原表普通日角率、时率、转定分与进退衰均由固定m/b共同母量一次独立近整生成",
+      "scope": "必要条件；原表不改；24普通日/20邻对，非全部特殊段",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_进退衰联合舍位与三处疑读分型_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_进退衰三字段区间判别实际输出_chatgpt.json",
+        "实验/GZ583_进退衰与角时共同母量舍位静态判别_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1"
       ]
     }
   ]

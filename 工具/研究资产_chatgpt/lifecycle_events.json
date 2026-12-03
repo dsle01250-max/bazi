@@ -1270,5 +1270,101 @@
         "sha256": "40296a11c82c70485ac5de2b1fe884f5f3958948879dcc8f751d0308aebb8881"
       }
     ]
+  },
+  {
+    "id": "jiyuan.moon.progress-independent-rounding-witness@1",
+    "claimId": "jiyuan.moon.progress-independent-rounding-witness",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "进退衰与转定分两字段可以由同一潜在速度循环独立近整生成",
+    "scope": "仅两字段数学见证，非历史参数",
+    "discriminator": "e1=-.3,e2=.3余0，28/28；原g和+1",
+    "reason": "区别直接整数累加失败与潜变量存在性",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.daily-table-contract@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_进退衰联合舍位与三处疑读分型_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "a43806d52e23afbd10173c86dc3cbf1bb784189afea1a48b37911b4eb282f646"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "e49bc86d0684945941bf63ffa9b099742bef95f6",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_进退衰三字段区间判别实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "89ac7901b5c3427a08675b5ea42ac849c5d30db16f142c4035ddda33a76af121"
+      },
+      {
+        "path": "实验/GZ583_进退衰与角时共同母量舍位静态判别_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "fa26a9532f3a10d28d7a1ea70bc0ca743f9f55eec39c83e90286b278d62e9942"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.moon.joint-rounding-complete-table@1",
+    "claimId": "jiyuan.moon.joint-rounding-complete-table",
+    "version": 1,
+    "prev": null,
+    "action": "REFUTE",
+    "status": "REFUTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "原表普通日角率、时率、转定分与进退衰均由固定m/b共同母量一次独立近整生成",
+    "scope": "必要条件；原表不改；24普通日/20邻对，非全部特殊段",
+    "discriminator": "13日三交空、1日邻对区间不交；19日接缝2>1.5",
+    "reason": "多字段独立量化反例，不能仅以舍位解释",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.daily-table-contract@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_进退衰联合舍位与三处疑读分型_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "a43806d52e23afbd10173c86dc3cbf1bb784189afea1a48b37911b4eb282f646"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "e49bc86d0684945941bf63ffa9b099742bef95f6",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_进退衰三字段区间判别实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "89ac7901b5c3427a08675b5ea42ac849c5d30db16f142c4035ddda33a76af121"
+      },
+      {
+        "path": "实验/GZ583_进退衰与角时共同母量舍位静态判别_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "fa26a9532f3a10d28d7a1ea70bc0ca743f9f55eec39c83e90286b278d62e9942"
+      }
+    ]
   }
 ]
