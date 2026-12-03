@@ -22,7 +22,7 @@ function main(argv){
  if(cmd==="lookup"||cmd==="preflight"){
   let q=argv.slice(1).join(" ").toLowerCase();if(!q)throw Error("lookup needs topic or round");
   const read=n=>JSON.parse(fs.readFileSync(path.join(here,n),"utf8")),matches=x=>JSON.stringify(x).toLowerCase().includes(q),semantic=read("semantic_index.json"),rounds=read("inventory/GZ563-582.json"),archives=read("archive_index.json"),external=read("external_registry.json");
-  let out=semantic.topics.filter(matches).map(t=>({...t,assets:t.rounds.flatMap(x=>rounds[x]||[])}));
+  let out=semantic.topics.filter(matches).map(t=>({...t,assets:t.rounds.flatMap(x=>(rounds.recent||rounds)[x]||[])}));
   out.push(...Object.entries(registry.operators).filter(([k,v])=>matches({id:k,...v})).map(([id,v])=>({id,type:"registered_operator",...v})));
   out.push(...archives.entries.filter(matches).map(x=>({type:"archived_result",...x})),...archives.rounds.filter(matches).map(x=>({type:"round_result_index",...x})));
   out.push(...Object.entries(external.operators).filter(([k,v])=>matches({id:k,...v})).map(([id,v])=>({id,type:"existing_engine",...v})));
