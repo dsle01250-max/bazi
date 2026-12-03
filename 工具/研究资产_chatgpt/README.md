@@ -52,3 +52,6 @@ node 工具/研究资产_chatgpt/cli.mjs lifecycle-audit HEAD
 
 ## 真实全仓验收（2026-12-03）
 GitHub Actions push 工作流 .github/workflows/research-assets-acceptance.yml 在研究分支自动执行 full_repo_acceptance.mjs。实际验收 23/23 PASS，固定HEAD 074c55320b8832020d0d10a361478ec6ede0e312，Run 47096793690；见 full_repo_acceptance_receipt.json。完整Git对象、12599原路径+1无损映射、0缺失。GZ583全文检索已完成但未审核（680路径），后续须针对实际执行HEAD重新prepare并逐路径审查。旧Python引擎及全库历史语义仍未验收；上述旧“全仓CI未实跑”说明保留作历史，现由本节覆盖。
+
+## 工程最终验收（2026-12-03）
+真实远端 CI 47098540825：Node23/23、Python13/13、隔离统一发布11/11；见 acceptance/engineering_closure_a03d601c.json，完整Python报告/检索基线和增量均永久保存。旧Python gateway的新增运算也强制--publish/--preflight，不允许未登记结果后继续新算。GZ583仍待逐项语义审核，不把工程PASS当历史通过。

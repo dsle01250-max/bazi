@@ -3,3 +3,6 @@
 
 ## 实际远端第四轮通过
 2eded84881b5c5c6e3397b4262b7979dfcef4250；run 47098058963/job 144224210814 success；Node23/23、Python13/13及13次未预检拒绝；Python 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]，依赖 {"ephem":"4.2","lunardate":"0.2.2"}。实际清单681路径674blob，4组同blob共7重复路径，94基线delta。完整清单由远端日志13块重组并按真实core SHA256验证，与artifact同源；永久文件 工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json，SHA256 80e9402cbd9c78a7fad2e0279a580fae5f47a9832ad36027bb8f8ea8af69984a。后续不重新扫描固定快照来找同一结果。增加真实隔离正向发布回归与tracked HEAD一致性门禁，本提交待CI；未开展新GZ583数值实验。
+
+## 工程收束：真实第五轮CI PASS
+固定测试HEAD a03d601cdc4b7453d49d020cd206a036cba714e2；run 47098540825/job 144225877487 success。全仓Node23/23，Python13/13与13个拒绝负控，真实Git/Node/Python正向发布11/11。12608文件、41627可达对象、1无损映射、0缺失。永久原样例报告 工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json SHA256 7b6d95281ec30a30a513339a0a7c1541513f6245aa6ac58f1cb2777a4719f4a7，完整检索基线及增量 工具/研究资产_chatgpt/inventory/GZ583_search_delta_a03d601c.json，重构683路径676blob与真实输出一致，97基线delta；最新工程回执 工具/研究资产_chatgpt/acceptance/engineering_closure_a03d601c.json。工程B06关闭；原生天文/历史语义/未存原数据B01–B05仍独立开放。首批10工件语义裁决及勘误 研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md；未授权新计算。最新记录提交的CI仍需单独回读，不把已验源码HEAD等同记录HEAD。

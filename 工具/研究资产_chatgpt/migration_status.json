@@ -40,21 +40,22 @@
     "sourceInventoryLookupBug": "fixed and rerun against actual index",
     "fullRepoAcceptance": {
       "status": "PASS",
-      "testedHead": "074c55320b8832020d0d10a361478ec6ede0e312",
+      "testedHead": "a03d601cdc4b7453d49d020cd206a036cba714e2",
       "tests": 23,
-      "tracked": 12600,
-      "reachableObjects": 41583,
-      "originalPaths": 12599,
+      "tracked": 12608,
+      "reachableObjects": 41627,
+      "originalPaths": 12607,
       "mappedPaths": 1,
       "missing": 0,
-      "preflightUniquePaths": 680
+      "preflightUniquePaths": 683
     },
     "legacyRuntime": {
       "status": "PASS_RUNTIME_SMOKE",
-      "testedHead": "2eded84881b5c5c6e3397b4262b7979dfcef4250",
-      "runId": 47098058963,
+      "testedHead": "a03d601cdc4b7453d49d020cd206a036cba714e2",
+      "runId": 47098540825,
       "entrypoints": 13,
       "negativeControls": 13,
+      "publicationIntegration": 11,
       "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
       "packages": {
         "ephem": "4.2",
@@ -63,7 +64,7 @@
     }
   },
   "open": [],
-  "next": "GZ583：681路径674不同blob固定清单已永久保存，94基线delta；逐项语义审查仍OPEN，精确原资产复用；实际执行HEAD重做prepare，未授权新计算。",
+  "next": "GZ583：先读永久清单、增量与首批10工件语义裁决，继续余项候选审核；62L/63L/64L/65L/118L已有成果复用，旧63L交终分.88→.088勘误，日法不变，绝对相位待复验。只在实际HEAD完成审核并授权后计算新增卷79正交月度初锚/交终度递推。",
   "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -79,7 +80,8 @@
     "No blanket release of history or old ledger; re-review only relevant legacy nodes on demand, with no duplication of fixed data",
     "Claim versions append-only; support/refutation/correction and scope/evidence explicit; stale dependencies transitively marked; all new run result keys indexed before next new run",
     "New CLI calculation requires reviewed full tracked text/path prepare at current HEAD, exact request/delta, and publish; incomplete or unresolved preflight BLOCKED",
-    "Research branch push triggers real full-repository Git object/CLI acceptance CI; receipts pin tested HEAD, actual run conclusion and artifact hashes; full search is not semantic review or new-run authorization."
+    "Research branch push triggers real full-repository Git object/CLI acceptance CI; receipts pin tested HEAD, actual run conclusion and artifact hashes; full search is not semantic review or new-run authorization.",
+    "Legacy Python new runs use same reviewed preflight, publish and lifecycle ledger as Node; tracked working tree must match HEAD; CI audits parent prefix and malformed run files fail closed."
   ],
   "stages": [
     {
@@ -136,18 +138,18 @@
     },
     {
       "id": "B06",
-      "status": "NODE_CLI_CI_AND_LEGACY_RUNTIME_SMOKE_ACCEPTED",
-      "scope": "真实远端47098058963：Node23/23、Python13/13原引擎烟测及13未预检拒绝负控，实际ephem4.2/lunardate0.2.2；仅接口运行，不代表古历/历史盘通过。统一网关正向完整发布回归本提交待CI。"
+      "status": "CLOSED_ENGINEERING_SCOPE",
+      "scope": "真实远端CI 47098540825：Node23/23、原Python13/13、真实隔离统一发布11/11；完整Git对象与无损长名映射，永久回执和实际样例完整结果已落库；不代表原生历法或历史模型正确。"
     }
   ],
   "lifecycle": {
-    "status": "FULL_REPO_GIT_OBJECT_CLI_CI_PASS",
+    "status": "ENGINEERING_ACCEPTED_REAL_CI",
     "events": "工具/研究资产_chatgpt/lifecycle_events.json",
     "index": "工具/研究资产_chatgpt/lifecycle_index.json",
     "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
     "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
     "activeRound": "GZ583",
-    "preflight": "SEARCH_PERSISTED_UNREVIEWED_NOT_AUTHORIZED",
+    "preflight": "SEARCH_PERSISTED_PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED",
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
@@ -156,13 +158,13 @@
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
     "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
     "fullRepoReceipt": "工具/研究资产_chatgpt/full_repo_acceptance_receipt.json",
-    "fullRepoTestedHead": "074c55320b8832020d0d10a361478ec6ede0e312",
+    "fullRepoTestedHead": "a03d601cdc4b7453d49d020cd206a036cba714e2",
     "fullRepoCI": {
-      "runId": 47096793690,
-      "jobId": 144219787512,
+      "runId": 47098540825,
+      "jobId": 144225877487,
       "passed": 23,
       "failed": 0,
-      "tracked": 12600,
+      "tracked": 12608,
       "missing": 0,
       "mappedPaths": 1
     },
@@ -176,6 +178,18 @@
       "delta": 94,
       "sha256": "80e9402cbd9c78a7fad2e0279a580fae5f47a9832ad36027bb8f8ea8af69984a",
       "review": "UNREVIEWED"
-    }
+    },
+    "engineeringClosure": "工具/研究资产_chatgpt/acceptance/engineering_closure_a03d601c.json",
+    "permanentSearchInventoryLatest": {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_a03d601c.json",
+      "base": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+      "head": "a03d601cdc4b7453d49d020cd206a036cba714e2",
+      "paths": 683,
+      "blobs": 676,
+      "baselineDelta": 97,
+      "fullInventorySha256": "21661428766c49146b8d8c251310bd1bf876a4c099ad9b4a226595dce510fb30",
+      "review": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
+    },
+    "legacyRuntimeReceipt": "工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json"
   }
 }

@@ -1,0 +1,1875 @@
+{
+  "schema": 1,
+  "scope": "13 original entrypoints, original demo/structural fixtures; not historical model validation, no production result publication",
+  "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+  "packages": {
+    "ephem": "4.2",
+    "lunardate": "0.2.2"
+  },
+  "rows": [
+    {
+      "id": "external.qizheng.chart.v022",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "3f38c7ecf80def7d8d123a53d9f89b151e648721e674d0351759ff8a972ae3b9",
+        "signature": {
+          "id": "external.qizheng.chart.v022",
+          "source": [
+            {
+              "path": "工具/七政四余复原引擎/qizheng_engine.py",
+              "gitBlob": "f452463095a96c102c6ade5aa40edad99799c877"
+            }
+          ],
+          "contract": "Proleptic Gregorian datetime, local fixed integer UTC offset, site; PyEphem modern of-date positions and derived mean nodes; text. NOT Song native calendar; ziqi NULL without epoch.",
+          "adapter": null,
+          "input": [
+            1990,
+            6,
+            15,
+            12,
+            0,
+            39.9,
+            116.4,
+            8
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": "=== 当代七政四余复原盘(天文层) 1990-06-15 12:00 lat39.9 lon116.4 tz+8 ===\n曜       黄经° 宫    地支 庙旺  宿(度级·入宿度)\n日     83.81 双子   申  平   觜0.2°入\n月    340.92 双鱼   亥  平   危7.7°入\n水     65.12 双子   申  庙   昴5.8°入\n金     48.39 金牛   酉  庙   胃1.6°入\n火     10.80 白羊   戌  庙   壁1.8°入\n木    105.82 巨蟹   未  旺   井10.7°入\n土    294.04 摩羯   丑  庙   斗14.0°入\n计都升交      309.71 宝瓶   子      牛5.8°入\n罗睺降交      129.71 狮子   午      鬼4.1°入\n月孛远地      234.85 天蝎   卯      氐9.9°入\n紫炁: 无对应天体(研究A级); 源典行度=29年周天/顺/木之余气(张果ch003); 立成历元锚corpus未见 → 缺\n命宫(真实上升)  171.67 室女 巳 宿张16.1°入",
+        "resultHash": "9009375b8ea92211c6a9dd64c8accde83442c210c26f1759e8654c0eea8be860"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.frame.ascendant.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "e8da56400ffbf11919edffefed084425b5b26e0b7a1657be749c19290afa9d28",
+        "signature": {
+          "id": "external.frame.ascendant.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/core_frame.py",
+              "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+            }
+          ],
+          "contract": "Gregorian datetime/site/fixed timezone -> ascendant degrees, tropical sign; not discrete Minggong",
+          "adapter": null,
+          "input": [
+            1990,
+            6,
+            15,
+            12,
+            0,
+            39.9,
+            116.4,
+            8
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": [
+          171.67033400766735,
+          5
+        ],
+        "resultHash": "1cbd01b647b9b8f871b14267defbb9f18e1bee87047989372f8ec6468c9184ac"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.frame.houses.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "416f840f0b5ee70c338955e382d054b6ca6989e288941bbadb01fa20b1cb20db",
+        "signature": {
+          "id": "external.frame.houses.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/core_frame.py",
+              "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+            }
+          ],
+          "contract": "tropical sign index -> whole-sign houses; not all historical palace systems",
+          "adapter": null,
+          "input": [
+            5
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": [
+          {
+            "宫": 1,
+            "宫名": "命宫",
+            "星座": "室女",
+            "星座序": 5,
+            "地支": "巳"
+          },
+          {
+            "宫": 2,
+            "宫名": "财帛",
+            "星座": "天秤",
+            "星座序": 6,
+            "地支": "辰"
+          },
+          {
+            "宫": 3,
+            "宫名": "兄弟",
+            "星座": "天蝎",
+            "星座序": 7,
+            "地支": "卯"
+          },
+          {
+            "宫": 4,
+            "宫名": "田宅",
+            "星座": "人马",
+            "星座序": 8,
+            "地支": "寅"
+          },
+          {
+            "宫": 5,
+            "宫名": "男女",
+            "星座": "摩羯",
+            "星座序": 9,
+            "地支": "丑"
+          },
+          {
+            "宫": 6,
+            "宫名": "奴仆",
+            "星座": "宝瓶",
+            "星座序": 10,
+            "地支": "子"
+          },
+          {
+            "宫": 7,
+            "宫名": "妻妾",
+            "星座": "双鱼",
+            "星座序": 11,
+            "地支": "亥"
+          },
+          {
+            "宫": 8,
+            "宫名": "疾厄",
+            "星座": "白羊",
+            "星座序": 0,
+            "地支": "戌"
+          },
+          {
+            "宫": 9,
+            "宫名": "迁移",
+            "星座": "金牛",
+            "星座序": 1,
+            "地支": "酉"
+          },
+          {
+            "宫": 10,
+            "宫名": "官禄",
+            "星座": "双子",
+            "星座序": 2,
+            "地支": "申"
+          },
+          {
+            "宫": 11,
+            "宫名": "福德",
+            "星座": "巨蟹",
+            "星座序": 3,
+            "地支": "未"
+          },
+          {
+            "宫": 12,
+            "宫名": "相貌",
+            "星座": "狮子",
+            "星座序": 4,
+            "地支": "午"
+          }
+        ],
+        "resultHash": "d377fa629b444ab6c9c55b19795057ffee97e92e222a0f432f82e4525952e6f1"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.bazi.chart.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "310ae1383d0853c3ba11a92b66543531b735a9b4d75da88680f34a54296e08cd",
+        "signature": {
+          "id": "external.bazi.chart.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/bazi_gen.py",
+              "gitBlob": "0974f9543fc579d74e0b329ed186bb133d83d986"
+            },
+            {
+              "path": "工具/传承引擎/core_frame.py",
+              "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+            }
+          ],
+          "contract": "Gregorian local timestamp/site -> existing conditional structural chart text; no predictive interpretation",
+          "adapter": null,
+          "input": [
+            1990,
+            6,
+            15,
+            12,
+            0,
+            39.9,
+            116.4,
+            8
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": "=== 八字化结构盘(架构层·非解读) 1990-06-15 12:00 男 lat39.9 lon116.4 tz+8 ===\n四柱：年庚午  月壬午  日辛亥  时甲午    (日主=辛·金)\n月令：午月·当令火 → 日主旺衰=死  (太阳黄经83.95°,节气定月)\n命宫(=真实上升,架构外来 T1)：171.67° 室女(巳)\n大运(profection族·10年/步·顺行,本土干支实现 T4)：癸未 甲申 乙酉 丙戌 丁亥 戊子 己丑 庚寅\n※ 弃真行星+行星dasha(T6/T4)；天文只在命宫(上升)与节气真太阳侧，干支/旺衰为本土符号层。",
+        "resultHash": "2e97d35ef32d211f695e4f2c83aaca430512f2cea8c6baf72e6d68b4cc0f373a"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.ziwei.chart.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "dd28fe82b57b9422a771d7ce496d0bca6166d5dc70c0559d9cead2a76171454e",
+        "signature": {
+          "id": "external.ziwei.chart.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/ziwei_gen.py",
+              "gitBlob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+            },
+            {
+              "path": "工具/传承引擎/core_frame.py",
+              "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+            },
+            {
+              "path": "工具/传承引擎/bazi_gen.py",
+              "gitBlob": "0974f9543fc579d74e0b329ed186bb133d83d986"
+            }
+          ],
+          "contract": "Uses lunardate supported range and next-month leap policy, NOT ancient 1094 native calendar; text",
+          "adapter": null,
+          "input": [
+            1990,
+            6,
+            15,
+            12,
+            0,
+            39.9,
+            116.4,
+            8
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2",
+              "lunardate": "0.2.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": "=== 紫微化结构盘(架构层·非解读) 1990-06-15 12:00 男 (农历1990年5月23日) ===\n年干支=庚午  命宫=子  身宫=子  五行局=火六局(命宫戊子·火)\n紫微=辰  天府=子  (十四主星=拱极北斗南斗虚星,T6弃真行星)\n十二宫(逆布 ch061)：\n  命宫 子  大限  6-15   武曲 天府\n  兄弟 亥  大限116-125  天同\n  妻妾 戌  大限106-115  破军\n  子女 酉  大限 96-105  —\n  财帛 申  大限 86-95   廉贞\n  疾厄 未  大限 76-85   —\n  迁移 午  大限 66-75   七杀\n  奴仆 巳  大限 56-65   天梁\n  官禄 辰  大限 46-55   紫微 天相\n  田宅 卯  大限 36-45   天机 巨门\n  福德 寅  大限 26-35   贪狼\n  父母 丑  大限 16-25   太阳 太阴\n[参考] 真实上升=171.67° 室女(巳)  —— 命宫公式(农历月退/时退)与上升周日运动同律(T1,B级,非逐例等值)\n※ 弃真行星(T6)；天文只在命宫(上升同律)与农历朔望(T8)侧，北斗十四星=虚星、干支为本土符号层。",
+        "resultHash": "7d4ef9349eb8baa2e3c0839e6783a15a2543f13877f9dbf9f283272a41900679"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.ziwei.bureau.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "2e627cfb693f4c055c1039f4e05e48c295f3867adbc23cd35f9eafd9755b6a39",
+        "signature": {
+          "id": "external.ziwei.bureau.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/ziwei_gen.py",
+              "gitBlob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+            },
+            {
+              "path": "工具/传承引擎/core_frame.py",
+              "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+            },
+            {
+              "path": "工具/传承引擎/bazi_gen.py",
+              "gitBlob": "0974f9543fc579d74e0b329ed186bb133d83d986"
+            }
+          ],
+          "contract": "year stem 0..9 + ming branch 0..11 -> bureau, element, stem-branch; equivalent JS adapter symbol.ziwei.bureau.v1",
+          "adapter": null,
+          "input": [
+            0,
+            2
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2",
+              "lunardate": "0.2.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": [
+          6,
+          "火",
+          "丙寅"
+        ],
+        "resultHash": "718c92774d255916a6e3cadb2e8e31a07d94a16458f74b2a68ad77d7558b0aee"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.ziwei.anchor.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "a2f57bc8d355c5b2f59c15997f6d2c633a83bddefdeea0fbdd9a09f8f279ff41",
+        "signature": {
+          "id": "external.ziwei.anchor.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/ziwei_gen.py",
+              "gitBlob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+            },
+            {
+              "path": "工具/传承引擎/core_frame.py",
+              "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+            },
+            {
+              "path": "工具/传承引擎/bazi_gen.py",
+              "gitBlob": "0974f9543fc579d74e0b329ed186bb133d83d986"
+            }
+          ],
+          "contract": "lunar day, bureau -> branch; equivalent JS adapter symbol.ziwei.anchors.v1",
+          "adapter": null,
+          "input": [
+            1,
+            2
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2",
+              "lunardate": "0.2.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": 1,
+        "resultHash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.vedic.chart.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "5b0b72bd33a09bb6b4fdbe8d1edd30a237410d93b99e1525a82961ae4d065151",
+        "signature": {
+          "id": "external.vedic.chart.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/vedic_gen.py",
+              "gitBlob": "cd8d56ee069644ae9b624b1c170fa9537d134d5d"
+            },
+            {
+              "path": "工具/传承引擎/core_frame.py",
+              "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+            }
+          ],
+          "contract": "existing modern sidereal/ayanamsa candidate; not historical Sanskrit source proof",
+          "adapter": null,
+          "input": [
+            1990,
+            6,
+            15,
+            12,
+            0,
+            39.9,
+            116.4,
+            8
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": "=== 吠陀(Jyotiṣa)对照盘[源系统·结构] 1990-06-15 12:00 lat39.9 lon116.4 tz+8 ===\nayanāṃśa(Lahiri/Chitra)= 23.84°  (sidereal=回归−ayanāṃśa)\ngraha   sid黄经° 星座(sid)庙旺(印度支)\n日       60.11 双子      \n月      317.21 宝瓶      \n水       41.42 金牛      \n金       24.68 白羊      \n火      347.09 双鱼      \n木       82.11 双子      \n土      270.34 摩羯      庙\nRahu罗   285.87 摩羯      (升交点=计Rahu)\nKetu计   105.87 巨蟹      (降交点=罗Ketu)\nLagna(sid上升) 147.83° 狮子\n★Vimśottarī daśā：月在 Nakṣatra[24]Shatabhisha(危) → 起限主=Rahu罗(升交)，首限余 3.8年\n  续大限： Jupiter木(16y, 至4岁起) → Saturn土(19y, 至20岁起) → Mercury水(17y, 至39岁起) → Ketu计(7y, 至56岁起) → Venus金(20y, 至63岁起)\n※ daśā=行星周期制时法，须真行星(月Nakṣatra)起算 → 真行星一弃即无从入；中国四系统全缺此项(判别器)。\n★九执历(718)源锚：罗睺=月交点(九执周期6794日,今6798.4) / sidereal+正弦jyā表(R=3438,中国首份三角表) / 360度·60进 —— 此即本盘印度算法的唐代入华原型(开元占经卷104)；中国大衍历译而未纳=架构借核心本土。详 jiuzhi_九执历.py。",
+        "resultHash": "6bbcfbcc993951de24be69a12c366b05d559d41863ce7b3598f0ef2748fad2e6"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.western.chart.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "c282cb866f556474cc9d53cbac8010f9524a670af76e0e8842efbd91c93b3f5b",
+        "signature": {
+          "id": "external.western.chart.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/western_gen.py",
+              "gitBlob": "d1afadc2c2db30c38e5c66221ef674412c6954de"
+            },
+            {
+              "path": "工具/传承引擎/core_frame.py",
+              "gitBlob": "4137341816fed34b2758bfb845d19ce63760f7a7"
+            }
+          ],
+          "contract": "existing modern tropical whole-sign candidate; not historical Greek planetary table",
+          "adapter": null,
+          "input": [
+            1990,
+            6,
+            15,
+            12,
+            0,
+            39.9,
+            116.4,
+            8
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {
+              "ephem": "4.2"
+            }
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": "=== 西占(希腊化)对照盘[源系统·结构] 1990-06-15 12:00 lat39.9 lon116.4 tz+8 ===\nsect 昼夜盘 = 昼(diurnal)  (太阳高度+73.1°)  tropical回归黄道\n星       黄经° 星座    庙旺(波希支)\n日     83.95 双子     \n月    341.05 双鱼     \n水     65.26 双子     庙\n金     48.52 金牛     庙\n火     10.93 白羊     庙\n木    105.95 巨蟹     旺15°\n土    294.18 摩羯     庙\n上升ASC 171.67° 室女  (第一宫起点)\n十二宫(whole-sign,借来横盘=中国保留架构)： 1室女 2天秤 3天蝎 4人马 5摩羯 6宝瓶 …\n★Lot of Fortune 福点 = 68.78° 双子   (昼:ASC+月−日 / 夜:ASC+日−月)\n★Lot of Spirit 精神点 = 274.56° 摩羯   (与福点昼夜互换公式)\n  ※ lots=由 ASC±行星弧 推算的虚点群，希腊化/阿拉伯核心技法；中国四系统全弃(判别器)。\nprofection 行年(1宫1年)：30岁→小限第6宫(宝瓶)；大限步2(10年制)  ←中国保留此项,本土化为八字大运/紫微大限",
+        "resultHash": "a35b491fcf5a713eaa7ea5c7a6e8a5d15a432a94f8e6fb0bcc994a3bb177f8f3"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.jiuzhi.jya.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "64cde0b273ab08d3e63c6690923f7bd03df921a0f62471677b4bc83956c08e31",
+        "signature": {
+          "id": "external.jiuzhi.jya.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/jiuzhi_九执历.py",
+              "gitBlob": "8f1754dcfd54c52e629572baa8439a4a7185ac38"
+            }
+          ],
+          "contract": "original jya table linear interpolation; input degrees; output original table units",
+          "adapter": null,
+          "input": [
+            90
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {}
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": 3438,
+        "resultHash": "fd7153335627c9fe4200bf31a9a428527c86daeafa960dd743a72dec069e3a95"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.jiuzhi.rahu.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "1ca064b1446185970e9d9007234d1b44f8f2f35f3cfcde5062f01cc2efacee17",
+        "signature": {
+          "id": "external.jiuzhi.rahu.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/jiuzhi_九执历.py",
+              "gitBlob": "8f1754dcfd54c52e629572baa8439a4a7185ac38"
+            }
+          ],
+          "contract": "explicit epoch and date as supported by original function; no new implicit epoch choice",
+          "adapter": null,
+          "input": [
+            [
+              2451545,
+              125
+            ],
+            2451545
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {}
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": 125.0,
+        "resultHash": "1f4d86b1e0415f97659988ec13c7753c4bffc5f95d373c3937394ec6ae2c929f"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.bazi.semantics.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "8c64cd1dd84c7a80d8a69d68c2370ab0092c09dc63240180de75c4a001e3c890",
+        "signature": {
+          "id": "external.bazi.semantics.v01",
+          "source": [
+            {
+              "path": "工具/传承引擎/bazi_semantics_codex.py",
+              "gitBlob": "1eba956455196a063904998514a96d839d502bcc"
+            }
+          ],
+          "contract": "four supplied pillars -> diagnostic structure; weights not predictive",
+          "adapter": "parse_pillars",
+          "input": [
+            [
+              "庚午",
+              "壬午",
+              "辛亥",
+              "甲午"
+            ]
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {}
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": {
+          "pillars": [
+            "庚午",
+            "壬午",
+            "辛亥",
+            "甲午"
+          ],
+          "day_stem": "辛",
+          "day_element": "金",
+          "month_branch": "午",
+          "month_element": "火",
+          "stem_rows": [
+            {
+              "position": "年",
+              "stem": "庚",
+              "branch": "午",
+              "element": "金",
+              "polarity": "阳",
+              "ten_god": "劫财",
+              "seasonal_state": "死",
+              "season_score": -2,
+              "roots": [],
+              "root_score": 0,
+              "same_element_visible": 1,
+              "structure_score": 0,
+              "diagnostic_score": -1
+            },
+            {
+              "position": "月",
+              "stem": "壬",
+              "branch": "午",
+              "element": "水",
+              "polarity": "阳",
+              "ten_god": "伤官",
+              "seasonal_state": "囚",
+              "season_score": -1,
+              "roots": [
+                {
+                  "branch": "亥",
+                  "position": "日",
+                  "rank": "本气",
+                  "weight": 3,
+                  "note": ""
+                }
+              ],
+              "root_score": 3,
+              "same_element_visible": 0,
+              "structure_score": 0,
+              "diagnostic_score": 2
+            },
+            {
+              "position": "日",
+              "stem": "辛",
+              "branch": "亥",
+              "element": "金",
+              "polarity": "阴",
+              "ten_god": "日主",
+              "seasonal_state": "死",
+              "season_score": -2,
+              "roots": [],
+              "root_score": 0,
+              "same_element_visible": 1,
+              "structure_score": 0,
+              "diagnostic_score": -1
+            },
+            {
+              "position": "时",
+              "stem": "甲",
+              "branch": "午",
+              "element": "木",
+              "polarity": "阳",
+              "ten_god": "正财",
+              "seasonal_state": "休",
+              "season_score": 0,
+              "roots": [
+                {
+                  "branch": "亥",
+                  "position": "日",
+                  "rank": "中气",
+                  "weight": 2,
+                  "note": ""
+                }
+              ],
+              "root_score": 2,
+              "same_element_visible": 0,
+              "structure_score": 0,
+              "diagnostic_score": 2
+            }
+          ],
+          "hidden_expansion": [
+            {
+              "position": "年",
+              "branch": "午",
+              "hidden": [
+                {
+                  "stem": "丁",
+                  "element": "火",
+                  "polarity": "阴",
+                  "ten_god": "七杀",
+                  "rank": "本气",
+                  "weight": 3
+                },
+                {
+                  "stem": "己",
+                  "element": "土",
+                  "polarity": "阴",
+                  "ten_god": "偏印",
+                  "rank": "中气",
+                  "weight": 2
+                }
+              ]
+            },
+            {
+              "position": "月",
+              "branch": "午",
+              "hidden": [
+                {
+                  "stem": "丁",
+                  "element": "火",
+                  "polarity": "阴",
+                  "ten_god": "七杀",
+                  "rank": "本气",
+                  "weight": 3
+                },
+                {
+                  "stem": "己",
+                  "element": "土",
+                  "polarity": "阴",
+                  "ten_god": "偏印",
+                  "rank": "中气",
+                  "weight": 2
+                }
+              ]
+            },
+            {
+              "position": "日",
+              "branch": "亥",
+              "hidden": [
+                {
+                  "stem": "壬",
+                  "element": "水",
+                  "polarity": "阳",
+                  "ten_god": "伤官",
+                  "rank": "本气",
+                  "weight": 3
+                },
+                {
+                  "stem": "甲",
+                  "element": "木",
+                  "polarity": "阳",
+                  "ten_god": "正财",
+                  "rank": "中气",
+                  "weight": 2
+                }
+              ]
+            },
+            {
+              "position": "时",
+              "branch": "午",
+              "hidden": [
+                {
+                  "stem": "丁",
+                  "element": "火",
+                  "polarity": "阴",
+                  "ten_god": "七杀",
+                  "rank": "本气",
+                  "weight": 3
+                },
+                {
+                  "stem": "己",
+                  "element": "土",
+                  "polarity": "阴",
+                  "ten_god": "偏印",
+                  "rank": "中气",
+                  "weight": 2
+                }
+              ]
+            }
+          ],
+          "structure_signals": [],
+          "element_matrix": [
+            {
+              "element": "木",
+              "seasonal_state": "休",
+              "season_score": 0,
+              "visible_count": 1,
+              "hidden_root_score": 2,
+              "structure_score": 0,
+              "diagnostic_score": 3
+            },
+            {
+              "element": "火",
+              "seasonal_state": "旺",
+              "season_score": 3,
+              "visible_count": 0,
+              "hidden_root_score": 9,
+              "structure_score": 0,
+              "diagnostic_score": 12
+            },
+            {
+              "element": "土",
+              "seasonal_state": "相",
+              "season_score": 2,
+              "visible_count": 0,
+              "hidden_root_score": 6,
+              "structure_score": 0,
+              "diagnostic_score": 8
+            },
+            {
+              "element": "金",
+              "seasonal_state": "死",
+              "season_score": -2,
+              "visible_count": 2,
+              "hidden_root_score": 0,
+              "structure_score": 0,
+              "diagnostic_score": 0
+            },
+            {
+              "element": "水",
+              "seasonal_state": "囚",
+              "season_score": -1,
+              "visible_count": 1,
+              "hidden_root_score": 3,
+              "structure_score": 0,
+              "diagnostic_score": 3
+            }
+          ],
+          "method_note": "diagnostic_score仅为结构显影权重，不是吉凶评分；合化是否成化须另查月令、透干与源典派别。"
+        },
+        "resultHash": "8eae6b55416044e34e8be4d2bd9ebff543e2053ee6fea1574246b395b7f2dee5"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.bazi.qualitative.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "record": {
+        "key": "350a62985a498577a14c458c2a510c99c9107f550161318fa6a9b83973dde553",
+        "signature": {
+          "id": "external.bazi.qualitative.v01",
+          "source": [
+            {
+              "path": "工具/qualitative_state_engine_codex/engine.py",
+              "gitBlob": "82e6bdd617436c4a0dcab91beb6c4e0bcaab155c"
+            },
+            {
+              "path": "工具/qualitative_state_engine_codex/rules.json",
+              "gitBlob": "0f37ed0be7401d787851048333c0baee1cde4ff7"
+            }
+          ],
+          "contract": "explicit qualitative case -> candidate state transitions; no automatic prediction",
+          "adapter": "QualitativeStateEngine",
+          "input": [
+            {
+              "id": "C01",
+              "version": "ziping-pianguan-fragments-v0.1",
+              "mode": "qualitative_premises",
+              "note": "原文杀重食轻",
+              "case_kind": "text_fragment",
+              "occurrences": [
+                {
+                  "id": "D1",
+                  "role": "d",
+                  "location": "片段中的角色占位，非完整命盘"
+                },
+                {
+                  "id": "K1",
+                  "role": "k",
+                  "location": "片段中的角色占位，非完整命盘"
+                },
+                {
+                  "id": "S1",
+                  "role": "s",
+                  "location": "片段中的角色占位，非完整命盘"
+                },
+                {
+                  "id": "I1",
+                  "role": "i",
+                  "location": "片段中的角色占位，非完整命盘"
+                },
+                {
+                  "id": "C1",
+                  "role": "c",
+                  "location": "片段中的角色占位，非完整命盘"
+                },
+                {
+                  "id": "O1",
+                  "role": "o",
+                  "location": "片段中的角色占位，非完整命盘"
+                },
+                {
+                  "id": "B1",
+                  "role": "b",
+                  "location": "片段中的角色占位，非完整命盘"
+                }
+              ],
+              "bindings": {
+                "d": "D1",
+                "k": "K1",
+                "s": "S1",
+                "i": "I1",
+                "c": "C1",
+                "o": "O1",
+                "b": "B1"
+              },
+              "facts": [
+                {
+                  "id": "f1",
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "value": true,
+                  "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+                  "evidence_kind": "text_premise"
+                },
+                {
+                  "id": "f2",
+                  "predicate": "sha_heavy_shi_light",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "value": true,
+                  "basis": "显式条件片段；此标签由例句或假设给定，非从八字推得",
+                  "evidence_kind": "text_premise"
+                }
+              ]
+            }
+          ],
+          "environment": {
+            "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+            "packages": {}
+          },
+          "bridgeSHA256": "5f40b16aba9b1eeba9f386077db4cb65f1bc3469d4224ee68ece72069e312f01"
+        },
+        "value": {
+          "case_id": "C01",
+          "version": "ziping-pianguan-fragments-v0.1",
+          "scope": "source_branch_interpretation_only",
+          "overall_geju": "not_established",
+          "automatic_strength_inference": false,
+          "prediction_tested": false,
+          "matched_outputs": [
+            {
+              "rule_id": "R01",
+              "route": "food_control",
+              "kind": "direction",
+              "output": "助食"
+            }
+          ],
+          "route_tensions": [],
+          "rules": [
+            {
+              "rule_id": "R01",
+              "label": "杀重食轻",
+              "base_status": "matched",
+              "status": "matched",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_heavy_shi_light",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f2"
+                  ],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z43_LIGHT",
+              "route": "food_control",
+              "kind": "direction",
+              "output": "助食",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R02",
+              "label": "杀轻食重",
+              "base_status": "blocked",
+              "status": "blocked",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_light_shi_heavy",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "refuted",
+                  "for_ids": [],
+                  "against_ids": [
+                    "f2"
+                  ]
+                }
+              ],
+              "source": "Z43_LIGHT",
+              "route": "food_control",
+              "kind": "direction",
+              "output": "助杀",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R03",
+              "label": "杀食均而根轻",
+              "base_status": "blocked",
+              "status": "blocked",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_shi_balanced",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "refuted",
+                  "for_ids": [],
+                  "against_ids": [
+                    "f2"
+                  ]
+                },
+                {
+                  "predicate": "root_light",
+                  "args": [
+                    "D1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z43_LIGHT",
+              "route": "food_control",
+              "kind": "direction",
+              "output": "助身",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R04",
+              "label": "杀旺食强身健",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_vigorous",
+                  "args": [
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "shi_strong",
+                  "args": [
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "day_healthy",
+                  "args": [
+                    "D1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_FOOD",
+              "route": "food_control",
+              "kind": "text_support",
+              "output": "命中原文食制支持分支",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R05",
+              "label": "印制食的一般阻碍",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "seal_restrains_food",
+                  "args": [
+                    "I1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_SEAL",
+              "route": "food_control",
+              "kind": "path_impediment",
+              "output": "印制食可能阻碍食制杀",
+              "defeated_by": [],
+              "pending_defeaters": [
+                "R06"
+              ]
+            },
+            {
+              "rule_id": "R06",
+              "label": "印先食后且食太旺",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "seal_restrains_food",
+                  "args": [
+                    "I1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "before",
+                  "args": [
+                    "I1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "shi_excess",
+                  "args": [
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_EXCEPTION",
+              "route": "food_control",
+              "kind": "text_support",
+              "output": "命中印制食过量的例外",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R07",
+              "label": "身不能当食而转印",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_heavy",
+                  "args": [
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "day_light",
+                  "args": [
+                    "D1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "can_bear_food_control",
+                  "args": [
+                    "D1",
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": false,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "seal_can_support_day",
+                  "args": [
+                    "I1",
+                    "D1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_SWITCH",
+              "route": "seal_route",
+              "kind": "route_proposal",
+              "output": "提议转用印；原食制途径未被证明成立",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R08",
+              "label": "财去印存食且杀不足",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "seal_restrains_food",
+                  "args": [
+                    "I1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "wealth_removes_seal",
+                  "args": [
+                    "C1",
+                    "I1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "shi_can_control_sha",
+                  "args": [
+                    "S1",
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_insufficient",
+                  "args": [
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_RESCUE",
+              "route": "food_control",
+              "kind": "rescue_proposal",
+              "output": "财救食制候选；须按更新后条件重算",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R09",
+              "label": "食制遇官杀混杂",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "mixed_officer_sha",
+                  "args": [
+                    "O1",
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_month_focus",
+                  "args": [
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z43_MIX",
+              "route": "food_control",
+              "kind": "path_impediment",
+              "output": "官杀混杂构成待处理障碍",
+              "defeated_by": [],
+              "pending_defeaters": [
+                "R10"
+              ]
+            },
+            {
+              "rule_id": "R10",
+              "label": "去官留杀",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "mixed_officer_sha",
+                  "args": [
+                    "O1",
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_month_focus",
+                  "args": [
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "remove_officer_keep_sha",
+                  "args": [
+                    "O1",
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_CLEAR",
+              "route": "food_control",
+              "kind": "text_support",
+              "output": "命中去官留杀的取清分支",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R11",
+              "label": "己卯例财先食后",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "ji_mao_example_context",
+                  "args": [],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "wealth_visible",
+                  "args": [
+                    "C1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "food_visible",
+                  "args": [
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "before",
+                  "args": [
+                    "C1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z23_ORDER",
+              "route": "food_control",
+              "kind": "text_support",
+              "output": "命中先财后食的原文支持分支",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R12",
+              "label": "己卯例食先财后",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "ji_mao_example_context",
+                  "args": [],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "wealth_visible",
+                  "args": [
+                    "C1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "food_visible",
+                  "args": [
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "before",
+                  "args": [
+                    "S1",
+                    "C1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z23_REVERSE",
+              "route": "food_control",
+              "kind": "path_impediment",
+              "output": "命中财转食党杀的原文分支",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R13",
+              "label": "杀用印而印有情",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_seal_route",
+                  "args": [
+                    "K1",
+                    "I1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "seal_youqing",
+                  "args": [
+                    "I1",
+                    "K1",
+                    "D1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_YOUQING",
+              "route": "seal_route",
+              "kind": "text_support",
+              "output": "命中原文印有情支持分支",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R14",
+              "label": "印路遇财损印",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_seal_route",
+                  "args": [
+                    "K1",
+                    "I1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "wealth_harms_seal",
+                  "args": [
+                    "C1",
+                    "I1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z43_SEAL",
+              "route": "seal_route",
+              "kind": "path_impediment",
+              "output": "财损正在使用的印路",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R15",
+              "label": "杀强食泄而印露",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_food_control",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "supported",
+                  "for_ids": [
+                    "f1"
+                  ],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_strong_shi_xie",
+                  "args": [
+                    "K1",
+                    "S1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "seal_visible",
+                  "args": [
+                    "I1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_XIE",
+              "route": "food_control",
+              "kind": "path_impediment",
+              "output": "命中该转录原词所述破局分支",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R16",
+              "label": "混杂而去杀留官",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "mixed_officer_sha",
+                  "args": [
+                    "O1",
+                    "K1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "remove_sha_keep_officer",
+                  "args": [
+                    "K1",
+                    "O1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z42_CLEAR",
+              "route": "officer_route",
+              "kind": "route_proposal",
+              "output": "转向留官途径；不归作原食制成功",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R17",
+              "label": "刃路杀轻刃重",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_blade_route",
+                  "args": [
+                    "K1",
+                    "B1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_light_blade_heavy",
+                  "args": [
+                    "K1",
+                    "B1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z43_BLADE",
+              "route": "blade_route",
+              "kind": "direction",
+              "output": "助杀",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R18",
+              "label": "刃路刃轻杀重",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_blade_route",
+                  "args": [
+                    "K1",
+                    "B1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "sha_heavy_blade_light",
+                  "args": [
+                    "K1",
+                    "B1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z43_BLADE",
+              "route": "blade_route",
+              "kind": "direction",
+              "output": "制伏",
+              "defeated_by": [],
+              "pending_defeaters": []
+            },
+            {
+              "rule_id": "R19",
+              "label": "刃路无食可夺",
+              "base_status": "undetermined",
+              "status": "undetermined",
+              "premises": [
+                {
+                  "predicate": "uses_blade_route",
+                  "args": [
+                    "K1",
+                    "B1"
+                  ],
+                  "expected": true,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                },
+                {
+                  "predicate": "food_present",
+                  "args": [
+                    "S1"
+                  ],
+                  "expected": false,
+                  "state": "unknown",
+                  "for_ids": [],
+                  "against_ids": []
+                }
+              ],
+              "source": "Z43_BLADE",
+              "route": "blade_route",
+              "kind": "limited_exception",
+              "output": "不能仅以夺食为由拒绝印运；非印运全吉",
+              "defeated_by": [],
+              "pending_defeaters": []
+            }
+          ]
+        },
+        "resultHash": "8e24135dceaa07a7c9d281dd24ccef70bf9b8f6514f3cd8f56023ae940b29793"
+      },
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    }
+  ],
+  "passed": 13,
+  "failed": 0
+}

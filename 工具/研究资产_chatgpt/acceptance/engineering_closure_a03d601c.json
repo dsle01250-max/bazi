@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "testedHead": "a03d601cdc4b7453d49d020cd206a036cba714e2",
+  "runId": 47098540825,
+  "jobId": 144225877487,
+  "conclusion": "success",
+  "summary": {
+    "head": "a03d601cdc4b7453d49d020cd206a036cba714e2",
+    "status": "PASS",
+    "passed": 23,
+    "failed": 0,
+    "tracked": 12608,
+    "baselineTracked": 12513,
+    "checkout": {
+      "originalPaths": 12607,
+      "mappedPaths": 1,
+      "missing": 0,
+      "reachableObjects": 41627,
+      "fullHistory": true,
+      "fullOriginalPathCheckout": false
+    },
+    "preflight": {
+      "head": "a03d601cdc4b7453d49d020cd206a036cba714e2",
+      "metrics": [
+        {
+          "keyword": "纪元",
+          "textHits": 322,
+          "pathHits": 50,
+          "union": 334
+        },
+        {
+          "keyword": "紀元",
+          "textHits": 14,
+          "pathHits": 0,
+          "union": 14
+        },
+        {
+          "keyword": "正交",
+          "textHits": 265,
+          "pathHits": 52,
+          "union": 280
+        },
+        {
+          "keyword": "5453",
+          "textHits": 139,
+          "pathHits": 0,
+          "union": 139
+        },
+        {
+          "keyword": "五千四百五十三",
+          "textHits": 5,
+          "pathHits": 0,
+          "union": 5
+        },
+        {
+          "keyword": "交终度",
+          "textHits": 25,
+          "pathHits": 1,
+          "union": 25
+        },
+        {
+          "keyword": "交終度",
+          "textHits": 4,
+          "pathHits": 0,
+          "union": 4
+        },
+        {
+          "keyword": "324/4127",
+          "textHits": 12,
+          "pathHits": 0,
+          "union": 12
+        },
+        {
+          "keyword": "jiyuan",
+          "textHits": 25,
+          "pathHits": 0,
+          "union": 25
+        }
+      ],
+      "uniquePaths": 683,
+      "status": "SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED",
+      "sha256": "1e112790dfeea1e503246fd81517b2d57d162407bb7f3e7ec46c99426e71e881"
+    },
+    "failedChecks": []
+  },
+  "legacy": {
+    "schema": 1,
+    "scope": "13 original entrypoints, original demo/structural fixtures; not historical model validation, no production result publication",
+    "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+    "packages": {
+      "ephem": "4.2",
+      "lunardate": "0.2.2"
+    },
+    "passed": 13,
+    "failed": 0
+  },
+  "publication": {
+    "schema": 1,
+    "passed": 11,
+    "failed": 0,
+    "checks": [
+      "real prepared paths",
+      "tracked source changes blocked",
+      "actual authorized legacy publish",
+      "actual cache-only legacy reuse",
+      "orphan legacy result detected",
+      "next computation blocked by pending",
+      "legacy result registered and pending cleared",
+      "wrong preflight hash blocked",
+      "missing indexed legacy result blocked",
+      "changed legacy value blocked",
+      "committed publication audits"
+    ],
+    "scope": "actual isolated Git+Node+Python, original jya endpoint fixture; no real research publication"
+  },
+  "legacyRaw": {
+    "path": "工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json",
+    "sha256": "7b6d95281ec30a30a513339a0a7c1541513f6245aa6ac58f1cb2777a4719f4a7",
+    "bytes": 63554
+  },
+  "inventoryDelta": {
+    "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_a03d601c.json",
+    "sha256": "0c8045aca03e1816e992138242d3d96112e8198e60084231f55c6ced9662c8df",
+    "fullInventorySha256": "21661428766c49146b8d8c251310bd1bf876a4c099ad9b4a226595dce510fb30",
+    "changedRows": 5,
+    "removedPaths": 0
+  },
+  "artifact": {
+    "id": 15714163758,
+    "digest": "sha256:6798ee5fa4225fc7075f70ec9da383921cd8395ce35acfd89c20731ad80e37fb",
+    "expiresAt": "2027-03-03T11:42:40Z"
+  },
+  "scope": "工程闭合；真实全仓对象/CLI/检索 + 13原Python入口 + 11项真实隔离正向发布; not historical semantic review or new calculation"
+}
