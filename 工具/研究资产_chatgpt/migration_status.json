@@ -153,7 +153,7 @@
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
-    "eventCount": 4,
+    "eventCount": 10,
     "sourceReview": "GZ583 宋史79/80 电子原文三类入交校正及交终分/度参数；未实算",
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
     "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
@@ -190,6 +190,15 @@
       "fullInventorySha256": "21661428766c49146b8d8c251310bd1bf876a4c099ad9b4a226595dce510fb30",
       "review": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
     },
-    "legacyRuntimeReceipt": "工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json"
+    "legacyRuntimeReceipt": "工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json",
+    "partialReview": {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v1.json",
+      "reviewedPaths": 10,
+      "unreviewedPaths": 673,
+      "reviewedUniqueBlobs": 10,
+      "unreviewedUniqueBlobs": 666,
+      "snapshotHead": "a03d601cdc4b7453d49d020cd206a036cba714e2",
+      "status": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
+    }
   }
 }

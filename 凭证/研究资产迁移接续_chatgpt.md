@@ -11,3 +11,5 @@
 2026-12-03 工程补完：真实CI 47098058963 Node23/23、Python13/13入口与13未预检拒绝，依赖固定ephem4.2/lunardate0.2.2；永久清单 工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json（681路径674blob/94基线delta）、回执 工具/研究资产_chatgpt/full_repo_extension_receipt.json，SHA256已核。后续实际HEAD重做prepare；语义审查UNREVIEWED，不许开启新历算。最新正向发布回归另查CI，不能先宣称通过。
 
 2026-12-03 最新工程收束：真实CI 47098540825（a03d601cdc4b7453d49d020cd206a036cba714e2）Node23/23、Python13/13、统一发布11/11；永久回执 工具/研究资产_chatgpt/acceptance/engineering_closure_a03d601c.json，原样例 工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json，全文基线 工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json 与增量 工具/研究资产_chatgpt/inventory/GZ583_search_delta_a03d601c.json（683路径676blob，97基线delta）。B06工程关闭。先读 研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md；62L月纬、63L角桥、64L/65L勘误、118L比率负控全部复用，旧63L交终分小数勘误保留历史。GZ583仍部分语义审核、未授权新算，不推进GZ584。新对话以真实远端HEAD、最新CI及本入口为准。
+
+结构化语义审核：工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v1.json，固定快照683路径676blob，已核合同10条，其余673路径666blob仍待；追加稳定主张6事件（含63L小数原版及勘误版），历史只追加，依赖及现行索引重建。不得把候选全审核冒完成；工程B06关闭、GZ583研究预检未授权。

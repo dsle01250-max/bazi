@@ -4,7 +4,12 @@
     "gt.node.sun-as-physical-node": "gt.node.sun-as-physical-node@1",
     "jiyuan.node.longitude-interface": "jiyuan.node.longitude-interface@1",
     "jiyuan.node.native-reconstruction": "jiyuan.node.native-reconstruction@1",
-    "jiyuan.node.correction-interfaces": "jiyuan.node.correction-interfaces@1"
+    "jiyuan.node.correction-interfaces": "jiyuan.node.correction-interfaces@1",
+    "jiyuan.node.latitude-polynomial": "jiyuan.node.latitude-polynomial@1",
+    "jiyuan.node.period-transcription": "jiyuan.node.period-transcription@2",
+    "jiyuan.node.time-angle-bridge": "jiyuan.node.time-angle-bridge@1",
+    "cross.node.geometry-time-synchrony": "cross.node.geometry-time-synchrony@1",
+    "jiyuan.node.eclipse-ratio-control": "jiyuan.node.eclipse-ratio-control@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -72,6 +77,94 @@
       "dependsOn": [
         "jiyuan.node.longitude-interface@1"
       ]
+    },
+    {
+      "id": "jiyuan.node.latitude-polynomial@1",
+      "status": "SUPPORTED",
+      "statement": "纪元500/1375二级月纬多项式在同参量无逐级舍位条件下与金元表达式严格同构",
+      "scope": "旧历推62L原模型，原生Q/H差、史刻和历史盘未验证",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "jiyuan.node.period-transcription@1",
+      "status": "CANDIDATE",
+      "statement": "历推63L交终分写作198377.88，交终日余1547.88",
+      "scope": "保存旧脚本读数，不作为现行有效原常数",
+      "levels": [
+        "NONE"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "jiyuan.node.period-transcription@2",
+      "status": "SUPPORTED",
+      "statement": "纪元卷80秒母一万，交终分198377.088，交终日余1547.088",
+      "scope": "E2电子原文，原刻未目验；旧.88误读；日法等差仍7290，绝对相位消费者待复验",
+      "levels": [
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "jiyuan.node.time-angle-bridge@1",
+      "status": "SUPPORTED",
+      "statement": "纪元日法7290、时间余数进一位除5453对应连续角速度7290×10/5453古度/日",
+      "scope": "既有63L连续单位转换；原分级截位/绝对月度初锚另待；旧交终小数同错在日法差式抵消",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "cross.node.geometry-time-synchrony@1",
+      "status": "SUPPORTED",
+      "statement": "定朔望入交角与入转迟疾角应在同一定朔望加时取值；63L混时点模型仅为负控",
+      "scope": "旧64L及其65L勘误；不是原始历书整数截位闭合",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "jiyuan.node.eclipse-ratio-control@1",
+      "status": "SUPPORTED",
+      "statement": "纪元324/4127与金元10/127同类但不同值，118L已有替换负控",
+      "scope": "旧金1183输入反事实，非纪元实际1183预报；文本校勘依赖不双计",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md"
+      ],
+      "dependsOn": []
     }
   ]
 }
