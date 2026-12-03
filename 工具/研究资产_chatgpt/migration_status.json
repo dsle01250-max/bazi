@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "mode": "ASSET_MIGRATION_ONLY",
-  "GZ583": "HOLD",
-  "reason": "User explicitly instructed to finish reusable asset infrastructure before resuming repetitive calendrical research.",
+  "mode": "RESEARCH_ALLOWED",
+  "GZ583": "READY_AFTER_MANDATORY_PREFLIGHT",
+  "reason": "用户批准先完成迁移。M02–M05按已登记的释放条件完成当前主线资产接入、既有数据保存/缺失分账、条件组装及复用验收；不代表全仓历史语义/天文模型均已验收。",
   "baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
   "done": {
     "allBaselinePaths": 12513,
@@ -11,37 +11,37 @@
     "roundFilenameKeys": 1086,
     "semanticTopics": 17,
     "recentRounds": 20,
-    "registeredOperators": 11,
-    "seedRecords": 17,
+    "registeredOperators": 28,
+    "seedRecords": 51,
     "modernRows": 226,
     "v8RegressionTests": 12,
     "nodeFinalTests": 14,
-    "nodeTestScope": "11 disk tests plus 3 final CLI extension tests (isolated local fixture; source blobs exact)"
+    "nodeTestScope": "11 disk tests plus 3 final CLI extension tests (isolated local fixture; source blobs exact)",
+    "externalEngineEntries": 13,
+    "legacyLedgerRows": 978,
+    "legacyCandidateLinkRows": 68,
+    "legacyEdgeEndpointsResolved": 118,
+    "structuredFileCandidates": 807,
+    "resultNamedFileCandidates": 518,
+    "exactDuplicateBlobGroups": 37,
+    "duplicatePathSurplus": 67,
+    "archiveRecords": 15,
+    "successfulArchiveRecords": 14,
+    "archiveConsoleBlocks": 123,
+    "migrationV8ChecksThisRound": 41,
+    "migrationV8CheckBreakdown": [
+      13,
+      8,
+      13,
+      7
+    ],
+    "cacheIntegrity": "51/51 signatures, result hashes, dependency keys validated",
+    "conditionalChartReuse": "current/next both cached; identical physical angles; change leapPolicy only 3 consumers",
+    "sourceInventoryLookupBug": "fixed and rerun against actual index"
   },
-  "open": [
-    {
-      "id": "M02",
-      "scope": "complete GZ563–582 adapter migration: solar E, daily rates, true-phase result, civil calendar/injection, 28 lodges/12 palaces, fast lunar longitude, four-phase trajectory, eclipse, nine-road partial and reference-frame blockers; map actual source code or mark BLOCKED, never silently fill gaps",
-      "status": "OPEN"
-    },
-    {
-      "id": "M03",
-      "scope": "attach stable IDs and versioned evidence/outputs to older GZ509/510/507 dependency ledger and existing qizheng/lineage/Bazi engines; import existing reusable implementation before writing new",
-      "status": "OPEN"
-    },
-    {
-      "id": "M04",
-      "scope": "persistent data migration of remaining already-computed series; only regenerate once if original numeric values unavailable, with explicit migration receipt and hash; no new historical cases",
-      "status": "OPEN"
-    },
-    {
-      "id": "M05",
-      "scope": "minimal end-to-end conditional chart with existing assets; demonstrate no duplicate run and typed dependency invalidation, separate E4/E5",
-      "status": "OPEN"
-    }
-  ],
-  "next": "M02: migrate solar E / calendar / palace and fast lunar longitude from existing scripts; do not begin new Jiyuan calculation",
-  "release": "Review M02–M05; each necessary dependency is REGISTERED+reused or explicitly BLOCKED with evidence/allowed fallback, existing engines cross-indexed, regression and end-to-end gates run, change mode with receipt; no assumption historical completion",
+  "open": [],
+  "next": "GZ583：先查已有纪元历/正交/月度（尤其GZ366及旧台账、全库文本/路径、既有数据）；列已存ID/版本/已知结果和真正新增差异；只执行此前未算且必要的前置。禁止重建已存观天/崇天数列。",
+  "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
     "Lookup semantic index + registry + round/path inventory before new computation",
@@ -49,6 +49,69 @@
     "Only changed parameter dependencies re-run; independent modern datasets not invalidated",
     "Each new result persisted and registered before next research turn",
     "Prior historical claims/E4/E5/old counterexamples unchanged",
-    "main/master and other branches frozen"
+    "main/master and other branches frozen",
+    "Preflight before every new GZ: lookup+textsearch+existing data, specify reused stable IDs/source and exact delta; if matching prior result available, REUSE, not a new experiment",
+    "Archives may be read only after hash check; summary-only is not row-level truth; never replay archived scripts merely to rediscover numbers",
+    "Legacy candidate edges remain separate from executable hard dependencies; external engines require pinned source/package environment; do not mix modern and historical frames",
+    "No blanket release of history or old ledger; re-review only relevant legacy nodes on demand, with no duplication of fixed data"
+  ],
+  "stages": [
+    {
+      "id": "M01",
+      "status": "DONE_ACTIVE_INFRASTRUCTURE",
+      "scope": "baseline 12513 paths/18 dirs and reusable core"
+    },
+    {
+      "id": "M02",
+      "status": "CLOSED_ACTIVE_SCOPE_WITH_EXPLICIT_BLOCKERS",
+      "scope": "all 17 GZ563–582 topics assigned registered/cached/archived/blocked dispositions; 28 callable operators"
+    },
+    {
+      "id": "M03",
+      "status": "CLOSED_INDEX_AND_ADAPTER_SCOPE",
+      "scope": "978 original rows pinned, 118 endpoints resolved, 68 candidate links not equivalence, 13 existing engine entries pinned and gateway implemented; legacy runtime and semantic adjudication remain deferred"
+    },
+    {
+      "id": "M04",
+      "status": "CLOSED_AVAILABLE_DATA_SCOPE_WITH_MISSING_RAW",
+      "scope": "226 frozen modern rows, 51 cached records, 15 archive records including failure and syntaxfix, 807 structured file candidates, five unpersisted modern series explicitly blocked; no invented per-row data"
+    },
+    {
+      "id": "M05",
+      "status": "PASS_CONDITIONAL_ASSEMBLY",
+      "scope": "frozen 1094 leap-4 fixture, conditional date→sun/moon→palace→symbolic month/day/hour→Ziwei; full five planets/nine roads/absolute historical chart blocked; cache and typed invalidation passed"
+    }
+  ],
+  "remainingResearchAndValidation": [
+    {
+      "id": "B01",
+      "status": "BLOCKED_HISTORICAL",
+      "scope": "观天原整数逐日率、完整注历及地方时/进朔 GZ572 FAIL；条件连续时标与 trueCivil / advanceProxy 分开；不得重算旧候选以冒通过"
+    },
+    {
+      "id": "B02",
+      "status": "BLOCKED_HISTORICAL",
+      "scope": "绝对九道、正交日月度语义、完整地方交食 FAIL，GZ582/GZ580反例原样保留；局部式已可调用"
+    },
+    {
+      "id": "B03",
+      "status": "BLOCKED_HISTORICAL",
+      "scope": "同一原生历制完整五星位置、原刻、真实古盘和传播E4/E5；当前条件盘仅日月、宫位、符号安星；另有现代七政原引擎，禁止混坐标"
+    },
+    {
+      "id": "B04",
+      "status": "BLOCKED_RAW_DATA_ABSENT",
+      "scope": "archive_index.json 明列五类未落逐行的旧现代序列；摘要可定位但不能当逐行真值。只在后续确需时登记一次有来源/环境的新数据迁移"
+    },
+    {
+      "id": "B05",
+      "status": "INDEXED_NOT_FULL_SEMANTIC_REVIEW",
+      "scope": "全仓12513路径、2178实验已索引；978旧候选行未全部数学语义审判，68为候选链接，118边仅端点可定位。非当前主线释放阻碍；新任务必须检索并逐项核合同，不把索引当验证"
+    },
+    {
+      "id": "B06",
+      "status": "LOCAL_RUNTIME_UNVERIFIED",
+      "scope": "本轮实际V8原源码与内存fixture FS/模拟Git调用；最终Node CLI磁盘全量checkout/CI NOT_RUN，Python旧引擎ephem/lunardate在本环境缺失、gateway未实跑；旧引擎不可默认为当前可运行"
+    }
   ]
 }
