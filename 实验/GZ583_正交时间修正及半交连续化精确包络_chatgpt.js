@@ -1,0 +1,13 @@
+// Static timing bridge, nominal corrected table; half-node times are synthetic controls.
+const abs=a=>a<0n?-a:a,gcd=(a,b)=>b?gcd(b,a%b):abs(a);
+function F(n,d=1n){n=BigInt(n);d=BigInt(d);if(d<0n){n=-n;d=-d}if(!d)throw Error("zero");let g=gcd(n,d);return {n:n/g,d:d/g}}
+const add=(a,b)=>F(a.n*b.d+b.n*a.d,a.d*b.d),sub=(a,b)=>F(a.n*b.d-b.n*a.d,a.d*b.d),mul=(a,b)=>F(a.n*b.n,a.d*b.d),div=(a,b)=>F(a.n*b.d,a.d*b.n),cmp=(a,b)=>a.n*b.d-b.n*a.d,mag=a=>F(abs(a.n),a.d),show=a=>({fraction:String(a.n)+"/"+String(a.d),value:Number(a.n)/Number(a.d)});
+const D=7290n,T=200873n,period=F(198377088,1000),half=div(period,F(2)),h=F(14628,10000);
+const p=[[714],[654],[573],[464],[338],[196],[60,-5],[-88],[-229],[-360],[-490],[-595],[-670],[-562,-164],[-703],[-643],[-551],[-431],[-305],[-164],[-38,16],[120],[256],[388],[512],[611],[687],[409]],L={7:6478n,14:5666n,21:4854n,28:4043n};
+let nodes=[{x:0n,p:0n}],x=0n,P=0n;for(let i=0;i<28;i++)for(let k=0;k<p[i].length;k++){x+=k?D-L[i+1]:L[i+1]??D;P+=BigInt(p[i][k]);nodes.push({x,p:P})}if(x!==T||P)throw Error("closure");
+function mod(a){let d=a.d*T;return F((a.n%d+d)%d,a.d)}
+function f(t){t=mod(t);let i=1;while(i<nodes.length-1&&cmp(t,F(nodes[i].x))>0n)i++;let l=nodes[i-1],r=nodes[i];return add(F(l.p),mul(F(r.p-l.p,r.x-l.x),sub(t,F(l.x))))}
+let cuts=[F(0),F(T)];for(const n of nodes)for(const s of [F(0),half,period])cuts.push(mod(sub(F(n.x),s)));cuts=[...new Map(cuts.map(x=>[x.n+"/"+x.d,x])).values()].sort((a,b)=>cmp(a,b)>0n?1:cmp(a,b)<0n?-1:0);
+const metrics={};function take(k,v,t){let m=metrics[k];if(!m)metrics[k]={min:v,max:v,minAt:t,maxAt:t};else{if(cmp(v,m.min)<0n){m.min=v;m.minAt=t}if(cmp(v,m.max)>0n){m.max=v;m.maxAt=t}}}
+for(const x of cuts){let p0=f(x),p1=f(add(x,half)),p2=f(add(x,period)),dt1=add(half,sub(p0,p1)),dt2=add(half,sub(p1,p2)),dt=add(dt1,dt2);if(dt1.n<=0n||dt2.n<=0n)throw Error("duration");take("fullCorrectionParts",sub(p0,p2),x);take("halfCorrectionParts",sub(p0,p1),x);take("fullRateRatio",div(period,dt),x);take("firstHalfRateRatio",div(half,dt1),x);take("secondHalfRateRatio",div(half,dt2),x);take("midpointResidual",mul(h,sub(div(dt1,dt),F(1,2))),x);take("uniformHalfResidual",mul(h,div(sub(p0,p1),period)),x);}
+const result={cuts:cuts.length,period:show(period),h:show(h),metrics:Object.fromEntries(Object.entries(metrics).map(([k,v])=>[k,Object.fromEntries(Object.entries(v).map(([k,x])=>[k,show(x)]))]))};console.log(JSON.stringify(result,null,2));
