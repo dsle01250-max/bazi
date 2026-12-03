@@ -1,0 +1,128 @@
+{
+  "checks": [
+    {
+      "name": "M02 chart existing record",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "name": "M01 old seed unchanged",
+      "pass": true
+    },
+    {
+      "name": "original 150 independent table entries",
+      "pass": true,
+      "detail": 150
+    },
+    {
+      "name": "original 120 old bureau table",
+      "pass": true,
+      "detail": 120
+    },
+    {
+      "name": "three existing transit variants",
+      "pass": true,
+      "detail": {
+        "raw": {
+          "key": "6fd0a0f8bf2a6047a3ea904fc27152fb006ce2b1e2b26ac4abf55d3f87bfff37",
+          "n": 3,
+          "rows": [
+            12,
+            12,
+            12
+          ],
+          "new": [
+            "gt.lodge.table.v1",
+            "gt.palace.transits.v1"
+          ]
+        },
+        "generated": {
+          "key": "09765a99767e1fcf0db12894057fecf75c9fbd4b2d7830e452ba2a7ee287d378",
+          "n": 3,
+          "rows": [
+            12,
+            12,
+            12
+          ],
+          "new": [
+            "gt.lodge.table.v1",
+            "gt.palace.transits.v1"
+          ]
+        },
+        "rounded": {
+          "key": "6f78b72310f8eab08759d57df33dd589669a029e540f1b920f134ac680495c69",
+          "n": 3,
+          "rows": [
+            12,
+            12,
+            12
+          ],
+          "new": [
+            "gt.lodge.table.v1",
+            "gt.palace.transits.v1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "uncorrected geometry rejected",
+      "pass": true,
+      "detail": "Error: BLOCKED palace coordinate projection only validated on corrected_m23; other tables retain transit experiments"
+    },
+    {
+      "name": "unknown month policy rejected",
+      "pass": true,
+      "detail": "Error: BLOCKED unknown calendar policy"
+    },
+    {
+      "name": "next policy zero compute",
+      "pass": true,
+      "detail": 20
+    }
+  ],
+  "variants": {
+    "raw": {
+      "key": "6fd0a0f8bf2a6047a3ea904fc27152fb006ce2b1e2b26ac4abf55d3f87bfff37",
+      "n": 3,
+      "rows": [
+        12,
+        12,
+        12
+      ],
+      "new": [
+        "gt.lodge.table.v1",
+        "gt.palace.transits.v1"
+      ]
+    },
+    "generated": {
+      "key": "09765a99767e1fcf0db12894057fecf75c9fbd4b2d7830e452ba2a7ee287d378",
+      "n": 3,
+      "rows": [
+        12,
+        12,
+        12
+      ],
+      "new": [
+        "gt.lodge.table.v1",
+        "gt.palace.transits.v1"
+      ]
+    },
+    "rounded": {
+      "key": "6f78b72310f8eab08759d57df33dd589669a029e540f1b920f134ac680495c69",
+      "n": 3,
+      "rows": [
+        12,
+        12,
+        12
+      ],
+      "new": [
+        "gt.lodge.table.v1",
+        "gt.palace.transits.v1"
+      ]
+    }
+  },
+  "recordsAdded": 6,
+  "totalRecords": 44,
+  "scope": "Actual V8 from pinned remote module sources concatenated after removing import/export; no new astronomy; frozen existing variants only",
+  "nodeCLI": "NOT_RUN_THIS_TURN"
+}
