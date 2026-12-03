@@ -65,6 +65,22 @@ jobs:
         env:
           RESEARCH_CHECKOUT_MANIFEST: ${{ runner.temp }}/research-acceptance/checkout-manifest.json
         run: node '工具/研究资产_chatgpt/full_repo_acceptance.mjs' "$RUNNER_TEMP/research-acceptance"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned legacy runtime
+        shell: bash
+        run: python -m pip install -r '工具/研究资产_chatgpt/legacy_requirements.txt'
+      - name: Execute all pinned original Python engine smoke tests
+        shell: bash
+        env:
+          RESEARCH_PYTHON: python
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python '工具/研究资产_chatgpt/legacy_runtime_acceptance.py' "$RUNNER_TEMP/research-acceptance"
+      - name: Emit durable search inventory and baseline delta
+        if: always()
+        shell: bash
+        run: node '工具/研究资产_chatgpt/permanent_inventory.mjs' "$RUNNER_TEMP/research-acceptance"
       - name: Preserve all results and complete search paths
         if: always()
         uses: actions/upload-artifact@v4

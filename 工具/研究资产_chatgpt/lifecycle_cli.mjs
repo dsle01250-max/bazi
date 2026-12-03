@@ -17,11 +17,17 @@ export function ledgerAudit(repo,here,baseRev="HEAD"){
  if(canonical(index)!==canonical(json(path.join(here,"lifecycle_index.json"))))throw Error("BLOCKED stale lifecycle index");
  if(baseRev){let raw=git(repo,["show",baseRev+":工具/研究资产_chatgpt/lifecycle_events.json"]);assertAppendOnly(JSON.parse(raw),events)}
  for(const e of events)for(const a of e.artifacts){let body=a.rev?git(repo,["show",a.rev+":"+a.path]):fs.readFileSync(path.join(repo,a.path),"utf8");if(sha256(body)!==a.sha256)throw Error("BLOCKED artifact hash "+a.path)}
- let runs=path.join(here,"runs"),pending=[],stored=new Map();
+ let runs=path.join(here,"runs"),pending=[],stored=new Map(),published=new Set();
  for(const shard of ["cache_seed.json","cache_m02.json","cache_m02_variants.json"])for(const [key,r] of json(path.join(here,shard))){if(stored.has(key)||r.key!==key||sha256(canonical(r.signature))!==key||sha256(canonical(r.value))!==r.resultHash)throw Error("BLOCKED invalid seed result "+key);stored.set(key,r)}
  const byId=new Map(events.map(e=>[e.id,e]));
- if(fs.existsSync(runs))for(const f of fs.readdirSync(runs).filter(x=>/^[a-f0-9]{64}\.json$/.test(x))){let r=json(path.join(runs,f)),key=f.slice(0,-5);if(r.key!==key||sha256(canonical(r.signature))!==key||sha256(canonical(r.value))!==r.resultHash)throw Error("BLOCKED invalid result "+f);let o=index.resultOwners[key];if(stored.has(key)&&stored.get(key).resultHash!==r.resultHash)throw Error("BLOCKED run/seed conflict "+f);stored.set(key,r);if(!o)pending.push(key);else {if(o.hash!==r.resultHash)throw Error("BLOCKED indexed result mismatch "+f);const newOwners=o.events.map(id=>byId.get(id)).filter(e=>e.origin==="NEW_RUN");if(!newOwners.some(e=>e.artifacts.some(a=>a.role==="preflight"&&a.sha256===r.receipt?.preflightHash)))throw Error("BLOCKED run not bound to reviewed receipt "+f)}}
- for(const [key,o] of Object.entries(index.resultOwners)){if(!stored.has(key)||stored.get(key).resultHash!==o.hash)throw Error("BLOCKED missing indexed result "+key);if(o.events.some(id=>byId.get(id).origin==="NEW_RUN")&&!fs.existsSync(path.join(runs,key+".json")))throw Error("BLOCKED missing published run "+key)}
+ if(fs.existsSync(runs))for(const f of fs.readdirSync(runs).filter(x=>/^[a-f0-9]{64}\.json$/.test(x))){let r=json(path.join(runs,f)),key=f.slice(0,-5);if(r.key!==key||sha256(canonical(r.signature))!==key||sha256(canonical(r.value))!==r.resultHash)throw Error("BLOCKED invalid result "+f);let o=index.resultOwners[key];if(stored.has(key)&&stored.get(key).resultHash!==r.resultHash)throw Error("BLOCKED run/seed conflict "+f);stored.set(key,r);published.add(key);if(!o)pending.push(key);else {if(o.hash!==r.resultHash)throw Error("BLOCKED indexed result mismatch "+f);const newOwners=o.events.map(id=>byId.get(id)).filter(e=>e.origin==="NEW_RUN");if(!newOwners.some(e=>e.artifacts.some(a=>a.role==="preflight"&&a.sha256===r.receipt?.preflightHash)))throw Error("BLOCKED run not bound to reviewed receipt "+f)}}
+ const legacyDir=path.join(here,"runs_legacy");
+ if(fs.existsSync(legacyDir)&&fs.readdirSync(legacyDir).some(x=>x.endsWith(".json"))){
+  const r=spawnSync(process.env.RESEARCH_PYTHON||"python3",[path.join(here,"legacy_bridge.py"),"audit-results"],{encoding:"utf8",maxBuffer:32*1024*1024});
+  if(r.status!==0)throw Error("BLOCKED legacy result audit "+r.stderr);
+  for(const lr of JSON.parse(r.stdout)){const key=lr.key;if(stored.has(key))throw Error("BLOCKED legacy key conflict "+key);stored.set(key,lr);published.add(key);const o=index.resultOwners[key];if(!o)pending.push(key);else if(o.hash!==lr.resultHash||!o.events.map(id=>byId.get(id)).some(e=>e.origin==="NEW_RUN"&&e.artifacts.some(a=>a.role==="preflight"&&a.sha256===lr.receipt?.preflightHash)))throw Error("BLOCKED legacy result/receipt mismatch "+key)}
+ }
+ for(const [key,o] of Object.entries(index.resultOwners)){if(!stored.has(key)||stored.get(key).resultHash!==o.hash)throw Error("BLOCKED missing indexed result "+key);if(o.events.some(id=>byId.get(id).origin==="NEW_RUN")&&!published.has(key))throw Error("BLOCKED missing published run "+key)}
  return {events:events.length,index,pending};
 }
 export function authorizeNew(repo,here,receiptFile,request,reason){
@@ -32,6 +38,7 @@ export function authorizeNew(repo,here,receiptFile,request,reason){
  const live=prepare(repo,r.plan);validateReceipt(r,live,request);return {receipt:r,preflightHash:sha256(fs.readFileSync(receiptFile,"utf8")),preflightHead:r.head};
 }
 export function lifecycleCommand(cmd,argv,repo,here){
+ if(cmd==="authorize-external"){const request=JSON.parse(argv[2]||"null"),registry=json(path.join(here,"external_registry.json"));if(!request||request.preset!=="legacy"||!Object.hasOwn(registry.operators,request.operator)||!Array.isArray(request.input)||Object.keys(request.params||{}).length)throw Error("BLOCKED invalid external request");const r=authorizeNew(repo,here,argv[1],request,argv[3]);console.log(JSON.stringify({preflightHash:r.preflightHash,preflightHead:r.preflightHead}));return true}
  if(cmd==="prepare"){if(!argv[1])throw Error("prepare <plan.json>");console.log(JSON.stringify(prepare(repo,json(argv[1])),null,2));return true}
  if(cmd==="lifecycle-index"){console.log(JSON.stringify(buildIndex(json(path.join(here,"lifecycle_events.json"))),null,2));return true}
  if(cmd==="lifecycle-audit"){const r=ledgerAudit(repo,here,argv[1]||"HEAD");console.log(JSON.stringify(r,null,2));if(r.pending.length)process.exitCode=2;return true}
