@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+  "dataset": {
+    "id": "modern.phases.1093_1102.v1",
+    "path": "数据/研究资产_chatgpt/modern_phases_1093_1102_v1.csv",
+    "sha256": "8f3f89cc387f7e82194e8426454828ae2d7b2e04664aa447d474eac03acfcf13",
+    "rawBodySha256": "cbfa6dafe325690a0f27d3e7de5afbc87172677052e21e46feaeb2df31b59e43",
+    "source": {
+      "id": "modern.phases.1093_1102.v1",
+      "source": "Swiss Ephemeris 2.10.03 Moshier, geocentric apparent date ecliptic, TT",
+      "anchorTT": 2119894.360344397,
+      "split": "GZ575 historic train/holdout, already seen",
+      "precision": "1e-6 day, 1e-6 degree",
+      "producer": "one-time migration Python 3.13.5 scipy 1.17.0; GZ575 root brackets"
+    },
+    "rows": 226
+  },
+  "params": {
+    "U": 12030,
+    "A": 5944808,
+    "Yf": 4393880,
+    "Sf": 355253,
+    "AnTicks": "3314820389",
+    "solarL": 10958,
+    "solarBase": 88,
+    "solarSign": "GZ574_reversed",
+    "lunarTable": "original_GZ571",
+    "J": "3273619944",
+    "orientation": 0,
+    "nodeRateNum": 183,
+    "nodeRateDen": 2331
+  },
+  "frame": {
+    "physical_cycle": "mean phase / tropical year / anomalistic month / draconic month",
+    "observer": "geocentric",
+    "plane": "date ecliptic (modern) / ancient time-phase proxy",
+    "zero": "1091 winter-solstice relative ancient; independent TT winter-solstice anchor",
+    "epoch": "A=5944808, 1092 reference",
+    "orientation": "increasing time phase; node half-turn explicit",
+    "timescale": "ancient U-fraction days; modern TT independent",
+    "angle_unit": "modern degrees; ancient time phase normalized 360",
+    "partition": "phase index j, mean solar terms",
+    "site": "geocentric",
+    "boundary": "mod and half-open phase lattice",
+    "corrections": "solar sign, lunar table and node parameters independent",
+    "encoding": "phase index, signed time correction, circular angle",
+    "output_semantics": "conditional reconstruction; not historical accepted ephemeris",
+    "evidence": "GZ571–582; Songshi 77/78; modern Moshier dataset"
+  },
+  "operators": {
+    "modern.phases.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "source": "GZ575/GZ576 migration",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.epoch.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks"
+      ],
+      "dependencies": [],
+      "source": "GZ571",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.phase.inputs.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "Sf",
+        "AnTicks"
+      ],
+      "dependencies": [
+        "gt.epoch.v1"
+      ],
+      "source": "GZ575",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.solar.ppo.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "solarL",
+        "solarBase",
+        "solarSign"
+      ],
+      "dependencies": [
+        "gt.phase.inputs.v1",
+        "gt.epoch.v1"
+      ],
+      "source": "GZ574",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.lunar.ppo.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "lunarTable"
+      ],
+      "dependencies": [
+        "gt.phase.inputs.v1"
+      ],
+      "source": "GZ571/573",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.true.phase.v1": {
+      "version": 1,
+      "params": [
+        "U"
+      ],
+      "dependencies": [
+        "gt.phase.inputs.v1",
+        "gt.solar.ppo.v1",
+        "gt.lunar.ppo.v1"
+      ],
+      "source": "GZ574",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.node.phase.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "Sf",
+        "J",
+        "orientation",
+        "nodeRateNum",
+        "nodeRateDen"
+      ],
+      "dependencies": [
+        "gt.phase.inputs.v1",
+        "gt.epoch.v1",
+        "gt.solar.ppo.v1",
+        "gt.lunar.ppo.v1"
+      ],
+      "source": "GZ575/576",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.node.compare.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [
+        "gt.node.phase.v1",
+        "modern.phases.v1"
+      ],
+      "source": "GZ575/576",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.mean.month.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "Sf",
+        "Yf"
+      ],
+      "dependencies": [
+        "gt.epoch.v1"
+      ],
+      "source": "GZ582",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.pingjiao.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "Sf",
+        "J"
+      ],
+      "dependencies": [
+        "gt.epoch.v1",
+        "gt.mean.month.v1"
+      ],
+      "source": "GZ582",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    },
+    "gt.zhengjiao.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "lunarTable",
+        "nodeRateNum",
+        "nodeRateDen"
+      ],
+      "dependencies": [
+        "gt.epoch.v1",
+        "gt.pingjiao.v1"
+      ],
+      "source": "GZ582",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "core.mjs"
+    }
+  },
+  "history": "Historical truth not accepted; old sign, original/1790 table, raw/small/whole J explicit; no default historical claim.",
+  "unimplemented": [
+    "GT solar E and exact integer daily rates",
+    "GT civil injection and complete calendar",
+    "GT palace/lodge coordinates",
+    "GT nine roads",
+    "GT eclipse full local geometry",
+    "Ji Yuan and other calendar adapters"
+  ]
+}
