@@ -1,0 +1,9 @@
+# GZ583 预检部分回执（未开始新实验）
+2026-12-03｜接续历法推理140，远端实际前驱 060e388eece98df70b7e1a1e8a9e21c1c86ed810，已超GZ520/GZ563，M01–M05当前范围释放。作者 ChatGPT-Web。
+## 实际读取与复用
+按最新迁移凭证读取 AGENTS、状态、research-log、看板、migration_status、registry、semantic_index、archive_index、existing_data_index、legacy summary及5组记录、external_registry、inventory summary及实验/研究整理/原始证据/凭证四路径分片。全库基线12513路径，28算子51缓存226现代行，既有结果不重算。实际数据索引命中 GZ140 blob:185a065e42bd8999ac981634e011cb30adb56023、P481L8F2bn blob:9f53c420c52ca26b6211fb7b7cacf644c3aa09f4、P481L8F2bo blob:6914dc7eb99f60c1c752b3fd0610bbbe9c150b85、GZ582增量 blob:84ef345d2a2d74d6c787567e6a091fc7a8445c3a。前三实际回读，前者授时、后两宣明条件实验，不当纪元同历结果。旧台账精确文字纪元/正交五组仅GZ509.nodes GENERAL:C07.01一条，非原生月度。归档entries精确文字无匹配，GZ582索引列原脚本/摘要，111逐行现代根缺失，不复造。
+回读研究整理/GZ366_赤道等分与恒星黄道竞争_chatgpt.md（赤道等分及跨表黄道MAE.209598古度）、原始证据/GZ447_纪元统元逐日朏朒与历日异法_chatgpt.md（月表、日法及注历异法）、研究整理/GZ529_纪元年度黄道与月建赤道假说_chatgpt.md（年度宿宽、冬至锚及1199外推）、研究整理/GZ582_月闰层分离及正交日月度反例_chatgpt.md及原接续。路径分片还定位GZ446/448/530–532、历推P386、宋纪元历四正双周年、历推108L/111L/133L/134L/62L等，未逐份核合同。既有 gt.mean.month.v1 / gt.pingjiao.v1 / gt.zhengjiao.v1 / gt.solar.angle.v1 / gt.calendar.labels.v1 为观天条件算子；不挪作纪元参数。
+## 文本接口复核（非新数值实验）
+实查宋史79电子原文 https://zh.wikisource.org/zh-hans/宋史/卷079 L402–432、434–470、475–510；另四库电子 https://www.guoxuemi.com/wk/宋史_(四庫全書本)/卷079 搜索段同5453，非独立原刻。L475–479 平交距经朔及朏减朒加，L481–482 经朔中积加平交距朔时间×10*日法/5453，再加冬至黄道日度；L488 日度与月度同段出现，L504–510另有速要定月。连续形式 t_true=t_mean+signedP/D；L_node=(L_WS+A_mean_newmoon+10D/5453*delta_t_mean) mod C。仅将GZ582已发现的日月度差异写成参数合同，不宣称新发现或新运行；古截位、原日法/交终及四七日语义待钉；月度与正交日辰不能互换，日度季节/宿内锚仍需辨。
+## 门禁
+本轮连接器索引查重及针对性文本回读为 PARTIAL_PREFLIGHT；无全量checkout，未执行真实CLI preflight/lookup/textsearch/data/archive，尤其全库git grep正交未执行，旧相关文件尚未完全核合同。不得把路径检索替代全文搜索，故不授权新数值计算、不发布新签名、不推进GZ584。GZ583仍 READY_AFTER_MANDATORY_PREFLIGHT，E4不升/E5 OPEN，CLI/CI NOT_RUN，旧门禁及反例不变。用户拒绝Work移交，本轮保留ChatGPT连接器模式。下一轮补全实际全库文本检索、逐项确认旧源及缓存版本，再仅运行纪元独立平交/正交/黄道月度三接口的确实新增差异；若已有同签名则REUSE。主迁移接续凭证继续优先，本回执为增量状态与日志，不覆写大型根文件及他人条目，main/master冻结。
