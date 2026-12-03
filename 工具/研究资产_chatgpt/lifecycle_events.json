@@ -384,5 +384,94 @@
         "sha256": "7b36e2b3eee617585ea7feb18b8e162131ef35d3828a1cc58094abd0ba0cfc9d"
       }
     ]
+  },
+  {
+    "id": "jiyuan.node.mean-speed-registers@1",
+    "claimId": "jiyuan.node.mean-speed-registers",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "纪元79月平行13.368775与卷79/80距朔时间角桥7290×10/5453是独立原术参数，逐日表另有13.37候选基准",
+    "scope": "电子文本太为四分之三；表内13.37仅候选，未验28行；不借庚午表全验",
+    "discriminator": "79 L428/430、482、505；80 L174；79 L436–437",
+    "reason": "按原输入输出分账",
+    "levels": [
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.node.time-angle-bridge@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元三月速与速要正交双路径及明天去交差量_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "3a257b8d46ae4bd0ca33456470142ace86443f9bf44aadf9916901e9e4a4422c"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.node.fast-path-consistency@1",
+    "claimId": "jiyuan.node.fast-path-consistency",
+    "version": 1,
+    "prev": null,
+    "action": "PROPOSE",
+    "status": "CANDIDATE",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "在同原点连续化候选中，速要定月与平交初锚月度差可分解为(m−v)d+m*c+delta_c",
+    "scope": "假设经朔初锚相同、未量化；迟疾取正交时点；原始古分秒/跨年零点未裁；未新数值运行",
+    "discriminator": "79 L479/481/482 与504–510，分别消融月速、时差和角差",
+    "reason": "新判别器待完整查重；避免重复施加迟疾角",
+    "levels": [
+      "NONE"
+    ],
+    "dependsOn": [
+      "jiyuan.node.reanchor-consistency@1",
+      "jiyuan.node.mean-speed-registers@1",
+      "cross.node.geometry-time-synchrony@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元三月速与速要正交双路径及明天去交差量_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "3a257b8d46ae4bd0ca33456470142ace86443f9bf44aadf9916901e9e4a4422c"
+      }
+    ]
+  },
+  {
+    "id": "mingtian.node.coordinate-vs-distance@1",
+    "claimId": "mingtian.node.coordinate-vs-distance",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "明天75 L271交初/中直接命宿与L275朔望定度减交初/中所得去交前后分是不同合同；L214差量再命宿须保留歧义",
+    "scope": "电子原文E2，不能断言L214传抄错或已锁真实节点",
+    "discriminator": "75 L214/271/274/275",
+    "reason": "在三族分型中进一步区分坐标与距离",
+    "levels": [
+      "E2"
+    ],
+    "dependsOn": [
+      "song.node.anchor-family@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元三月速与速要正交双路径及明天去交差量_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "3a257b8d46ae4bd0ca33456470142ace86443f9bf44aadf9916901e9e4a4422c"
+      }
+    ]
   }
 ]

@@ -14,3 +14,5 @@
 
 结构化语义审核：工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v1.json，固定快照683路径676blob，已核合同10条，其余673路径666blob仍待；追加稳定主张6事件（含63L小数原版及勘误版），历史只追加，依赖及现行索引重建。不得把候选全审核冒完成；工程B06关闭、GZ583研究预检未授权。
 2026-12-03 GZ583研究恢复：实际前驱 f50cc857be447c5deb0452b67c4134906288b3c7 CI47099546182 success；687路径680blob，复核增量 工具/研究资产_chatgpt/inventory/GZ583_search_delta_f50cc857.json，工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v2.json 已审22/余665路径（658blob）；新增E2宋史72/75/77/79三族接口及符号重锚判别（待查重非实算），原证 原始证据/GZ583_四历正交接口分型与重锚闭合条件_chatgpt.md，研究稿 研究整理/GZ583_正交四历分型与重锚判别增量_chatgpt.md。不重跑旧63L角桥/GZ531尺度/GZ582观天；优先高相关剩余合同审查及明天差量、纪元L488日月度、分秒量化。GZ583尚未新运行授权，禁止跳GZ584。
+
+2026-12-03 GZ583继续：实际前驱 dd3a8f83219705f2e57b5a8aa504ad8c22ac7270 CI47108308008 success；691路径684blob，工具/研究资产_chatgpt/inventory/GZ583_search_delta_dd3a8f83.json，工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v3.json累计34、余657路径；原始证据/GZ583_纪元三月速与速要正交双路径及明天去交差量_chatgpt.md及研究整理/GZ583_三月速与正交速要双路径判别增量_chatgpt.md。纪元m/v/表基准分账、速要-正交符号差、明天L271坐标与L275去交差量独立，L214未裁。仅E2与符号候选，未执行新数值；继续高相关查重与真实审核，不越GZ584。

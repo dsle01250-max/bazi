@@ -11,7 +11,10 @@
     "cross.node.geometry-time-synchrony": "cross.node.geometry-time-synchrony@1",
     "jiyuan.node.eclipse-ratio-control": "jiyuan.node.eclipse-ratio-control@1",
     "song.node.anchor-family": "song.node.anchor-family@1",
-    "jiyuan.node.reanchor-consistency": "jiyuan.node.reanchor-consistency@1"
+    "jiyuan.node.reanchor-consistency": "jiyuan.node.reanchor-consistency@1",
+    "jiyuan.node.mean-speed-registers": "jiyuan.node.mean-speed-registers@1",
+    "jiyuan.node.fast-path-consistency": "jiyuan.node.fast-path-consistency@1",
+    "mingtian.node.coordinate-vs-distance": "mingtian.node.coordinate-vs-distance@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -200,6 +203,56 @@
         "jiyuan.node.longitude-interface@1",
         "jiyuan.node.time-angle-bridge@1",
         "jiyuan.node.period-transcription@2"
+      ]
+    },
+    {
+      "id": "jiyuan.node.mean-speed-registers@1",
+      "status": "SUPPORTED",
+      "statement": "纪元79月平行13.368775与卷79/80距朔时间角桥7290×10/5453是独立原术参数，逐日表另有13.37候选基准",
+      "scope": "电子文本太为四分之三；表内13.37仅候选，未验28行；不借庚午表全验",
+      "levels": [
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元三月速与速要正交双路径及明天去交差量_chatgpt.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.time-angle-bridge@1"
+      ]
+    },
+    {
+      "id": "jiyuan.node.fast-path-consistency@1",
+      "status": "CANDIDATE",
+      "statement": "在同原点连续化候选中，速要定月与平交初锚月度差可分解为(m−v)d+m*c+delta_c",
+      "scope": "假设经朔初锚相同、未量化；迟疾取正交时点；原始古分秒/跨年零点未裁；未新数值运行",
+      "levels": [
+        "NONE"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元三月速与速要正交双路径及明天去交差量_chatgpt.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.reanchor-consistency@1",
+        "jiyuan.node.mean-speed-registers@1",
+        "cross.node.geometry-time-synchrony@1"
+      ]
+    },
+    {
+      "id": "mingtian.node.coordinate-vs-distance@1",
+      "status": "SUPPORTED",
+      "statement": "明天75 L271交初/中直接命宿与L275朔望定度减交初/中所得去交前后分是不同合同；L214差量再命宿须保留歧义",
+      "scope": "电子原文E2，不能断言L214传抄错或已锁真实节点",
+      "levels": [
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元三月速与速要正交双路径及明天去交差量_chatgpt.md"
+      ],
+      "dependsOn": [
+        "song.node.anchor-family@1"
       ]
     }
   ]
