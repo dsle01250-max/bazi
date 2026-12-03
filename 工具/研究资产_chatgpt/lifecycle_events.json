@@ -1028,5 +1028,149 @@
         "sha256": "108367b7b755fed65abee50ad49a661391c3555e696aa7d46f76d30cd5345983"
       }
     ]
+  },
+  {
+    "id": "jiyuan.moon.single-quantized-low-degree-time@1",
+    "claimId": "jiyuan.moon.single-quantized-low-degree-time",
+    "version": 1,
+    "prev": null,
+    "action": "REFUTE",
+    "status": "REFUTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "首7朏积能由单一≤4次累计时间多项式统一单次舍位生成，或首6日时间率由≤3次单次舍位再累计",
+    "scope": "电子原表首象；固定宽1量化，不排除分层",
+    "discriminator": "Δ⁴P=11>8；Δ⁵P=18>16；率Δ³限4、Δ⁴限8",
+    "reason": "任意系数差分上界反证",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.daily-table-contract@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元首象高阶差分及分层量化反证_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "0a23b059d8d7f9fd25c52203be62d5a3885228aadff36408d6a66a399a9ab46f"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "c8be387ac6b587c06c97f06e7cd9ab2e6de84f94",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_首象高阶差分与短段留出实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "1bb4f4b3281fcc65bc391712125669b5171097dec9476537358a3f5c6c56bd6b"
+      },
+      {
+        "path": "实验/GZ583_纪元首象高阶差分与分层量化静态反证_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "9ee13787f402d4269188e5ee66a5479c18776fa47755502a6697c782625d03ee"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.moon.two-stage-rate-quantization-witness@1",
+    "claimId": "jiyuan.moon.two-stage-rate-quantization-witness",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "首六整日存在二次角率先近整再乘5453/1000近整的分层见证，复现两列率与累计",
+    "scope": "事后存在性见证，非历史参数或方向，不含短段",
+    "discriminator": "角/时率6/6，累计539/2939",
+    "reason": "分层舍位解释局部时间低次失败",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.daily-table-contract@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元首象高阶差分及分层量化反证_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "0a23b059d8d7f9fd25c52203be62d5a3885228aadff36408d6a66a399a9ab46f"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "c8be387ac6b587c06c97f06e7cd9ab2e6de84f94",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_首象高阶差分与短段留出实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "1bb4f4b3281fcc65bc391712125669b5171097dec9476537358a3f5c6c56bd6b"
+      },
+      {
+        "path": "实验/GZ583_纪元首象高阶差分与分层量化静态反证_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "9ee13787f402d4269188e5ee66a5479c18776fa47755502a6697c782625d03ee"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.moon.single-cubic-angle-quarter-boundary@1",
+    "claimId": "jiyuan.moon.single-cubic-angle-quarter-boundary",
+    "version": 1,
+    "prev": null,
+    "action": "REFUTE",
+    "status": "REFUTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "同一连续三次角累计函数以首整日率r0/r1/r5单次近整并直接量化第7初段11可闭合",
+    "scope": "精确及名义Q；放宽三输入±.5和短段端点±1；不否定其他插值",
+    "discriminator": "原Q短段[4.414046,7.789084]，上界小于10",
+    "reason": "独立线性盒界反证",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.daily-table-contract@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元首象高阶差分及分层量化反证_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "0a23b059d8d7f9fd25c52203be62d5a3885228aadff36408d6a66a399a9ab46f"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "c8be387ac6b587c06c97f06e7cd9ab2e6de84f94",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_首象高阶差分与短段留出实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "1bb4f4b3281fcc65bc391712125669b5171097dec9476537358a3f5c6c56bd6b"
+      },
+      {
+        "path": "实验/GZ583_纪元首象高阶差分与分层量化静态反证_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "9ee13787f402d4269188e5ee66a5479c18776fa47755502a6697c782625d03ee"
+      }
+    ]
   }
 ]

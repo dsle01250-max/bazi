@@ -28,7 +28,10 @@
     "jiyuan.moon.fixed-sine-exact-table": "jiyuan.moon.fixed-sine-exact-table@1",
     "jiyuan.moon.normalized-polynomial-shape": "jiyuan.moon.normalized-polynomial-shape@1",
     "mingtian.moon.finite-difference-fingerprint": "mingtian.moon.finite-difference-fingerprint@1",
-    "tang-song.moon.table-vs-interpolation": "tang-song.moon.table-vs-interpolation@1"
+    "tang-song.moon.table-vs-interpolation": "tang-song.moon.table-vs-interpolation@1",
+    "jiyuan.moon.single-quantized-low-degree-time": "jiyuan.moon.single-quantized-low-degree-time@1",
+    "jiyuan.moon.two-stage-rate-quantization-witness": "jiyuan.moon.two-stage-rate-quantization-witness@1",
+    "jiyuan.moon.single-cubic-angle-quarter-boundary": "jiyuan.moon.single-cubic-angle-quarter-boundary@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -526,6 +529,66 @@
         "实验/GZ583_明天月行有限差分与唐宋首象静态对照_chatgpt.js"
       ],
       "dependsOn": []
+    },
+    {
+      "id": "jiyuan.moon.single-quantized-low-degree-time@1",
+      "status": "REFUTED",
+      "statement": "首7朏积能由单一≤4次累计时间多项式统一单次舍位生成，或首6日时间率由≤3次单次舍位再累计",
+      "scope": "电子原表首象；固定宽1量化，不排除分层",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元首象高阶差分及分层量化反证_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_首象高阶差分与短段留出实际输出_chatgpt.json",
+        "实验/GZ583_纪元首象高阶差分与分层量化静态反证_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.two-stage-rate-quantization-witness@1",
+      "status": "SUPPORTED",
+      "statement": "首六整日存在二次角率先近整再乘5453/1000近整的分层见证，复现两列率与累计",
+      "scope": "事后存在性见证，非历史参数或方向，不含短段",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元首象高阶差分及分层量化反证_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_首象高阶差分与短段留出实际输出_chatgpt.json",
+        "实验/GZ583_纪元首象高阶差分与分层量化静态反证_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.single-cubic-angle-quarter-boundary@1",
+      "status": "REFUTED",
+      "statement": "同一连续三次角累计函数以首整日率r0/r1/r5单次近整并直接量化第7初段11可闭合",
+      "scope": "精确及名义Q；放宽三输入±.5和短段端点±1；不否定其他插值",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元首象高阶差分及分层量化反证_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_首象高阶差分与短段留出实际输出_chatgpt.json",
+        "实验/GZ583_纪元首象高阶差分与分层量化静态反证_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1"
+      ]
     }
   ]
 }
