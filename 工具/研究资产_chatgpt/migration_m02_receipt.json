@@ -1,0 +1,854 @@
+{
+  "scope": "migration regression only, no new ephemeris solve; V8 actual execution",
+  "checks": [
+    {
+      "name": "old seed identity preserved",
+      "pass": true,
+      "detail": "15cc90300bc7c259fd01cd8526098bfec606b469da0a50a5d0a663cd96b929ac"
+    },
+    {
+      "name": "true phase 226 rows",
+      "pass": true,
+      "detail": 226
+    },
+    {
+      "name": "GZ568 12 transits corrected",
+      "pass": true,
+      "detail": [
+        3.855259249000481,
+        30.932678941705674,
+        60.910121767048466,
+        93.6819301442508,
+        126.56672264799562,
+        157.72668770835543,
+        186.82388237678776,
+        216.26420905298943,
+        248.01709139385292,
+        281.2137378594799,
+        313.29044633966566,
+        342.36694359608805
+      ]
+    },
+    {
+      "name": "GZ582 corrected conjunction leap k30",
+      "pass": true,
+      "detail": [
+        [
+          0,
+          12,
+          []
+        ],
+        [
+          12,
+          24,
+          []
+        ],
+        [
+          24,
+          37,
+          [
+            {
+              "k": 30,
+              "m": 4,
+              "leap": true,
+              "continuousStart": 883.288638374415,
+              "continuousEnd": 912.8135769583629,
+              "civilStart": 882.80714879468,
+              "civilEnd": 912.80714879468,
+              "gateStart": 882.80714879468,
+              "gateEnd": 912.80714879468,
+              "c": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "GZ573 preferred sign MAE",
+      "pass": true,
+      "detail": 0.29281717125395773
+    },
+    {
+      "name": "GZ579 frozen magnitude",
+      "pass": true,
+      "detail": {
+        "k": 28,
+        "side": "后",
+        "cp": 1764.0445929073774,
+        "v": 1394,
+        "branch": "阳",
+        "a": 1764.0445929073774,
+        "m": 3.600091005933423,
+        "g": 5.670313473890618,
+        "h": 543.8457040596669,
+        "mins": 65.0987376430524,
+        "rise": 5.88992641258333,
+        "begin": 12.503565107659883,
+        "end": 14.673523029094964,
+        "visibleMin": 130.19747528610486
+      }
+    },
+    {
+      "name": "GZ573 local denominator difference",
+      "pass": true,
+      "detail": [
+        {
+          "k": 20040,
+          "max": 1.996007984031936,
+          "samples": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 22.735,
+              "y": 1.1292454079341316
+            },
+            {
+              "x": 45.47,
+              "y": 1.7942271407185628
+            }
+          ]
+        },
+        {
+          "k": 24000,
+          "max": 1.6666666666666667,
+          "samples": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 22.735,
+              "y": 0.942919915625
+            },
+            {
+              "x": 45.47,
+              "y": 1.4981796625000001
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nayin 60/60",
+      "pass": true,
+      "detail": 60
+    },
+    {
+      "name": "five bureau first day source anchors",
+      "pass": true,
+      "detail": [
+        1,
+        4,
+        11,
+        6,
+        9
+      ]
+    },
+    {
+      "name": "chart leap label changes, physical identity",
+      "pass": true,
+      "detail": {
+        "before": {
+          "month": {
+            "month": 4,
+            "baseMonth": 4,
+            "leap": true,
+            "k": 30,
+            "day": 1,
+            "h": 6,
+            "policy": "current",
+            "civilPolicy": "trueCivil"
+          },
+          "physical": {
+            "sun": 9,
+            "moon": 9,
+            "angles": {
+              "t": 883.2863154613466,
+              "sun": 154.05802341024264,
+              "moon": 154.3798993598723,
+              "units": "ancient degrees relative to conditional winter anchor"
+            }
+          },
+          "symbolic": {
+            "ming": 11,
+            "shen": 11,
+            "bureau": {
+              "stem": 1,
+              "element": "火",
+              "n": 6
+            },
+            "ziwei": 9,
+            "tianfu": 7,
+            "stars": [
+              {
+                "name": "紫微",
+                "palace": 9
+              },
+              {
+                "name": "天机",
+                "palace": 8
+              },
+              {
+                "name": "太阳",
+                "palace": 6
+              },
+              {
+                "name": "武曲",
+                "palace": 5
+              },
+              {
+                "name": "天同",
+                "palace": 4
+              },
+              {
+                "name": "廉贞",
+                "palace": 1
+              },
+              {
+                "name": "天府",
+                "palace": 7
+              },
+              {
+                "name": "太阴",
+                "palace": 8
+              },
+              {
+                "name": "贪狼",
+                "palace": 9
+              },
+              {
+                "name": "巨门",
+                "palace": 10
+              },
+              {
+                "name": "天相",
+                "palace": 11
+              },
+              {
+                "name": "天梁",
+                "palace": 0
+              },
+              {
+                "name": "七杀",
+                "palace": 1
+              },
+              {
+                "name": "破军",
+                "palace": 5
+              }
+            ],
+            "baziMingR4": 5,
+            "baziMingR5": 6
+          },
+          "xingpingCandidates": {
+            "ming": 6,
+            "bodyMinus": 0,
+            "bodyPlus": 6
+          },
+          "blocked": [
+            "five planets not same historical model",
+            "absolute nine roads",
+            "historical civil calendar exact gate",
+            "absolute historical chart"
+          ],
+          "historical": "CONDITIONAL E1/E2; not an individual reading"
+        },
+        "after": {
+          "month": {
+            "month": 5,
+            "baseMonth": 4,
+            "leap": true,
+            "k": 30,
+            "day": 1,
+            "h": 6,
+            "policy": "next",
+            "civilPolicy": "trueCivil"
+          },
+          "physical": {
+            "sun": 9,
+            "moon": 9,
+            "angles": {
+              "t": 883.2863154613466,
+              "sun": 154.05802341024264,
+              "moon": 154.3798993598723,
+              "units": "ancient degrees relative to conditional winter anchor"
+            }
+          },
+          "symbolic": {
+            "ming": 0,
+            "shen": 0,
+            "bureau": {
+              "stem": 2,
+              "element": "水",
+              "n": 2
+            },
+            "ziwei": 1,
+            "tianfu": 3,
+            "stars": [
+              {
+                "name": "紫微",
+                "palace": 1
+              },
+              {
+                "name": "天机",
+                "palace": 0
+              },
+              {
+                "name": "太阳",
+                "palace": 10
+              },
+              {
+                "name": "武曲",
+                "palace": 9
+              },
+              {
+                "name": "天同",
+                "palace": 8
+              },
+              {
+                "name": "廉贞",
+                "palace": 5
+              },
+              {
+                "name": "天府",
+                "palace": 3
+              },
+              {
+                "name": "太阴",
+                "palace": 4
+              },
+              {
+                "name": "贪狼",
+                "palace": 5
+              },
+              {
+                "name": "巨门",
+                "palace": 6
+              },
+              {
+                "name": "天相",
+                "palace": 7
+              },
+              {
+                "name": "天梁",
+                "palace": 8
+              },
+              {
+                "name": "七杀",
+                "palace": 9
+              },
+              {
+                "name": "破军",
+                "palace": 1
+              }
+            ],
+            "baziMingR4": 4,
+            "baziMingR5": 5
+          },
+          "xingpingCandidates": {
+            "ming": 6,
+            "bodyMinus": 0,
+            "bodyPlus": 6
+          },
+          "blocked": [
+            "five planets not same historical model",
+            "absolute nine roads",
+            "historical civil calendar exact gate",
+            "absolute historical chart"
+          ],
+          "historical": "CONDITIONAL E1/E2; not an individual reading"
+        }
+      }
+    },
+    {
+      "name": "only three consumers re-run",
+      "pass": true,
+      "detail": [
+        {
+          "id": "gt.month.selection.v1",
+          "status": "NEW",
+          "key": "9e7b9ca8e5bfdec5c75585d064cabb9cae2aa2800c49cb44af0bd7d44187f403"
+        },
+        {
+          "id": "symbol.ziwei.chart.v1",
+          "status": "NEW",
+          "key": "2ea38877fcc6f32dce4def541646ac21545aea956f9f8ad7b35c08afdcb09682"
+        },
+        {
+          "id": "chart.conditional.v1",
+          "status": "NEW",
+          "key": "ce24074e3788cc8edce1d139c97bac029c26a175867d3dbef99783601ccc8ef0"
+        }
+      ]
+    },
+    {
+      "name": "chart cache-only replay",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "name": "uncached policy blocked",
+      "pass": true,
+      "detail": "Error: BLOCKED cache miss gt.month.selection.v1; explicit new-run authorization required"
+    }
+  ],
+  "oldSeedCount": 17,
+  "addedRecords": 21,
+  "operatorCount": 28,
+  "baseNew": 18,
+  "fixture": {
+    "js": [
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      112,
+      114,
+      116,
+      118,
+      120,
+      122,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      138,
+      140,
+      142,
+      144,
+      146,
+      148,
+      150,
+      152,
+      154,
+      156,
+      158,
+      160,
+      162,
+      164,
+      166,
+      168,
+      170,
+      172,
+      174,
+      176,
+      178,
+      180,
+      182,
+      184,
+      186,
+      188,
+      190,
+      192,
+      194,
+      196,
+      198,
+      200,
+      202,
+      204,
+      206,
+      208,
+      210,
+      212,
+      214,
+      216,
+      218,
+      220,
+      222,
+      224,
+      226,
+      228,
+      230,
+      232,
+      234,
+      236,
+      238,
+      240,
+      242,
+      244,
+      246,
+      248,
+      250,
+      252,
+      254,
+      256,
+      258,
+      260,
+      262,
+      264,
+      266,
+      268,
+      270,
+      272,
+      274,
+      276,
+      278,
+      280,
+      282,
+      284,
+      286,
+      288,
+      290,
+      292,
+      294,
+      296,
+      298,
+      300,
+      302,
+      304,
+      306,
+      308,
+      310,
+      312,
+      314,
+      316,
+      318,
+      320,
+      322,
+      324,
+      326,
+      328,
+      330,
+      332,
+      334,
+      336,
+      338,
+      340,
+      342,
+      344,
+      346,
+      348,
+      350,
+      352,
+      354,
+      356,
+      358,
+      360,
+      362,
+      364,
+      366,
+      368,
+      370,
+      372,
+      374,
+      376,
+      378,
+      380,
+      382,
+      384,
+      386,
+      388,
+      390,
+      392,
+      394,
+      396,
+      398,
+      400,
+      402,
+      404,
+      406,
+      408,
+      410,
+      412,
+      414,
+      416,
+      418,
+      420,
+      422,
+      424,
+      426,
+      428,
+      430,
+      432,
+      434,
+      436,
+      438,
+      440,
+      442,
+      444,
+      446,
+      448,
+      450,
+      452,
+      454,
+      456,
+      458,
+      460,
+      462,
+      464,
+      466,
+      468,
+      470,
+      472,
+      474,
+      476,
+      478,
+      480,
+      482,
+      484,
+      486,
+      488,
+      490,
+      492,
+      494,
+      496,
+      498,
+      500,
+      502,
+      504,
+      506,
+      508,
+      510,
+      512,
+      514,
+      516,
+      518,
+      520,
+      522,
+      524,
+      526,
+      528,
+      530,
+      532,
+      534,
+      536,
+      538,
+      540,
+      542,
+      544,
+      546
+    ],
+    "t": 883.2863154613466,
+    "yearStem": 0
+  },
+  "chart": {
+    "month": {
+      "month": 4,
+      "baseMonth": 4,
+      "leap": true,
+      "k": 30,
+      "day": 1,
+      "h": 6,
+      "policy": "current",
+      "civilPolicy": "trueCivil"
+    },
+    "physical": {
+      "sun": 9,
+      "moon": 9,
+      "angles": {
+        "t": 883.2863154613466,
+        "sun": 154.05802341024264,
+        "moon": 154.3798993598723,
+        "units": "ancient degrees relative to conditional winter anchor"
+      }
+    },
+    "symbolic": {
+      "ming": 11,
+      "shen": 11,
+      "bureau": {
+        "stem": 1,
+        "element": "火",
+        "n": 6
+      },
+      "ziwei": 9,
+      "tianfu": 7,
+      "stars": [
+        {
+          "name": "紫微",
+          "palace": 9
+        },
+        {
+          "name": "天机",
+          "palace": 8
+        },
+        {
+          "name": "太阳",
+          "palace": 6
+        },
+        {
+          "name": "武曲",
+          "palace": 5
+        },
+        {
+          "name": "天同",
+          "palace": 4
+        },
+        {
+          "name": "廉贞",
+          "palace": 1
+        },
+        {
+          "name": "天府",
+          "palace": 7
+        },
+        {
+          "name": "太阴",
+          "palace": 8
+        },
+        {
+          "name": "贪狼",
+          "palace": 9
+        },
+        {
+          "name": "巨门",
+          "palace": 10
+        },
+        {
+          "name": "天相",
+          "palace": 11
+        },
+        {
+          "name": "天梁",
+          "palace": 0
+        },
+        {
+          "name": "七杀",
+          "palace": 1
+        },
+        {
+          "name": "破军",
+          "palace": 5
+        }
+      ],
+      "baziMingR4": 5,
+      "baziMingR5": 6
+    },
+    "xingpingCandidates": {
+      "ming": 6,
+      "bodyMinus": 0,
+      "bodyPlus": 6
+    },
+    "blocked": [
+      "five planets not same historical model",
+      "absolute nine roads",
+      "historical civil calendar exact gate",
+      "absolute historical chart"
+    ],
+    "historical": "CONDITIONAL E1/E2; not an individual reading"
+  },
+  "chartNext": {
+    "month": {
+      "month": 5,
+      "baseMonth": 4,
+      "leap": true,
+      "k": 30,
+      "day": 1,
+      "h": 6,
+      "policy": "next",
+      "civilPolicy": "trueCivil"
+    },
+    "physical": {
+      "sun": 9,
+      "moon": 9,
+      "angles": {
+        "t": 883.2863154613466,
+        "sun": 154.05802341024264,
+        "moon": 154.3798993598723,
+        "units": "ancient degrees relative to conditional winter anchor"
+      }
+    },
+    "symbolic": {
+      "ming": 0,
+      "shen": 0,
+      "bureau": {
+        "stem": 2,
+        "element": "水",
+        "n": 2
+      },
+      "ziwei": 1,
+      "tianfu": 3,
+      "stars": [
+        {
+          "name": "紫微",
+          "palace": 1
+        },
+        {
+          "name": "天机",
+          "palace": 0
+        },
+        {
+          "name": "太阳",
+          "palace": 10
+        },
+        {
+          "name": "武曲",
+          "palace": 9
+        },
+        {
+          "name": "天同",
+          "palace": 8
+        },
+        {
+          "name": "廉贞",
+          "palace": 5
+        },
+        {
+          "name": "天府",
+          "palace": 3
+        },
+        {
+          "name": "太阴",
+          "palace": 4
+        },
+        {
+          "name": "贪狼",
+          "palace": 5
+        },
+        {
+          "name": "巨门",
+          "palace": 6
+        },
+        {
+          "name": "天相",
+          "palace": 7
+        },
+        {
+          "name": "天梁",
+          "palace": 8
+        },
+        {
+          "name": "七杀",
+          "palace": 9
+        },
+        {
+          "name": "破军",
+          "palace": 1
+        }
+      ],
+      "baziMingR4": 4,
+      "baziMingR5": 5
+    },
+    "xingpingCandidates": {
+      "ming": 6,
+      "bodyMinus": 0,
+      "bodyPlus": 6
+    },
+    "blocked": [
+      "five planets not same historical model",
+      "absolute nine roads",
+      "historical civil calendar exact gate",
+      "absolute historical chart"
+    ],
+    "historical": "CONDITIONAL E1/E2; not an individual reading"
+  },
+  "impactLeap": [
+    "chart.conditional.v1",
+    "gt.month.selection.v1",
+    "symbol.ziwei.chart.v1"
+  ],
+  "limitations": [
+    "fixed 1091 parameter/1094 leap-4 fixture",
+    "continuous historical approximations; no exact integer daily rates",
+    "complete nine-road/local eclipse/historical calendar still BLOCKED",
+    "new module imported in V8 via audited same source concatenation; standalone Node CLI/CI not run in this turn"
+  ]
+}
