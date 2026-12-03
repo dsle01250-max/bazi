@@ -1,0 +1,93 @@
+{
+  "dataset": "数据/研究资产_chatgpt/modern_phases_1093_1102_v1.csv",
+  "csvHash": "8f3f89cc387f7e82194e8426454828ae2d7b2e04664aa447d474eac03acfcf13",
+  "rawBodyHash": "cbfa6dafe325690a0f27d3e7de5afbc87172677052e21e46feaeb2df31b59e43",
+  "n": 226,
+  "checks": [
+    {
+      "name": "historical GZ575 raw regression",
+      "pass": true
+    },
+    {
+      "name": "historical GZ575 small regression",
+      "pass": true
+    },
+    {
+      "name": "historical GZ576 whole regression",
+      "pass": true
+    },
+    {
+      "name": "new J only computes two nodes",
+      "pass": true
+    },
+    {
+      "name": "new whole only computes two nodes",
+      "pass": true
+    },
+    {
+      "name": "serialized cache restart reuse",
+      "pass": true
+    },
+    {
+      "name": "sign changes only relevant nodes",
+      "pass": true
+    },
+    {
+      "name": "independent reference unchanged",
+      "pass": true
+    },
+    {
+      "name": "mean month missing k31",
+      "pass": true
+    },
+    {
+      "name": "GZ582 37 corrected crossings",
+      "pass": true
+    },
+    {
+      "name": "GZ582 i11 crossing regression",
+      "pass": true
+    },
+    {
+      "name": "corrupt result rejected",
+      "pass": true
+    }
+  ],
+  "mae": {
+    "raw": 87.32366928410237,
+    "small": 0.4233803952361327,
+    "whole": 0.5417639583060672
+  },
+  "newNodes": {
+    "raw": [
+      "gt.epoch.v1",
+      "gt.phase.inputs.v1",
+      "gt.solar.ppo.v1",
+      "gt.lunar.ppo.v1",
+      "gt.node.phase.v1",
+      "modern.phases.v1",
+      "gt.node.compare.v1"
+    ],
+    "small": [
+      "gt.node.phase.v1",
+      "gt.node.compare.v1"
+    ],
+    "whole": [
+      "gt.node.phase.v1",
+      "gt.node.compare.v1"
+    ],
+    "solarSign": [
+      "gt.solar.ppo.v1",
+      "gt.node.phase.v1",
+      "gt.node.compare.v1"
+    ],
+    "repeat": []
+  },
+  "impact": [
+    "gt.node.compare.v1",
+    "gt.node.phase.v1",
+    "gt.solar.ppo.v1",
+    "gt.true.phase.v1"
+  ],
+  "execution": "actual V8; no modern root calculation in regression; disk CLI not executed yet"
+}
