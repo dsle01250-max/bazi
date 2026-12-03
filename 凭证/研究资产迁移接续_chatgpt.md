@@ -1,3 +1,4 @@
-# 研究资产迁移接续（优先于GZ582→583）
-2026-12-03。用户明确要求先完成去重与可复用存储，再恢复命理历法研究。当前活动任务：ASSET_MIGRATION_ONLY；GZ583 HOLD。
-先查远端 HEAD、`工具/研究资产_chatgpt/migration_status.json`、registry.json、semantic_index.json、inventory/summary.json。基线全12513路径18目录索引已完成、1086轮次文件名键、近20轮17类主题已登记，11算子17实际结果、226行现代真值已迁移，12项V8与14项本地Node阶段测试通过（具体范围见两份receipt）。不是全仓语义迁移完成。下一步M02优先旧GZ568太阳E、日率、GZ571/574定朔及完整注历门控、GZ567/568宿度宫界、GZ573/576速要月度与四相，随后交食/九道已有部分；只做迁移回归，不加新史例，不重新推导已有公式。再M03把旧GZ509/510依赖和现有引擎接注册；M04固化剩余已算数据；M05端到端条件盘、反例和缓存验收。可证明缺失前置则BLOCKED，保留该缺口，不为“完成”改史实。全部相关资产可查/可调用或明确BLOCKED后再评估释放，不依赖历史全闭。原GZ582接续原文保存，未开GZ583；main/master冻结；不宣称全仓CI已运行。
+# 研究资产迁移接续（优先于历史GZ凭证）
+2026-12-03 用户确认先完成迁移、防止重复计算。当前活动门禁RESEARCH_ALLOWED；GZ583 READY_AFTER_MANDATORY_PREFLIGHT，尚未执行GZ583。当前主线迁移M01–M05按原释放条件验收；非全仓历史语义全部接受。
+先核远端HEAD、`工具/研究资产_chatgpt/migration_status.json`、registry.json、semantic_index.json、archive_index.json、existing_data_index.json、legacy/summary.json、external_registry.json。全仓基线12513路径18目录、2178实验文件、1086轮次检索键；17类GZ563–582均处置；28共享算子51结果；978旧行118边端点68候选关联；13现有引擎入口、226现代行、15归档记录（14有结果、1原失败），807结构化/518结果命名候选、37同blob组。迁移回归本轮41检查项通过，最终CLI从实际远端源码用V8内存fixture测试、Git调用模拟，独立Node全checkout/CI和Python gateway本轮未运行。旧引擎ephem/lunardate在本环境缺失。五类旧Python逐行输出未保存，只能查摘要，未来必要时一次明确迁移，不造数据。
+下一轮先按`cli.mjs preflight 纪元`、`lookup 正交`、`textsearch 正交`、`data`和`archive`找既有算法/结果（GZ366及其他纪元旧节点优先），明确新差异再接GZ583。不把轮次当知识主键；同签名REUSE，未知BLOCKED，明确授权的新运行保存完整结果/参数/签名并提交。绝不为完成而改变历史结论。条件日月/宫位/紫微盘已通过，真实五星同历制/原注历/九道/地方食/原影/E4/E5及旧台账语义审判仍未闭；全部原接续及RET-007等开放问题保留。详细见`研究整理/研究资产迁移验收_chatgpt.md`。main/master冻结。
