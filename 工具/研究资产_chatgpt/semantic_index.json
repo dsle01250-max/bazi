@@ -1,0 +1,371 @@
+{
+  "baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+  "scope": "GZ563–582 topic migration map; no claim historical full acceptance",
+  "topics": [
+    {
+      "id": "chongtian.solar.coordinates",
+      "name": "崇天日躔、武经过宫、黄赤投影",
+      "rounds": [
+        "GZ563",
+        "GZ564",
+        "GZ565",
+        "GZ566"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ563",
+        "GZ564",
+        "GZ565",
+        "GZ566"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.lodge.palace",
+      "name": "观天黄道宿宽、昴宿候选、原宫界",
+      "rounds": [
+        "GZ566",
+        "GZ567",
+        "GZ568",
+        "GZ569"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ566",
+        "GZ567",
+        "GZ568",
+        "GZ569"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.solar.e",
+      "name": "观天太阳盈缩角度、定气、晷漏辰刻",
+      "rounds": [
+        "GZ568",
+        "GZ569",
+        "GZ574",
+        "GZ582"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ568",
+        "GZ569",
+        "GZ574",
+        "GZ582"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.epoch",
+      "name": "观天积年、统法、朔实、入转周期",
+      "rounds": [
+        "GZ567",
+        "GZ568",
+        "GZ571",
+        "GZ574",
+        "GZ575",
+        "GZ582"
+      ],
+      "operators": [
+        "gt.epoch.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
+      "lookup": [
+        "GZ567",
+        "GZ568",
+        "GZ571",
+        "GZ574",
+        "GZ575",
+        "GZ582"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.solar.ppo",
+      "name": "观天太阳朏朒符号",
+      "rounds": [
+        "GZ568",
+        "GZ569",
+        "GZ571",
+        "GZ573",
+        "GZ574",
+        "GZ575",
+        "GZ576",
+        "GZ577"
+      ],
+      "operators": [
+        "gt.solar.ppo.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
+      "lookup": [
+        "GZ568",
+        "GZ569",
+        "GZ571",
+        "GZ573",
+        "GZ574",
+        "GZ575",
+        "GZ576",
+        "GZ577"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.lunar.ppo",
+      "name": "太阴朏朒、1790异文、四相入转",
+      "rounds": [
+        "GZ571",
+        "GZ572",
+        "GZ573",
+        "GZ574",
+        "GZ582"
+      ],
+      "operators": [
+        "gt.phase.inputs.v1",
+        "gt.lunar.ppo.v1",
+        "gt.true.phase.v1"
+      ],
+      "status": "PARTIAL",
+      "lookup": [
+        "GZ571",
+        "GZ572",
+        "GZ573",
+        "GZ574",
+        "GZ582"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.calendar",
+      "name": "经定朔、注历、实际闰月、日期和节月/月将",
+      "rounds": [
+        "GZ569",
+        "GZ570",
+        "GZ571",
+        "GZ572",
+        "GZ574",
+        "GZ576",
+        "GZ577",
+        "GZ582"
+      ],
+      "operators": [
+        "gt.mean.month.v1"
+      ],
+      "status": "PARTIAL",
+      "lookup": [
+        "GZ569",
+        "GZ570",
+        "GZ571",
+        "GZ572",
+        "GZ574",
+        "GZ576",
+        "GZ577",
+        "GZ582"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.node.phase",
+      "name": "交终原/.001/+1、方向、现代均交点样本",
+      "rounds": [
+        "GZ574",
+        "GZ575",
+        "GZ576",
+        "GZ577"
+      ],
+      "operators": [
+        "modern.phases.v1",
+        "gt.node.phase.v1",
+        "gt.node.compare.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
+      "lookup": [
+        "GZ574",
+        "GZ575",
+        "GZ576",
+        "GZ577"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.node.crossing",
+      "name": "月闰、平交补余、正交朏朒",
+      "rounds": [
+        "GZ581",
+        "GZ582"
+      ],
+      "operators": [
+        "gt.mean.month.v1",
+        "gt.pingjiao.v1",
+        "gt.zhengjiao.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
+      "lookup": [
+        "GZ581",
+        "GZ582"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.lunar.longitude",
+      "name": "速要月度、原每日转率、四相定程",
+      "rounds": [
+        "GZ572",
+        "GZ573",
+        "GZ576",
+        "GZ582"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ572",
+        "GZ573",
+        "GZ576",
+        "GZ582"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.nine.roads",
+      "name": "正交日/月度语义、去黄道128/138、20040/24000",
+      "rounds": [
+        "GZ573",
+        "GZ575",
+        "GZ576",
+        "GZ577",
+        "GZ581",
+        "GZ582"
+      ],
+      "operators": [],
+      "status": "BLOCKED_REFERENCE_FRAME",
+      "lookup": [
+        "GZ573",
+        "GZ575",
+        "GZ576",
+        "GZ577",
+        "GZ581",
+        "GZ582"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "gt.eclipse",
+      "name": "五史食、气刻时差、食分、泛用百分位、开封站心",
+      "rounds": [
+        "GZ575",
+        "GZ577",
+        "GZ578",
+        "GZ579",
+        "GZ580"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ575",
+        "GZ577",
+        "GZ578",
+        "GZ579",
+        "GZ580"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "minggong.shengong",
+      "name": "星平/子平/紫微命身宫、太乙、月份输入",
+      "rounds": [
+        "GZ569",
+        "GZ570",
+        "GZ576",
+        "GZ577"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ569",
+        "GZ570",
+        "GZ576",
+        "GZ577"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "ziwei.stars",
+      "name": "五行局、补数起紫微、十四主星",
+      "rounds": [
+        "GZ578",
+        "GZ579"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ578",
+        "GZ579"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "nayin",
+      "name": "五法、五行大义初四爻、纳音闭式",
+      "rounds": [
+        "GZ579",
+        "GZ580"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ579",
+        "GZ580"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "pitch.qi",
+      "name": "京房60/钱乐之360律、候日勘误、候卦土王",
+      "rounds": [
+        "GZ580",
+        "GZ581"
+      ],
+      "operators": [],
+      "status": "INDEXED_NOT_IMPORTED",
+      "lookup": [
+        "GZ580",
+        "GZ581"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    },
+    {
+      "id": "jiyuan.node",
+      "name": "纪元正交月度原生算法",
+      "rounds": [
+        "GZ582"
+      ],
+      "operators": [],
+      "status": "HOLD_NEW_RESEARCH",
+      "lookup": [
+        "GZ582"
+      ],
+      "historical": "not upgraded; source and candidate versions still separate"
+    }
+  ],
+  "existingEngines": [
+    "工具/七政四余复原引擎/qizheng_engine.py",
+    "工具/传承引擎/core_frame.py",
+    "工具/传承引擎/bazi_gen.py",
+    "工具/传承引擎/ziwei_gen.py",
+    "工具/传承引擎/vedic_gen.py",
+    "工具/传承引擎/western_gen.py",
+    "工具/传承引擎/jiuzhi_九执历.py",
+    "工具/skills/mingli-paipan/",
+    "工具/qualitative_state_engine_codex/engine.py"
+  ],
+  "existingLedgers": [
+    "问题树/GZ507_全体系转换接口审计矩阵_chatgpt.csv",
+    "问题树/GZ509_节点六维验收台账_chatgpt.csv",
+    "问题树/GZ509_依赖边待审台账_chatgpt.csv",
+    "问题树/GZ510_分支与共享算子候选连接_chatgpt.csv",
+    "问题树/GZ510_跨分支增量原子候选及六维验收_chatgpt.csv"
+  ]
+}
