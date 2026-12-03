@@ -1,0 +1,191 @@
+{
+  "scope": "Static consistency of frozen electronic source fields only; not production historical ephemeris; no raw changes",
+  "q": [
+    0,
+    -343,
+    -703,
+    -268,
+    227,
+    141,
+    -167,
+    303,
+    -449,
+    -423,
+    -525,
+    245,
+    -378,
+    341,
+    410,
+    -27,
+    -481,
+    -234,
+    -2021,
+    -389,
+    21,
+    209,
+    175,
+    466,
+    -371,
+    211,
+    -53,
+    25
+  ],
+  "reverseNearest": 28,
+  "forwardNearest": 25,
+  "bothNearest": 28,
+  "bothTruncate": 27,
+  "raw": {
+    "segments": 31,
+    "allNodes": true,
+    "allRates": false,
+    "nodeBad": [],
+    "rateBad": [
+      {
+        "day": 13,
+        "part": 0,
+        "angle": 226,
+        "time": 1232,
+        "da": -122,
+        "dp": -670,
+        "nodeOK": true,
+        "rateOK": false,
+        "qNode": -378,
+        "qRate": -4734
+      }
+    ],
+    "endBad": [
+      {
+        "day": 13,
+        "angleResidual": -1,
+        "timeResidual": 0
+      },
+      {
+        "day": 18,
+        "angleResidual": 0,
+        "timeResidual": 2
+      },
+      {
+        "day": 19,
+        "angleResidual": 0,
+        "timeResidual": -2
+      }
+    ],
+    "dailyBad": [
+      {
+        "day": 13,
+        "expectedV": 1215,
+        "actualV": 1214
+      }
+    ],
+    "specialStarts": [
+      {
+        "day": 7,
+        "part": 1,
+        "angle": 550,
+        "time": 2999,
+        "da": -1,
+        "dp": -5,
+        "nodeOK": true,
+        "rateOK": true,
+        "qNode": -150,
+        "qRate": 453
+      },
+      {
+        "day": 14,
+        "part": 1,
+        "angle": 0,
+        "time": 0,
+        "da": -30,
+        "dp": -164,
+        "nodeOK": true,
+        "rateOK": true,
+        "qNode": 0,
+        "qRate": -410
+      },
+      {
+        "day": 21,
+        "part": 1,
+        "angle": -550,
+        "time": -2999,
+        "da": 3,
+        "dp": 16,
+        "nodeOK": true,
+        "rateOK": true,
+        "qNode": 150,
+        "qRate": -359
+      }
+    ],
+    "allEnd": true
+  },
+  "candidate": {
+    "segments": 31,
+    "allNodes": true,
+    "allRates": true,
+    "nodeBad": [],
+    "rateBad": [],
+    "endBad": [],
+    "dailyBad": [],
+    "specialStarts": [
+      {
+        "day": 7,
+        "part": 1,
+        "angle": 550,
+        "time": 2999,
+        "da": -1,
+        "dp": -5,
+        "nodeOK": true,
+        "rateOK": true,
+        "qNode": -150,
+        "qRate": 453
+      },
+      {
+        "day": 14,
+        "part": 1,
+        "angle": 0,
+        "time": 0,
+        "da": -30,
+        "dp": -164,
+        "nodeOK": true,
+        "rateOK": true,
+        "qNode": 0,
+        "qRate": -410
+      },
+      {
+        "day": 21,
+        "part": 1,
+        "angle": -550,
+        "time": -2999,
+        "da": 3,
+        "dp": 16,
+        "nodeOK": true,
+        "rateOK": true,
+        "qNode": 150,
+        "qRate": -359
+      }
+    ],
+    "allEnd": true
+  },
+  "rateChangeMatch": 27,
+  "rateChangeBad": [
+    {
+      "day": 1,
+      "printed": -10,
+      "computed": -11
+    }
+  ],
+  "candidateEdits": [
+    {
+      "day": 13,
+      "field": "angle difference",
+      "raw": -122,
+      "candidate": -123
+    },
+    {
+      "day": 19,
+      "field": "signed time accumulation",
+      "raw": -2490,
+      "candidate": -2492
+    }
+  ],
+  "boundary": "nominal initial 4043 only; actual turn remainder 4043.099, missing tail retained"
+}

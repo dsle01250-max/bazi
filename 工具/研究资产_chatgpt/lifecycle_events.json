@@ -745,5 +745,101 @@
         "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
       }
     ]
+  },
+  {
+    "id": "jiyuan.moon.daily-table-contract@1",
+    "claimId": "jiyuan.moon.daily-table-contract",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "冻结电子表静态校核：13.37基准日率27/28、31段角时变化反向近整30/31、27日际双积24/27；名义短日端闭合",
+    "scope": "原字段静态整数审计，非新历史历算；28日等效率近整条件",
+    "discriminator": "逐日转定分、分段方向、日际迟疾朏朒差、5453换角及进退差",
+    "reason": "旧65L庚午不可代宋表；本轮直接核宋冻结字段",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.time-to-angle-rounding@1",
+      "jiyuan.node.special-turn-dispatch@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_月离统一递推及十三十九日异文候选_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "75c8b4b5617cdb0f048927cb5e77376f509ed2c089f4d4efa1efd4919b5e0dca"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "5943032c49524725ff212571ab5b1eb1f66d5002",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_月离原表静态合同实际校核输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "37c88a6030ee9c29f9a0cdf7b7ad13caca433aaa58a4024abc20577020ddf7d9"
+      },
+      {
+        "path": "实验/GZ583_月离电子原表静态合同与两处异文候选审计_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "f3f084e9fb59f0cf6c93cf27110cf0e716fd5853427154ca2b65b39c2a304473"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.moon.two-emendations@1",
+    "claimId": "jiyuan.moon.two-emendations",
+    "version": 1,
+    "prev": null,
+    "action": "PROPOSE",
+    "status": "CANDIDATE",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "13日减122→123、19日朒2490→2492候选使31段双编码、27日际双积、28转定分静态闭合",
+    "scope": "数学候选非原刻定字；不改原表；首日进退及实际末尾仍未闭",
+    "discriminator": "单处替换与三处原始接缝、独立列数的对照",
+    "reason": "候选由同表约束推得，非独立史料；避免循环当作历史确认",
+    "levels": [
+      "NONE"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.daily-table-contract@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_月离统一递推及十三十九日异文候选_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "75c8b4b5617cdb0f048927cb5e77376f509ed2c089f4d4efa1efd4919b5e0dca"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "5943032c49524725ff212571ab5b1eb1f66d5002",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      },
+      {
+        "path": "原始证据/GZ583_月离原表静态合同实际校核输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "37c88a6030ee9c29f9a0cdf7b7ad13caca433aaa58a4024abc20577020ddf7d9"
+      },
+      {
+        "path": "实验/GZ583_月离电子原表静态合同与两处异文候选审计_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "f3f084e9fb59f0cf6c93cf27110cf0e716fd5853427154ca2b65b39c2a304473"
+      }
+    ]
   }
 ]

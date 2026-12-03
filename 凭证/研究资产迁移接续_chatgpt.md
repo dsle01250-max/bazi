@@ -22,3 +22,5 @@
 2026-12-03 GZ583继续：前驱 7ffdb749fc21af78794de0c82f0dd2bb96e3b005 CI47116440128 success；700路径693blob，工具/研究资产_chatgpt/inventory/GZ583_search_delta_7ffdb749.json，工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v5.json累计57、余643路径。原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md及研究整理/GZ583_5453与交终度及朔望重锚双闭合增量_chatgpt.md：手核5453与交终度差.0168/5453；朔望重锚残1174579/3180189600；显示迟疾表第3/5日单次统一取整反例；不改原表，原刻未校。新生产运行未授权，不跳GZ584。
 
 2026-12-03 GZ583继续：前驱 e73372f158e3728220c61461b574f2cdb7fd5313 CI47117485512 success；704路径697blob，工具/研究资产_chatgpt/inventory/GZ583_search_delta_e73372f1.json，工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v6.json累计65、余639路径。原始证据/GZ583_月离双编码反向近整及潜变量区间手算_chatgpt.md：28行手核反向近整28/28、正向25/28、共同双近整28/28、双截尾27/28，原表不改，非生产运行；工具/研究资产_chatgpt/semantic_context_packets.mjs与CI新步骤机械提取全文上下文待真实回执；保持严格语义审核门禁，不跳GZ584。
+
+2026-12-03 GZ583续：前驱 5943032c49524725ff212571ab5b1eb1f66d5002 CI47120600886 success，709路径702blob上下文零缺项，38实际完整匹配审核；工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v7.json累计103余606。原始证据/GZ583_月离统一递推及十三十九日异文候选_chatgpt.md、实验/GZ583_月离电子原表静态合同与两处异文候选审计_chatgpt.js、原始证据/GZ583_月离原表静态合同实际校核输出_chatgpt.json真实静态源表QA；13/19候选非原刻，首日与真实短末日未裁，原表不变，生产正交/速要未授权。不跳GZ584。
