@@ -1,0 +1,32 @@
+name: Research assets full-checkout acceptance
+on:
+  push:
+    branches:
+      - chatgpt/astrology-lineage
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: false
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Full repository CLI, literal search and lifecycle audit
+        shell: bash
+        run: node '工具/研究资产_chatgpt/full_repo_acceptance.mjs' "$RUNNER_TEMP/research-acceptance"
+      - name: Preserve all results and complete search paths
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-acceptance-${{ github.sha }}
+          path: ${{ runner.temp }}/research-acceptance/
+          if-no-files-found: error
+          retention-days: 90
