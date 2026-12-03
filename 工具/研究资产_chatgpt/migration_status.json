@@ -64,7 +64,7 @@
     }
   },
   "open": [],
-  "next": "GZ583：5453交终角闭合与朔望重锚双微残差手工确认，单次取整强模型第3/5日反例；全表量化共同母量及18–20朒差/13→14差待实跑。700候选核57余643，继续实际匹配语境查重与审核，保持新运行门禁。",
+  "next": "GZ583：手核28行反向近整28/28、正向25/28、共同双近整28/28、双截尾27/28；固定704候选核65余639。新CI上下文包待验证后据实际匹配语境加速逐路径审核；原表逐日率约束及生产正交/速要待完整预检。",
   "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -153,7 +153,7 @@
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
-    "eventCount": 21,
+    "eventCount": 23,
     "sourceReview": "GZ583 宋史79/80 电子原文三类入交校正及交终分/度参数；未实算",
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
     "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
@@ -181,35 +181,39 @@
     },
     "engineeringClosure": "工具/研究资产_chatgpt/acceptance/engineering_closure_a03d601c.json",
     "permanentSearchInventoryLatest": {
-      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_7ffdb749.json",
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_e73372f1.json",
       "base": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
-      "head": "7ffdb749fc21af78794de0c82f0dd2bb96e3b005",
-      "paths": 700,
-      "blobs": 693,
-      "baselineDelta": 115,
-      "fullInventorySha256": "e367a4eb1eed6b06e91b55c0ce7bd0b44e0627f7ae09b27654d378260f48411a",
+      "head": "e73372f158e3728220c61461b574f2cdb7fd5313",
+      "paths": 704,
+      "blobs": 697,
+      "baselineDelta": 119,
+      "fullInventorySha256": "77d9ab0f15ed9028bb7409e9ae298294436da6ceacbbb05550f19763cd2155b4",
       "review": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
     },
     "legacyRuntimeReceipt": "工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json",
     "partialReview": {
-      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v5.json",
-      "reviewedPaths": 57,
-      "unreviewedPaths": 643,
-      "reviewedUniqueBlobs": 57,
-      "unreviewedUniqueBlobs": 636,
-      "snapshotHead": "7ffdb749fc21af78794de0c82f0dd2bb96e3b005",
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v6.json",
+      "reviewedPaths": 65,
+      "unreviewedPaths": 639,
+      "reviewedUniqueBlobs": 65,
+      "unreviewedUniqueBlobs": 632,
+      "snapshotHead": "e73372f158e3728220c61461b574f2cdb7fd5313",
       "status": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
     },
     "latestResearch": {
-      "report": "研究整理/GZ583_5453与交终度及朔望重锚双闭合增量_chatgpt.md",
-      "evidence": "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md",
+      "report": "研究整理/GZ583_月离双编码反向近整与共同母量区间增量_chatgpt.md",
+      "evidence": "原始证据/GZ583_月离双编码反向近整及潜变量区间手算_chatgpt.md",
       "rawTable": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
       "newClaims": [
-        "jiyuan.node.angle-period-closure@1",
-        "jiyuan.node.synodic-reanchor-closure@1",
-        "jiyuan.moon.display-table-rounding@1"
+        "jiyuan.moon.time-to-angle-rounding@1",
+        "jiyuan.moon.latent-quantizer-intersection@1"
       ],
-      "status": "SOURCE_REVIEW_AND_MANUAL_PARAMETER_CHECK_ONLY"
+      "status": "SOURCE_REVIEW_AND_MANUAL_FULL_TABLE_CROSS_PRODUCTS"
+    },
+    "semanticContextExtraction": {
+      "path": "工具/研究资产_chatgpt/semantic_context_packets.mjs",
+      "status": "CI_PENDING",
+      "scope": "mechanical evidence only; does not authorize runs"
     }
   }
 }

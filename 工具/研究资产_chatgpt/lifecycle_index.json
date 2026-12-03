@@ -20,7 +20,9 @@
     "jiyuan.node.time-angle-inverse-discriminator": "jiyuan.node.time-angle-inverse-discriminator@1",
     "jiyuan.node.angle-period-closure": "jiyuan.node.angle-period-closure@1",
     "jiyuan.node.synodic-reanchor-closure": "jiyuan.node.synodic-reanchor-closure@1",
-    "jiyuan.moon.display-table-rounding": "jiyuan.moon.display-table-rounding@1"
+    "jiyuan.moon.display-table-rounding": "jiyuan.moon.display-table-rounding@1",
+    "jiyuan.moon.time-to-angle-rounding": "jiyuan.moon.time-to-angle-rounding@1",
+    "jiyuan.moon.latent-quantizer-intersection": "jiyuan.moon.latent-quantizer-intersection@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -365,6 +367,43 @@
       "dependsOn": [
         "jiyuan.node.mean-speed-registers@1",
         "jiyuan.node.special-turn-dispatch@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.time-to-angle-rounding@1",
+      "status": "SUPPORTED",
+      "statement": "原表幅值用b=5453/1000，人工整数交叉乘积28/28符合A=nearest(P/b)，反向P=nearest(bA)仅25/28（3/11/19日失败）",
+      "scope": "电子表与手算代数，最大|q|2021；非生产数值运行、非历史制表方向的唯一证明",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_月离双编码反向近整及潜变量区间手算_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.display-table-rounding@1",
+        "jiyuan.node.special-turn-dispatch@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.latent-quantizer-intersection@1",
+      "status": "SUPPORTED",
+      "statement": "共同高精度母量双最近整条件全28行非空；双幅值截尾27/28，第19日反例",
+      "scope": "同表逐行手核，非时点连续、非共同函数生成已证；负数按绝对幅值量化",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_月离双编码反向近整及潜变量区间手算_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.time-to-angle-rounding@1"
       ]
     }
   ]

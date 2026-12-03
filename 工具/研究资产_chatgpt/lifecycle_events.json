@@ -672,5 +672,78 @@
         "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
       }
     ]
+  },
+  {
+    "id": "jiyuan.moon.time-to-angle-rounding@1",
+    "claimId": "jiyuan.moon.time-to-angle-rounding",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "原表幅值用b=5453/1000，人工整数交叉乘积28/28符合A=nearest(P/b)，反向P=nearest(bA)仅25/28（3/11/19日失败）",
+    "scope": "电子表与手算代数，最大|q|2021；非生产数值运行、非历史制表方向的唯一证明",
+    "discriminator": "q=1000P−5453A，反向阈5453/2；正向阈500",
+    "reason": "利用量化方向不对称，非拟合",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.display-table-rounding@1",
+      "jiyuan.node.special-turn-dispatch@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_月离双编码反向近整及潜变量区间手算_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "fd3ddb54f87c52796a9642e1ead1ea70eaa3018b1972e80a24968b034ac6298d"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "e73372f158e3728220c61461b574f2cdb7fd5313",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.moon.latent-quantizer-intersection@1",
+    "claimId": "jiyuan.moon.latent-quantizer-intersection",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "共同高精度母量双最近整条件全28行非空；双幅值截尾27/28，第19日反例",
+    "scope": "同表逐行手核，非时点连续、非共同函数生成已证；负数按绝对幅值量化",
+    "discriminator": "近整|q|<3226.5；截尾−1000<q<5453；q19=−2021",
+    "reason": "限定两个舍位假说的可行性，保留生成顺序未辨",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.moon.time-to-angle-rounding@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_月离双编码反向近整及潜变量区间手算_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "fd3ddb54f87c52796a9642e1ead1ea70eaa3018b1972e80a24968b034ac6298d"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "e73372f158e3728220c61461b574f2cdb7fd5313",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      }
+    ]
   }
 ]

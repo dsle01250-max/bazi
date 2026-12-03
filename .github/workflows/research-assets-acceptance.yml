@@ -86,6 +86,10 @@ jobs:
         if: always()
         shell: bash
         run: node '工具/研究资产_chatgpt/permanent_inventory.mjs' "$RUNNER_TEMP/research-acceptance"
+      - name: Extract matched content contexts for semantic review
+        if: always()
+        shell: bash
+        run: node '工具/研究资产_chatgpt/semantic_context_packets.mjs' "$RUNNER_TEMP/research-acceptance"
       - name: Preserve all results and complete search paths
         if: always()
         uses: actions/upload-artifact@v4
