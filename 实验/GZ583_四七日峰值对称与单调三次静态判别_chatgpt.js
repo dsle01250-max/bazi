@@ -1,0 +1,4 @@
+const cases=[{"day":7,"L":6478,"R":812,"u":55,"lo":58,"hi":62},{"day":21,"L":4854,"R":2436,"u":-22,"lo":-40,"hi":-36}];
+const pairs=[];for(let p=58;p<=62;p++)for(let q=-564;q<=-560;q++)for(let r=-40;r<=-36;r++)if(2939+p===2961-r&&562+q===0)pairs.push([p,q,r,2939+p]);
+const out=cases.map(a=>{let z=[];for(let p=a.lo;p<=a.hi;p++){const q=a.u-p,P=BigInt(Math.abs(p)),Q=BigInt(Math.abs(q)),l=BigInt(a.L),r=BigInt(a.R),D=l+r;const cubicN=(2n*D+l)*P*r*r-l*Q*l*l,quadN=P*r*r-Q*l*l;const roundedQuadMax=(2n*P+1n)*r*r-(2n*Q-1n)*l*l,roundedCubicMax=(2n*D+l)*(2n*P+1n)*r*r-l*(2n*Q-1n)*l*l;z.push({p,q,quadN:String(quadN),cubicN:String(cubicN),monotoneLeft:cubicN>=0n,monotoneRight:(2n*D+r)*Q*l*l-r*P*r*r>=0n,roundedQuadPossible:roundedQuadMax>=0n,roundedCubicNotExcluded:roundedCubicMax>=0n})}return {day:a.day,threshold:a.L/(2*(a.L+a.R)+a.L),z}});
+console.log(JSON.stringify({pairs,out},null,2));
