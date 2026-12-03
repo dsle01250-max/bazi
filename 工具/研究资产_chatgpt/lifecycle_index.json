@@ -14,7 +14,10 @@
     "jiyuan.node.reanchor-consistency": "jiyuan.node.reanchor-consistency@1",
     "jiyuan.node.mean-speed-registers": "jiyuan.node.mean-speed-registers@1",
     "jiyuan.node.fast-path-consistency": "jiyuan.node.fast-path-consistency@1",
-    "mingtian.node.coordinate-vs-distance": "mingtian.node.coordinate-vs-distance@1"
+    "mingtian.node.coordinate-vs-distance": "mingtian.node.coordinate-vs-distance@1",
+    "guantian.moon.time-angle-dual-encoding": "guantian.moon.time-angle-dual-encoding@1",
+    "jiyuan.node.special-turn-dispatch": "jiyuan.node.special-turn-dispatch@1",
+    "jiyuan.node.time-angle-inverse-discriminator": "jiyuan.node.time-angle-inverse-discriminator@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -253,6 +256,57 @@
       ],
       "dependsOn": [
         "song.node.anchor-family@1"
+      ]
+    },
+    {
+      "id": "guantian.moon.time-angle-dual-encoding@1",
+      "status": "SUPPORTED",
+      "statement": "GZ573既有观天月离28节点双编码残差原MAE .028003373，1116→1790候选 .001253173古度",
+      "scope": "旧结果同表比较，非独立原刻、非纪元；本轮不重跑",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_朏朒迟疾双编码与逆映射条件_chatgpt.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "jiyuan.node.special-turn-dispatch@1",
+      "status": "SUPPORTED",
+      "statement": "纪元79速要明示四七日分段、平交朏朒条未明示；28日缺末数末约数考证",
+      "scope": "电子文本、非唯一古算法解释；literal-normal/inherited-special竞争；四库电子表未转录",
+      "levels": [
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_朏朒迟疾双编码与逆映射条件_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json"
+      ],
+      "dependsOn": [
+        "jiyuan.node.mean-speed-registers@1"
+      ]
+    },
+    {
+      "id": "jiyuan.node.time-angle-inverse-discriminator@1",
+      "status": "CANDIDATE",
+      "statement": "同刻双编码残差与定时刻再取表残差是不同量；线性片段逆解c*=-delta/(m+s)，合成第二日初不完全抵消",
+      "scope": "共同初锚、连续内插、无逐级量化，数学手工推导及合成反例；未执行数值扫描，不否定古实际正交或声称精确逆法见于原典",
+      "levels": [
+        "NONE"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_朏朒迟疾双编码与逆映射条件_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json"
+      ],
+      "dependsOn": [
+        "jiyuan.node.fast-path-consistency@1",
+        "jiyuan.node.special-turn-dispatch@1",
+        "guantian.moon.time-angle-dual-encoding@1"
       ]
     }
   ]

@@ -473,5 +473,105 @@
         "sha256": "3a257b8d46ae4bd0ca33456470142ace86443f9bf44aadf9916901e9e4a4422c"
       }
     ]
+  },
+  {
+    "id": "guantian.moon.time-angle-dual-encoding@1",
+    "claimId": "guantian.moon.time-angle-dual-encoding",
+    "version": 1,
+    "prev": null,
+    "action": "IMPORT",
+    "status": "SUPPORTED",
+    "origin": "LEGACY_IMPORT",
+    "round": "GZ583",
+    "statement": "GZ573既有观天月离28节点双编码残差原MAE .028003373，1116→1790候选 .001253173古度",
+    "scope": "旧结果同表比较，非独立原刻、非纪元；本轮不重跑",
+    "discriminator": "旧GZ573 C4原读/单异文对照",
+    "reason": "直接复用，不假装首次发现",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_朏朒迟疾双编码与逆映射条件_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "3cdab7f1608afd7158df4b141455041c7aa2e772ae217f72e3d35afee8c4bfa7"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.node.special-turn-dispatch@1",
+    "claimId": "jiyuan.node.special-turn-dispatch",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "纪元79速要明示四七日分段、平交朏朒条未明示；28日缺末数末约数考证",
+    "scope": "电子文本、非唯一古算法解释；literal-normal/inherited-special竞争；四库电子表未转录",
+    "discriminator": "L470/477/510，四库245/249/266/271",
+    "reason": "固定原始28行数据及缺值，避免挪用金元表",
+    "levels": [
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.node.mean-speed-registers@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_朏朒迟疾双编码与逆映射条件_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "3cdab7f1608afd7158df4b141455041c7aa2e772ae217f72e3d35afee8c4bfa7"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.node.time-angle-inverse-discriminator@1",
+    "claimId": "jiyuan.node.time-angle-inverse-discriminator",
+    "version": 1,
+    "prev": null,
+    "action": "PROPOSE",
+    "status": "CANDIDATE",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "同刻双编码残差与定时刻再取表残差是不同量；线性片段逆解c*=-delta/(m+s)，合成第二日初不完全抵消",
+    "scope": "共同初锚、连续内插、无逐级量化，数学手工推导及合成反例；未执行数值扫描，不否定古实际正交或声称精确逆法见于原典",
+    "discriminator": "R=(m-v)d+[delta(t)-mP(t)/D]+[delta(t+c)-delta(t)]；第二日初714/7290，回到第一日；后项不为零",
+    "reason": "优先验证可辨识条件，禁止把同刻近似互换视为精确逆",
+    "levels": [
+      "NONE"
+    ],
+    "dependsOn": [
+      "jiyuan.node.fast-path-consistency@1",
+      "jiyuan.node.special-turn-dispatch@1",
+      "guantian.moon.time-angle-dual-encoding@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_朏朒迟疾双编码与逆映射条件_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "3cdab7f1608afd7158df4b141455041c7aa2e772ae217f72e3d35afee8c4bfa7"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      }
+    ]
   }
 ]
