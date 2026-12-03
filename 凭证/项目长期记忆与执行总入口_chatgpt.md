@@ -1,7 +1,7 @@
 # 项目长期记忆与执行总入口（ChatGPT研究分支）
 2026-12-02 GZ509 整理。只需从本文件进入；历史凭证与原规范不删除。仓库是持久记忆；账号产品记忆未有直接写入回执。
 ## 当前强制接续门禁（2026-12-03 用户确认）
-**ASSET_MIGRATION_ONLY；GZ583 HOLD。此活动任务优先于下面所有旧GZ前沿和原GZ582→583凭证。** 用户要求先完成防重复计算和资产存储索引。先读[研究资产迁移接续](研究资产迁移接续_chatgpt.md)、[状态门禁](../工具/研究资产_chatgpt/migration_status.json)、[操作入口](../工具/研究资产_chatgpt/README.md)、[算子注册](../工具/研究资产_chatgpt/registry.json)、[语义索引](../工具/研究资产_chatgpt/semantic_index.json)、[全路径索引](../工具/研究资产_chatgpt/inventory/summary.json)。每轮先查稳定ID、版本及已存结果；同签名REUSE，未命中须明确新增差异/迁移原因，禁止另写一遍现有算法。M02–M05未验收前继续资产迁移，不新开历法推理；真实回归与新研究分开，旧成果保留，原刻/E4/E5不升级。全仓CI尚未运行。CLI gate退出2即新研究暂停；本地默认run为只读复用。
+**RESEARCH_ALLOWED；GZ583 READY_AFTER_MANDATORY_PREFLIGHT。** 当前主线迁移已按M01–M05释放条件验收，未开GZ583，历史未闭项保留。先读[研究资产迁移接续](研究资产迁移接续_chatgpt.md)、[状态门禁](../工具/研究资产_chatgpt/migration_status.json)、[操作入口](../工具/研究资产_chatgpt/README.md)、[算子注册](../工具/研究资产_chatgpt/registry.json)、[语义索引](../工具/研究资产_chatgpt/semantic_index.json)、[结果档案](../工具/研究资产_chatgpt/archive_index.json)、[旧台账](../工具/研究资产_chatgpt/legacy/summary.json)、[数据索引](../工具/研究资产_chatgpt/existing_data_index.json)。**每轮先查已有稳定ID、参数版本、输入、参考系、实际数据和结果。相同签名直接REUSE；新计算须有明确差异及reason，真实结果须落库；无前置BLOCKED。** 不重新写已存在的算法；全仓逐项历史语义不冒完成，未保存逐行数据只用摘要；用户明确要求防止重复。GZ583先核纪元已有GZ366及全仓检索再判下一前置。完整历史盘/原刻/E4/E5不升级。独立全仓CLI/CI尚未运行。
 
 ## 不随会话改变的用户目标
 全球多语言资料并列；先理解数学和天文怎样生成原生盘面，再拆解符号编码与转换关系，最后组装完整排盘并区分SOURCE-P/T/R。主线由实际研究反馈决定，不机械坚持也不因用户补充突然偏离。研究对象为术式算法和历史技术，不作个人预测。
