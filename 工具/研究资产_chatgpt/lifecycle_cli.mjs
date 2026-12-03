@@ -20,7 +20,7 @@ export function ledgerAudit(repo,here,baseRev="HEAD"){
  let runs=path.join(here,"runs"),pending=[],stored=new Map(),published=new Set();
  for(const shard of ["cache_seed.json","cache_m02.json","cache_m02_variants.json"])for(const [key,r] of json(path.join(here,shard))){if(stored.has(key)||r.key!==key||sha256(canonical(r.signature))!==key||sha256(canonical(r.value))!==r.resultHash)throw Error("BLOCKED invalid seed result "+key);stored.set(key,r)}
  const byId=new Map(events.map(e=>[e.id,e]));
- if(fs.existsSync(runs))for(const f of fs.readdirSync(runs).filter(x=>/^[a-f0-9]{64}\.json$/.test(x))){let r=json(path.join(runs,f)),key=f.slice(0,-5);if(r.key!==key||sha256(canonical(r.signature))!==key||sha256(canonical(r.value))!==r.resultHash)throw Error("BLOCKED invalid result "+f);let o=index.resultOwners[key];if(stored.has(key)&&stored.get(key).resultHash!==r.resultHash)throw Error("BLOCKED run/seed conflict "+f);stored.set(key,r);published.add(key);if(!o)pending.push(key);else {if(o.hash!==r.resultHash)throw Error("BLOCKED indexed result mismatch "+f);const newOwners=o.events.map(id=>byId.get(id)).filter(e=>e.origin==="NEW_RUN");if(!newOwners.some(e=>e.artifacts.some(a=>a.role==="preflight"&&a.sha256===r.receipt?.preflightHash)))throw Error("BLOCKED run not bound to reviewed receipt "+f)}}
+ if(fs.existsSync(runs))for(const f of fs.readdirSync(runs).filter(x=>x.endsWith(".json"))){if(!/^[a-f0-9]{64}\.json$/.test(f))throw Error("BLOCKED malformed published result filename "+f);let r=json(path.join(runs,f)),key=f.slice(0,-5);if(r.key!==key||sha256(canonical(r.signature))!==key||sha256(canonical(r.value))!==r.resultHash)throw Error("BLOCKED invalid result "+f);let o=index.resultOwners[key];if(stored.has(key)&&stored.get(key).resultHash!==r.resultHash)throw Error("BLOCKED run/seed conflict "+f);stored.set(key,r);published.add(key);if(!o)pending.push(key);else {if(o.hash!==r.resultHash)throw Error("BLOCKED indexed result mismatch "+f);const newOwners=o.events.map(id=>byId.get(id)).filter(e=>e.origin==="NEW_RUN");if(!newOwners.some(e=>e.artifacts.some(a=>a.role==="preflight"&&a.sha256===r.receipt?.preflightHash)))throw Error("BLOCKED run not bound to reviewed receipt "+f)}}
  const legacyDir=path.join(here,"runs_legacy");
  if(fs.existsSync(legacyDir)&&fs.readdirSync(legacyDir).some(x=>x.endsWith(".json"))){
   const r=spawnSync(process.env.RESEARCH_PYTHON||"python3",[path.join(here,"legacy_bridge.py"),"audit-results"],{encoding:"utf8",maxBuffer:32*1024*1024});
@@ -34,6 +34,7 @@ export function authorizeNew(repo,here,receiptFile,request,reason){
  if(!receiptFile)throw Error("BLOCKED --preflight <reviewed receipt> required");
  if(json(path.join(here,"migration_status.json")).mode!=="RESEARCH_ALLOWED")throw Error("BLOCKED migration gate");
  const audit=ledgerAudit(repo,here);if(audit.pending.length)throw Error("BLOCKED unpublished lifecycle results "+audit.pending.join(","));
+ if(git(repo,["status","--porcelain","--untracked-files=no"]).trim())throw Error("BLOCKED tracked working tree differs from preflight HEAD");
  const r=json(receiptFile);if(r.plan.delta!==reason)throw Error("BLOCKED reason differs from reviewed plan");
  const live=prepare(repo,r.plan);validateReceipt(r,live,request);return {receipt:r,preflightHash:sha256(fs.readFileSync(receiptFile,"utf8")),preflightHead:r.head};
 }

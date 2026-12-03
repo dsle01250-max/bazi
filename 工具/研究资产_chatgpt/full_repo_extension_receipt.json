@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "testedHead": "2eded84881b5c5c6e3397b4262b7979dfcef4250",
+  "runId": 47098058963,
+  "jobId": 144224210814,
+  "conclusion": "success",
+  "summary": {
+    "head": "2eded84881b5c5c6e3397b4262b7979dfcef4250",
+    "status": "PASS",
+    "passed": 23,
+    "failed": 0,
+    "tracked": 12605,
+    "baselineTracked": 12513,
+    "checkout": {
+      "originalPaths": 12604,
+      "mappedPaths": 1,
+      "missing": 0,
+      "reachableObjects": 41608,
+      "fullHistory": true,
+      "fullOriginalPathCheckout": false
+    },
+    "preflight": {
+      "head": "2eded84881b5c5c6e3397b4262b7979dfcef4250",
+      "metrics": [
+        {
+          "keyword": "纪元",
+          "textHits": 320,
+          "pathHits": 50,
+          "union": 332
+        },
+        {
+          "keyword": "紀元",
+          "textHits": 12,
+          "pathHits": 0,
+          "union": 12
+        },
+        {
+          "keyword": "正交",
+          "textHits": 263,
+          "pathHits": 52,
+          "union": 278
+        },
+        {
+          "keyword": "5453",
+          "textHits": 137,
+          "pathHits": 0,
+          "union": 137
+        },
+        {
+          "keyword": "五千四百五十三",
+          "textHits": 3,
+          "pathHits": 0,
+          "union": 3
+        },
+        {
+          "keyword": "交终度",
+          "textHits": 23,
+          "pathHits": 1,
+          "union": 23
+        },
+        {
+          "keyword": "交終度",
+          "textHits": 2,
+          "pathHits": 0,
+          "union": 2
+        },
+        {
+          "keyword": "324/4127",
+          "textHits": 10,
+          "pathHits": 0,
+          "union": 10
+        },
+        {
+          "keyword": "jiyuan",
+          "textHits": 23,
+          "pathHits": 0,
+          "union": 23
+        }
+      ],
+      "uniquePaths": 681,
+      "status": "SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED",
+      "sha256": "bfefee6568ddac3e83a956a9d13ec40ab33b20cd3d008cbd1eae9f8b2b11f134"
+    },
+    "failedChecks": []
+  },
+  "legacy": {
+    "schema": 1,
+    "scope": "13 original entrypoints, original demo/structural fixtures; not historical model validation, no production result publication",
+    "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+    "packages": {
+      "ephem": "4.2",
+      "lunardate": "0.2.2"
+    },
+    "passed": 13,
+    "failed": 0
+  },
+  "legacyChecks": [
+    {
+      "id": "external.qizheng.chart.v022",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.frame.ascendant.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.frame.houses.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.bazi.chart.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.ziwei.chart.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.ziwei.bureau.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.ziwei.anchor.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.vedic.chart.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.western.chart.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.jiuzhi.jya.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.jiuzhi.rahu.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.bazi.semantics.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    },
+    {
+      "id": "external.bazi.qualitative.v01",
+      "scope": "original engine runtime smoke only",
+      "status": "PASS",
+      "cacheMissBlocked": true,
+      "unreviewedBlocked": true
+    }
+  ],
+  "inventory": {
+    "path": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+    "head": "2eded84881b5c5c6e3397b4262b7979dfcef4250",
+    "tracked": 12605,
+    "uniquePaths": 681,
+    "uniqueBlobs": 674,
+    "delta": 94,
+    "sha256": "80e9402cbd9c78a7fad2e0279a580fae5f47a9832ad36027bb8f8ea8af69984a"
+  },
+  "artifact": {
+    "id": 15714191351,
+    "digest": "sha256:ce7f30659520eb0e34c1f5477d7ef14f5c5d331d9ef1b3d85a2f8e8547a6fc02",
+    "expiresAt": "2027-03-03T11:39:39Z"
+  },
+  "scope": "real remote full checkout/CLI + 13 original Python runtime samples, no new production result or semantic adjudication"
+}

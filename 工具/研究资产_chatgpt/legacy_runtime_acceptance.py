@@ -61,4 +61,7 @@ with tempfile.TemporaryDirectory() as tmp:
 report={"schema":1,"scope":"13 original entrypoints, original demo/structural fixtures; not historical model validation, no production result publication","python":sys.version,"packages":{n:bridge.importlib.metadata.version(n) for n in ["ephem","lunardate"]},"rows":rows,"passed":sum(r["status"]=="PASS" for r in rows),"failed":sum(r["status"]=="FAIL" for r in rows)}
 (out/"legacy-runtime-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("LEGACY_SUMMARY "+json.dumps({k:v for k,v in report.items() if k!="rows"},ensure_ascii=False),flush=True)
+print("LEGACY_REPORT_META "+json.dumps({"sha256":bridge.hashlib.sha256((out/"legacy-runtime-report.json").read_bytes()).hexdigest(),"size":(out/"legacy-runtime-report.json").stat().st_size}),flush=True)
+raw=(out/"legacy-runtime-report.json").read_text(encoding="utf-8")
+for i in range(0,len(raw),8000): print("LEGACY_REPORT_CHUNK "+json.dumps({"i":i//8000,"text":raw[i:i+8000]},ensure_ascii=False),flush=True)
 sys.exit(bool(report["failed"]))

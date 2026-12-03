@@ -77,6 +77,11 @@ jobs:
           RESEARCH_PYTHON: python
           PYTHONDONTWRITEBYTECODE: '1'
         run: python '工具/研究资产_chatgpt/legacy_runtime_acceptance.py' "$RUNNER_TEMP/research-acceptance"
+      - name: Real gateway positive publication and lifecycle audit fixture
+        shell: bash
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python '工具/研究资产_chatgpt/legacy_publication_selftest.py' "$RUNNER_TEMP/research-acceptance"
       - name: Emit durable search inventory and baseline delta
         if: always()
         shell: bash

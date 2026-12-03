@@ -7,3 +7,5 @@
 永久机制已完成V8 17+21及真实隔离Node/Git磁盘15项回归（部分重复）；全仓实际主CLI/CI未执行。下一步从凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json运行prepare，并逐路径审核，冻结真实新差异；原文参数已记录于原始证据/GZ583_纪元卷八十交会常数与三类交修正_chatgpt.md。当前GZ583仍PARTIAL_PREFLIGHT，禁止跳转。
 
 2026-12-03 最新覆盖：真实全仓Git对象/Node CLI/全文检索CI 23/23 PASS（固定HEAD 074c55320b8832020d0d10a361478ec6ede0e312，Run 47096793690）；12600文件12599原路径+1无损超长名映射，0缺失。永久回执 工具/研究资产_chatgpt/full_repo_acceptance_receipt.json，报告 研究整理/GZ583_全仓CLI全文检索及CI验收_chatgpt.md。GZ583 搜索680去重路径、未审核、未授权新计算。后续先对实际HEAD重做prepare，审核检索及旧算法合同/原参数；同签名REUSE，真正新增才运行并发布。旧Python引擎/全库语义/E4/E5仍未验收；不得推进GZ584。历史“CI未实跑”状态由本条覆盖。
+
+2026-12-03 工程补完：真实CI 47098058963 Node23/23、Python13/13入口与13未预检拒绝，依赖固定ephem4.2/lunardate0.2.2；永久清单 工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json（681路径674blob/94基线delta）、回执 工具/研究资产_chatgpt/full_repo_extension_receipt.json，SHA256已核。后续实际HEAD重做prepare；语义审查UNREVIEWED，不许开启新历算。最新正向发布回归另查CI，不能先宣称通过。

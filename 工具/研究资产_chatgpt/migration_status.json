@@ -48,10 +48,22 @@
       "mappedPaths": 1,
       "missing": 0,
       "preflightUniquePaths": 680
+    },
+    "legacyRuntime": {
+      "status": "PASS_RUNTIME_SMOKE",
+      "testedHead": "2eded84881b5c5c6e3397b4262b7979dfcef4250",
+      "runId": 47098058963,
+      "entrypoints": 13,
+      "negativeControls": 13,
+      "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+      "packages": {
+        "ephem": "4.2",
+        "lunardate": "0.2.2"
+      }
     }
   },
   "open": [],
-  "next": "GZ583：全仓真实检索已完成（验收HEAD去重680路径），先审核命中及已有纪元历/正交/月度资产，记录稳定ID/版本/数据合同、REUSE/RELATED/IRRELEVANT及真正新增差异；新执行必须在实际HEAD重做prepare和审核，禁止重算已有数列。",
+  "next": "GZ583：681路径674不同blob固定清单已永久保存，94基线delta；逐项语义审查仍OPEN，精确原资产复用；实际执行HEAD重做prepare，未授权新计算。",
   "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -124,8 +136,8 @@
     },
     {
       "id": "B06",
-      "status": "NODE_CLI_CI_ACCEPTED_LEGACY_PYTHON_UNVERIFIED",
-      "scope": "实际远端GitHub Actions 47096793690：完整Git对象、12599原路径+1无损映射、Node CLI/生命周期/检索23/23，固定已验HEAD见full_repo_acceptance_receipt.json；Python旧引擎ephem/lunardate及gateway仍未实跑，旧引擎不可默认为可运行。"
+      "status": "NODE_CLI_CI_AND_LEGACY_RUNTIME_SMOKE_ACCEPTED",
+      "scope": "真实远端47098058963：Node23/23、Python13/13原引擎烟测及13未预检拒绝负控，实际ephem4.2/lunardate0.2.2；仅接口运行，不代表古历/历史盘通过。统一网关正向完整发布回归本提交待CI。"
     }
   ],
   "lifecycle": {
@@ -135,7 +147,7 @@
     "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
     "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
     "activeRound": "GZ583",
-    "preflight": "SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED",
+    "preflight": "SEARCH_PERSISTED_UNREVIEWED_NOT_AUTHORIZED",
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
@@ -153,6 +165,17 @@
       "tracked": 12600,
       "missing": 0,
       "mappedPaths": 1
+    },
+    "fullRepoExtensionReceipt": "工具/研究资产_chatgpt/full_repo_extension_receipt.json",
+    "permanentSearchInventory": {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+      "head": "2eded84881b5c5c6e3397b4262b7979dfcef4250",
+      "tracked": 12605,
+      "uniquePaths": 681,
+      "uniqueBlobs": 674,
+      "delta": 94,
+      "sha256": "80e9402cbd9c78a7fad2e0279a580fae5f47a9832ad36027bb8f8ea8af69984a",
+      "review": "UNREVIEWED"
     }
   }
 }
