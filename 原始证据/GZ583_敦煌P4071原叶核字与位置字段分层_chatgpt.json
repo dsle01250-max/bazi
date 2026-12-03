@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "scope": "P4071 source facsimile collation only, not a historical ephemeris or a production run",
+  "base": "ec8a5f7aa1ecc9e51676adedfefb57ac76ee95bd",
+  "source": "Bibliothèque nationale de France, Pelliot chinois 4071, Gallica btv1b83002045, facsimile mirrored at Wikimedia Commons",
+  "catalog": "https://iiif.biblissima.fr/collections/manifest/9517a9fc7bade82688ecdb4a2546a4c287933a88",
+  "plates": [
+    {
+      "plate": "01",
+      "leaf": "1r",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pelliot_chinois_4071_-_btv1b83002045_%2801_of_15%29.jpg",
+      "sha256": "968ac8e6828f2b35ce16ccb164fb7f126e847ca1f37116488ced2b33f2e45852",
+      "fields": {
+        "dateTokens": [
+          "庚寅",
+          "丙戌月",
+          "己巳日",
+          "申時"
+        ],
+        "dayLabel": "積日",
+        "dayCount": 22073,
+        "secondLabel": "實□日",
+        "secondCount": 15873,
+        "daylight": 48,
+        "night": 52,
+        "moonLodge": "翼",
+        "moonPalace": "雙女"
+      },
+      "limits": [
+        "第二欄中間字及命宮附近疊墨待二校",
+        "日數單位與兩列操作語義不由字面裁決"
+      ]
+    },
+    {
+      "plate": "02",
+      "leaf": "1v (right half; 2r at left)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Pelliot_chinois_4071_-_btv1b83002045_%2802_of_15%29.jpg",
+      "sha256": "8f33c71176402c86b12a9e3c014285c61282436a41fe04d9242dc074ff443648",
+      "fields": {
+        "rahu": {
+          "lodge": "井",
+          "degree": null,
+          "palace": "巨蟹"
+        },
+        "ketu": {
+          "lodge": "牛",
+          "degree": 3
+        }
+      },
+      "limits": [
+        "null means no degree written between 井 and 照 in this field; not zero",
+        "不從井宿标签推出羅睺座標或精確對沖"
+      ]
+    },
+    {
+      "plate": "03",
+      "leaf": "2v (right half; 3r at left)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Pelliot_chinois_4071_-_btv1b83002045_%2803_of_15%29.jpg",
+      "sha256": "ac20921d80da69598a7d1bc3191b94045a0db4d3835838694febc920d599c129",
+      "fields": {
+        "headingNormalized": "十一曜見生圖",
+        "rubric": "有圏（圈）",
+        "graphicDiscOnSurvivingPanel": false,
+        "adjacentLifePalaceContext": [
+          "命宮曰",
+          "房宿",
+          "天蝎宮"
+        ]
+      },
+      "limits": [
+        "題名與圖間有墨團，不補字",
+        "僅此欄所見不裁原圖曾否附紙或何時散佚",
+        "房宿命宮不直接當作月亮黃經"
+      ]
+    },
+    {
+      "plate": "08",
+      "leaf": "8r (left half)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pelliot_chinois_4071_-_btv1b83002045_%2808_of_15%29.jpg",
+      "sha256": "b1f201c1dff90d6c44d1b3674b946839acd4c7caf5eb540dbf5f1b71d8f74989",
+      "fields": {
+        "colophonDate": "開寶七年十二月十一日",
+        "catalogDate": "975-01-25"
+      },
+      "limits": [
+        "catalogDate 只抄館目，不是本輪獨立換算"
+      ]
+    }
+  ]
+}
