@@ -31,7 +31,9 @@
     "tang-song.moon.table-vs-interpolation": "tang-song.moon.table-vs-interpolation@1",
     "jiyuan.moon.single-quantized-low-degree-time": "jiyuan.moon.single-quantized-low-degree-time@1",
     "jiyuan.moon.two-stage-rate-quantization-witness": "jiyuan.moon.two-stage-rate-quantization-witness@1",
-    "jiyuan.moon.single-cubic-angle-quarter-boundary": "jiyuan.moon.single-cubic-angle-quarter-boundary@1"
+    "jiyuan.moon.single-cubic-angle-quarter-boundary": "jiyuan.moon.single-cubic-angle-quarter-boundary@1",
+    "jiyuan.moon.special-shared-daily-rate": "jiyuan.moon.special-shared-daily-rate@1",
+    "jiyuan.moon.special-boundary-interface": "jiyuan.moon.special-boundary-interface@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -588,6 +590,48 @@
       ],
       "dependsOn": [
         "jiyuan.moon.daily-table-contract@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.special-shared-daily-rate@1",
+      "status": "REFUTED",
+      "statement": "四七日普通日单一日率等比例切分可以生成初末率",
+      "scope": "原表特殊日局部静态约束，14日时间±.5量化，非历史事件",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_四七日局部率与正交分母语义_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_四七日分段率及普通日负控实际输出_chatgpt.json",
+        "实验/GZ583_四七日独立分段及分母语义静态审计_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1",
+        "jiyuan.node.special-turn-dispatch@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.special-boundary-interface@1",
+      "status": "SUPPORTED",
+      "statement": "三完整特殊日保持首末累计相同的全日均线与原分段在折点存在最大时间差，且初数与初约分折点不同",
+      "scope": "静态连续候选，L477归并只是假设；L510分母与逐级量化未裁；28缺项不补",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_四七日局部率与正交分母语义_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "原始证据/GZ583_四七日分段率及普通日负控实际输出_chatgpt.json",
+        "实验/GZ583_四七日独立分段及分母语义静态审计_chatgpt.js"
+      ],
+      "dependsOn": [
+        "jiyuan.moon.daily-table-contract@1",
+        "jiyuan.node.special-turn-dispatch@1"
       ]
     }
   ]

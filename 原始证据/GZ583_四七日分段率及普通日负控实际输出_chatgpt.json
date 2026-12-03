@@ -1,0 +1,205 @@
+{
+  "scope": "Frozen source static QA and counterfactual interpolation, no historical event or production run",
+  "D": 7290,
+  "T": 200873.099,
+  "rows": [
+    {
+      "day": 7,
+      "exact": 6478.274749999997,
+      "nominal": 6478,
+      "approx": 89,
+      "approxShiftSec": 119.70370370370453,
+      "init": {
+        "duration": 0.8886145404663923,
+        "angle": 12.378820623649274,
+        "time": 67.52083976535968,
+        "angleRange": [
+          11.816146958937944,
+          12.941494288360605
+        ],
+        "timeRange": [
+          66.95816610064834,
+          68.08351343007101
+        ]
+      },
+      "tail": {
+        "duration": 0.11138545953360768,
+        "angle": -8.97783251231527,
+        "time": -44.889162561576356,
+        "angleRange": [
+          4.488916256157635,
+          13.466748768472906
+        ],
+        "timeRange": [
+          40.40024630541872,
+          49.37807881773399
+        ]
+      },
+      "a": [
+        11,
+        -1
+      ],
+      "p": [
+        60,
+        -5
+      ],
+      "ordinary": {
+        "angle": 2.1138545953360772,
+        "time": 11.12620027434842,
+        "seconds": 131.8660773256109
+      },
+      "approxBreakpointComparison": {
+        "maxAngleCentidu": 0.01712365715694908,
+        "maxTimeParts": 0.09340176631062747
+      },
+      "short": null
+    },
+    {
+      "day": 14,
+      "exact": 5666.549499999994,
+      "nominal": 5666,
+      "approx": 78,
+      "approxShiftSec": 239.40740740740907,
+      "init": {
+        "duration": 0.7772290809327846,
+        "angle": -132.52206141899046,
+        "time": -723.0815390045888,
+        "angleRange": [
+          131.8787504412284,
+          133.16537239675256
+        ],
+        "timeRange": [
+          722.4382280268267,
+          723.7248499823509
+        ]
+      },
+      "tail": {
+        "duration": 0.22277091906721536,
+        "angle": -134.66748768472905,
+        "time": -736.1822660098522,
+        "angleRange": [
+          132.42302955665025,
+          136.9119458128079
+        ],
+        "timeRange": [
+          733.9378078817734,
+          738.426724137931
+        ]
+      },
+      "a": [
+        -103,
+        -30
+      ],
+      "p": [
+        -562,
+        -164
+      ],
+      "ordinary": {
+        "angle": 0.3714677640603554,
+        "time": 2.26831275720167,
+        "seconds": 26.88370675201979
+      },
+      "approxBreakpointComparison": {
+        "maxAngleCentidu": 0.37315270935960143,
+        "maxTimeParts": 2.0399014778324727
+      },
+      "short": null
+    },
+    {
+      "day": 21,
+      "exact": 4854.824250000005,
+      "nominal": 4854,
+      "approx": 67,
+      "approxShiftSec": 359.1111111111136,
+      "init": {
+        "duration": 0.665843621399177,
+        "angle": -10.512978986402967,
+        "time": -57.070457354758965,
+        "angleRange": [
+          9.762051915945612,
+          11.263906056860321
+        ],
+        "timeRange": [
+          56.31953028430161,
+          57.821384425216316
+        ]
+      },
+      "tail": {
+        "duration": 0.33415637860082303,
+        "angle": 8.97783251231527,
+        "time": 47.881773399014776,
+        "angleRange": [
+          7.481527093596059,
+          10.474137931034482
+        ],
+        "timeRange": [
+          46.385467980295566,
+          49.37807881773399
+        ]
+      },
+      "a": [
+        -7,
+        3
+      ],
+      "p": [
+        -38,
+        16
+      ],
+      "ordinary": {
+        "angle": -4.336625514403292,
+        "time": -23.351440329218107,
+        "seconds": -276.7578113092516
+      },
+      "approxBreakpointComparison": {
+        "maxAngleCentidu": 0.04342485105337612,
+        "maxTimeParts": 0.23573490571832423
+      },
+      "short": null
+    },
+    {
+      "day": 28,
+      "exact": 4043.0989999999874,
+      "nominal": 4043,
+      "approx": 55,
+      "approxShiftSec": -397.0370370370322,
+      "init": {
+        "duration": 0.5545953360768175,
+        "angle": 135.23373732376947,
+        "time": 737.4746475389562,
+        "angleRange": [
+          134.33217907494435,
+          136.1352955725946
+        ],
+        "timeRange": [
+          736.5730892901311,
+          738.3762057877814
+        ]
+      },
+      "tail": null,
+      "a": [
+        75,
+        null
+      ],
+      "p": [
+        409,
+        null
+      ],
+      "ordinary": null,
+      "approxBreakpointComparison": null,
+      "short": {
+        "missingDurationSeconds": 1.1733333331843216,
+        "conditionalLinearExtrapolationTime": 0.01001508780481269,
+        "ordinaryUnscaledEndpointResidual": -182.17050754458162,
+        "normalizedRate": 1472.2337373237694
+      }
+    }
+  ],
+  "tests": {
+    "j14TimeSharedSlope": false,
+    "j14AngleSharedSlope": true,
+    "j7j21InitialAngleSharedSlope": false,
+    "j7j21TailAngleMagnitudeEqual": true,
+    "j14j28InitialAngleSharedSlope": false,
+    "j7j21TailTimeSharedSlope": true
+  }
+}
