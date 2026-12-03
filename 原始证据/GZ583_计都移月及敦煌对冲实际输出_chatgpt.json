@@ -1,0 +1,91 @@
+{
+  "yearSpans": [
+    62,
+    62,
+    124
+  ],
+  "firstRow": [
+    "牛5",
+    "女0",
+    "女4",
+    "女8",
+    "女11",
+    "虚3",
+    "虚7",
+    "虚10",
+    "危4",
+    "危7",
+    "危10",
+    "危14"
+  ],
+  "statedCycleJanuary": [
+    "牛5",
+    "女0",
+    "女4"
+  ],
+  "advanceSourceMonths": [
+    1,
+    2,
+    3
+  ],
+  "conditionalMonthControls": [
+    {
+      "shift": -2,
+      "month": 8,
+      "sourceMonth": 6,
+      "entry": "虚3",
+      "sameMansion": false
+    },
+    {
+      "shift": -2,
+      "month": 9,
+      "sourceMonth": 7,
+      "entry": "虚7",
+      "sameMansion": false
+    },
+    {
+      "shift": 0,
+      "month": 8,
+      "sourceMonth": 8,
+      "entry": "虚10",
+      "sameMansion": false
+    },
+    {
+      "shift": 0,
+      "month": 9,
+      "sourceMonth": 9,
+      "entry": "危4",
+      "sameMansion": false
+    },
+    {
+      "shift": 2,
+      "month": 8,
+      "sourceMonth": 10,
+      "entry": "危7",
+      "sameMansion": false
+    },
+    {
+      "shift": 2,
+      "month": 9,
+      "sourceMonth": 11,
+      "entry": "危10",
+      "sameMansion": false
+    }
+  ],
+  "opposition": {
+    "R": [
+      78.56,
+      109.03
+    ],
+    "K": 289.29,
+    "opposite": 109.29,
+    "minRelaxation": 0.26,
+    "computedDescendingInside": true,
+    "computedAscendingResidual": 3.95
+  },
+  "rateResidualDegrees": {
+    "annual62": 3.4,
+    "monthly62": 9.6,
+    "day36525_62": -3.8333333333333335
+  }
+}
