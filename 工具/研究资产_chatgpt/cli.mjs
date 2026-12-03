@@ -15,10 +15,12 @@ export function diskStore(seed,dir,reason,publishedDir=null){
 }
 function main(argv){
  const [cmd,id,preset="raw",...opts]=argv;
+ if(cmd==="gate"){let g=JSON.parse(fs.readFileSync(path.join(here,"migration_status.json"),"utf8"));console.log(JSON.stringify(g,null,2));if(g.mode!=="RESEARCH_ALLOWED")process.exitCode=2;return}
+ if(cmd==="lookup"){let q=argv.slice(1).join(" ").toLowerCase();if(!q)throw Error("lookup needs topic or round");let s=JSON.parse(fs.readFileSync(path.join(here,"semantic_index.json"),"utf8")),r=JSON.parse(fs.readFileSync(path.join(here,"inventory/GZ563-582.json"),"utf8")),topics=s.topics.filter(t=>JSON.stringify(t).toLowerCase().includes(q));console.log(JSON.stringify(topics.map(t=>({...t,assets:t.rounds.flatMap(x=>r[x]||[])})),null,2));return}
  if(cmd==="list"){console.log(JSON.stringify(registry,null,2));return}
  if(cmd==="impact"){console.log(JSON.stringify(impact(argv.slice(1)),null,2));return}
  if(cmd==="search"){let q=argv.slice(1).join(" ").toLowerCase();if(!q)throw Error("search needs keyword");let r=spawnSync("git",["-C",repo,"ls-tree","-rz","--name-only","HEAD"],{encoding:"utf8",maxBuffer:32*1024*1024});if(r.status!==0)throw Error(r.stderr);console.log(r.stdout.split("\0").filter(s=>s.toLowerCase().includes(q)).join("\n"));return}
- if(cmd!=="run"||!defs[id]||!(preset in presets))throw Error("usage: list | impact <parameter> | search <keyword> | run <operator> [raw|small|whole|whole0|old] [--allow-new --reason <why>] [--publish] [--full]");
+ if(cmd!=="run"||!defs[id]||!(preset in presets))throw Error("usage: gate | lookup <topic> | list | impact <parameter> | search <keyword> | run <operator> [raw|small|whole|whole0|old] [--allow-new --reason <why>] [--publish] [--full]");
  const arg=k=>{let i=opts.indexOf(k);if(i<0)return null;if(!opts[i+1]||opts[i+1].startsWith("--"))throw Error("missing "+k);return opts[i+1]};
  const allowNew=opts.includes("--allow-new"),reason=arg("--reason");if(allowNew&&!reason?.trim())throw Error("--allow-new requires --reason");
  const seed=opts.includes("--no-seed")?[]:JSON.parse(fs.readFileSync(path.join(here,"cache_seed.json"),"utf8"));
