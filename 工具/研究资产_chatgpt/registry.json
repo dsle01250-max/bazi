@@ -29,7 +29,12 @@
     "J": "3273619944",
     "orientation": 0,
     "nodeRateNum": 183,
-    "nodeRateDen": 2331
+    "nodeRateDen": 2331,
+    "lodgeVersion": "corrected_m23",
+    "leapPolicy": "current",
+    "civilPolicy": "trueCivil",
+    "lunarLongitudeVersion": "GZ573_rate",
+    "phaseSolarGeometry": "plus_E"
   },
   "frame": {
     "physical_cycle": "mean phase / tropical year / anomalistic month / draconic month",
@@ -66,7 +71,26 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ575_交终常数零相不可识别及食日留出.py",
+          "blob": "50920a3d0f01839909f0742ae4adb3cb22cdbbfa"
+        },
+        {
+          "path": "原始证据/GZ575_交终冗余常数与食日留出_chatgpt.md",
+          "blob": "7fa1930188c72a1ba6bc130c74353d2f29a5c432"
+        },
+        {
+          "path": "实验/GZ576_交终整分方向与月份身宫消费者复验.py",
+          "blob": "6458df31ee31ac2803389e067c875fe5b340ba68"
+        },
+        {
+          "path": "原始证据/GZ576_交终整分校改与太阴身宫原术_chatgpt.md",
+          "blob": "c9cd70574282c378cadde8828473babd2bd5bc8f"
+        }
+      ]
     },
     "gt.epoch.v1": {
       "version": 1,
@@ -91,7 +115,18 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ571_观天经朔入转定朔与闰月竞争_chatgpt.js",
+          "blob": "b25fce2fbc0218e1a5c1114373d9504cb787a4f8"
+        },
+        {
+          "path": "原始证据/GZ571_观天步气朔月离及颁历年代_chatgpt.md",
+          "blob": "09ff9db209ef4897488d2f5d5e168597870daffb"
+        }
+      ]
     },
     "gt.phase.inputs.v1": {
       "version": 1,
@@ -116,7 +151,18 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ575_交终常数零相不可识别及食日留出.py",
+          "blob": "50920a3d0f01839909f0742ae4adb3cb22cdbbfa"
+        },
+        {
+          "path": "原始证据/GZ575_交终冗余常数与食日留出_chatgpt.md",
+          "blob": "7fa1930188c72a1ba6bc130c74353d2f29a5c432"
+        }
+      ]
     },
     "gt.solar.ppo.v1": {
       "version": 1,
@@ -143,7 +189,18 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 2,
+      "sources": [
+        {
+          "path": "实验/GZ574_太阳符号独立星历与交会相位.py",
+          "blob": "dbb8f73f6afc10889fd8e927a4d21e1bf053a583"
+        },
+        {
+          "path": "原始证据/GZ574_崇天朏朒赋号与观天交会术_chatgpt.md",
+          "blob": "42bbdceef569dd85a33d732fae1633ed4fb8a099"
+        }
+      ]
     },
     "gt.lunar.ppo.v1": {
       "version": 1,
@@ -167,7 +224,26 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ571_观天经朔入转定朔与闰月竞争_chatgpt.js",
+          "blob": "b25fce2fbc0218e1a5c1114373d9504cb787a4f8"
+        },
+        {
+          "path": "原始证据/GZ571_观天步气朔月离及颁历年代_chatgpt.md",
+          "blob": "09ff9db209ef4897488d2f5d5e168597870daffb"
+        },
+        {
+          "path": "实验/GZ573_速要月度符号竞争与逐日表闭合_chatgpt.js",
+          "blob": "71dce91ab0b6ba8e613cccc51e0949eaba08e1f7"
+        },
+        {
+          "path": "原始证据/GZ573_观天速要月度与九道分母原术_chatgpt.md",
+          "blob": "c4988dba9960ea23e70ea24d0d97d03eccbeb874"
+        }
+      ]
     },
     "gt.true.phase.v1": {
       "version": 1,
@@ -184,15 +260,26 @@
       "implementation": "core.mjs",
       "inputContract": "phase inputs + solar/lunar fractions",
       "outputContract": "{j,t,x,q corrected day}[]",
-      "limits": "implemented but no seed for this operator yet",
+      "limits": "226 fixed inputs now cached; continuous conditional correction",
       "sixDimensions": {
         "decomposition": "MIGRATED",
         "understanding": "CONDITIONAL",
         "dependencies": "REGISTERED_IN_PILOT",
-        "execution": "IMPLEMENTED_NOT_SEEDED",
+        "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ574_太阳符号独立星历与交会相位.py",
+          "blob": "dbb8f73f6afc10889fd8e927a4d21e1bf053a583"
+        },
+        {
+          "path": "原始证据/GZ574_崇天朏朒赋号与观天交会术_chatgpt.md",
+          "blob": "42bbdceef569dd85a33d732fae1633ed4fb8a099"
+        }
+      ]
     },
     "gt.node.phase.v1": {
       "version": 1,
@@ -223,7 +310,26 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 4,
+      "sources": [
+        {
+          "path": "实验/GZ575_交终常数零相不可识别及食日留出.py",
+          "blob": "50920a3d0f01839909f0742ae4adb3cb22cdbbfa"
+        },
+        {
+          "path": "原始证据/GZ575_交终冗余常数与食日留出_chatgpt.md",
+          "blob": "7fa1930188c72a1ba6bc130c74353d2f29a5c432"
+        },
+        {
+          "path": "实验/GZ576_交终整分方向与月份身宫消费者复验.py",
+          "blob": "6458df31ee31ac2803389e067c875fe5b340ba68"
+        },
+        {
+          "path": "原始证据/GZ576_交终整分校改与太阴身宫原术_chatgpt.md",
+          "blob": "c9cd70574282c378cadde8828473babd2bd5bc8f"
+        }
+      ]
     },
     "gt.node.compare.v1": {
       "version": 1,
@@ -245,7 +351,26 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 4,
+      "sources": [
+        {
+          "path": "实验/GZ575_交终常数零相不可识别及食日留出.py",
+          "blob": "50920a3d0f01839909f0742ae4adb3cb22cdbbfa"
+        },
+        {
+          "path": "原始证据/GZ575_交终冗余常数与食日留出_chatgpt.md",
+          "blob": "7fa1930188c72a1ba6bc130c74353d2f29a5c432"
+        },
+        {
+          "path": "实验/GZ576_交终整分方向与月份身宫消费者复验.py",
+          "blob": "6458df31ee31ac2803389e067c875fe5b340ba68"
+        },
+        {
+          "path": "原始证据/GZ576_交终整分校改与太阴身宫原术_chatgpt.md",
+          "blob": "c9cd70574282c378cadde8828473babd2bd5bc8f"
+        }
+      ]
     },
     "gt.mean.month.v1": {
       "version": 1,
@@ -270,7 +395,22 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ582_月闰精确递推与正交补余校正_chatgpt.js",
+          "blob": "996064d54a67b3e81d74e090db441a0e6874e9d4"
+        },
+        {
+          "path": "实验/GZ582_正交黄纬过零与日月度独立竞争.py",
+          "blob": "931a1d7a879b4a4d50cf3c35b6a5e29730793196"
+        },
+        {
+          "path": "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md",
+          "blob": "605beaa958d63d71cf55c9f82fb47b1c91dacac8"
+        }
+      ]
     },
     "gt.pingjiao.v1": {
       "version": 1,
@@ -296,7 +436,22 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ582_月闰精确递推与正交补余校正_chatgpt.js",
+          "blob": "996064d54a67b3e81d74e090db441a0e6874e9d4"
+        },
+        {
+          "path": "实验/GZ582_正交黄纬过零与日月度独立竞争.py",
+          "blob": "931a1d7a879b4a4d50cf3c35b6a5e29730793196"
+        },
+        {
+          "path": "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md",
+          "blob": "605beaa958d63d71cf55c9f82fb47b1c91dacac8"
+        }
+      ]
     },
     "gt.zhengjiao.v1": {
       "version": 1,
@@ -323,17 +478,826 @@
         "execution": "REGRESSION_RUN",
         "historical": "UNCHANGED_OPEN",
         "assembly": "PILOT_ONLY"
-      }
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ582_月闰精确递推与正交补余校正_chatgpt.js",
+          "blob": "996064d54a67b3e81d74e090db441a0e6874e9d4"
+        },
+        {
+          "path": "实验/GZ582_正交黄纬过零与日月度独立竞争.py",
+          "blob": "931a1d7a879b4a4d50cf3c35b6a5e29730793196"
+        },
+        {
+          "path": "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md",
+          "blob": "605beaa958d63d71cf55c9f82fb47b1c91dacac8"
+        }
+      ]
+    },
+    "gt.solar.angle.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks",
+        "solarL",
+        "solarBase"
+      ],
+      "dependencies": [
+        "gt.epoch.v1"
+      ],
+      "inputKeys": [
+        "t"
+      ],
+      "source": "GZ568/582",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "t, relative winter day; frozen epoch",
+      "outputContract": "E ancient degree and E(t+1)-E(t) daily difference",
+      "limits": "continuous GZ568; exact integer original blocked",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ568_观天盈缩与十二宫过宫复装_chatgpt.js",
+          "blob": "c9b0fd4efa80779213f96d28991fcfc54de0d467"
+        },
+        {
+          "path": "原始证据/GZ568_观天每日盈缩朏朒及过宫原术_chatgpt.md",
+          "blob": "d8a1ab43ad48521aad51f694de90c492aa8dd10d"
+        },
+        {
+          "path": "实验/GZ582_月闰精确递推与正交补余校正_chatgpt.js",
+          "blob": "996064d54a67b3e81d74e090db441a0e6874e9d4"
+        },
+        {
+          "path": "实验/GZ582_正交黄纬过零与日月度独立竞争.py",
+          "blob": "931a1d7a879b4a4d50cf3c35b6a5e29730793196"
+        },
+        {
+          "path": "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md",
+          "blob": "605beaa958d63d71cf55c9f82fb47b1c91dacac8"
+        }
+      ]
+    },
+    "gt.lunar.longitude.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks",
+        "solarL",
+        "solarBase",
+        "lunarLongitudeVersion"
+      ],
+      "dependencies": [
+        "gt.epoch.v1"
+      ],
+      "inputKeys": [
+        "t"
+      ],
+      "source": "GZ573/576",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "t, rate/nodes version",
+      "outputContract": "wrapped/unwrapped ancient longitude relative winter anchor",
+      "limits": "GZ573速要 proxy, no nine-road latitude",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ573_速要月度符号竞争与逐日表闭合_chatgpt.js",
+          "blob": "71dce91ab0b6ba8e613cccc51e0949eaba08e1f7"
+        },
+        {
+          "path": "原始证据/GZ573_观天速要月度与九道分母原术_chatgpt.md",
+          "blob": "c4988dba9960ea23e70ea24d0d97d03eccbeb874"
+        },
+        {
+          "path": "实验/GZ576_交终整分方向与月份身宫消费者复验.py",
+          "blob": "6458df31ee31ac2803389e067c875fe5b340ba68"
+        },
+        {
+          "path": "原始证据/GZ576_交终整分校改与太阴身宫原术_chatgpt.md",
+          "blob": "c9cd70574282c378cadde8828473babd2bd5bc8f"
+        }
+      ]
+    },
+    "gt.lodge.table.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks",
+        "solarL",
+        "solarBase",
+        "lodgeVersion"
+      ],
+      "dependencies": [
+        "gt.epoch.v1"
+      ],
+      "inputKeys": [],
+      "source": "GZ567/568/576",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "lodgeVersion raw/corrected_m23/generated/rounded",
+      "outputContract": "28 widths, cumulative boundaries, seasonal anchors and 12 palace bounds",
+      "limits": "raw sum inconsistent; corrected_m23 for palace projection",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 4,
+      "sources": [
+        {
+          "path": "实验/GZ567_观天秒母与原生宿宽_chatgpt.js",
+          "blob": "3a56aef11d6e1cd2eab8aeffe2abebe4ae529521"
+        },
+        {
+          "path": "原始证据/GZ567_观天秒母与昴宿异读_chatgpt.md",
+          "blob": "143b4dea32775a915dddd4b60d964061ad72310d"
+        },
+        {
+          "path": "实验/GZ568_观天盈缩与十二宫过宫复装_chatgpt.js",
+          "blob": "c9b0fd4efa80779213f96d28991fcfc54de0d467"
+        },
+        {
+          "path": "原始证据/GZ568_观天每日盈缩朏朒及过宫原术_chatgpt.md",
+          "blob": "d8a1ab43ad48521aad51f694de90c492aa8dd10d"
+        },
+        {
+          "path": "实验/GZ576_交终整分方向与月份身宫消费者复验.py",
+          "blob": "6458df31ee31ac2803389e067c875fe5b340ba68"
+        },
+        {
+          "path": "原始证据/GZ576_交终整分校改与太阴身宫原术_chatgpt.md",
+          "blob": "c9cd70574282c378cadde8828473babd2bd5bc8f"
+        }
+      ]
+    },
+    "gt.palace.transits.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks",
+        "solarL",
+        "solarBase"
+      ],
+      "dependencies": [
+        "gt.epoch.v1",
+        "gt.lodge.table.v1"
+      ],
+      "inputKeys": [],
+      "source": "GZ568",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "lodge table and 1091 epoch",
+      "outputContract": "3 modes x 12 passage rows, continuous day + civil proxy",
+      "limits": "GZ568 conditional, not actual Sun event times",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 4,
+      "sources": [
+        {
+          "path": "实验/GZ568_观天盈缩与十二宫过宫复装_chatgpt.js",
+          "blob": "c9b0fd4efa80779213f96d28991fcfc54de0d467"
+        },
+        {
+          "path": "原始证据/GZ568_观天每日盈缩朏朒及过宫原术_chatgpt.md",
+          "blob": "d8a1ab43ad48521aad51f694de90c492aa8dd10d"
+        }
+      ]
+    },
+    "gt.calendar.phases.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks",
+        "solarL",
+        "solarBase",
+        "solarSign",
+        "lunarTable"
+      ],
+      "dependencies": [
+        "gt.epoch.v1"
+      ],
+      "inputKeys": [],
+      "source": "GZ571/574/576",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "solar sign, lunar table, frozen epoch",
+      "outputContract": "42 k=-1..40 corrected/mean conjunction rows",
+      "limits": "civil advanceProxy not historical verified",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ571_观天经朔入转定朔与闰月竞争_chatgpt.js",
+          "blob": "b25fce2fbc0218e1a5c1114373d9504cb787a4f8"
+        },
+        {
+          "path": "原始证据/GZ571_观天步气朔月离及颁历年代_chatgpt.md",
+          "blob": "09ff9db209ef4897488d2f5d5e168597870daffb"
+        },
+        {
+          "path": "实验/GZ574_太阳符号独立星历与交会相位.py",
+          "blob": "dbb8f73f6afc10889fd8e927a4d21e1bf053a583"
+        },
+        {
+          "path": "原始证据/GZ574_崇天朏朒赋号与观天交会术_chatgpt.md",
+          "blob": "42bbdceef569dd85a33d732fae1633ed4fb8a099"
+        },
+        {
+          "path": "实验/GZ576_交终整分方向与月份身宫消费者复验.py",
+          "blob": "6458df31ee31ac2803389e067c875fe5b340ba68"
+        },
+        {
+          "path": "原始证据/GZ576_交终整分校改与太阴身宫原术_chatgpt.md",
+          "blob": "c9cd70574282c378cadde8828473babd2bd5bc8f"
+        }
+      ]
+    },
+    "gt.calendar.labels.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks",
+        "solarL",
+        "solarBase"
+      ],
+      "dependencies": [
+        "gt.epoch.v1",
+        "gt.calendar.phases.v1"
+      ],
+      "inputKeys": [],
+      "source": "GZ571/574/582",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "phase rows, mean middle qi",
+      "outputContract": "three sui and month/leap labels, continuous/civil/proxy edges",
+      "limits": "GZ574/GZ582 distinction; mean qi only",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ571_观天经朔入转定朔与闰月竞争_chatgpt.js",
+          "blob": "b25fce2fbc0218e1a5c1114373d9504cb787a4f8"
+        },
+        {
+          "path": "原始证据/GZ571_观天步气朔月离及颁历年代_chatgpt.md",
+          "blob": "09ff9db209ef4897488d2f5d5e168597870daffb"
+        },
+        {
+          "path": "实验/GZ574_太阳符号独立星历与交会相位.py",
+          "blob": "dbb8f73f6afc10889fd8e927a4d21e1bf053a583"
+        },
+        {
+          "path": "原始证据/GZ574_崇天朏朒赋号与观天交会术_chatgpt.md",
+          "blob": "42bbdceef569dd85a33d732fae1633ed4fb8a099"
+        },
+        {
+          "path": "实验/GZ582_月闰精确递推与正交补余校正_chatgpt.js",
+          "blob": "996064d54a67b3e81d74e090db441a0e6874e9d4"
+        },
+        {
+          "path": "实验/GZ582_正交黄纬过零与日月度独立竞争.py",
+          "blob": "931a1d7a879b4a4d50cf3c35b6a5e29730793196"
+        },
+        {
+          "path": "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md",
+          "blob": "605beaa958d63d71cf55c9f82fb47b1c91dacac8"
+        }
+      ]
+    },
+    "gt.month.selection.v1": {
+      "version": 1,
+      "params": [
+        "civilPolicy",
+        "leapPolicy"
+      ],
+      "dependencies": [
+        "gt.calendar.labels.v1"
+      ],
+      "inputKeys": [
+        "t"
+      ],
+      "source": "GZ570/577",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "t, civilPolicy, leapPolicy current/next/split",
+      "outputContract": "month/day/h, base label/leap status",
+      "limits": "only inside stored three-sui calendar",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 2,
+      "sources": [
+        {
+          "path": "实验/GZ570_命身斗君与月建月将转换_chatgpt.js",
+          "blob": "6c7a25fc0dd80447a9d3063daeb91a06cfeb5357"
+        },
+        {
+          "path": "原始证据/GZ570_命身斗君与星平太乙原术_chatgpt.md",
+          "blob": "befe600e5d4be9f5617d4fcdab9604236095a671"
+        },
+        {
+          "path": "实验/GZ577_五条史食近交门控与闰四月负控.py",
+          "blob": "8bb5309a030fed17edb1b7ef4faf28a36317d288"
+        },
+        {
+          "path": "原始证据/GZ577_五条史食及九道方向闰月原文_chatgpt.md",
+          "blob": "dab97f7d0cb7e86da9995f1be290d450b6ee00d1"
+        }
+      ]
+    },
+    "gt.ecliptic.positions.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [
+        "gt.solar.angle.v1",
+        "gt.lunar.longitude.v1"
+      ],
+      "inputKeys": [
+        "t"
+      ],
+      "source": "GZ568/573",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "same t, solar angle and fast lunar longitude",
+      "outputContract": "sun/moon ancient degree from winter anchor",
+      "limits": "not physical five planets or true local time",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ568_观天盈缩与十二宫过宫复装_chatgpt.js",
+          "blob": "c9b0fd4efa80779213f96d28991fcfc54de0d467"
+        },
+        {
+          "path": "原始证据/GZ568_观天每日盈缩朏朒及过宫原术_chatgpt.md",
+          "blob": "d8a1ab43ad48521aad51f694de90c492aa8dd10d"
+        },
+        {
+          "path": "实验/GZ573_速要月度符号竞争与逐日表闭合_chatgpt.js",
+          "blob": "71dce91ab0b6ba8e613cccc51e0949eaba08e1f7"
+        },
+        {
+          "path": "原始证据/GZ573_观天速要月度与九道分母原术_chatgpt.md",
+          "blob": "c4988dba9960ea23e70ea24d0d97d03eccbeb874"
+        }
+      ]
+    },
+    "gt.palace.positions.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [
+        "gt.ecliptic.positions.v1",
+        "gt.lodge.table.v1"
+      ],
+      "inputKeys": [],
+      "source": "GZ576",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "ecliptic position, corrected_m23 table",
+      "outputContract": "sun/moon branch palace",
+      "limits": "other table projections explicitly blocked",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ576_交终整分方向与月份身宫消费者复验.py",
+          "blob": "6458df31ee31ac2803389e067c875fe5b340ba68"
+        },
+        {
+          "path": "原始证据/GZ576_交终整分校改与太阴身宫原术_chatgpt.md",
+          "blob": "c9cd70574282c378cadde8828473babd2bd5bc8f"
+        }
+      ]
+    },
+    "symbol.ziwei.chart.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [
+        "gt.month.selection.v1"
+      ],
+      "inputKeys": [
+        "yearStem"
+      ],
+      "source": "existing ziwei_gen.py; GZ578/579",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "operation month/day/hour, supplied year stem",
+      "outputContract": "命身、局、14 stars; R4/R5 separately",
+      "limits": "symbolic structural adapter; no personal prediction",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 2,
+      "sources": [
+        {
+          "path": "实验/GZ578_五局十四主星与交食三差候选_chatgpt.js",
+          "blob": "4654887ebfd4ea4ccbf38f8cc81d57b120d8a0c0"
+        },
+        {
+          "path": "原始证据/GZ578_五局十四星与交食三差原术_chatgpt.md",
+          "blob": "29dc54eb95ac693f6ecd34faf97fcf0ecc320ab2"
+        },
+        {
+          "path": "实验/GZ579_纳音五法闭式局与食分量纲竞争_chatgpt.js",
+          "blob": "714dd946d8ae3f9b43a3f1ffc82fb2506db1b812"
+        },
+        {
+          "path": "原始证据/GZ579_纳音五法与观天食分用分原术_chatgpt.md",
+          "blob": "72aa71ea9f15193776794478299017d6cffeac3d"
+        },
+        {
+          "path": "工具/传承引擎/ziwei_gen.py",
+          "blob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+        }
+      ]
+    },
+    "chart.conditional.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [
+        "gt.month.selection.v1",
+        "gt.palace.positions.v1",
+        "symbol.ziwei.chart.v1"
+      ],
+      "inputKeys": [],
+      "source": "GZ570/577/578/579 existing fixture assembly",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "calendar labels, sun/moon palace, symbolic chart",
+      "outputContract": "assembled conditional chart + explicit blocked fields",
+      "limits": "not complete historical chart or seven physical planets",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "CONDITIONAL_CHART"
+      },
+      "cachedRecords": 2,
+      "sources": [
+        {
+          "path": "实验/GZ570_命身斗君与月建月将转换_chatgpt.js",
+          "blob": "6c7a25fc0dd80447a9d3063daeb91a06cfeb5357"
+        },
+        {
+          "path": "原始证据/GZ570_命身斗君与星平太乙原术_chatgpt.md",
+          "blob": "befe600e5d4be9f5617d4fcdab9604236095a671"
+        },
+        {
+          "path": "实验/GZ577_五条史食近交门控与闰四月负控.py",
+          "blob": "8bb5309a030fed17edb1b7ef4faf28a36317d288"
+        },
+        {
+          "path": "原始证据/GZ577_五条史食及九道方向闰月原文_chatgpt.md",
+          "blob": "dab97f7d0cb7e86da9995f1be290d450b6ee00d1"
+        },
+        {
+          "path": "实验/GZ578_五局十四主星与交食三差候选_chatgpt.js",
+          "blob": "4654887ebfd4ea4ccbf38f8cc81d57b120d8a0c0"
+        },
+        {
+          "path": "原始证据/GZ578_五局十四星与交食三差原术_chatgpt.md",
+          "blob": "29dc54eb95ac693f6ecd34faf97fcf0ecc320ab2"
+        },
+        {
+          "path": "实验/GZ579_纳音五法闭式局与食分量纲竞争_chatgpt.js",
+          "blob": "714dd946d8ae3f9b43a3f1ffc82fb2506db1b812"
+        },
+        {
+          "path": "原始证据/GZ579_纳音五法与观天食分用分原术_chatgpt.md",
+          "blob": "72aa71ea9f15193776794478299017d6cffeac3d"
+        }
+      ]
+    },
+    "gt.lunar.trajectory.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks",
+        "solarL",
+        "solarBase",
+        "solarSign",
+        "lunarTable",
+        "lunarLongitudeVersion"
+      ],
+      "dependencies": [
+        "gt.epoch.v1"
+      ],
+      "inputKeys": [],
+      "source": "GZ573/576",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "53 phase fixture j104..156, explicit sign/table",
+      "outputContract": "phase anchors, 52 segments and residual",
+      "limits": "constructed trajectory closure, not observation",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ573_速要月度符号竞争与逐日表闭合_chatgpt.js",
+          "blob": "71dce91ab0b6ba8e613cccc51e0949eaba08e1f7"
+        },
+        {
+          "path": "原始证据/GZ573_观天速要月度与九道分母原术_chatgpt.md",
+          "blob": "c4988dba9960ea23e70ea24d0d97d03eccbeb874"
+        },
+        {
+          "path": "实验/GZ576_交终整分方向与月份身宫消费者复验.py",
+          "blob": "6458df31ee31ac2803389e067c875fe5b340ba68"
+        },
+        {
+          "path": "原始证据/GZ576_交终整分校改与太阴身宫原术_chatgpt.md",
+          "blob": "c9cd70574282c378cadde8828473babd2bd5bc8f"
+        }
+      ]
+    },
+    "gt.eclipse.frozen.v1": {
+      "version": 1,
+      "params": [
+        "U",
+        "A",
+        "Yf",
+        "Sf",
+        "AnTicks",
+        "solarL",
+        "solarBase"
+      ],
+      "dependencies": [
+        "gt.epoch.v1"
+      ],
+      "inputKeys": [],
+      "source": "GZ579",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "frozen 5 samples and prior gas/time corrections",
+      "outputContract": "two candidates x two scales, food/visible duration",
+      "limits": "historical complete local eclipse FAIL remains",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ579_纳音五法闭式局与食分量纲竞争_chatgpt.js",
+          "blob": "714dd946d8ae3f9b43a3f1ffc82fb2506db1b812"
+        },
+        {
+          "path": "原始证据/GZ579_纳音五法与观天食分用分原术_chatgpt.md",
+          "blob": "72aa71ea9f15193776794478299017d6cffeac3d"
+        }
+      ]
+    },
+    "gt.nine.local.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "inputKeys": [],
+      "source": "GZ573/577",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "no variable input: original two denominators",
+      "outputContract": "local polynomial samples/bounds",
+      "limits": "not actual moon latitude or absolute nine roads",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ573_速要月度符号竞争与逐日表闭合_chatgpt.js",
+          "blob": "71dce91ab0b6ba8e613cccc51e0949eaba08e1f7"
+        },
+        {
+          "path": "原始证据/GZ573_观天速要月度与九道分母原术_chatgpt.md",
+          "blob": "c4988dba9960ea23e70ea24d0d97d03eccbeb874"
+        },
+        {
+          "path": "实验/GZ577_五条史食近交门控与闰四月负控.py",
+          "blob": "8bb5309a030fed17edb1b7ef4faf28a36317d288"
+        },
+        {
+          "path": "原始证据/GZ577_五条史食及九道方向闰月原文_chatgpt.md",
+          "blob": "dab97f7d0cb7e86da9995f1be290d450b6ee00d1"
+        }
+      ]
+    },
+    "symbol.nayin.table.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "inputKeys": [],
+      "source": "GZ579; ziwei_gen.py NAYIN5",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "60 valid sexagenary addresses",
+      "outputContract": "element and old table value",
+      "limits": "five elements, not 30 name semantics",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ579_纳音五法闭式局与食分量纲竞争_chatgpt.js",
+          "blob": "714dd946d8ae3f9b43a3f1ffc82fb2506db1b812"
+        },
+        {
+          "path": "原始证据/GZ579_纳音五法与观天食分用分原术_chatgpt.md",
+          "blob": "72aa71ea9f15193776794478299017d6cffeac3d"
+        },
+        {
+          "path": "工具/传承引擎/ziwei_gen.py",
+          "blob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+        }
+      ]
+    },
+    "symbol.ziwei.bureau.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "inputKeys": [],
+      "source": "GZ579; ziwei_gen.py wuxing_ju",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "120 year-stem/branch fixed lattice",
+      "outputContract": "stem, element, bureau",
+      "limits": "regression only",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ579_纳音五法闭式局与食分量纲竞争_chatgpt.js",
+          "blob": "714dd946d8ae3f9b43a3f1ffc82fb2506db1b812"
+        },
+        {
+          "path": "原始证据/GZ579_纳音五法与观天食分用分原术_chatgpt.md",
+          "blob": "72aa71ea9f15193776794478299017d6cffeac3d"
+        },
+        {
+          "path": "工具/传承引擎/ziwei_gen.py",
+          "blob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+        }
+      ]
+    },
+    "symbol.ziwei.anchors.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "inputKeys": [],
+      "source": "GZ578; ziwei_gen.py an_ziwei",
+      "status": "CONDITIONAL_REUSE",
+      "implementation": "operators_v2.mjs",
+      "inputContract": "150 day/bureau combinations",
+      "outputContract": "ziwei branch and fourteen positions",
+      "limits": "regression only",
+      "sixDimensions": {
+        "decomposition": "MIGRATED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "REGISTERED_TYPED_ADAPTER",
+        "execution": "REGRESSION_RUN",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "SHARED_GRAPH"
+      },
+      "cachedRecords": 1,
+      "sources": [
+        {
+          "path": "实验/GZ578_五局十四主星与交食三差候选_chatgpt.js",
+          "blob": "4654887ebfd4ea4ccbf38f8cc81d57b120d8a0c0"
+        },
+        {
+          "path": "原始证据/GZ578_五局十四星与交食三差原术_chatgpt.md",
+          "blob": "29dc54eb95ac693f6ecd34faf97fcf0ecc320ab2"
+        },
+        {
+          "path": "工具/传承引擎/ziwei_gen.py",
+          "blob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
+        }
+      ]
     }
   },
-  "history": "Historical truth not accepted; old sign, original/1790 table, raw/small/whole J explicit; no default historical claim.",
+  "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",
   "unimplemented": [
-    "GT solar E and exact integer daily rates",
-    "GT civil injection and complete calendar",
-    "GT palace/lodge coordinates",
-    "GT nine roads",
-    "GT eclipse full local geometry",
-    "Ji Yuan and other calendar adapters"
+    "GT original exact integer daily rates and historical civil injection gate",
+    "GT absolute nine roads and full local eclipse (conditional source/clock ambiguity)",
+    "GT five physical planets in same native calendar at fixture (not available; separate modern external engine)",
+    "Ji Yuan new native operators not researched in migration",
+    "Global older candidate nodes not automatically semantically accepted"
   ],
   "parameterSets": {
     "raw": {
@@ -369,5 +1333,246 @@
   },
   "sourceIndex": "semantic_index.json",
   "inventory": "inventory/summary.json",
-  "activeGate": "migration_status.json"
+  "activeGate": "migration_status.json",
+  "defaultFixture": {
+    "js": [
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      112,
+      114,
+      116,
+      118,
+      120,
+      122,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      138,
+      140,
+      142,
+      144,
+      146,
+      148,
+      150,
+      152,
+      154,
+      156,
+      158,
+      160,
+      162,
+      164,
+      166,
+      168,
+      170,
+      172,
+      174,
+      176,
+      178,
+      180,
+      182,
+      184,
+      186,
+      188,
+      190,
+      192,
+      194,
+      196,
+      198,
+      200,
+      202,
+      204,
+      206,
+      208,
+      210,
+      212,
+      214,
+      216,
+      218,
+      220,
+      222,
+      224,
+      226,
+      228,
+      230,
+      232,
+      234,
+      236,
+      238,
+      240,
+      242,
+      244,
+      246,
+      248,
+      250,
+      252,
+      254,
+      256,
+      258,
+      260,
+      262,
+      264,
+      266,
+      268,
+      270,
+      272,
+      274,
+      276,
+      278,
+      280,
+      282,
+      284,
+      286,
+      288,
+      290,
+      292,
+      294,
+      296,
+      298,
+      300,
+      302,
+      304,
+      306,
+      308,
+      310,
+      312,
+      314,
+      316,
+      318,
+      320,
+      322,
+      324,
+      326,
+      328,
+      330,
+      332,
+      334,
+      336,
+      338,
+      340,
+      342,
+      344,
+      346,
+      348,
+      350,
+      352,
+      354,
+      356,
+      358,
+      360,
+      362,
+      364,
+      366,
+      368,
+      370,
+      372,
+      374,
+      376,
+      378,
+      380,
+      382,
+      384,
+      386,
+      388,
+      390,
+      392,
+      394,
+      396,
+      398,
+      400,
+      402,
+      404,
+      406,
+      408,
+      410,
+      412,
+      414,
+      416,
+      418,
+      420,
+      422,
+      424,
+      426,
+      428,
+      430,
+      432,
+      434,
+      436,
+      438,
+      440,
+      442,
+      444,
+      446,
+      448,
+      450,
+      452,
+      454,
+      456,
+      458,
+      460,
+      462,
+      464,
+      466,
+      468,
+      470,
+      472,
+      474,
+      476,
+      478,
+      480,
+      482,
+      484,
+      486,
+      488,
+      490,
+      492,
+      494,
+      496,
+      498,
+      500,
+      502,
+      504,
+      506,
+      508,
+      510,
+      512,
+      514,
+      516,
+      518,
+      520,
+      522,
+      524,
+      526,
+      528,
+      530,
+      532,
+      534,
+      536,
+      538,
+      540,
+      542,
+      544,
+      546
+    ],
+    "t": 883.2863154613466,
+    "yearStem": 0
+  },
+  "cacheShards": [
+    "cache_seed.json",
+    "cache_m02.json",
+    "cache_m02_variants.json"
+  ],
+  "externalRegistry": "external_registry.json",
+  "legacyRegistry": "legacy/summary.json",
+  "dataIndex": "existing_data_index.json",
+  "archiveIndex": "archive_index.json"
 }
