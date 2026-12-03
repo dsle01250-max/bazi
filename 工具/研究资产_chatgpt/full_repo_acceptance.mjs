@@ -33,9 +33,23 @@ try{
   const entries=git('ls-tree','-rz','--full-tree','HEAD').split('\0').filter(Boolean);
   const baseline=git('ls-tree','-rz','--full-tree','71931f60a8a1369cb6b4945e9077ccc806631b69').split('\0').filter(Boolean);
   assert.ok(entries.length>=12513);assert.equal(baseline.length,12513);
-  let missing=[];for(const row of entries){const p=row.slice(row.indexOf('\t')+1);try{fs.lstatSync(path.join(repo,p))}catch(e){missing.push(p)}}
-  assert.deepEqual(missing,[]);report.tracked=entries.length;report.baselineTracked=baseline.length;
-  fs.writeFileSync(path.join(out,'tracked-tree.txt'),entries.join('\n')+'\n');return {head:report.head,tracked:entries.length,baseline:baseline.length,missing:0,fullHistory:true};
+  const manifestPath=process.env.RESEARCH_CHECKOUT_MANIFEST;
+  const manifest=manifestPath?JSON.parse(fs.readFileSync(manifestPath,'utf8')):{mapped:[]};
+  if(manifestPath)assert.equal(manifest.head,report.head);
+  const mapped=new Map(manifest.mapped.map(m=>[m.path,m]));
+  let missing=[],mappedCount=0;
+  for(const row of entries){const tab=row.indexOf('\t'),p=row.slice(tab+1),[mode,type,blob]=row.slice(0,tab).split(' ');
+   let exists=true;try{fs.lstatSync(path.join(repo,p))}catch(e){exists=false}
+   if(exists){assert.ok(!mapped.has(p),'unexpected original for mapped '+p);continue}
+   if(!mapped.has(p)){missing.push(p);continue}
+   const m=mapped.get(p);assert.equal(type,'blob');assert.equal(m.blob,blob);assert.ok(p.split('/').some(s=>Buffer.byteLength(s)>255));assert.equal(git('hash-object',path.join(path.dirname(manifestPath),m.file)).trim(),blob);mappedCount++;
+  }
+  assert.deepEqual(missing,[]);assert.equal(mappedCount,mapped.size);
+  const skipped=git('ls-files','-t','-z').split('\0').filter(s=>s.startsWith('S ')).map(s=>s.slice(2)).sort();
+  assert.deepEqual(skipped,[...mapped.keys()].sort());
+  const objects=git('rev-list','--objects','--missing=print','HEAD').split('\n');assert.ok(!objects.some(s=>s.startsWith('?')),'missing Git objects');
+  report.tracked=entries.length;report.baselineTracked=baseline.length;report.checkout={originalPaths:entries.length-mappedCount,mappedPaths:mappedCount,missing:0,reachableObjects:objects.filter(Boolean).length,fullHistory:true,fullOriginalPathCheckout:mappedCount===0};
+  fs.writeFileSync(path.join(out,'tracked-tree.txt'),entries.join('\n')+'\n');return {head:report.head,tracked:entries.length,baseline:baseline.length,...report.checkout};
  });
  check('registry and all 51 seed hashes and dependency DAG',()=>{
   registry=read('registry.json');const registered=Object.keys(registry.operators).sort();assert.deepEqual(Object.keys(defs).sort(),registered);
@@ -69,11 +83,11 @@ try{
   artifact('GZ583-full-preflight-unreviewed',prep);
   report.preflight={head:report.head,metrics,uniquePaths:new Set(prep.matches.flatMap(x=>x.paths)).size,status:'SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED',sha256:sha256(fs.readFileSync(path.join(out,'GZ583-full-preflight-unreviewed.json'),'utf8'))};return report.preflight;
  });
- check('unreviewed preflight remains blocked',()=>{assert.ok(prep);const p=path.join(tmp,'unreviewed.json');json(p,prep);const request=prep.plan.request;return reject(['run','gt.node.compare.v1','raw','--allow-new','--reason',prep.plan.delta,'--publish','--preflight',p],/stale\/mismatched preflight|unreviewed|disposition/)});
+ check('unreviewed preflight remains blocked',()=>{assert.ok(prep);const p=path.join(tmp,'unreviewed.json');const unreviewed={...prep,plan:{...prep.plan,request:{operator:'gt.node.compare.v1',preset:'raw',params:{},input:{}},disposition:'NEW'}};json(p,unreviewed);return reject(['run','gt.node.compare.v1','raw','--allow-new','--reason',prep.plan.delta,'--publish','--preflight',p],/unreviewed\/extra search hits/)});
  check('no new published runs or tracked changes',()=>{assert.ok(before);assert.deepEqual(snapshotRuns(),before);assert.equal(git('status','--porcelain','--untracked-files=no').trim(),'');return {publishedBefore:before.length,publishedAfter:snapshotRuns().length}});
 }finally{
  report.passed=report.checks.filter(x=>x.status==='PASS').length;report.failed=report.checks.filter(x=>x.status==='FAIL').length;
  report.status=report.failed===0?'PASS':'FAIL';artifact('acceptance-report',report);
- console.log('ACCEPTANCE_SUMMARY '+JSON.stringify({head:report.head,status:report.status,passed:report.passed,failed:report.failed,tracked:report.tracked,baselineTracked:report.baselineTracked,preflight:report.preflight,failedChecks:report.checks.filter(x=>x.status==='FAIL')}));
+ console.log('ACCEPTANCE_SUMMARY '+JSON.stringify({head:report.head,status:report.status,passed:report.passed,failed:report.failed,tracked:report.tracked,baselineTracked:report.baselineTracked,checkout:report.checkout,preflight:report.preflight,failedChecks:report.checks.filter(x=>x.status==='FAIL')}));
  fs.rmSync(tmp,{recursive:true,force:true});if(report.failed)process.exitCode=1;
 }

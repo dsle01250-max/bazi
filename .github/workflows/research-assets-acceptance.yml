@@ -11,16 +11,59 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          lfs: false
-          persist-credentials: false
+      - name: Full Git object fetch and lossless long-path checkout
+        shell: bash
+        env:
+          GH_CHECKOUT_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/research-acceptance"
+          git init -q .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          auth=$(printf 'x-access-token:%s' "$GH_CHECKOUT_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" fetch --no-tags origin "$GITHUB_SHA"
+          unset auth GH_CHECKOUT_TOKEN
+          git update-ref refs/heads/ci-snapshot "$GITHUB_SHA"
+          git symbolic-ref HEAD refs/heads/ci-snapshot
+          python3 - <<'PY'
+          import os, subprocess, pathlib, hashlib, json
+          def git(*args, data=None):
+              return subprocess.check_output(['git', *args], input=data)
+          out = pathlib.Path(os.environ['RUNNER_TEMP']) / 'research-acceptance'
+          entries = git('ls-tree','-rz','--full-tree','HEAD').split(b'\0')
+          mapped = []
+          def escape(p):
+              return ''.join('\\'+c if c in '\\*?[]' else c for c in p)
+          for row in filter(None, entries):
+              meta, raw = row.split(b'\t',1)
+              mode, kind, blob = meta.decode().split()
+              if not any(len(part)>255 for part in raw.split(b'/')):
+                  continue
+              p=raw.decode('utf-8')
+              if kind!='blob':
+                  raise RuntimeError('long nonblob path: '+p)
+              content=git('cat-file','blob',blob)
+              f='long-paths/'+hashlib.sha256(raw).hexdigest()+'.blob'
+              target=out/f
+              target.parent.mkdir(parents=True,exist_ok=True)
+              target.write_bytes(content)
+              assert git('hash-object',str(target)).decode().strip()==blob
+              mapped.append({'path':p,'blob':blob,'file':f,'bytes':len(content),'maxComponentBytes':max(map(len,raw.split(b'/')))})
+          (out/'checkout-manifest.json').write_text(json.dumps({'head':os.environ['GITHUB_SHA'],'mapped':mapped,'tracked':len(list(filter(None,entries)))},ensure_ascii=False,indent=2)+'\n')
+          if mapped:
+              patterns='/*\n'+''.join('!/'+escape(m['path'])+'\n' for m in mapped)
+              subprocess.run(['git','sparse-checkout','set','--no-cone','--stdin'],input=patterns.encode(),check=True)
+          subprocess.run(['git','reset','--hard','HEAD'],check=True)
+          print('CHECKOUT_MANIFEST '+json.dumps({'tracked':len(list(filter(None,entries))),'mapped':mapped},ensure_ascii=False))
+          PY
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Full repository CLI, literal search and lifecycle audit
         shell: bash
+        env:
+          RESEARCH_CHECKOUT_MANIFEST: ${{ runner.temp }}/research-acceptance/checkout-manifest.json
         run: node '工具/研究资产_chatgpt/full_repo_acceptance.mjs' "$RUNNER_TEMP/research-acceptance"
       - name: Preserve all results and complete search paths
         if: always()
