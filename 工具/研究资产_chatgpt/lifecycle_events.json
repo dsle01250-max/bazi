@@ -937,5 +937,96 @@
         "sha256": "3445bc3b6e91ff85f981db9d1fafc7d0e5386bad71fd34d45d9be4044bb5aa7f"
       }
     ]
+  },
+  {
+    "id": "mingtian.moon.finite-difference-fingerprint@1",
+    "claimId": "mingtian.moon.finite-difference-fingerprint",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "明天原载迟疾角二次式的一日有限差分近似原载衰差，由原F与m反推127/739皆近整吻合，非瞬时导数",
+    "scope": "E1静态源表代数、E2电子文本；首象未越界未量化，非历史生成方向或传播证明",
+    "discriminator": "127.0039706952与739.0369331463；6完整日步最大差<.000102古度",
+    "reason": "原载常数无拟合内部闭合",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_唐宋损益递推与明天有限差分原术_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "2b5822e46894cd527563c7335a7e65cdd5991e8fa5ce0088e90c7f3034c4c20b"
+      },
+      {
+        "path": "原始证据/GZ583_唐宋四历首四分段时间积对照_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "bd8e7a4f9569746cd66c1eab7a854efba159479852977dd66099ee9a380437ac"
+      },
+      {
+        "path": "原始证据/GZ583_明天有限差分及唐宋首象实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "b6ac92fe54e113f2e8f59674d2a2193145c15cc4b362f5f251a792483f694279"
+      },
+      {
+        "path": "实验/GZ583_明天月行有限差分与唐宋首象静态对照_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "108367b7b755fed65abee50ad49a661391c3555e696aa7d46f76d30cd5345983"
+      }
+    ]
+  },
+  {
+    "id": "tang-song.moon.table-vs-interpolation@1",
+    "claimId": "tang-song.moon.table-vs-interpolation",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "大衍宣明存在邻率/率差/时间复合修正与简单比例另路，崇天四七日比例；运行插值不等于制表母函数",
+    "scope": "E2电子原文接口，未唯一解码前少分支，未定传承",
+    "discriminator": "新唐书28上L306/308，高丽史50 L588–591，宋史72 L327",
+    "reason": "防止从插值次数倒推制表次数",
+    "levels": [
+      "E2"
+    ],
+    "dependsOn": [],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_唐宋损益递推与明天有限差分原术_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "2b5822e46894cd527563c7335a7e65cdd5991e8fa5ce0088e90c7f3034c4c20b"
+      },
+      {
+        "path": "原始证据/GZ583_唐宋四历首四分段时间积对照_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "bd8e7a4f9569746cd66c1eab7a854efba159479852977dd66099ee9a380437ac"
+      },
+      {
+        "path": "原始证据/GZ583_明天有限差分及唐宋首象实际输出_chatgpt.json",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "b6ac92fe54e113f2e8f59674d2a2193145c15cc4b362f5f251a792483f694279"
+      },
+      {
+        "path": "实验/GZ583_明天月行有限差分与唐宋首象静态对照_chatgpt.js",
+        "role": "experiment",
+        "rev": null,
+        "sha256": "108367b7b755fed65abee50ad49a661391c3555e696aa7d46f76d30cd5345983"
+      }
+    ]
   }
 ]

@@ -26,7 +26,9 @@
     "jiyuan.moon.daily-table-contract": "jiyuan.moon.daily-table-contract@1",
     "jiyuan.moon.two-emendations": "jiyuan.moon.two-emendations@1",
     "jiyuan.moon.fixed-sine-exact-table": "jiyuan.moon.fixed-sine-exact-table@1",
-    "jiyuan.moon.normalized-polynomial-shape": "jiyuan.moon.normalized-polynomial-shape@1"
+    "jiyuan.moon.normalized-polynomial-shape": "jiyuan.moon.normalized-polynomial-shape@1",
+    "mingtian.moon.finite-difference-fingerprint": "mingtian.moon.finite-difference-fingerprint@1",
+    "tang-song.moon.table-vs-interpolation": "tang-song.moon.table-vs-interpolation@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -489,6 +491,41 @@
       "dependsOn": [
         "jiyuan.moon.daily-table-contract@1"
       ]
+    },
+    {
+      "id": "mingtian.moon.finite-difference-fingerprint@1",
+      "status": "SUPPORTED",
+      "statement": "明天原载迟疾角二次式的一日有限差分近似原载衰差，由原F与m反推127/739皆近整吻合，非瞬时导数",
+      "scope": "E1静态源表代数、E2电子文本；首象未越界未量化，非历史生成方向或传播证明",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_唐宋损益递推与明天有限差分原术_chatgpt.md",
+        "原始证据/GZ583_唐宋四历首四分段时间积对照_chatgpt.json",
+        "原始证据/GZ583_明天有限差分及唐宋首象实际输出_chatgpt.json",
+        "实验/GZ583_明天月行有限差分与唐宋首象静态对照_chatgpt.js"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "tang-song.moon.table-vs-interpolation@1",
+      "status": "SUPPORTED",
+      "statement": "大衍宣明存在邻率/率差/时间复合修正与简单比例另路，崇天四七日比例；运行插值不等于制表母函数",
+      "scope": "E2电子原文接口，未唯一解码前少分支，未定传承",
+      "levels": [
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_唐宋损益递推与明天有限差分原术_chatgpt.md",
+        "原始证据/GZ583_唐宋四历首四分段时间积对照_chatgpt.json",
+        "原始证据/GZ583_明天有限差分及唐宋首象实际输出_chatgpt.json",
+        "实验/GZ583_明天月行有限差分与唐宋首象静态对照_chatgpt.js"
+      ],
+      "dependsOn": []
     }
   ]
 }
