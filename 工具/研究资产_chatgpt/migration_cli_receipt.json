@@ -1,0 +1,87 @@
+{
+  "scope": "actual final committed source executed in V8 with an in-memory fixture filesystem; not standalone Node disk/CI",
+  "sourceBlobs": {
+    "core.mjs": "bb3a881d8c81a2b6b8cf8ca188f0941f2c708634",
+    "operators_v2.mjs": "d4fee92f2881f76c6141d696687a421985c237a8",
+    "cli.mjs": "d7b57b565beb96921d0cabd7b531bc76023e2cce",
+    "registry.json": "49f3735106b1175d403bfe06282af7173a3d28d2",
+    "cache_seed.json": "f2ac98a489a4e55c05ac63e62fc16e8dde2e7412",
+    "cache_m02.json": "ba5c51710df410541937bec6c12ff580e17138d0",
+    "cache_m02_variants.json": "a90ec90d25012734af2b195439a33bc91951dfc3",
+    "archive_index.json": "0b5c4c85874e7a8777075f2a9bd661bb906f7a5c",
+    "archive/GZ565.json": "7c72c86f8047c8cad32af4b57c4830895dd3eb31",
+    "archive/GZ565.syntaxfix.json": "f557aca5735aca5c1aa198c2678409cde8591d9a",
+    "migration_status.json": "2d33b20672efddcbee639f0de93f1a11527f4dfa"
+  },
+  "checks": [
+    {
+      "name": "final CLI current chart reuse",
+      "pass": true
+    },
+    {
+      "name": "final CLI next chart reuse",
+      "pass": true
+    },
+    {
+      "name": "CLI same physical angles after leap policy",
+      "pass": true
+    },
+    {
+      "name": "old raw cached plan",
+      "pass": true
+    },
+    {
+      "name": "prior small seed",
+      "pass": true
+    },
+    {
+      "name": "prior whole seed",
+      "pass": true
+    },
+    {
+      "name": "invalid raw palace projection blocked",
+      "pass": true
+    },
+    {
+      "name": "unknown parameter blocked",
+      "pass": true
+    },
+    {
+      "name": "empty plan blocks",
+      "pass": true
+    },
+    {
+      "name": "syntaxfix archive hash",
+      "pass": true
+    },
+    {
+      "name": "original failed archive remains failed",
+      "pass": true
+    },
+    {
+      "name": "no new writes in lookup-only fixtures",
+      "pass": true
+    },
+    {
+      "name": "all 51 result/signature hashes and DAG references",
+      "pass": true
+    }
+  ],
+  "cacheCount": 51,
+  "writes": 0,
+  "chart": {
+    "currentKey": "bec8e4e8f3517db904cd710b85a2c5ad3f4a4637a9ac6a917cfbb41281f6a138",
+    "nextKey": "ce24074e3788cc8edce1d139c97bac029c26a175867d3dbef99783601ccc8ef0",
+    "physical": {
+      "sun": 9,
+      "moon": 9,
+      "angles": {
+        "t": 883.2863154613466,
+        "sun": 154.05802341024264,
+        "moon": 154.3798993598723,
+        "units": "ancient degrees relative to conditional winter anchor"
+      }
+    }
+  },
+  "note": "import/export and import.meta only replaced by harness plumbing; same calculation and CLI main. No new ephemeris."
+}
