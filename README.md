@@ -9,8 +9,9 @@
 - [Claude 工作分支](https://github.com/dsle01250-max/bazi/tree/claude-a/work) 保存独立校勘与复核。[Codex 工作分支](https://github.com/dsle01250-max/bazi/tree/codex/work) 保存早期独立工件。[PR](https://github.com/dsle01250-max/bazi/pulls)承载待复核修改。
 - [默认分支 `main`](https://github.com/dsle01250-max/bazi/tree/main) 保存独立同步和历法补证。看 GitHub 首页时，先确认当前分支。
 
-## 当前强制任务：研究资产迁移（2026-12-03）
-**先完成复用基础设施，GZ583 HOLD。** ChatGPT研究分支先读取[活动门禁](工具/研究资产_chatgpt/migration_status.json)、[研究资产入口](工具/研究资产_chatgpt/README.md)及[迁移接续](凭证/研究资产迁移接续_chatgpt.md)，再读历史GZ凭证；历史研究快照不删除。Node 22+：`node 工具/研究资产_chatgpt/cli.mjs gate`，退出2代表暂停新GZ；`lookup`/`search`定位旧成果，`run`默认只复用已有结果。未闭模块继续迁移，不能绕开门禁重复生成天文真值。
+## 当前强制规则：资产复用与研究预检（2026-12-03）
+
+**当前主线 M01–M05 已按释放条件验收，GZ583 READY_AFTER_MANDATORY_PREFLIGHT。** 先读取[活动门禁](工具/研究资产_chatgpt/migration_status.json)、[研究资产入口](工具/研究资产_chatgpt/README.md)、[迁移验收报告](研究整理/研究资产迁移验收_chatgpt.md)及[迁移接续](凭证/研究资产迁移接续_chatgpt.md)，再读历史GZ凭证。新研究须先查既有算子、参数、数据及结果；同签名直接复用，不得重算。新运行须说明实际增量并保存签名结果。当前释放不等于全仓历史语义审定；未保存逐行数据、九道、完整地方交食、古盘等仍有明确缺口。Node 22+：`node 工具/研究资产_chatgpt/cli.mjs gate` 查看状态，`preflight 纪元` 执行查询预检，`run` 默认只读取缓存。不得将查询通过误作新计算授权。
 
 ## 接续 ChatGPT 的 GZ 研究
 
