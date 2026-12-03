@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "recorded": "2026-12-03",
+  "testedHead": "074c55320b8832020d0d10a361478ec6ede0e312",
+  "workflow": {
+    "runId": 47096793690,
+    "jobId": 144219787512,
+    "conclusion": "success",
+    "url": "https://github.com/dsle01250-max/bazi/actions/runs/47096793690"
+  },
+  "failedFirstRun": {
+    "head": "8e854e40862fdcf616e74afcab3138d6b85cc3a3",
+    "runId": 47096325719,
+    "jobId": 144218146715,
+    "conclusion": "failure",
+    "cause": "Linux NAME_MAX: 285-byte filename; historical blob preserved"
+  },
+  "summary": {
+    "head": "074c55320b8832020d0d10a361478ec6ede0e312",
+    "status": "PASS",
+    "passed": 23,
+    "failed": 0,
+    "tracked": 12600,
+    "baselineTracked": 12513,
+    "checkout": {
+      "originalPaths": 12599,
+      "mappedPaths": 1,
+      "missing": 0,
+      "reachableObjects": 41583,
+      "fullHistory": true,
+      "fullOriginalPathCheckout": false
+    },
+    "preflight": {
+      "head": "074c55320b8832020d0d10a361478ec6ede0e312",
+      "metrics": [
+        {
+          "keyword": "纪元",
+          "textHits": 319,
+          "pathHits": 50,
+          "union": 331
+        },
+        {
+          "keyword": "紀元",
+          "textHits": 11,
+          "pathHits": 0,
+          "union": 11
+        },
+        {
+          "keyword": "正交",
+          "textHits": 262,
+          "pathHits": 52,
+          "union": 277
+        },
+        {
+          "keyword": "5453",
+          "textHits": 136,
+          "pathHits": 0,
+          "union": 136
+        },
+        {
+          "keyword": "五千四百五十三",
+          "textHits": 2,
+          "pathHits": 0,
+          "union": 2
+        },
+        {
+          "keyword": "交终度",
+          "textHits": 22,
+          "pathHits": 1,
+          "union": 22
+        },
+        {
+          "keyword": "交終度",
+          "textHits": 1,
+          "pathHits": 0,
+          "union": 1
+        },
+        {
+          "keyword": "324/4127",
+          "textHits": 9,
+          "pathHits": 0,
+          "union": 9
+        },
+        {
+          "keyword": "jiyuan",
+          "textHits": 22,
+          "pathHits": 0,
+          "union": 22
+        }
+      ],
+      "uniquePaths": 680,
+      "status": "SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED",
+      "sha256": "4301cfcc8562abf969e81bc482b58896afd3322956b0bfe7acb85d41bc1d87f0"
+    },
+    "failedChecks": []
+  },
+  "checkoutManifest": {
+    "tracked": 12600,
+    "mapped": [
+      {
+        "path": "备忘/增量备忘_20260622_孔庆典博论第八章结语深读_十月太阳历(西羌)vs火历(东夷)两大母体_绝地天通=禁两历混用_★干支起源假说天干=十月历月名地支=火历月名_司令土18日源典=72天节塞90天季差18归土_串陈久金地基_Claude-A.md",
+        "blob": "021ed8788437fee895fa84a01e7c89376f59d929",
+        "file": "long-paths/f28a9afbbd3b9b983e05259f531c38b3f643b62f1cc7735561f9f3ede1eeff52.blob",
+        "bytes": 14853,
+        "maxComponentBytes": 285
+      }
+    ]
+  },
+  "passedChecks": [
+    "complete checkout identity and tracked tree",
+    "registry and all 51 seed hashes and dependency DAG",
+    "real lifecycle selftest",
+    "lifecycle audit committed prefix and evidence",
+    "gate and registry CLI",
+    "cache-only conditional chart current",
+    "cache-only conditional chart next",
+    "leap policy leaves physical chart positions unchanged",
+    "cached node comparison raw",
+    "cached node comparison small",
+    "cached node comparison whole",
+    "cached node comparison old",
+    "cached-only miss refuses execution",
+    "unknown parameter refused",
+    "new execution without publish refused",
+    "new execution without reviewed preflight refused",
+    "all archived results hashes and failed archive retained",
+    "lookup and lifecycle search actual indexes",
+    "data index lookup",
+    "legacy textsearch and preflight CLI",
+    "full repository literal text/path prepare and independent Git comparison",
+    "unreviewed preflight remains blocked",
+    "no new published runs or tracked changes"
+  ],
+  "artifact": {
+    "id": 15713132874,
+    "name": "research-acceptance-074c55320b8832020d0d10a361478ec6ede0e312",
+    "sizeBytes": 591825,
+    "digest": "sha256:5988084ff4890f27a453af259480b1ee8c9abbb9c4c4a1c1acb3ec8ee04ae3cb",
+    "expiresAt": "2027-03-03T11:31:42Z",
+    "runUrl": "https://github.com/dsle01250-max/bazi/actions/runs/47096793690"
+  },
+  "scope": "actual GitHub Actions full Git object fetch, lossless one-path map, Node CLI and lifecycle; all available tracked text git grep, no new historical computation; no full legacy Python engine validation",
+  "next": "review 680 union paths and reproduce prepare against the intended execution HEAD; no new run authorization"
+}

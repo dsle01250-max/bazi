@@ -37,10 +37,21 @@
     ],
     "cacheIntegrity": "51/51 signatures, result hashes, dependency keys validated",
     "conditionalChartReuse": "current/next both cached; identical physical angles; change leapPolicy only 3 consumers",
-    "sourceInventoryLookupBug": "fixed and rerun against actual index"
+    "sourceInventoryLookupBug": "fixed and rerun against actual index",
+    "fullRepoAcceptance": {
+      "status": "PASS",
+      "testedHead": "074c55320b8832020d0d10a361478ec6ede0e312",
+      "tests": 23,
+      "tracked": 12600,
+      "reachableObjects": 41583,
+      "originalPaths": 12599,
+      "mappedPaths": 1,
+      "missing": 0,
+      "preflightUniquePaths": 680
+    }
   },
   "open": [],
-  "next": "GZ583：先查已有纪元历/正交/月度（尤其GZ366及旧台账、全库文本/路径、既有数据）；列已存ID/版本/已知结果和真正新增差异；只执行此前未算且必要的前置。禁止重建已存观天/崇天数列。",
+  "next": "GZ583：全仓真实检索已完成（验收HEAD去重680路径），先审核命中及已有纪元历/正交/月度资产，记录稳定ID/版本/数据合同、REUSE/RELATED/IRRELEVANT及真正新增差异；新执行必须在实际HEAD重做prepare和审核，禁止重算已有数列。",
   "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -55,7 +66,8 @@
     "Legacy candidate edges remain separate from executable hard dependencies; external engines require pinned source/package environment; do not mix modern and historical frames",
     "No blanket release of history or old ledger; re-review only relevant legacy nodes on demand, with no duplication of fixed data",
     "Claim versions append-only; support/refutation/correction and scope/evidence explicit; stale dependencies transitively marked; all new run result keys indexed before next new run",
-    "New CLI calculation requires reviewed full tracked text/path prepare at current HEAD, exact request/delta, and publish; incomplete or unresolved preflight BLOCKED"
+    "New CLI calculation requires reviewed full tracked text/path prepare at current HEAD, exact request/delta, and publish; incomplete or unresolved preflight BLOCKED",
+    "Research branch push triggers real full-repository Git object/CLI acceptance CI; receipts pin tested HEAD, actual run conclusion and artifact hashes; full search is not semantic review or new-run authorization."
   ],
   "stages": [
     {
@@ -112,24 +124,35 @@
     },
     {
       "id": "B06",
-      "status": "LOCAL_RUNTIME_UNVERIFIED",
-      "scope": "本轮实际V8原源码与内存fixture FS/模拟Git调用；最终Node CLI磁盘全量checkout/CI NOT_RUN，Python旧引擎ephem/lunardate在本环境缺失、gateway未实跑；旧引擎不可默认为当前可运行"
+      "status": "NODE_CLI_CI_ACCEPTED_LEGACY_PYTHON_UNVERIFIED",
+      "scope": "实际远端GitHub Actions 47096793690：完整Git对象、12599原路径+1无损映射、Node CLI/生命周期/检索23/23，固定已验HEAD见full_repo_acceptance_receipt.json；Python旧引擎ephem/lunardate及gateway仍未实跑，旧引擎不可默认为可运行。"
     }
   ],
   "lifecycle": {
-    "status": "IMPLEMENTED_PURE_AND_DISK_FIXTURE_TESTED_FULL_REPO_UNVERIFIED",
+    "status": "FULL_REPO_GIT_OBJECT_CLI_CI_PASS",
     "events": "工具/研究资产_chatgpt/lifecycle_events.json",
     "index": "工具/研究资产_chatgpt/lifecycle_index.json",
     "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
     "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
     "activeRound": "GZ583",
-    "preflight": "PARTIAL_PREFLIGHT",
+    "preflight": "SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED",
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
     "eventCount": 4,
     "sourceReview": "GZ583 宋史79/80 电子原文三类入交校正及交终分/度参数；未实算",
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
-    "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json"
+    "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
+    "fullRepoReceipt": "工具/研究资产_chatgpt/full_repo_acceptance_receipt.json",
+    "fullRepoTestedHead": "074c55320b8832020d0d10a361478ec6ede0e312",
+    "fullRepoCI": {
+      "runId": 47096793690,
+      "jobId": 144219787512,
+      "passed": 23,
+      "failed": 0,
+      "tracked": 12600,
+      "missing": 0,
+      "mappedPaths": 1
+    }
   }
 }

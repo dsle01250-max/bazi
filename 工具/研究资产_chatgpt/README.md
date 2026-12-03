@@ -49,3 +49,6 @@ node 工具/研究资产_chatgpt/cli.mjs lifecycle-audit HEAD
 新运行未入台账则下一次新运行BLOCKED；旧缓存只读不变。V8纯函数测试已实际执行，Node全仓CLI/CI未实跑。
 
 持久回归：`node 工具/研究资产_chatgpt/lifecycle_selftest.mjs`；实际磁盘fixture 15/15，详细见 lifecycle_disk_fixture_receipt.json。GZ583全文预检计划见 ../../凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json；仍UNDECIDED，不能当新运行授权。
+
+## 真实全仓验收（2026-12-03）
+GitHub Actions push 工作流 .github/workflows/research-assets-acceptance.yml 在研究分支自动执行 full_repo_acceptance.mjs。实际验收 23/23 PASS，固定HEAD 074c55320b8832020d0d10a361478ec6ede0e312，Run 47096793690；见 full_repo_acceptance_receipt.json。完整Git对象、12599原路径+1无损映射、0缺失。GZ583全文检索已完成但未审核（680路径），后续须针对实际执行HEAD重新prepare并逐路径审查。旧Python引擎及全库历史语义仍未验收；上述旧“全仓CI未实跑”说明保留作历史，现由本节覆盖。
