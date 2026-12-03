@@ -9,7 +9,9 @@
     "jiyuan.node.period-transcription": "jiyuan.node.period-transcription@2",
     "jiyuan.node.time-angle-bridge": "jiyuan.node.time-angle-bridge@1",
     "cross.node.geometry-time-synchrony": "cross.node.geometry-time-synchrony@1",
-    "jiyuan.node.eclipse-ratio-control": "jiyuan.node.eclipse-ratio-control@1"
+    "jiyuan.node.eclipse-ratio-control": "jiyuan.node.eclipse-ratio-control@1",
+    "song.node.anchor-family": "song.node.anchor-family@1",
+    "jiyuan.node.reanchor-consistency": "jiyuan.node.reanchor-consistency@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -165,6 +167,40 @@
         "研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md"
       ],
       "dependsOn": []
+    },
+    {
+      "id": "song.node.anchor-family@1",
+      "status": "SUPPORTED",
+      "statement": "所核崇天/观天以正交时太阳度为九道前置，明天以积月交初角生成角接口，纪元以距经朔月行角度初锚和交终度递推；三族不能只换参数即等同",
+      "scope": "宋史72/75/77/79电子原术；明天L214差量及纪元L488日月度语义尚待裁；非独立古盘或传播验证",
+      "levels": [
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_四历正交接口分型与重锚闭合条件_chatgpt.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.longitude-interface@1"
+      ]
+    },
+    {
+      "id": "jiyuan.node.reanchor-consistency@1",
+      "status": "CANDIDATE",
+      "statement": "在同一均日坐标及无逐级量化条件下，经朔重锚与原交终度递推残差可分离为时间角桥、朔间均日差及交终度三个项",
+      "scope": "纯符号候选；跨朔同事件为反事实检验；尚未全仓语义查重或新数值运行，原分秒截位/跨岁原点另处理",
+      "levels": [
+        "NONE"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_四历正交接口分型与重锚闭合条件_chatgpt.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.longitude-interface@1",
+        "jiyuan.node.time-angle-bridge@1",
+        "jiyuan.node.period-transcription@2"
+      ]
     }
   ]
 }

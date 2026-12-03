@@ -324,5 +324,65 @@
       "1097d92ca15f8ffd9ed675cd144970e3437ef585",
       "15f32c987ca0d164c05fe5a8352ccb5b3a27e112"
     ]
+  },
+  {
+    "id": "song.node.anchor-family@1",
+    "claimId": "song.node.anchor-family",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "所核崇天/观天以正交时太阳度为九道前置，明天以积月交初角生成角接口，纪元以距经朔月行角度初锚和交终度递推；三族不能只换参数即等同",
+    "scope": "宋史72/75/77/79电子原术；明天L214差量及纪元L488日月度语义尚待裁；非独立古盘或传播验证",
+    "discriminator": "72 L333–341、75 L214/271、77 L411–419、79 L475–488",
+    "reason": "跨历逐步骤比较，保留差异而不拟合",
+    "levels": [
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.node.longitude-interface@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_四历正交接口分型与重锚闭合条件_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "7b36e2b3eee617585ea7feb18b8e162131ef35d3828a1cc58094abd0ba0cfc9d"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.node.reanchor-consistency@1",
+    "claimId": "jiyuan.node.reanchor-consistency",
+    "version": 1,
+    "prev": null,
+    "action": "PROPOSE",
+    "status": "CANDIDATE",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "在同一均日坐标及无逐级量化条件下，经朔重锚与原交终度递推残差可分离为时间角桥、朔间均日差及交终度三个项",
+    "scope": "纯符号候选；跨朔同事件为反事实检验；尚未全仓语义查重或新数值运行，原分秒截位/跨岁原点另处理",
+    "discriminator": "R=[vP+(1−v)kS−Jdeg] mod C；若均日差非kS，用实际中积差替换；同事件重锚比较(1−v)ΔM mod C",
+    "reason": "将既有63L角桥、GZ531尺度与79 L482初锚/次交分离，登记可检验的新差异，不重跑旧数据",
+    "levels": [
+      "NONE"
+    ],
+    "dependsOn": [
+      "jiyuan.node.longitude-interface@1",
+      "jiyuan.node.time-angle-bridge@1",
+      "jiyuan.node.period-transcription@2"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_四历正交接口分型与重锚闭合条件_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "7b36e2b3eee617585ea7feb18b8e162131ef35d3828a1cc58094abd0ba0cfc9d"
+      }
+    ]
   }
 ]

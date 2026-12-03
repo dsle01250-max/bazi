@@ -64,7 +64,7 @@
     }
   },
   "open": [],
-  "next": "GZ583：先读永久清单、增量与首批10工件语义裁决，继续余项候选审核；62L/63L/64L/65L/118L已有成果复用，旧63L交终分.88→.088勘误，日法不变，绝对相位待复验。只在实际HEAD完成审核并授权后计算新增卷79正交月度初锚/交终度递推。",
+  "next": "GZ583：四历正交接口分型已登记E2，重锚残差候选待全库合同审核；687候选已核22、未核665。继续核5453/交终度高相关旧成果；复用既有经朔、C=Y+r、朏朒/纬差、65L/111L/133L边界；完整审核后才执行正交初锚与递推差，E4/E5不升。",
   "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -153,7 +153,7 @@
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
-    "eventCount": 10,
+    "eventCount": 12,
     "sourceReview": "GZ583 宋史79/80 电子原文三类入交校正及交终分/度参数；未实算",
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
     "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
@@ -181,24 +181,33 @@
     },
     "engineeringClosure": "工具/研究资产_chatgpt/acceptance/engineering_closure_a03d601c.json",
     "permanentSearchInventoryLatest": {
-      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_a03d601c.json",
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_f50cc857.json",
       "base": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
-      "head": "a03d601cdc4b7453d49d020cd206a036cba714e2",
-      "paths": 683,
-      "blobs": 676,
-      "baselineDelta": 97,
-      "fullInventorySha256": "21661428766c49146b8d8c251310bd1bf876a4c099ad9b4a226595dce510fb30",
+      "head": "f50cc857be447c5deb0452b67c4134906288b3c7",
+      "paths": 687,
+      "blobs": 680,
+      "baselineDelta": 102,
+      "fullInventorySha256": "f727561c15e048d60867f40040f07fbe6e0d6f6d85b44d5f0fcb456083fde04f",
       "review": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
     },
     "legacyRuntimeReceipt": "工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json",
     "partialReview": {
-      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v1.json",
-      "reviewedPaths": 10,
-      "unreviewedPaths": 673,
-      "reviewedUniqueBlobs": 10,
-      "unreviewedUniqueBlobs": 666,
-      "snapshotHead": "a03d601cdc4b7453d49d020cd206a036cba714e2",
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v2.json",
+      "reviewedPaths": 22,
+      "unreviewedPaths": 665,
+      "reviewedUniqueBlobs": 22,
+      "unreviewedUniqueBlobs": 658,
+      "snapshotHead": "f50cc857be447c5deb0452b67c4134906288b3c7",
       "status": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
+    },
+    "latestResearch": {
+      "report": "研究整理/GZ583_正交四历分型与重锚判别增量_chatgpt.md",
+      "evidence": "原始证据/GZ583_四历正交接口分型与重锚闭合条件_chatgpt.md",
+      "newClaims": [
+        "song.node.anchor-family@1",
+        "jiyuan.node.reanchor-consistency@1"
+      ],
+      "status": "SOURCE_REVIEW_AND_SYMBOLIC_PREREGISTRATION_ONLY"
     }
   }
 }
