@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "GZ507.interfaces": 106,
+    "GZ509.nodes": 363,
+    "GZ509.edges": 118,
+    "GZ510.connections": 299,
+    "GZ510.atoms": 92
+  },
+  "sources": [
+    {
+      "group": "GZ507.interfaces",
+      "path": "问题树/GZ507_全体系转换接口审计矩阵_chatgpt.csv",
+      "blob": "95b588408a108f374397546fb97099b09d738ef2",
+      "rows": 106
+    },
+    {
+      "group": "GZ509.nodes",
+      "path": "问题树/GZ509_节点六维验收台账_chatgpt.csv",
+      "blob": "89773e2e7e32fd860f190abd8920b341bada0f61",
+      "rows": 363
+    },
+    {
+      "group": "GZ509.edges",
+      "path": "问题树/GZ509_依赖边待审台账_chatgpt.csv",
+      "blob": "874f7fb869bcf37639d23cddc639a438ffd19f3a",
+      "rows": 118
+    },
+    {
+      "group": "GZ510.connections",
+      "path": "问题树/GZ510_分支与共享算子候选连接_chatgpt.csv",
+      "blob": "ca413fcc0c384b08d65787160ed6f994845392d1",
+      "rows": 299
+    },
+    {
+      "group": "GZ510.atoms",
+      "path": "问题树/GZ510_跨分支增量原子候选及六维验收_chatgpt.csv",
+      "blob": "089c9226b9957468c7cb5e9ad3da28d68853a791",
+      "rows": 92
+    }
+  ],
+  "total": 978,
+  "relatedOperatorRows": 68,
+  "edgeEndpoints": {
+    "total": 118,
+    "resolved": 118,
+    "unresolved": []
+  },
+  "contract": "Historical rows are immutable candidate evidence; no legacy six-dimension status promoted, edges never become hard dependencies automatically. Related operators are lookup pointers not proven equivalences."
+}
