@@ -1,0 +1,153 @@
+{
+  "rows": [
+    {
+      "n": 5,
+      "enumerated": 31,
+      "worst": {
+        "trunc": 4,
+        "last": 3.2,
+        "front": 1.2,
+        "floor": 0.8,
+        "nearest": 0.4
+      },
+      "hist": {
+        "truncClosed": 1,
+        "nearestDailyClosed": 1
+      },
+      "maxOptimalCount": 1,
+      "example": null
+    },
+    {
+      "n": 6,
+      "enumerated": 63,
+      "worst": {
+        "trunc": 5,
+        "last": 4.166666666666667,
+        "front": 1.5,
+        "floor": 0.8333333333333334,
+        "nearest": 0.5
+      },
+      "hist": {
+        "truncClosed": 1,
+        "nearestDailyClosed": 1
+      },
+      "maxOptimalCount": 8,
+      "example": null
+    },
+    {
+      "n": 7,
+      "enumerated": 127,
+      "worst": {
+        "trunc": 6,
+        "last": 5.142857142857143,
+        "front": 1.7142857142857142,
+        "floor": 0.8571428571428571,
+        "nearest": 0.42857142857142855
+      },
+      "hist": {
+        "truncClosed": 1,
+        "nearestDailyClosed": 1
+      },
+      "maxOptimalCount": 1,
+      "example": null
+    },
+    {
+      "n": 8,
+      "enumerated": 255,
+      "worst": {
+        "trunc": 7,
+        "last": 6.125,
+        "front": 2,
+        "floor": 0.875,
+        "nearest": 0.5
+      },
+      "hist": {
+        "truncClosed": 1,
+        "nearestDailyClosed": 1
+      },
+      "maxOptimalCount": 16,
+      "example": {
+        "r": 4,
+        "optimalCount": 16,
+        "choose": 70,
+        "floor": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4
+        ],
+        "near": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ],
+        "lo": 0.5,
+        "masks": [
+          85,
+          86,
+          89,
+          90,
+          101,
+          102,
+          105,
+          106,
+          149,
+          150,
+          153,
+          154,
+          165,
+          166,
+          169,
+          170
+        ]
+      }
+    },
+    {
+      "n": 9,
+      "enumerated": 511,
+      "worst": {
+        "trunc": 8,
+        "last": 7.111111111111111,
+        "front": 2.2222222222222223,
+        "floor": 0.8888888888888888,
+        "nearest": 0.4444444444444444
+      },
+      "hist": {
+        "truncClosed": 1,
+        "nearestDailyClosed": 1
+      },
+      "maxOptimalCount": 1,
+      "example": null
+    },
+    {
+      "n": 10,
+      "enumerated": 1023,
+      "worst": {
+        "trunc": 9,
+        "last": 8.1,
+        "front": 2.5,
+        "floor": 0.9,
+        "nearest": 0.5
+      },
+      "hist": {
+        "truncClosed": 1,
+        "nearestDailyClosed": 1
+      },
+      "maxOptimalCount": 32,
+      "example": null
+    }
+  ],
+  "total": 45,
+  "allMinimax": 45
+}
