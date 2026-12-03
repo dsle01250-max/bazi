@@ -1,6 +1,6 @@
 {
   "baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
-  "scope": "GZ563–582 topic migration map; no claim historical full acceptance",
+  "scope": "All 17 active GZ563–582 topics classified; historical evidence unchanged; older full repository semantics reviewed on demand",
   "topics": [
     {
       "id": "chongtian.solar.coordinates",
@@ -12,14 +12,21 @@
         "GZ566"
       ],
       "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "status": "ARCHIVED_REUSE",
       "lookup": [
         "GZ563",
         "GZ564",
         "GZ565",
         "GZ566"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ563.v1",
+        "archive.GZ564.v1",
+        "archive.GZ565.syntaxfix.v1",
+        "archive.GZ566.v1"
+      ],
+      "limits": "Ancient raw width gap and historical zero remain OPEN; no arbitrary-time native module"
     },
     {
       "id": "gt.lodge.palace",
@@ -30,15 +37,23 @@
         "GZ568",
         "GZ569"
       ],
-      "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "operators": [
+        "gt.lodge.table.v1",
+        "gt.palace.transits.v1",
+        "gt.palace.positions.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
       "lookup": [
         "GZ566",
         "GZ567",
         "GZ568",
         "GZ569"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ567.v1"
+      ],
+      "limits": "Only corrected_m23 absolute projection accepted conditionally; alternate tables transit comparisons cached"
     },
     {
       "id": "gt.solar.e",
@@ -49,15 +64,22 @@
         "GZ574",
         "GZ582"
       ],
-      "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "operators": [
+        "gt.solar.angle.v1",
+        "gt.ecliptic.positions.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
       "lookup": [
         "GZ568",
         "GZ569",
         "GZ574",
         "GZ582"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ569.v1"
+      ],
+      "limits": "Exact ancient rounding and 定气 sign remain OPEN"
     },
     {
       "id": "gt.epoch",
@@ -128,7 +150,7 @@
         "gt.lunar.ppo.v1",
         "gt.true.phase.v1"
       ],
-      "status": "PARTIAL",
+      "status": "CONDITIONAL_REUSE",
       "lookup": [
         "GZ571",
         "GZ572",
@@ -136,7 +158,13 @@
         "GZ574",
         "GZ582"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ571.v1",
+        "archive.GZ572.v1",
+        "archive.GZ573.v1"
+      ],
+      "limits": "Original 1790 reading uncertain"
     },
     {
       "id": "gt.calendar",
@@ -152,9 +180,12 @@
         "GZ582"
       ],
       "operators": [
-        "gt.mean.month.v1"
+        "gt.mean.month.v1",
+        "gt.calendar.phases.v1",
+        "gt.calendar.labels.v1",
+        "gt.month.selection.v1"
       ],
-      "status": "PARTIAL",
+      "status": "CONDITIONAL_REUSE_WITH_BLOCKER",
       "lookup": [
         "GZ569",
         "GZ570",
@@ -165,7 +196,12 @@
         "GZ577",
         "GZ582"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ571.v1",
+        "archive.GZ572.v1"
+      ],
+      "limits": "GZ572 advance gate FAIL; trueCivil/advanceProxy explicitly separate"
     },
     {
       "id": "gt.node.phase",
@@ -218,15 +254,23 @@
         "GZ576",
         "GZ582"
       ],
-      "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "operators": [
+        "gt.lunar.longitude.v1",
+        "gt.lunar.trajectory.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
       "lookup": [
         "GZ572",
         "GZ573",
         "GZ576",
         "GZ582"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ572.v1",
+        "archive.GZ573.v1"
+      ],
+      "limits": "Absolute native trajectory and nine roads not historical accepted"
     },
     {
       "id": "gt.nine.roads",
@@ -239,7 +283,9 @@
         "GZ581",
         "GZ582"
       ],
-      "operators": [],
+      "operators": [
+        "gt.nine.local.v1"
+      ],
       "status": "BLOCKED_REFERENCE_FRAME",
       "lookup": [
         "GZ573",
@@ -249,7 +295,11 @@
         "GZ581",
         "GZ582"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ573.v1"
+      ],
+      "limits": "GZ582 physical Sun vs node ~90 deg, 20040/24000 retained; local polynomial only"
     },
     {
       "id": "gt.eclipse",
@@ -261,8 +311,10 @@
         "GZ579",
         "GZ580"
       ],
-      "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "operators": [
+        "gt.eclipse.frozen.v1"
+      ],
+      "status": "CONDITIONAL_REUSE_WITH_BLOCKER",
       "lookup": [
         "GZ575",
         "GZ577",
@@ -270,7 +322,13 @@
         "GZ579",
         "GZ580"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ578.v1",
+        "archive.GZ579.v1",
+        "archive.GZ580.v1"
+      ],
+      "limits": "Full original gas/刻/daylight/local event FAIL; station series summary only"
     },
     {
       "id": "minggong.shengong",
@@ -281,15 +339,24 @@
         "GZ576",
         "GZ577"
       ],
-      "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "operators": [
+        "gt.month.selection.v1",
+        "symbol.ziwei.chart.v1",
+        "chart.conditional.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
       "lookup": [
         "GZ569",
         "GZ570",
         "GZ576",
         "GZ577"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ569.v1",
+        "archive.GZ570.v1"
+      ],
+      "limits": "R4/R5 and body directions not merged"
     },
     {
       "id": "ziwei.stars",
@@ -298,13 +365,22 @@
         "GZ578",
         "GZ579"
       ],
-      "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "operators": [
+        "symbol.ziwei.chart.v1",
+        "symbol.ziwei.bureau.v1",
+        "symbol.ziwei.anchors.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
       "lookup": [
         "GZ578",
         "GZ579"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ578.v1",
+        "archive.GZ579.v1"
+      ],
+      "limits": "150/150,120/120; old table and formula retained"
     },
     {
       "id": "nayin",
@@ -313,13 +389,20 @@
         "GZ579",
         "GZ580"
       ],
-      "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "operators": [
+        "symbol.nayin.table.v1"
+      ],
+      "status": "CONDITIONAL_REUSE",
       "lookup": [
         "GZ579",
         "GZ580"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ579.v1",
+        "archive.GZ580.v1"
+      ],
+      "limits": "Specific 30 names OPEN; five methods all 60 archived"
     },
     {
       "id": "pitch.qi",
@@ -329,12 +412,17 @@
         "GZ581"
       ],
       "operators": [],
-      "status": "INDEXED_NOT_IMPORTED",
+      "status": "ARCHIVED_REUSE",
       "lookup": [
         "GZ580",
         "GZ581"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [
+        "archive.GZ580.v1",
+        "archive.GZ581.v1"
+      ],
+      "limits": "366/367 day versions and 360 last step; 360 names unresolved"
     },
     {
       "id": "jiyuan.node",
@@ -343,11 +431,13 @@
         "GZ582"
       ],
       "operators": [],
-      "status": "HOLD_NEW_RESEARCH",
+      "status": "NEW_RESEARCH_AFTER_PREFLIGHT",
       "lookup": [
         "GZ582"
       ],
-      "historical": "not upgraded; source and candidate versions still separate"
+      "historical": "not upgraded; source and candidate versions still separate",
+      "archives": [],
+      "limits": "GZ583 not executed; first lookup earlier Jiyuan existing artifacts; only genuinely new difference permitted"
     }
   ],
   "existingEngines": [
@@ -367,5 +457,9 @@
     "问题树/GZ509_依赖边待审台账_chatgpt.csv",
     "问题树/GZ510_分支与共享算子候选连接_chatgpt.csv",
     "问题树/GZ510_跨分支增量原子候选及六维验收_chatgpt.csv"
-  ]
+  ],
+  "legacyRegistry": "legacy/summary.json",
+  "externalRegistry": "external_registry.json",
+  "archiveIndex": "archive_index.json",
+  "dataIndex": "existing_data_index.json"
 }
