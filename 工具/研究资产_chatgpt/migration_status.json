@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "mode": "ASSET_MIGRATION_ONLY",
+  "GZ583": "HOLD",
+  "reason": "User explicitly instructed to finish reusable asset infrastructure before resuming repetitive calendrical research.",
+  "baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+  "done": {
+    "allBaselinePaths": 12513,
+    "dirs": 18,
+    "experiments": 2178,
+    "roundFilenameKeys": 1086,
+    "semanticTopics": 17,
+    "recentRounds": 20,
+    "registeredOperators": 11,
+    "seedRecords": 17,
+    "modernRows": 226,
+    "v8RegressionTests": 12,
+    "nodeFinalTests": 11
+  },
+  "open": [
+    {
+      "id": "M02",
+      "scope": "complete GZ563–582 adapter migration: solar E, daily rates, true-phase result, civil calendar/injection, 28 lodges/12 palaces, fast lunar longitude, four-phase trajectory, eclipse, nine-road partial and reference-frame blockers; map actual source code or mark BLOCKED, never silently fill gaps",
+      "status": "OPEN"
+    },
+    {
+      "id": "M03",
+      "scope": "attach stable IDs and versioned evidence/outputs to older GZ509/510/507 dependency ledger and existing qizheng/lineage/Bazi engines; import existing reusable implementation before writing new",
+      "status": "OPEN"
+    },
+    {
+      "id": "M04",
+      "scope": "persistent data migration of remaining already-computed series; only regenerate once if original numeric values unavailable, with explicit migration receipt and hash; no new historical cases",
+      "status": "OPEN"
+    },
+    {
+      "id": "M05",
+      "scope": "minimal end-to-end conditional chart with existing assets; demonstrate no duplicate run and typed dependency invalidation, separate E4/E5",
+      "status": "OPEN"
+    }
+  ],
+  "next": "M02: migrate solar E / calendar / palace and fast lunar longitude from existing scripts; do not begin new Jiyuan calculation",
+  "release": "Review M02–M05; each necessary dependency is REGISTERED+reused or explicitly BLOCKED with evidence/allowed fallback, existing engines cross-indexed, regression and end-to-end gates run, change mode with receipt; no assumption historical completion",
+  "permanentRules": [
+    "GZ rounds are events, not stable asset identities",
+    "Lookup semantic index + registry + round/path inventory before new computation",
+    "Exact signature hit REUSE; cache miss BLOCKED unless explicit delta/reason",
+    "Only changed parameter dependencies re-run; independent modern datasets not invalidated",
+    "Each new result persisted and registered before next research turn",
+    "Prior historical claims/E4/E5/old counterexamples unchanged",
+    "main/master and other branches frozen"
+  ]
+}
