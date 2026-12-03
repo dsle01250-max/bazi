@@ -6,10 +6,10 @@
   "inventoryDelta": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_f0e03338.json",
   "totalPaths": 753,
   "totalUniqueBlobs": 746,
-  "reviewedPaths": 152,
-  "reviewedUniqueBlobs": 152,
-  "unreviewedPaths": 601,
-  "unreviewedUniqueBlobs": 594,
+  "reviewedPaths": 155,
+  "reviewedUniqueBlobs": 155,
+  "unreviewedPaths": 598,
+  "unreviewedUniqueBlobs": 591,
   "reviews": [
     {
       "path": "备忘/增量备忘_20261106_历推62L_宋纪元金庚午月纬500_1375严格同构_正弦形状与临界否定_chatgpt.md",
@@ -960,6 +960,24 @@
       "blob": "a11de06fb9148958e2a2f9729f1b541a2056a0dd",
       "disposition": "REUSE",
       "reason": "前轮固定J周期与恒星环反例及L488条件双变量，未授权生产"
+    },
+    {
+      "path": "凭证/P386转P387_纪元历黄赤算子已复算_行星历元待拆_chatgpt.md",
+      "blob": "a5d68a1529c439a37b8010e6655e8d7e7d3b1c5d",
+      "disposition": "REUSE",
+      "reason": "原赤黄宽和岁差精确周天既有结果；旧四分恒星周天研究约定不视为刊象限"
+    },
+    {
+      "path": "实验/GZ448_黄赤全表与宫界精度诊断_chatgpt.js",
+      "blob": "48a120009c145eea5a95273f73d4c1257ec5b712",
+      "disposition": "RELATED",
+      "reason": "源码明确q=sum/4，27/28为该代理历史记录；不重跑、不冒刊象限"
+    },
+    {
+      "path": "实验/GZ448_黄赤全表与宫界实际输出_chatgpt.json",
+      "blob": "0f550ad7e174866d7b0cdc51df40a572055d9e62",
+      "disposition": "REUSE",
+      "reason": "既有输出sum=365.2572与printedSum同，不等于四刊象限闭合；仅核相关字段"
     }
   ],
   "priorReview": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v15.json",
