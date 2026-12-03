@@ -149,3 +149,5 @@
 2026-12-04 GZ583｜Dot 固定快照语义审核第1批：13b70918 固定855路径/848 blob，继承 v46 的232条，本次按快照固定 blob 完整实读18个不同路径并逐条裁决，现 250/855、余605条。持久进度指针 工具/研究资产_chatgpt/inventory/GZ583_audit_13b70918_progress.json；台账 工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json。只做旧资产语义审核，不扩大快照范围、不重算旧实验、无生产授权。相邻分支并发以真实远端和同一 (path, blob) 去重；后续先读此指针，不从 v46 重来。main/master 与根状态日志不动。
 
 2026-12-04 GZ583｜Dot 固定855路径语义审核第2批：继承250项，固定blob逐项审25项，275/855，余580；现行指针 工具/研究资产_chatgpt/inventory/GZ583_audit_13b70918_progress.json；本轮只做旧资产裁决，用户在Chat窗口自行推进主线。无新历算、无生产授权、不改原稿和既有结果。
+
+2026-12-04 GZ583｜Dot 固定快照语义审核第3批：固定原blob新审27，累计302/855，余553。进度 工具/研究资产_chatgpt/inventory/GZ583_audit_13b70918_progress.json。仅旧证复用裁决，不新跑历算、不推进主线、不授权生产。
