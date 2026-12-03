@@ -7,6 +7,7 @@ function buildIndex(events){
   const id=e.claimId+"@"+e.version,old=latest[e.claimId];
   if(e.id!==id||all[id]||e.version!==(old?all[old].version+1:1)||e.prev!==(old||null))throw Error("invalid version/prev "+id);
   if((e.action==="CORRECT"||e.action==="REUSE")&&!old)throw Error("requires prior version "+id);
+  if(e.action==="REUSE"&&["status","statement","scope","levels"].some(k=>JSON.stringify(e[k])!==JSON.stringify(all[old][k])))throw Error("REUSE cannot change a verdict "+id);
   if(e.action==="SUPPORT"&&e.status!=="SUPPORTED"||e.action==="REFUTE"&&e.status!=="REFUTED"||e.action==="BLOCK"&&e.status!=="BLOCKED"||e.action==="PROPOSE"&&e.status!=="CANDIDATE")throw Error("action/status mismatch "+id);
   for(const k of ["statement","scope","discriminator","reason","round","origin"])if(!nonempty(e[k]))throw Error("missing "+k+" "+id);
   if(!["LEGACY_IMPORT","SOURCE_REVIEW","NEW_RUN","ADMIN"].includes(e.origin))throw Error("unknown origin "+id);
@@ -25,7 +26,8 @@ function buildIndex(events){
 }
 
 function validateReceipt(receipt,live,request){
- const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ const ordered=x=>Array.isArray(x)?x.map(ordered):x&&typeof x==="object"?Object.fromEntries(Object.keys(x).sort().map(k=>[k,ordered(x[k])])):x;
+ const eq=(a,b)=>JSON.stringify(ordered(a))===JSON.stringify(ordered(b));
  if(!receipt||receipt.schema!==1||receipt.status!=="SEARCH_COMPLETE_NOT_AUTHORIZED"||!eq(receipt.plan,live.plan)||!eq(receipt.head,live.head)||!eq(receipt.matches,live.matches)||!eq(receipt.plan.request,request))throw Error("BLOCKED stale/mismatched preflight");
  if(!Array.isArray(receipt.plan.keywords)||receipt.plan.keywords.length<2||receipt.plan.keywords.some(x=>typeof x!=="string"||!x.trim())||!receipt.plan.delta?.trim()||!receipt.plan.scope?.trim()||!Array.isArray(receipt.plan.reused))throw Error("BLOCKED incomplete plan");
  const reviews=receipt.reviews||{},paths=[...new Set(live.matches.flatMap(x=>x.paths))].sort();

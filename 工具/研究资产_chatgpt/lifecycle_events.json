@@ -105,5 +105,34 @@
         "sha256": "5735eb3f72f922a092127e923f8f5768e86ad205f963d417f14e252df996ac6c"
       }
     ]
+  },
+  {
+    "id": "jiyuan.node.correction-interfaces@1",
+    "claimId": "jiyuan.node.correction-interfaces",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "纪元原文区分正交日辰、定朔望入交和望入交定日，324/4127仅在所核望入交定日条文出现，不可默认用于正交日辰",
+    "scope": "宋史79/80电子文义，非独立古盘或数值验证",
+    "discriminator": "79 L477–479与80 L172–176及194的输入与倍率差异",
+    "reason": "从原文冻结各自参数及新判别器",
+    "levels": [
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.node.longitude-interface@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元卷八十交会常数与三类交修正_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "fb3269465dda924234d04540e30ebd6ac8e1eff7f4c4a6fd299cb6834cd7a5d1"
+      }
+    ]
   }
 ]

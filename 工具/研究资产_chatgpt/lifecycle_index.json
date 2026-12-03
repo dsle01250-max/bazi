@@ -3,7 +3,8 @@
   "latest": {
     "gt.node.sun-as-physical-node": "gt.node.sun-as-physical-node@1",
     "jiyuan.node.longitude-interface": "jiyuan.node.longitude-interface@1",
-    "jiyuan.node.native-reconstruction": "jiyuan.node.native-reconstruction@1"
+    "jiyuan.node.native-reconstruction": "jiyuan.node.native-reconstruction@1",
+    "jiyuan.node.correction-interfaces": "jiyuan.node.correction-interfaces@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -51,6 +52,22 @@
         "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
         "凭证/GZ583_预检部分回执_纪元正交复用与文本检索门禁_chatgpt.md",
         "研究整理/GZ529_纪元年度黄道与月建赤道假说_chatgpt.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.longitude-interface@1"
+      ]
+    },
+    {
+      "id": "jiyuan.node.correction-interfaces@1",
+      "status": "SUPPORTED",
+      "statement": "纪元原文区分正交日辰、定朔望入交和望入交定日，324/4127仅在所核望入交定日条文出现，不可默认用于正交日辰",
+      "scope": "宋史79/80电子文义，非独立古盘或数值验证",
+      "levels": [
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元卷八十交会常数与三类交修正_chatgpt.md"
       ],
       "dependsOn": [
         "jiyuan.node.longitude-interface@1"

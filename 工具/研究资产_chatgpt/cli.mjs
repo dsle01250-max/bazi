@@ -9,11 +9,11 @@ import {authorizeNew,lifecycleCommand} from "./lifecycle_cli.mjs";
 const here=path.dirname(fileURLToPath(import.meta.url)),repo=path.resolve(here,"../..");
 const registry=JSON.parse(fs.readFileSync(path.join(here,"registry.json"),"utf8"));
 const presets={raw:{},small:{J:"3273619954"},whole:{J:"3273629944",orientation:180},old:{solarSign:"GZ571_old"},whole0:{J:"3273629944"}};
-export function diskStore(seed,dir,reason,publishedDir=null){
+export function diskStore(seed,dir,reason,publishedDir=null,runMeta=null){
  const m=new Map(seed);fs.mkdirSync(dir,{recursive:true});
  for(const [key,value] of m){if(key!==value.key||! /^[a-f0-9]{64}$/.test(key))throw Error("invalid seed key")}
  const file=k=>{if(!/^[a-f0-9]{64}$/.test(k))throw Error("invalid key");return path.join(dir,k+".json")};
- return {get(k){let f=file(k),records=[m.get(k)];for(const p of [publishedDir?path.join(publishedDir,k+".json"):null,f])if(p&&fs.existsSync(p)){let r=JSON.parse(fs.readFileSync(p,"utf8"));if(r.key!==k)throw Error("invalid cached key "+k);records.push(r)}let found=records.filter(Boolean);for(let r of found)if(canonical(r.value)!==canonical(found[0].value)||canonical(r.signature)!==canonical(found[0].signature)||r.resultHash!==found[0].resultHash)throw Error("cache conflict "+k);return found[0]},set(k,r){let f=file(k);if(fs.existsSync(f))throw Error("concurrent cache write; retry");fs.writeFileSync(f,JSON.stringify({...r,receipt:{reason,runtime:process.version,v8:process.versions.v8}})+"\n",{flag:"wx"})}};
+ return {get(k){let f=file(k),records=[m.get(k)];for(const p of [publishedDir?path.join(publishedDir,k+".json"):null,f])if(p&&fs.existsSync(p)){let r=JSON.parse(fs.readFileSync(p,"utf8"));if(r.key!==k)throw Error("invalid cached key "+k);records.push(r)}let found=records.filter(Boolean);for(let r of found)if(canonical(r.value)!==canonical(found[0].value)||canonical(r.signature)!==canonical(found[0].signature)||r.resultHash!==found[0].resultHash)throw Error("cache conflict "+k);return found[0]},set(k,r){let f=file(k);if(fs.existsSync(f))throw Error("concurrent cache write; retry");fs.writeFileSync(f,JSON.stringify({...r,receipt:{reason,runtime:process.version,v8:process.versions.v8,...(runMeta||{})}})+"\n",{flag:"wx"})}};
 }
 function main(argv){
  const [cmd,id,preset="raw",...opts]=argv;
@@ -50,8 +50,8 @@ function main(argv){
  if(sha256(csv)!==registry.dataset.sha256)throw Error("registry dataset mismatch");
  const overrides=arg("--params")?JSON.parse(fs.readFileSync(arg("--params"),"utf8")):{},extraInput=arg("--input")?JSON.parse(fs.readFileSync(arg("--input"),"utf8")):{};
  const base={...params,...extraParams};for(let k of Object.keys(overrides))if(!Object.hasOwn(base,k))throw Error("BLOCKED unregistered parameter "+k);for(let k of Object.keys(extraInput))if(!Object.hasOwn(fixture,k))throw Error("BLOCKED unknown input "+k);
- if(allowNew){if(!publish)throw Error("BLOCKED new execution requires --publish");authorizeNew(repo,here,arg("--preflight"),{operator:id,preset,params:overrides,input:extraInput},reason)}
- const e=engine(ctx,diskStore(seed,dir,reason,opts.includes("--no-seed")?null:publishedDir)),r=e.get(id,{...base,...presets[preset],...overrides},{...fixture,...extraInput});
+ let runMeta=null;if(allowNew){if(!publish)throw Error("BLOCKED new execution requires --publish");const auth=authorizeNew(repo,here,arg("--preflight"),{operator:id,preset,params:overrides,input:extraInput},reason);if(opts.includes("--no-seed")&&auth.receipt.plan.disposition!=="REGRESSION")throw Error("BLOCKED --no-seed only for reviewed REGRESSION");runMeta={preflightHash:auth.preflightHash,preflightHead:auth.preflightHead}}
+ const e=engine(ctx,diskStore(seed,dir,reason,opts.includes("--no-seed")?null:publishedDir,runMeta)),r=e.get(id,{...base,...presets[preset],...overrides},{...fixture,...extraInput});
  const result=opts.includes("--full")?r.value:Array.isArray(r.value)?{rows:r.value.length}:r.value?.holdout?{train:r.value.train,holdout:r.value.holdout}:r.value;
  console.log(JSON.stringify({id,preset,key:r.key,resultHash:r.resultHash,newNodes:e.log.filter(x=>x.status==="NEW").map(x=>({id:x.id,key:x.key})),reuseCount:e.log.filter(x=>x.status==="REUSE").length,result},null,2));
 }
