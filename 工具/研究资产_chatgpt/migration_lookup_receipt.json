@@ -1,0 +1,51 @@
+{
+  "scope": "Actual final CLI source with exact remote registry/index files and fixture Git subprocess; no local Git content scan or Node CLI claimed",
+  "blobs": {
+    "cli.mjs": "94395bc8d63528f779b3d1a032458765b2ac7296",
+    "registry.json": "49f3735106b1175d403bfe06282af7173a3d28d2",
+    "semantic_index.json": "96c24c7349e2bccd75584f76929f5b4edfea9f30",
+    "inventory/GZ563-582.json": "67e7ed550b6cfb12afabf543e6e55d7def594920",
+    "archive_index.json": "0b5c4c85874e7a8777075f2a9bd661bb906f7a5c",
+    "external_registry.json": "d8e95acd47e25c632cfd6fc64b4a9f45844ba3f7",
+    "legacy/summary.json": "18abd178df3175c5839793169b8d0231b2ad5e0b",
+    "legacy/GZ507.interfaces.json": "35dd5a118ff4467693287470d31a97861bbc3e2e",
+    "legacy/GZ509.nodes.json": "e4375397b28040def92753c139114be03bf0a427",
+    "legacy/GZ509.edges.json": "e481d85c953a5d6270c853e6f709f7727062da11",
+    "legacy/GZ510.connections.json": "a122261eff38e9b714b5571fd346921d1098f7d0",
+    "legacy/GZ510.atoms.json": "490f13c5b4a07ddf600299b8b4bab2db79cc7fed",
+    "existing_data_index.json": "eb10cea219d5f9cec23190d17593a23f72c2578e"
+  },
+  "checks": [
+    {
+      "name": "semantic current topic with exact files",
+      "pass": true
+    },
+    {
+      "name": "old stable candidate ID and explicit link",
+      "pass": true
+    },
+    {
+      "name": "existing engine source entry",
+      "pass": true
+    },
+    {
+      "name": "archived result lookup",
+      "pass": true
+    },
+    {
+      "name": "preflight is lookup not authorization",
+      "pass": true
+    },
+    {
+      "name": "preflight invokes literal Git text search without shell",
+      "pass": true
+    },
+    {
+      "name": "prior dataset lookup",
+      "pass": true
+    }
+  ],
+  "legacyRows": 978,
+  "fix": "First run failed: previous CLI treated inventory as flat; actual inventory wraps rounds in recent. Fixed only lookup path, reran all seven tests.",
+  "note": "Git invocation verified by mock; actual live git grep requires a checkout. All semantic, archive, external and legacy lookup branches used actual remote index data."
+}
