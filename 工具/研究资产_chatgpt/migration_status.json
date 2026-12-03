@@ -64,7 +64,7 @@
     }
   },
   "open": [],
-  "next": "GZ583：两字段进退近整见证28/28，时角速24普通日23相容13反例，20邻对19相容首日反例，19接缝±2>1.5；三候选不改原字。原术四库同L477未明示特例，摘录同底本。下一L477/L508/510分母与舍位、接正交；737候选核122余615，生产未授权。",
+  "next": "GZ583：固定5ef0e817快照744路径737blob，128已审余616；L493/495午中入转与L508事件入转分离，L497晨昏与L499–502定程分层；旧宣明/观天/授时合同复用；L477跨日、分秒舍位、原刻及九道未闭。生产未授权。",
   "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -181,23 +181,23 @@
     },
     "engineeringClosure": "工具/研究资产_chatgpt/acceptance/engineering_closure_a03d601c.json",
     "permanentSearchInventoryLatest": {
-      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_e49bc86d.json",
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_5ef0e817.json",
       "base": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
-      "head": "e49bc86d0684945941bf63ffa9b099742bef95f6",
-      "paths": 737,
-      "blobs": 730,
-      "baselineDelta": 156,
-      "fullInventorySha256": "87080d586fda8f85111653ad4354c29c23ef701549d178618b060aed46b27f3c",
+      "head": "5ef0e8179f9206a1c566923796fe2901eba8ee79",
+      "paths": 744,
+      "blobs": 737,
+      "baselineDelta": 163,
+      "fullInventorySha256": "ed91417465754bac2f2ffef97cb6185d910bec43891c4bf26b5303d84856a115",
       "review": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
     },
     "legacyRuntimeReceipt": "工具/研究资产_chatgpt/acceptance/legacy_runtime_a03d601c.json",
     "partialReview": {
-      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v12.json",
-      "reviewedPaths": 122,
-      "unreviewedPaths": 615,
-      "reviewedUniqueBlobs": 122,
-      "unreviewedUniqueBlobs": 608,
-      "snapshotHead": "e49bc86d0684945941bf63ffa9b099742bef95f6",
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v13.json",
+      "reviewedPaths": 128,
+      "unreviewedPaths": 616,
+      "reviewedUniqueBlobs": 128,
+      "unreviewedUniqueBlobs": 609,
+      "snapshotHead": "5ef0e8179f9206a1c566923796fe2901eba8ee79",
       "status": "PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED"
     },
     "latestResearch": {
@@ -214,14 +214,19 @@
     "semanticContextExtraction": {
       "path": "工具/研究资产_chatgpt/semantic_context_packets.mjs",
       "status": "CI_VERIFIED",
-      "run": 47131200707,
-      "job": 144341062876,
-      "head": "e49bc86d0684945941bf63ffa9b099742bef95f6",
-      "fullSha256": "89575be6d96f348abeace89057d11d46677ff226a1436b31f66fb49bdf34b15e",
-      "indexSha256": "d32cdadb6d3c27dda367ef45ecb34b7b27633cd4e501bdbd2d909702015ece36",
+      "run": 47134266392,
+      "job": 144351963841,
+      "head": "5ef0e8179f9206a1c566923796fe2901eba8ee79",
+      "fullSha256": "355fbae1b822c5e83eda8ac928dc63e7b4429dfafddd546a025ba655f39408db",
+      "indexSha256": "d204add036a0c5ef26ad7ac41a08d1f447b9c05786a15123fc921f76fad201fa",
       "unresolved": 0,
       "reviewedContext": "工具/研究资产_chatgpt/inventory/GZ583_context_review_5943032c.json",
-      "scope": "mechanical evidence; 38 full contexts actually reviewed; does not authorize runs"
+      "scope": "mechanical evidence; v13 total128 paths reviewed; does not authorize runs"
+    },
+    "latestStaticTextNote": {
+      "evidence": "原始证据/GZ583_午中入转锚与晨昏定程分层_chatgpt.md",
+      "status": "STATIC_TEXT_CONTRACT_PENDING_FULL_PREFLIGHT",
+      "ciRun": 47134266392
     }
   }
 }
