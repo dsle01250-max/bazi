@@ -573,5 +573,104 @@
         "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
       }
     ]
+  },
+  {
+    "id": "jiyuan.node.angle-period-closure@1",
+    "claimId": "jiyuan.node.angle-period-closure",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "原交终时间经5453换算在四小数精度与原交终度闭合；vP−Jθ=0.0168/5453古度",
+    "scope": "手工交叉乘积，E1局部代数E2电子原数；不等实际交点相位、未执行生产实验，生成方向不可辨",
+    "discriminator": "10*198377.088−5453*363.7944=0.0168",
+    "reason": "原参数内部约束而非拟合",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.node.period-transcription@2",
+      "jiyuan.node.time-angle-bridge@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "56feec7dd83698dd969ad46075b65bd6f517d083e75da351c2ea79da88367aae"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.node.synodic-reanchor-closure@1",
+    "claimId": "jiyuan.node.synodic-reanchor-closure",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "同原点均日锚反事实下(v−1)S−C=1174579/3180189600古度，故重锚残差可由两个微小参数接缝组成",
+    "scope": "手工有理代数；GZ531精确C；实际经朔归属、跨岁、古量化未验，非独立古盘",
+    "discriminator": "80*67447*215278−5453*213018017=1174579",
+    "reason": "将原周期与相对月行坐标连接，实际生成待全预检",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.node.reanchor-consistency@1",
+      "jiyuan.node.angle-period-closure@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "56feec7dd83698dd969ad46075b65bd6f517d083e75da351c2ea79da88367aae"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.moon.display-table-rounding@1",
+    "claimId": "jiyuan.moon.display-table-rounding",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "显示迟疾角百分度作为精确输入乘5453/1000时，统一floor与统一nearest分别有第5日和第3日反例",
+    "scope": "局部手工算术，未作全表；不排除共同高精度母量或不同量化，原刻未校",
+    "discriminator": "A251给1368.703而载1368；A441给2404.773而载2405",
+    "reason": "不把显示值当无限精度；全表共同潜变量区间预登记",
+    "levels": [
+      "E1",
+      "E2"
+    ],
+    "dependsOn": [
+      "jiyuan.node.mean-speed-registers@1",
+      "jiyuan.node.special-turn-dispatch@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "56feec7dd83698dd969ad46075b65bd6f517d083e75da351c2ea79da88367aae"
+      },
+      {
+        "path": "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json",
+        "role": "evidence",
+        "rev": "7ffdb749fc21af78794de0c82f0dd2bb96e3b005",
+        "sha256": "783c23c462758c0a85ffd90dc22e54919a71c44e10119c21a25413f5b642b644"
+      }
+    ]
   }
 ]

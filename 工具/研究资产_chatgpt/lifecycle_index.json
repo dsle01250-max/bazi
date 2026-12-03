@@ -17,7 +17,10 @@
     "mingtian.node.coordinate-vs-distance": "mingtian.node.coordinate-vs-distance@1",
     "guantian.moon.time-angle-dual-encoding": "guantian.moon.time-angle-dual-encoding@1",
     "jiyuan.node.special-turn-dispatch": "jiyuan.node.special-turn-dispatch@1",
-    "jiyuan.node.time-angle-inverse-discriminator": "jiyuan.node.time-angle-inverse-discriminator@1"
+    "jiyuan.node.time-angle-inverse-discriminator": "jiyuan.node.time-angle-inverse-discriminator@1",
+    "jiyuan.node.angle-period-closure": "jiyuan.node.angle-period-closure@1",
+    "jiyuan.node.synodic-reanchor-closure": "jiyuan.node.synodic-reanchor-closure@1",
+    "jiyuan.moon.display-table-rounding": "jiyuan.moon.display-table-rounding@1"
   },
   "stale": {},
   "resultOwners": {},
@@ -307,6 +310,61 @@
         "jiyuan.node.fast-path-consistency@1",
         "jiyuan.node.special-turn-dispatch@1",
         "guantian.moon.time-angle-dual-encoding@1"
+      ]
+    },
+    {
+      "id": "jiyuan.node.angle-period-closure@1",
+      "status": "SUPPORTED",
+      "statement": "原交终时间经5453换算在四小数精度与原交终度闭合；vP−Jθ=0.0168/5453古度",
+      "scope": "手工交叉乘积，E1局部代数E2电子原数；不等实际交点相位、未执行生产实验，生成方向不可辨",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.period-transcription@2",
+        "jiyuan.node.time-angle-bridge@1"
+      ]
+    },
+    {
+      "id": "jiyuan.node.synodic-reanchor-closure@1",
+      "status": "SUPPORTED",
+      "statement": "同原点均日锚反事实下(v−1)S−C=1174579/3180189600古度，故重锚残差可由两个微小参数接缝组成",
+      "scope": "手工有理代数；GZ531精确C；实际经朔归属、跨岁、古量化未验，非独立古盘",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.reanchor-consistency@1",
+        "jiyuan.node.angle-period-closure@1"
+      ]
+    },
+    {
+      "id": "jiyuan.moon.display-table-rounding@1",
+      "status": "SUPPORTED",
+      "statement": "显示迟疾角百分度作为精确输入乘5453/1000时，统一floor与统一nearest分别有第5日和第3日反例",
+      "scope": "局部手工算术，未作全表；不排除共同高精度母量或不同量化，原刻未校",
+      "levels": [
+        "E1",
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md",
+        "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json"
+      ],
+      "dependsOn": [
+        "jiyuan.node.mean-speed-registers@1",
+        "jiyuan.node.special-turn-dispatch@1"
       ]
     }
   ]
