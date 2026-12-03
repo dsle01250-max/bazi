@@ -47,3 +47,5 @@ node 工具/研究资产_chatgpt/cli.mjs lifecycle-index
 node 工具/研究资产_chatgpt/cli.mjs lifecycle-audit HEAD
 ```
 新运行未入台账则下一次新运行BLOCKED；旧缓存只读不变。V8纯函数测试已实际执行，Node全仓CLI/CI未实跑。
+
+持久回归：`node 工具/研究资产_chatgpt/lifecycle_selftest.mjs`；实际磁盘fixture 15/15，详细见 lifecycle_disk_fixture_receipt.json。GZ583全文预检计划见 ../../凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json；仍UNDECIDED，不能当新运行授权。

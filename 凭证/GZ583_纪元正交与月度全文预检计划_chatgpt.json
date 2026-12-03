@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "request": {
+    "operator": "jiyuan.node.anchor.v1",
+    "preset": "raw",
+    "params": {},
+    "input": {}
+  },
+  "keywords": [
+    "纪元",
+    "紀元",
+    "正交",
+    "5453",
+    "五千四百五十三",
+    "交终度",
+    "交終度",
+    "324/4127",
+    "jiyuan"
+  ],
+  "delta": "查明是否已有纪元原生交终时间—5453角初锚—交终度递推与三类朏朒修正对抗，已有则复用；仅未完成接口才另登记实际运行",
+  "scope": "宋史79/80纪元历，固定古参数和同参考系；不重算观天、崇天、宣明或现代序列；不把本文当原刻和历史命盘验证",
+  "reused": [
+    "gt.pingjiao.v1（观天对照非纪元参数）",
+    "gt.zhengjiao.v1（观天对照）",
+    "GZ366",
+    "GZ446–448",
+    "GZ529–532",
+    "GZ582",
+    "P481L8F2bn/bo",
+    "jiyuan.node.longitude-interface@1",
+    "jiyuan.node.correction-interfaces@1"
+  ],
+  "disposition": "UNDECIDED",
+  "note": "仅供prepare执行全文检索；算子尚未注册，完整审查后才选择REUSE/NEW/REGRESSION/BLOCKED并固定请求。不得直接传本计划运行。"
+}

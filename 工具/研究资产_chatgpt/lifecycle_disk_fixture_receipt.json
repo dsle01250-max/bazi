@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "head": "48fbd892d36a88744982d11d69c8f0591f3e6f85",
+  "runtime": "Node v22.16.0, Git 2.47.3",
+  "passed": 15,
+  "checks": [
+    "real Git text + path search",
+    "real disk ledger audit",
+    "real receipt hash binding",
+    "missing review",
+    "changed request",
+    "correction invalidates consumer",
+    "history rewrite",
+    "reuse changes verdict",
+    "unindexed run found",
+    "unindexed run blocks next",
+    "publication clears pending",
+    "wrong receipt hash",
+    "indexed result missing",
+    "evidence hash changed",
+    "migration gate blocks"
+  ],
+  "sourceBlobs": {
+    "lifecycle": "c181cce0b71671f922428dbb8d2c7794f7e3a13f",
+    "lifecycle_cli": "91f87d86f90fbef45e6ccc67d3fefdc9b398c63f",
+    "selftest": "cc6b1ff390470f4025d7b9e8cddf1001694d313c"
+  },
+  "scope": "实际磁盘独立Git fixture，两生命周期模块经git hash-object与远端blob完全一致；core.mjs使用Node crypto SHA256及同合同canonical shim；非真实全仓checkout、非主CLI完整运行、非历史天文实验。前轮V8使用实际远端core函数与51条真实seed。"
+}
