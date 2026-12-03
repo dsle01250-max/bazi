@@ -36,3 +36,14 @@ node 工具/研究资产_chatgpt/cli.mjs impact leapPolicy
 51条缓存的签名、结果哈希及依赖键已闭合。条件日月与符号排盘通过，完整原生五星、九道、注历、地方交食、古盘及历史传播仍未闭。未落盘的旧现代序列只允许引用原报告摘要；逐行缺失不应伪造，确有必要才登记一次新数据迁移。全仓旧语义逐项验收、最终Node磁盘CLI/CI及Python旧引擎运行本轮未完成。
 
 **新GZ先查旧成果，再做增量研究。禁止通过重新编写或重跑既有算法来堆积研究轮次。**
+
+## 永久结论生命周期与新执行门禁
+新增 lifecycle_events.json、lifecycle_index.json、lifecycle.mjs、lifecycle_cli.mjs，复用既有core哈希/缓存。见../../凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md。
+```sh
+node 工具/研究资产_chatgpt/cli.mjs lifecycle-lookup 正交
+node 工具/研究资产_chatgpt/cli.mjs prepare plan.json > preflight.json
+# 审核完整匹配路径后，才能 run ... --allow-new --reason ... --publish --preflight preflight.json
+node 工具/研究资产_chatgpt/cli.mjs lifecycle-index
+node 工具/研究资产_chatgpt/cli.mjs lifecycle-audit HEAD
+```
+新运行未入台账则下一次新运行BLOCKED；旧缓存只读不变。V8纯函数测试已实际执行，Node全仓CLI/CI未实跑。

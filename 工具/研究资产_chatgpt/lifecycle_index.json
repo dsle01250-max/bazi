@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "latest": {
+    "gt.node.sun-as-physical-node": "gt.node.sun-as-physical-node@1",
+    "jiyuan.node.longitude-interface": "jiyuan.node.longitude-interface@1",
+    "jiyuan.node.native-reconstruction": "jiyuan.node.native-reconstruction@1"
+  },
+  "stale": {},
+  "resultOwners": {},
+  "events": [
+    {
+      "id": "gt.node.sun-as-physical-node@1",
+      "status": "REFUTED",
+      "statement": "直接把观天正交太阳黄经当作物理月轨节点黄经",
+      "scope": "仅冻结GZ582小/整J及现代最近黄纬过零诊断；不否定太阳参考角在九道中的功能",
+      "levels": [
+        "E1"
+      ],
+      "round": "GZ582",
+      "artifacts": [
+        "研究整理/GZ582_月闰层分离及正交日月度反例_chatgpt.md",
+        "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "jiyuan.node.longitude-interface@1",
+      "status": "SUPPORTED",
+      "statement": "纪元历正交日辰修正与黄道月度初锚为不同文本运算；次交用交终度递推",
+      "scope": "宋史79电子文义，非原刻、数值或传播验证",
+      "levels": [
+        "E2"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
+        "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "jiyuan.node.native-reconstruction@1",
+      "status": "BLOCKED",
+      "statement": "纪元原生正交时标及月度—九道宿度联合复原",
+      "scope": "须原参数、完整查重、真实数值及独立检验；不挪观天参数",
+      "levels": [
+        "NONE"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
+        "凭证/GZ583_预检部分回执_纪元正交复用与文本检索门禁_chatgpt.md",
+        "研究整理/GZ529_纪元年度黄道与月建赤道假说_chatgpt.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.longitude-interface@1"
+      ]
+    }
+  ]
+}

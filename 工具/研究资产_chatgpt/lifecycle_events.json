@@ -1,0 +1,109 @@
+[
+  {
+    "id": "gt.node.sun-as-physical-node@1",
+    "claimId": "gt.node.sun-as-physical-node",
+    "version": 1,
+    "prev": null,
+    "action": "IMPORT",
+    "status": "REFUTED",
+    "origin": "LEGACY_IMPORT",
+    "round": "GZ582",
+    "statement": "直接把观天正交太阳黄经当作物理月轨节点黄经",
+    "scope": "仅冻结GZ582小/整J及现代最近黄纬过零诊断；不否定太阳参考角在九道中的功能",
+    "discriminator": "小/整J太阳度MAE91.535065/90.803335°，速要月3.628360/3.612846°",
+    "reason": "迁入既有反例，不重算",
+    "levels": [
+      "E1"
+    ],
+    "dependsOn": [],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "研究整理/GZ582_月闰层分离及正交日月度反例_chatgpt.md",
+        "role": "report",
+        "rev": "3d1802a3a155dc8475cd439e8dfc1ed2e939cb5b",
+        "sha256": "2d31aa920d6d179e7f4dccd039af6ad8fd9d2d46dd423e32576f10dea4a8ef06"
+      },
+      {
+        "path": "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md",
+        "role": "evidence",
+        "rev": "3d1802a3a155dc8475cd439e8dfc1ed2e939cb5b",
+        "sha256": "6a66a7cc9796bdf7127c0647252f71354dc5047f9bcd5ee70ee158b3f8fb03c3"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.node.longitude-interface@1",
+    "claimId": "jiyuan.node.longitude-interface",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "纪元历正交日辰修正与黄道月度初锚为不同文本运算；次交用交终度递推",
+    "scope": "宋史79电子文义，非原刻、数值或传播验证",
+    "discriminator": "L475–479对比L481–482；L488日月度异词；下一交按独立交终度",
+    "reason": "复核原文并登记新合同，不做新数值实验",
+    "levels": [
+      "E2"
+    ],
+    "dependsOn": [],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "22e53ced98a452ccef7ee2d337297031de291ad9d6cf37cebab5fbd8aa16a7fa"
+      },
+      {
+        "path": "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md",
+        "role": "evidence",
+        "rev": "3d1802a3a155dc8475cd439e8dfc1ed2e939cb5b",
+        "sha256": "6a66a7cc9796bdf7127c0647252f71354dc5047f9bcd5ee70ee158b3f8fb03c3"
+      }
+    ]
+  },
+  {
+    "id": "jiyuan.node.native-reconstruction@1",
+    "claimId": "jiyuan.node.native-reconstruction",
+    "version": 1,
+    "prev": null,
+    "action": "BLOCK",
+    "status": "BLOCKED",
+    "origin": "SOURCE_REVIEW",
+    "round": "GZ583",
+    "statement": "纪元原生正交时标及月度—九道宿度联合复原",
+    "scope": "须原参数、完整查重、真实数值及独立检验；不挪观天参数",
+    "discriminator": "5453初锚与交终度递推对抗、原分级截位及物理节点反例",
+    "reason": "全仓全文查重未完成，禁止开启新数值实验",
+    "levels": [
+      "NONE"
+    ],
+    "dependsOn": [
+      "jiyuan.node.longitude-interface@1"
+    ],
+    "results": [],
+    "artifacts": [
+      {
+        "path": "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
+        "role": "evidence",
+        "rev": null,
+        "sha256": "22e53ced98a452ccef7ee2d337297031de291ad9d6cf37cebab5fbd8aa16a7fa"
+      },
+      {
+        "path": "凭证/GZ583_预检部分回执_纪元正交复用与文本检索门禁_chatgpt.md",
+        "role": "report",
+        "rev": "3d1802a3a155dc8475cd439e8dfc1ed2e939cb5b",
+        "sha256": "247728e9c6c052c04ab136c08b126fbfd03179e98c9fc402bea843657d7dc007"
+      },
+      {
+        "path": "研究整理/GZ529_纪元年度黄道与月建赤道假说_chatgpt.md",
+        "role": "report",
+        "rev": "3d1802a3a155dc8475cd439e8dfc1ed2e939cb5b",
+        "sha256": "5735eb3f72f922a092127e923f8f5768e86ad205f963d417f14e252df996ac6c"
+      }
+    ]
+  }
+]

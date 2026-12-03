@@ -5,6 +5,7 @@ import {fileURLToPath} from "node:url";
 import {spawnSync} from "node:child_process";
 import {engine,impact,makeContext,params,defs,canonical,sha256} from "./core.mjs";
 import {extraParams,fixture} from "./operators_v2.mjs";
+import {authorizeNew,lifecycleCommand} from "./lifecycle_cli.mjs";
 const here=path.dirname(fileURLToPath(import.meta.url)),repo=path.resolve(here,"../..");
 const registry=JSON.parse(fs.readFileSync(path.join(here,"registry.json"),"utf8"));
 const presets={raw:{},small:{J:"3273619954"},whole:{J:"3273629944",orientation:180},old:{solarSign:"GZ571_old"},whole0:{J:"3273629944"}};
@@ -16,6 +17,7 @@ export function diskStore(seed,dir,reason,publishedDir=null){
 }
 function main(argv){
  const [cmd,id,preset="raw",...opts]=argv;
+ if(lifecycleCommand(cmd,argv,repo,here))return;
  if(cmd==="gate"){let g=JSON.parse(fs.readFileSync(path.join(here,"migration_status.json"),"utf8"));console.log(JSON.stringify(g,null,2));if(g.mode!=="RESEARCH_ALLOWED")process.exitCode=2;return}
  function textHits(q){let g=spawnSync("git",["-C",repo,"grep","-l","-I","-F","-i","-e",q,"HEAD","--","实验","原始证据","研究整理","凭证","问题树","备忘","数据","工具",":(exclude)工具/研究资产_chatgpt/**"],{encoding:"utf8",maxBuffer:32*1024*1024});if(g.status===1)return [];if(g.status!==0)throw Error("BLOCKED git content search failed: "+g.stderr);return g.stdout.split("\n").filter(Boolean)}
  if(cmd==="textsearch"){let q=argv.slice(1).join(" ");if(!q)throw Error("textsearch requires exact keyword");console.log(JSON.stringify(textHits(q),null,2));return}
@@ -23,6 +25,7 @@ function main(argv){
   let q=argv.slice(1).join(" ").toLowerCase();if(!q)throw Error("lookup needs topic or round");
   const read=n=>JSON.parse(fs.readFileSync(path.join(here,n),"utf8")),matches=x=>JSON.stringify(x).toLowerCase().includes(q),semantic=read("semantic_index.json"),rounds=read("inventory/GZ563-582.json"),archives=read("archive_index.json"),external=read("external_registry.json");
   let out=semantic.topics.filter(matches).map(t=>({...t,assets:t.rounds.flatMap(x=>(rounds.recent||rounds)[x]||[])}));
+  out.push(...read("lifecycle_events.json").filter(matches).map(e=>({type:"claim_version",...e})));
   out.push(...Object.entries(registry.operators).filter(([k,v])=>matches({id:k,...v})).map(([id,v])=>({id,type:"registered_operator",...v})));
   out.push(...archives.entries.filter(matches).map(x=>({type:"archived_result",...x})),...archives.rounds.filter(matches).map(x=>({type:"round_result_index",...x})));
   out.push(...Object.entries(external.operators).filter(([k,v])=>matches({id:k,...v})).map(([id,v])=>({id,type:"existing_engine",...v})));
@@ -47,8 +50,9 @@ function main(argv){
  if(sha256(csv)!==registry.dataset.sha256)throw Error("registry dataset mismatch");
  const overrides=arg("--params")?JSON.parse(fs.readFileSync(arg("--params"),"utf8")):{},extraInput=arg("--input")?JSON.parse(fs.readFileSync(arg("--input"),"utf8")):{};
  const base={...params,...extraParams};for(let k of Object.keys(overrides))if(!Object.hasOwn(base,k))throw Error("BLOCKED unregistered parameter "+k);for(let k of Object.keys(extraInput))if(!Object.hasOwn(fixture,k))throw Error("BLOCKED unknown input "+k);
+ if(allowNew){if(!publish)throw Error("BLOCKED new execution requires --publish");authorizeNew(repo,here,arg("--preflight"),{operator:id,preset,params:overrides,input:extraInput},reason)}
  const e=engine(ctx,diskStore(seed,dir,reason,opts.includes("--no-seed")?null:publishedDir)),r=e.get(id,{...base,...presets[preset],...overrides},{...fixture,...extraInput});
  const result=opts.includes("--full")?r.value:Array.isArray(r.value)?{rows:r.value.length}:r.value?.holdout?{train:r.value.train,holdout:r.value.holdout}:r.value;
- console.log(JSON.stringify({id,preset,key:r.key,resultHash:r.resultHash,newNodes:e.log.filter(x=>x.status==="NEW").map(x=>x.id),reuseCount:e.log.filter(x=>x.status==="REUSE").length,result},null,2));
+ console.log(JSON.stringify({id,preset,key:r.key,resultHash:r.resultHash,newNodes:e.log.filter(x=>x.status==="NEW").map(x=>({id:x.id,key:x.key})),reuseCount:e.log.filter(x=>x.status==="REUSE").length,result},null,2));
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){try{main(process.argv.slice(2))}catch(e){console.error(String(e));process.exitCode=2}}

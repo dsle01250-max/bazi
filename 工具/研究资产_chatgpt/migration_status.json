@@ -53,7 +53,9 @@
     "Preflight before every new GZ: lookup+textsearch+existing data, specify reused stable IDs/source and exact delta; if matching prior result available, REUSE, not a new experiment",
     "Archives may be read only after hash check; summary-only is not row-level truth; never replay archived scripts merely to rediscover numbers",
     "Legacy candidate edges remain separate from executable hard dependencies; external engines require pinned source/package environment; do not mix modern and historical frames",
-    "No blanket release of history or old ledger; re-review only relevant legacy nodes on demand, with no duplication of fixed data"
+    "No blanket release of history or old ledger; re-review only relevant legacy nodes on demand, with no duplication of fixed data",
+    "Claim versions append-only; support/refutation/correction and scope/evidence explicit; stale dependencies transitively marked; all new run result keys indexed before next new run",
+    "New CLI calculation requires reviewed full tracked text/path prepare at current HEAD, exact request/delta, and publish; incomplete or unresolved preflight BLOCKED"
   ],
   "stages": [
     {
@@ -113,5 +115,16 @@
       "status": "LOCAL_RUNTIME_UNVERIFIED",
       "scope": "本轮实际V8原源码与内存fixture FS/模拟Git调用；最终Node CLI磁盘全量checkout/CI NOT_RUN，Python旧引擎ephem/lunardate在本环境缺失、gateway未实跑；旧引擎不可默认为当前可运行"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "IMPLEMENTED_PURE_TESTED_DISK_UNVERIFIED",
+    "events": "工具/研究资产_chatgpt/lifecycle_events.json",
+    "index": "工具/研究资产_chatgpt/lifecycle_index.json",
+    "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
+    "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
+    "activeRound": "GZ583",
+    "preflight": "PARTIAL_PREFLIGHT",
+    "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
+    "priorCache": "unchanged"
+  }
 }

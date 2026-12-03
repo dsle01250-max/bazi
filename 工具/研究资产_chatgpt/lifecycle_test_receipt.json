@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "head": "3d1802a3a155dc8475cd439e8dfc1ed2e939cb5b",
+  "runtime": "actual V8 pure-function evaluation from exact generated lifecycle.mjs source; no filesystem or real Git grep",
+  "tests": [
+    {
+      "name": "seed events validated",
+      "pass": true
+    },
+    {
+      "name": "refuted retained",
+      "pass": true
+    },
+    {
+      "name": "correction marks consumer stale",
+      "pass": true
+    },
+    {
+      "name": "transitive stale",
+      "pass": true
+    },
+    {
+      "name": "duplicate id",
+      "pass": true
+    },
+    {
+      "name": "invalid predecessor",
+      "pass": true
+    },
+    {
+      "name": "unknown dependency",
+      "pass": true
+    },
+    {
+      "name": "missing evidence",
+      "pass": true
+    },
+    {
+      "name": "missing new-run artifacts",
+      "pass": true
+    },
+    {
+      "name": "rewrite old history",
+      "pass": true
+    },
+    {
+      "name": "append only",
+      "pass": true
+    },
+    {
+      "name": "complete receipt",
+      "pass": true
+    },
+    {
+      "name": "stale head",
+      "pass": true
+    },
+    {
+      "name": "missing review",
+      "pass": true
+    },
+    {
+      "name": "blocked hit",
+      "pass": true
+    },
+    {
+      "name": "different request",
+      "pass": true
+    },
+    {
+      "name": "incomplete search",
+      "pass": true
+    }
+  ],
+  "passed": 17,
+  "failed": 0,
+  "cliIntegration": "source patched; Node disk CLI/CI NOT_RUN",
+  "fixture": "synthetic correction and receipt; no historical experiment"
+}
