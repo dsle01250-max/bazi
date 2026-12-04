@@ -1,0 +1,951 @@
+{
+  "schema": 1,
+  "status": "FIXED_SNAPSHOT_SEMANTIC_REVIEW_COMPLETE_NOT_AUTHORIZED",
+  "head": "e373230908041cf6319c2d64b32da17faf93da7f",
+  "ciRun": 47323510147,
+  "job": 145008684714,
+  "taskId": "jiyuan.solar.event.anchor.conditional.v1",
+  "inventoryHash": "8279db8b58e1f3bf971d84747b3e589f1f3d5eb1fce5bd24b83ae090a93152cb",
+  "inventoryHashSource": "CI log reconstructed complete two chunks; hash not independently recomputed",
+  "plan": {
+    "schema": 1,
+    "request": {
+      "operator": "jiyuan.solar.event.anchor.v1",
+      "preset": "raw",
+      "params": {},
+      "input": {
+        "jiyuanSolarEvent": {
+          "frame": "jiyuan.S79.L473.printed_ecliptic_lodge.same_year.conditional",
+          "physicalDay": "0",
+          "calendarDay": "1",
+          "fraction": "3/4",
+          "midnightAngle": "45/2",
+          "signedDailyYingSuo": "450",
+          "nextMidnightAngle": "4709/200",
+          "nextSignedDailyYingSuo": "400",
+          "phaseIndex": 0,
+          "table": "S79_L313_L325_printed_3652572"
+        }
+      }
+    },
+    "keywords": [
+      "求定朔弦望加时日所在度",
+      "求定朔弦望加時日所在度",
+      "萬約之所得盈加縮減其副",
+      "GZ447_逐日率",
+      "GZ532_民日",
+      "jiyuan.solar.event.anchor.v1"
+    ],
+    "delta": "只在未有同定义可执行合同情况下实现L473的显式日内有理加时角、物理日/注历日分离及L490朔相跨宿条件输出；不新算全历",
+    "scope": "单一合成fixture，B0=22.5古度、日盈450万分日率、a=3/4均人为有理控制；历书日+1为标签，备用次日B1=23.545及率400仅负控；宋79 L473、L490、L313–325刊表。非1135真实日躔，不恢复历元、太阳整数舍位、九道、E4/E5；先查已有实现，若需注册再固定HEAD prepare及完整审核；不得直接执行。",
+    "reused": [
+      "GZ447 原始输出 ff9c9351edff14960ed44d6186f654f36a8238d8",
+      "GZ532 合同 97e69784cbae0f30b480ca18300c2850c34f1b67",
+      "GZ584 刊相角证 df2111f50e502e7d214b5e479352a3f19615aeb2"
+    ],
+    "disposition": "UNDECIDED",
+    "note": "Registered conditional operator and V8 source QA 15/15; same fixture already evaluated in source QA, if no prior equivalent formal signature after exact preflight, REGRESSION rather than new mathematics. UNDECIDED; not authorized."
+  },
+  "total": 89,
+  "reviewed": 89,
+  "remaining": 0,
+  "counts": {
+    "RELATED": 82,
+    "REUSE": 7
+  },
+  "reviewMethod": "Actual per-path fetch at fixed head, matching object IDs, extract matched fields of 68 historical review JSON and baseline/index metadata, read source and stored outputs and engineering contracts; no new production run. A parallel connector failure recovered by smaller batches. 89 fixed snapshot only, not authorization on next HEAD.",
+  "supportingObjects": [
+    {
+      "path": "工具/研究资产_chatgpt/jiyuan_solar_event_v1.mjs",
+      "blob": "6e759c5344355d50671f35191c48269dd5482ca9"
+    },
+    {
+      "path": "原始证据/GZ584_加时日躔条件源码QA实际输出_chatgpt.json",
+      "blob": "82acc2b1a7c540d5027987b4918a4f32c656ec63"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/lifecycle_index.json",
+      "blob": "0b5cc1cf7238ae9b84434ed41183d4867a952614"
+    }
+  ],
+  "recommendation": "REGRESSION after real current-HEAD prepare/rebase, complete delta review and finalize; exact fixture same as source QA a, no formal cached result. Preserve 30 operators, old 51 seed and GZ583 result; historical reconstruction blocked.",
+  "reviews": [
+    {
+      "path": "凭证/GZ447转GZ448_纪元统元精度与宫界全表留出_chatgpt.md",
+      "blob": "bc1d61217315d8446c7e2c7008ab400561561e57",
+      "keywords": [
+        "GZ447_逐日率"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ447→448 handoff summarizes three precision candidates and historical labels; references source/output already reviewed; no same event coordinate."
+    },
+    {
+      "path": "凭证/GZ532转GZ533_五星联合绝对宿度输出合同_chatgpt.md",
+      "blob": "215a2e6c9e135c29b65f1542dbeecdc658e53c99",
+      "keywords": [
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ532→533 handoff records 120 day seams, 3652 host encoding checks, not this printed-table conditional event."
+    },
+    {
+      "path": "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
+      "blob": "4ab5f6506cf982d90a032c0fa5c0f3d56f55e1c6",
+      "keywords": [
+        "求定朔弦望加时日所在度",
+        "求定朔弦望加時日所在度",
+        "萬約之所得盈加縮減其副",
+        "GZ447_逐日率",
+        "GZ532_民日",
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Active UNDECIDED plan exact request/keywords and scope; same fixture as source QA, not formal authorization."
+    },
+    {
+      "path": "凭证/研究资产迁移接续_chatgpt.md",
+      "blob": "9406f49c44c0a9984b04256ff3c6277ed59edb86",
+      "keywords": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Main handoff records previous source contract and active request; not a separate implementation or result."
+    },
+    {
+      "path": "原始证据/GZ584_四相定日注历双地址及加时日躔有限请求_chatgpt.md",
+      "blob": "89810c7cb24b59d28bf8989ff598f54492010ae1",
+      "keywords": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "REUSE",
+      "reason": "L472 physical vs label dates and L473 signed daily rate continuous source contract; use existing derivation, no historical midnight anchor supplied."
+    },
+    {
+      "path": "实验/GZ447_逐日率进朔与赤黄宫界_chatgpt.js",
+      "blob": "c0607b00fd1f1b649bedad84d323d0cc12240a23",
+      "keywords": [
+        "GZ447_逐日率"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ447 source local solar correction, physical and seasonal date labels, separate parabolic palace test; reuse upstream candidates without rerun; lacks L473 event output."
+    },
+    {
+      "path": "实验/GZ447_逐日率进朔与赤黄宫界实际输出_chatgpt.json",
+      "blob": "ff9c9351edff14960ed44d6186f654f36a8238d8",
+      "keywords": [
+        "GZ447_逐日率"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ447 stored five rows with three precision models, 1135 physical/label split, 1167 threshold competition; not current synthetic coordinates."
+    },
+    {
+      "path": "实验/GZ532_民日承接及半辰宿度接口_chatgpt.py",
+      "blob": "e04ac599b93872fc63a5e9ddf4b037a10799c493",
+      "keywords": [
+        "GZ532_民日"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ532 exact Fraction civil midnight/rate and yearly generated Huangdao boundaries, not printed table or dual-label event fixture; reuse upstream structure."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/existing_data_index.json",
+      "blob": "eb10cea219d5f9cec23190d17593a23f72c2578e",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Data index exact GZ447 result blob and GZ532 report blob as candidate references, not additional data."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/full_repo_acceptance.mjs",
+      "blob": "232aa1406d66bccf3e7f96bb64c6836d3bc78c25",
+      "keywords": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Full acceptance embeds identical input for source QA and blocked CLI controls; CI success does not publish result."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+      "blob": "8e46a8038aaee6793830992382ff8f73a638170b",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Old 681 path mechanical baseline contains three exact asset references GZ447 source/result and GZ532 report with UNREVIEWED historical tags; no new event."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json",
+      "blob": "5a394c27138a47ff9b2dbd5417653fb9c6fa77ab",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b002.json",
+      "blob": "9d663501e0a6f8cce178c2de532d4066c1177853",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b003.json",
+      "blob": "342c8fffd56e5b8815a09014b4dfaae6bb0e55ee",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b004.json",
+      "blob": "4d81f0d30b173a745645a67c73bbfe39eb84fee1",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b005.json",
+      "blob": "aedd04e152c52e3fc42dbb032019c06f15ec9461",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b006.json",
+      "blob": "d93a7cdb4a3c8f543fc0c5f42cf7dde8e58b9a5e",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b007.json",
+      "blob": "c8b633f7a1b240a4b46b106ad2bbe39bc8842487",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b008.json",
+      "blob": "5826d7c3764e7cf026e126060f0ac6a2857e9e50",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b009.json",
+      "blob": "263864db357bbe14f6e84cb22a9dfa6486f344d6",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b010.json",
+      "blob": "3fa5c391aadbada06ced19fe1e44319c3a6e76db",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b011.json",
+      "blob": "24acc3bfb7475703844022840394c908e5c83dbd",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b012.json",
+      "blob": "69cdeb79a864fa455ad7b5970c5923e349d36979",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b013.json",
+      "blob": "7c91c22917d070c4a50fdb452fbedef0f97c4956",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b014.json",
+      "blob": "c2581e24db40b595e663a625ce375a4b9fde1ba3",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b015.json",
+      "blob": "ed28c59e51a9832d3ffef4b494f604475753b76b",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b016.json",
+      "blob": "280f335cf841612ff1cc045988d118913d2c633f",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b017.json",
+      "blob": "efde6ea636c3347bcb93bbfd8a114c0e5a144012",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b018.json",
+      "blob": "293bcb8d06fa8a1da577537b3a48f11f5700ad50",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b019.json",
+      "blob": "c93efa916c0377b38b0d0dfcc50664325893dc17",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b020.json",
+      "blob": "0d62fb0b8a69fc6589bdac86f46fe9fd29a3d5b8",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b021.json",
+      "blob": "292f4a2b23eab87ae0327c96280ff065ab7ac4c7",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source + stored result); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b022.json",
+      "blob": "7eeaeffd41592dfd3241b58ecd96383b411b285b",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source + stored result); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b023.json",
+      "blob": "923582840bad02ae22244bed006d47fcf972b43d",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source + stored result); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v10.json",
+      "blob": "03b0c3969ed95f9edd10ba6c869e3e398ab47d10",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v11.json",
+      "blob": "4daacc1b0d730dfe777441c9010a0381f20f4d9d",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v12.json",
+      "blob": "9f7c66f299c6604056c9f995c89683f37029dc1f",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v13.json",
+      "blob": "accc0d7e2499e7c41f49b32cfd9da1065169a17c",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v14.json",
+      "blob": "1ddf70113e2c23cd5dc78101bbea8c4f6fe07f85",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v15.json",
+      "blob": "b678060365f8fe90deec82e4ed254f561c4eaa9f",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v16.json",
+      "blob": "60656fe960ee9ee3dc46427f501a7437721ee9a5",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v17.json",
+      "blob": "4f2a9c6276371f63efff2be06930013399517f97",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v18.json",
+      "blob": "898d6076517634598b4903e740264c06c4c6f955",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v19.json",
+      "blob": "0ee42f967d1b1c2bcbe7aad1083c5fb42630bb00",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v2.json",
+      "blob": "3bd9dd461108538a2ad3aaa046ce7ed9ed857340",
+      "keywords": [
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report only); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v20.json",
+      "blob": "cbf59dff14592f7b839cf9a5cf7def48d52eafc7",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v21.json",
+      "blob": "fd40fc117f5d4b429b452bcb3c8ad1ed09ec3903",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v22.json",
+      "blob": "0820c67e6408fbf4faf3d5d444e499df55623fa5",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v23.json",
+      "blob": "fe77ea146e4d6081302279cd651a4b5776cbe539",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v24.json",
+      "blob": "07641e3b2c277cfe7dcd1d2f4ddd7caa929301f0",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v25.json",
+      "blob": "f3fc6ebe8f57aa3e48ea409926189bfe7a1415be",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v26.json",
+      "blob": "280a7ca815044be77c6a55cd964caa70334f7923",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v27.json",
+      "blob": "647304f33f79a1112bb78d71ac17b814a240f52f",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v28.json",
+      "blob": "639948730bf1b77c921e4a3fa12e30aa0c104ad9",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v29.json",
+      "blob": "14f3b23e85164d464dc998185950307eb3a2c359",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v3.json",
+      "blob": "1c52ce340bda9b3dfeadba63a8d94516bf20da96",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v30.json",
+      "blob": "50f6541f5179bbe5fec5aff977d469e5c3c6d012",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v31.json",
+      "blob": "27f65145676a42854c643fc3d3fdc47da886745a",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v32.json",
+      "blob": "9b87bbc92545c57dc84a733a04b3f5787cdf61cf",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v33.json",
+      "blob": "68ea21f5e92bd2f74bc24945faa41227922efb3c",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v34.json",
+      "blob": "456d67cd423098fa75196c6982f4b3c68483ae4d",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v35.json",
+      "blob": "341d3b8eeeabea56ae062032103a21b56a77c4e3",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v36.json",
+      "blob": "0a6a5729e5d6bacf1ca697c9f465820e7dc1a358",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v37.json",
+      "blob": "ca7c39a30fec1b1806e5d39ed09ec5b5005c678b",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v38.json",
+      "blob": "607a06a59fb17933d571198596fa43cad14e687a",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v39.json",
+      "blob": "3a52e7c438826f27c8a666a8709a3c295ecc4b0c",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v4.json",
+      "blob": "bf807df9d0aa613beb3a73f582198e1ebf7b213d",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v40.json",
+      "blob": "133e95d40f061d807f64cb9c3be525d5f2a0680d",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v41.json",
+      "blob": "264c5b1341ea6c7d3a459ef345998cbd72676ca4",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v42.json",
+      "blob": "bd8ed873f68356284275fbbf15bb7e918d600505",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v43.json",
+      "blob": "a71e6826a3d24864d3e24d6fd0841feceb9ad61e",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v44.json",
+      "blob": "20292d37142435a08096a433dc8e9b75fd3ef1ff",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v45.json",
+      "blob": "f6c7d167d37ae232d8355cc1b464d597a447b136",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v46.json",
+      "blob": "bf87e103d2848d040a8f2776340423e2cd07529d",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v5.json",
+      "blob": "fd0d31ac7116130db09a8e32a5f71bf7b8121b4d",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v6.json",
+      "blob": "956ea26237ce5a51d7131b96f816e8ab43ae7e8f",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v7.json",
+      "blob": "d0ab2fa6c083959e425ad9954d0c3a6b24bbcc11",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v8.json",
+      "blob": "9ae1c3b4bcd729ae29cd374c44363ab62b839b23",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v9.json",
+      "blob": "2baf0b335a920ef15251c6b48a9597ef6c0268bf",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/实验.json",
+      "blob": "6615d829385c35dfb6c33fc7b684c56b807febfc",
+      "keywords": [
+        "GZ447_逐日率",
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Experiment shard path+blob inventory points to GZ447 JS/result and GZ532 Python, no semantic equivalence or independent result."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/研究整理.json",
+      "blob": "6d2d3ebf4d8b21862aecc4d6e0a00955626376b0",
+      "keywords": [
+        "GZ532_民日"
+      ],
+      "disposition": "RELATED",
+      "reason": "Report shard path+blob inventory points to GZ532 report only."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/migration_status.json",
+      "blob": "1ff0a2a2f4ddd56b3dd9ef249b661c2fcdd2ff29",
+      "keywords": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Machine currentRequest identifies active plan and unreviewed gate; previous terminal GZ583 retained."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/operators_v2.mjs",
+      "blob": "f51f975d24fc042e4fc95d4b21e55bd4bb7d3fa9",
+      "keywords": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "REUSE",
+      "reason": "Current operator typed adapter and independent frame, same event input; source QA implementation already exists; not another registered equivalent."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/README.md",
+      "blob": "63cdd5ba5d9ff1d4c783bcad252a056bc204da5c",
+      "keywords": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "README documents 30 operators and current UNDECIDED source QA task, not publication."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/registry.json",
+      "blob": "457815cfa41aa04c86b779d0d0d1b09c8448950d",
+      "keywords": [
+        "GZ447_逐日率",
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Registry current operator cachedRecords0 and explicit printed-table contract; old GZ447 source ref, no same formal result."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/semantic_index.json",
+      "blob": "58c4a457deeaaa4babed2da80164ca0125e14701",
+      "keywords": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Semantic topic links GZ447/GZ532/GZ584, REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED."
+    },
+    {
+      "path": "研究整理/GZ447_季节进朔与双历临界判别_chatgpt.md",
+      "blob": "9a4ea002080764ad27dad5b8f44c89c557b2c72b",
+      "keywords": [
+        "GZ447_逐日率"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ447 report three precision candidates, dated labels and separate palace mapping; no native true longitude for target."
+    },
+    {
+      "path": "研究整理/GZ532_民日接缝与绝对宿度输出合同_chatgpt.md",
+      "blob": "97e69784cbae0f30b480ca18300c2850c34f1b67",
+      "keywords": [
+        "GZ532_民日"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ532 five-year midnight seam and year-specific generated boundaries; no same printed-table fixture, use prior results as upstream."
+    },
+    {
+      "path": "研究整理/GZ584_状态与日志增量_chatgpt.md",
+      "blob": "e7f8c8d3591ccede9d9339b408183beecdb26f75",
+      "keywords": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Current GZ584 status increment documents source QA, independent active request, no new formal publication."
+    }
+  ]
+}
