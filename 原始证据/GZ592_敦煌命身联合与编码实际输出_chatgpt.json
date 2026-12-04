@@ -1,0 +1,595 @@
+{
+  "scope": "Conditional reconstruction of joint fate/body selector and downstream codes, not historically attributed later rule or independent sample. Reuse J37 and GZ203/509. No new ephemeris.",
+  "target": {
+    "m": {
+      "branch": "卯",
+      "conditionalZodiac": "天蝎"
+    },
+    "b": {
+      "branch": "酉",
+      "conditionalZodiac": "金牛"
+    }
+  },
+  "moonApprox": {
+    "month": 9,
+    "day": 9,
+    "lodge28": "参",
+    "lodge27": "参",
+    "body": {
+      "branch": "申",
+      "conditionalZodiac": "双子"
+    }
+  },
+  "rows": [
+    {
+      "time": "申",
+      "model": "ASC_DESC",
+      "month": null,
+      "m": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "b": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "申",
+      "model": "DAY_LODGE_OPPOSITE",
+      "month": null,
+      "m": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "b": {
+        "branch": "酉",
+        "conditionalZodiac": "金牛"
+      },
+      "score": {
+        "matches": [
+          true,
+          true
+        ],
+        "both": true
+      }
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_TEXT_MOON",
+      "month": null,
+      "m": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "b": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_DAY_LODGE",
+      "month": null,
+      "m": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "b": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_MONTH_TABLE_MOON",
+      "month": null,
+      "m": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "b": {
+        "branch": "申",
+        "conditionalZodiac": "双子"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_TRUE_MOON",
+      "month": null,
+      "m": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "b": {
+        "branch": "丑",
+        "conditionalZodiac": "摩羯"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "申",
+      "model": "ZW_NATIVE_FORM_OR_MONTH_SENSITIVITY",
+      "month": 9,
+      "m": {
+        "branch": "寅",
+        "conditionalZodiac": "人马"
+      },
+      "b": {
+        "branch": "午",
+        "conditionalZodiac": "狮子"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "申",
+      "model": "ZW_NATIVE_FORM_OR_MONTH_SENSITIVITY",
+      "month": 8,
+      "m": {
+        "branch": "丑",
+        "conditionalZodiac": "摩羯"
+      },
+      "b": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "申",
+      "model": "DOWNSTREAM_CODE_LEDGER",
+      "monthModels": [
+        {
+          "n": 9,
+          "nKind": "historical lunar month label",
+          "month": {
+            "label": "丙戌",
+            "nayin": "土"
+          },
+          "hour": {
+            "label": "壬申",
+            "nayin": "金"
+          },
+          "approxSolar": {
+            "branch": "辰",
+            "conditionalZodiac": "天秤"
+          },
+          "baziM": {
+            "branch": "亥",
+            "conditionalZodiac": "双鱼"
+          },
+          "baziPalaceCode": {
+            "label": "丁亥",
+            "nayin": "土"
+          },
+          "zwM": {
+            "branch": "寅",
+            "conditionalZodiac": "人马"
+          },
+          "zwB": {
+            "branch": "午",
+            "conditionalZodiac": "狮子"
+          },
+          "zwPalaceCode": {
+            "label": "戊寅",
+            "nayin": "土"
+          },
+          "zwBureau": 5,
+          "zwOpposite": false,
+          "zwBodyMinusM": 4,
+          "oldASCmatchesAtStoredSamples": [
+            false,
+            true,
+            false
+          ],
+          "baziMMatchesWrittenFate": false,
+          "approxMatchesSun": true
+        },
+        {
+          "n": 8,
+          "nKind": "modern solar-term month label sensitivity only",
+          "month": {
+            "label": "乙酉",
+            "nayin": "水"
+          },
+          "hour": {
+            "label": "壬申",
+            "nayin": "金"
+          },
+          "approxSolar": {
+            "branch": "巳",
+            "conditionalZodiac": "室女"
+          },
+          "baziM": {
+            "branch": "子",
+            "conditionalZodiac": "宝瓶"
+          },
+          "baziPalaceCode": {
+            "label": "戊子",
+            "nayin": "火"
+          },
+          "zwM": {
+            "branch": "丑",
+            "conditionalZodiac": "摩羯"
+          },
+          "zwB": {
+            "branch": "巳",
+            "conditionalZodiac": "室女"
+          },
+          "zwPalaceCode": {
+            "label": "己丑",
+            "nayin": "火"
+          },
+          "zwBureau": 6,
+          "zwOpposite": false,
+          "zwBodyMinusM": 4,
+          "oldASCmatchesAtStoredSamples": [
+            true,
+            false,
+            false
+          ],
+          "baziMMatchesWrittenFate": false,
+          "approxMatchesSun": false
+        }
+      ],
+      "yearLu": {
+        "year": "庚",
+        "b": "申",
+        "F": "甲申",
+        "H": "甲申",
+        "nayin": "水",
+        "star": "火",
+        "ordinary": "木",
+        "nextL": "寅",
+        "C": "乙"
+      },
+      "hourCode": {
+        "label": "壬申",
+        "nayin": "金"
+      },
+      "trueAscSamples": [
+        314.462,
+        337.224,
+        2.742
+      ],
+      "ascMidpoint": 11,
+      "solarM": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      }
+    },
+    {
+      "time": "辰",
+      "model": "ASC_DESC",
+      "month": null,
+      "m": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "b": {
+        "branch": "酉",
+        "conditionalZodiac": "金牛"
+      },
+      "score": {
+        "matches": [
+          true,
+          true
+        ],
+        "both": true
+      }
+    },
+    {
+      "time": "辰",
+      "model": "DAY_LODGE_OPPOSITE",
+      "month": null,
+      "m": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "b": {
+        "branch": "酉",
+        "conditionalZodiac": "金牛"
+      },
+      "score": {
+        "matches": [
+          true,
+          true
+        ],
+        "both": true
+      }
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_TEXT_MOON",
+      "month": null,
+      "m": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "b": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "score": {
+        "matches": [
+          true,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_DAY_LODGE",
+      "month": null,
+      "m": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "b": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "score": {
+        "matches": [
+          true,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_MONTH_TABLE_MOON",
+      "month": null,
+      "m": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "b": {
+        "branch": "申",
+        "conditionalZodiac": "双子"
+      },
+      "score": {
+        "matches": [
+          true,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_TRUE_MOON",
+      "month": null,
+      "m": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "b": null,
+      "score": {
+        "matches": [
+          true,
+          null
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "辰",
+      "model": "ZW_NATIVE_FORM_OR_MONTH_SENSITIVITY",
+      "month": 9,
+      "m": {
+        "branch": "午",
+        "conditionalZodiac": "狮子"
+      },
+      "b": {
+        "branch": "寅",
+        "conditionalZodiac": "人马"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "辰",
+      "model": "ZW_NATIVE_FORM_OR_MONTH_SENSITIVITY",
+      "month": 8,
+      "m": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "b": {
+        "branch": "丑",
+        "conditionalZodiac": "摩羯"
+      },
+      "score": {
+        "matches": [
+          false,
+          false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "辰",
+      "model": "DOWNSTREAM_CODE_LEDGER",
+      "monthModels": [
+        {
+          "n": 9,
+          "nKind": "historical lunar month label",
+          "month": {
+            "label": "丙戌",
+            "nayin": "土"
+          },
+          "hour": {
+            "label": "戊辰",
+            "nayin": "木"
+          },
+          "approxSolar": {
+            "branch": "辰",
+            "conditionalZodiac": "天秤"
+          },
+          "baziM": {
+            "branch": "卯",
+            "conditionalZodiac": "天蝎"
+          },
+          "baziPalaceCode": {
+            "label": "己卯",
+            "nayin": "土"
+          },
+          "zwM": {
+            "branch": "午",
+            "conditionalZodiac": "狮子"
+          },
+          "zwB": {
+            "branch": "寅",
+            "conditionalZodiac": "人马"
+          },
+          "zwPalaceCode": {
+            "label": "壬午",
+            "nayin": "木"
+          },
+          "zwBureau": 3,
+          "zwOpposite": false,
+          "zwBodyMinusM": 8,
+          "oldASCmatchesAtStoredSamples": [
+            false,
+            true,
+            true
+          ],
+          "baziMMatchesWrittenFate": true,
+          "approxMatchesSun": true
+        },
+        {
+          "n": 8,
+          "nKind": "modern solar-term month label sensitivity only",
+          "month": {
+            "label": "乙酉",
+            "nayin": "水"
+          },
+          "hour": {
+            "label": "戊辰",
+            "nayin": "木"
+          },
+          "approxSolar": {
+            "branch": "巳",
+            "conditionalZodiac": "室女"
+          },
+          "baziM": {
+            "branch": "辰",
+            "conditionalZodiac": "天秤"
+          },
+          "baziPalaceCode": {
+            "label": "庚辰",
+            "nayin": "金"
+          },
+          "zwM": {
+            "branch": "巳",
+            "conditionalZodiac": "室女"
+          },
+          "zwB": {
+            "branch": "丑",
+            "conditionalZodiac": "摩羯"
+          },
+          "zwPalaceCode": {
+            "label": "辛巳",
+            "nayin": "金"
+          },
+          "zwBureau": 4,
+          "zwOpposite": false,
+          "zwBodyMinusM": 8,
+          "oldASCmatchesAtStoredSamples": [
+            true,
+            false,
+            false
+          ],
+          "baziMMatchesWrittenFate": false,
+          "approxMatchesSun": false
+        }
+      ],
+      "yearLu": {
+        "year": "庚",
+        "b": "申",
+        "F": "甲申",
+        "H": "甲申",
+        "nayin": "水",
+        "star": "火",
+        "ordinary": "木",
+        "nextL": "寅",
+        "C": "乙"
+      },
+      "hourCode": {
+        "label": "戊辰",
+        "nayin": "木"
+      },
+      "trueAscSamples": [
+        204.78,
+        216.62,
+        228.417
+      ],
+      "ascMidpoint": 3,
+      "solarM": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      }
+    }
+  ],
+  "oppositionIdentity": "ZW B-M=2h (mod12), opposite iff h=3 or 9; neither Shen nor Chen.",
+  "sourceBlobs": {
+    "凭证/历推J37_P4071七政黄经与申辰双时刻全球并列源证账_chatgpt.md": "843479a57c8046bb70c37b8b7a2506779dd5ff61",
+    "实验/GZ203_禄位遁干与安命实际输出_chatgpt.json": "64a64c6018f10c8d33efee40df901eece991e20a",
+    "研究整理/GZ509_项目记忆与验收缺口审计_chatgpt.md": "1cac5f13bd8dc59af3e7dbc7637f994ae89c88d4",
+    "实验/GZ203_禄位遁干与五星捷论安命接口_chatgpt.js": "507103225f88413bcdfbd9e14777f96f920acd46"
+  }
+}
