@@ -1,0 +1,530 @@
+{
+  "scope": "Exact received Han mean-year phase overlay; all K=0..N-1, not observed planetary events. Civil-day floor endpoints are diagnostic, not independently established historical soil convention. Half windows are inferred equal halves, no original yin-yang label. Named epochs refer to Qian/Han internal chronology, not modern BCE dates.",
+  "checks": 20,
+  "phaseCounts": [
+    {
+      "name": "木",
+      "A": 1728,
+      "N": 1583,
+      "g": 1,
+      "unique": 1583,
+      "hits": 317,
+      "cells": [
+        79,
+        79,
+        79,
+        80
+      ],
+      "halves": [
+        40,
+        39,
+        40,
+        39,
+        39,
+        40,
+        40,
+        40
+      ],
+      "els": {
+        "水": 316,
+        "木": 317,
+        "火": 317,
+        "金": 316,
+        "土": 317
+      },
+      "bound": 0,
+      "expected": 316.6,
+      "delta": 0.39999999999997726,
+      "pct": 20.025268477574226,
+      "civil": 314,
+      "changes": 17,
+      "startOnly": 7,
+      "endOnly": 10
+    },
+    {
+      "name": "金",
+      "A": 3456,
+      "N": 2161,
+      "g": 1,
+      "unique": 2161,
+      "hits": 432,
+      "cells": [
+        108,
+        108,
+        108,
+        108
+      ],
+      "halves": [
+        54,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54
+      ],
+      "els": {
+        "水": 433,
+        "木": 432,
+        "火": 432,
+        "金": 432,
+        "土": 432
+      },
+      "bound": 0,
+      "expected": 432.2,
+      "delta": -0.19999999999998863,
+      "pct": 19.99074502545118,
+      "civil": 431,
+      "changes": 23,
+      "startOnly": 11,
+      "endOnly": 12
+    },
+    {
+      "name": "土",
+      "A": 4320,
+      "N": 4175,
+      "g": 5,
+      "unique": 835,
+      "hits": 835,
+      "cells": [
+        210,
+        210,
+        205,
+        210
+      ],
+      "halves": [
+        105,
+        105,
+        105,
+        105,
+        100,
+        105,
+        105,
+        105
+      ],
+      "els": {
+        "水": 835,
+        "木": 835,
+        "火": 835,
+        "金": 835,
+        "土": 835
+      },
+      "bound": 5,
+      "expected": 835,
+      "delta": 0,
+      "pct": 20,
+      "civil": 835,
+      "changes": 48,
+      "startOnly": 24,
+      "endOnly": 24
+    },
+    {
+      "name": "火",
+      "A": 13824,
+      "N": 6469,
+      "g": 1,
+      "unique": 6469,
+      "hits": 1294,
+      "cells": [
+        323,
+        323,
+        324,
+        324
+      ],
+      "halves": [
+        161,
+        162,
+        162,
+        161,
+        162,
+        162,
+        162,
+        162
+      ],
+      "els": {
+        "水": 1294,
+        "木": 1294,
+        "火": 1294,
+        "金": 1293,
+        "土": 1294
+      },
+      "bound": 0,
+      "expected": 1293.8,
+      "delta": 0.20000000000004547,
+      "pct": 20.003091667954862,
+      "civil": 1293,
+      "changes": 69,
+      "startOnly": 34,
+      "endOnly": 35
+    },
+    {
+      "name": "水",
+      "A": 9216,
+      "N": 29041,
+      "g": 1,
+      "unique": 29041,
+      "hits": 5808,
+      "cells": [
+        1452,
+        1452,
+        1452,
+        1452
+      ],
+      "halves": [
+        726,
+        726,
+        726,
+        726,
+        726,
+        726,
+        726,
+        726
+      ],
+      "els": {
+        "水": 5809,
+        "木": 5808,
+        "火": 5808,
+        "金": 5808,
+        "土": 5808
+      },
+      "bound": 0,
+      "expected": 5808.2,
+      "delta": -0.1999999999998181,
+      "pct": 19.999311318480768,
+      "civil": 5802,
+      "changes": 318,
+      "startOnly": 156,
+      "endOnly": 162
+    }
+  ],
+  "cases": [
+    {
+      "n": 142108,
+      "z": 3598,
+      "u": 2,
+      "r": 520,
+      "month": 6431,
+      "leap": 11,
+      "leapYear": false,
+      "wt": 2022507760,
+      "mt": 2022481448,
+      "winter": {
+        "day": 1314170,
+        "rem": 130,
+        "pillar": "甲寅",
+        "hour": "丑"
+      },
+      "newMoon": {
+        "day": 1314152,
+        "rem": 1520,
+        "pillar": "丙申",
+        "hour": "亥"
+      },
+      "winterAfterMoon": 17.096816114359974,
+      "soil": [
+        {
+          "i": 0,
+          "start": {
+            "day": 1314197,
+            "rem": 736,
+            "pillar": "辛巳",
+            "hour": "巳"
+          },
+          "end": {
+            "day": 1314215,
+            "rem": 1140,
+            "pillar": "己亥",
+            "hour": "申"
+          },
+          "startTicks": 2022549919,
+          "endTicks": 2022578025
+        },
+        {
+          "i": 1,
+          "start": {
+            "day": 1314288,
+            "rem": 1217,
+            "pillar": "壬子",
+            "hour": "酉"
+          },
+          "end": {
+            "day": 1314307,
+            "rem": 82,
+            "pillar": "辛未",
+            "hour": "子"
+          },
+          "startTicks": 2022690449,
+          "endTicks": 2022718555
+        },
+        {
+          "i": 2,
+          "start": {
+            "day": 1314380,
+            "rem": 159,
+            "pillar": "甲申",
+            "hour": "丑"
+          },
+          "end": {
+            "day": 1314398,
+            "rem": 563,
+            "pillar": "壬寅",
+            "hour": "辰"
+          },
+          "startTicks": 2022830979,
+          "endTicks": 2022859085
+        },
+        {
+          "i": 3,
+          "start": {
+            "day": 1314471,
+            "rem": 640,
+            "pillar": "乙卯",
+            "hour": "辰"
+          },
+          "end": {
+            "day": 1314489,
+            "rem": 1044,
+            "pillar": "癸酉",
+            "hour": "申"
+          },
+          "startTicks": 2022971509,
+          "endTicks": 2022999615
+        }
+      ],
+      "events": [
+        {
+          "name": "木",
+          "eventYear": 142108,
+          "back": 0,
+          "phase": 0.624131396083386,
+          "normalized": 224.68730259001896,
+          "soil": true,
+          "soilIndex": 2,
+          "element": "土",
+          "pillar": "壬寅",
+          "hour": "子",
+          "phaseExact": true
+        },
+        {
+          "name": "金",
+          "eventYear": 142108,
+          "back": 0,
+          "phase": 0.6089773253123554,
+          "normalized": 219.23183711244795,
+          "soil": true,
+          "soilIndex": 2,
+          "element": "土",
+          "pillar": "丙申",
+          "hour": "午",
+          "phaseExact": true
+        },
+        {
+          "name": "土",
+          "eventYear": 142108,
+          "back": 0,
+          "phase": 0.8574850299401198,
+          "normalized": 308.6946107784431,
+          "soil": true,
+          "soilIndex": 3,
+          "element": "土",
+          "pillar": "丁卯",
+          "hour": "卯",
+          "phaseExact": true
+        },
+        {
+          "name": "火",
+          "eventYear": 142107,
+          "back": 1,
+          "phase": 0.8992116246715103,
+          "normalized": 323.7161848817437,
+          "soil": false,
+          "soilIndex": -1,
+          "element": "水",
+          "pillar": "丁丑",
+          "hour": "卯",
+          "phaseExact": true
+        },
+        {
+          "name": "水",
+          "eventYear": 142108,
+          "back": 0,
+          "phase": 0.7461175579353329,
+          "normalized": 268.6023208567198,
+          "soil": false,
+          "soilIndex": -1,
+          "element": "金",
+          "pillar": "丙戌",
+          "hour": "未",
+          "phaseExact": true
+        }
+      ]
+    },
+    {
+      "n": 143127,
+      "z": 0,
+      "u": 0,
+      "r": 0,
+      "month": 0,
+      "leap": 0,
+      "leapYear": false,
+      "wt": 0,
+      "mt": 0,
+      "winter": {
+        "day": 0,
+        "rem": 0,
+        "pillar": "甲子",
+        "hour": "子"
+      },
+      "newMoon": {
+        "day": 0,
+        "rem": 0,
+        "pillar": "甲子",
+        "hour": "子"
+      },
+      "winterAfterMoon": 0,
+      "soil": [
+        {
+          "i": 0,
+          "start": {
+            "day": 27,
+            "rem": 606,
+            "pillar": "辛卯",
+            "hour": "辰"
+          },
+          "end": {
+            "day": 45,
+            "rem": 1010,
+            "pillar": "己酉",
+            "hour": "未"
+          },
+          "startTicks": 42159,
+          "endTicks": 70265
+        },
+        {
+          "i": 1,
+          "start": {
+            "day": 118,
+            "rem": 1087,
+            "pillar": "壬戌",
+            "hour": "申"
+          },
+          "end": {
+            "day": 136,
+            "rem": 1491,
+            "pillar": "庚辰",
+            "hour": "亥"
+          },
+          "startTicks": 182689,
+          "endTicks": 210795
+        },
+        {
+          "i": 2,
+          "start": {
+            "day": 210,
+            "rem": 29,
+            "pillar": "甲午",
+            "hour": "子"
+          },
+          "end": {
+            "day": 228,
+            "rem": 433,
+            "pillar": "壬子",
+            "hour": "卯"
+          },
+          "startTicks": 323219,
+          "endTicks": 351325
+        },
+        {
+          "i": 3,
+          "start": {
+            "day": 301,
+            "rem": 510,
+            "pillar": "乙丑",
+            "hour": "卯"
+          },
+          "end": {
+            "day": 319,
+            "rem": 914,
+            "pillar": "癸未",
+            "hour": "未"
+          },
+          "startTicks": 463749,
+          "endTicks": 491855
+        }
+      ],
+      "events": [
+        {
+          "name": "木",
+          "eventYear": 143127,
+          "back": 0,
+          "phase": 0.08528111181301326,
+          "normalized": 30.701200252684774,
+          "soil": true,
+          "soilIndex": 0,
+          "element": "土",
+          "pillar": "乙未",
+          "hour": "丑",
+          "phaseExact": true
+        },
+        {
+          "name": "金",
+          "eventYear": 143127,
+          "back": 0,
+          "phase": 0.33734382230448867,
+          "normalized": 121.44377602961592,
+          "soil": true,
+          "soilIndex": 1,
+          "element": "土",
+          "pillar": "丁卯",
+          "hour": "寅",
+          "phaseExact": true
+        },
+        {
+          "name": "土",
+          "eventYear": 143127,
+          "back": 0,
+          "phase": 0.032335329341317366,
+          "normalized": 11.640718562874252,
+          "soil": false,
+          "soilIndex": -1,
+          "element": "水",
+          "pillar": "乙亥",
+          "hour": "酉",
+          "phaseExact": true
+        },
+        {
+          "name": "火",
+          "eventYear": 143127,
+          "back": 0,
+          "phase": 0.22955634564847735,
+          "normalized": 82.64028443345185,
+          "soil": false,
+          "soilIndex": -1,
+          "element": "木",
+          "pillar": "丁亥",
+          "hour": "戌",
+          "phaseExact": true
+        },
+        {
+          "name": "水",
+          "eventYear": 143127,
+          "back": 0,
+          "phase": 0.7391274405151338,
+          "normalized": 266.08587858544814,
+          "soil": false,
+          "soilIndex": -1,
+          "element": "金",
+          "pillar": "癸巳",
+          "hour": "亥",
+          "phaseExact": true
+        }
+      ]
+    }
+  ],
+  "total": 8686,
+  "Ntotal": 43429,
+  "civilTotal": 8675,
+  "changeTotal": 475,
+  "pct": 20.000460521771167
+}
