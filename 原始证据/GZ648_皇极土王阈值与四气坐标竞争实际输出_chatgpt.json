@@ -1,0 +1,709 @@
+{
+  "scope": "Exact constant-coordinate sensitivity, not emendation. Four qi from four starts interpreted as elapsed 4Q in forward candidate only. No recovered Huangji daily solar table. Proxy uses published approximate half-year lengths, not historical ephemeris.",
+  "checks": 16,
+  "year": 365.24454377840664,
+  "Q": 15.21852265743361,
+  "W": 73.04890875568132,
+  "R": 91.31113594460166,
+  "data": [
+    {
+      "name": "二日",
+      "threshold": 2.1748181259468886,
+      "start": 63.04890875568133,
+      "end": 91.31113594460166,
+      "soil": 28.26222718892033,
+      "startResidual": -10,
+      "soilResidual": 10,
+      "offsetFromFifth": -13.043704531486721,
+      "neededOriginShift": 10,
+      "halfBPhase": 0.714529976036991,
+      "startInSeason": true
+    },
+    {
+      "name": "十二日（数学候选）",
+      "threshold": 12.174818125946889,
+      "start": 73.04890875568132,
+      "end": 91.31113594460166,
+      "soil": 18.26222718892033,
+      "startResidual": 0,
+      "soilResidual": 0,
+      "offsetFromFifth": -3.043704531486722,
+      "neededOriginShift": 0,
+      "halfBPhase": 0,
+      "startInSeason": true
+    },
+    {
+      "name": "二十二日",
+      "threshold": 22.17481812594689,
+      "start": 83.04890875568132,
+      "end": 91.31113594460166,
+      "soil": 8.262227188920333,
+      "startResidual": 10,
+      "soilResidual": -10,
+      "offsetFromFifth": 6.956295468513278,
+      "neededOriginShift": -10,
+      "halfBPhase": 0.285470023963009,
+      "startInSeason": true
+    }
+  ],
+  "alternatives": [
+    {
+      "variant": "二日",
+      "i": 0,
+      "s": -1,
+      "within": false,
+      "residual": -75.22372688162822,
+      "start": -2.1748181259468886
+    },
+    {
+      "variant": "二日",
+      "i": 0,
+      "s": 1,
+      "within": true,
+      "residual": -70.87409062973444,
+      "start": 2.1748181259468886
+    },
+    {
+      "variant": "二日",
+      "i": 1,
+      "s": -1,
+      "within": true,
+      "residual": -60.00520422419461,
+      "start": 13.043704531486721
+    },
+    {
+      "variant": "二日",
+      "i": 1,
+      "s": 1,
+      "within": true,
+      "residual": -55.65556797230083,
+      "start": 17.3933407833805
+    },
+    {
+      "variant": "二日",
+      "i": 2,
+      "s": -1,
+      "within": true,
+      "residual": -44.786681566761,
+      "start": 28.26222718892033
+    },
+    {
+      "variant": "二日",
+      "i": 2,
+      "s": 1,
+      "within": true,
+      "residual": -40.43704531486722,
+      "start": 32.61186344081411
+    },
+    {
+      "variant": "二日",
+      "i": 3,
+      "s": -1,
+      "within": true,
+      "residual": -29.568158909327387,
+      "start": 43.480749846353945
+    },
+    {
+      "variant": "二日",
+      "i": 3,
+      "s": 1,
+      "within": true,
+      "residual": -25.21852265743361,
+      "start": 47.83038609824772
+    },
+    {
+      "variant": "二日",
+      "i": 4,
+      "s": -1,
+      "within": true,
+      "residual": -14.349636251893777,
+      "start": 58.699272503787554
+    },
+    {
+      "variant": "二日",
+      "i": 4,
+      "s": 1,
+      "within": true,
+      "residual": -10,
+      "start": 63.04890875568133
+    },
+    {
+      "variant": "二日",
+      "i": 5,
+      "s": -1,
+      "within": true,
+      "residual": 0.8688864055398337,
+      "start": 73.91779516122116
+    },
+    {
+      "variant": "二日",
+      "i": 5,
+      "s": 1,
+      "within": true,
+      "residual": 5.218522657433611,
+      "start": 78.26743141311493
+    },
+    {
+      "variant": "二日",
+      "i": 6,
+      "s": -1,
+      "within": true,
+      "residual": 16.087409062973443,
+      "start": 89.13631781865477
+    },
+    {
+      "variant": "二日",
+      "i": 6,
+      "s": 1,
+      "within": false,
+      "residual": 20.43704531486722,
+      "start": 93.48595407054856
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 0,
+      "s": -1,
+      "within": false,
+      "residual": -85.22372688162822,
+      "start": -12.174818125946889
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 0,
+      "s": 1,
+      "within": true,
+      "residual": -60.87409062973444,
+      "start": 12.174818125946889
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 1,
+      "s": -1,
+      "within": true,
+      "residual": -70.00520422419461,
+      "start": 3.043704531486722
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 1,
+      "s": 1,
+      "within": true,
+      "residual": -45.65556797230083,
+      "start": 27.3933407833805
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 2,
+      "s": -1,
+      "within": true,
+      "residual": -54.786681566761,
+      "start": 18.26222718892033
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 2,
+      "s": 1,
+      "within": true,
+      "residual": -30.43704531486722,
+      "start": 42.61186344081411
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 3,
+      "s": -1,
+      "within": true,
+      "residual": -39.56815890932739,
+      "start": 33.480749846353945
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 3,
+      "s": 1,
+      "within": true,
+      "residual": -15.21852265743361,
+      "start": 57.83038609824772
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 4,
+      "s": -1,
+      "within": true,
+      "residual": -24.349636251893777,
+      "start": 48.699272503787554
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 4,
+      "s": 1,
+      "within": true,
+      "residual": 0,
+      "start": 73.04890875568132
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 5,
+      "s": -1,
+      "within": true,
+      "residual": -9.131113594460166,
+      "start": 63.917795161221164
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 5,
+      "s": 1,
+      "within": true,
+      "residual": 15.21852265743361,
+      "start": 88.26743141311493
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 6,
+      "s": -1,
+      "within": true,
+      "residual": 6.087409062973444,
+      "start": 79.13631781865477
+    },
+    {
+      "variant": "十二日（数学候选）",
+      "i": 6,
+      "s": 1,
+      "within": false,
+      "residual": 30.43704531486722,
+      "start": 103.48595407054856
+    },
+    {
+      "variant": "二十二日",
+      "i": 0,
+      "s": -1,
+      "within": false,
+      "residual": -95.22372688162822,
+      "start": -22.17481812594689
+    },
+    {
+      "variant": "二十二日",
+      "i": 0,
+      "s": 1,
+      "within": true,
+      "residual": -50.87409062973444,
+      "start": 22.17481812594689
+    },
+    {
+      "variant": "二十二日",
+      "i": 1,
+      "s": -1,
+      "within": false,
+      "residual": -80.00520422419461,
+      "start": -6.956295468513278
+    },
+    {
+      "variant": "二十二日",
+      "i": 1,
+      "s": 1,
+      "within": true,
+      "residual": -35.65556797230083,
+      "start": 37.3933407833805
+    },
+    {
+      "variant": "二十二日",
+      "i": 2,
+      "s": -1,
+      "within": true,
+      "residual": -64.786681566761,
+      "start": 8.262227188920333
+    },
+    {
+      "variant": "二十二日",
+      "i": 2,
+      "s": 1,
+      "within": true,
+      "residual": -20.43704531486722,
+      "start": 52.61186344081411
+    },
+    {
+      "variant": "二十二日",
+      "i": 3,
+      "s": -1,
+      "within": true,
+      "residual": -49.56815890932739,
+      "start": 23.480749846353945
+    },
+    {
+      "variant": "二十二日",
+      "i": 3,
+      "s": 1,
+      "within": true,
+      "residual": -5.218522657433611,
+      "start": 67.83038609824771
+    },
+    {
+      "variant": "二十二日",
+      "i": 4,
+      "s": -1,
+      "within": true,
+      "residual": -34.34963625189378,
+      "start": 38.699272503787554
+    },
+    {
+      "variant": "二十二日",
+      "i": 4,
+      "s": 1,
+      "within": true,
+      "residual": 10,
+      "start": 83.04890875568132
+    },
+    {
+      "variant": "二十二日",
+      "i": 5,
+      "s": -1,
+      "within": true,
+      "residual": -19.131113594460167,
+      "start": 53.917795161221164
+    },
+    {
+      "variant": "二十二日",
+      "i": 5,
+      "s": 1,
+      "within": false,
+      "residual": 25.21852265743361,
+      "start": 98.26743141311493
+    },
+    {
+      "variant": "二十二日",
+      "i": 6,
+      "s": -1,
+      "within": true,
+      "residual": -3.9125909370265557,
+      "start": 69.13631781865477
+    },
+    {
+      "variant": "二十二日",
+      "i": 6,
+      "s": 1,
+      "within": false,
+      "residual": 40.43704531486722,
+      "start": 113.48595407054856
+    }
+  ],
+  "exact": [
+    {
+      "variant": "十二日（数学候选）",
+      "i": 4,
+      "s": 1,
+      "within": true,
+      "residual": 0,
+      "start": 73.04890875568132
+    }
+  ],
+  "closest": [
+    {
+      "name": "二日",
+      "best": {
+        "variant": "二日",
+        "i": 5,
+        "s": -1,
+        "within": true,
+        "residual": 0.8688864055398337,
+        "start": 73.91779516122116
+      }
+    },
+    {
+      "name": "十二日（数学候选）",
+      "best": {
+        "variant": "十二日（数学候选）",
+        "i": 4,
+        "s": 1,
+        "within": true,
+        "residual": 0,
+        "start": 73.04890875568132
+      }
+    },
+    {
+      "name": "二十二日",
+      "best": {
+        "variant": "二十二日",
+        "i": 6,
+        "s": -1,
+        "within": true,
+        "residual": -3.9125909370265557,
+        "start": 69.13631781865477
+      }
+    }
+  ],
+  "zhang": {
+    "yearFromSuiFen": 365.2195825515947,
+    "yearFromQi": 365.24303470919324,
+    "startAfterSolstice": 27.393227603189494,
+    "expected3Y40FromSuiFen": 27.391468691369607,
+    "expected3Y40FromQi": 27.393227603189494,
+    "residualSuiFenTicksTimes40": "120000",
+    "residualQiTicksTimes40": "0",
+    "residualSuiFenSeconds": 151.9699812382739,
+    "yearDifferenceDays": 0.02345215759849906
+  },
+  "eps": [
+    {
+      "boundDays": 0,
+      "variant": [
+        {
+          "name": "二日",
+          "canMatch": false,
+          "minimumRemainingError": 10
+        },
+        {
+          "name": "十二日（数学候选）",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "二十二日",
+          "canMatch": false,
+          "minimumRemainingError": 10
+        }
+      ]
+    },
+    {
+      "boundDays": 0.5,
+      "variant": [
+        {
+          "name": "二日",
+          "canMatch": false,
+          "minimumRemainingError": 9.5
+        },
+        {
+          "name": "十二日（数学候选）",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "二十二日",
+          "canMatch": false,
+          "minimumRemainingError": 9.5
+        }
+      ]
+    },
+    {
+      "boundDays": 1,
+      "variant": [
+        {
+          "name": "二日",
+          "canMatch": false,
+          "minimumRemainingError": 9
+        },
+        {
+          "name": "十二日（数学候选）",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "二十二日",
+          "canMatch": false,
+          "minimumRemainingError": 9
+        }
+      ]
+    },
+    {
+      "boundDays": 2,
+      "variant": [
+        {
+          "name": "二日",
+          "canMatch": false,
+          "minimumRemainingError": 8
+        },
+        {
+          "name": "十二日（数学候选）",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "二十二日",
+          "canMatch": false,
+          "minimumRemainingError": 8
+        }
+      ]
+    },
+    {
+      "boundDays": 3,
+      "variant": [
+        {
+          "name": "二日",
+          "canMatch": false,
+          "minimumRemainingError": 7
+        },
+        {
+          "name": "十二日（数学候选）",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "二十二日",
+          "canMatch": false,
+          "minimumRemainingError": 7
+        }
+      ]
+    },
+    {
+      "boundDays": 5,
+      "variant": [
+        {
+          "name": "二日",
+          "canMatch": false,
+          "minimumRemainingError": 5
+        },
+        {
+          "name": "十二日（数学候选）",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "二十二日",
+          "canMatch": false,
+          "minimumRemainingError": 5
+        }
+      ]
+    },
+    {
+      "boundDays": 9,
+      "variant": [
+        {
+          "name": "二日",
+          "canMatch": false,
+          "minimumRemainingError": 1
+        },
+        {
+          "name": "十二日（数学候选）",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "二十二日",
+          "canMatch": false,
+          "minimumRemainingError": 1
+        }
+      ]
+    },
+    {
+      "boundDays": 10,
+      "variant": [
+        {
+          "name": "二日",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "十二日（数学候选）",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        },
+        {
+          "name": "二十二日",
+          "canMatch": true,
+          "minimumRemainingError": 0
+        }
+      ]
+    }
+  ],
+  "proxy": {
+    "scope": "Secondary rounded uniform half-year segment lengths only, NOT historical daily interpolation; arbitrary fast half-year anchor for scale diagnostic, four qi from four starts.",
+    "fast": 14.54,
+    "slow": 15.45,
+    "mean": 15.21852265743361,
+    "rows": [
+      {
+        "season": 0,
+        "name": "二日",
+        "offset": 60.23785317031557,
+        "reference": 69.792,
+        "residual": -9.554146829684434,
+        "correction": -2.8110555853657573
+      },
+      {
+        "season": 0,
+        "name": "十二日（数学候选）",
+        "offset": 69.792,
+        "reference": 69.792,
+        "residual": 0,
+        "correction": -3.256908755681323
+      },
+      {
+        "season": 0,
+        "name": "二十二日",
+        "offset": 79.34614682968441,
+        "reference": 69.792,
+        "residual": 9.554146829684413,
+        "correction": -3.70276192599691
+      },
+      {
+        "season": 1,
+        "name": "二日",
+        "offset": 61.277897625954296,
+        "reference": 71.43,
+        "residual": -10.152102374045711,
+        "correction": -1.7710111297270288
+      },
+      {
+        "season": 1,
+        "name": "十二日（数学候选）",
+        "offset": 71.43,
+        "reference": 71.43,
+        "residual": 0,
+        "correction": -1.6189087556813178
+      },
+      {
+        "season": 1,
+        "name": "二十二日",
+        "offset": 81.58210237404569,
+        "reference": 71.43,
+        "residual": 10.152102374045683,
+        "correction": -1.4668063816356351
+      },
+      {
+        "season": 2,
+        "name": "二日",
+        "offset": 64.00789762595434,
+        "reference": 74.16000000000003,
+        "residual": -10.152102374045683,
+        "correction": 0.9589888702730178
+      },
+      {
+        "season": 2,
+        "name": "十二日（数学候选）",
+        "offset": 74.16000000000003,
+        "reference": 74.16000000000003,
+        "residual": 0,
+        "correction": 1.1110912443187004
+      },
+      {
+        "season": 2,
+        "name": "二十二日",
+        "offset": 84.31210237404571,
+        "reference": 74.16000000000003,
+        "residual": 10.152102374045683,
+        "correction": 1.263193618364383
+      },
+      {
+        "season": 3,
+        "name": "二日",
+        "offset": 62.96785317031561,
+        "reference": 72.52200000000005,
+        "residual": -9.554146829684441,
+        "correction": -0.08105558536571777
+      },
+      {
+        "season": 3,
+        "name": "十二日（数学候选）",
+        "offset": 72.52200000000005,
+        "reference": 72.52200000000005,
+        "residual": 0,
+        "correction": -0.5269087556812764
+      },
+      {
+        "season": 3,
+        "name": "二十二日",
+        "offset": 82.07614682968443,
+        "reference": 72.52200000000005,
+        "residual": 9.554146829684385,
+        "correction": -0.9727619259968918
+      }
+    ]
+  }
+}
