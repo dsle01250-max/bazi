@@ -1,0 +1,570 @@
+{
+  "scope": "HKO official event minutes, ideal GZ596 table, piecewise linear angular approximation (not ephemeris); B tail clamp explicit; minute-grid counts not independent observations; historical textual cases not independently dated",
+  "inputs": {
+    "terms": [
+      {
+        "i": 0,
+        "label": "寅",
+        "knots": [
+          "2023-02-04T10:43+08:00",
+          "2023-02-19T06:34+08:00",
+          "2023-03-06T04:36+08:00"
+        ]
+      },
+      {
+        "i": 1,
+        "label": "卯",
+        "knots": [
+          "2023-03-06T04:36+08:00",
+          "2023-03-21T05:24+08:00",
+          "2023-04-05T09:13+08:00"
+        ]
+      },
+      {
+        "i": 4,
+        "label": "午",
+        "knots": [
+          "2023-06-06T06:18+08:00",
+          "2023-06-21T22:58+08:00",
+          "2023-07-07T16:31+08:00"
+        ]
+      }
+    ],
+    "lunar": [
+      {
+        "i": 0,
+        "leap": false,
+        "start": "2023-01-22T00:00+08:00"
+      },
+      {
+        "i": 1,
+        "leap": false,
+        "start": "2023-02-20T00:00+08:00"
+      },
+      {
+        "i": 1,
+        "leap": true,
+        "start": "2023-03-22T00:00+08:00"
+      },
+      {
+        "i": 2,
+        "leap": false,
+        "start": "2023-04-20T00:00+08:00"
+      },
+      {
+        "i": 3,
+        "leap": false,
+        "start": "2023-05-19T00:00+08:00"
+      },
+      {
+        "i": 4,
+        "leap": false,
+        "start": "2023-06-18T00:00+08:00"
+      },
+      {
+        "i": 5,
+        "leap": false,
+        "start": "2023-07-18T00:00+08:00"
+      }
+    ],
+    "probes": [
+      "2023-02-04T10:43+08:00",
+      "2023-02-20T00:00+08:00",
+      "2023-03-06T04:36+08:00",
+      "2023-03-21T23:59+08:00",
+      "2023-03-22T00:00+08:00",
+      "2023-06-06T06:18+08:00",
+      "2023-06-18T00:00+08:00"
+    ],
+    "cases": [
+      {
+        "pillar": "甲戌 丙寅 戊辰 庚申",
+        "ordinal": 6,
+        "expectedElement": "土"
+      },
+      {
+        "pillar": "甲戌 丙寅 戊寅 丙辰",
+        "ordinal": 15,
+        "expectedElement": "木"
+      }
+    ]
+  },
+  "results": [
+    {
+      "label": "寅",
+      "L_min": 42833,
+      "L_days": 29.74513888888889,
+      "mid_min": 21351,
+      "mid_minus_half_min": -65.5,
+      "tail_overrun_min": 0,
+      "cuts": [
+        {
+          "k": 5,
+          "B": "2023-02-09 10:43 HKT",
+          "D": "2023-02-09 09:41 HKT",
+          "C": "2023-02-09 09:20 HKT",
+          "DminusB_min": -61.16666666790843,
+          "CminusB_min": -83,
+          "CminusD_min": -21.83333333209157
+        },
+        {
+          "k": 10,
+          "B": "2023-02-14 10:43 HKT",
+          "D": "2023-02-14 08:40 HKT",
+          "C": "2023-02-14 07:57 HKT",
+          "DminusB_min": -122.33333333209157,
+          "CminusB_min": -166,
+          "CminusD_min": -43.66666666790843
+        }
+      ],
+      "n": 42833,
+      "pairs": {
+        "B_D": 183,
+        "B_C_interp": 249,
+        "C_interp_D": 66,
+        "A_B": 24756,
+        "A_sameRow_B": 28800
+      }
+    },
+    {
+      "label": "卯",
+      "L_min": 43477,
+      "L_days": 30.19236111111111,
+      "mid_min": 21648,
+      "mid_minus_half_min": -90.5,
+      "tail_overrun_min": 277,
+      "cuts": [
+        {
+          "k": 7,
+          "B": "2023-03-13 04:36 HKT",
+          "D": "2023-03-13 05:40 HKT",
+          "C": "2023-03-13 04:58 HKT",
+          "DminusB_min": 64.63333333283663,
+          "CminusB_min": 22.399999998509884,
+          "CminusD_min": -42.233333334326744
+        }
+      ],
+      "n": 43477,
+      "pairs": {
+        "B_D": 65,
+        "B_C_interp": 23,
+        "C_interp_D": 42,
+        "A_B": 20160,
+        "A_sameRow_B": 20160
+      }
+    },
+    {
+      "label": "午",
+      "L_min": 45253,
+      "L_days": 31.425694444444446,
+      "mid_min": 22600,
+      "mid_minus_half_min": -26.5,
+      "tail_overrun_min": 2053,
+      "cuts": [
+        {
+          "k": 7,
+          "B": "2023-06-13 06:18 HKT",
+          "D": "2023-06-13 14:17 HKT",
+          "C": "2023-06-13 14:04 HKT",
+          "DminusB_min": 479.0333333350718,
+          "CminusB_min": 466.66666666790843,
+          "CminusD_min": -12.366666667163372
+        }
+      ],
+      "n": 45253,
+      "pairs": {
+        "B_D": 480,
+        "B_C_interp": 467,
+        "C_interp_D": 13,
+        "A_B": 16902,
+        "A_sameRow_B": 20160
+      }
+    }
+  ],
+  "probes": [
+    {
+      "t": "2023-02-04 10:43 HKT",
+      "solarMonth": "寅",
+      "lunarMonth": 1,
+      "leap": false,
+      "lunarDay": 14,
+      "u": 0,
+      "v": 0,
+      "w": 0,
+      "A": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "A_sameRow": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "B": {
+        "stem": "艮",
+        "el": "土"
+      },
+      "B_strict": {
+        "stem": "艮",
+        "el": "土"
+      },
+      "D": {
+        "stem": "艮",
+        "el": "土"
+      },
+      "C_interp": {
+        "stem": "艮",
+        "el": "土"
+      }
+    },
+    {
+      "t": "2023-02-20 00:00 HKT",
+      "solarMonth": "寅",
+      "lunarMonth": 2,
+      "leap": false,
+      "lunarDay": 1,
+      "u": 15.553472222222222,
+      "v": 15.68673686176546,
+      "w": 15.730378921888093,
+      "A": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "A_sameRow": {
+        "stem": "艮",
+        "el": "土"
+      },
+      "B": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "B_strict": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "D": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "C_interp": {
+        "stem": "甲",
+        "el": "木"
+      }
+    },
+    {
+      "t": "2023-03-06 04:36 HKT",
+      "solarMonth": "卯",
+      "lunarMonth": 2,
+      "leap": false,
+      "lunarDay": 15,
+      "u": 0,
+      "v": 0,
+      "w": 0,
+      "A": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "A_sameRow": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "B": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "B_strict": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "D": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "C_interp": {
+        "stem": "甲",
+        "el": "木"
+      }
+    },
+    {
+      "t": "2023-03-21 23:59 HKT",
+      "solarMonth": "卯",
+      "lunarMonth": 2,
+      "leap": false,
+      "lunarDay": 30,
+      "u": 15.807638888888889,
+      "v": 15.706925500839525,
+      "w": 15.76618260112694,
+      "A": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "A_sameRow": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "B": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "B_strict": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "D": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "C_interp": {
+        "stem": "乙",
+        "el": "木"
+      }
+    },
+    {
+      "t": "2023-03-22 00:00 HKT",
+      "solarMonth": "卯",
+      "lunarMonth": 2,
+      "leap": true,
+      "lunarDay": 1,
+      "u": 15.808333333333334,
+      "v": 15.707615520850105,
+      "w": 15.766869760410463,
+      "A": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "A_sameRow": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "B": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "B_strict": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "D": {
+        "stem": "乙",
+        "el": "木"
+      },
+      "C_interp": {
+        "stem": "乙",
+        "el": "木"
+      }
+    },
+    {
+      "t": "2023-06-06 06:18 HKT",
+      "solarMonth": "午",
+      "lunarMonth": 4,
+      "leap": false,
+      "lunarDay": 19,
+      "u": 0,
+      "v": 0,
+      "w": 0,
+      "A": {
+        "stem": "丙",
+        "el": "火"
+      },
+      "A_sameRow": {
+        "stem": "丁",
+        "el": "火"
+      },
+      "B": {
+        "stem": "丙",
+        "el": "火"
+      },
+      "B_strict": {
+        "stem": "丙",
+        "el": "火"
+      },
+      "D": {
+        "stem": "丙",
+        "el": "火"
+      },
+      "C_interp": {
+        "stem": "丙",
+        "el": "火"
+      }
+    },
+    {
+      "t": "2023-06-18 00:00 HKT",
+      "solarMonth": "午",
+      "lunarMonth": 5,
+      "leap": false,
+      "lunarDay": 1,
+      "u": 11.7375,
+      "v": 11.205002983227631,
+      "w": 11.218141592920354,
+      "A": {
+        "stem": "丙",
+        "el": "火"
+      },
+      "A_sameRow": {
+        "stem": "丙",
+        "el": "火"
+      },
+      "B": {
+        "stem": "丁",
+        "el": "火"
+      },
+      "B_strict": {
+        "stem": "丁",
+        "el": "火"
+      },
+      "D": {
+        "stem": "丁",
+        "el": "火"
+      },
+      "C_interp": {
+        "stem": "丁",
+        "el": "火"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "pillar": "甲戌 丙寅 戊辰 庚申",
+      "ordinal": 6,
+      "expectedElement": "土",
+      "firstSanMing": {
+        "stem": "丙",
+        "el": "火"
+      },
+      "DiTianSui": {
+        "stem": "戊",
+        "el": "土"
+      }
+    },
+    {
+      "pillar": "甲戌 丙寅 戊寅 丙辰",
+      "ordinal": 15,
+      "expectedElement": "木",
+      "firstSanMing": {
+        "stem": "甲",
+        "el": "木"
+      },
+      "DiTianSui": {
+        "stem": "甲",
+        "el": "木"
+      }
+    }
+  ],
+  "archive": [
+    {
+      "date": "1830-09-20",
+      "monthAngle": 8,
+      "lunarMonth": 8,
+      "lunarDay": 4,
+      "angleRange": [
+        11.157824000000005,
+        11.647085000000004,
+        12.136473999999993
+      ],
+      "A": {
+        "stem": "庚",
+        "el": "金"
+      },
+      "angle": [
+        {
+          "stem": "辛",
+          "el": "金"
+        },
+        {
+          "stem": "辛",
+          "el": "金"
+        },
+        {
+          "stem": "辛",
+          "el": "金"
+        }
+      ]
+    },
+    {
+      "date": "1835-05-16",
+      "monthAngle": 4,
+      "lunarMonth": 4,
+      "lunarDay": 19,
+      "angleRange": [
+        9.034152000000006,
+        9.515633999999977,
+        9.99703199999999
+      ],
+      "A": {
+        "stem": "丙",
+        "el": "火"
+      },
+      "angle": [
+        {
+          "stem": "庚",
+          "el": "金"
+        },
+        {
+          "stem": "庚",
+          "el": "金"
+        },
+        {
+          "stem": "庚",
+          "el": "金"
+        }
+      ]
+    },
+    {
+      "date": "1849-12-12",
+      "monthAngle": 11,
+      "lunarMonth": 10,
+      "lunarDay": 28,
+      "angleRange": [
+        4.555665999999974,
+        5.0644399999999905,
+        5.573277000000019
+      ],
+      "A": {
+        "stem": "壬",
+        "el": "水"
+      },
+      "angle": [
+        {
+          "stem": "壬",
+          "el": "水"
+        },
+        {
+          "stem": "壬",
+          "el": "水"
+        },
+        {
+          "stem": "壬",
+          "el": "水"
+        }
+      ]
+    },
+    {
+      "date": "1856-11-08",
+      "monthAngle": 10,
+      "lunarMonth": 10,
+      "lunarDay": 11,
+      "angleRange": [
+        0.45346399999999676,
+        0.9559619999999995,
+        1.458558000000039
+      ],
+      "A": {
+        "stem": "壬",
+        "el": "水"
+      },
+      "angle": [
+        {
+          "stem": "戊",
+          "el": "土"
+        },
+        {
+          "stem": "戊",
+          "el": "土"
+        },
+        {
+          "stem": "戊",
+          "el": "土"
+        }
+      ]
+    }
+  ]
+}
