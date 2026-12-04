@@ -1,0 +1,18 @@
+import {readFileSync} from 'node:fs';
+function run(old,soil){
+ const mod=(x,n)=>((x%n)+n)%n,E=["木","火","土","金","水"],G="甲乙丙丁戊己庚辛壬癸",B="子丑寅卯辰巳午未申酉戌亥";
+ const rows=Array.from({length:360},(_,t)=>{let r=mod(t-15,360),q=Math.floor(r/90);return {t,r,q,season:soil.days[r].old?"土":["木","火","金","水"][q],double:soil.days[r].middle?"土":["木","火","金","水"][q],yun:E[Math.floor(t/72)],qi:["木","君火","相火","土","金","水"][Math.floor(t/60)]}});
+ const count=a=>a.filter(Boolean).length;
+ const comparison={mainVsSeason:count(rows.map(r=>r.yun===r.season)),mainVsDouble:count(rows.map(r=>r.yun===r.double)),soilMainSeason:count(rows.map(r=>r.yun==="土"&&r.season==="土")),soilQiSeason:count(rows.map(r=>r.qi==="土"&&r.season==="土")),soilMainQi:count(rows.map(r=>r.yun==="土"&&r.qi==="土")),soilTriple:count(rows.map(r=>r.yun==="土"&&r.qi==="土"&&r.season==="土"))};
+ const phase=Array.from({length:360},(_,p)=>{const mask=rows.map(r=>mod(r.t-p,360)<72);return [p,count(mask.map((x,i)=>x&&rows[i].season==="土")),count(mask.map((x,i)=>x&&rows[i].double==="土"))]});
+ const best={season:Math.max(...phase.map(x=>x[1])),double:Math.max(...phase.map(x=>x[2]))};
+ const yunByStem=i=>old.tiger[mod(i,10)].direct,seq=(n,offset)=>Array.from({length:5},(_,k)=>{let j=mod(n+offset+k,10);return G[j]+yunByStem(j)+(j%2===0?"太":"少")});
+ const years=Array.from({length:60},(_,n)=>{let y=yunByStem(n),ys=E.indexOf(y),yearTone=n%2===0?0:1,main=E.map((e,k)=>mod(yearTone+k-ys,2)===0?"太":"少");let direct=seq(n,0),minus=seq(n,-2),plus=seq(n,2),hour=[3,21,15,9][n%4];return {n,year:G[n%10]+B[n%12],yearYun:y,main,direct,minus,plus,hour,mainYearTone:main[ys],expectedTone:yearTone===0?"太":"少",sameMinus:direct.filter((x,i)=>x[1]===minus[i][1]).length,samePlus:direct.filter((x,i)=>x[1]===plus[i][1]).length,soilPositions:[direct,minus,plus].map(a=>a.findIndex(x=>x[1]==="土"))}});
+ const examples=[["壬子","太少太少太"],["戊子","少太少太少"],["丁丑","少太少太少"],["己丑","少太少太少"],["乙丑","太少太少太"]].map(([year,expected])=>({year,expected,actual:years.find(y=>y.year===year).main.join("")}));
+ const hours={};years.forEach(x=>hours[x.hour]=(hours[x.hour]||0)+1);
+ const units={year:365.25,main:73.05,qi:60.875,soil:18.2625,nine:9.13125};
+ const assertions={reuse:old.partitions.find(x=>x.parts.join()==="5,6").intervals===10,yearClosure:units.main*5===units.year&&units.qi*6===units.year,soilBudget:units.soil*4===units.main,rank72:["yun","season","double"].every(k=>count(rows.map(r=>r[k]==="土"))===72),qi60:count(rows.map(r=>r.qi==="土"))===60,phaseBound:best.season===18&&best.double===18,guestDiff:years.every(y=>y.sameMinus===0&&y.samePlus===0&&new Set(y.soilPositions).size===3),tones:years.every(y=>y.mainYearTone===y.expectedTone),examples:examples.every(x=>x.expected===x.actual),hours:Object.values(hours).every(x=>x===15),triple:comparison.soilMainSeason===18&&comparison.soilQiSeason===15&&comparison.soilTriple===15};
+ return {scope:"Dahan=0, Lichun=15, nominal effective days; seasonal masks reused from GZ620, not dates supplied by Suwen. ±2 guest stem offsets are competing readings, not adjudicated. Guest hour labels are conventional hour proxies; no ancient clock conversion. Direct guest sequence and 13-day early timing kept separate.",units,rowColumns:["t","r","q","season","double","yun","qi"],rows:rows.map(r=>[r.t,r.r,r.q,r.season,r.double,r.yun,r.qi]),phaseColumns:["p","seasonOverlap","doubleOverlap"],phase,comparison,best,years,examples,hours,assertions};
+}
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
+const out=run(...["../实验/历推GZ330_实际输出_chatgpt.json","../原始证据/GZ620_中气双九与季末土旺实际输出_chatgpt.json"].map(read));if(!Object.values(out.assertions).every(Boolean))throw Error('assertion');console.log(JSON.stringify(out,null,2));
