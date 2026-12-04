@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "request": {
+    "operator": "jiyuan.solar.event.anchor.v1",
+    "preset": "raw",
+    "params": {},
+    "input": {
+      "jiyuanSolarEvent": {
+        "frame": "jiyuan.S79.L473.printed_ecliptic_lodge.same_year.conditional",
+        "physicalDay": "0",
+        "calendarDay": "1",
+        "fraction": "3/4",
+        "midnightAngle": "45/2",
+        "signedDailyYingSuo": "450",
+        "nextMidnightAngle": "4709/200",
+        "nextSignedDailyYingSuo": "400",
+        "phaseIndex": 0,
+        "table": "S79_L313_L325_printed_3652572"
+      }
+    }
+  },
+  "keywords": [
+    "求定朔弦望加时日所在度",
+    "求定朔弦望加時日所在度",
+    "萬約之所得盈加縮減其副",
+    "GZ447_逐日率",
+    "GZ532_民日",
+    "jiyuan.solar.event.anchor.v1"
+  ],
+  "delta": "只在未有同定义可执行合同情况下实现L473的显式日内有理加时角、物理日/注历日分离及L490朔相跨宿条件输出；不新算全历",
+  "scope": "单一合成fixture，B0=22.5古度、日盈450万分日率、a=3/4均人为有理控制；历书日+1为标签，备用次日B1=23.545及率400仅负控；宋79 L473、L490、L313–325刊表。非1135真实日躔，不恢复历元、太阳整数舍位、九道、E4/E5；先查已有实现，若需注册再固定HEAD prepare及完整审核；不得直接执行。",
+  "reused": [
+    "GZ447 原始输出 ff9c9351edff14960ed44d6186f654f36a8238d8",
+    "GZ532 合同 97e69784cbae0f30b480ca18300c2850c34f1b67",
+    "GZ584 刊相角证 df2111f50e502e7d214b5e479352a3f19615aeb2"
+  ],
+  "disposition": "UNDECIDED",
+  "note": "拟议算子ID未注册，合成输入尚未执行。正式精确关键词在prepare前核范围，特别避免泛定朔词使任务再无限扩张。"
+}
