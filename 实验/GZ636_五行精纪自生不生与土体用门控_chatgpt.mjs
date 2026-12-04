@@ -1,0 +1,19 @@
+import {readFileSync} from 'node:fs';
+function run(nayin,prior){
+ const E=["水","火","木","金","土"],B="子丑寅卯辰巳午未申酉戌亥",G="甲乙丙丁戊己庚辛壬癸",mod=(x,n=12)=>((x%n)+n)%n;
+ const actual=[["生","甲申 丙寅 己亥 辛巳 戊申"],["旺","丙子 戊午 辛卯 癸酉 庚子"],["临官","癸亥 乙巳 庚寅 壬申 丁亥"],["死","乙卯 丁酉 壬午 甲子 己卯"],["绝","癸巳 乙亥 庚申 壬寅 丁巳"],["库","壬辰 甲戌 癸未 乙丑 丙辰"]];
+ const negatives=[["生","戊申 甲寅 辛亥 乙巳 庚申"],["旺","庚子 丙午 癸卯 丁酉 壬子"],["临官","丁亥 癸巳 壬寅 丙申 己亥"],["死","癸卯 辛酉 丙午 庚子 丁卯"],["绝","辛巳 己亥 甲申 戊寅 乙巳"]];
+ const table=Object.fromEntries(nayin.sex.map(x=>[x.pillar,x.element])),branches={水:"申",火:"寅",木:"亥",金:"巳"},stages=["生","沐浴","冠带","临官","旺","衰","病","死","库","绝","胎","养"];
+ const state=(element,b,soilBirth)=>stages[mod(B.indexOf(b)-B.indexOf(element==="土"?soilBirth:branches[element]))];
+ const stemElement=p=>"木木火火土土金金水水"[G.indexOf(p[0])],branchElement=p=>"水土木木土火火土金金土水"[B.indexOf(p[1])];
+ const rows=[...actual.map(([s,v])=>({s,v,yes:true})),...negatives.map(([s,v])=>({s,v,yes:false}))].flatMap(({s,v,yes})=>v.split(" ").map((p,i)=>({s,p,target:E[i],yes,actualNayin:table[p],stemElement:stemElement(p),branchElement:branchElement(p),b:p[1]})));
+ const models=[];for(const soilBirth of ["申","寅","巳","卯","未"]){for(const layer of ["actualNayin","stemElement","branchElement","addressOnly"]){const rr=rows.map(r=>{const addr=state(r.target,r.b,soilBirth),pred=addr===r.s&&(layer==="addressOnly"||r[layer]===r.target);return {...r,addr,pred,correct:pred===r.yes}});models.push({soilBirth,layer,score:rr.filter(x=>x.correct).length,tp:rr.filter(x=>x.yes&&x.pred).length,tn:rr.filter(x=>!x.yes&&!x.pred).length,soilPositive:rr.filter(x=>x.yes&&x.target==="土"&&x.pred).length,rows:rr})}}
+ const paired=rows.filter(x=>!x.yes).map(n=>{const p=rows.find(x=>x.yes&&x.target===n.target&&x.s===n.s);return {s:n.s,target:n.target,pos:p.p,neg:n.p,branch:n.b,sameBranch:p.b===n.b,posNayin:p.actualNayin,negNayin:n.actualNayin}});
+ const birthOrigins={early:{body:"巳",use:"申"},qing:{body:"申",use:"寅"}};
+ const roleChanges=Object.keys(birthOrigins.early).map(k=>({role:k,early:birthOrigins.early[k],qing:birthOrigins.qing[k],delta:mod(B.indexOf(birthOrigins.qing[k])-B.indexOf(birthOrigins.early[k]))}));
+ const six=actual.map(([s,v])=>{const p=v.split(" ").at(-1);return {p,s,water:state("土",p[1],"申"),fire:state("土",p[1],"寅"),bodySi:state("土",p[1],"巳")}});
+ const assertions={prior:prior.assertions.summerUnidentifiable===true,rows55:rows.length===55,sourceNayin:rows.filter(x=>x.yes).every(x=>x.actualNayin===x.target),negativeNayin:rows.filter(x=>!x.yes).every(x=>x.actualNayin!==x.target),paired25:paired.length===25&&paired.every(x=>x.sameBranch),native55:models.find(x=>x.soilBirth==="申"&&x.layer==="actualNayin").score===55,addressCeiling:models.find(x=>x.soilBirth==="申"&&x.layer==="addressOnly").score===30,fireFailsSix:models.find(x=>x.soilBirth==="寅"&&x.layer==="actualNayin").soilPositive===0,roleNotStable:roleChanges.every(x=>x.early!==x.qing),waterSix:six.every(x=>x.s===x.water)};
+ return {scope:"Source-specific named-pillar structural tests, not independent dated charts. 25 self-state positive and 5 seal-store positive, 25 explicit not-state rows from Wuxing Jingji vol7 parallel electronic transcription; stage function and layer selector checked against text. No historical day allocation inferred. Prior 60 Nayin table reused, not recalculated. Body/use role labels from two separate received texts, no assumption of identical physical coordinate or continuous lineage.",actual,negatives,rows,models,paired,birthOrigins,roleChanges,six,assertions};
+}
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
+const out=run(...["../原始证据/GZ614_五方配筹与纳音实际输出_chatgpt.json","../原始证据/GZ635_土多重生死与功能门控实际输出_chatgpt.json"].map(read));if(!Object.values(out.assertions).every(Boolean))throw Error('assertion');console.log(JSON.stringify(out,null,2));
