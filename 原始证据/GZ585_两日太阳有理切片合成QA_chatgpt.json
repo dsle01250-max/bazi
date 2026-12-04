@@ -1,0 +1,72 @@
+{
+  "scope": "synthetic source QA only; no historical result",
+  "checks": {
+    "fourBranches": true,
+    "anchorCross": true,
+    "sameQiSeam": true,
+    "recurrence": true,
+    "edgeClosure": true,
+    "zeroFraction": true,
+    "conjunction": true,
+    "rateLedger": true,
+    "annualOff": true,
+    "counterfactual": true,
+    "crossSeam": true,
+    "badDays": true,
+    "badFraction": true,
+    "wrongHost": true,
+    "outYear": true,
+    "frozenInput": true
+  },
+  "synthetic": {
+    "input": {
+      "w0": "2/1",
+      "w1": "199/100",
+      "winterFraction": "1/2",
+      "winterJDN": 0,
+      "days": [
+        15,
+        16
+      ],
+      "eventFraction": "3/4"
+    },
+    "rows": [
+      {
+        "rateIndex": 0,
+        "annualRateAllocation": false,
+        "qiIndices": [
+          0,
+          1
+        ],
+        "seam": "-685701063675097/191273328720000000"
+      },
+      {
+        "rateIndex": 0,
+        "annualRateAllocation": true,
+        "qiIndices": [
+          0,
+          1
+        ],
+        "seam": "-1733581227541/478183321800000"
+      },
+      {
+        "rateIndex": 1,
+        "annualRateAllocation": false,
+        "qiIndices": [
+          0,
+          1
+        ],
+        "seam": "726535815524903/191273328720000000"
+      },
+      {
+        "rateIndex": 1,
+        "annualRateAllocation": true,
+        "qiIndices": [
+          0,
+          1
+        ],
+        "seam": "1797010970459/478183321800000"
+      }
+    ]
+  }
+}

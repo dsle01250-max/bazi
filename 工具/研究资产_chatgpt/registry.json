@@ -1379,6 +1379,47 @@
         "report": "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/report.json",
         "claim": "jiyuan.solar.event.anchor.conditional-regression@1"
       }
+    },
+    "jiyuan.solar.historical.civil.slice.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "inputKeys": [
+        "jiyuanHistoricalSolarSlice"
+      ],
+      "source": "GZ585 GZ532 bounded rational civil slice",
+      "status": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED",
+      "implementation": "jiyuan_historical_solar_slice_v1.mjs via operators_v2.mjs",
+      "inputContract": "fixed 1135 historical date draft, exact pins and stored remainder, only same-Dou and two consecutive days",
+      "outputContract": "4 exact-ring branches, B/r and e raw/e effective, seam, solar and conjunction, host edges and next-day diagnostic; printed-frame BLOCKED",
+      "limits": "not native historical integer arithmetic or independent observed longitude; no mixed frame, no nine roads, no E4/E5",
+      "sixDimensions": {
+        "decomposition": "SCOPED_TWO_DAY",
+        "understanding": "CONDITIONAL",
+        "dependencies": "PINNED_SOURCE_MIGRATION",
+        "execution": "SYNTHETIC_SOURCE_QA_ONLY",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "NOT_PUBLISHED"
+      },
+      "cachedRecords": 0,
+      "sources": [
+        {
+          "path": "实验/GZ532_民日承接及半辰宿度接口_chatgpt.py",
+          "blob": "e04ac599b93872fc63a5e9ddf4b037a10799c493"
+        },
+        {
+          "path": "实验/GZ447_逐日率进朔与赤黄宫界实际输出_chatgpt.json",
+          "blob": "ff9c9351edff14960ed44d6186f654f36a8238d8"
+        },
+        {
+          "path": "实验/GZ446_经朔整数与朏朒代理实际输出_chatgpt.json",
+          "blob": "72f63965683789f503767ffa68533c41df67f446"
+        },
+        {
+          "path": "实验/GZ448_黄赤全表与宫界实际输出_chatgpt.json",
+          "blob": "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+        }
+      ]
     }
   },
   "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",

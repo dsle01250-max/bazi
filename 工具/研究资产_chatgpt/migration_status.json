@@ -234,7 +234,7 @@
       "taskId": "jiyuan.historical.solar.anchor.input-intersection",
       "operator": "jiyuan.solar.historical.civil.slice.v1",
       "plan": "凭证/GZ585_纪元1135定朔太阳两日输入精确请求草案_chatgpt.json",
-      "stage": "FIXED_SNAPSHOT_82_REVIEWED_NEW_RECOMMENDED_NOT_AUTHORIZED",
+      "stage": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_AUTHORIZED",
       "originHead": "663d9ae56c248738425a9cdda31624563ca1fafe",
       "terminal": false,
       "exit": "same-contract existing result REUSE or scoped NEW published after complete preflight or documented BLOCKED",
@@ -245,7 +245,7 @@
         "absolute nine roads",
         "S1 E4 E5"
       ],
-      "note": "Fixed old snapshot complete; proposed operator still unregistered, no new computation permission. Physical JDN 2135780 / calendar 2135781 verified using stored inputs. Implement bounded adapter, then review actual HEAD; changed plan requires new prepare.",
+      "note": "Same exact UNDECIDED plan; source migrated, synthetic QA 16/16, no historical run. Rebase review by matching path/blob on actual new HEAD. Printed ring explicitly blocked.",
       "reviewedHead": "dec1e25d1e477a64a0fcbc07b1a1ee7d23e86ef7",
       "reviewedPaths": 82,
       "reviewReceipt": "工具/研究资产_chatgpt/inventory/GZ585_exact_review_dec1e25d.json"
@@ -254,10 +254,10 @@
     "nextTask": {
       "round": "GZ585",
       "taskId": "jiyuan.historical.solar.anchor.input-intersection",
-      "stage": "BOUNDED_IMPLEMENTATION_READY_NOT_AUTHORIZED",
-      "scope": "固定82/82已审，同合同未见；复用GZ446/447物理JDN2135780及次日2135781、GZ448刊环表、GZ532原逐日结构。下一优先直接复用源函数或只迁移纯有理最小切片，核旧Python依赖及签名，注册后真实当前HEAD完整预检，变更计划重prepare；未授权不算。",
+      "stage": "REGISTERED_SOURCE_QA_REVIEW_DELTA_REQUIRED",
+      "scope": "GZ532有理两日切片已注册，合成QA16/16；精确环四候选，刊环异框架BLOCKED。核新CI固定HEAD清单，82旧同对象继承、变化新增逐项审，实际finalize NEW及授权后首次历史运算。",
       "handoff": "凭证/GZ584转GZ585_定相条件回归验收与历史太阳输入_chatgpt.md",
-      "latestEvidence": "原始证据/GZ585_1135物理日地址及固定精确审核_chatgpt.md",
+      "latestEvidence": "原始证据/GZ585_两日太阳有理切片注册及合成验收_chatgpt.md",
       "latestStatus": "研究整理/GZ585_状态与日志增量_chatgpt.md"
     },
     "previousTerminalRequest": {
