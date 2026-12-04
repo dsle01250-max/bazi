@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "RESEARCH_ALLOWED",
-  "GZ583": "READY_AFTER_MANDATORY_PREFLIGHT",
+  "GZ583": "REGISTERED_CONDITIONAL_PENDING_EXACT_PREFLIGHT",
   "reason": "用户批准先完成迁移。M02–M05按已登记的释放条件完成当前主线资产接入、既有数据保存/缺失分账、条件组装及复用验收；不代表全仓历史语义/天文模型均已验收。",
   "baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
   "done": {
@@ -11,7 +11,7 @@
     "roundFilenameKeys": 1086,
     "semanticTopics": 17,
     "recentRounds": 20,
-    "registeredOperators": 28,
+    "registeredOperators": 29,
     "seedRecords": 51,
     "modernRows": 226,
     "v8RegressionTests": 12,
@@ -64,7 +64,7 @@
     }
   },
   "open": [],
-  "next": "GZ583：固定4d0c0c26快照787路径780blob，201已审余586；三候选整数时间母表143/143，角→时统一比例反证，b/m非唯一；下一时间母表生成机制、有限差分与四象、正交接口及缺尾。生产未授权。",
+  "next": "GZ583仅完成纪元条件初锚算子注册与工程增量预检修复；精确请求UNDECIDED，完整当前HEAD审核后裁REUSE/NEW或明确BLOCKED；独立应天旁支暂停。旧宽关键词快照为历史。",
   "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -81,7 +81,8 @@
     "Claim versions append-only; support/refutation/correction and scope/evidence explicit; stale dependencies transitively marked; all new run result keys indexed before next new run",
     "New CLI calculation requires reviewed full tracked text/path prepare at current HEAD, exact request/delta, and publish; incomplete or unresolved preflight BLOCKED",
     "Research branch push triggers real full-repository Git object/CLI acceptance CI; receipts pin tested HEAD, actual run conclusion and artifact hashes; full search is not semantic review or new-run authorization.",
-    "Legacy Python new runs use same reviewed preflight, publish and lifecycle ledger as Node; tracked working tree must match HEAD; CI audits parent prefix and malformed run files fail closed."
+    "Legacy Python new runs use same reviewed preflight, publish and lifecycle ledger as Node; tracked working tree must match HEAD; CI audits parent prefix and malformed run files fail closed.",
+    "Finite active request scope, exact-plan review delta, separate task terminal BLOCKED from historical PASS; current request is explicit; no scope growth without demonstrated dependency."
   ],
   "stages": [
     {
@@ -149,7 +150,7 @@
     "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
     "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
     "activeRound": "GZ583",
-    "preflight": "SEARCH_PERSISTED_PARTIAL_SEMANTIC_REVIEW_NOT_AUTHORIZED",
+    "preflight": "EXACT_ACTIVE_REQUEST_PENDING_REVIEW_NOT_AUTHORIZED",
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
@@ -227,6 +228,29 @@
       "evidence": "原始证据/GZ583_纪元整数时间母表与生成方向不可逆判别_chatgpt.md",
       "status": "STATIC_TEXT_CONTRACT_PENDING_FULL_PREFLIGHT",
       "ciRun": 47153572362
-    }
+    },
+    "currentRequest": {
+      "taskId": "jiyuan.node.anchor.conditional.v1",
+      "operator": "jiyuan.node.anchor.v1",
+      "plan": "凭证/GZ583_纪元正交条件算子精确请求预检草案_chatgpt.json",
+      "stage": "REGISTERED_PENDING_EXACT_PREFLIGHT",
+      "originHead": "26d67e989fa4d00434b6e62ba8cb7f50fbb07535",
+      "exit": "formal reviewed REUSE or NEW/REGRESSION published; or terminal documented BLOCKED with missing prerequisites and resume trigger; no historical acceptance by engineering",
+      "historicalBlockers": [
+        "native absolute epoch",
+        "L477 day crossing",
+        "L488 semantic inputs",
+        "L508/510 rounding",
+        "28th-day tail",
+        "absolute nine roads",
+        "S1 E4 E5"
+      ],
+      "deferredIndependent": [
+        "应天朔中月/半法/42-48",
+        "跨历交率与调日法"
+      ],
+      "protocol": "凭证/研究方法长期记忆_有限任务验收与增量预检防复发_20261204_chatgpt.md"
+    },
+    "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD."
   }
 }

@@ -1289,6 +1289,43 @@
           "blob": "ec0f1f281a9f023c88481f4ad810cfec4b924dcc"
         }
       ]
+    },
+    "jiyuan.node.anchor.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "inputKeys": [
+        "jiyuanAnchor"
+      ],
+      "source": "GZ583 Songshi79 L477–482, 80 cycle",
+      "status": "REGISTERED_CONDITIONAL_PENDING_AUTHORIZED_RUN",
+      "implementation": "jiyuan_anchor_v1.mjs via operators_v2.mjs",
+      "inputContract": "explicit same-epoch d/A/W/P rational strings and frame; null default blocks",
+      "outputContract": "conditional corrected relative days, initial/next Huangdao ancient longitude, nonzero bridge residual, crossing flag",
+      "limits": "not historical epoch, lunar table, integer rounding, absolute nine roads or E4/E5",
+      "sixDimensions": {
+        "decomposition": "SCOPED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "EXPLICIT_INPUT",
+        "execution": "SYNTHETIC_SOURCE_QA_ONLY",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "REGISTERED_NOT_PUBLISHED"
+      },
+      "cachedRecords": 0,
+      "sources": [
+        {
+          "path": "实验/GZ583_纪元正交条件算子合同草案_chatgpt.mjs",
+          "blob": "452c11b83b2fcd9c05ff2dc0f2afeba233d99389"
+        },
+        {
+          "path": "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
+          "blob": "e77c4e15c769c4e75a7e00dc05f494b6c7305ecd"
+        },
+        {
+          "path": "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md",
+          "blob": "63d2f8fe91f7932600a2e568f471064abc6e9104"
+        }
+      ]
     }
   },
   "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",
@@ -1296,7 +1333,7 @@
     "GT original exact integer daily rates and historical civil injection gate",
     "GT absolute nine roads and full local eclipse (conditional source/clock ambiguity)",
     "GT five physical planets in same native calendar at fixture (not available; separate modern external engine)",
-    "Ji Yuan new native operators not researched in migration",
+    "Ji Yuan complete native epoch, original integer rounding, lunar table and absolute nine roads remain unimplemented; conditional anchor v1 registered only",
     "Global older candidate nodes not automatically semantically accepted"
   ],
   "parameterSets": {
@@ -1564,7 +1601,8 @@
       546
     ],
     "t": 883.2863154613466,
-    "yearStem": 0
+    "yearStem": 0,
+    "jiyuanAnchor": null
   },
   "cacheShards": [
     "cache_seed.json",

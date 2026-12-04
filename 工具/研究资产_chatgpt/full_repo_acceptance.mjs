@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {canonical,sha256,defs} from './core.mjs';
 import './operators_v2.mjs';
+import {syntheticContractChecks} from './jiyuan_anchor_v1.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url)), repo=path.resolve(here,'../..');
 const out=path.resolve(process.argv[2]||path.join(os.tmpdir(),'research-acceptance'));
 fs.mkdirSync(out,{recursive:true});
@@ -84,6 +85,32 @@ try{
   report.preflight={head:report.head,metrics,uniquePaths:new Set(prep.matches.flatMap(x=>x.paths)).size,status:'SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED',sha256:sha256(fs.readFileSync(path.join(out,'GZ583-full-preflight-unreviewed.json'),'utf8'))};return report.preflight;
  });
  check('unreviewed preflight remains blocked',()=>{assert.ok(prep);const p=path.join(tmp,'unreviewed.json');const unreviewed={...prep,plan:{...prep.plan,request:{operator:'gt.node.compare.v1',preset:'raw',params:{},input:{}},disposition:'NEW'}};json(p,unreviewed);return reject(['run','gt.node.compare.v1','raw','--allow-new','--reason',prep.plan.delta,'--publish','--preflight',p],/unreviewed\/extra search hits/)});
+
+ check('AGENTS compact instruction entry and preserved historical blob',()=>{
+  const a=fs.readFileSync(path.join(repo,'AGENTS.md'),'utf8');assert.ok(a.startsWith('# AGENTS.md'));assert.ok(Buffer.byteLength(a)<24000);assert.ok(!a.includes('[ChatGPT-Web GZ'));assert.ok(a.includes('有限任务验收与增量预检防复发'));
+  assert.equal(git('rev-parse','HEAD:原证/AGENTS_历史接续原件_20261204_chatgpt.md').trim(),'b7023cb77cb8daf3f4c97ef490cc7e9b46bb54b1');return {bytes:Buffer.byteLength(a),archive:'exact original blob'};
+ });
+ check('registered conditional Ji Yuan source QA and fail-closed CLI',()=>{
+  const v=syntheticContractChecks();assert.ok(Object.values(v.checks).every(Boolean));assert.ok(Object.keys(v.checks).length>=11);
+  const p=path.join(tmp,'jiyuan-fixture.json'),id='jiyuan.node.anchor.v1';
+  const fixture={jiyuanAnchor:{frame:'jiyuan.S79.L477_L482.same_epoch_ancient_degrees',d:'1',A:'20',W:'5',P:'0'}};
+  json(p,fixture);assert.ok(read('registry.json').operators[id]);
+  reject(['plan',id,'raw','--cache-dir',tmp],/explicit Ji Yuan/);
+  reject(['plan',id,'raw','--input',p,'--no-seed','--cache-dir',tmp],/BLOCKED cache miss/);
+  reject(['run',id,'raw','--input',p,'--allow-new','--reason','CI negative control','--publish'],/preflight/);
+  artifact('jiyuan-synthetic-source-qa',v);return {passed:Object.keys(v.checks).length,productionRun:false};
+ });
+ check('active exact request full search and object inventory',()=>{
+  const active=read('migration_status.json').lifecycle.currentRequest;
+  assert.ok(active.taskId&&active.plan&&active.operator);const planPath=path.join(repo,active.plan),v=parse(['prepare',planPath]);
+  assert.equal(v.head,report.head);assert.equal(v.plan.request.operator,active.operator);assert.deepEqual(v.reviews,{});
+  const tree=new Map(git('ls-tree','-rz','--full-tree',report.head).split('\0').filter(Boolean).map(s=>{const t=s.indexOf('\t');return [s.slice(t+1),s.slice(0,t)]}));
+  const rows=new Map();for(const m of v.matches){const r=run('git',['-C',repo,'grep','-l','-z','-I','-F','-i','-e',m.keyword,report.head],[0,1]);const hits=r.stdout.split('\0').filter(Boolean).map(s=>s.startsWith(report.head+':')?s.slice(report.head.length+1):s);const expected=[...new Set([...hits,...[...tree.keys()].filter(p=>p.toLowerCase().includes(m.keyword.toLowerCase()))])].sort();assert.deepEqual(m.paths,expected);for(const p of m.paths){assert.ok(tree.has(p));if(!rows.has(p))rows.set(p,{path:p,object:tree.get(p),keywords:[]});rows.get(p).keywords.push(m.keyword)}}
+  artifact('active-request-preflight-unreviewed',v);const inv={head:report.head,taskId:active.taskId,plan:v.plan,paths:rows.size,rows:[...rows.values()].sort((a,b)=>a.path.localeCompare(b.path)),status:'SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED'};
+  artifact('active-request-inventory',inv);let raw=JSON.stringify(inv);
+  console.log('ACTIVE_REQUEST_META '+JSON.stringify({head:inv.head,taskId:inv.taskId,paths:inv.paths,hash:sha256(raw),status:inv.status}));for(let i=0;i<raw.length;i+=10000)console.log('ACTIVE_REQUEST_CHUNK '+JSON.stringify({i:i/10000,text:raw.slice(i,i+10000)}));return {paths:inv.paths,taskId:inv.taskId,productionRun:false};
+ });
+
  check('no new published runs or tracked changes',()=>{assert.ok(before);assert.deepEqual(snapshotRuns(),before);assert.equal(git('status','--porcelain','--untracked-files=no').trim(),'');return {publishedBefore:before.length,publishedAfter:snapshotRuns().length}});
 }finally{
  report.passed=report.checks.filter(x=>x.status==='PASS').length;report.failed=report.checks.filter(x=>x.status==='FAIL').length;

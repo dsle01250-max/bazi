@@ -6,12 +6,42 @@ import {buildIndex,validateReceipt,assertAppendOnly} from "./lifecycle.mjs";
 const json=p=>JSON.parse(fs.readFileSync(p,"utf8"));
 const git=(repo,args,allowEmpty=false)=>{let g=spawnSync("git",["-C",repo,...args],{encoding:"utf8",maxBuffer:64*1024*1024});if(allowEmpty&&g.status===1)return "";if(g.status!==0)throw Error("BLOCKED git "+args[0]+": "+g.stderr);return g.stdout};
 const files=(repo,head)=>git(repo,["ls-tree","-rz","--name-only",head]).split("\0").filter(Boolean);
-export function prepare(repo,plan){
+export function prepare(repo,plan,revision=null){
  if(!plan||!Array.isArray(plan.keywords)||plan.keywords.length<2||plan.keywords.some(x=>typeof x!=="string"||!x.trim())||new Set(plan.keywords).size!==plan.keywords.length)throw Error("BLOCKED need distinct search terms");
- let head=git(repo,["rev-parse","HEAD"]).trim(),paths=files(repo,head);
+ let head=revision===null?git(repo,["rev-parse","HEAD"]).trim():revision;if(!/^[a-f0-9]{40}$/.test(head))throw Error("BLOCKED invalid fixed HEAD");if(git(repo,["rev-parse",head+"^{commit}"]).trim()!==head)throw Error("BLOCKED invalid commit");let paths=files(repo,head);
  let matches=plan.keywords.map(keyword=>{let hits=git(repo,["grep","-l","-z","-I","-F","-i","-e",keyword,head],true).split("\0").filter(Boolean).map(p=>p.startsWith(head+":")?p.slice(head.length+1):p);let k=keyword.toLowerCase();return {keyword,paths:[...new Set([...hits,...paths.filter(p=>p.toLowerCase().includes(k))])].sort()}});
  return {schema:1,status:"SEARCH_COMPLETE_NOT_AUTHORIZED",head,plan,matches,reviews:{}};
 }
+
+// Prepare an exact same-plan delta, never an authorization. All current candidates remain in matches.
+const reviewPaths=r=>[...new Set(r.matches.flatMap(m=>m.paths))].sort();
+const objectTree=(repo,head)=>new Map(git(repo,["ls-tree","-rz","--full-tree",head]).split("\0").filter(Boolean).map(row=>{let tab=row.indexOf("\t");if(tab<0)throw Error("BLOCKED malformed tree");return [row.slice(tab+1),row.slice(0,tab)]}));
+const validReview=x=>x&&["REUSE","RELATED","IRRELEVANT"].includes(x.disposition)&&typeof x.reason==="string"&&x.reason.trim().length>0;
+const contractFile=p=>p.startsWith("工具/研究资产_chatgpt/")&&(/(?:\.mjs|\.py)$/.test(p)||/(?:registry|lifecycle_events|lifecycle_index|semantic_index)\.json$/.test(p));
+export function rebasePreflight(repo,prior){
+ if(!prior||prior.schema!==1||prior.status!=="SEARCH_COMPLETE_NOT_AUTHORIZED"||!prior.plan||!prior.reviews||Array.isArray(prior.reviews))throw Error("BLOCKED invalid prior receipt");
+ const old=prepare(repo,prior.plan,prior.head),live=prepare(repo,prior.plan);
+ if(canonical(old.matches)!==canonical(prior.matches)||old.head!==prior.head)throw Error("BLOCKED prior search does not match fixed HEAD");
+ git(repo,["merge-base","--is-ancestor",old.head,live.head]);
+ const before=objectTree(repo,old.head),after=objectTree(repo,live.head),a=new Set(reviewPaths(old)),b=new Set(reviewPaths(live));
+ for(const p of Object.keys(prior.reviews))if(!a.has(p))throw Error("BLOCKED extra prior review "+p);
+ const contractChanges=[...new Set([...before.keys(),...after.keys()])].filter(p=>contractFile(p)&&before.get(p)!==after.get(p)).sort();
+ const delta={priorHead:old.head,head:live.head,added:[],changed:[],removed:[],carried:[],reopened:[],unreviewed:[],contractChanges};
+ for(const p of [...b].sort()){
+  if(!after.has(p))throw Error("BLOCKED current hit not tracked "+p);
+  if(!a.has(p)){delta.added.push(p);continue}
+  if(before.get(p)!==after.get(p)){delta.changed.push(p);continue}
+  const r=prior.reviews[p];
+  if(!validReview(r)){delta.unreviewed.push(p);continue}
+  if(contractChanges.length&&r.disposition!=="IRRELEVANT"){delta.reopened.push(p);continue}
+  live.reviews[p]=r;delta.carried.push(p);
+ }
+ delta.removed=[...a].filter(p=>!b.has(p)).sort();
+ delta.pending=[...b].filter(p=>!Object.hasOwn(live.reviews,p)).sort();
+ // Original request/plan remains exact; changed plan must use prepare, not this command.
+ return {...live,reviewDelta:delta};
+}
+
 export function ledgerAudit(repo,here,baseRev="HEAD"){
  let events=json(path.join(here,"lifecycle_events.json")),index=buildIndex(events);
  if(canonical(index)!==canonical(json(path.join(here,"lifecycle_index.json"))))throw Error("BLOCKED stale lifecycle index");
@@ -40,6 +70,7 @@ export function authorizeNew(repo,here,receiptFile,request,reason){
 }
 export function lifecycleCommand(cmd,argv,repo,here){
  if(cmd==="authorize-external"){const request=JSON.parse(argv[2]||"null"),registry=json(path.join(here,"external_registry.json"));if(!request||request.preset!=="legacy"||!Object.hasOwn(registry.operators,request.operator)||!Array.isArray(request.input)||Object.keys(request.params||{}).length)throw Error("BLOCKED invalid external request");const r=authorizeNew(repo,here,argv[1],request,argv[3]);console.log(JSON.stringify({preflightHash:r.preflightHash,preflightHead:r.preflightHead}));return true}
+ if(cmd==="rebase-preflight"){if(!argv[1])throw Error("rebase-preflight <prior-receipt.json>");console.log(JSON.stringify(rebasePreflight(repo,json(argv[1])),null,2));return true}
  if(cmd==="prepare"){if(!argv[1])throw Error("prepare <plan.json>");console.log(JSON.stringify(prepare(repo,json(argv[1])),null,2));return true}
  if(cmd==="lifecycle-index"){console.log(JSON.stringify(buildIndex(json(path.join(here,"lifecycle_events.json"))),null,2));return true}
  if(cmd==="lifecycle-audit"){const r=ledgerAudit(repo,here,argv[1]||"HEAD");console.log(JSON.stringify(r,null,2));if(r.pending.length)process.exitCode=2;return true}
