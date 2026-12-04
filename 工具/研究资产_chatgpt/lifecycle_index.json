@@ -37,7 +37,8 @@
     "jiyuan.moon.progress-independent-rounding-witness": "jiyuan.moon.progress-independent-rounding-witness@1",
     "jiyuan.moon.joint-rounding-complete-table": "jiyuan.moon.joint-rounding-complete-table@1",
     "jiyuan.node.anchor.conditional-regression": "jiyuan.node.anchor.conditional-regression@1",
-    "jiyuan.solar.event.anchor.conditional-regression": "jiyuan.solar.event.anchor.conditional-regression@1"
+    "jiyuan.solar.event.anchor.conditional-regression": "jiyuan.solar.event.anchor.conditional-regression@1",
+    "jiyuan.solar.historical.civil.slice.conditional-date": "jiyuan.solar.historical.civil.slice.conditional-date@1"
   },
   "stale": {},
   "resultOwners": {
@@ -51,6 +52,12 @@
       "hash": "06dbadd5002b927962c92387bd87604165ed71f306cc32d9e51eebd254c758e8",
       "events": [
         "jiyuan.solar.event.anchor.conditional-regression@1"
+      ]
+    },
+    "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23": {
+      "hash": "203f181ca9ba42b622a84df5f1b38d58e742f7fc52cf65bb719bb02cc5a60a94",
+      "events": [
+        "jiyuan.solar.historical.civil.slice.conditional-date@1"
       ]
     }
   },
@@ -730,6 +737,25 @@
         "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/report.json",
         "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/status-handoff.md",
         "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/status-handoff.md"
+      ],
+      "dependsOn": []
+    },
+    {
+      "id": "jiyuan.solar.historical.civil.slice.conditional-date@1",
+      "status": "SUPPORTED",
+      "statement": "冻结历史日期的精确环两日太阳日躔条件候选已由统一引擎实际执行，四分支及朔时同度、次日反事实已保存",
+      "scope": "单一既有定朔日期、两日、四候选；非历史整数术或古观测，刊环阻塞",
+      "levels": [
+        "E1"
+      ],
+      "round": "GZ585",
+      "artifacts": [
+        "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/preflight.json",
+        "原始证据/GZ585_两日太阳有理切片注册及合成验收_chatgpt.md",
+        "工具/研究资产_chatgpt/jiyuan_historical_solar_slice_v1.mjs",
+        "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/report.json",
+        "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/status-handoff.md",
+        "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/status-handoff.md"
       ],
       "dependsOn": []
     }

@@ -1388,7 +1388,7 @@
         "jiyuanHistoricalSolarSlice"
       ],
       "source": "GZ585 GZ532 bounded rational civil slice",
-      "status": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED",
+      "status": "REGISTERED_CONDITIONAL_HISTORICAL_DATE_PUBLISHED",
       "implementation": "jiyuan_historical_solar_slice_v1.mjs via operators_v2.mjs",
       "inputContract": "fixed 1135 historical date draft, exact pins and stored remainder, only same-Dou and two consecutive days",
       "outputContract": "4 exact-ring branches, B/r and e raw/e effective, seam, solar and conjunction, host edges and next-day diagnostic; printed-frame BLOCKED",
@@ -1397,11 +1397,11 @@
         "decomposition": "SCOPED_TWO_DAY",
         "understanding": "CONDITIONAL",
         "dependencies": "PINNED_SOURCE_MIGRATION",
-        "execution": "SYNTHETIC_SOURCE_QA_ONLY",
+        "execution": "FORMAL_NEW_CONDITIONAL_TWO_DAY_FOUR_BRANCHES",
         "historical": "UNCHANGED_OPEN",
-        "assembly": "NOT_PUBLISHED"
+        "assembly": "PUBLISHED_AND_CACHE_READBACK"
       },
-      "cachedRecords": 0,
+      "cachedRecords": 1,
       "sources": [
         {
           "path": "实验/GZ532_民日承接及半辰宿度接口_chatgpt.py",
@@ -1419,7 +1419,15 @@
           "path": "实验/GZ448_黄赤全表与宫界实际输出_chatgpt.json",
           "blob": "0f550ad7e174866d7b0cdc51df40a572055d9e62"
         }
-      ]
+      ],
+      "publishedConditional": {
+        "key": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+        "resultHash": "203f181ca9ba42b622a84df5f1b38d58e742f7fc52cf65bb719bb02cc5a60a94",
+        "preflightHead": "7e7fbeb425f3d9191bf3815e9ee2749f41c1c908",
+        "ciRun": 47336604745,
+        "report": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/report.json",
+        "claim": "jiyuan.solar.historical.civil.slice.conditional-date@1"
+      }
     }
   },
   "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",

@@ -1494,5 +1494,67 @@
         "sha256": "7b90dd37a4f016276c7e77922802395444d1f5492e826bc98e40bb12990ee85a"
       }
     ]
+  },
+  {
+    "id": "jiyuan.solar.historical.civil.slice.conditional-date@1",
+    "claimId": "jiyuan.solar.historical.civil.slice.conditional-date",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "NEW_RUN",
+    "round": "GZ585",
+    "statement": "冻结历史日期的精确环两日太阳日躔条件候选已由统一引擎实际执行，四分支及朔时同度、次日反事实已保存",
+    "scope": "单一既有定朔日期、两日、四候选；非历史整数术或古观测，刊环阻塞",
+    "discriminator": "真实授权发布一次，重复只读零新节点；物理与注历日期独立、精确环闭合、四候选及刊环负控",
+    "reason": "精确范围内未有同合同两日完整太阳输入；仅迁移既存日率算法并首次求冻结历史日期的四个条件分支，刊环异框架保持阻塞。",
+    "levels": [
+      "E1"
+    ],
+    "dependsOn": [],
+    "results": [
+      {
+        "key": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+        "resultHash": "203f181ca9ba42b622a84df5f1b38d58e742f7fc52cf65bb719bb02cc5a60a94"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/preflight.json",
+        "role": "preflight",
+        "rev": null,
+        "sha256": "ceb4fbc641c88a8c8f8d287a82a94b60c49c724d3662a4078889c5b86f35214b"
+      },
+      {
+        "path": "原始证据/GZ585_两日太阳有理切片注册及合成验收_chatgpt.md",
+        "role": "evidence",
+        "rev": "7e7fbeb425f3d9191bf3815e9ee2749f41c1c908",
+        "sha256": "41d6000f2304af7ee3550f6f94eb1e566eecefc2dd2f0e24247d039e4f158a27"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/jiyuan_historical_solar_slice_v1.mjs",
+        "role": "experiment",
+        "rev": "7e7fbeb425f3d9191bf3815e9ee2749f41c1c908",
+        "sha256": "51a136bb100cf97b5c86eda40b073be623fcd105a162d8f8bb2359f1b683d70c"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/report.json",
+        "role": "report",
+        "rev": null,
+        "sha256": "bf913d19e08335c9a73dd26bed7faceb86f1096a2ea9c0e13f191e39b7874b0a"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/status-handoff.md",
+        "role": "status",
+        "rev": null,
+        "sha256": "d6c8677e8824b414b07ec9a0896d4763c559569b57da5ee9ade6d41fe1fa44df"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/status-handoff.md",
+        "role": "handoff",
+        "rev": null,
+        "sha256": "d6c8677e8824b414b07ec9a0896d4763c559569b57da5ee9ade6d41fe1fa44df"
+      }
+    ]
   }
 ]
