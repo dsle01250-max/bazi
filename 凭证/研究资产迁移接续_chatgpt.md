@@ -303,3 +303,6 @@
 
 
 2026-12-04 历法推理150｜项目防复发工程修复（用户明确要求发现问题修正并写入文档）｜前驱26d67e989fa4d00434b6e62ba8cb7f50fbb07535，CI47315444748 success。实际AGENTS旧blob b7023cb77cb8daf3f4c97ef490cc7e9b46bb54b1（833500字节，规范被历史日志淹没）；原blob无损归档 原证/AGENTS_历史接续原件_20261204_chatgpt.md，恢复真实规范及动态决策规则，不改他人分支。新增永久规范 凭证/研究方法长期记忆_有限任务验收与增量预检防复发_20261204_chatgpt.md，同步README、项目总入口、生命周期协议、活动机器状态。修复同计划同路径/对象增量审核迁移 rebase-preflight，旧HEAD重验与祖先检查、新增/变更/删除/合同变更重开，原生产authorizeNew严格校验不放宽；CI增加真实Git回归、AGENTS归档校验和活跃精确请求完整检索输出，旧宽词清单保留历史。条件算子jiyuan.node.anchor.v1注册（29个算子，旧51缓存不改），独立frame/显式null默认拒绝；使用上一轮真实合成源码合同，不生成生产运行或历史盘。活动请求仍UNDECIDED、待固定HEAD完整语义审核，CI待实际查验。历史阻塞/E4/E5不变；独立旁支暂停，连续两轮无实质进展范围审计；正式BLOCKED可终结活动占用但不冒PASS，独立后续另预检。下一核实际CI和活跃精确请求清单，再做正式REUSE/NEW/BLOCKED裁决，不继续扩大应天旁支。根历史日志不覆盖，main/master冻结。
+
+
+2026-12-04 历法推理150工程回归补修：固定fd4c932b535ad4d9cc83bb441c5c9461a952a903 CI47316424971/job144984571430，实际Node26/26 PASS、活动精确请求176路径（旧范围921）、Python入口烟测PASS，但统一发布fixture ERR_MODULE_NOT_FOUND jiyuan_anchor_v1.mjs，整体CI FAIL；修复legacy_publication_selftest.py从cli.mjs实际静态相对模块闭包复制、字节校验，防新模块硬编码名单漏项，保留所有原有发布正负控。同步资产工具README及防复发规范。新CI待查；仍未人工审完整176路径，计划UNDECIDED，新生产run不授权，不转GZ584。旧51签名、E4/E5及历史原件不动。

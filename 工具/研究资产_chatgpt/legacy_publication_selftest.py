@@ -20,7 +20,23 @@ def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 with tempfile.TemporaryDirectory() as t:
     repo=pathlib.Path(t)/"repo";repo.mkdir()
     assets=repo/"工具/研究资产_chatgpt";assets.mkdir(parents=True)
-    for n in ("cli.mjs","core.mjs","operators_v2.mjs","lifecycle.mjs","lifecycle_cli.mjs","registry.json","external_registry.json","legacy_bridge.py"):
+    # Copy the actual static local module closure of cli.mjs, rather than a stale
+    # hardcoded list of module filenames. Node import resolution remains the final check.
+    import re
+    local_imports=re.compile(r"""(?m)^\s*(?:import\s+(?:[^;\n]*?\s+from\s+)?|export\s+[^;\n]*?\s+from\s+)["'](\.[^"']+)["']""")
+    copied=set()
+    def copy_module(src):
+        src=src.resolve()
+        assert src.is_relative_to(HERE) and src.is_file(),("unavailable/outside local module",str(src))
+        if src in copied: return
+        copied.add(src)
+        dest=assets/src.relative_to(HERE);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dest)
+        if src.suffix in (".mjs",".js"):
+            for spec in local_imports.findall(src.read_text(encoding="utf-8")):
+                copy_module(src.parent/spec)
+    copy_module(HERE/"cli.mjs")
+    check("real static local module closure copied",all((assets/p.relative_to(HERE)).read_bytes()==p.read_bytes() for p in copied) and len(copied)>1)
+    for n in ("registry.json","external_registry.json","legacy_bridge.py"):
         shutil.copy2(HERE/n,assets/n)
     original="工具/传承引擎/jiuzhi_九执历.py";(repo/original).parent.mkdir(parents=True);shutil.copy2(ROOT/original,repo/original)
     for n in ("cache_seed.json","cache_m02.json","cache_m02_variants.json","lifecycle_events.json"):write(assets/n,[])
