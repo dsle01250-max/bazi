@@ -1,0 +1,288 @@
+{
+  "scope": "Python Swiss Ephemeris 2.10.03 Moshier actual solar roots and lunar conjunctions, UTC+8 integer civil days, Julian before 1582 and Gregorian after; date from preceding conjunction is not by itself confirmed official lunar month number. V8 derived grid errors from Python outputs. Mean qi is modern solstice anchored 365.25/24 control, not original Song calendar.",
+  "dates": [
+    [
+      1378,
+      9,
+      24,
+      true
+    ],
+    [
+      1438,
+      12,
+      27,
+      true
+    ],
+    [
+      1498,
+      14,
+      29,
+      true
+    ],
+    [
+      1558,
+      18,
+      4,
+      false
+    ],
+    [
+      1618,
+      20,
+      6,
+      false
+    ],
+    [
+      1678,
+      23,
+      8,
+      false
+    ]
+  ],
+  "older": [
+    [
+      1018,
+      22,
+      7,
+      false
+    ],
+    [
+      1078,
+      24,
+      9,
+      false
+    ],
+    [
+      1138,
+      27,
+      12,
+      false
+    ],
+    [
+      1198,
+      30,
+      16,
+      false
+    ],
+    [
+      1258,
+      3,
+      18,
+      true
+    ],
+    [
+      1318,
+      7,
+      22,
+      true
+    ]
+  ],
+  "grid": [
+    {
+      "y": 1378,
+      "ds": [
+        2224474,
+        2224568,
+        2224660,
+        2224749
+      ],
+      "residues": [
+        7,
+        2,
+        4,
+        3
+      ],
+      "errs": [
+        11,
+        9,
+        7,
+        6,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "min": 6
+    },
+    {
+      "y": 1438,
+      "ds": [
+        2246389,
+        2246483,
+        2246575,
+        2246663
+      ],
+      "residues": [
+        7,
+        2,
+        4,
+        2
+      ],
+      "errs": [
+        10,
+        8,
+        6,
+        7,
+        7,
+        9,
+        11,
+        11,
+        11
+      ],
+      "min": 6
+    },
+    {
+      "y": 1498,
+      "ds": [
+        2268303,
+        2268397,
+        2268489,
+        2268578
+      ],
+      "residues": [
+        6,
+        1,
+        3,
+        2
+      ],
+      "errs": [
+        9,
+        7,
+        6,
+        6,
+        8,
+        10,
+        11,
+        12,
+        11
+      ],
+      "min": 6
+    },
+    {
+      "y": 1558,
+      "ds": [
+        2290218,
+        2290312,
+        2290404,
+        2290493
+      ],
+      "residues": [
+        6,
+        1,
+        3,
+        2
+      ],
+      "errs": [
+        9,
+        7,
+        6,
+        6,
+        8,
+        10,
+        11,
+        12,
+        11
+      ],
+      "min": 6
+    },
+    {
+      "y": 1618,
+      "ds": [
+        2312132,
+        2312226,
+        2312318,
+        2312407
+      ],
+      "residues": [
+        5,
+        0,
+        2,
+        1
+      ],
+      "errs": [
+        7,
+        6,
+        6,
+        8,
+        10,
+        11,
+        12,
+        11,
+        9
+      ],
+      "min": 6
+    },
+    {
+      "y": 1678,
+      "ds": [
+        2334047,
+        2334141,
+        2334233,
+        2334322
+      ],
+      "residues": [
+        5,
+        0,
+        2,
+        1
+      ],
+      "errs": [
+        7,
+        6,
+        6,
+        8,
+        10,
+        11,
+        12,
+        11,
+        9
+      ],
+      "min": 6
+    }
+  ],
+  "near1258": {
+    "historicalNinthStart": "1258-09-29 Julian 丁未",
+    "historicalJDN": 2180814,
+    "conjunctionJDN": 2180814,
+    "solarTrue": [
+      2180816,
+      2180831
+    ],
+    "solarTrueDay": [
+      3,
+      18
+    ],
+    "meanQi": [
+      2180814,
+      2180829
+    ],
+    "meanQiDay": [
+      1,
+      16
+    ],
+    "required": [
+      2180815,
+      2180830
+    ],
+    "winterSolsticeUT8": "1257-12-14 11.897716h Julian"
+  },
+  "negative1678": {
+    "year": 1678,
+    "source": "南明史稿 永历32",
+    "cold": "八月21",
+    "frost": "九月6"
+  },
+  "negative1679": {
+    "year": 1679,
+    "stem": "己未",
+    "cold": "九月2",
+    "frost": "九月17"
+  },
+  "assertions": {
+    "noExact12": true,
+    "gridMin6": true,
+    "near1258": true,
+    "officialNinthSame": true,
+    "meanAndTrueBracket": true
+  }
+}
