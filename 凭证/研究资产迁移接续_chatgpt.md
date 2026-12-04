@@ -309,3 +309,9 @@
 
 
 2026-12-04 历法推理150预检状态机补修：prepare新增canonical planHash，rebase要求原hash及固定HEAD搜索一致，防止同关键词跨请求误继承；新增finalize-preflight只准完整同HEAD UNDECIDED草案经有理由NEW/REGRESSION裁决，保持原请求/范围/关键词/审核，复验并生成新planHash，拒绝部分/过期/篡改/重复/空理由。validateReceipt核live planHash，新旧测试同步；正式REUSE/BLOCKED不作新授权。防复发规范及工具README已同步。此为工程逻辑修复，不代表176路径语义审核完成；当前活动纪元算子仍未发布历史生产run，E4/E5不变。
+
+
+## 工程最终验收回执（2026-12-04，固定被测提交）
+- 被测HEAD `ad681eaab1864a7c8446b542f4bde4915ea50adb`；CI [47317058407](https://github.com/dsle01250-max/bazi/actions/runs/47317058407)，job144986679179，整体SUCCESS；真实Git对象检出12885跟踪路径，12884原路径加1无损映射，无缺失。
+- Node全仓26/26；Python入口烟测成功；真实隔离网关发布回归12/12；增量收据、planHash、finalize-preflight、未授权拒绝、AGENTS归档、条件算子注册均纳入回归。此前失败CI47316424971保留；模块闭包复制修复的CI47316796336也已SUCCESS。
+- 29注册算子、旧51缓存签名及226现代行不动。活动精确任务jiyuan.node.anchor.conditional.v1检索176路径，旧宽范围921路径保留；CI产物15831966062，精确清单摘要e7d032df3b9484343fb629909e455f88a30dd71f96f9eb2f4e116728ec7d8a1e（CI日志值）。176是机械命中数，不是人工审核数；当前SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED。下一次从实际远端HEAD及活动计划重新prepare，逐条语义核验，必要时同计划rebase；完整NEW裁决才finalize并进入authorizeNew。不得以工程通过冒充GZ583完成或历史命题获证，不扩大旁支。此回执对应固定被测代码提交，随后仅记录回执的文档提交另有CI。
