@@ -1,0 +1,172 @@
+{
+  "scope": "1914 retrospective UTC+8 event estimate from independent researcher; not historical clock conversion; text examples illustrative, time probes chosen not actual birth times; GZ603 eight-ke selector conditional",
+  "jd0": 2420168,
+  "day": 57,
+  "term_s": 1730,
+  "humanCut_s": 2970,
+  "lateZiPreTerm": 1730,
+  "lateZiPostTerm": 1870,
+  "betweenTermAndHuman": 1240,
+  "betweenHumanAndMidnight": 630,
+  "segments": [
+    {
+      "s": -7200,
+      "day": "辛酉",
+      "hour": "己亥",
+      "year": "癸丑",
+      "month": "乙丑",
+      "human": null,
+      "anchor": "辛酉",
+      "end": 0,
+      "duration": 7200
+    },
+    {
+      "s": 0,
+      "day": "辛酉",
+      "hour": "庚子",
+      "year": "癸丑",
+      "month": "乙丑",
+      "human": "壬",
+      "anchor": "壬戌",
+      "end": 1730,
+      "duration": 1730
+    },
+    {
+      "s": 1730,
+      "day": "辛酉",
+      "hour": "庚子",
+      "year": "甲寅",
+      "month": "丙寅",
+      "human": "壬",
+      "anchor": "壬戌",
+      "end": 2970,
+      "duration": 1240
+    },
+    {
+      "s": 2970,
+      "day": "辛酉",
+      "hour": "庚子",
+      "year": "甲寅",
+      "month": "丙寅",
+      "human": "癸",
+      "anchor": "壬戌",
+      "end": 3600,
+      "duration": 630
+    },
+    {
+      "s": 3600,
+      "day": "壬戌",
+      "hour": "庚子",
+      "year": "甲寅",
+      "month": "丙寅",
+      "human": "癸",
+      "anchor": "壬戌",
+      "end": 7200,
+      "duration": 3600
+    }
+  ],
+  "oldcases": [
+    {
+      "s": -3600,
+      "expected": [
+        "癸丑",
+        "乙丑",
+        "辛酉",
+        "己亥"
+      ],
+      "actual": [
+        "癸丑",
+        "乙丑",
+        "辛酉",
+        "己亥"
+      ],
+      "match": true
+    },
+    {
+      "s": 2700,
+      "expected": [
+        "甲寅",
+        "丙寅",
+        "辛酉",
+        "庚子"
+      ],
+      "actual": [
+        "甲寅",
+        "丙寅",
+        "辛酉",
+        "庚子"
+      ],
+      "match": true
+    },
+    {
+      "s": 5400,
+      "expected": [
+        "甲寅",
+        "丙寅",
+        "壬戌",
+        "庚子"
+      ],
+      "actual": [
+        "甲寅",
+        "丙寅",
+        "壬戌",
+        "庚子"
+      ],
+      "match": true
+    }
+  ],
+  "cross": [
+    {
+      "N": 96,
+      "late": 3,
+      "firstEnd_s": 2970,
+      "lastStart_s": 3870,
+      "termBeforeFirstEnd_s": 1240
+    },
+    {
+      "N": 96,
+      "late": 4,
+      "firstEnd_s": 2970,
+      "lastStart_s": 2970,
+      "termBeforeFirstEnd_s": 1240
+    },
+    {
+      "N": 100,
+      "late": 3,
+      "firstEnd_s": 2851.2000000000003,
+      "lastStart_s": 4003.2,
+      "termBeforeFirstEnd_s": 1121.2000000000003
+    },
+    {
+      "N": 100,
+      "late": 4,
+      "firstEnd_s": 2851.2000000000003,
+      "lastStart_s": 3139.2,
+      "termBeforeFirstEnd_s": 1121.2000000000003
+    }
+  ],
+  "alternatives": [
+    {
+      "name": "civil-day gate midnight after event",
+      "cut": 3600,
+      "mismatchSeconds": 1870
+    },
+    {
+      "name": "whole zi gate at 23:00",
+      "cut": 0,
+      "mismatchSeconds": 1730
+    },
+    {
+      "name": "whole civil-day gate at Feb4 midnight",
+      "cut": -82800,
+      "mismatchSeconds": 84530
+    }
+  ],
+  "assertions": {
+    "day57": true,
+    "allSourceRows": true,
+    "distinctFourEdges": true,
+    "ziBeforeTermOldYear": true,
+    "sameZiHour": true
+  }
+}
