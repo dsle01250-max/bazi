@@ -1,0 +1,742 @@
+{
+  "scope": "Historical anchor fields transcribed from Wuxing Dayi vol2 L11–14,16 and Sanming Tonghui vol2 Shidian L24. Whole soil stage and burial narrative distinct. Stem anchor model uses standard 12-stage indexing from prior GZ634; fire/water variants tested against same-text anchors, not historical chart holdout. Cai four birth points only; extending same GZ634 stage grid by one month is explicitly diagnostic. Trigram/戊 fallback and 5+2*g are proposed selectors not historical day algorithms. Four seasons data reused; no civil day calculation.",
+  "sourceAnchors": {
+    "whole": {
+      "生": "卯",
+      "王": "未",
+      "葬": "戌"
+    },
+    "burial": {
+      "葬": "辰"
+    },
+    "fire": {
+      "生": "巳",
+      "葬": "辰"
+    },
+    "gaotang": {
+      "生": "未",
+      "盛": "戌",
+      "壮": "丑",
+      "终": "辰"
+    },
+    "fixed": {
+      "王": "未",
+      "墓": "辰"
+    },
+    "body": {
+      "生": "巳"
+    },
+    "use": {
+      "生": "申"
+    },
+    "twoBirths": {
+      "生": [
+        "寅",
+        "申"
+      ]
+    }
+  },
+  "stemAnchors": [
+    {
+      "stem": "戊",
+      "s": "长生",
+      "b": "寅"
+    },
+    {
+      "stem": "戊",
+      "s": "临官",
+      "b": "巳"
+    },
+    {
+      "stem": "戊",
+      "s": "死",
+      "b": "酉"
+    },
+    {
+      "stem": "己",
+      "s": "长生",
+      "b": "酉"
+    },
+    {
+      "stem": "己",
+      "s": "临官",
+      "b": "午"
+    },
+    {
+      "stem": "己",
+      "s": "死",
+      "b": "寅"
+    }
+  ],
+  "stemVariants": [
+    {
+      "name": "火同生逆顺",
+      "start": [
+        "寅",
+        "酉"
+      ],
+      "dir": [
+        1,
+        -1
+      ],
+      "checks": [
+        {
+          "stem": "戊",
+          "s": "长生",
+          "b": "寅",
+          "pred": "寅",
+          "same": true
+        },
+        {
+          "stem": "戊",
+          "s": "临官",
+          "b": "巳",
+          "pred": "巳",
+          "same": true
+        },
+        {
+          "stem": "戊",
+          "s": "死",
+          "b": "酉",
+          "pred": "酉",
+          "same": true
+        },
+        {
+          "stem": "己",
+          "s": "长生",
+          "b": "酉",
+          "pred": "酉",
+          "same": true
+        },
+        {
+          "stem": "己",
+          "s": "临官",
+          "b": "午",
+          "pred": "午",
+          "same": true
+        },
+        {
+          "stem": "己",
+          "s": "死",
+          "b": "寅",
+          "pred": "寅",
+          "same": true
+        }
+      ],
+      "score": 6
+    },
+    {
+      "name": "水同生逆顺",
+      "start": [
+        "申",
+        "卯"
+      ],
+      "dir": [
+        1,
+        -1
+      ],
+      "checks": [
+        {
+          "stem": "戊",
+          "s": "长生",
+          "b": "寅",
+          "pred": "申",
+          "same": false
+        },
+        {
+          "stem": "戊",
+          "s": "临官",
+          "b": "巳",
+          "pred": "亥",
+          "same": false
+        },
+        {
+          "stem": "戊",
+          "s": "死",
+          "b": "酉",
+          "pred": "卯",
+          "same": false
+        },
+        {
+          "stem": "己",
+          "s": "长生",
+          "b": "酉",
+          "pred": "卯",
+          "same": false
+        },
+        {
+          "stem": "己",
+          "s": "临官",
+          "b": "午",
+          "pred": "子",
+          "same": false
+        },
+        {
+          "stem": "己",
+          "s": "死",
+          "b": "寅",
+          "pred": "申",
+          "same": false
+        }
+      ],
+      "score": 0
+    },
+    {
+      "name": "火同生同向负控",
+      "start": [
+        "寅",
+        "酉"
+      ],
+      "dir": [
+        1,
+        1
+      ],
+      "checks": [
+        {
+          "stem": "戊",
+          "s": "长生",
+          "b": "寅",
+          "pred": "寅",
+          "same": true
+        },
+        {
+          "stem": "戊",
+          "s": "临官",
+          "b": "巳",
+          "pred": "巳",
+          "same": true
+        },
+        {
+          "stem": "戊",
+          "s": "死",
+          "b": "酉",
+          "pred": "酉",
+          "same": true
+        },
+        {
+          "stem": "己",
+          "s": "长生",
+          "b": "酉",
+          "pred": "酉",
+          "same": true
+        },
+        {
+          "stem": "己",
+          "s": "临官",
+          "b": "午",
+          "pred": "子",
+          "same": false
+        },
+        {
+          "stem": "己",
+          "s": "死",
+          "b": "寅",
+          "pred": "辰",
+          "same": false
+        }
+      ],
+      "score": 4
+    },
+    {
+      "name": "共用火生寅负控",
+      "start": [
+        "寅",
+        "寅"
+      ],
+      "dir": [
+        1,
+        1
+      ],
+      "checks": [
+        {
+          "stem": "戊",
+          "s": "长生",
+          "b": "寅",
+          "pred": "寅",
+          "same": true
+        },
+        {
+          "stem": "戊",
+          "s": "临官",
+          "b": "巳",
+          "pred": "巳",
+          "same": true
+        },
+        {
+          "stem": "戊",
+          "s": "死",
+          "b": "酉",
+          "pred": "酉",
+          "same": true
+        },
+        {
+          "stem": "己",
+          "s": "长生",
+          "b": "酉",
+          "pred": "寅",
+          "same": false
+        },
+        {
+          "stem": "己",
+          "s": "临官",
+          "b": "午",
+          "pred": "巳",
+          "same": false
+        },
+        {
+          "stem": "己",
+          "s": "死",
+          "b": "寅",
+          "pred": "酉",
+          "same": false
+        }
+      ],
+      "score": 3
+    }
+  ],
+  "whole": [
+    "寄行",
+    "生",
+    "沐浴",
+    "冠带",
+    "临官",
+    "王",
+    "衰病",
+    "死",
+    "葬",
+    "受气",
+    "胎",
+    "养"
+  ],
+  "earthFour": [
+    {
+      "earth": "辰",
+      "oldBirth": "子",
+      "caiBirth": "亥",
+      "delta": 11,
+      "oldFirst": "冠带",
+      "caiFirstIfSameStageGrid": "临官",
+      "oldLast": "王",
+      "caiLastIfSameStageGrid": "衰病"
+    },
+    {
+      "earth": "未",
+      "oldBirth": "卯",
+      "caiBirth": "寅",
+      "delta": 11,
+      "oldFirst": "冠带",
+      "caiFirstIfSameStageGrid": "临官",
+      "oldLast": "王",
+      "caiLastIfSameStageGrid": "衰病"
+    },
+    {
+      "earth": "戌",
+      "oldBirth": "午",
+      "caiBirth": "巳",
+      "delta": 11,
+      "oldFirst": "冠带",
+      "caiFirstIfSameStageGrid": "临官",
+      "oldLast": "王",
+      "caiLastIfSameStageGrid": "衰病"
+    },
+    {
+      "earth": "丑",
+      "oldBirth": "酉",
+      "caiBirth": "申",
+      "delta": 11,
+      "oldFirst": "冠带",
+      "caiFirstIfSameStageGrid": "临官",
+      "oldLast": "王",
+      "caiLastIfSameStageGrid": "衰病"
+    }
+  ],
+  "season": [
+    {
+      "q": 0,
+      "season": "木",
+      "first": "寅",
+      "raw": "艮",
+      "days": 5,
+      "whole": "寄行",
+      "wu": "长生",
+      "ji": "死",
+      "twoBirth": true,
+      "bodyBirth": false,
+      "useBirth": false,
+      "fireHost": false,
+      "trigramKing": "艮",
+      "actualTrigram": true,
+      "previous": "己"
+    },
+    {
+      "q": 1,
+      "season": "火",
+      "first": "巳",
+      "raw": "戊",
+      "days": 7,
+      "whole": "冠带",
+      "wu": "临官",
+      "ji": "王",
+      "twoBirth": false,
+      "bodyBirth": true,
+      "useBirth": false,
+      "fireHost": true,
+      "trigramKing": "巽",
+      "actualTrigram": false,
+      "previous": "戊"
+    },
+    {
+      "q": 2,
+      "season": "金",
+      "first": "申",
+      "raw": "坤",
+      "days": 5,
+      "whole": "衰病",
+      "wu": "病",
+      "ji": "沐浴",
+      "twoBirth": true,
+      "bodyBirth": false,
+      "useBirth": true,
+      "fireHost": false,
+      "trigramKing": "坤",
+      "actualTrigram": true,
+      "previous": "己"
+    },
+    {
+      "q": 3,
+      "season": "水",
+      "first": "亥",
+      "raw": "戊",
+      "days": 5,
+      "whole": "受气",
+      "wu": "受气",
+      "ji": "胎",
+      "twoBirth": false,
+      "bodyBirth": false,
+      "useBirth": false,
+      "fireHost": false,
+      "trigramKing": "乾",
+      "actualTrigram": false,
+      "previous": "戊"
+    }
+  ],
+  "gates": [
+    {
+      "name": "寅申二生",
+      "mask": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "立节王卦为土卦",
+      "mask": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "统一土气冠带",
+      "mask": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "戊临官",
+      "mask": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "体生巳",
+      "mask": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "火乡",
+      "mask": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "用生申",
+      "mask": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "戊生寅",
+      "mask": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "alias": {
+    "1000": [
+      "戊生寅"
+    ],
+    "1010": [
+      "寅申二生",
+      "立节王卦为土卦"
+    ],
+    "0100": [
+      "统一土气冠带",
+      "戊临官",
+      "体生巳",
+      "火乡"
+    ],
+    "0010": [
+      "用生申"
+    ]
+  },
+  "trigram": [
+    {
+      "season": "木",
+      "actual": "艮",
+      "expected": "艮",
+      "matches": true
+    },
+    {
+      "season": "火",
+      "actual": "戊",
+      "expected": "戊",
+      "matches": true
+    },
+    {
+      "season": "金",
+      "actual": "坤",
+      "expected": "坤",
+      "matches": true
+    },
+    {
+      "season": "水",
+      "actual": "戊",
+      "expected": "戊",
+      "matches": true
+    }
+  ],
+  "durationModels": [
+    {
+      "name": "寅申二生",
+      "mask": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "base": 5,
+      "extra": 2,
+      "pred": [
+        7,
+        5,
+        7,
+        5
+      ],
+      "score": 1
+    },
+    {
+      "name": "立节王卦为土卦",
+      "mask": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "base": 5,
+      "extra": 2,
+      "pred": [
+        7,
+        5,
+        7,
+        5
+      ],
+      "score": 1
+    },
+    {
+      "name": "统一土气冠带",
+      "mask": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "base": 5,
+      "extra": 2,
+      "pred": [
+        5,
+        7,
+        5,
+        5
+      ],
+      "score": 4
+    },
+    {
+      "name": "戊临官",
+      "mask": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "base": 5,
+      "extra": 2,
+      "pred": [
+        5,
+        7,
+        5,
+        5
+      ],
+      "score": 4
+    },
+    {
+      "name": "体生巳",
+      "mask": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "base": 5,
+      "extra": 2,
+      "pred": [
+        5,
+        7,
+        5,
+        5
+      ],
+      "score": 4
+    },
+    {
+      "name": "火乡",
+      "mask": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "base": 5,
+      "extra": 2,
+      "pred": [
+        5,
+        7,
+        5,
+        5
+      ],
+      "score": 4
+    },
+    {
+      "name": "用生申",
+      "mask": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "base": 5,
+      "extra": 2,
+      "pred": [
+        5,
+        5,
+        7,
+        5
+      ],
+      "score": 2
+    },
+    {
+      "name": "戊生寅",
+      "mask": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "base": 5,
+      "extra": 2,
+      "pred": [
+        7,
+        5,
+        5,
+        5
+      ],
+      "score": 2
+    }
+  ],
+  "fold": [
+    {
+      "season": "木",
+      "observed": 5,
+      "trainFlagCount": 1,
+      "compatibleDelta": [
+        2
+      ]
+    },
+    {
+      "season": "火",
+      "observed": 7,
+      "trainFlagCount": 0,
+      "compatibleDelta": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "season": "金",
+      "observed": 5,
+      "trainFlagCount": 1,
+      "compatibleDelta": [
+        2
+      ]
+    },
+    {
+      "season": "水",
+      "observed": 5,
+      "trainFlagCount": 1,
+      "compatibleDelta": [
+        2
+      ]
+    }
+  ],
+  "burialCollision": {
+    "branch": "辰",
+    "original": "沐浴",
+    "alternative": "辰"
+  },
+  "assertions": {
+    "sourceReuse": true,
+    "priorFour": true,
+    "anchorFire": true,
+    "waterNegative": true,
+    "burialCollision": true,
+    "caiShift": true,
+    "trigram": true,
+    "alias": true,
+    "duration": true,
+    "summerUnidentifiable": true
+  }
+}
