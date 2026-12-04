@@ -11,7 +11,7 @@
     "roundFilenameKeys": 1086,
     "semanticTopics": 17,
     "recentRounds": 20,
-    "registeredOperators": 29,
+    "registeredOperators": 30,
     "seedRecords": 51,
     "modernRows": 226,
     "v8RegressionTests": 12,
@@ -65,7 +65,7 @@
     "publishedNewRecords": 1
   },
   "open": [],
-  "next": "GZ583条件请求已正式回归发布；完整原生历元/正交整数/九道仍BLOCKED。下一GZ584先核L484–492输入与累计合同，独立精确预检，不再审核旧178项或重算已发布签名。",
+  "next": "GZ584 active conditional solar event request: fixed HEAD prepare and complete semantic review before any new publication. GZ583 terminal regression retained.",
   "release": "ACTIVE_SCOPE_ACCEPTED; historical blockers remain; GZ583 conditional synthetic regression published only; new requests require their own current-HEAD reviewed preflight.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -150,8 +150,8 @@
     "index": "工具/研究资产_chatgpt/lifecycle_index.json",
     "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
     "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
-    "activeRound": "GZ583",
-    "preflight": "FIXED_HEAD_178_REVIEWED_REGRESSION_EXECUTED",
+    "activeRound": "GZ584",
+    "preflight": "NEW_EXACT_REQUEST_UNREVIEWED_NOT_AUTHORIZED",
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
@@ -231,6 +231,30 @@
       "ciRun": 47153572362
     },
     "currentRequest": {
+      "taskId": "jiyuan.solar.event.anchor.conditional.v1",
+      "operator": "jiyuan.solar.event.anchor.v1",
+      "plan": "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
+      "stage": "REGISTERED_PENDING_EXACT_PREFLIGHT",
+      "originHead": "0cb27668a1a5b1c31ace49820ad24039aab1108b",
+      "exit": "reviewed reuse or NEW/REGRESSION published or documented BLOCKED",
+      "historicalBlockers": [
+        "native historical midnight/rates",
+        "integer rounding",
+        "L488",
+        "absolute nine roads",
+        "S1 E4 E5"
+      ],
+      "terminal": false
+    },
+    "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD.",
+    "nextTask": {
+      "round": "GZ584",
+      "taskId": "jiyuan.solar.event.anchor.conditional.v1",
+      "stage": "FIXED_HEAD_PREPARE_AND_REVIEW",
+      "scope": "单一合成fixture，B0=22.5古度、日盈450万分日率、a=3/4均人为有理控制；历书日+1为标签，备用次日B1=23.545及率400仅负控；宋79 L473、L490、L313–325刊表。非1135真实日躔，不恢复历元、太阳整数舍位、九道、E4/E5；先查已有实现，若需注册再固定HEAD prepare及完整审核；不得直接执行。",
+      "handoff": "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json"
+    },
+    "previousTerminalRequest": {
       "taskId": "jiyuan.node.anchor.conditional.v1",
       "operator": "jiyuan.node.anchor.v1",
       "plan": "凭证/GZ583_纪元正交条件算子精确请求预检草案_chatgpt.json",
@@ -260,15 +284,6 @@
       "reviewedPaths": 178,
       "claim": "jiyuan.node.anchor.conditional-regression@1",
       "note": "Terminal historical request; plan pointer retained for existing CI replay of search only, not an active authorization. Do not rerun published signature."
-    },
-    "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD.",
-    "nextTask": {
-      "round": "GZ584",
-      "taskId": "jiyuan.nine-roads.L488-input-contract",
-      "stage": "READY_FOR_SOURCE_CONTRACT_REVIEW",
-      "scope": "宋史79 L484–492 黄道月度初锚后日度/月度两个输入、九道宿度累计关系；先查旧合同，拆清输入、单位、方向及边界；不重算已发布fixture、不假定缺失原历元或补齐28日末表。未登记下一正式数值请求，若确需计算另行精确预检。",
-      "prerequisite": "reuse jiyuan.node.anchor.conditional-regression@1 only on its explicit same-frame inputs; native reconstruction remains BLOCKED",
-      "handoff": "凭证/GZ583转GZ584_纪元条件初锚验收与九道输入合同_chatgpt.md"
     }
   }
 }

@@ -8,6 +8,7 @@ import {spawnSync} from 'node:child_process';
 import {canonical,sha256,defs} from './core.mjs';
 import './operators_v2.mjs';
 import {syntheticContractChecks} from './jiyuan_anchor_v1.mjs';
+import {solarEventSourceChecks} from './jiyuan_solar_event_v1.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url)), repo=path.resolve(here,'../..');
 const out=path.resolve(process.argv[2]||path.join(os.tmpdir(),'research-acceptance'));
 fs.mkdirSync(out,{recursive:true});
@@ -99,6 +100,14 @@ try{
   reject(['plan',id,'raw','--input',p,'--no-seed','--cache-dir',tmp],/BLOCKED cache miss/);
   reject(['run',id,'raw','--input',p,'--allow-new','--reason','CI negative control','--publish'],/preflight/);
   artifact('jiyuan-synthetic-source-qa',v);return {passed:Object.keys(v.checks).length,productionRun:false};
+ });
+ check('registered Ji Yuan solar event source QA and fail-closed CLI',()=>{
+  const v=solarEventSourceChecks();assert.ok(Object.values(v.checks).every(Boolean));assert.equal(Object.keys(v.checks).length,15);
+  const id='jiyuan.solar.event.anchor.v1',p=path.join(tmp,'jiyuan-solar-fixture.json');json(p,{"jiyuanSolarEvent":{"frame":"jiyuan.S79.L473.printed_ecliptic_lodge.same_year.conditional","physicalDay":"0","calendarDay":"1","fraction":"3/4","midnightAngle":"45/2","signedDailyYingSuo":"450","nextMidnightAngle":"4709/200","nextSignedDailyYingSuo":"400","phaseIndex":0,"table":"S79_L313_L325_printed_3652572"}});assert.ok(read('registry.json').operators[id]);
+  reject(['plan',id,'raw','--cache-dir',tmp],/explicit Ji Yuan solar event/);
+  reject(['plan',id,'raw','--input',p,'--no-seed','--cache-dir',tmp],/BLOCKED cache miss/);
+  reject(['run',id,'raw','--input',p,'--allow-new','--reason','CI negative control','--publish'],/preflight/);
+  artifact('jiyuan-solar-event-source-qa',v);return {passed:Object.keys(v.checks).length,productionRun:false};
  });
  check('active exact request full search and object inventory',()=>{
   const active=read('migration_status.json').lifecycle.currentRequest;

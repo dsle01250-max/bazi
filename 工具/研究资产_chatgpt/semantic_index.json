@@ -444,6 +444,26 @@
       "resultKeys": [
         "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8"
       ]
+    },
+    {
+      "id": "jiyuan.solar.event",
+      "name": "纪元加时日躔与四相黄道月度",
+      "rounds": [
+        "GZ447",
+        "GZ532",
+        "GZ584"
+      ],
+      "operators": [
+        "jiyuan.solar.event.anchor.v1"
+      ],
+      "status": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED",
+      "lookup": [
+        "GZ447",
+        "GZ532"
+      ],
+      "historical": "not upgraded",
+      "archives": [],
+      "limits": "printed same-year conditional table only; no native rates, rounding or nine roads"
     }
   ],
   "existingEngines": [

@@ -5,7 +5,7 @@
 ## 索引与接续
 
 - migration_status.json：活动门禁及未闭合项。
-- registry.json / semantic_index.json：29个共享算子（含新注册的纪元条件算子；以registry实时为准）、参数版本、依赖及17类近期主题处置。
+- registry.json / semantic_index.json：30个共享算子（含新注册的纪元加时日躔条件算子；以registry实时为准）、参数版本、依赖及17类近期主题处置。
 - cache_seed.json / cache_m02.json / cache_m02_variants.json：51个签名结果及前置依赖。
 - existing_data_index.json / archive_index.json：旧数据候选与20轮历史结果归档。
 - legacy/summary.json / external_registry.json：978条旧台账、13个既有引擎入口；候选关联不等于语义验证。
@@ -71,3 +71,6 @@ node 工具/研究资产_chatgpt/cli.mjs rebase-preflight /tmp/request-preflight
 
 ## 2026-12-04 已完成的条件算子正式回归
 见 `publications/anchor-regression-20261204/report.json`、`preflight.json`、`status-handoff.md`，CI 47320150411 成功、授权HEAD 47e0123c5c7aa31a9de3b66007f791b30e699439。已登记result key 722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8；同签名只读复用，不再重新执行。固定任务的178项审核是已完成的历史收据，不为下一任务授权；migration_status.lifecycle.nextTask给出下一研究任务。当前请求指针保留用于旧CI查询，不是活动新运行许可。
+
+## GZ584 活动请求
+新登记 jiyuan.solar.event.anchor.v1，源代码QA 15/15，未生产发布。当前请求指针已切换到 GZ584 加时日躔条件接口草案（UNDECIDED）；GZ583前一终结指针保留在 previousTerminalRequest。必须实际固定HEAD prepare及完整审核后才可正式授权；不得重复旧178项。

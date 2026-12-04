@@ -8,3 +8,6 @@
 
 
 2026-12-04 GZ584续｜SOURCE_CONTRACT_REVIEW / STORED_OUTPUT_REUSE / EXACT_REQUEST_DRAFT：前驱8e50a17da4a3a1fdbc8a1446bba34cee21ae7fb0 CI47322496722 success。实读宋79 L139–170/226–278/313–344/402–433/470–473与四库L242–247/256；GZ447源码c0607b00及原输出ff9c9351、GZ583月表e69ebddc。原证 原始证据/GZ584_四相定日注历双地址及加时日躔有限请求_chatgpt.md。实际V8读取旧12纪元候选（不重算）：物理carry非零3/12、注历日异于物理5/12（1135五月3、1167十一2），非独立史例频率；朏正朒负与旧直接加修正符号反。L473条件S=B_n+a*(1+e/10000)，n用定相物理日、非注历；四库望食例退/进异文保留。新有限请求草案 凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json，拟议jiyuan.solar.event.anchor.v1单合成跨宿/双日地址，未注册、未运行、未全库精确prepare；下一优先核同合同复用，否则仅此任务注册与严格预检，不继续扩大史料旁支。1135真实角、原舍位及九道仍BLOCKED，E4/E5保持，29算子旧51seed226现代行及GZ583正式结果不动，main/master冻结。
+
+
+2026-12-04 GZ584续｜REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED：前驱0cb27668a1a5b1c31ace49820ad24039aab1108b，CI47322952367初查in_progress。实读原术宋79 L313–329/472–473/490–492及注册/源码/CI。原证 原始证据/GZ584_加时日躔条件算子注册与源码验收_chatgpt.md，实际QA 原始证据/GZ584_加时日躔条件源码QA实际输出_chatgpt.json，独立模块 工具/研究资产_chatgpt/jiyuan_solar_event_v1.mjs。V8源码15/15，B22.5+a.75*(1+.045)=23.28375，斗→牛内.28375，朔同度，错误次日差1.04125古度，日标签改变不影响位置，非法输入拒绝。限定同/次日标签及刊表，不补历史夜半日率/整数。30算子，旧签名及GZ583结果不改；机器活跃指针 凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json UNDECIDED、旧终结请求保留。CI新增源码与未授权拒绝检查；新CI实际prepare清单待核，未全库精确审核/正式授权/生产run。下一仅核新CI固定HEAD清单并逐项裁，旧同合同REUSE，否则单fixture REGRESSION；不扩大旁支。E4/E5保持，main/master冻结。

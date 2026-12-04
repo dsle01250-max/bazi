@@ -1,0 +1,192 @@
+{
+  "checks": {
+    "exact": true,
+    "cross": true,
+    "labelInvariant": true,
+    "conjunction": true,
+    "phase": true,
+    "boundary": true,
+    "wrap": true,
+    "negativeControl": true,
+    "wrongFrame": true,
+    "wrongTable": true,
+    "badFraction": true,
+    "badDay": true,
+    "badPhase": true,
+    "badType": true,
+    "extra": true
+  },
+  "fixtures": {
+    "a": {
+      "scope": "CONDITIONAL_CONTINUOUS_PRINTED_TABLE_ONLY",
+      "physicalDay": "0/1",
+      "calendarDay": "1/1",
+      "dayLabelOffset": "1/1",
+      "cycle": "913143/2500",
+      "phaseAngle": "0/1",
+      "solarAngle": "18627/800",
+      "solarLodge": {
+        "lodge": "牛",
+        "index": 1,
+        "within": "227/800"
+      },
+      "moonAngle": "18627/800",
+      "moonLodge": {
+        "lodge": "牛",
+        "index": 1,
+        "within": "227/800"
+      },
+      "midnightLodge": {
+        "lodge": "斗",
+        "index": 0,
+        "within": "45/2"
+      },
+      "nextDayCounterfactual": {
+        "solarAngle": "973/40",
+        "solarLodge": {
+          "lodge": "牛",
+          "index": 1,
+          "within": "53/40"
+        },
+        "unwrappedDifference": "833/800"
+      }
+    },
+    "b": {
+      "scope": "CONDITIONAL_CONTINUOUS_PRINTED_TABLE_ONLY",
+      "physicalDay": "0/1",
+      "calendarDay": "0/1",
+      "dayLabelOffset": "0/1",
+      "cycle": "913143/2500",
+      "phaseAngle": "0/1",
+      "solarAngle": "18627/800",
+      "solarLodge": {
+        "lodge": "牛",
+        "index": 1,
+        "within": "227/800"
+      },
+      "moonAngle": "18627/800",
+      "moonLodge": {
+        "lodge": "牛",
+        "index": 1,
+        "within": "227/800"
+      },
+      "midnightLodge": {
+        "lodge": "斗",
+        "index": 0,
+        "within": "45/2"
+      },
+      "nextDayCounterfactual": {
+        "solarAngle": "973/40",
+        "solarLodge": {
+          "lodge": "牛",
+          "index": 1,
+          "within": "53/40"
+        },
+        "unwrappedDifference": "833/800"
+      }
+    },
+    "c": {
+      "scope": "CONDITIONAL_CONTINUOUS_PRINTED_TABLE_ONLY",
+      "physicalDay": "0/1",
+      "calendarDay": "1/1",
+      "dayLabelOffset": "1/1",
+      "cycle": "913143/2500",
+      "phaseAngle": "913143/10000",
+      "solarAngle": "18627/800",
+      "solarLodge": {
+        "lodge": "牛",
+        "index": 1,
+        "within": "227/800"
+      },
+      "moonAngle": "2291961/20000",
+      "moonLodge": {
+        "lodge": "娄",
+        "index": 8,
+        "within": "56817/20000"
+      },
+      "midnightLodge": {
+        "lodge": "斗",
+        "index": 0,
+        "within": "45/2"
+      },
+      "nextDayCounterfactual": {
+        "solarAngle": "973/40",
+        "solarLodge": {
+          "lodge": "牛",
+          "index": 1,
+          "within": "53/40"
+        },
+        "unwrappedDifference": "833/800"
+      }
+    },
+    "d": {
+      "scope": "CONDITIONAL_CONTINUOUS_PRINTED_TABLE_ONLY",
+      "physicalDay": "0/1",
+      "calendarDay": "1/1",
+      "dayLabelOffset": "1/1",
+      "cycle": "913143/2500",
+      "phaseAngle": "0/1",
+      "solarAngle": "23/1",
+      "solarLodge": {
+        "lodge": "牛",
+        "index": 1,
+        "within": "0/1"
+      },
+      "moonAngle": "23/1",
+      "moonLodge": {
+        "lodge": "牛",
+        "index": 1,
+        "within": "0/1"
+      },
+      "midnightLodge": {
+        "lodge": "牛",
+        "index": 1,
+        "within": "0/1"
+      },
+      "nextDayCounterfactual": {
+        "solarAngle": "4709/200",
+        "solarLodge": {
+          "lodge": "牛",
+          "index": 1,
+          "within": "109/200"
+        },
+        "unwrappedDifference": "109/200"
+      }
+    },
+    "e": {
+      "scope": "CONDITIONAL_CONTINUOUS_PRINTED_TABLE_ONLY",
+      "physicalDay": "0/1",
+      "calendarDay": "1/1",
+      "dayLabelOffset": "1/1",
+      "cycle": "913143/2500",
+      "phaseAngle": "0/1",
+      "solarAngle": "10531/20000",
+      "solarLodge": {
+        "lodge": "斗",
+        "index": 0,
+        "within": "10531/20000"
+      },
+      "moonAngle": "10531/20000",
+      "moonLodge": {
+        "lodge": "斗",
+        "index": 0,
+        "within": "10531/20000"
+      },
+      "midnightLodge": {
+        "lodge": "箕",
+        "index": 27,
+        "within": "23107/2500"
+      },
+      "nextDayCounterfactual": {
+        "solarAngle": "973/40",
+        "solarLodge": {
+          "lodge": "牛",
+          "index": 1,
+          "within": "53/40"
+        },
+        "unwrappedDifference": "-273167/800"
+      }
+    }
+  },
+  "scope": "source QA only; no production publication or historical calculation"
+}

@@ -1334,6 +1334,43 @@
         "report": "工具/研究资产_chatgpt/publications/anchor-regression-20261204/report.json",
         "claim": "jiyuan.node.anchor.conditional-regression@1"
       }
+    },
+    "jiyuan.solar.event.anchor.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "inputKeys": [
+        "jiyuanSolarEvent"
+      ],
+      "source": "GZ584 Songshi79 L313–329, L473, L490",
+      "status": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED",
+      "implementation": "jiyuan_solar_event_v1.mjs via operators_v2.mjs",
+      "inputContract": "explicit same-year printed table, relative physical/calendar day, fraction, midnight angle, signed ying-suo, next day counterfactual and phase index; null default blocks",
+      "outputContract": "exact rational solar/moon ecliptic coordinates and lodge names, physical/label split, next-day diagnostic",
+      "limits": "synthetic fixture, printed table only, no historical day rates, rounding, nine roads or E4/E5",
+      "sixDimensions": {
+        "decomposition": "SCOPED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "EXPLICIT_INPUT",
+        "execution": "V8_SOURCE_QA_ONLY",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "REGISTERED_NOT_PUBLISHED"
+      },
+      "cachedRecords": 0,
+      "sources": [
+        {
+          "path": "原始证据/GZ584_四相刊角与精确周天分账及跨宿接口_chatgpt.md",
+          "blob": "df2111f50e502e7d214b5e479352a3f19615aeb2"
+        },
+        {
+          "path": "原始证据/GZ584_四相定日注历双地址及加时日躔有限请求_chatgpt.md",
+          "blob": "89810c7cb24b59d28bf8989ff598f54492010ae1"
+        },
+        {
+          "path": "实验/GZ447_逐日率进朔与赤黄宫界实际输出_chatgpt.json",
+          "blob": "ff9c9351edff14960ed44d6186f654f36a8238d8"
+        }
+      ]
     }
   },
   "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",
