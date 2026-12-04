@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {canonical,sha256} from './core.mjs';
 import {buildIndex,validateReceipt,assertAppendOnly} from './lifecycle.mjs';
-import {prepare,ledgerAudit,authorizeNew,rebasePreflight} from './lifecycle_cli.mjs';
+import {prepare,ledgerAudit,authorizeNew,rebasePreflight,finalizePreflight} from './lifecycle_cli.mjs';
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'research-lifecycle-'));
 const repo=path.join(temp,'repo'),here=path.join(repo,'工具/研究资产_chatgpt'),checks=[];
 const write=(p,s)=>{fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,s)};
@@ -68,6 +68,20 @@ try{
  const reopened=rebasePreflight(r2,delta);
  check('contract change reopens reuse related only',()=>{assert.deepEqual(reopened.reviewDelta.carried,['b.md']);assert.deepEqual(reopened.reviewDelta.reopened,['a.md','d.md']);assert.equal(reopened.reviewDelta.contractChanges.length,1)});
  fail('contract change pending blocks',()=>validateReceipt(reopened,prepare(r2,plan),request));
+
+
+ fail('same keyword but altered request cannot carry reviews',()=>rebasePreflight(r2,{...old,plan:{...old.plan,request:{...old.plan.request,preset:'other'}}}));
+ const undecided=prepare(r2,{...plan,disposition:'UNDECIDED'});undecided.reviews=Object.fromEntries(undecided.matches.flatMap(m=>m.paths).map(p=>[p,{disposition:'RELATED',reason:'synthetic complete review'}]));
+ fail('undecided is not authorized',()=>validateReceipt(undecided,prepare(r2,undecided.plan),request));
+ const decided=finalizePreflight(r2,undecided,'NEW','synthetic contract verified new');
+ check('finalize only disposition same request and complete reviews',()=>{assert.deepEqual(decided.plan,{...undecided.plan,disposition:'NEW'});assert.deepEqual(decided.reviews,undecided.reviews);assert.equal(decided.decision.fromPlanHash,undecided.planHash);assert.equal(validateReceipt(decided,prepare(r2,decided.plan),request),true)});
+ fail('finalization refuses partial review',()=>finalizePreflight(r2,{...undecided,reviews:{}},'NEW','synthetic'));
+ fail('finalization refuses missing rationale',()=>finalizePreflight(r2,undecided,'NEW',''));
+ fail('finalization refuses false terminal new authorization',()=>finalizePreflight(r2,undecided,'BLOCKED','synthetic'));
+ fail('finalization refuses changed draft input same matches',()=>finalizePreflight(r2,{...undecided,plan:{...undecided.plan,request:{...request,input:{changed:true}}}},'NEW','synthetic'));
+ fail('finalization cannot be repeated on decided receipt',()=>finalizePreflight(r2,decided,'REGRESSION','synthetic'));
+ write(path.join(r2,'later.md'),'unrelated\n');g2('add','.');g2('commit','-qm','later');
+ fail('finalization refuses stale HEAD',()=>finalizePreflight(r2,undecided,'NEW','synthetic'));
 
  console.log(JSON.stringify({runtime:process.version,git:execFileSync('git',['--version'],{encoding:'utf8'}).trim(),passed:checks.length,checks,scope:'isolated real disk/Git fixture; no historical calculation'},null,2));
 }finally{fs.rmSync(temp,{recursive:true,force:true})}

@@ -306,3 +306,6 @@
 
 
 2026-12-04 历法推理150工程回归补修：固定fd4c932b535ad4d9cc83bb441c5c9461a952a903 CI47316424971/job144984571430，实际Node26/26 PASS、活动精确请求176路径（旧范围921）、Python入口烟测PASS，但统一发布fixture ERR_MODULE_NOT_FOUND jiyuan_anchor_v1.mjs，整体CI FAIL；修复legacy_publication_selftest.py从cli.mjs实际静态相对模块闭包复制、字节校验，防新模块硬编码名单漏项，保留所有原有发布正负控。同步资产工具README及防复发规范。新CI待查；仍未人工审完整176路径，计划UNDECIDED，新生产run不授权，不转GZ584。旧51签名、E4/E5及历史原件不动。
+
+
+2026-12-04 历法推理150预检状态机补修：prepare新增canonical planHash，rebase要求原hash及固定HEAD搜索一致，防止同关键词跨请求误继承；新增finalize-preflight只准完整同HEAD UNDECIDED草案经有理由NEW/REGRESSION裁决，保持原请求/范围/关键词/审核，复验并生成新planHash，拒绝部分/过期/篡改/重复/空理由。validateReceipt核live planHash，新旧测试同步；正式REUSE/BLOCKED不作新授权。防复发规范及工具README已同步。此为工程逻辑修复，不代表176路径语义审核完成；当前活动纪元算子仍未发布历史生产run，E4/E5不变。

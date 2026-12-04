@@ -28,7 +28,7 @@ function buildIndex(events){
 function validateReceipt(receipt,live,request){
  const ordered=x=>Array.isArray(x)?x.map(ordered):x&&typeof x==="object"?Object.fromEntries(Object.keys(x).sort().map(k=>[k,ordered(x[k])])):x;
  const eq=(a,b)=>JSON.stringify(ordered(a))===JSON.stringify(ordered(b));
- if(!receipt||receipt.schema!==1||receipt.status!=="SEARCH_COMPLETE_NOT_AUTHORIZED"||!eq(receipt.plan,live.plan)||!eq(receipt.head,live.head)||!eq(receipt.matches,live.matches)||!eq(receipt.plan.request,request))throw Error("BLOCKED stale/mismatched preflight");
+ if(!receipt||receipt.schema!==1||receipt.status!=="SEARCH_COMPLETE_NOT_AUTHORIZED"||!eq(receipt.plan,live.plan)||(live.planHash!==undefined&&receipt.planHash!==live.planHash)||!eq(receipt.head,live.head)||!eq(receipt.matches,live.matches)||!eq(receipt.plan.request,request))throw Error("BLOCKED stale/mismatched preflight");
  if(!Array.isArray(receipt.plan.keywords)||receipt.plan.keywords.length<2||receipt.plan.keywords.some(x=>typeof x!=="string"||!x.trim())||!receipt.plan.delta?.trim()||!receipt.plan.scope?.trim()||!Array.isArray(receipt.plan.reused))throw Error("BLOCKED incomplete plan");
  const reviews=receipt.reviews||{},paths=[...new Set(live.matches.flatMap(x=>x.paths))].sort();
  if(!eq(Object.keys(reviews).sort(),paths))throw Error("BLOCKED unreviewed/extra search hits");

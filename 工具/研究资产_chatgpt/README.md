@@ -66,3 +66,5 @@ node 工具/研究资产_chatgpt/cli.mjs rebase-preflight /tmp/request-preflight
 # 查看reviewDelta，新增/修改/重开/未审核全部处理；收据文件在仓库外，避免tracked变更阻塞授权。
 ```
 精确请求的新运行仍需完整当前HEAD审核、理由和发布，UNDECIDED不能运行。正式REUSE、NEW/REGRESSION发布验收或明确BLOCKED终结活动队列；独立后续另建计划，历史证据不因此升级。CI同时保留旧范围和当前请求完整路径对象清单。隔离Python网关回归从cli.mjs递归复制实际静态相对模块依赖，防止注册新模块时测试夹具遗漏依赖；跨工具目录或动态import需显式处理，不跳过Node/Python失败。
+
+同一精确请求的UNDECIDED草案完成真实审核后，使用 `node 工具/研究资产_chatgpt/cli.mjs finalize-preflight /tmp/request-preflight-next.json NEW '有区分力的真实新增理由' > /tmp/authorized-receipt.json`（或REGRESSION）。仅允许最终disposition改变；planHash防止误迁移请求，当前HEAD和完整审查仍强制。旧无planHash收据不自动迁移。新计算仍须 --allow-new --reason 与plan.delta一致 --publish --preflight 正式收据，结果落生命周期台账。

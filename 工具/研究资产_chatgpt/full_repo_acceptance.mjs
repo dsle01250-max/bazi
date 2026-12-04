@@ -84,7 +84,7 @@ try{
   artifact('GZ583-full-preflight-unreviewed',prep);
   report.preflight={head:report.head,metrics,uniquePaths:new Set(prep.matches.flatMap(x=>x.paths)).size,status:'SEARCH_COMPLETE_UNREVIEWED_NOT_AUTHORIZED',sha256:sha256(fs.readFileSync(path.join(out,'GZ583-full-preflight-unreviewed.json'),'utf8'))};return report.preflight;
  });
- check('unreviewed preflight remains blocked',()=>{assert.ok(prep);const p=path.join(tmp,'unreviewed.json');const unreviewed={...prep,plan:{...prep.plan,request:{operator:'gt.node.compare.v1',preset:'raw',params:{},input:{}},disposition:'NEW'}};json(p,unreviewed);return reject(['run','gt.node.compare.v1','raw','--allow-new','--reason',prep.plan.delta,'--publish','--preflight',p],/unreviewed\/extra search hits/)});
+ check('unreviewed preflight remains blocked',()=>{assert.ok(prep);const p=path.join(tmp,'unreviewed.json');const alteredPlan={...prep.plan,request:{operator:'gt.node.compare.v1',preset:'raw',params:{},input:{}},disposition:'NEW'};const unreviewed={...prep,plan:alteredPlan,planHash:sha256(canonical(alteredPlan))};json(p,unreviewed);return reject(['run','gt.node.compare.v1','raw','--allow-new','--reason',prep.plan.delta,'--publish','--preflight',p],/unreviewed\/extra search hits/)});
 
  check('AGENTS compact instruction entry and preserved historical blob',()=>{
   const a=fs.readFileSync(path.join(repo,'AGENTS.md'),'utf8');assert.ok(a.startsWith('# AGENTS.md'));assert.ok(Buffer.byteLength(a)<24000);assert.ok(!a.includes('[ChatGPT-Web GZ'));assert.ok(a.includes('有限任务验收与增量预检防复发'));

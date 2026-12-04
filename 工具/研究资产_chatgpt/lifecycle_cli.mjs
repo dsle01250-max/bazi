@@ -10,7 +10,7 @@ export function prepare(repo,plan,revision=null){
  if(!plan||!Array.isArray(plan.keywords)||plan.keywords.length<2||plan.keywords.some(x=>typeof x!=="string"||!x.trim())||new Set(plan.keywords).size!==plan.keywords.length)throw Error("BLOCKED need distinct search terms");
  let head=revision===null?git(repo,["rev-parse","HEAD"]).trim():revision;if(!/^[a-f0-9]{40}$/.test(head))throw Error("BLOCKED invalid fixed HEAD");if(git(repo,["rev-parse",head+"^{commit}"]).trim()!==head)throw Error("BLOCKED invalid commit");let paths=files(repo,head);
  let matches=plan.keywords.map(keyword=>{let hits=git(repo,["grep","-l","-z","-I","-F","-i","-e",keyword,head],true).split("\0").filter(Boolean).map(p=>p.startsWith(head+":")?p.slice(head.length+1):p);let k=keyword.toLowerCase();return {keyword,paths:[...new Set([...hits,...paths.filter(p=>p.toLowerCase().includes(k))])].sort()}});
- return {schema:1,status:"SEARCH_COMPLETE_NOT_AUTHORIZED",head,plan,matches,reviews:{}};
+ return {schema:1,status:"SEARCH_COMPLETE_NOT_AUTHORIZED",head,plan,planHash:sha256(canonical(plan)),matches,reviews:{}};
 }
 
 // Prepare an exact same-plan delta, never an authorization. All current candidates remain in matches.
@@ -21,7 +21,7 @@ const contractFile=p=>p.startsWith("工具/研究资产_chatgpt/")&&(/(?:\.mjs|\
 export function rebasePreflight(repo,prior){
  if(!prior||prior.schema!==1||prior.status!=="SEARCH_COMPLETE_NOT_AUTHORIZED"||!prior.plan||!prior.reviews||Array.isArray(prior.reviews))throw Error("BLOCKED invalid prior receipt");
  const old=prepare(repo,prior.plan,prior.head),live=prepare(repo,prior.plan);
- if(canonical(old.matches)!==canonical(prior.matches)||old.head!==prior.head)throw Error("BLOCKED prior search does not match fixed HEAD");
+ if(prior.planHash!==old.planHash||canonical(old.matches)!==canonical(prior.matches)||old.head!==prior.head)throw Error("BLOCKED prior plan hash/search does not match fixed HEAD");
  git(repo,["merge-base","--is-ancestor",old.head,live.head]);
  const before=objectTree(repo,old.head),after=objectTree(repo,live.head),a=new Set(reviewPaths(old)),b=new Set(reviewPaths(live));
  for(const p of Object.keys(prior.reviews))if(!a.has(p))throw Error("BLOCKED extra prior review "+p);
@@ -40,6 +40,21 @@ export function rebasePreflight(repo,prior){
  delta.pending=[...b].filter(p=>!Object.hasOwn(live.reviews,p)).sort();
  // Original request/plan remains exact; changed plan must use prepare, not this command.
  return {...live,reviewDelta:delta};
+}
+
+
+// Finalize only the disposition of a fully reviewed same-HEAD draft.
+// This resolves the UNDECIDED -> NEW review-loop without changing the reviewed request.
+export function finalizePreflight(repo,prior,disposition,decisionReason){
+ if(!prior||prior.schema!==1||prior.status!=="SEARCH_COMPLETE_NOT_AUTHORIZED"||prior.plan?.disposition!=="UNDECIDED")throw Error("BLOCKED only an UNDECIDED receipt can be finalized");
+ if(!["NEW","REGRESSION"].includes(disposition)||typeof decisionReason!=="string"||!decisionReason.trim())throw Error("BLOCKED explicit NEW/REGRESSION decision and rationale required");
+ const current=prepare(repo,prior.plan);
+ if(prior.head!==current.head||prior.planHash!==current.planHash||canonical(prior.matches)!==canonical(current.matches))throw Error("BLOCKED stale draft, plan hash or search; rebase/review first");
+ const plan={...prior.plan,disposition},live=prepare(repo,plan);
+ if(live.head!==current.head||canonical(live.matches)!==canonical(current.matches))throw Error("BLOCKED HEAD/search changed during finalization");
+ const result={...live,reviews:prior.reviews||{},decision:{fromPlanHash:prior.planHash,head:current.head,disposition,reason:decisionReason}};
+ validateReceipt(result,live,plan.request);
+ return result;
 }
 
 export function ledgerAudit(repo,here,baseRev="HEAD"){
@@ -70,6 +85,7 @@ export function authorizeNew(repo,here,receiptFile,request,reason){
 }
 export function lifecycleCommand(cmd,argv,repo,here){
  if(cmd==="authorize-external"){const request=JSON.parse(argv[2]||"null"),registry=json(path.join(here,"external_registry.json"));if(!request||request.preset!=="legacy"||!Object.hasOwn(registry.operators,request.operator)||!Array.isArray(request.input)||Object.keys(request.params||{}).length)throw Error("BLOCKED invalid external request");const r=authorizeNew(repo,here,argv[1],request,argv[3]);console.log(JSON.stringify({preflightHash:r.preflightHash,preflightHead:r.preflightHead}));return true}
+ if(cmd==="finalize-preflight"){if(!argv[1]||!argv[2]||!argv[3])throw Error("finalize-preflight <reviewed-draft.json> NEW|REGRESSION <decision rationale>");console.log(JSON.stringify(finalizePreflight(repo,json(argv[1]),argv[2],argv.slice(3).join(" ")),null,2));return true}
  if(cmd==="rebase-preflight"){if(!argv[1])throw Error("rebase-preflight <prior-receipt.json>");console.log(JSON.stringify(rebasePreflight(repo,json(argv[1])),null,2));return true}
  if(cmd==="prepare"){if(!argv[1])throw Error("prepare <plan.json>");console.log(JSON.stringify(prepare(repo,json(argv[1])),null,2));return true}
  if(cmd==="lifecycle-index"){console.log(JSON.stringify(buildIndex(json(path.join(here,"lifecycle_events.json"))),null,2));return true}
