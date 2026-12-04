@@ -1,6 +1,6 @@
 # 研究资产复用入口
 
-当前主线迁移 M01–M05 已按范围验收；状态 RESEARCH_ALLOWED；GZ583 条件算子已注册，精确预检未授权。此状态允许在实际预检后开展有新增价值的研究，不代表历史结论全面通过。
+当前主线迁移 M01–M05 已按范围验收；状态 RESEARCH_ALLOWED；GZ583 条件算子已正式回归发布；完整原生历法仍阻塞，下一任务GZ584九道输入合同。此状态允许在实际预检后开展有新增价值的研究，不代表历史结论全面通过。
 
 ## 索引与接续
 
@@ -33,7 +33,7 @@ node 工具/研究资产_chatgpt/cli.mjs impact leapPolicy
 
 ## 证据边界
 
-51条缓存的签名、结果哈希及依赖键已闭合。条件日月与符号排盘通过，完整原生五星、九道、注历、地方交食、古盘及历史传播仍未闭。未落盘的旧现代序列只允许引用原报告摘要；逐行缺失不应伪造，确有必要才登记一次新数据迁移。全仓旧语义逐项验收仍未完成；真实Node磁盘CLI/CI及Python旧引擎工程验收历史回执见下。
+原51条seed缓存及新增1条正式条件回归结果均已登记；不把新增合成fixture当作古盘。条件日月与符号排盘通过，完整原生五星、九道、注历、地方交食、古盘及历史传播仍未闭。未落盘的旧现代序列只允许引用原报告摘要；逐行缺失不应伪造，确有必要才登记一次新数据迁移。全仓旧语义逐项验收仍未完成；真实Node磁盘CLI/CI及Python旧引擎工程验收历史回执见下。
 
 **新GZ先查旧成果，再做增量研究。禁止通过重新编写或重跑既有算法来堆积研究轮次。**
 
@@ -68,3 +68,6 @@ node 工具/研究资产_chatgpt/cli.mjs rebase-preflight /tmp/request-preflight
 精确请求的新运行仍需完整当前HEAD审核、理由和发布，UNDECIDED不能运行。正式REUSE、NEW/REGRESSION发布验收或明确BLOCKED终结活动队列；独立后续另建计划，历史证据不因此升级。CI同时保留旧范围和当前请求完整路径对象清单。隔离Python网关回归从cli.mjs递归复制实际静态相对模块依赖，防止注册新模块时测试夹具遗漏依赖；跨工具目录或动态import需显式处理，不跳过Node/Python失败。
 
 同一精确请求的UNDECIDED草案完成真实审核后，使用 `node 工具/研究资产_chatgpt/cli.mjs finalize-preflight /tmp/request-preflight-next.json NEW '有区分力的真实新增理由' > /tmp/authorized-receipt.json`（或REGRESSION）。仅允许最终disposition改变；planHash防止误迁移请求，当前HEAD和完整审查仍强制。旧无planHash收据不自动迁移。新计算仍须 --allow-new --reason 与plan.delta一致 --publish --preflight 正式收据，结果落生命周期台账。
+
+## 2026-12-04 已完成的条件算子正式回归
+见 `publications/anchor-regression-20261204/report.json`、`preflight.json`、`status-handoff.md`，CI 47320150411 成功、授权HEAD 47e0123c5c7aa31a9de3b66007f791b30e699439。已登记result key 722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8；同签名只读复用，不再重新执行。固定任务的178项审核是已完成的历史收据，不为下一任务授权；migration_status.lifecycle.nextTask给出下一研究任务。当前请求指针保留用于旧CI查询，不是活动新运行许可。
