@@ -1,0 +1,648 @@
+{
+  "scope": "Received Han mean-calendar reconstruction, not independently observed Zhou astronomy. Fixed n=142109 from GZ657 and Qian example; n=143128 is Taichu inclusive-year example without independent event record. Full 19-year month-year allocation returns ordinal including leap months, not actual leap month label. Native mansion widths plus 斗 fraction derived from Y-365; no modern longitude.",
+  "checks": 13,
+  "stats": [
+    {
+      "name": "木",
+      "count": 1583,
+      "errors": 0,
+      "stepErrors": 0,
+      "carry": 157,
+      "cross": 0,
+      "max": 0
+    },
+    {
+      "name": "金",
+      "count": 2161,
+      "errors": 0,
+      "stepErrors": 0,
+      "carry": 413,
+      "cross": 0,
+      "max": 0
+    },
+    {
+      "name": "土",
+      "count": 4175,
+      "errors": 0,
+      "stepErrors": 0,
+      "carry": 1740,
+      "cross": 0,
+      "max": 0
+    },
+    {
+      "name": "火",
+      "count": 6469,
+      "errors": 0,
+      "stepErrors": 0,
+      "carry": 4163,
+      "cross": 0,
+      "max": 0
+    },
+    {
+      "name": "水",
+      "count": 29041,
+      "errors": 0,
+      "stepErrors": 0,
+      "carry": 23469,
+      "cross": 0,
+      "max": 0
+    }
+  ],
+  "testEpochs": [
+    {
+      "n": 142109,
+      "rows": [
+        {
+          "name": "木",
+          "n": 142109,
+          "R": 595,
+          "back": 0,
+          "k": 130184,
+          "I": 1705303,
+          "u": 775,
+          "L": 1574720389,
+          "M": 1757659,
+          "v": 8977,
+          "i": 43183,
+          "m": 44509,
+          "b": 1314383,
+          "s": 679,
+          "c": 1314389,
+          "t": 19,
+          "den": 7308711,
+          "md": 2436237,
+          "off": 109985607,
+          "off2": 22044447,
+          "day": 1314398,
+          "rem": 354942,
+          "day2": 1314398,
+          "rem2": 118314,
+          "station": "鹑火",
+          "term": "大暑",
+          "chapterMonth": 94,
+          "month": {
+            "year": 8,
+            "ordinal": 9,
+            "leapYear": false
+          },
+          "civilDate": 10,
+          "pillar": "壬寅",
+          "hour": "子",
+          "residualTicks": 0,
+          "absoluteTicks": 9606555475920,
+          "insideStation": 15.048564240671165
+        },
+        {
+          "name": "金",
+          "n": 142109,
+          "R": 845,
+          "back": 0,
+          "k": 88859,
+          "I": 1705303,
+          "u": 665,
+          "L": 2149689563,
+          "M": 1757659,
+          "v": 4559,
+          "i": 43183,
+          "m": 44509,
+          "b": 1314383,
+          "s": 679,
+          "c": 1314389,
+          "t": 19,
+          "den": 9977337,
+          "md": 3325779,
+          "off": 94919769,
+          "off2": 11685249,
+          "day": 1314392,
+          "rem": 5123736,
+          "day2": 1314392,
+          "rem2": 1707912,
+          "station": "鹑火",
+          "term": "大暑",
+          "chapterMonth": 94,
+          "month": {
+            "year": 8,
+            "ordinal": 9,
+            "leapYear": false
+          },
+          "civilDate": 4,
+          "pillar": "丙申",
+          "hour": "午",
+          "residualTicks": 0,
+          "absoluteTicks": 13114137057840,
+          "insideStation": 9.513537429877331
+        },
+        {
+          "name": "土",
+          "n": 142109,
+          "R": 595,
+          "back": 0,
+          "k": 137339,
+          "I": 1705306,
+          "u": 1210,
+          "L": 4153154350,
+          "M": 1757662,
+          "v": 14650,
+          "i": 43186,
+          "m": 44512,
+          "b": 1314474,
+          "s": 2122,
+          "c": 1314477,
+          "t": 67,
+          "den": 19275975,
+          "md": 6425325,
+          "off": 178900650,
+          "off2": 40357575,
+          "day": 1314483,
+          "rem": 5416875,
+          "day2": 1314483,
+          "rem2": 1805625,
+          "station": "大火",
+          "term": "霜降",
+          "chapterMonth": 97,
+          "month": {
+            "year": 8,
+            "ordinal": 12,
+            "leapYear": false
+          },
+          "civilDate": 7,
+          "pillar": "丁卯",
+          "hour": "卯",
+          "residualTicks": 0,
+          "absoluteTicks": 25337946862800,
+          "insideStation": 9.281016913541338
+        },
+        {
+          "name": "火",
+          "n": 142109,
+          "R": 7121,
+          "back": 1,
+          "k": 66500,
+          "I": 1705294,
+          "u": 5114,
+          "L": 6435169166,
+          "M": 1757650,
+          "v": 40850,
+          "i": 43174,
+          "m": 44500,
+          "b": 1314109,
+          "s": 967,
+          "c": 1314123,
+          "t": 37,
+          "den": 29867373,
+          "md": 9955791,
+          "off": 724925943,
+          "off2": 102260907,
+          "day": 1314133,
+          "rem": 8108991,
+          "day2": 1314133,
+          "rem2": 2702997,
+          "station": "大火",
+          "term": "霜降",
+          "chapterMonth": 85,
+          "month": {
+            "year": 7,
+            "ordinal": 12,
+            "leapYear": false
+          },
+          "civilDate": 11,
+          "pillar": "丁丑",
+          "hour": "卯",
+          "residualTicks": 0,
+          "absoluteTicks": 39249708591600,
+          "insideStation": 24.2714999742361
+        },
+        {
+          "name": "水",
+          "n": 142109,
+          "R": 7373,
+          "back": 0,
+          "k": 447806,
+          "I": 1705304,
+          "u": 27688,
+          "L": 28889386744,
+          "M": 1757660,
+          "v": 445420,
+          "i": 43184,
+          "m": 44510,
+          "b": 1314413,
+          "s": 2699,
+          "c": 1314418,
+          "t": 62,
+          "den": 134082297,
+          "md": 44694099,
+          "off": 3969376299,
+          "off2": 1099654938,
+          "day": 1314442,
+          "rem": 80989686,
+          "day2": 1314442,
+          "rem2": 26996562,
+          "station": "鹑尾",
+          "term": "处暑",
+          "chapterMonth": 95,
+          "month": {
+            "year": 8,
+            "ordinal": 10,
+            "leapYear": false
+          },
+          "civilDate": 25,
+          "pillar": "丙戌",
+          "hour": "未",
+          "residualTicks": 0,
+          "absoluteTicks": 176243483622960,
+          "insideStation": 29.60402967291051
+        }
+      ]
+    },
+    {
+      "n": 143128,
+      "rows": [
+        {
+          "name": "木",
+          "n": 143128,
+          "R": 1448,
+          "back": 0,
+          "k": 131117,
+          "I": 1717525,
+          "u": 37,
+          "L": 1585991935,
+          "M": 1770256,
+          "v": 1648,
+          "i": 1,
+          "m": 1,
+          "b": 30,
+          "s": 2020,
+          "c": 29,
+          "t": 43,
+          "den": 7308711,
+          "md": 2436237,
+          "off": 8397270,
+          "off2": 5235327,
+          "day": 31,
+          "rem": 1088559,
+          "day2": 31,
+          "rem2": 362853,
+          "station": "玄枵",
+          "term": "大寒",
+          "chapterMonth": 1,
+          "month": {
+            "year": 1,
+            "ordinal": 2,
+            "leapYear": false
+          },
+          "civilDate": 3,
+          "pillar": "乙未",
+          "hour": "丑",
+          "residualTicks": 0,
+          "absoluteTicks": 227658600,
+          "insideStation": 1.1489399430350988
+        },
+        {
+          "name": "金",
+          "n": 143128,
+          "R": 1432,
+          "back": 0,
+          "k": 89496,
+          "I": 1717528,
+          "u": 104,
+          "L": 2165089208,
+          "M": 1770259,
+          "v": 7079,
+          "i": 4,
+          "m": 4,
+          "b": 121,
+          "s": 3463,
+          "c": 118,
+          "t": 10,
+          "den": 9977337,
+          "md": 3325779,
+          "off": 22098663,
+          "off2": 17343558,
+          "day": 123,
+          "rem": 2143989,
+          "day2": 123,
+          "rem2": 714663,
+          "station": "大梁",
+          "term": "谷雨",
+          "chapterMonth": 4,
+          "month": {
+            "year": 1,
+            "ordinal": 5,
+            "leapYear": false
+          },
+          "civilDate": 6,
+          "pillar": "丁卯",
+          "hour": "寅",
+          "residualTicks": 0,
+          "absoluteTicks": 1229356440,
+          "insideStation": 2.2148858959058915
+        },
+        {
+          "name": "土",
+          "n": 143128,
+          "R": 4040,
+          "back": 0,
+          "k": 138323,
+          "I": 1717524,
+          "u": 1620,
+          "L": 4182918300,
+          "M": 1770255,
+          "v": 31725,
+          "i": 0,
+          "m": 0,
+          "b": 0,
+          "s": 0,
+          "c": 0,
+          "t": 0,
+          "den": 19275975,
+          "md": 6425325,
+          "off": 227658600,
+          "off2": 75886200,
+          "day": 11,
+          "rem": 15622875,
+          "day2": 11,
+          "rem2": 5207625,
+          "station": "星纪",
+          "term": "冬至",
+          "chapterMonth": 0,
+          "month": {
+            "year": 1,
+            "ordinal": 1,
+            "leapYear": false
+          },
+          "civilDate": 12,
+          "pillar": "乙亥",
+          "hour": "酉",
+          "residualTicks": 0,
+          "absoluteTicks": 227658600,
+          "insideStation": 11.810484294568758
+        },
+        {
+          "name": "火",
+          "n": 143128,
+          "R": 4984,
+          "back": 0,
+          "k": 66977,
+          "I": 1717526,
+          "u": 4882,
+          "L": 6481323094,
+          "M": 1770257,
+          "v": 103153,
+          "i": 2,
+          "m": 2,
+          "b": 60,
+          "s": 4040,
+          "c": 59,
+          "t": 5,
+          "den": 29867373,
+          "md": 9955791,
+          "off": 712202220,
+          "off2": 247356531,
+          "day": 83,
+          "rem": 25252641,
+          "day2": 83,
+          "rem2": 8417547,
+          "station": "诹訾",
+          "term": "雨水",
+          "chapterMonth": 2,
+          "month": {
+            "year": 1,
+            "ordinal": 3,
+            "leapYear": false
+          },
+          "civilDate": 25,
+          "pillar": "丁亥",
+          "hour": "戌",
+          "residualTicks": 0,
+          "absoluteTicks": 2504244600,
+          "insideStation": 23.84549253796107
+        },
+        {
+          "name": "水",
+          "n": 143128,
+          "R": 7576,
+          "back": 0,
+          "k": 451017,
+          "I": 1717532,
+          "u": 25252,
+          "L": 29096488492,
+          "M": 1770264,
+          "v": 78264,
+          "i": 8,
+          "m": 9,
+          "b": 243,
+          "s": 2309,
+          "c": 265,
+          "t": 63,
+          "den": 134082297,
+          "md": 44694099,
+          "off": 3615719229,
+          "off2": 221969565,
+          "day": 269,
+          "rem": 129579507,
+          "day2": 269,
+          "rem2": 43193169,
+          "station": "鹑尾",
+          "term": "处暑",
+          "chapterMonth": 9,
+          "month": {
+            "year": 1,
+            "ordinal": 10,
+            "leapYear": false
+          },
+          "civilDate": 5,
+          "pillar": "癸巳",
+          "hour": "亥",
+          "residualTicks": 0,
+          "absoluteTicks": 36197717400,
+          "insideStation": 26.96641771433853
+        }
+      ]
+    }
+  ],
+  "sampleChecks": [
+    [
+      130184,
+      130184
+    ],
+    [
+      595,
+      595
+    ],
+    [
+      1705303,
+      1705303
+    ],
+    [
+      775,
+      775
+    ],
+    [
+      1757659,
+      1757659
+    ],
+    [
+      8977,
+      8977
+    ],
+    [
+      43183,
+      43183
+    ],
+    [
+      44509,
+      44509
+    ],
+    [
+      1314383,
+      1314383
+    ],
+    [
+      679,
+      679
+    ],
+    [
+      1314389,
+      1314389
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      354942,
+      354942
+    ],
+    [
+      118314,
+      118314
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      "壬寅",
+      "壬寅"
+    ],
+    [
+      "子",
+      "子"
+    ],
+    [
+      447806,
+      447806
+    ],
+    [
+      7373,
+      7373
+    ],
+    [
+      1705304,
+      1705304
+    ],
+    [
+      27688,
+      27688
+    ],
+    [
+      1757660,
+      1757660
+    ],
+    [
+      445420,
+      445420
+    ],
+    [
+      43184,
+      43184
+    ],
+    [
+      44510,
+      44510
+    ],
+    [
+      1314413,
+      1314413
+    ],
+    [
+      2699,
+      2699
+    ],
+    [
+      1314418,
+      1314418
+    ],
+    [
+      62,
+      62
+    ],
+    [
+      80989686,
+      80989686
+    ],
+    [
+      26996562,
+      26996562
+    ],
+    [
+      25,
+      25
+    ],
+    [
+      "丙戌",
+      "丙戌"
+    ],
+    [
+      "未",
+      "未"
+    ],
+    [
+      68936994,
+      68936994
+    ],
+    [
+      "壬辰",
+      "壬辰"
+    ],
+    [
+      "午",
+      "午"
+    ]
+  ],
+  "wood": {
+    "start": {
+      "name": "张",
+      "degree": 2.0485642406712543
+    },
+    "after106": {
+      "name": "翼",
+      "degree": 3.3212915133985064
+    },
+    "date": "戊子"
+  },
+  "mercury": {
+    "start": {
+      "name": "轸",
+      "degree": 11.604029672910542
+    },
+    "actualEvening": {
+      "day": 1314508,
+      "rem": 68936994,
+      "pillar": "壬辰",
+      "hour": "午",
+      "mansion": {
+        "name": "斗",
+        "degree": 15.951652953857092
+      }
+    },
+    "meanEvening": {
+      "day": 1314507,
+      "rem": 107730621,
+      "pillar": "辛卯",
+      "hour": "酉"
+    },
+    "deltaDays": 0.7106730130078205
+  },
+  "widthSum": 365.2501624431449
+}
