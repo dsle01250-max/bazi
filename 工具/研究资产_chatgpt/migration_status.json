@@ -258,9 +258,11 @@
     "nextTask": {
       "round": "GZ585",
       "taskId": "jiyuan.historical.solar.anchor.input-intersection",
-      "stage": "READY_FOR_SOURCE_AND_EXISTING_DATA_REVIEW",
-      "scope": "先查GZ447/530/531/532已保存的1135五月及其他纪元真实日期输入交集，寻找同历同年物理日夜半太阳度与日率及年度黄道宿宽；若已有同定义结果直接复用，缺独立前置明确BLOCKED。若确需数值另建有限精确请求；不得将刊表合成fixture冒历史角，也不重复GZ583/GZ584回归。",
-      "handoff": "凭证/GZ584转GZ585_定相条件回归验收与历史太阳输入_chatgpt.md"
+      "stage": "SCOPED_SOURCE_REVIEW_COMPLETE_SAVED_INTERSECTION_EMPTY",
+      "scope": "GZ447与GZ532已读存量无同历算年交集，非全库结论；先查GZ530/531直接源码及1135同日其它资产，必要才另立单1135五月癸酉及次日的条件输入精确请求，显式区分年度表与刊表、精确周天与刊环、日率索引/年度项、物理定日与注历。完整预检前不执行新历算。",
+      "handoff": "凭证/GZ584转GZ585_定相条件回归验收与历史太阳输入_chatgpt.md",
+      "latestEvidence": "原始证据/GZ585_纪元历史定朔与太阳逐日输入交集审计_chatgpt.md",
+      "latestStatus": "研究整理/GZ585_状态与日志增量_chatgpt.md"
     },
     "previousTerminalRequest": {
       "taskId": "jiyuan.node.anchor.conditional.v1",
