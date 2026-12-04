@@ -1298,7 +1298,7 @@
         "jiyuanAnchor"
       ],
       "source": "GZ583 Songshi79 L477–482, 80 cycle",
-      "status": "REGISTERED_CONDITIONAL_PENDING_AUTHORIZED_RUN",
+      "status": "REGISTERED_CONDITIONAL_REGRESSION_PUBLISHED",
       "implementation": "jiyuan_anchor_v1.mjs via operators_v2.mjs",
       "inputContract": "explicit same-epoch d/A/W/P rational strings and frame; null default blocks",
       "outputContract": "conditional corrected relative days, initial/next Huangdao ancient longitude, nonzero bridge residual, crossing flag",
@@ -1307,11 +1307,11 @@
         "decomposition": "SCOPED",
         "understanding": "CONDITIONAL",
         "dependencies": "EXPLICIT_INPUT",
-        "execution": "SYNTHETIC_SOURCE_QA_ONLY",
+        "execution": "FORMAL_REGRESSION_SINGLE_SYNTHETIC_FIXTURE",
         "historical": "UNCHANGED_OPEN",
-        "assembly": "REGISTERED_NOT_PUBLISHED"
+        "assembly": "PUBLISHED_AND_CACHE_READBACK"
       },
-      "cachedRecords": 0,
+      "cachedRecords": 1,
       "sources": [
         {
           "path": "实验/GZ583_纪元正交条件算子合同草案_chatgpt.mjs",
@@ -1325,7 +1325,15 @@
           "path": "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md",
           "blob": "63d2f8fe91f7932600a2e568f471064abc6e9104"
         }
-      ]
+      ],
+      "publishedRegression": {
+        "key": "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8",
+        "resultHash": "8c59fc0f2002dc14b46bfd7ee4c7ebf28cedc2fbdfbea420639e21263d864e70",
+        "preflightHead": "47e0123c5c7aa31a9de3b66007f791b30e699439",
+        "ciRun": 47320150411,
+        "report": "工具/研究资产_chatgpt/publications/anchor-regression-20261204/report.json",
+        "claim": "jiyuan.node.anchor.conditional-regression@1"
+      }
     }
   },
   "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",

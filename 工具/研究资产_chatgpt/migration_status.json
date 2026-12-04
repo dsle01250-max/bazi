@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "RESEARCH_ALLOWED",
-  "GZ583": "REGISTERED_CONDITIONAL_PENDING_EXACT_PREFLIGHT",
+  "GZ583": "CONDITIONAL_REGRESSION_PUBLISHED_NATIVE_RECONSTRUCTION_BLOCKED",
   "reason": "用户批准先完成迁移。M02–M05按已登记的释放条件完成当前主线资产接入、既有数据保存/缺失分账、条件组装及复用验收；不代表全仓历史语义/天文模型均已验收。",
   "baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
   "done": {
@@ -35,7 +35,7 @@
       13,
       7
     ],
-    "cacheIntegrity": "51/51 signatures, result hashes, dependency keys validated",
+    "cacheIntegrity": "51/51 original seeds retained; 1 additional indexed conditional regression record",
     "conditionalChartReuse": "current/next both cached; identical physical angles; change leapPolicy only 3 consumers",
     "sourceInventoryLookupBug": "fixed and rerun against actual index",
     "fullRepoAcceptance": {
@@ -61,11 +61,12 @@
         "ephem": "4.2",
         "lunardate": "0.2.2"
       }
-    }
+    },
+    "publishedNewRecords": 1
   },
   "open": [],
-  "next": "GZ583仅完成纪元条件初锚算子注册与工程增量预检修复；精确请求UNDECIDED，完整当前HEAD审核后裁REUSE/NEW或明确BLOCKED；独立应天旁支暂停。旧宽关键词快照为历史。",
-  "release": "ACTIVE_SCOPE_ACCEPTED; all current topics have explicit dispositions; legacy semantic research, raw missing data and historical blockers do not silently become PASS. New research needs a recorded preflight; cache-only default; explicit new-run reason and result publication; GZ583 not executed this round.",
+  "next": "GZ583条件请求已正式回归发布；完整原生历元/正交整数/九道仍BLOCKED。下一GZ584先核L484–492输入与累计合同，独立精确预检，不再审核旧178项或重算已发布签名。",
+  "release": "ACTIVE_SCOPE_ACCEPTED; historical blockers remain; GZ583 conditional synthetic regression published only; new requests require their own current-HEAD reviewed preflight.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
     "Lookup semantic index + registry + round/path inventory before new computation",
@@ -150,11 +151,11 @@
     "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
     "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
     "activeRound": "GZ583",
-    "preflight": "EXACT_ACTIVE_REQUEST_PENDING_REVIEW_NOT_AUTHORIZED",
+    "preflight": "FIXED_HEAD_178_REVIEWED_REGRESSION_EXECUTED",
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
-    "eventCount": 36,
+    "eventCount": 37,
     "sourceReview": "GZ583 宋史79/80 电子原文三类入交校正及交终分/度参数；未实算",
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
     "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
@@ -233,7 +234,7 @@
       "taskId": "jiyuan.node.anchor.conditional.v1",
       "operator": "jiyuan.node.anchor.v1",
       "plan": "凭证/GZ583_纪元正交条件算子精确请求预检草案_chatgpt.json",
-      "stage": "REGISTERED_PENDING_EXACT_PREFLIGHT",
+      "stage": "REGRESSION_PUBLISHED",
       "originHead": "26d67e989fa4d00434b6e62ba8cb7f50fbb07535",
       "exit": "formal reviewed REUSE or NEW/REGRESSION published; or terminal documented BLOCKED with missing prerequisites and resume trigger; no historical acceptance by engineering",
       "historicalBlockers": [
@@ -249,8 +250,25 @@
         "应天朔中月/半法/42-48",
         "跨历交率与调日法"
       ],
-      "protocol": "凭证/研究方法长期记忆_有限任务验收与增量预检防复发_20261204_chatgpt.md"
+      "protocol": "凭证/研究方法长期记忆_有限任务验收与增量预检防复发_20261204_chatgpt.md",
+      "terminal": true,
+      "resultKey": "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8",
+      "resultHash": "8c59fc0f2002dc14b46bfd7ee4c7ebf28cedc2fbdfbea420639e21263d864e70",
+      "receipt": "工具/研究资产_chatgpt/publications/anchor-regression-20261204/preflight.json",
+      "testedHead": "47e0123c5c7aa31a9de3b66007f791b30e699439",
+      "ciRun": 47320150411,
+      "reviewedPaths": 178,
+      "claim": "jiyuan.node.anchor.conditional-regression@1",
+      "note": "Terminal historical request; plan pointer retained for existing CI replay of search only, not an active authorization. Do not rerun published signature."
     },
-    "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD."
+    "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD.",
+    "nextTask": {
+      "round": "GZ584",
+      "taskId": "jiyuan.nine-roads.L488-input-contract",
+      "stage": "READY_FOR_SOURCE_CONTRACT_REVIEW",
+      "scope": "宋史79 L484–492 黄道月度初锚后日度/月度两个输入、九道宿度累计关系；先查旧合同，拆清输入、单位、方向及边界；不重算已发布fixture、不假定缺失原历元或补齐28日末表。未登记下一正式数值请求，若确需计算另行精确预检。",
+      "prerequisite": "reuse jiyuan.node.anchor.conditional-regression@1 only on its explicit same-frame inputs; native reconstruction remains BLOCKED",
+      "handoff": "凭证/GZ583转GZ584_纪元条件初锚验收与九道输入合同_chatgpt.md"
+    }
   }
 }

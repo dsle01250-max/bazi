@@ -35,10 +35,18 @@
     "jiyuan.moon.special-shared-daily-rate": "jiyuan.moon.special-shared-daily-rate@1",
     "jiyuan.moon.special-boundary-interface": "jiyuan.moon.special-boundary-interface@1",
     "jiyuan.moon.progress-independent-rounding-witness": "jiyuan.moon.progress-independent-rounding-witness@1",
-    "jiyuan.moon.joint-rounding-complete-table": "jiyuan.moon.joint-rounding-complete-table@1"
+    "jiyuan.moon.joint-rounding-complete-table": "jiyuan.moon.joint-rounding-complete-table@1",
+    "jiyuan.node.anchor.conditional-regression": "jiyuan.node.anchor.conditional-regression@1"
   },
   "stale": {},
-  "resultOwners": {},
+  "resultOwners": {
+    "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8": {
+      "hash": "8c59fc0f2002dc14b46bfd7ee4c7ebf28cedc2fbdfbea420639e21263d864e70",
+      "events": [
+        "jiyuan.node.anchor.conditional-regression@1"
+      ]
+    }
+  },
   "events": [
     {
       "id": "gt.node.sun-as-physical-node@1",
@@ -674,6 +682,29 @@
       ],
       "dependsOn": [
         "jiyuan.moon.daily-table-contract@1"
+      ]
+    },
+    {
+      "id": "jiyuan.node.anchor.conditional-regression@1",
+      "status": "SUPPORTED",
+      "statement": "统一引擎已在显式合成输入上正式回归条件初锚、独立时间修正及刊交终角递推",
+      "scope": "单一既有合成fixture的引擎签名、授权、发布、只读回取；不证明历史全盘或新数学发现",
+      "levels": [
+        "E1"
+      ],
+      "round": "GZ583",
+      "artifacts": [
+        "工具/研究资产_chatgpt/publications/anchor-regression-20261204/preflight.json",
+        "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
+        "工具/研究资产_chatgpt/jiyuan_anchor_v1.mjs",
+        "工具/研究资产_chatgpt/publications/anchor-regression-20261204/report.json",
+        "工具/研究资产_chatgpt/publications/anchor-regression-20261204/status-handoff.md",
+        "工具/研究资产_chatgpt/publications/anchor-regression-20261204/status-handoff.md"
+      ],
+      "dependsOn": [
+        "jiyuan.node.longitude-interface@1",
+        "jiyuan.node.correction-interfaces@1",
+        "jiyuan.node.angle-period-closure@1"
       ]
     }
   ]

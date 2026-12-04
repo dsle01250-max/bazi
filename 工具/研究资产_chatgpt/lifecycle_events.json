@@ -1366,5 +1366,71 @@
         "sha256": "fa26a9532f3a10d28d7a1ea70bc0ca743f9f55eec39c83e90286b278d62e9942"
       }
     ]
+  },
+  {
+    "id": "jiyuan.node.anchor.conditional-regression@1",
+    "claimId": "jiyuan.node.anchor.conditional-regression",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "NEW_RUN",
+    "round": "GZ583",
+    "statement": "统一引擎已在显式合成输入上正式回归条件初锚、独立时间修正及刊交终角递推",
+    "scope": "单一既有合成fixture的引擎签名、授权、发布、只读回取；不证明历史全盘或新数学发现",
+    "discriminator": "真实发布结果与旧源码QA a严格相等；唯一新增缓存及再读零新节点",
+    "reason": "同一合成fixture已有源码QA；本次仅统一引擎实际授权、签名、发布和回读回归，不增加数学或历史主张。",
+    "levels": [
+      "E1"
+    ],
+    "dependsOn": [
+      "jiyuan.node.longitude-interface@1",
+      "jiyuan.node.correction-interfaces@1",
+      "jiyuan.node.angle-period-closure@1"
+    ],
+    "results": [
+      {
+        "key": "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8",
+        "resultHash": "8c59fc0f2002dc14b46bfd7ee4c7ebf28cedc2fbdfbea420639e21263d864e70"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "工具/研究资产_chatgpt/publications/anchor-regression-20261204/preflight.json",
+        "role": "preflight",
+        "rev": null,
+        "sha256": "c8810539035e077a517271a4fb3c6c2ef13898ff3711cf7afcb82f04749a4a67"
+      },
+      {
+        "path": "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
+        "role": "evidence",
+        "rev": "47e0123c5c7aa31a9de3b66007f791b30e699439",
+        "sha256": "22e53ced98a452ccef7ee2d337297031de291ad9d6cf37cebab5fbd8aa16a7fa"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/jiyuan_anchor_v1.mjs",
+        "role": "experiment",
+        "rev": "47e0123c5c7aa31a9de3b66007f791b30e699439",
+        "sha256": "7cd9e1d36ccb7fba592a8c3da18a1e4e0d50a9ec8262f384a20cfdd03f4bdc67"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/anchor-regression-20261204/report.json",
+        "role": "report",
+        "rev": null,
+        "sha256": "5547b0b951e63ec71cb05a68bc56de5046ca39fcd45488f074c50f39c21bce0b"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/anchor-regression-20261204/status-handoff.md",
+        "role": "status",
+        "rev": null,
+        "sha256": "87604cb14c8c93eb6613fad6b3cddcf7c67ab37c0a6989d8eaaf43ee5cd116b4"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/anchor-regression-20261204/status-handoff.md",
+        "role": "handoff",
+        "rev": null,
+        "sha256": "87604cb14c8c93eb6613fad6b3cddcf7c67ab37c0a6989d8eaaf43ee5cd116b4"
+      }
+    ]
   }
 ]

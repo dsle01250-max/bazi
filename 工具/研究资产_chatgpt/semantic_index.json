@@ -428,16 +428,22 @@
       "id": "jiyuan.node",
       "name": "纪元正交月度原生算法",
       "rounds": [
-        "GZ582"
+        "GZ582",
+        "GZ583"
       ],
-      "operators": [],
-      "status": "NEW_RESEARCH_AFTER_PREFLIGHT",
+      "operators": [
+        "jiyuan.node.anchor.v1"
+      ],
+      "status": "CONDITIONAL_REGRESSION_PUBLISHED_NATIVE_BLOCKED",
       "lookup": [
         "GZ582"
       ],
       "historical": "not upgraded; source and candidate versions still separate",
       "archives": [],
-      "limits": "GZ583 not executed; first lookup earlier Jiyuan existing artifacts; only genuinely new difference permitted"
+      "limits": "Exact synthetic fixture published and reusable; native epoch, integer rounding, L488 and absolute nine roads remain blocked; no E4/E5 upgrade",
+      "resultKeys": [
+        "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8"
+      ]
     }
   ],
   "existingEngines": [

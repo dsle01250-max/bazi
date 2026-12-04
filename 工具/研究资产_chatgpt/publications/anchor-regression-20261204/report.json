@@ -1,0 +1,49 @@
+{
+  "kind": "FORMAL_REGRESSION_ONLY",
+  "head": "47e0123c5c7aa31a9de3b66007f791b30e699439",
+  "workflowRun": "47320150411",
+  "reviewed": 178,
+  "carried": 176,
+  "priorLedger": "工具/研究资产_chatgpt/inventory/active_request_review_batch02_7d088148.json",
+  "execution": {
+    "id": "jiyuan.node.anchor.v1",
+    "preset": "raw",
+    "key": "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8",
+    "resultHash": "8c59fc0f2002dc14b46bfd7ee4c7ebf28cedc2fbdfbea420639e21263d864e70",
+    "newNodes": [
+      {
+        "id": "jiyuan.node.anchor.v1",
+        "key": "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8"
+      }
+    ],
+    "reuseCount": 0,
+    "result": {
+      "scope": "CONDITIONAL_CONTINUOUS_SOURCE_CONTRACT_ONLY",
+      "meanRelativeDays": "1/1",
+      "correctedRelativeDays": "1/1",
+      "initialAncientLongitude": "209225/5453",
+      "nextAncientLongitude": "2934198517931/79504740000",
+      "periodBridgeResidual": "3/973750",
+      "cycle": "213018017/583200",
+      "crossesMeanMonth": false
+    }
+  },
+  "cacheReadback": {
+    "id": "jiyuan.node.anchor.v1",
+    "preset": "raw",
+    "key": "722dc6abac2a03831129a60ddd13f38038216b54116d40761f79ac781db450d8",
+    "resultHash": "8c59fc0f2002dc14b46bfd7ee4c7ebf28cedc2fbdfbea420639e21263d864e70",
+    "newNodes": [],
+    "reuseCount": 1,
+    "result": {
+      "scope": "CONDITIONAL_CONTINUOUS_SOURCE_CONTRACT_ONLY",
+      "meanRelativeDays": "1/1",
+      "correctedRelativeDays": "1/1",
+      "initialAncientLongitude": "209225/5453",
+      "nextAncientLongitude": "2934198517931/79504740000",
+      "periodBridgeResidual": "3/973750",
+      "cycle": "213018017/583200",
+      "crossesMeanMonth": false
+    }
+  }
+}
