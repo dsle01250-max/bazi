@@ -13,12 +13,46 @@
   "moonApprox": {
     "month": 9,
     "day": 9,
-    "lodge28": "参",
-    "lodge27": "参",
-    "body": {
-      "branch": "申",
-      "conditionalZodiac": "双子"
-    }
+    "sourceExample": "正月初十，危→参→申",
+    "directionCandidates": [
+      {
+        "cycle": 28,
+        "step": -1,
+        "example": "氐",
+        "exampleMatches": false,
+        "ninthMonthNinthDay": "参",
+        "bodyBranch": "申",
+        "reason": "explicit source example maps 参 to 申"
+      },
+      {
+        "cycle": 28,
+        "step": 1,
+        "example": "参",
+        "exampleMatches": true,
+        "ninthMonthNinthDay": "牛",
+        "bodyBranch": null,
+        "reason": "host-to-palace unresolved; no forced label"
+      },
+      {
+        "cycle": 27,
+        "step": -1,
+        "example": "亢",
+        "exampleMatches": false,
+        "ninthMonthNinthDay": "参",
+        "bodyBranch": "申",
+        "reason": "explicit source example maps 参 to 申"
+      },
+      {
+        "cycle": 27,
+        "step": 1,
+        "example": "参",
+        "exampleMatches": true,
+        "ninthMonthNinthDay": "女",
+        "bodyBranch": null,
+        "reason": "host-to-palace unresolved; no forced label"
+      }
+    ],
+    "scope": "Printed reverse conflicts with both conventional ring sequences; example-compatible forward gives 牛 or 女; exact palace not assigned without same-source mapping. Literal reverse gives 参 but fails source example."
   },
   "rows": [
     {
@@ -103,7 +137,7 @@
     },
     {
       "time": "申",
-      "model": "WUXING_SUN_MONTH_TABLE_MOON",
+      "model": "WUXING_SUN_MONTH_TABLE_LITERAL_REVERSE",
       "month": null,
       "m": {
         "branch": "亥",
@@ -117,6 +151,23 @@
         "matches": [
           false,
           false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_MONTH_TABLE_EXAMPLE_DIRECTION",
+      "month": null,
+      "m": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "b": null,
+      "score": {
+        "matches": [
+          false,
+          null
         ],
         "both": false
       }
@@ -386,7 +437,7 @@
     },
     {
       "time": "辰",
-      "model": "WUXING_SUN_MONTH_TABLE_MOON",
+      "model": "WUXING_SUN_MONTH_TABLE_LITERAL_REVERSE",
       "month": null,
       "m": {
         "branch": "卯",
@@ -400,6 +451,23 @@
         "matches": [
           true,
           false
+        ],
+        "both": false
+      }
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_MONTH_TABLE_EXAMPLE_DIRECTION",
+      "month": null,
+      "m": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "b": null,
+      "score": {
+        "matches": [
+          true,
+          null
         ],
         "both": false
       }
