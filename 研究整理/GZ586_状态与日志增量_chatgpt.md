@@ -1,0 +1,4 @@
+# GZ586 状态与日志增量
+
+
+2026-12-04 GZ586｜SOURCE_CONTRACT_REVIEW / STATIC_STORED_ARRAY_QA / EXACT_SEARCH_DRAFT：固定前驱5722bc936e5730ad6c9bd1b4f763694073b6eb65 CI47337114274 success；GZ585正式结果终结、不得重算。原证 原始证据/GZ586_刊环连续模型与刊表分层及坐标桥合同_chatgpt.md，静态比较 原始证据/GZ586_既存三套宿宽静态比较_chatgpt.json。实读宋79 L213–225/283–344/473、四库79 L176–199、宋84 L500–518；GZ448/449/531/532与GZ585正式run、既存索引。A精确连续、B刊C0连续、C刊28约宽分开；A/B最大宽差箕−.000027827606，A统一缩至C0仍与C室差−.143475124709，井−.095642866745，否定同名边界全局仿射；只读既存数组差值非新历史计算。符号F_i=P_i−P_i(0)，斗内H=W−D(W)，条件T=F_B∘L∘F_A^-1，L前27赤宿恒等、末宿补余线性仅候选；全周比例独立负控，C刊表历史口径BLOCKED。新精确草案 凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json，拟议jiyuan.solar.frame.bridge.conditional.v1未注册、UNDECIDED；机器指针已切换、GZ585终结保留，eventCount校正为39。下一核实际新CI完整命中、查GZ531/448/585同合同，已有REUSE，否则有限注册与完整授权；禁止重算GZ585/448或直接换刊表/九道。31算子51seed226现代行三正式结果不变，原刻/E4/E5保持，main/master冻结。

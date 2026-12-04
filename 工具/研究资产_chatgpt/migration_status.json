@@ -150,12 +150,12 @@
     "index": "工具/研究资产_chatgpt/lifecycle_index.json",
     "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
     "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
-    "activeRound": "GZ584",
+    "activeRound": "GZ586",
     "preflight": "FIXED_HEAD_90_REVIEWED_REGRESSION_EXECUTED",
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
-    "eventCount": 38,
+    "eventCount": 39,
     "sourceReview": "GZ583 宋史79/80 电子原文三类入交校正及交终分/度参数；未实算",
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
     "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
@@ -231,39 +231,31 @@
       "ciRun": 47153572362
     },
     "currentRequest": {
-      "taskId": "jiyuan.historical.solar.anchor.input-intersection",
-      "operator": "jiyuan.solar.historical.civil.slice.v1",
-      "plan": "凭证/GZ585_纪元1135定朔太阳两日输入精确请求草案_chatgpt.json",
-      "stage": "NEW_CONDITIONAL_DATE_PUBLISHED",
-      "originHead": "663d9ae56c248738425a9cdda31624563ca1fafe",
-      "terminal": true,
-      "exit": "same-contract existing result REUSE or scoped NEW published after complete preflight or documented BLOCKED",
+      "taskId": "jiyuan.historical.solar.frame.bridge",
+      "operator": "jiyuan.solar.frame.bridge.conditional.v1",
+      "plan": "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
+      "stage": "UNDECIDED_SEARCH_ONLY_OPERATOR_PROPOSED_NOT_REGISTERED",
+      "originHead": "5722bc936e5730ad6c9bd1b4f763694073b6eb65",
+      "terminal": false,
+      "exit": "same-contract REUSE or scoped conditional bridge NEW published after complete preflight or documented BLOCKED",
       "historicalBlockers": [
-        "native integer rounding",
-        "original annual lodge table",
+        "historical printed table date and rounding",
+        "absolute stellar anchor",
+        "native integer arithmetic",
         "L488",
-        "absolute nine roads",
-        "S1 E4 E5"
+        "E4 E5"
       ],
-      "note": "Terminal conditional historical date only; exact same signature REUSE, not an active run authorization. Printed ring / native integer historical reconstruction blocked.",
-      "reviewedHead": "dec1e25d1e477a64a0fcbc07b1a1ee7d23e86ef7",
-      "reviewedPaths": 87,
-      "reviewReceipt": "工具/研究资产_chatgpt/inventory/GZ585_exact_review_dec1e25d.json",
-      "resultKey": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
-      "resultHash": "203f181ca9ba42b622a84df5f1b38d58e742f7fc52cf65bb719bb02cc5a60a94",
-      "receipt": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/preflight.json",
-      "testedHead": "7e7fbeb425f3d9191bf3815e9ee2749f41c1c908",
-      "ciRun": 47336604745,
-      "claim": "jiyuan.solar.historical.civil.slice.conditional-date@1"
+      "note": "No historical bridge executed; static stored-array QA only. Previous GZ585 terminal preserved."
     },
     "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD.",
     "nextTask": {
       "round": "GZ586",
       "taskId": "jiyuan.historical.solar.frame.bridge",
-      "stage": "SOURCE_CONTRACT_REVIEW_READY",
-      "scope": "只读复用GZ585四候选、GZ448已存刊环连续表与GZ531精确环/岁周结构，先核宋79 L313–344/473及既有同历坐标桥，区分斗起点、宿界年度更新、环度与绝对零点；无同框架历史输入则明确BLOCKED，不隐式缩放，不重跑GZ585，不提前计算L488九道。需要新计算另立精确请求完整预检。",
-      "handoff": "凭证/GZ585转GZ586_条件太阳日躔验收与坐标桥接_chatgpt.md",
-      "latestEvidence": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/report.json"
+      "stage": "EXACT_SEARCH_DRAFT_READY",
+      "scope": "仅连续A/B桥条件，已存四点，先完整精确查重；有同合同REUSE，否则最小迁移GZ531逆及已存投影，完整预检后才运行；C刊表与九道保持BLOCKED。",
+      "handoff": "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
+      "latestEvidence": "原始证据/GZ586_刊环连续模型与刊表分层及坐标桥合同_chatgpt.md",
+      "latestStatus": "研究整理/GZ586_状态与日志增量_chatgpt.md"
     },
     "previousTerminalRequest": {
       "taskId": "jiyuan.node.anchor.conditional.v1",
@@ -319,8 +311,35 @@
       "reviewedPaths": 90,
       "claim": "jiyuan.solar.event.anchor.conditional-regression@1",
       "note": "Terminal historical request; pointer retained for CI search, no new authorization; same signature REUSE only."
+    },
+    "latestTerminalHistoricalSolarRequest": {
+      "taskId": "jiyuan.historical.solar.anchor.input-intersection",
+      "operator": "jiyuan.solar.historical.civil.slice.v1",
+      "plan": "凭证/GZ585_纪元1135定朔太阳两日输入精确请求草案_chatgpt.json",
+      "stage": "NEW_CONDITIONAL_DATE_PUBLISHED",
+      "originHead": "663d9ae56c248738425a9cdda31624563ca1fafe",
+      "terminal": true,
+      "exit": "same-contract existing result REUSE or scoped NEW published after complete preflight or documented BLOCKED",
+      "historicalBlockers": [
+        "native integer rounding",
+        "original annual lodge table",
+        "L488",
+        "absolute nine roads",
+        "S1 E4 E5"
+      ],
+      "note": "Terminal conditional historical date only; exact same signature REUSE, not an active run authorization. Printed ring / native integer historical reconstruction blocked.",
+      "reviewedHead": "dec1e25d1e477a64a0fcbc07b1a1ee7d23e86ef7",
+      "reviewedPaths": 87,
+      "reviewReceipt": "工具/研究资产_chatgpt/inventory/GZ585_exact_review_dec1e25d.json",
+      "resultKey": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+      "resultHash": "203f181ca9ba42b622a84df5f1b38d58e742f7fc52cf65bb719bb02cc5a60a94",
+      "receipt": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/preflight.json",
+      "testedHead": "7e7fbeb425f3d9191bf3815e9ee2749f41c1c908",
+      "ciRun": 47336604745,
+      "claim": "jiyuan.solar.historical.civil.slice.conditional-date@1"
     }
   },
   "GZ584": "CONDITIONAL_REGRESSION_PUBLISHED_NATIVE_RECONSTRUCTION_BLOCKED",
-  "GZ585": "CONDITIONAL_HISTORICAL_DATE_PUBLISHED_NATIVE_RECONSTRUCTION_BLOCKED"
+  "GZ585": "CONDITIONAL_HISTORICAL_DATE_PUBLISHED_NATIVE_RECONSTRUCTION_BLOCKED",
+  "GZ586": "SOURCE_CONTRACT_REVIEW_STATIC_STORED_QA_EXACT_SEARCH_DRAFT"
 }

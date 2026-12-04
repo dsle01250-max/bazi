@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "request": {
+    "operator": "jiyuan.solar.frame.bridge.conditional.v1",
+    "preset": "raw",
+    "params": {},
+    "input": {
+      "jiyuanSolarFrameBridge": {
+        "frame": "jiyuan.S79.continuous.exact_to_C0.shared_red_conditional",
+        "year": 1135,
+        "resultKey": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+        "resultBlob": "54eebee7a4fa0286de8d51a042c60ef0f6b2e91c",
+        "hostBlob": "0f550ad7e174866d7b0cdc51df40a572055d9e62",
+        "sourceModelBlob": "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "civilSourceBlob": "e04ac599b93872fc63a5e9ddf4b037a10799c493",
+        "eventRows": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mode": "common_red_piecewise_last_host_vs_global_angle_control",
+        "printedTablePolicy": "BLOCKED_UNPROVEN_HISTORICAL_PARTITION"
+      }
+    }
+  },
+  "keywords": [
+    "GZ586_纪元连续双环",
+    "GZ586_刊环连续模型",
+    "GZ585_两日太阳有理切片",
+    "jiyuan.solar.frame.bridge.conditional.v1",
+    "GZ531_岁周岁差恒等",
+    "GZ448_黄赤全表"
+  ],
+  "delta": "只在已存四个太阳点上检验两套连续模型的有条件同赤道潜变量坐标桥，比较统一物理角归一反事实；不复算日躔、定朔、年度宿表，不输出刊载历史坐标或九道。",
+  "scope": "先机械固定HEAD精确查重与语义审核。若已有同合同REUSE；若确缺，冻结共同赤道斗初及同宿边界假设，利用GZ531逆术、GZ448/GZ585投影，末宿余量仅在箕宿线性映射，比较全周等比例对照。显式记录F_C、F_0、零点、分段边界、共同赤道潜变量、逆向恢复、28宿边界保持条件；验证映射不能把宽度近似或逆回转当独立历史证据。仅四个已存S，必要合成边界QA；禁止生产历史原整数、刊表坐标、其他日期或L488。若不能确认输入合同或已有算法则复用/阻塞终结。",
+  "reused": [
+    "GZ585 b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+    "GZ448 0f550ad7e174866d7b0cdc51df40a572055d9e62",
+    "GZ531 cf3b04d62fe05187eba5797b9eb48b53f3077a30",
+    "GZ532 e04ac599b93872fc63a5e9ddf4b037a10799c493",
+    "GZ449 fc8c243fbebf32ad9aa182792462ab68d1f677ed"
+  ],
+  "disposition": "UNDECIDED",
+  "note": "Search-only draft, proposed operator unregistered, not authorization. Prefer existing inversion, no historical angular output yet."
+}
