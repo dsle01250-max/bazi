@@ -1,0 +1,1931 @@
+{
+  "scope": "Two distinct native 45-counter constructions in Wuxing Dayi. Initial stems and branches allocation by generating phase; extra counter provenance local funding is conditional, parent seeds unknown; line rods interpreted as whole/broken lines. Doubling 36/9 not a native calendrical rule. Nayin cross-check against standard table, not an independent birth chart.",
+  "budget": [
+    {
+      "source": "水",
+      "target": "木",
+      "base": [
+        {
+          "label": "甲",
+          "kind": "干",
+          "n": 1
+        },
+        {
+          "label": "乙",
+          "kind": "干",
+          "n": 2
+        },
+        {
+          "label": "寅",
+          "kind": "支",
+          "n": 2
+        },
+        {
+          "label": "卯",
+          "kind": "支",
+          "n": 1
+        },
+        {
+          "label": "辰",
+          "kind": "支",
+          "n": 2
+        }
+      ],
+      "used": 8,
+      "remaining": 1
+    },
+    {
+      "source": "木",
+      "target": "火",
+      "base": [
+        {
+          "label": "丙",
+          "kind": "干",
+          "n": 1
+        },
+        {
+          "label": "丁",
+          "kind": "干",
+          "n": 2
+        },
+        {
+          "label": "巳",
+          "kind": "支",
+          "n": 1
+        },
+        {
+          "label": "午",
+          "kind": "支",
+          "n": 2
+        },
+        {
+          "label": "未",
+          "kind": "支",
+          "n": 1
+        }
+      ],
+      "used": 7,
+      "remaining": 2
+    },
+    {
+      "source": "火",
+      "target": "土",
+      "base": [
+        {
+          "label": "戊",
+          "kind": "干",
+          "n": 1
+        },
+        {
+          "label": "己",
+          "kind": "干",
+          "n": 2
+        }
+      ],
+      "used": 3,
+      "remaining": 6
+    },
+    {
+      "source": "土",
+      "target": "金",
+      "base": [
+        {
+          "label": "庚",
+          "kind": "干",
+          "n": 1
+        },
+        {
+          "label": "辛",
+          "kind": "干",
+          "n": 2
+        },
+        {
+          "label": "申",
+          "kind": "支",
+          "n": 2
+        },
+        {
+          "label": "酉",
+          "kind": "支",
+          "n": 1
+        },
+        {
+          "label": "戌",
+          "kind": "支",
+          "n": 2
+        }
+      ],
+      "used": 8,
+      "remaining": 1
+    },
+    {
+      "source": "金",
+      "target": "水",
+      "base": [
+        {
+          "label": "壬",
+          "kind": "干",
+          "n": 1
+        },
+        {
+          "label": "癸",
+          "kind": "干",
+          "n": 2
+        },
+        {
+          "label": "亥",
+          "kind": "支",
+          "n": 1
+        },
+        {
+          "label": "子",
+          "kind": "支",
+          "n": 2
+        },
+        {
+          "label": "丑",
+          "kind": "支",
+          "n": 1
+        }
+      ],
+      "used": 7,
+      "remaining": 2
+    }
+  ],
+  "counts": {
+    "甲": 1,
+    "乙": 2,
+    "寅": 2,
+    "卯": 1,
+    "辰": 2,
+    "丙": 1,
+    "丁": 2,
+    "巳": 1,
+    "午": 2,
+    "未": 1,
+    "戊": 1,
+    "己": 2,
+    "庚": 1,
+    "辛": 2,
+    "申": 2,
+    "酉": 1,
+    "戌": 2,
+    "壬": 1,
+    "癸": 2,
+    "亥": 1,
+    "子": 2,
+    "丑": 1
+  },
+  "trigrams": [
+    {
+      "name": "乾",
+      "g": "甲壬",
+      "z": "",
+      "extra": 1,
+      "used": 3,
+      "lines": [
+        1,
+        1,
+        1
+      ],
+      "lineRod": 3,
+      "sourceCounts": {
+        "水": 1,
+        "金": 1
+      }
+    },
+    {
+      "name": "坤",
+      "g": "乙癸",
+      "z": "",
+      "extra": 2,
+      "used": 6,
+      "lines": [
+        0,
+        0,
+        0
+      ],
+      "lineRod": 6,
+      "sourceCounts": {
+        "水": 2,
+        "金": 2
+      }
+    },
+    {
+      "name": "震",
+      "g": "庚",
+      "z": "子午",
+      "extra": 0,
+      "used": 5,
+      "lines": [
+        1,
+        0,
+        0
+      ],
+      "lineRod": 5,
+      "sourceCounts": {
+        "土": 1,
+        "金": 2,
+        "木": 2
+      }
+    },
+    {
+      "name": "巽",
+      "g": "辛",
+      "z": "丑未",
+      "extra": 0,
+      "used": 4,
+      "lines": [
+        0,
+        1,
+        1
+      ],
+      "lineRod": 4,
+      "sourceCounts": {
+        "土": 2,
+        "金": 1,
+        "木": 1
+      }
+    },
+    {
+      "name": "坎",
+      "g": "戊",
+      "z": "寅申",
+      "extra": 0,
+      "used": 5,
+      "lines": [
+        0,
+        1,
+        0
+      ],
+      "lineRod": 5,
+      "sourceCounts": {
+        "火": 1,
+        "水": 2,
+        "土": 2
+      }
+    },
+    {
+      "name": "离",
+      "g": "己",
+      "z": "卯酉",
+      "extra": 0,
+      "used": 4,
+      "lines": [
+        1,
+        0,
+        1
+      ],
+      "lineRod": 4,
+      "sourceCounts": {
+        "火": 2,
+        "水": 1,
+        "土": 1
+      }
+    },
+    {
+      "name": "艮",
+      "g": "丙",
+      "z": "辰戌",
+      "extra": 0,
+      "used": 5,
+      "lines": [
+        0,
+        0,
+        1
+      ],
+      "lineRod": 5,
+      "sourceCounts": {
+        "木": 1,
+        "水": 2,
+        "土": 2
+      }
+    },
+    {
+      "name": "兑",
+      "g": "丁",
+      "z": "巳亥",
+      "extra": 0,
+      "used": 4,
+      "lines": [
+        1,
+        1,
+        0
+      ],
+      "lineRod": 4,
+      "sourceCounts": {
+        "木": 3,
+        "金": 1
+      }
+    }
+  ],
+  "sum": 36,
+  "center": 9,
+  "yangLines": 12,
+  "yinLines": 12,
+  "variant": [
+    {
+      "inc": 1,
+      "dry": 1,
+      "base": 33,
+      "used": 36,
+      "center": 9,
+      "remaining12": true,
+      "center9": true,
+      "rodMatch": 8
+    },
+    {
+      "inc": 1,
+      "dry": 2,
+      "base": 33,
+      "used": 37,
+      "center": 8,
+      "remaining12": true,
+      "center9": false,
+      "rodMatch": 7
+    },
+    {
+      "inc": 2,
+      "dry": 1,
+      "base": 38,
+      "used": 41,
+      "center": 4,
+      "remaining12": false,
+      "center9": false,
+      "rodMatch": 4
+    },
+    {
+      "inc": 2,
+      "dry": 2,
+      "base": 38,
+      "used": 42,
+      "center": 3,
+      "remaining12": false,
+      "center9": false,
+      "rodMatch": 3
+    }
+  ],
+  "sourceAllocation": [
+    {
+      "dry": "水",
+      "kun": [
+        "木",
+        "木"
+      ],
+      "center": [
+        0,
+        0,
+        6,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "水",
+      "kun": [
+        "木",
+        "火"
+      ],
+      "center": [
+        0,
+        1,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "水",
+      "kun": [
+        "木",
+        "土"
+      ],
+      "center": [
+        0,
+        1,
+        6,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "水",
+      "kun": [
+        "木",
+        "金"
+      ],
+      "center": [
+        0,
+        1,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "水",
+      "kun": [
+        "火",
+        "火"
+      ],
+      "center": [
+        0,
+        2,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "水",
+      "kun": [
+        "火",
+        "土"
+      ],
+      "center": [
+        0,
+        2,
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "水",
+      "kun": [
+        "火",
+        "金"
+      ],
+      "center": [
+        0,
+        2,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "水",
+      "kun": [
+        "土",
+        "金"
+      ],
+      "center": [
+        0,
+        2,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "水",
+      "kun": [
+        "金",
+        "金"
+      ],
+      "center": [
+        0,
+        2,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "水",
+        "木"
+      ],
+      "center": [
+        0,
+        0,
+        6,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "水",
+        "火"
+      ],
+      "center": [
+        0,
+        1,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "水",
+        "土"
+      ],
+      "center": [
+        0,
+        1,
+        6,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "水",
+        "金"
+      ],
+      "center": [
+        0,
+        1,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "木",
+        "火"
+      ],
+      "center": [
+        1,
+        0,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "木",
+        "土"
+      ],
+      "center": [
+        1,
+        0,
+        6,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "木",
+        "金"
+      ],
+      "center": [
+        1,
+        0,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "火",
+        "火"
+      ],
+      "center": [
+        1,
+        1,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "火",
+        "土"
+      ],
+      "center": [
+        1,
+        1,
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "火",
+        "金"
+      ],
+      "center": [
+        1,
+        1,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "土",
+        "金"
+      ],
+      "center": [
+        1,
+        1,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "木",
+      "kun": [
+        "金",
+        "金"
+      ],
+      "center": [
+        1,
+        1,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "水",
+        "木"
+      ],
+      "center": [
+        0,
+        1,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "水",
+        "火"
+      ],
+      "center": [
+        0,
+        2,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "水",
+        "土"
+      ],
+      "center": [
+        0,
+        2,
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "水",
+        "金"
+      ],
+      "center": [
+        0,
+        2,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "木",
+        "木"
+      ],
+      "center": [
+        1,
+        0,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "木",
+        "火"
+      ],
+      "center": [
+        1,
+        1,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "木",
+        "土"
+      ],
+      "center": [
+        1,
+        1,
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "木",
+        "金"
+      ],
+      "center": [
+        1,
+        1,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "火",
+        "火"
+      ],
+      "center": [
+        1,
+        2,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "火",
+        "土"
+      ],
+      "center": [
+        1,
+        2,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "火",
+        "金"
+      ],
+      "center": [
+        1,
+        2,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "土",
+        "金"
+      ],
+      "center": [
+        1,
+        2,
+        5,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "火",
+      "kun": [
+        "金",
+        "金"
+      ],
+      "center": [
+        1,
+        2,
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "水",
+        "木"
+      ],
+      "center": [
+        0,
+        1,
+        6,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "水",
+        "火"
+      ],
+      "center": [
+        0,
+        2,
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "水",
+        "金"
+      ],
+      "center": [
+        0,
+        2,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "木",
+        "木"
+      ],
+      "center": [
+        1,
+        0,
+        6,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "木",
+        "火"
+      ],
+      "center": [
+        1,
+        1,
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "木",
+        "金"
+      ],
+      "center": [
+        1,
+        1,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "火",
+        "火"
+      ],
+      "center": [
+        1,
+        2,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "火",
+        "金"
+      ],
+      "center": [
+        1,
+        2,
+        5,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "土",
+      "kun": [
+        "金",
+        "金"
+      ],
+      "center": [
+        1,
+        2,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "水",
+        "木"
+      ],
+      "center": [
+        0,
+        1,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "水",
+        "火"
+      ],
+      "center": [
+        0,
+        2,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "水",
+        "土"
+      ],
+      "center": [
+        0,
+        2,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "水",
+        "金"
+      ],
+      "center": [
+        0,
+        2,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "木",
+        "木"
+      ],
+      "center": [
+        1,
+        0,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "木",
+        "火"
+      ],
+      "center": [
+        1,
+        1,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "木",
+        "土"
+      ],
+      "center": [
+        1,
+        1,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "木",
+        "金"
+      ],
+      "center": [
+        1,
+        1,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "火",
+        "火"
+      ],
+      "center": [
+        1,
+        2,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "火",
+        "土"
+      ],
+      "center": [
+        1,
+        2,
+        5,
+        0,
+        1
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "火",
+        "金"
+      ],
+      "center": [
+        1,
+        2,
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "dry": "金",
+      "kun": [
+        "土",
+        "金"
+      ],
+      "center": [
+        1,
+        2,
+        6,
+        0,
+        0
+      ]
+    }
+  ],
+  "distinctCenterVectors": [
+    [
+      0,
+      0,
+      6,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      5,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      6,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      6,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      4,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      5,
+      0,
+      2
+    ],
+    [
+      0,
+      2,
+      5,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      6,
+      0,
+      1
+    ],
+    [
+      0,
+      2,
+      6,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      5,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      6,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      6,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      4,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      5,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      5,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      6,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      6,
+      1,
+      0
+    ],
+    [
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      4,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      4,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      5,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      5,
+      1,
+      0
+    ],
+    [
+      1,
+      2,
+      6,
+      0,
+      0
+    ]
+  ],
+  "bounds": [
+    {
+      "source": "水",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "source": "木",
+      "min": 0,
+      "max": 2
+    },
+    {
+      "source": "火",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "source": "土",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "source": "金",
+      "min": 0,
+      "max": 2
+    }
+  ],
+  "sex": [
+    {
+      "i": 0,
+      "pillar": "甲子",
+      "root": "庚",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 1,
+      "pillar": "乙丑",
+      "root": "辛",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 2,
+      "pillar": "丙寅",
+      "root": "戊",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 3,
+      "pillar": "丁卯",
+      "root": "己",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 4,
+      "pillar": "戊辰",
+      "root": "丙",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 5,
+      "pillar": "己巳",
+      "root": "丁",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 6,
+      "pillar": "庚午",
+      "root": "庚",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 7,
+      "pillar": "辛未",
+      "root": "辛",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 8,
+      "pillar": "壬申",
+      "root": "戊",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 9,
+      "pillar": "癸酉",
+      "root": "己",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 10,
+      "pillar": "甲戌",
+      "root": "丙",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 11,
+      "pillar": "乙亥",
+      "root": "丁",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 12,
+      "pillar": "丙子",
+      "root": "庚",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 13,
+      "pillar": "丁丑",
+      "root": "辛",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 14,
+      "pillar": "戊寅",
+      "root": "戊",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 15,
+      "pillar": "己卯",
+      "root": "己",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 16,
+      "pillar": "庚辰",
+      "root": "丙",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 17,
+      "pillar": "辛巳",
+      "root": "丁",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 18,
+      "pillar": "壬午",
+      "root": "庚",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 19,
+      "pillar": "癸未",
+      "root": "辛",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 20,
+      "pillar": "甲申",
+      "root": "戊",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 21,
+      "pillar": "乙酉",
+      "root": "己",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 22,
+      "pillar": "丙戌",
+      "root": "丙",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 23,
+      "pillar": "丁亥",
+      "root": "丁",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 24,
+      "pillar": "戊子",
+      "root": "庚",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 25,
+      "pillar": "己丑",
+      "root": "辛",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 26,
+      "pillar": "庚寅",
+      "root": "戊",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 27,
+      "pillar": "辛卯",
+      "root": "己",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 28,
+      "pillar": "壬辰",
+      "root": "丙",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 29,
+      "pillar": "癸巳",
+      "root": "丁",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 30,
+      "pillar": "甲午",
+      "root": "庚",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 31,
+      "pillar": "乙未",
+      "root": "辛",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 32,
+      "pillar": "丙申",
+      "root": "戊",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 33,
+      "pillar": "丁酉",
+      "root": "己",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 34,
+      "pillar": "戊戌",
+      "root": "丙",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 35,
+      "pillar": "己亥",
+      "root": "丁",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 36,
+      "pillar": "庚子",
+      "root": "庚",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 37,
+      "pillar": "辛丑",
+      "root": "辛",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 38,
+      "pillar": "壬寅",
+      "root": "戊",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 39,
+      "pillar": "癸卯",
+      "root": "己",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 40,
+      "pillar": "甲辰",
+      "root": "丙",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 41,
+      "pillar": "乙巳",
+      "root": "丁",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 42,
+      "pillar": "丙午",
+      "root": "庚",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 43,
+      "pillar": "丁未",
+      "root": "辛",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 44,
+      "pillar": "戊申",
+      "root": "戊",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 45,
+      "pillar": "己酉",
+      "root": "己",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 46,
+      "pillar": "庚戌",
+      "root": "丙",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 47,
+      "pillar": "辛亥",
+      "root": "丁",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 48,
+      "pillar": "壬子",
+      "root": "庚",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 49,
+      "pillar": "癸丑",
+      "root": "辛",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 50,
+      "pillar": "甲寅",
+      "root": "戊",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 51,
+      "pillar": "乙卯",
+      "root": "己",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 52,
+      "pillar": "丙辰",
+      "root": "丙",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 53,
+      "pillar": "丁巳",
+      "root": "丁",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 54,
+      "pillar": "戊午",
+      "root": "庚",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 55,
+      "pillar": "己未",
+      "root": "辛",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 56,
+      "pillar": "庚申",
+      "root": "戊",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 57,
+      "pillar": "辛酉",
+      "root": "己",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    },
+    {
+      "i": 58,
+      "pillar": "壬戌",
+      "root": "丙",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 59,
+      "pillar": "癸亥",
+      "root": "丁",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    }
+  ],
+  "examples": [
+    {
+      "i": 36,
+      "pillar": "庚子",
+      "root": "庚",
+      "n": 1,
+      "element": "土",
+      "expected": "土",
+      "same": true
+    },
+    {
+      "i": 2,
+      "pillar": "丙寅",
+      "root": "戊",
+      "n": 3,
+      "element": "火",
+      "expected": "火",
+      "same": true
+    },
+    {
+      "i": 58,
+      "pillar": "壬戌",
+      "root": "丙",
+      "n": 5,
+      "element": "水",
+      "expected": "水",
+      "same": true
+    },
+    {
+      "i": 8,
+      "pillar": "壬申",
+      "root": "戊",
+      "n": 7,
+      "element": "金",
+      "expected": "金",
+      "same": true
+    },
+    {
+      "i": 5,
+      "pillar": "己巳",
+      "root": "丁",
+      "n": 9,
+      "element": "木",
+      "expected": "木",
+      "same": true
+    }
+  ],
+  "assertions": {
+    "original45": true,
+    "base22": true,
+    "base33": true,
+    "rods36": true,
+    "lineBalance": true,
+    "paired9": true,
+    "uniqueTextVariant": true,
+    "sourceBudget": true,
+    "nayin60": true,
+    "examples5": true
+  }
+}
