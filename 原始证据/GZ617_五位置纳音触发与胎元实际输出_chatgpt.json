@@ -1,0 +1,3043 @@
+{
+  "scope": "Formal compatibility grid: 20 explicitly named annual hosts, 12 solar-month labels (conditional standard Five Tigers), 60 possible day labels, 12 hour labels (Five Rats), fetal index = month -9 from GZ557; not an astronomical date enumeration, no frequencies or historical predictions. Named subtype targets only, other possible subtypes unspecified; mask bits M,D,H,F. Chou-Xu directional textual test, not fate inference. All-wood hour Zi is conditional branch proxy for mu-yu, not a source-certified variant.",
+  "groups": [
+    {
+      "e": "木",
+      "large": [
+        "庚寅",
+        "辛卯"
+      ],
+      "small": [
+        "壬午",
+        "癸未"
+      ],
+      "largeGuest": [
+        "庚寅",
+        "辛卯",
+        "戊辰",
+        "己巳"
+      ],
+      "smallGuest": [
+        "壬午",
+        "癸未",
+        "庚申",
+        "辛酉"
+      ]
+    },
+    {
+      "e": "火",
+      "large": [
+        "戊午",
+        "己未"
+      ],
+      "small": [
+        "甲辰",
+        "乙巳"
+      ]
+    },
+    {
+      "e": "金",
+      "large": [
+        "壬申",
+        "癸酉"
+      ],
+      "small": [
+        "壬寅",
+        "癸卯"
+      ]
+    },
+    {
+      "e": "水",
+      "large": [
+        "壬戌",
+        "癸亥"
+      ],
+      "small": [
+        "甲申",
+        "乙酉"
+      ]
+    },
+    {
+      "e": "土",
+      "large": [
+        "戊申",
+        "己酉"
+      ],
+      "small": [
+        "丙辰",
+        "丁巳"
+      ]
+    }
+  ],
+  "hosts": [
+    {
+      "p": "庚寅",
+      "e": "木",
+      "k": "large",
+      "targets": [
+        "壬午",
+        "癸未",
+        "庚申",
+        "辛酉"
+      ],
+      "n": 8640,
+      "masks": [
+        6280,
+        1256,
+        440,
+        88,
+        440,
+        88,
+        40,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 2360,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "辛卯",
+      "e": "木",
+      "k": "large",
+      "targets": [
+        "壬午",
+        "癸未",
+        "庚申",
+        "辛酉"
+      ],
+      "n": 8640,
+      "masks": [
+        6280,
+        0,
+        440,
+        0,
+        440,
+        0,
+        40,
+        0,
+        1256,
+        0,
+        88,
+        0,
+        88,
+        0,
+        8,
+        0
+      ],
+      "trigger": 2360,
+      "fetalOnly": 1256,
+      "monthFetalBoth": 0,
+      "allWood": 64,
+      "allWoodHourZi": 8
+    },
+    {
+      "p": "壬午",
+      "e": "木",
+      "k": "small",
+      "targets": [
+        "庚寅",
+        "辛卯",
+        "戊辰",
+        "己巳"
+      ],
+      "n": 8640,
+      "masks": [
+        7536,
+        0,
+        528,
+        0,
+        528,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 1104,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "癸未",
+      "e": "木",
+      "k": "small",
+      "targets": [
+        "庚寅",
+        "辛卯",
+        "戊辰",
+        "己巳"
+      ],
+      "n": 8640,
+      "masks": [
+        7536,
+        0,
+        528,
+        0,
+        528,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 1104,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 32,
+      "allWoodHourZi": 4
+    },
+    {
+      "p": "戊午",
+      "e": "火",
+      "k": "large",
+      "targets": [
+        "甲辰",
+        "乙巳"
+      ],
+      "n": 8640,
+      "masks": [
+        7392,
+        0,
+        264,
+        0,
+        264,
+        0,
+        0,
+        0,
+        672,
+        0,
+        24,
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      "trigger": 1248,
+      "fetalOnly": 672,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "己未",
+      "e": "火",
+      "k": "large",
+      "targets": [
+        "甲辰",
+        "乙巳"
+      ],
+      "n": 8640,
+      "masks": [
+        8064,
+        0,
+        288,
+        0,
+        288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 576,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "甲辰",
+      "e": "火",
+      "k": "small",
+      "targets": [
+        "戊午",
+        "己未"
+      ],
+      "n": 8640,
+      "masks": [
+        6740,
+        0,
+        220,
+        0,
+        220,
+        0,
+        20,
+        0,
+        1348,
+        0,
+        44,
+        0,
+        44,
+        0,
+        4,
+        0
+      ],
+      "trigger": 1900,
+      "fetalOnly": 1348,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "乙巳",
+      "e": "火",
+      "k": "small",
+      "targets": [
+        "戊午",
+        "己未"
+      ],
+      "n": 8640,
+      "masks": [
+        8088,
+        0,
+        264,
+        0,
+        264,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 552,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "壬申",
+      "e": "金",
+      "k": "large",
+      "targets": [
+        "壬寅",
+        "癸卯"
+      ],
+      "n": 8640,
+      "masks": [
+        5392,
+        1348,
+        176,
+        44,
+        176,
+        44,
+        16,
+        4,
+        1348,
+        0,
+        44,
+        0,
+        44,
+        0,
+        4,
+        0
+      ],
+      "trigger": 3248,
+      "fetalOnly": 1348,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "癸酉",
+      "e": "金",
+      "k": "large",
+      "targets": [
+        "壬寅",
+        "癸卯"
+      ],
+      "n": 8640,
+      "masks": [
+        8088,
+        0,
+        264,
+        0,
+        264,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 552,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "壬寅",
+      "e": "金",
+      "k": "small",
+      "targets": [
+        "壬申",
+        "癸酉"
+      ],
+      "n": 8640,
+      "masks": [
+        8064,
+        0,
+        288,
+        0,
+        288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 576,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "癸卯",
+      "e": "金",
+      "k": "small",
+      "targets": [
+        "壬申",
+        "癸酉"
+      ],
+      "n": 8640,
+      "masks": [
+        8064,
+        0,
+        288,
+        0,
+        288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 576,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "壬戌",
+      "e": "水",
+      "k": "large",
+      "targets": [
+        "甲申",
+        "乙酉"
+      ],
+      "n": 8640,
+      "masks": [
+        8088,
+        0,
+        264,
+        0,
+        264,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 552,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "癸亥",
+      "e": "水",
+      "k": "large",
+      "targets": [
+        "甲申",
+        "乙酉"
+      ],
+      "n": 8640,
+      "masks": [
+        8088,
+        0,
+        264,
+        0,
+        264,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 552,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "甲申",
+      "e": "水",
+      "k": "small",
+      "targets": [
+        "壬戌",
+        "癸亥"
+      ],
+      "n": 8640,
+      "masks": [
+        6740,
+        0,
+        220,
+        0,
+        220,
+        0,
+        20,
+        0,
+        1348,
+        0,
+        44,
+        0,
+        44,
+        0,
+        4,
+        0
+      ],
+      "trigger": 1900,
+      "fetalOnly": 1348,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "乙酉",
+      "e": "水",
+      "k": "small",
+      "targets": [
+        "壬戌",
+        "癸亥"
+      ],
+      "n": 8640,
+      "masks": [
+        8088,
+        0,
+        264,
+        0,
+        264,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 552,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "戊申",
+      "e": "土",
+      "k": "large",
+      "targets": [
+        "丙辰",
+        "丁巳"
+      ],
+      "n": 8640,
+      "masks": [
+        6048,
+        1344,
+        216,
+        48,
+        216,
+        48,
+        0,
+        0,
+        672,
+        0,
+        24,
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      "trigger": 2592,
+      "fetalOnly": 672,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "己酉",
+      "e": "土",
+      "k": "large",
+      "targets": [
+        "丙辰",
+        "丁巳"
+      ],
+      "n": 8640,
+      "masks": [
+        7392,
+        0,
+        264,
+        0,
+        264,
+        0,
+        0,
+        0,
+        672,
+        0,
+        24,
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      "trigger": 1248,
+      "fetalOnly": 672,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "丙辰",
+      "e": "土",
+      "k": "small",
+      "targets": [
+        "戊申",
+        "己酉"
+      ],
+      "n": 8640,
+      "masks": [
+        8064,
+        0,
+        288,
+        0,
+        288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 576,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    },
+    {
+      "p": "丁巳",
+      "e": "土",
+      "k": "small",
+      "targets": [
+        "戊申",
+        "己酉"
+      ],
+      "n": 8640,
+      "masks": [
+        6720,
+        1344,
+        240,
+        48,
+        240,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger": 1920,
+      "fetalOnly": 0,
+      "monthFetalBoth": 0,
+      "allWood": 0,
+      "allWoodHourZi": 0
+    }
+  ],
+  "monthPairs": [
+    {
+      "year": "庚寅",
+      "month": "戊寅",
+      "fetus": "己巳",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "己卯",
+      "fetus": "庚午",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "庚辰",
+      "fetus": "辛未",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "辛巳",
+      "fetus": "壬申",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "壬午",
+      "fetus": "癸酉",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": true,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "癸未",
+      "fetus": "甲戌",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": true,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "甲申",
+      "fetus": "乙亥",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "乙酉",
+      "fetus": "丙子",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "丙戌",
+      "fetus": "丁丑",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "丁亥",
+      "fetus": "戊寅",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "戊子",
+      "fetus": "己卯",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "庚寅",
+      "month": "己丑",
+      "fetus": "庚辰",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "庚寅",
+      "fetus": "辛巳",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "辛卯",
+      "fetus": "壬午",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "辛卯",
+      "month": "壬辰",
+      "fetus": "癸未",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "辛卯",
+      "month": "癸巳",
+      "fetus": "甲申",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "甲午",
+      "fetus": "乙酉",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "乙未",
+      "fetus": "丙戌",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "丙申",
+      "fetus": "丁亥",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "丁酉",
+      "fetus": "戊子",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "戊戌",
+      "fetus": "己丑",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "己亥",
+      "fetus": "庚寅",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "庚子",
+      "fetus": "辛卯",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "辛卯",
+      "month": "辛丑",
+      "fetus": "壬辰",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "壬寅",
+      "fetus": "癸巳",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "癸卯",
+      "fetus": "甲午",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "甲辰",
+      "fetus": "乙未",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "乙巳",
+      "fetus": "丙申",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "丙午",
+      "fetus": "丁酉",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "丁未",
+      "fetus": "戊戌",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "戊申",
+      "fetus": "己亥",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "己酉",
+      "fetus": "庚子",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "庚戌",
+      "fetus": "辛丑",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "辛亥",
+      "fetus": "壬寅",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "壬子",
+      "fetus": "癸卯",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬午",
+      "month": "癸丑",
+      "fetus": "甲辰",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "甲寅",
+      "fetus": "乙巳",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "乙卯",
+      "fetus": "丙午",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "丙辰",
+      "fetus": "丁未",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "丁巳",
+      "fetus": "戊申",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "戊午",
+      "fetus": "己酉",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "己未",
+      "fetus": "庚戌",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "庚申",
+      "fetus": "辛亥",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "辛酉",
+      "fetus": "壬子",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "壬戌",
+      "fetus": "癸丑",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "癸亥",
+      "fetus": "甲寅",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "甲子",
+      "fetus": "乙卯",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸未",
+      "month": "乙丑",
+      "fetus": "丙辰",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "甲寅",
+      "fetus": "乙巳",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "戊午",
+      "month": "乙卯",
+      "fetus": "丙午",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "丙辰",
+      "fetus": "丁未",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "丁巳",
+      "fetus": "戊申",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "戊午",
+      "fetus": "己酉",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "己未",
+      "fetus": "庚戌",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "庚申",
+      "fetus": "辛亥",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "辛酉",
+      "fetus": "壬子",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "壬戌",
+      "fetus": "癸丑",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "癸亥",
+      "fetus": "甲寅",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "甲子",
+      "fetus": "乙卯",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊午",
+      "month": "乙丑",
+      "fetus": "丙辰",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "丙寅",
+      "fetus": "丁巳",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "丁卯",
+      "fetus": "戊午",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "戊辰",
+      "fetus": "己未",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "己巳",
+      "fetus": "庚申",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "庚午",
+      "fetus": "辛酉",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "辛未",
+      "fetus": "壬戌",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "壬申",
+      "fetus": "癸亥",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "癸酉",
+      "fetus": "甲子",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "甲戌",
+      "fetus": "乙丑",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "乙亥",
+      "fetus": "丙寅",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "丙子",
+      "fetus": "丁卯",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己未",
+      "month": "丁丑",
+      "fetus": "戊辰",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "丙寅",
+      "fetus": "丁巳",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "丁卯",
+      "fetus": "戊午",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "甲辰",
+      "month": "戊辰",
+      "fetus": "己未",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "甲辰",
+      "month": "己巳",
+      "fetus": "庚申",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "庚午",
+      "fetus": "辛酉",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "辛未",
+      "fetus": "壬戌",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "壬申",
+      "fetus": "癸亥",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "癸酉",
+      "fetus": "甲子",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "甲戌",
+      "fetus": "乙丑",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "乙亥",
+      "fetus": "丙寅",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "丙子",
+      "fetus": "丁卯",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲辰",
+      "month": "丁丑",
+      "fetus": "戊辰",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "戊寅",
+      "fetus": "己巳",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "己卯",
+      "fetus": "庚午",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "庚辰",
+      "fetus": "辛未",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "辛巳",
+      "fetus": "壬申",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "壬午",
+      "fetus": "癸酉",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "癸未",
+      "fetus": "甲戌",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "甲申",
+      "fetus": "乙亥",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "乙酉",
+      "fetus": "丙子",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "丙戌",
+      "fetus": "丁丑",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "丁亥",
+      "fetus": "戊寅",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "戊子",
+      "fetus": "己卯",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙巳",
+      "month": "己丑",
+      "fetus": "庚辰",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "壬寅",
+      "fetus": "癸巳",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": true,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "癸卯",
+      "fetus": "甲午",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": true,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "甲辰",
+      "fetus": "乙未",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "乙巳",
+      "fetus": "丙申",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "丙午",
+      "fetus": "丁酉",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "丁未",
+      "fetus": "戊戌",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "戊申",
+      "fetus": "己亥",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "己酉",
+      "fetus": "庚子",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "庚戌",
+      "fetus": "辛丑",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬申",
+      "month": "辛亥",
+      "fetus": "壬寅",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "壬申",
+      "month": "壬子",
+      "fetus": "癸卯",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "壬申",
+      "month": "癸丑",
+      "fetus": "甲辰",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "甲寅",
+      "fetus": "乙巳",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "乙卯",
+      "fetus": "丙午",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "丙辰",
+      "fetus": "丁未",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "丁巳",
+      "fetus": "戊申",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "戊午",
+      "fetus": "己酉",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "己未",
+      "fetus": "庚戌",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "庚申",
+      "fetus": "辛亥",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "辛酉",
+      "fetus": "壬子",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "壬戌",
+      "fetus": "癸丑",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "癸亥",
+      "fetus": "甲寅",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "甲子",
+      "fetus": "乙卯",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸酉",
+      "month": "乙丑",
+      "fetus": "丙辰",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "壬寅",
+      "fetus": "癸巳",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "癸卯",
+      "fetus": "甲午",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "甲辰",
+      "fetus": "乙未",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "乙巳",
+      "fetus": "丙申",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "丙午",
+      "fetus": "丁酉",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "丁未",
+      "fetus": "戊戌",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "戊申",
+      "fetus": "己亥",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "己酉",
+      "fetus": "庚子",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "庚戌",
+      "fetus": "辛丑",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "辛亥",
+      "fetus": "壬寅",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "壬子",
+      "fetus": "癸卯",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬寅",
+      "month": "癸丑",
+      "fetus": "甲辰",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "甲寅",
+      "fetus": "乙巳",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "乙卯",
+      "fetus": "丙午",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "丙辰",
+      "fetus": "丁未",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "丁巳",
+      "fetus": "戊申",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "戊午",
+      "fetus": "己酉",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "己未",
+      "fetus": "庚戌",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "庚申",
+      "fetus": "辛亥",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "辛酉",
+      "fetus": "壬子",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "壬戌",
+      "fetus": "癸丑",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "癸亥",
+      "fetus": "甲寅",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "甲子",
+      "fetus": "乙卯",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸卯",
+      "month": "乙丑",
+      "fetus": "丙辰",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "壬寅",
+      "fetus": "癸巳",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "癸卯",
+      "fetus": "甲午",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "甲辰",
+      "fetus": "乙未",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "乙巳",
+      "fetus": "丙申",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "丙午",
+      "fetus": "丁酉",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "丁未",
+      "fetus": "戊戌",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "戊申",
+      "fetus": "己亥",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "己酉",
+      "fetus": "庚子",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "庚戌",
+      "fetus": "辛丑",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "辛亥",
+      "fetus": "壬寅",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "壬子",
+      "fetus": "癸卯",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "壬戌",
+      "month": "癸丑",
+      "fetus": "甲辰",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "甲寅",
+      "fetus": "乙巳",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "乙卯",
+      "fetus": "丙午",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "丙辰",
+      "fetus": "丁未",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "丁巳",
+      "fetus": "戊申",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "戊午",
+      "fetus": "己酉",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "己未",
+      "fetus": "庚戌",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "庚申",
+      "fetus": "辛亥",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "辛酉",
+      "fetus": "壬子",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "壬戌",
+      "fetus": "癸丑",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "癸亥",
+      "fetus": "甲寅",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "甲子",
+      "fetus": "乙卯",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "癸亥",
+      "month": "乙丑",
+      "fetus": "丙辰",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "丙寅",
+      "fetus": "丁巳",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "丁卯",
+      "fetus": "戊午",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "戊辰",
+      "fetus": "己未",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "己巳",
+      "fetus": "庚申",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "庚午",
+      "fetus": "辛酉",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "辛未",
+      "fetus": "壬戌",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "甲申",
+      "month": "壬申",
+      "fetus": "癸亥",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "甲申",
+      "month": "癸酉",
+      "fetus": "甲子",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "甲戌",
+      "fetus": "乙丑",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "乙亥",
+      "fetus": "丙寅",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "丙子",
+      "fetus": "丁卯",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "甲申",
+      "month": "丁丑",
+      "fetus": "戊辰",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "戊寅",
+      "fetus": "己巳",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "己卯",
+      "fetus": "庚午",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "庚辰",
+      "fetus": "辛未",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "辛巳",
+      "fetus": "壬申",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "壬午",
+      "fetus": "癸酉",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "癸未",
+      "fetus": "甲戌",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "甲申",
+      "fetus": "乙亥",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "乙酉",
+      "fetus": "丙子",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "丙戌",
+      "fetus": "丁丑",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "丁亥",
+      "fetus": "戊寅",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "戊子",
+      "fetus": "己卯",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "乙酉",
+      "month": "己丑",
+      "fetus": "庚辰",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "甲寅",
+      "fetus": "乙巳",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "乙卯",
+      "fetus": "丙午",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "丙辰",
+      "fetus": "丁未",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": true,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "丁巳",
+      "fetus": "戊申",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": true,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "戊午",
+      "fetus": "己酉",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "己未",
+      "fetus": "庚戌",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "庚申",
+      "fetus": "辛亥",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "辛酉",
+      "fetus": "壬子",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "壬戌",
+      "fetus": "癸丑",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "癸亥",
+      "fetus": "甲寅",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "甲子",
+      "fetus": "乙卯",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "戊申",
+      "month": "乙丑",
+      "fetus": "丙辰",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "己酉",
+      "month": "丙寅",
+      "fetus": "丁巳",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": true
+    },
+    {
+      "year": "己酉",
+      "month": "丁卯",
+      "fetus": "戊午",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "戊辰",
+      "fetus": "己未",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "己巳",
+      "fetus": "庚申",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "庚午",
+      "fetus": "辛酉",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "辛未",
+      "fetus": "壬戌",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "壬申",
+      "fetus": "癸亥",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "癸酉",
+      "fetus": "甲子",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "甲戌",
+      "fetus": "乙丑",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "乙亥",
+      "fetus": "丙寅",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "丙子",
+      "fetus": "丁卯",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "己酉",
+      "month": "丁丑",
+      "fetus": "戊辰",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "庚寅",
+      "fetus": "辛巳",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "辛卯",
+      "fetus": "壬午",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "壬辰",
+      "fetus": "癸未",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "癸巳",
+      "fetus": "甲申",
+      "monthElement": "水",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "甲午",
+      "fetus": "乙酉",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "乙未",
+      "fetus": "丙戌",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "丙申",
+      "fetus": "丁亥",
+      "monthElement": "火",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "丁酉",
+      "fetus": "戊子",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "戊戌",
+      "fetus": "己丑",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "己亥",
+      "fetus": "庚寅",
+      "monthElement": "木",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "庚子",
+      "fetus": "辛卯",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丙辰",
+      "month": "辛丑",
+      "fetus": "壬辰",
+      "monthElement": "土",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "壬寅",
+      "fetus": "癸巳",
+      "monthElement": "金",
+      "fetusElement": "水",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "癸卯",
+      "fetus": "甲午",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "甲辰",
+      "fetus": "乙未",
+      "monthElement": "火",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "乙巳",
+      "fetus": "丙申",
+      "monthElement": "火",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "丙午",
+      "fetus": "丁酉",
+      "monthElement": "水",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "丁未",
+      "fetus": "戊戌",
+      "monthElement": "水",
+      "fetusElement": "木",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "戊申",
+      "fetus": "己亥",
+      "monthElement": "土",
+      "fetusElement": "木",
+      "monthTrigger": true,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "己酉",
+      "fetus": "庚子",
+      "monthElement": "土",
+      "fetusElement": "土",
+      "monthTrigger": true,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "庚戌",
+      "fetus": "辛丑",
+      "monthElement": "金",
+      "fetusElement": "土",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "辛亥",
+      "fetus": "壬寅",
+      "monthElement": "金",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "壬子",
+      "fetus": "癸卯",
+      "monthElement": "木",
+      "fetusElement": "金",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    },
+    {
+      "year": "丁巳",
+      "month": "癸丑",
+      "fetus": "甲辰",
+      "monthElement": "木",
+      "fetusElement": "火",
+      "monthTrigger": false,
+      "fetusTrigger": false
+    }
+  ],
+  "allMasks": [
+    146752,
+    5292,
+    6008,
+    228,
+    6008,
+    228,
+    352,
+    12,
+    7316,
+    0,
+    292,
+    0,
+    292,
+    0,
+    20,
+    0
+  ],
+  "total": 172800,
+  "trigger": 26048,
+  "fetalOnly": 7316,
+  "monthFetalBoth": 0,
+  "allWood": 96,
+  "allWoodHourZi": 12,
+  "witnesses": [
+    {
+      "year": "辛卯",
+      "month": "辛卯",
+      "day": "甲子",
+      "hour": "甲子",
+      "fetus": "壬午",
+      "mask": 8
+    },
+    {
+      "year": "戊午",
+      "month": "甲寅",
+      "day": "甲子",
+      "hour": "甲子",
+      "fetus": "乙巳",
+      "mask": 8
+    },
+    {
+      "year": "甲辰",
+      "month": "丁卯",
+      "day": "甲子",
+      "hour": "甲子",
+      "fetus": "戊午",
+      "mask": 8
+    },
+    {
+      "year": "壬申",
+      "month": "辛亥",
+      "day": "甲子",
+      "hour": "甲子",
+      "fetus": "壬寅",
+      "mask": 8
+    },
+    {
+      "year": "甲申",
+      "month": "辛未",
+      "day": "甲子",
+      "hour": "甲子",
+      "fetus": "壬戌",
+      "mask": 8
+    },
+    {
+      "year": "戊申",
+      "month": "乙丑",
+      "day": "甲子",
+      "hour": "甲子",
+      "fetus": "丙辰",
+      "mask": 8
+    },
+    {
+      "year": "己酉",
+      "month": "丙寅",
+      "day": "甲子",
+      "hour": "甲子",
+      "fetus": "丁巳",
+      "mask": 8
+    }
+  ],
+  "punish": [
+    {
+      "source": "乙丑",
+      "target": "庚戌",
+      "sourceNayin": "金",
+      "targetNayin": "金",
+      "relation": "同",
+      "text": "同",
+      "model": "同"
+    },
+    {
+      "source": "乙丑",
+      "target": "丙戌",
+      "sourceNayin": "金",
+      "targetNayin": "土",
+      "relation": "生我",
+      "text": "相生",
+      "model": "相生"
+    },
+    {
+      "source": "乙丑",
+      "target": "壬戌",
+      "sourceNayin": "金",
+      "targetNayin": "水",
+      "relation": "我生",
+      "text": "相生",
+      "model": "相生"
+    },
+    {
+      "source": "乙丑",
+      "target": "戊戌",
+      "sourceNayin": "金",
+      "targetNayin": "木",
+      "relation": "我克",
+      "text": "刑入",
+      "model": "刑入"
+    },
+    {
+      "source": "乙丑",
+      "target": "甲戌",
+      "sourceNayin": "金",
+      "targetNayin": "火",
+      "relation": "克我",
+      "text": "刑不入",
+      "model": "刑不入"
+    }
+  ],
+  "assertions": {
+    "n": true,
+    "allMasks": true,
+    "oldWood": true,
+    "allTargetsSame": true,
+    "fetalIdentity": true,
+    "punish5": true,
+    "fetalOnlyPositive": true,
+    "triggerPartition": true
+  }
+}
