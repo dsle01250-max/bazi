@@ -1556,5 +1556,69 @@
         "sha256": "d6c8677e8824b414b07ec9a0896d4763c559569b57da5ee9ade6d41fe1fa44df"
       }
     ]
+  },
+  {
+    "id": "jiyuan.solar.frame.bridge.conditional.four-point@1",
+    "claimId": "jiyuan.solar.frame.bridge.conditional.four-point",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "NEW_RUN",
+    "round": "GZ586",
+    "statement": "已存四个太阳点在共同赤道边界条件下连续双环转换、宿标签保持与逆回取通过",
+    "scope": "单一历史日期既存四点，条件连续框架，不证明刊表或真实物理同点",
+    "discriminator": "两环29边界、分支折点、四点回取及全周比例负控；唯一新结果和再次读取零新增",
+    "reason": "精确范围内未有同合同共同赤道双环桥；仅四个已存太阳点的条件转换及逆回取，不重算历日或历史日躔，史籍刊表保持阻塞。",
+    "levels": [
+      "E1"
+    ],
+    "dependsOn": [
+      "jiyuan.solar.historical.civil.slice.conditional-date@1"
+    ],
+    "results": [
+      {
+        "key": "2293632d2c626ac207ee03dc5bcde28f5b0993da7586587c0c5eb9854fec0559",
+        "resultHash": "97dd21acdda523faf55ef83c776d83e0d8e7389173e4c439c06e4dbfef1954e0"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/preflight.json",
+        "role": "preflight",
+        "rev": null,
+        "sha256": "3352cf7d26c9b8e049d81e4c184b85f30408f632fe4e5f107b61cce0c26e0458"
+      },
+      {
+        "path": "原始证据/GZ586_连续双环逆变换注册与合成验收_chatgpt.md",
+        "role": "evidence",
+        "rev": "c4e8df0687746955194caaaed36c81a70e1e69a3",
+        "sha256": "c41cd98a5d1fc22736e223c242e96d64b1123bce2caa2523a15b80b8f8d54466"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/jiyuan_solar_frame_bridge_v1.mjs",
+        "role": "experiment",
+        "rev": "c4e8df0687746955194caaaed36c81a70e1e69a3",
+        "sha256": "f251f976759b86804736a67619614131dbd1e6b7b60b2e841f03df082a4ef9f8"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/report.json",
+        "role": "report",
+        "rev": null,
+        "sha256": "4daf562e605f179582bae083e8ed8917862aa48c1360190b97544b323b294874"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/status-handoff.md",
+        "role": "status",
+        "rev": null,
+        "sha256": "54c8c0693316c206e74304530f1fbfe1d16a4b7c4280bcd920af673d978ea957"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/status-handoff.md",
+        "role": "handoff",
+        "rev": null,
+        "sha256": "54c8c0693316c206e74304530f1fbfe1d16a4b7c4280bcd920af673d978ea957"
+      }
+    ]
   }
 ]

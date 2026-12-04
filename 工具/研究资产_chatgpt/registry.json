@@ -1437,7 +1437,7 @@
         "jiyuanSolarFrameBridge"
       ],
       "source": "GZ586 GZ531 inverse composition; pinned GZ585/GZ448",
-      "status": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED",
+      "status": "REGISTERED_CONDITIONAL_CONTINUOUS_BRIDGE_PUBLISHED",
       "implementation": "jiyuan_solar_frame_bridge_v1.mjs via operators_v2.mjs",
       "inputContract": "exact fixed request, four stored GZ585 points and GZ448 1135 continuous widths, common red candidate",
       "outputContract": "both zeros and cycles, red intermediate, continuous C0 output, 28 boundary residuals, inverse, global scale negative control, historical printed table BLOCKED",
@@ -1446,11 +1446,11 @@
         "decomposition": "SCOPED",
         "understanding": "CONDITIONAL",
         "dependencies": "PINNED_STORED_INPUTS_AND_SOURCE",
-        "execution": "SYNTHETIC_SOURCE_QA_ONLY",
+        "execution": "FORMAL_NEW_FOUR_STORED_POINT_BRIDGE",
         "historical": "UNCHANGED_OPEN",
-        "assembly": "NOT_PUBLISHED"
+        "assembly": "PUBLISHED_AND_CACHE_READBACK"
       },
-      "cachedRecords": 0,
+      "cachedRecords": 1,
       "sources": [
         {
           "path": "实验/GZ531_岁周岁差恒等及全周接缝_chatgpt.py",
@@ -1468,7 +1468,15 @@
           "path": "实验/GZ448_黄赤全表与宫界精度诊断_chatgpt.js",
           "blob": "48a120009c145eea5a95273f73d4c1257ec5b712"
         }
-      ]
+      ],
+      "publishedConditional": {
+        "key": "2293632d2c626ac207ee03dc5bcde28f5b0993da7586587c0c5eb9854fec0559",
+        "resultHash": "97dd21acdda523faf55ef83c776d83e0d8e7389173e4c439c06e4dbfef1954e0",
+        "preflightHead": "c4e8df0687746955194caaaed36c81a70e1e69a3",
+        "ciRun": 47341287449,
+        "report": "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/report.json",
+        "claim": "jiyuan.solar.frame.bridge.conditional.four-point@1"
+      }
     }
   },
   "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",

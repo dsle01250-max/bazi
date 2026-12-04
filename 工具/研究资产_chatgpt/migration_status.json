@@ -155,7 +155,7 @@
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
-    "eventCount": 39,
+    "eventCount": 40,
     "sourceReview": "GZ583 宋史79/80 电子原文三类入交校正及交终分/度参数；未实算",
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
     "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
@@ -234,9 +234,9 @@
       "taskId": "jiyuan.historical.solar.frame.bridge",
       "operator": "jiyuan.solar.frame.bridge.conditional.v1",
       "plan": "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
-      "stage": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_AUTHORIZED",
+      "stage": "NEW_CONDITIONAL_BRIDGE_PUBLISHED",
       "originHead": "5722bc936e5730ad6c9bd1b4f763694073b6eb65",
-      "terminal": false,
+      "terminal": true,
       "exit": "same-contract REUSE or scoped conditional bridge NEW published after complete preflight or documented BLOCKED",
       "historicalBlockers": [
         "historical printed table date and rounding",
@@ -245,20 +245,25 @@
         "L488",
         "E4 E5"
       ],
-      "note": "Fixed 78 exact paths reviewed, 62 same objects substantively reconsidered for new contract, 16 current reads. Synthetic source QA 15/15; original UNDECIDED plan unchanged, no historical bridge evaluated.",
+      "note": "Terminal conditional bridge only; same signature REUSE, not authorization. Historical printed partition and absolute stellar anchor remain blocked.",
       "reviewedHead": "d55bf58ca513919a39a937c755cacafd6f478963",
-      "reviewedPaths": 78,
-      "reviewReceipt": "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json"
+      "reviewedPaths": 82,
+      "reviewReceipt": "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json",
+      "resultKey": "2293632d2c626ac207ee03dc5bcde28f5b0993da7586587c0c5eb9854fec0559",
+      "resultHash": "97dd21acdda523faf55ef83c776d83e0d8e7389173e4c439c06e4dbfef1954e0",
+      "receipt": "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/preflight.json",
+      "testedHead": "c4e8df0687746955194caaaed36c81a70e1e69a3",
+      "ciRun": 47341287449,
+      "claim": "jiyuan.solar.frame.bridge.conditional.four-point@1"
     },
     "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD.",
     "nextTask": {
-      "round": "GZ586",
-      "taskId": "jiyuan.historical.solar.frame.bridge",
-      "stage": "REGISTERED_SOURCE_QA_REVIEW_DELTA_REQUIRED",
-      "scope": "核新CI增量清单，完整正式prepare/finalize NEW/authorize/publish后首次四点桥；不重跑历史日躔、刊表保持BLOCKED。",
-      "handoff": "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
-      "latestEvidence": "原始证据/GZ586_连续双环逆变换注册与合成验收_chatgpt.md",
-      "latestStatus": "研究整理/GZ586_状态与日志增量_chatgpt.md"
+      "round": "GZ587",
+      "taskId": "jiyuan.historical.node.input-intersection",
+      "stage": "SOURCE_CONTRACT_REVIEW_READY",
+      "scope": "独立前置任务：只读GZ583正式正交条件算子、旧GZ447经朔入转及同历交终/交率存量、GZ585冻结1135五月物理时刻与冬至黄道锚；逐字段核宋79 L477–488的d/A/W/P语义、历元与角/时单位、是否有同合同数据。先复用已存结果及实际原文；无同历交终初锚则登记BLOCKED，不凭太阳角反填、不提前九道绝对月度，不重跑GZ583–586，不重复82审核。若确需独立有限计算另建精确请求完整预检。",
+      "handoff": "凭证/GZ586转GZ587_连续双环验收与纪元交道输入交集_chatgpt.md",
+      "latestEvidence": "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/report.json"
     },
     "previousTerminalRequest": {
       "taskId": "jiyuan.node.anchor.conditional.v1",
@@ -344,5 +349,5 @@
   },
   "GZ584": "CONDITIONAL_REGRESSION_PUBLISHED_NATIVE_RECONSTRUCTION_BLOCKED",
   "GZ585": "CONDITIONAL_HISTORICAL_DATE_PUBLISHED_NATIVE_RECONSTRUCTION_BLOCKED",
-  "GZ586": "SOURCE_CONTRACT_REVIEW_STATIC_STORED_QA_EXACT_SEARCH_DRAFT"
+  "GZ586": "CONDITIONAL_CONTINUOUS_BRIDGE_PUBLISHED_HISTORICAL_PRINTED_TABLE_BLOCKED"
 }

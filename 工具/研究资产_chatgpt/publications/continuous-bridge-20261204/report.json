@@ -1,0 +1,409 @@
+{
+  "kind": "NEW_CONDITIONAL_CONTINUOUS_BRIDGE_ONLY",
+  "head": "c4e8df0687746955194caaaed36c81a70e1e69a3",
+  "workflowRun": "47341287449",
+  "reviewed": 82,
+  "carried": 74,
+  "priorLedger": "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json",
+  "execution": {
+    "id": "jiyuan.solar.frame.bridge.conditional.v1",
+    "preset": "raw",
+    "key": "2293632d2c626ac207ee03dc5bcde28f5b0993da7586587c0c5eb9854fec0559",
+    "resultHash": "97dd21acdda523faf55ef83c776d83e0d8e7389173e4c439c06e4dbfef1954e0",
+    "newNodes": [
+      {
+        "id": "jiyuan.solar.frame.bridge.conditional.v1",
+        "key": "2293632d2c626ac207ee03dc5bcde28f5b0993da7586587c0c5eb9854fec0559"
+      }
+    ],
+    "reuseCount": 0,
+    "result": {
+      "scope": "CONDITIONAL_SHARED_RED_CONTINUOUS_FRAMES_ONLY",
+      "CA": 365.25723079561044,
+      "CB": 365.2572,
+      "WA": 2.3112259945130313,
+      "WB": 2.311256790123423,
+      "QA": 91.31430769890261,
+      "QB": 91.3143,
+      "projectionZeroA": 0.22809205984808845,
+      "projectionZeroB": 0.22809502785258928,
+      "winterA": 2.083133934664943,
+      "winterB": 2.0831617622708336,
+      "lastRedBoundary": 354.7572,
+      "tailSlope": 0.9999970670933231,
+      "boundaryMax": 5.684341886080802e-14,
+      "branchMax": 0,
+      "roundTripMax": 2.842170943040401e-14,
+      "globalBoundaryMax": 0.000027018351772767346,
+      "boundaryResiduals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -5.684341886080802e-14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2.842170943040401e-14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "globalBoundaryResiduals": [
+        0,
+        -6.836912476160251e-7,
+        -8.188494646788058e-7,
+        -0.0000010461251918059133,
+        -8.087213458907172e-7,
+        -0.0000014449912697500622,
+        -0.00000218941812590856,
+        -0.000002626810896799725,
+        -0.0000048966424373020345,
+        -0.000006518594290128021,
+        -0.000008511887671147633,
+        -0.000010193444694550635,
+        -0.00001211231901265819,
+        -0.000012167190277523332,
+        -0.000013309749022027972,
+        -0.000015353960151287538,
+        -0.000015477662344665077,
+        -0.000016176862999373043,
+        -0.00001635337193306441,
+        -0.000017589056568567685,
+        -0.00001898910272757348,
+        -0.000020600895879852033,
+        -0.00002186721923180812,
+        -0.000022826770816664066,
+        -0.000024499863172877667,
+        -0.000024975627297862957,
+        -0.000025486438858024485,
+        -0.000027018351772767346,
+        0
+      ],
+      "rows": [
+        {
+          "source": 182.26459253930358,
+          "redA": 182.22594643422812,
+          "redB": 182.22594643422812,
+          "target": 182.26459104290112,
+          "globalControl": 182.2645771721899,
+          "bridgeMinusGlobal": 0.000013870711228491928,
+          "roundTripError": 2.842170943040401e-14,
+          "sourceHost": {
+            "index": 14,
+            "within": 4.747214617986657
+          },
+          "targetHost": {
+            "index": 14,
+            "within": 4.747214778701107
+          },
+          "globalHost": {
+            "index": 14,
+            "within": 4.747200907989878
+          },
+          "rateIndex": 0,
+          "annualRateAllocation": false,
+          "sourceAngleRational": "3176832128788971974928864252979/17429782079610000000000000000"
+        },
+        {
+          "source": 182.26463795546854,
+          "redA": 182.22599664958855,
+          "redB": 182.22599664958855,
+          "target": 182.2646364590676,
+          "globalControl": 182.26462258835105,
+          "bridgeMinusGlobal": 0.000013870716543351591,
+          "roundTripError": -2.842170943040401e-14,
+          "sourceHost": {
+            "index": 14,
+            "within": 4.747260034151623
+          },
+          "targetHost": {
+            "index": 14,
+            "within": 4.747260194867579
+          },
+          "globalHost": {
+            "index": 14,
+            "within": 4.747246324151035
+          },
+          "rateIndex": 0,
+          "annualRateAllocation": true,
+          "sourceAngleRational": "180452649204634756712463147204217383926839/990058473376077991680000000000000000000"
+        },
+        {
+          "source": 182.25881604830363,
+          "redA": 182.21955957806068,
+          "redB": 182.21955957806068,
+          "target": 182.25881455170446,
+          "globalControl": 182.25880068167697,
+          "bridgeMinusGlobal": 0.00001387002748742816,
+          "roundTripError": 0,
+          "sourceHost": {
+            "index": 14,
+            "within": 4.741438126986708
+          },
+          "targetHost": {
+            "index": 14,
+            "within": 4.741438287504451
+          },
+          "globalHost": {
+            "index": 14,
+            "within": 4.7414244174769635
+          },
+          "rateIndex": 1,
+          "annualRateAllocation": false,
+          "sourceAngleRational": "3176731445809657995625413548197/17429782079610000000000000000"
+        },
+        {
+          "source": 182.2588614644686,
+          "redA": 182.21960979271194,
+          "redB": 182.21960979271194,
+          "target": 182.258859967871,
+          "globalControl": 182.25884609783813,
+          "bridgeMinusGlobal": 0.000013870032859131243,
+          "roundTripError": 0,
+          "sourceHost": {
+            "index": 14,
+            "within": 4.7414835431516735
+          },
+          "targetHost": {
+            "index": 14,
+            "within": 4.74148370367098
+          },
+          "globalHost": {
+            "index": 14,
+            "within": 4.741469833638121
+          },
+          "rateIndex": 1,
+          "annualRateAllocation": true,
+          "sourceAngleRational": "180446930140773874292050779497105329910839/990058473376077991680000000000000000000"
+        }
+      ],
+      "sourcePins": {
+        "resultKey": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+        "resultBlob": "54eebee7a4fa0286de8d51a042c60ef0f6b2e91c",
+        "hostBlob": "0f550ad7e174866d7b0cdc51df40a572055d9e62",
+        "sourceModelBlob": "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "civilSourceBlob": "e04ac599b93872fc63a5e9ddf4b037a10799c493"
+      },
+      "printedHistoricalTable": {
+        "status": "BLOCKED_UNPROVEN_HISTORICAL_PARTITION"
+      },
+      "limitations": "binary64 conditional common-red candidate; no historical printed-table coordinates, original integer rounding, independent observation or nine roads"
+    }
+  },
+  "cacheReadback": {
+    "id": "jiyuan.solar.frame.bridge.conditional.v1",
+    "preset": "raw",
+    "key": "2293632d2c626ac207ee03dc5bcde28f5b0993da7586587c0c5eb9854fec0559",
+    "resultHash": "97dd21acdda523faf55ef83c776d83e0d8e7389173e4c439c06e4dbfef1954e0",
+    "newNodes": [],
+    "reuseCount": 1,
+    "result": {
+      "scope": "CONDITIONAL_SHARED_RED_CONTINUOUS_FRAMES_ONLY",
+      "CA": 365.25723079561044,
+      "CB": 365.2572,
+      "WA": 2.3112259945130313,
+      "WB": 2.311256790123423,
+      "QA": 91.31430769890261,
+      "QB": 91.3143,
+      "projectionZeroA": 0.22809205984808845,
+      "projectionZeroB": 0.22809502785258928,
+      "winterA": 2.083133934664943,
+      "winterB": 2.0831617622708336,
+      "lastRedBoundary": 354.7572,
+      "tailSlope": 0.9999970670933231,
+      "boundaryMax": 5.684341886080802e-14,
+      "branchMax": 0,
+      "roundTripMax": 2.842170943040401e-14,
+      "globalBoundaryMax": 0.000027018351772767346,
+      "boundaryResiduals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -5.684341886080802e-14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2.842170943040401e-14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "globalBoundaryResiduals": [
+        0,
+        -6.836912476160251e-7,
+        -8.188494646788058e-7,
+        -0.0000010461251918059133,
+        -8.087213458907172e-7,
+        -0.0000014449912697500622,
+        -0.00000218941812590856,
+        -0.000002626810896799725,
+        -0.0000048966424373020345,
+        -0.000006518594290128021,
+        -0.000008511887671147633,
+        -0.000010193444694550635,
+        -0.00001211231901265819,
+        -0.000012167190277523332,
+        -0.000013309749022027972,
+        -0.000015353960151287538,
+        -0.000015477662344665077,
+        -0.000016176862999373043,
+        -0.00001635337193306441,
+        -0.000017589056568567685,
+        -0.00001898910272757348,
+        -0.000020600895879852033,
+        -0.00002186721923180812,
+        -0.000022826770816664066,
+        -0.000024499863172877667,
+        -0.000024975627297862957,
+        -0.000025486438858024485,
+        -0.000027018351772767346,
+        0
+      ],
+      "rows": [
+        {
+          "source": 182.26459253930358,
+          "redA": 182.22594643422812,
+          "redB": 182.22594643422812,
+          "target": 182.26459104290112,
+          "globalControl": 182.2645771721899,
+          "bridgeMinusGlobal": 0.000013870711228491928,
+          "roundTripError": 2.842170943040401e-14,
+          "sourceHost": {
+            "index": 14,
+            "within": 4.747214617986657
+          },
+          "targetHost": {
+            "index": 14,
+            "within": 4.747214778701107
+          },
+          "globalHost": {
+            "index": 14,
+            "within": 4.747200907989878
+          },
+          "rateIndex": 0,
+          "annualRateAllocation": false,
+          "sourceAngleRational": "3176832128788971974928864252979/17429782079610000000000000000"
+        },
+        {
+          "source": 182.26463795546854,
+          "redA": 182.22599664958855,
+          "redB": 182.22599664958855,
+          "target": 182.2646364590676,
+          "globalControl": 182.26462258835105,
+          "bridgeMinusGlobal": 0.000013870716543351591,
+          "roundTripError": -2.842170943040401e-14,
+          "sourceHost": {
+            "index": 14,
+            "within": 4.747260034151623
+          },
+          "targetHost": {
+            "index": 14,
+            "within": 4.747260194867579
+          },
+          "globalHost": {
+            "index": 14,
+            "within": 4.747246324151035
+          },
+          "rateIndex": 0,
+          "annualRateAllocation": true,
+          "sourceAngleRational": "180452649204634756712463147204217383926839/990058473376077991680000000000000000000"
+        },
+        {
+          "source": 182.25881604830363,
+          "redA": 182.21955957806068,
+          "redB": 182.21955957806068,
+          "target": 182.25881455170446,
+          "globalControl": 182.25880068167697,
+          "bridgeMinusGlobal": 0.00001387002748742816,
+          "roundTripError": 0,
+          "sourceHost": {
+            "index": 14,
+            "within": 4.741438126986708
+          },
+          "targetHost": {
+            "index": 14,
+            "within": 4.741438287504451
+          },
+          "globalHost": {
+            "index": 14,
+            "within": 4.7414244174769635
+          },
+          "rateIndex": 1,
+          "annualRateAllocation": false,
+          "sourceAngleRational": "3176731445809657995625413548197/17429782079610000000000000000"
+        },
+        {
+          "source": 182.2588614644686,
+          "redA": 182.21960979271194,
+          "redB": 182.21960979271194,
+          "target": 182.258859967871,
+          "globalControl": 182.25884609783813,
+          "bridgeMinusGlobal": 0.000013870032859131243,
+          "roundTripError": 0,
+          "sourceHost": {
+            "index": 14,
+            "within": 4.7414835431516735
+          },
+          "targetHost": {
+            "index": 14,
+            "within": 4.74148370367098
+          },
+          "globalHost": {
+            "index": 14,
+            "within": 4.741469833638121
+          },
+          "rateIndex": 1,
+          "annualRateAllocation": true,
+          "sourceAngleRational": "180446930140773874292050779497105329910839/990058473376077991680000000000000000000"
+        }
+      ],
+      "sourcePins": {
+        "resultKey": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+        "resultBlob": "54eebee7a4fa0286de8d51a042c60ef0f6b2e91c",
+        "hostBlob": "0f550ad7e174866d7b0cdc51df40a572055d9e62",
+        "sourceModelBlob": "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "civilSourceBlob": "e04ac599b93872fc63a5e9ddf4b037a10799c493"
+      },
+      "printedHistoricalTable": {
+        "status": "BLOCKED_UNPROVEN_HISTORICAL_PARTITION"
+      },
+      "limitations": "binary64 conditional common-red candidate; no historical printed-table coordinates, original integer rounding, independent observation or nine roads"
+    }
+  }
+}

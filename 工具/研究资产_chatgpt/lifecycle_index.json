@@ -38,7 +38,8 @@
     "jiyuan.moon.joint-rounding-complete-table": "jiyuan.moon.joint-rounding-complete-table@1",
     "jiyuan.node.anchor.conditional-regression": "jiyuan.node.anchor.conditional-regression@1",
     "jiyuan.solar.event.anchor.conditional-regression": "jiyuan.solar.event.anchor.conditional-regression@1",
-    "jiyuan.solar.historical.civil.slice.conditional-date": "jiyuan.solar.historical.civil.slice.conditional-date@1"
+    "jiyuan.solar.historical.civil.slice.conditional-date": "jiyuan.solar.historical.civil.slice.conditional-date@1",
+    "jiyuan.solar.frame.bridge.conditional.four-point": "jiyuan.solar.frame.bridge.conditional.four-point@1"
   },
   "stale": {},
   "resultOwners": {
@@ -58,6 +59,12 @@
       "hash": "203f181ca9ba42b622a84df5f1b38d58e742f7fc52cf65bb719bb02cc5a60a94",
       "events": [
         "jiyuan.solar.historical.civil.slice.conditional-date@1"
+      ]
+    },
+    "2293632d2c626ac207ee03dc5bcde28f5b0993da7586587c0c5eb9854fec0559": {
+      "hash": "97dd21acdda523faf55ef83c776d83e0d8e7389173e4c439c06e4dbfef1954e0",
+      "events": [
+        "jiyuan.solar.frame.bridge.conditional.four-point@1"
       ]
     }
   },
@@ -758,6 +765,27 @@
         "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/status-handoff.md"
       ],
       "dependsOn": []
+    },
+    {
+      "id": "jiyuan.solar.frame.bridge.conditional.four-point@1",
+      "status": "SUPPORTED",
+      "statement": "已存四个太阳点在共同赤道边界条件下连续双环转换、宿标签保持与逆回取通过",
+      "scope": "单一历史日期既存四点，条件连续框架，不证明刊表或真实物理同点",
+      "levels": [
+        "E1"
+      ],
+      "round": "GZ586",
+      "artifacts": [
+        "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/preflight.json",
+        "原始证据/GZ586_连续双环逆变换注册与合成验收_chatgpt.md",
+        "工具/研究资产_chatgpt/jiyuan_solar_frame_bridge_v1.mjs",
+        "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/report.json",
+        "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/status-handoff.md",
+        "工具/研究资产_chatgpt/publications/continuous-bridge-20261204/status-handoff.md"
+      ],
+      "dependsOn": [
+        "jiyuan.solar.historical.civil.slice.conditional-date@1"
+      ]
     }
   ]
 }

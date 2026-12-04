@@ -1,0 +1,523 @@
+{
+  "schema": 1,
+  "status": "SEARCH_COMPLETE_NOT_AUTHORIZED",
+  "head": "c4e8df0687746955194caaaed36c81a70e1e69a3",
+  "plan": {
+    "schema": 1,
+    "request": {
+      "operator": "jiyuan.solar.frame.bridge.conditional.v1",
+      "preset": "raw",
+      "params": {},
+      "input": {
+        "jiyuanSolarFrameBridge": {
+          "frame": "jiyuan.S79.continuous.exact_to_C0.shared_red_conditional",
+          "year": 1135,
+          "resultKey": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+          "resultBlob": "54eebee7a4fa0286de8d51a042c60ef0f6b2e91c",
+          "hostBlob": "0f550ad7e174866d7b0cdc51df40a572055d9e62",
+          "sourceModelBlob": "48a120009c145eea5a95273f73d4c1257ec5b712",
+          "civilSourceBlob": "e04ac599b93872fc63a5e9ddf4b037a10799c493",
+          "eventRows": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mode": "common_red_piecewise_last_host_vs_global_angle_control",
+          "printedTablePolicy": "BLOCKED_UNPROVEN_HISTORICAL_PARTITION"
+        }
+      }
+    },
+    "keywords": [
+      "GZ586_纪元连续双环",
+      "GZ586_刊环连续模型",
+      "GZ585_两日太阳有理切片",
+      "jiyuan.solar.frame.bridge.conditional.v1",
+      "GZ531_岁周岁差恒等",
+      "GZ448_黄赤全表"
+    ],
+    "delta": "只在已存四个太阳点上检验两套连续模型的有条件同赤道潜变量坐标桥，比较统一物理角归一反事实；不复算日躔、定朔、年度宿表，不输出刊载历史坐标或九道。",
+    "scope": "先机械固定HEAD精确查重与语义审核。若已有同合同REUSE；若确缺，冻结共同赤道斗初及同宿边界假设，利用GZ531逆术、GZ448/GZ585投影，末宿余量仅在箕宿线性映射，比较全周等比例对照。显式记录F_C、F_0、零点、分段边界、共同赤道潜变量、逆向恢复、28宿边界保持条件；验证映射不能把宽度近似或逆回转当独立历史证据。仅四个已存S，必要合成边界QA；禁止生产历史原整数、刊表坐标、其他日期或L488。若不能确认输入合同或已有算法则复用/阻塞终结。",
+    "reused": [
+      "GZ585 b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+      "GZ448 0f550ad7e174866d7b0cdc51df40a572055d9e62",
+      "GZ531 cf3b04d62fe05187eba5797b9eb48b53f3077a30",
+      "GZ532 e04ac599b93872fc63a5e9ddf4b037a10799c493",
+      "GZ449 fc8c243fbebf32ad9aa182792462ab68d1f677ed"
+    ],
+    "disposition": "NEW",
+    "note": "Search-only draft, proposed operator unregistered, not authorization. Prefer existing inversion, no historical angular output yet."
+  },
+  "planHash": "e210c04f770865140e0c4aef11aefeb12417e17bdb689b4115867cf8ef1d80ef",
+  "matches": [
+    {
+      "keyword": "GZ586_纪元连续双环",
+      "paths": [
+        "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
+        "凭证/研究资产迁移接续_chatgpt.md",
+        "原始证据/GZ586_刊环连续模型与刊表分层及坐标桥合同_chatgpt.md",
+        "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json",
+        "工具/研究资产_chatgpt/migration_status.json",
+        "研究整理/GZ586_状态与日志增量_chatgpt.md"
+      ]
+    },
+    {
+      "keyword": "GZ586_刊环连续模型",
+      "paths": [
+        "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
+        "凭证/研究资产迁移接续_chatgpt.md",
+        "原始证据/GZ586_刊环连续模型与刊表分层及坐标桥合同_chatgpt.md",
+        "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json",
+        "研究整理/GZ586_状态与日志增量_chatgpt.md"
+      ]
+    },
+    {
+      "keyword": "GZ585_两日太阳有理切片",
+      "paths": [
+        "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
+        "凭证/研究资产迁移接续_chatgpt.md",
+        "原始证据/GZ585_两日太阳有理切片合成QA_chatgpt.json",
+        "原始证据/GZ585_两日太阳有理切片注册及合成验收_chatgpt.md",
+        "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json",
+        "工具/研究资产_chatgpt/lifecycle_events.json",
+        "工具/研究资产_chatgpt/lifecycle_index.json",
+        "研究整理/GZ585_状态与日志增量_chatgpt.md"
+      ]
+    },
+    {
+      "keyword": "jiyuan.solar.frame.bridge.conditional.v1",
+      "paths": [
+        "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
+        "凭证/研究资产迁移接续_chatgpt.md",
+        "原始证据/GZ586_刊环连续模型与刊表分层及坐标桥合同_chatgpt.md",
+        "原始证据/GZ586_连续双环逆变换注册与合成验收_chatgpt.md",
+        "工具/研究资产_chatgpt/full_repo_acceptance.mjs",
+        "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json",
+        "工具/研究资产_chatgpt/migration_status.json",
+        "工具/研究资产_chatgpt/operators_v2.mjs",
+        "工具/研究资产_chatgpt/registry.json",
+        "研究整理/GZ586_状态与日志增量_chatgpt.md"
+      ]
+    },
+    {
+      "keyword": "GZ531_岁周岁差恒等",
+      "paths": [
+        "凭证/GZ531转GZ532_精确尺度合同及五星绝对宿度_chatgpt.md",
+        "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
+        "实验/GZ531_岁周岁差恒等及全周接缝_chatgpt.py",
+        "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json",
+        "工具/研究资产_chatgpt/inventory/实验.json",
+        "工具/研究资产_chatgpt/registry.json",
+        "研究整理/GZ531_岁周宿度尺度精确恒等及跨宿反证_chatgpt.md"
+      ]
+    },
+    {
+      "keyword": "GZ448_黄赤全表",
+      "paths": [
+        "凭证/GZ448转GZ449_历策步长与宫界反推宿宽_chatgpt.md",
+        "凭证/GZ585_纪元1135定朔太阳两日输入精确请求草案_chatgpt.json",
+        "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
+        "实验/GZ448_黄赤全表与宫界实际输出_chatgpt.json",
+        "实验/GZ448_黄赤全表与宫界精度诊断_chatgpt.js",
+        "工具/研究资产_chatgpt/existing_data_index.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b002.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b003.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b004.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b005.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b006.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b007.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b008.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b009.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b010.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b011.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b012.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b013.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b014.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b015.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b016.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b017.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b018.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b019.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b020.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b021.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b022.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b023.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v16.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v17.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v18.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v19.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v20.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v21.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v22.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v23.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v24.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v25.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v26.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v27.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v28.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v29.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v30.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v31.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v32.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v33.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v34.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v35.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v36.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v37.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v38.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v39.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v40.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v41.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v42.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v43.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v44.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v45.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v46.json",
+        "工具/研究资产_chatgpt/inventory/GZ585_exact_review_dec1e25d.json",
+        "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json",
+        "工具/研究资产_chatgpt/inventory/实验.json",
+        "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/preflight.json",
+        "工具/研究资产_chatgpt/registry.json",
+        "研究整理/GZ448_黄道全表留出与宫界参数异层_chatgpt.md"
+      ]
+    }
+  ],
+  "reviews": {
+    "凭证/GZ448转GZ449_历策步长与宫界反推宿宽_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: GZ448 handoff: 1106/1135 width model and rounding counterexample; points to stored table, not daily B/r. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "凭证/GZ531转GZ532_精确尺度合同及五星绝对宿度_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "GZ531 previous round trip and scale candidates; no composed exact-to-C0 bridge for four stored points."
+    },
+    "凭证/GZ585_纪元1135定朔太阳两日输入精确请求草案_chatgpt.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Exact current UNDECIDED draft, source pins and bounded two-day request; no result. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json": {
+      "disposition": "RELATED",
+      "reason": "Exact UNDECIDED request, proposed contract only."
+    },
+    "凭证/研究资产迁移接续_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "Read latest handoff: registered conditional bridge and synthetic QA; no historical bridge result."
+    },
+    "原始证据/GZ585_两日太阳有理切片合成QA_chatgpt.json": {
+      "disposition": "RELATED",
+      "reason": "Synthetic civil slice QA, not bridge."
+    },
+    "原始证据/GZ585_两日太阳有理切片注册及合成验收_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "Civil source QA only; printed frame explicitly blocked."
+    },
+    "原始证据/GZ586_刊环连续模型与刊表分层及坐标桥合同_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "Static stored width difference and symbolic T; no historical coordinate evaluation."
+    },
+    "原始证据/GZ586_连续双环逆变换注册与合成验收_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "Read source migration and synthetic QA note; no historical execution."
+    },
+    "实验/GZ448_黄赤全表与宫界实际输出_chatgpt.json": {
+      "disposition": "REUSE",
+      "reason": "REUSE stored 1135 continuous C0 widths and W0; not a computed bridge."
+    },
+    "实验/GZ448_黄赤全表与宫界精度诊断_chatgpt.js": {
+      "disposition": "REUSE",
+      "reason": "REUSE forward projection and C0 convention; no inverse A/B composition."
+    },
+    "实验/GZ531_岁周岁差恒等及全周接缝_chatgpt.py": {
+      "disposition": "REUSE",
+      "reason": "REUSE GZ531 inverse and forward folded quadrant formula, C4 model; same-frame tests, not composed A/B bridge."
+    },
+    "工具/研究资产_chatgpt/existing_data_index.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Data index points to GZ448 output blob, candidate metadata only. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/full_repo_acceptance.mjs": {
+      "disposition": "RELATED",
+      "reason": "Read source acceptance and successful CI; only synthetic bridge QA and search."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: GZ583 old search inventory references GZ448 source/output, not a new result. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b002.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b003.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b004.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b005.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b006.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b007.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b008.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b009.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b010.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b011.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b012.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b013.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b014.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b015.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b016.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b017.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b018.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b019.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b020.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b021.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b022.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b023.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v16.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v17.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v18.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v19.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v20.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v21.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v22.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v23.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v24.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v25.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v26.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v27.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v28.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v29.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v30.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v31.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v32.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v33.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v34.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v35.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v36.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v37.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v38.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v39.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v40.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v41.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v42.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v43.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v44.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v45.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v46.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ585_exact_review_dec1e25d.json": {
+      "disposition": "RELATED",
+      "reason": "Old review references GZ448 and prior ledgers, no stored bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json": {
+      "disposition": "RELATED",
+      "reason": "Read prior 78-item semantic ledger; no executed historical bridge."
+    },
+    "工具/研究资产_chatgpt/inventory/实验.json": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: Experiment inventory entries point to old GZ448/530/532 objects; path/blob index only. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "工具/研究资产_chatgpt/lifecycle_events.json": {
+      "disposition": "RELATED",
+      "reason": "39 events; matching field $.38.artifacts.1.path is GZ585 source QA; no bridge event."
+    },
+    "工具/研究资产_chatgpt/lifecycle_index.json": {
+      "disposition": "RELATED",
+      "reason": "Matching $.events.38.artifacts.1 is GZ585 source QA; derived index not new calculation."
+    },
+    "工具/研究资产_chatgpt/migration_status.json": {
+      "disposition": "RELATED",
+      "reason": "Read active unchanged UNDECIDED request and registered-not-authorized state."
+    },
+    "工具/研究资产_chatgpt/operators_v2.mjs": {
+      "disposition": "RELATED",
+      "reason": "Read registration and frozen input key; no saved historical result."
+    },
+    "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/preflight.json": {
+      "disposition": "RELATED",
+      "reason": "GZ585 authorized only civil slice; not bridge authorization."
+    },
+    "工具/研究资产_chatgpt/registry.json": {
+      "disposition": "RELATED",
+      "reason": "Read registered bridge source pins, cache zero; old results unchanged."
+    },
+    "研究整理/GZ448_黄道全表留出与宫界参数异层_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "Same object, reconsidered for GZ586: GZ448 report: 27/28 candidate table, room mismatch, not daily civil data. It is a source/metadata or prior single-frame result, not a saved common-red bridge."
+    },
+    "研究整理/GZ531_岁周宿度尺度精确恒等及跨宿反证_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "GZ531 C4/scale/tail internal inverse and cross-host counterexamples; no common-red A/B composition on 1135 points."
+    },
+    "研究整理/GZ585_状态与日志增量_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "Civil slice published, historical printed frame remains blocked."
+    },
+    "研究整理/GZ586_状态与日志增量_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "Read state increment: synthetic QA only, not authorized historical run."
+    }
+  },
+  "decision": {
+    "fromPlanHash": "0284ce1a9a56bd1bf619db22d740b086259b0daeee4d647b8b54fad9aee4e036",
+    "head": "c4e8df0687746955194caaaed36c81a70e1e69a3",
+    "disposition": "NEW",
+    "reason": "精确范围内未有同合同共同赤道双环桥；仅四个已存太阳点的条件转换及逆回取，不重算历日或历史日躔，史籍刊表保持阻塞。"
+  }
+}
