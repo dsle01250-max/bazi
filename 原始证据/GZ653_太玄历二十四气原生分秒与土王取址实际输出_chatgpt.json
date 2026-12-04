@@ -1,0 +1,1428 @@
+{
+  "scope": "Integer reproduction of received Taixuan calendar at zero winter-solstice offset, not observed dates. Source electronic table ambiguous rows retained separately; residual diagnostic of literal parsed rows only; +33 is an observed pattern not established counting convention. Seasonal soil overlay is independent proportional test, not Taixuan native soil assignment.",
+  "checks": 16,
+  "constants": {
+    "D": 2592,
+    "Q": 39447,
+    "H": 11664,
+    "P": 1296,
+    "Y": 946728
+  },
+  "generated": [
+    {
+      "term": "冬至",
+      "j": 0,
+      "head": 1,
+      "name": "中",
+      "praise": 1,
+      "f": 0,
+      "s": 0,
+      "t": 0,
+      "k": 0,
+      "day": 0
+    },
+    {
+      "term": "小寒",
+      "j": 1,
+      "head": 4,
+      "name": "闲",
+      "praise": 4,
+      "f": 17,
+      "s": 23,
+      "t": 39447,
+      "k": 30,
+      "day": 15.21875
+    },
+    {
+      "term": "大寒",
+      "j": 2,
+      "head": 7,
+      "name": "上",
+      "praise": 7,
+      "f": 35,
+      "s": 14,
+      "t": 78894,
+      "k": 60,
+      "day": 30.4375
+    },
+    {
+      "term": "立春",
+      "j": 3,
+      "head": 11,
+      "name": "差",
+      "praise": 2,
+      "f": 12,
+      "s": 21,
+      "t": 118341,
+      "k": 91,
+      "day": 45.65625
+    },
+    {
+      "term": "雨水",
+      "j": 4,
+      "head": 14,
+      "name": "锐",
+      "praise": 5,
+      "f": 30,
+      "s": 12,
+      "t": 157788,
+      "k": 121,
+      "day": 60.875
+    },
+    {
+      "term": "惊蛰",
+      "j": 5,
+      "head": 17,
+      "name": "䎡",
+      "praise": 9,
+      "f": 7,
+      "s": 19,
+      "t": 197235,
+      "k": 152,
+      "day": 76.09375
+    },
+    {
+      "term": "春分",
+      "j": 6,
+      "head": 21,
+      "name": "释",
+      "praise": 3,
+      "f": 25,
+      "s": 10,
+      "t": 236682,
+      "k": 182,
+      "day": 91.3125
+    },
+    {
+      "term": "清明",
+      "j": 7,
+      "head": 24,
+      "name": "乐",
+      "praise": 7,
+      "f": 2,
+      "s": 17,
+      "t": 276129,
+      "k": 213,
+      "day": 106.53125
+    },
+    {
+      "term": "谷雨",
+      "j": 8,
+      "head": 28,
+      "name": "更",
+      "praise": 1,
+      "f": 20,
+      "s": 8,
+      "t": 315576,
+      "k": 243,
+      "day": 121.75
+    },
+    {
+      "term": "立夏",
+      "j": 9,
+      "head": 31,
+      "name": "装",
+      "praise": 4,
+      "f": 37,
+      "s": 31,
+      "t": 355023,
+      "k": 273,
+      "day": 136.96875
+    },
+    {
+      "term": "小满",
+      "j": 10,
+      "head": 34,
+      "name": "亲",
+      "praise": 8,
+      "f": 15,
+      "s": 6,
+      "t": 394470,
+      "k": 304,
+      "day": 152.1875
+    },
+    {
+      "term": "芒种",
+      "j": 11,
+      "head": 38,
+      "name": "盛",
+      "praise": 2,
+      "f": 32,
+      "s": 29,
+      "t": 433917,
+      "k": 334,
+      "day": 167.40625
+    },
+    {
+      "term": "夏至",
+      "j": 12,
+      "head": 41,
+      "name": "应",
+      "praise": 6,
+      "f": 10,
+      "s": 4,
+      "t": 473364,
+      "k": 365,
+      "day": 182.625
+    },
+    {
+      "term": "小暑",
+      "j": 13,
+      "head": 44,
+      "name": "灶",
+      "praise": 9,
+      "f": 27,
+      "s": 27,
+      "t": 512811,
+      "k": 395,
+      "day": 197.84375
+    },
+    {
+      "term": "大暑",
+      "j": 14,
+      "head": 48,
+      "name": "礼",
+      "praise": 4,
+      "f": 5,
+      "s": 2,
+      "t": 552258,
+      "k": 426,
+      "day": 213.0625
+    },
+    {
+      "term": "立秋",
+      "j": 15,
+      "head": 51,
+      "name": "常",
+      "praise": 7,
+      "f": 22,
+      "s": 25,
+      "t": 591705,
+      "k": 456,
+      "day": 228.28125
+    },
+    {
+      "term": "处暑",
+      "j": 16,
+      "head": 55,
+      "name": "减",
+      "praise": 2,
+      "f": 0,
+      "s": 0,
+      "t": 631152,
+      "k": 487,
+      "day": 243.5
+    },
+    {
+      "term": "白露",
+      "j": 17,
+      "head": 58,
+      "name": "翕",
+      "praise": 5,
+      "f": 17,
+      "s": 23,
+      "t": 670599,
+      "k": 517,
+      "day": 258.71875
+    },
+    {
+      "term": "秋分",
+      "j": 18,
+      "head": 61,
+      "name": "饰",
+      "praise": 8,
+      "f": 35,
+      "s": 14,
+      "t": 710046,
+      "k": 547,
+      "day": 273.9375
+    },
+    {
+      "term": "寒露",
+      "j": 19,
+      "head": 65,
+      "name": "内",
+      "praise": 3,
+      "f": 12,
+      "s": 21,
+      "t": 749493,
+      "k": 578,
+      "day": 289.15625
+    },
+    {
+      "term": "霜降",
+      "j": 20,
+      "head": 68,
+      "name": "瞢",
+      "praise": 6,
+      "f": 30,
+      "s": 12,
+      "t": 788940,
+      "k": 608,
+      "day": 304.375
+    },
+    {
+      "term": "立冬",
+      "j": 21,
+      "head": 72,
+      "name": "坚",
+      "praise": 1,
+      "f": 7,
+      "s": 19,
+      "t": 828387,
+      "k": 639,
+      "day": 319.59375
+    },
+    {
+      "term": "小雪",
+      "j": 22,
+      "head": 75,
+      "name": "失",
+      "praise": 4,
+      "f": 25,
+      "s": 10,
+      "t": 867834,
+      "k": 669,
+      "day": 334.8125
+    },
+    {
+      "term": "大雪",
+      "j": 23,
+      "head": 78,
+      "name": "将",
+      "praise": 8,
+      "f": 2,
+      "s": 17,
+      "t": 907281,
+      "k": 700,
+      "day": 350.03125
+    }
+  ],
+  "literal": [
+    [
+      0,
+      "冬至",
+      "中",
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      "小寒",
+      "闲",
+      4,
+      18,
+      24
+    ],
+    [
+      2,
+      "大寒",
+      "上",
+      7,
+      36,
+      15
+    ],
+    [
+      3,
+      "立春",
+      "差",
+      null,
+      null,
+      null,
+      "三十三，二十二"
+    ],
+    [
+      4,
+      "惊蛰",
+      "锐",
+      5,
+      31,
+      13
+    ],
+    [
+      5,
+      "雨水",
+      "䎡",
+      null,
+      null,
+      null,
+      "一，奎，九八，二十"
+    ],
+    [
+      6,
+      "春分",
+      "释",
+      3,
+      26,
+      11
+    ],
+    [
+      7,
+      "谷雨",
+      "乐",
+      null,
+      null,
+      null,
+      "七三，十八"
+    ],
+    [
+      8,
+      "清明",
+      "更",
+      1,
+      20,
+      9
+    ],
+    [
+      9,
+      "立夏",
+      "装",
+      4,
+      38,
+      32
+    ],
+    [
+      10,
+      "小满",
+      "亲",
+      null,
+      null,
+      null,
+      "八，井，八十六，七"
+    ],
+    [
+      11,
+      "芒种",
+      "盛",
+      null,
+      null,
+      null,
+      "二，三＋三，三+"
+    ],
+    [
+      12,
+      "夏至",
+      "应",
+      null,
+      null,
+      null,
+      "六十八，五"
+    ],
+    [
+      13,
+      "小暑",
+      "灶",
+      9,
+      28,
+      28
+    ],
+    [
+      14,
+      "大暑",
+      "礼",
+      4,
+      6,
+      3
+    ],
+    [
+      15,
+      "立秋",
+      "常",
+      7,
+      23,
+      26
+    ],
+    [
+      16,
+      "处暑",
+      "减",
+      1,
+      41,
+      17
+    ],
+    [
+      17,
+      "白露",
+      "翕",
+      null,
+      null,
+      null,
+      "五十八；二十四"
+    ],
+    [
+      18,
+      "秋分",
+      "饰",
+      8,
+      36,
+      15
+    ],
+    [
+      19,
+      "寒露",
+      "内",
+      3,
+      13,
+      22
+    ],
+    [
+      20,
+      "霜降",
+      "瞢",
+      6,
+      31,
+      13
+    ],
+    [
+      21,
+      "立冬",
+      "坚",
+      1,
+      8,
+      20
+    ],
+    [
+      22,
+      "小雪",
+      "失",
+      4,
+      26,
+      11
+    ],
+    [
+      23,
+      "大雪",
+      "将",
+      null,
+      null,
+      null,
+      "八，三十八"
+    ]
+  ],
+  "comparisons": [
+    {
+      "j": 0,
+      "label": "冬至",
+      "expectedTerm": "冬至",
+      "name": "中",
+      "headMatch": true,
+      "p": 1,
+      "f": 0,
+      "s": 0,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 0,
+      "expected": {
+        "term": "冬至",
+        "j": 0,
+        "head": 1,
+        "name": "中",
+        "praise": 1,
+        "f": 0,
+        "s": 0,
+        "t": 0,
+        "k": 0,
+        "day": 0
+      }
+    },
+    {
+      "j": 1,
+      "label": "小寒",
+      "expectedTerm": "小寒",
+      "name": "闲",
+      "headMatch": true,
+      "p": 4,
+      "f": 18,
+      "s": 24,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "小寒",
+        "j": 1,
+        "head": 4,
+        "name": "闲",
+        "praise": 4,
+        "f": 17,
+        "s": 23,
+        "t": 39447,
+        "k": 30,
+        "day": 15.21875
+      }
+    },
+    {
+      "j": 2,
+      "label": "大寒",
+      "expectedTerm": "大寒",
+      "name": "上",
+      "headMatch": true,
+      "p": 7,
+      "f": 36,
+      "s": 15,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "大寒",
+        "j": 2,
+        "head": 7,
+        "name": "上",
+        "praise": 7,
+        "f": 35,
+        "s": 14,
+        "t": 78894,
+        "k": 60,
+        "day": 30.4375
+      }
+    },
+    {
+      "j": 3,
+      "label": "立春",
+      "expectedTerm": "立春",
+      "name": "差",
+      "headMatch": true,
+      "p": null,
+      "f": null,
+      "s": null,
+      "raw": "三十三，二十二",
+      "readable": false,
+      "termMatch": true,
+      "rawResidualTicks": null,
+      "expected": {
+        "term": "立春",
+        "j": 3,
+        "head": 11,
+        "name": "差",
+        "praise": 2,
+        "f": 12,
+        "s": 21,
+        "t": 118341,
+        "k": 91,
+        "day": 45.65625
+      }
+    },
+    {
+      "j": 4,
+      "label": "惊蛰",
+      "expectedTerm": "雨水",
+      "name": "锐",
+      "headMatch": true,
+      "p": 5,
+      "f": 31,
+      "s": 13,
+      "raw": null,
+      "readable": true,
+      "termMatch": false,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "雨水",
+        "j": 4,
+        "head": 14,
+        "name": "锐",
+        "praise": 5,
+        "f": 30,
+        "s": 12,
+        "t": 157788,
+        "k": 121,
+        "day": 60.875
+      }
+    },
+    {
+      "j": 5,
+      "label": "雨水",
+      "expectedTerm": "惊蛰",
+      "name": "䎡",
+      "headMatch": true,
+      "p": null,
+      "f": null,
+      "s": null,
+      "raw": "一，奎，九八，二十",
+      "readable": false,
+      "termMatch": false,
+      "rawResidualTicks": null,
+      "expected": {
+        "term": "惊蛰",
+        "j": 5,
+        "head": 17,
+        "name": "䎡",
+        "praise": 9,
+        "f": 7,
+        "s": 19,
+        "t": 197235,
+        "k": 152,
+        "day": 76.09375
+      }
+    },
+    {
+      "j": 6,
+      "label": "春分",
+      "expectedTerm": "春分",
+      "name": "释",
+      "headMatch": true,
+      "p": 3,
+      "f": 26,
+      "s": 11,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "春分",
+        "j": 6,
+        "head": 21,
+        "name": "释",
+        "praise": 3,
+        "f": 25,
+        "s": 10,
+        "t": 236682,
+        "k": 182,
+        "day": 91.3125
+      }
+    },
+    {
+      "j": 7,
+      "label": "谷雨",
+      "expectedTerm": "清明",
+      "name": "乐",
+      "headMatch": true,
+      "p": null,
+      "f": null,
+      "s": null,
+      "raw": "七三，十八",
+      "readable": false,
+      "termMatch": false,
+      "rawResidualTicks": null,
+      "expected": {
+        "term": "清明",
+        "j": 7,
+        "head": 24,
+        "name": "乐",
+        "praise": 7,
+        "f": 2,
+        "s": 17,
+        "t": 276129,
+        "k": 213,
+        "day": 106.53125
+      }
+    },
+    {
+      "j": 8,
+      "label": "清明",
+      "expectedTerm": "谷雨",
+      "name": "更",
+      "headMatch": true,
+      "p": 1,
+      "f": 20,
+      "s": 9,
+      "raw": null,
+      "readable": true,
+      "termMatch": false,
+      "rawResidualTicks": 1,
+      "expected": {
+        "term": "谷雨",
+        "j": 8,
+        "head": 28,
+        "name": "更",
+        "praise": 1,
+        "f": 20,
+        "s": 8,
+        "t": 315576,
+        "k": 243,
+        "day": 121.75
+      }
+    },
+    {
+      "j": 9,
+      "label": "立夏",
+      "expectedTerm": "立夏",
+      "name": "装",
+      "headMatch": true,
+      "p": 4,
+      "f": 38,
+      "s": 32,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "立夏",
+        "j": 9,
+        "head": 31,
+        "name": "装",
+        "praise": 4,
+        "f": 37,
+        "s": 31,
+        "t": 355023,
+        "k": 273,
+        "day": 136.96875
+      }
+    },
+    {
+      "j": 10,
+      "label": "小满",
+      "expectedTerm": "小满",
+      "name": "亲",
+      "headMatch": true,
+      "p": null,
+      "f": null,
+      "s": null,
+      "raw": "八，井，八十六，七",
+      "readable": false,
+      "termMatch": true,
+      "rawResidualTicks": null,
+      "expected": {
+        "term": "小满",
+        "j": 10,
+        "head": 34,
+        "name": "亲",
+        "praise": 8,
+        "f": 15,
+        "s": 6,
+        "t": 394470,
+        "k": 304,
+        "day": 152.1875
+      }
+    },
+    {
+      "j": 11,
+      "label": "芒种",
+      "expectedTerm": "芒种",
+      "name": "盛",
+      "headMatch": true,
+      "p": null,
+      "f": null,
+      "s": null,
+      "raw": "二，三＋三，三+",
+      "readable": false,
+      "termMatch": true,
+      "rawResidualTicks": null,
+      "expected": {
+        "term": "芒种",
+        "j": 11,
+        "head": 38,
+        "name": "盛",
+        "praise": 2,
+        "f": 32,
+        "s": 29,
+        "t": 433917,
+        "k": 334,
+        "day": 167.40625
+      }
+    },
+    {
+      "j": 12,
+      "label": "夏至",
+      "expectedTerm": "夏至",
+      "name": "应",
+      "headMatch": true,
+      "p": null,
+      "f": null,
+      "s": null,
+      "raw": "六十八，五",
+      "readable": false,
+      "termMatch": true,
+      "rawResidualTicks": null,
+      "expected": {
+        "term": "夏至",
+        "j": 12,
+        "head": 41,
+        "name": "应",
+        "praise": 6,
+        "f": 10,
+        "s": 4,
+        "t": 473364,
+        "k": 365,
+        "day": 182.625
+      }
+    },
+    {
+      "j": 13,
+      "label": "小暑",
+      "expectedTerm": "小暑",
+      "name": "灶",
+      "headMatch": true,
+      "p": 9,
+      "f": 28,
+      "s": 28,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "小暑",
+        "j": 13,
+        "head": 44,
+        "name": "灶",
+        "praise": 9,
+        "f": 27,
+        "s": 27,
+        "t": 512811,
+        "k": 395,
+        "day": 197.84375
+      }
+    },
+    {
+      "j": 14,
+      "label": "大暑",
+      "expectedTerm": "大暑",
+      "name": "礼",
+      "headMatch": true,
+      "p": 4,
+      "f": 6,
+      "s": 3,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "大暑",
+        "j": 14,
+        "head": 48,
+        "name": "礼",
+        "praise": 4,
+        "f": 5,
+        "s": 2,
+        "t": 552258,
+        "k": 426,
+        "day": 213.0625
+      }
+    },
+    {
+      "j": 15,
+      "label": "立秋",
+      "expectedTerm": "立秋",
+      "name": "常",
+      "headMatch": true,
+      "p": 7,
+      "f": 23,
+      "s": 26,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "立秋",
+        "j": 15,
+        "head": 51,
+        "name": "常",
+        "praise": 7,
+        "f": 22,
+        "s": 25,
+        "t": 591705,
+        "k": 456,
+        "day": 228.28125
+      }
+    },
+    {
+      "j": 16,
+      "label": "处暑",
+      "expectedTerm": "处暑",
+      "name": "减",
+      "headMatch": true,
+      "p": 1,
+      "f": 41,
+      "s": 17,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "处暑",
+        "j": 16,
+        "head": 55,
+        "name": "减",
+        "praise": 2,
+        "f": 0,
+        "s": 0,
+        "t": 631152,
+        "k": 487,
+        "day": 243.5
+      }
+    },
+    {
+      "j": 17,
+      "label": "白露",
+      "expectedTerm": "白露",
+      "name": "翕",
+      "headMatch": true,
+      "p": null,
+      "f": null,
+      "s": null,
+      "raw": "五十八；二十四",
+      "readable": false,
+      "termMatch": true,
+      "rawResidualTicks": null,
+      "expected": {
+        "term": "白露",
+        "j": 17,
+        "head": 58,
+        "name": "翕",
+        "praise": 5,
+        "f": 17,
+        "s": 23,
+        "t": 670599,
+        "k": 517,
+        "day": 258.71875
+      }
+    },
+    {
+      "j": 18,
+      "label": "秋分",
+      "expectedTerm": "秋分",
+      "name": "饰",
+      "headMatch": true,
+      "p": 8,
+      "f": 36,
+      "s": 15,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "秋分",
+        "j": 18,
+        "head": 61,
+        "name": "饰",
+        "praise": 8,
+        "f": 35,
+        "s": 14,
+        "t": 710046,
+        "k": 547,
+        "day": 273.9375
+      }
+    },
+    {
+      "j": 19,
+      "label": "寒露",
+      "expectedTerm": "寒露",
+      "name": "内",
+      "headMatch": true,
+      "p": 3,
+      "f": 13,
+      "s": 22,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "寒露",
+        "j": 19,
+        "head": 65,
+        "name": "内",
+        "praise": 3,
+        "f": 12,
+        "s": 21,
+        "t": 749493,
+        "k": 578,
+        "day": 289.15625
+      }
+    },
+    {
+      "j": 20,
+      "label": "霜降",
+      "expectedTerm": "霜降",
+      "name": "瞢",
+      "headMatch": true,
+      "p": 6,
+      "f": 31,
+      "s": 13,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "霜降",
+        "j": 20,
+        "head": 68,
+        "name": "瞢",
+        "praise": 6,
+        "f": 30,
+        "s": 12,
+        "t": 788940,
+        "k": 608,
+        "day": 304.375
+      }
+    },
+    {
+      "j": 21,
+      "label": "立冬",
+      "expectedTerm": "立冬",
+      "name": "坚",
+      "headMatch": true,
+      "p": 1,
+      "f": 8,
+      "s": 20,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "立冬",
+        "j": 21,
+        "head": 72,
+        "name": "坚",
+        "praise": 1,
+        "f": 7,
+        "s": 19,
+        "t": 828387,
+        "k": 639,
+        "day": 319.59375
+      }
+    },
+    {
+      "j": 22,
+      "label": "小雪",
+      "expectedTerm": "小雪",
+      "name": "失",
+      "headMatch": true,
+      "p": 4,
+      "f": 26,
+      "s": 11,
+      "raw": null,
+      "readable": true,
+      "termMatch": true,
+      "rawResidualTicks": 33,
+      "expected": {
+        "term": "小雪",
+        "j": 22,
+        "head": 75,
+        "name": "失",
+        "praise": 4,
+        "f": 25,
+        "s": 10,
+        "t": 867834,
+        "k": 669,
+        "day": 334.8125
+      }
+    },
+    {
+      "j": 23,
+      "label": "大雪",
+      "expectedTerm": "大雪",
+      "name": "将",
+      "headMatch": true,
+      "p": null,
+      "f": null,
+      "s": null,
+      "raw": "八，三十八",
+      "readable": false,
+      "termMatch": true,
+      "rawResidualTicks": null,
+      "expected": {
+        "term": "大雪",
+        "j": 23,
+        "head": 78,
+        "name": "将",
+        "praise": 8,
+        "f": 2,
+        "s": 17,
+        "t": 907281,
+        "k": 700,
+        "day": 350.03125
+      }
+    }
+  ],
+  "histogram": {
+    "1": 1,
+    "33": 14
+  },
+  "bias": [
+    {
+      "bias": 0,
+      "match": 0,
+      "mae": 30.866666666666667
+    },
+    {
+      "bias": 1,
+      "match": 1,
+      "mae": 29.866666666666667
+    },
+    {
+      "bias": 32,
+      "match": 0,
+      "mae": 3
+    },
+    {
+      "bias": 33,
+      "match": 14,
+      "mae": 2.1333333333333333
+    }
+  ],
+  "boundary": [
+    {
+      "term": "冬至",
+      "j": 0,
+      "head": 1,
+      "name": "中",
+      "praise": 1,
+      "f": 0,
+      "s": 0,
+      "t": 0,
+      "k": 0,
+      "day": 0
+    },
+    {
+      "term": "处暑",
+      "j": 16,
+      "head": 55,
+      "name": "减",
+      "praise": 2,
+      "f": 0,
+      "s": 0,
+      "t": 631152,
+      "k": 487,
+      "day": 243.5
+    }
+  ],
+  "previous": [
+    {
+      "term": "冬至",
+      "oldHead": 1,
+      "oldPraise": 1,
+      "newHead": 1,
+      "newPraise": 1,
+      "match": true
+    },
+    {
+      "term": "小寒",
+      "oldHead": 4,
+      "oldPraise": 4,
+      "newHead": 4,
+      "newPraise": 4,
+      "match": true
+    },
+    {
+      "term": "雨水",
+      "oldHead": 14,
+      "oldPraise": 3,
+      "newHead": 14,
+      "newPraise": 5,
+      "match": false
+    },
+    {
+      "term": "惊蛰",
+      "oldHead": 17,
+      "oldPraise": 8,
+      "newHead": 17,
+      "newPraise": 9,
+      "match": false
+    },
+    {
+      "term": "春分",
+      "oldHead": 21,
+      "oldPraise": 3,
+      "newHead": 21,
+      "newPraise": 3,
+      "match": true
+    },
+    {
+      "term": "清明",
+      "oldHead": 24,
+      "oldPraise": 5,
+      "newHead": 24,
+      "newPraise": 7,
+      "match": false
+    },
+    {
+      "term": "谷雨",
+      "oldHead": 28,
+      "oldPraise": 1,
+      "newHead": 28,
+      "newPraise": 1,
+      "match": true
+    },
+    {
+      "term": "立夏",
+      "oldHead": 31,
+      "oldPraise": 2,
+      "newHead": 31,
+      "newPraise": 4,
+      "match": false
+    },
+    {
+      "term": "小满",
+      "oldHead": 34,
+      "oldPraise": 7,
+      "newHead": 34,
+      "newPraise": 8,
+      "match": false
+    },
+    {
+      "term": "芒种",
+      "oldHead": 38,
+      "oldPraise": 2,
+      "newHead": 38,
+      "newPraise": 2,
+      "match": true
+    },
+    {
+      "term": "夏至",
+      "oldHead": 41,
+      "oldPraise": 5,
+      "newHead": 41,
+      "newPraise": 6,
+      "match": false
+    },
+    {
+      "term": "小暑",
+      "oldHead": 44,
+      "oldPraise": 8,
+      "newHead": 44,
+      "newPraise": 9,
+      "match": false
+    },
+    {
+      "term": "大暑",
+      "oldHead": 48,
+      "oldPraise": 3,
+      "newHead": 48,
+      "newPraise": 4,
+      "match": false
+    },
+    {
+      "term": "立秋",
+      "oldHead": 51,
+      "oldPraise": 6,
+      "newHead": 51,
+      "newPraise": 7,
+      "match": false
+    },
+    {
+      "term": "处暑",
+      "oldHead": 55,
+      "oldPraise": 1,
+      "newHead": 55,
+      "newPraise": 2,
+      "match": false
+    },
+    {
+      "term": "白露",
+      "oldHead": 58,
+      "oldPraise": 3,
+      "newHead": 58,
+      "newPraise": 5,
+      "match": false
+    },
+    {
+      "term": "秋分",
+      "oldHead": 61,
+      "oldPraise": 6,
+      "newHead": 61,
+      "newPraise": 8,
+      "match": false
+    },
+    {
+      "term": "寒露",
+      "oldHead": 65,
+      "oldPraise": 3,
+      "newHead": 65,
+      "newPraise": 3,
+      "match": true
+    },
+    {
+      "term": "霜降",
+      "oldHead": 68,
+      "oldPraise": 5,
+      "newHead": 68,
+      "newPraise": 6,
+      "match": false
+    },
+    {
+      "term": "立冬",
+      "oldHead": 71,
+      "oldPraise": 9,
+      "newHead": 72,
+      "newPraise": 1,
+      "match": false
+    },
+    {
+      "term": "小雪",
+      "oldHead": 75,
+      "oldPraise": 2,
+      "newHead": 75,
+      "newPraise": 4,
+      "match": false
+    }
+  ],
+  "tail": {
+    "regular": 944784,
+    "qi": 946728,
+    "rest": 1944,
+    "qiTail": 1296,
+    "yingTail": 648,
+    "regularDays": 364.5,
+    "restDays": 0.75
+  },
+  "soil": [
+    {
+      "j": 0,
+      "start5": 1538433,
+      "mid5": 1656774,
+      "end5": 1775115,
+      "startDay": 118.70625,
+      "midDay": 127.8375,
+      "endDay": 136.96875,
+      "offsetHalfPraise5": [
+        2673,
+        4374,
+        6075
+      ],
+      "wrappedEndDay": 136.96875
+    },
+    {
+      "j": 1,
+      "start5": 2721843,
+      "mid5": 2840184,
+      "end5": 2958525,
+      "startDay": 210.01875,
+      "midDay": 219.15,
+      "endDay": 228.28125,
+      "offsetHalfPraise5": [
+        243,
+        1944,
+        3645
+      ],
+      "wrappedEndDay": 228.28125
+    },
+    {
+      "j": 2,
+      "start5": 3905253,
+      "mid5": 4023594,
+      "end5": 4141935,
+      "startDay": 301.33125,
+      "midDay": 310.4625,
+      "endDay": 319.59375,
+      "offsetHalfPraise5": [
+        4293,
+        5994,
+        1215
+      ],
+      "wrappedEndDay": 319.59375
+    },
+    {
+      "j": 3,
+      "start5": 5088663,
+      "mid5": 5207004,
+      "end5": 5325345,
+      "startDay": 392.64375,
+      "midDay": 401.775,
+      "endDay": 410.90625,
+      "offsetHalfPraise5": [
+        1863,
+        3564,
+        5265
+      ],
+      "wrappedEndDay": 45.65625
+    }
+  ],
+  "soilHalf": {
+    "days": 9.13125,
+    "praises": 18.2625,
+    "excessVs9": 0.13124999999999964,
+    "excessVs18Praises": 0.2624999999999993
+  }
+}
