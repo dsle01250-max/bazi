@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "request": {
+    "operator": "jiyuan.node.historical.inputs.v1",
+    "preset": "raw",
+    "params": {},
+    "input": {
+      "jiyuanNodeHistoricalInputs": {
+        "frame": "jiyuan.S79_L475_L482.S80_L165_L167.continuous_same_epoch",
+        "calculationYear": 1135,
+        "meanMonthIndex": 7,
+        "addressBlob": "72f63965683789f503767ffa68533c41df67f446",
+        "eventBlob": "ff9c9351edff14960ed44d6186f654f36a8238d8",
+        "lunarTableBlob": "e69ebddcde5dbeb2406a78acbbee39635c8e21eb",
+        "solarResultKey": "b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23",
+        "solarReportBlob": "80203351b96b26ec40fd0b8561485739f9a19af9",
+        "zeroRPolicy": "next_full_period_primary_current_zero_control",
+        "addressPolicy": "L477_fixed_night_row_vs_readdress_on_crossing",
+        "tailPolicy": "BLOCKED_MISSING_RATE",
+        "winterAnchorPolicy": "reuse_exact_ring_GZ585_conditional_only"
+      }
+    }
+  },
+  "keywords": [
+    "纪元经朔入交",
+    "紀元經朔入交",
+    "天正十一月经朔加时入交",
+    "天正十一月經朔加時入交",
+    "GZ587_纪元",
+    "jiyuan.node.historical.inputs.v1",
+    "198377.088",
+    "GZ583_平交跨转日"
+  ],
+  "delta": "仅为已有1135五月经朔生成同历同历元的平交距朔d及平交月转朏朒P；复用存量A/W，明确夜半日址与跨转日竞争；不重跑定朔、太阳日躔、双环、正交角或九道。",
+  "scope": "固定HEAD完整检索和语义审核先行；若已有同合同直接REUSE。若确缺，冻结旧GZ446/447年积、闰余、均朔及GZ583月转原表、GZ585精确环冬至锚；按宋80 L165–167原交终分取余和宋79 L475取距朔，平交积分的月转周期及夜半日址独立取余，L477固定日址与跨日重取候选显式分离。P朏正朒负；短末日缺尾拒绝，不补数据，原表不改；核均朔中积与日期差一致，R=0两口径、周期余数及原地址负控。仅产生d/A/W/P及中间输入证据，不调用下游角桥，不授权原整数复算、实际观测、L488/492、其他日期。若必要输入合同不成立则BLOCKED。",
+  "reused": [
+    "jiyuan.node.longitude-interface@1",
+    "jiyuan.node.correction-interfaces@1",
+    "jiyuan.node.anchor.v1",
+    "GZ446 72f63965683789f503767ffa68533c41df67f446",
+    "GZ447 ff9c9351edff14960ed44d6186f654f36a8238d8",
+    "GZ583 table e69ebddcde5dbeb2406a78acbbee39635c8e21eb",
+    "GZ585 b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23"
+  ],
+  "disposition": "UNDECIDED",
+  "note": "拟议算子未注册，搜索草案非授权。P插值舍位、边界分段待固定精确查重后裁决，不得预填真实输出。"
+}
