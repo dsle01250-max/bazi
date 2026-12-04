@@ -1,0 +1,224 @@
+{
+  "scope": "Liu Mu arithmetic and named trigram functions; geometric final-nine read is a separate diagnostic, not the textual pre-interaction orientation. 75-day Zhu Zhen phrase kept literal; 375 is conditional equal disjoint sum, not his historical year. No day reading inferred.",
+  "checks": 16,
+  "gen": [
+    {
+      "input": 1,
+      "parameter": 5,
+      "output": 6,
+      "inputParity": 1,
+      "outputParity": 0,
+      "visible9": true
+    },
+    {
+      "input": 2,
+      "parameter": 5,
+      "output": 7,
+      "inputParity": 0,
+      "outputParity": 1,
+      "visible9": true
+    },
+    {
+      "input": 3,
+      "parameter": 5,
+      "output": 8,
+      "inputParity": 1,
+      "outputParity": 0,
+      "visible9": true
+    },
+    {
+      "input": 4,
+      "parameter": 5,
+      "output": 9,
+      "inputParity": 0,
+      "outputParity": 1,
+      "visible9": true
+    },
+    {
+      "input": 5,
+      "parameter": 5,
+      "output": 10,
+      "inputParity": 1,
+      "outputParity": 0,
+      "visible9": false
+    }
+  ],
+  "hidden": {
+    "base": 15,
+    "fourOutputs": 30,
+    "fiveOutputs": 40,
+    "nine": 45,
+    "ten": 55,
+    "dayan": 50,
+    "used": 49
+  },
+  "spatial": [
+    {
+      "name": "水",
+      "from": "坎",
+      "to": "乾",
+      "s": 1,
+      "t": 6,
+      "nativeTarget": 8,
+      "same": false,
+      "delta": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "火",
+      "from": "离",
+      "to": "巽",
+      "s": 9,
+      "t": 4,
+      "nativeTarget": null,
+      "same": false,
+      "delta": [
+        -1,
+        0
+      ]
+    },
+    {
+      "name": "木",
+      "from": "震",
+      "to": "艮",
+      "s": 3,
+      "t": 8,
+      "nativeTarget": 6,
+      "same": false,
+      "delta": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "金",
+      "from": "兑",
+      "to": "坤",
+      "s": 7,
+      "t": 2,
+      "nativeTarget": 2,
+      "same": true,
+      "delta": [
+        0,
+        -1
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "from": 1,
+      "to": 6,
+      "delta": [
+        1,
+        0
+      ],
+      "manhattan": 1,
+      "offset": 7
+    },
+    {
+      "from": 2,
+      "to": 7,
+      "delta": [
+        0,
+        1
+      ],
+      "manhattan": 1,
+      "offset": 1
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "delta": [
+        0,
+        1
+      ],
+      "manhattan": 1,
+      "offset": 7
+    },
+    {
+      "from": 4,
+      "to": 9,
+      "delta": [
+        1,
+        0
+      ],
+      "manhattan": 1,
+      "offset": 1
+    }
+  ],
+  "transforms": [
+    {
+      "k": 0,
+      "match": 0
+    },
+    {
+      "k": 1,
+      "match": 0
+    },
+    {
+      "k": 2,
+      "match": 0
+    },
+    {
+      "k": 3,
+      "match": 0
+    },
+    {
+      "k": 4,
+      "match": 0
+    },
+    {
+      "k": 5,
+      "match": 0
+    },
+    {
+      "k": 6,
+      "match": 0
+    },
+    {
+      "k": 7,
+      "match": 0
+    }
+  ],
+  "schemes": [
+    {
+      "Y": 360,
+      "one": 72,
+      "quarter": 90,
+      "soilQuarter": 18,
+      "soilHalf": 9,
+      "nonSoilHalf": 36,
+      "nominalRatio": 1
+    },
+    {
+      "Y": 365.25,
+      "one": 73.05,
+      "quarter": 91.3125,
+      "soilQuarter": 18.2625,
+      "soilHalf": 9.13125,
+      "nonSoilHalf": 36.525,
+      "nominalRatio": 1.0145833333333334
+    },
+    {
+      "Y": 375,
+      "one": 75,
+      "quarter": 93.75,
+      "soilQuarter": 18.75,
+      "soilHalf": 9.375,
+      "nonSoilHalf": 37.5,
+      "nominalRatio": 1.0416666666666667
+    }
+  ],
+  "zhu": {
+    "reported": 75,
+    "impliedDisjointTotal": 375,
+    "excessVs360": 15,
+    "excessVs36525": 9.75,
+    "perQuarterIfEven": 18.75,
+    "halfIfEven": 9.375,
+    "normalizedTo360": 72,
+    "possibleOverlapIfYear36525": 9.75
+  }
+}
