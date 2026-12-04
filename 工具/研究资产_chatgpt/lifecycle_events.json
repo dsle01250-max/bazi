@@ -1432,5 +1432,67 @@
         "sha256": "87604cb14c8c93eb6613fad6b3cddcf7c67ab37c0a6989d8eaaf43ee5cd116b4"
       }
     ]
+  },
+  {
+    "id": "jiyuan.solar.event.anchor.conditional-regression@1",
+    "claimId": "jiyuan.solar.event.anchor.conditional-regression",
+    "version": 1,
+    "prev": null,
+    "action": "SUPPORT",
+    "status": "SUPPORTED",
+    "origin": "NEW_RUN",
+    "round": "GZ584",
+    "statement": "统一引擎在同刊表显式合成输入上正式回归加时太阳度、朔相黄道月度和注历日地址分离",
+    "scope": "单一既有合成fixture的引擎签名、授权、发布、只读回取；不证明历史全盘或新数学发现",
+    "discriminator": "真实发布结果与旧源码QA a严格相等；唯一新增缓存及再读零新节点",
+    "reason": "同一合成fixture已有源码QA；本次仅统一引擎实际授权、签名、发布和回读回归，不增加数学或历史主张。",
+    "levels": [
+      "E1"
+    ],
+    "dependsOn": [],
+    "results": [
+      {
+        "key": "c7e5ce75a1dfc5fe2ea40ae3be140914a46a23a4e3d6a9df3389ba0810bdc840",
+        "resultHash": "06dbadd5002b927962c92387bd87604165ed71f306cc32d9e51eebd254c758e8"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/preflight.json",
+        "role": "preflight",
+        "rev": null,
+        "sha256": "013962c4045ebee2c686b7210483c7bacb914e87a3e50f78356f718886c2aea4"
+      },
+      {
+        "path": "原始证据/GZ584_四相刊角与精确周天分账及跨宿接口_chatgpt.md",
+        "role": "evidence",
+        "rev": "aaf352d681bbd9399a7b24a76375fa41fc4838c9",
+        "sha256": "d97b7a2a5dcde49cd1fb7fbc1c9ee20edb1e874d8496e29f056b0ce708060271"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/jiyuan_solar_event_v1.mjs",
+        "role": "experiment",
+        "rev": "aaf352d681bbd9399a7b24a76375fa41fc4838c9",
+        "sha256": "6b25cee12b052a8d6fbf52a6e5b5865d97e7c9de91419e894ed4b29c88ccf4bd"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/report.json",
+        "role": "report",
+        "rev": null,
+        "sha256": "7bc5a684361d4439f472fd6507de8bf5cecc9fd0641df0271cdcf1ce3f7fb8ed"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/status-handoff.md",
+        "role": "status",
+        "rev": null,
+        "sha256": "7b90dd37a4f016276c7e77922802395444d1f5492e826bc98e40bb12990ee85a"
+      },
+      {
+        "path": "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/status-handoff.md",
+        "role": "handoff",
+        "rev": null,
+        "sha256": "7b90dd37a4f016276c7e77922802395444d1f5492e826bc98e40bb12990ee85a"
+      }
+    ]
   }
 ]

@@ -1343,7 +1343,7 @@
         "jiyuanSolarEvent"
       ],
       "source": "GZ584 Songshi79 L313–329, L473, L490",
-      "status": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED",
+      "status": "REGISTERED_CONDITIONAL_REGRESSION_PUBLISHED",
       "implementation": "jiyuan_solar_event_v1.mjs via operators_v2.mjs",
       "inputContract": "explicit same-year printed table, relative physical/calendar day, fraction, midnight angle, signed ying-suo, next day counterfactual and phase index; null default blocks",
       "outputContract": "exact rational solar/moon ecliptic coordinates and lodge names, physical/label split, next-day diagnostic",
@@ -1352,11 +1352,11 @@
         "decomposition": "SCOPED",
         "understanding": "CONDITIONAL",
         "dependencies": "EXPLICIT_INPUT",
-        "execution": "V8_SOURCE_QA_ONLY",
+        "execution": "FORMAL_REGRESSION_SINGLE_SYNTHETIC_FIXTURE",
         "historical": "UNCHANGED_OPEN",
-        "assembly": "REGISTERED_NOT_PUBLISHED"
+        "assembly": "PUBLISHED_AND_CACHE_READBACK"
       },
-      "cachedRecords": 0,
+      "cachedRecords": 1,
       "sources": [
         {
           "path": "原始证据/GZ584_四相刊角与精确周天分账及跨宿接口_chatgpt.md",
@@ -1370,7 +1370,15 @@
           "path": "实验/GZ447_逐日率进朔与赤黄宫界实际输出_chatgpt.json",
           "blob": "ff9c9351edff14960ed44d6186f654f36a8238d8"
         }
-      ]
+      ],
+      "publishedRegression": {
+        "key": "c7e5ce75a1dfc5fe2ea40ae3be140914a46a23a4e3d6a9df3389ba0810bdc840",
+        "resultHash": "06dbadd5002b927962c92387bd87604165ed71f306cc32d9e51eebd254c758e8",
+        "preflightHead": "aaf352d681bbd9399a7b24a76375fa41fc4838c9",
+        "ciRun": 47324691652,
+        "report": "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/report.json",
+        "claim": "jiyuan.solar.event.anchor.conditional-regression@1"
+      }
     }
   },
   "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",

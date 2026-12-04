@@ -35,7 +35,7 @@
       13,
       7
     ],
-    "cacheIntegrity": "51/51 original seeds retained; 1 additional indexed conditional regression record",
+    "cacheIntegrity": "51/51 original seeds retained; 2 additional indexed conditional regression records",
     "conditionalChartReuse": "current/next both cached; identical physical angles; change leapPolicy only 3 consumers",
     "sourceInventoryLookupBug": "fixed and rerun against actual index",
     "fullRepoAcceptance": {
@@ -62,10 +62,10 @@
         "lunardate": "0.2.2"
       }
     },
-    "publishedNewRecords": 1
+    "publishedNewRecords": 2
   },
   "open": [],
-  "next": "GZ584 active conditional solar event request: fixed HEAD prepare and complete semantic review before any new publication. GZ583 terminal regression retained.",
+  "next": "GZ585 historical solar anchor input intersection. GZ584 conditional regression terminal, native historical reconstruction blocked.",
   "release": "ACTIVE_SCOPE_ACCEPTED; historical blockers remain; GZ583 conditional synthetic regression published only; new requests require their own current-HEAD reviewed preflight.",
   "permanentRules": [
     "GZ rounds are events, not stable asset identities",
@@ -151,11 +151,11 @@
     "protocol": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
     "tests": "工具/研究资产_chatgpt/lifecycle_test_receipt.json",
     "activeRound": "GZ584",
-    "preflight": "NEW_EXACT_REQUEST_UNREVIEWED_NOT_AUTHORIZED",
+    "preflight": "FIXED_HEAD_90_REVIEWED_REGRESSION_EXECUTED",
     "newRun": "requires full fixed HEAD prepare+review and --preflight --publish",
     "priorCache": "unchanged",
     "hardeningReceipt": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
-    "eventCount": 37,
+    "eventCount": 38,
     "sourceReview": "GZ583 宋史79/80 电子原文三类入交校正及交终分/度参数；未实算",
     "diskFixtureReceipt": "工具/研究资产_chatgpt/lifecycle_disk_fixture_receipt.json",
     "preflightPlan": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
@@ -234,7 +234,7 @@
       "taskId": "jiyuan.solar.event.anchor.conditional.v1",
       "operator": "jiyuan.solar.event.anchor.v1",
       "plan": "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
-      "stage": "REGISTERED_PENDING_EXACT_PREFLIGHT",
+      "stage": "REGRESSION_PUBLISHED",
       "originHead": "0cb27668a1a5b1c31ace49820ad24039aab1108b",
       "exit": "reviewed reuse or NEW/REGRESSION published or documented BLOCKED",
       "historicalBlockers": [
@@ -244,15 +244,23 @@
         "absolute nine roads",
         "S1 E4 E5"
       ],
-      "terminal": false
+      "terminal": true,
+      "resultKey": "c7e5ce75a1dfc5fe2ea40ae3be140914a46a23a4e3d6a9df3389ba0810bdc840",
+      "resultHash": "06dbadd5002b927962c92387bd87604165ed71f306cc32d9e51eebd254c758e8",
+      "receipt": "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/preflight.json",
+      "testedHead": "aaf352d681bbd9399a7b24a76375fa41fc4838c9",
+      "ciRun": 47324691652,
+      "reviewedPaths": 90,
+      "claim": "jiyuan.solar.event.anchor.conditional-regression@1",
+      "note": "Terminal historical request; pointer retained for CI search, no new authorization; same signature REUSE only."
     },
     "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD.",
     "nextTask": {
-      "round": "GZ584",
-      "taskId": "jiyuan.solar.event.anchor.conditional.v1",
-      "stage": "FIXED_HEAD_PREPARE_AND_REVIEW",
-      "scope": "单一合成fixture，B0=22.5古度、日盈450万分日率、a=3/4均人为有理控制；历书日+1为标签，备用次日B1=23.545及率400仅负控；宋79 L473、L490、L313–325刊表。非1135真实日躔，不恢复历元、太阳整数舍位、九道、E4/E5；先查已有实现，若需注册再固定HEAD prepare及完整审核；不得直接执行。",
-      "handoff": "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json"
+      "round": "GZ585",
+      "taskId": "jiyuan.historical.solar.anchor.input-intersection",
+      "stage": "READY_FOR_SOURCE_AND_EXISTING_DATA_REVIEW",
+      "scope": "先查GZ447/530/531/532已保存的1135五月及其他纪元真实日期输入交集，寻找同历同年物理日夜半太阳度与日率及年度黄道宿宽；若已有同定义结果直接复用，缺独立前置明确BLOCKED。若确需数值另建有限精确请求；不得将刊表合成fixture冒历史角，也不重复GZ583/GZ584回归。",
+      "handoff": "凭证/GZ584转GZ585_定相条件回归验收与历史太阳输入_chatgpt.md"
     },
     "previousTerminalRequest": {
       "taskId": "jiyuan.node.anchor.conditional.v1",
@@ -285,5 +293,6 @@
       "claim": "jiyuan.node.anchor.conditional-regression@1",
       "note": "Terminal historical request; plan pointer retained for existing CI replay of search only, not an active authorization. Do not rerun published signature."
     }
-  }
+  },
+  "GZ584": "CONDITIONAL_REGRESSION_PUBLISHED_NATIVE_RECONSTRUCTION_BLOCKED"
 }

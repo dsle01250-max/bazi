@@ -1,0 +1,616 @@
+{
+  "schema": 1,
+  "status": "SEARCH_COMPLETE_NOT_AUTHORIZED",
+  "head": "aaf352d681bbd9399a7b24a76375fa41fc4838c9",
+  "plan": {
+    "schema": 1,
+    "request": {
+      "operator": "jiyuan.solar.event.anchor.v1",
+      "preset": "raw",
+      "params": {},
+      "input": {
+        "jiyuanSolarEvent": {
+          "frame": "jiyuan.S79.L473.printed_ecliptic_lodge.same_year.conditional",
+          "physicalDay": "0",
+          "calendarDay": "1",
+          "fraction": "3/4",
+          "midnightAngle": "45/2",
+          "signedDailyYingSuo": "450",
+          "nextMidnightAngle": "4709/200",
+          "nextSignedDailyYingSuo": "400",
+          "phaseIndex": 0,
+          "table": "S79_L313_L325_printed_3652572"
+        }
+      }
+    },
+    "keywords": [
+      "求定朔弦望加时日所在度",
+      "求定朔弦望加時日所在度",
+      "萬約之所得盈加縮減其副",
+      "GZ447_逐日率",
+      "GZ532_民日",
+      "jiyuan.solar.event.anchor.v1"
+    ],
+    "delta": "只在未有同定义可执行合同情况下实现L473的显式日内有理加时角、物理日/注历日分离及L490朔相跨宿条件输出；不新算全历",
+    "scope": "单一合成fixture，B0=22.5古度、日盈450万分日率、a=3/4均人为有理控制；历书日+1为标签，备用次日B1=23.545及率400仅负控；宋79 L473、L490、L313–325刊表。非1135真实日躔，不恢复历元、太阳整数舍位、九道、E4/E5；先查已有实现，若需注册再固定HEAD prepare及完整审核；不得直接执行。",
+    "reused": [
+      "GZ447 原始输出 ff9c9351edff14960ed44d6186f654f36a8238d8",
+      "GZ532 合同 97e69784cbae0f30b480ca18300c2850c34f1b67",
+      "GZ584 刊相角证 df2111f50e502e7d214b5e479352a3f19615aeb2"
+    ],
+    "disposition": "REGRESSION",
+    "note": "Registered conditional operator and V8 source QA 15/15; same fixture already evaluated in source QA, if no prior equivalent formal signature after exact preflight, REGRESSION rather than new mathematics. UNDECIDED; not authorized."
+  },
+  "planHash": "4accdc5f594c3566218e3884b71526dffc65de91cd6bf6f538a6d9ff8a619984",
+  "matches": [
+    {
+      "keyword": "求定朔弦望加时日所在度",
+      "paths": [
+        "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
+        "工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json"
+      ]
+    },
+    {
+      "keyword": "求定朔弦望加時日所在度",
+      "paths": [
+        "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
+        "工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json"
+      ]
+    },
+    {
+      "keyword": "萬約之所得盈加縮減其副",
+      "paths": [
+        "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
+        "工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json"
+      ]
+    },
+    {
+      "keyword": "GZ447_逐日率",
+      "paths": [
+        "凭证/GZ447转GZ448_纪元统元精度与宫界全表留出_chatgpt.md",
+        "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
+        "实验/GZ447_逐日率进朔与赤黄宫界_chatgpt.js",
+        "实验/GZ447_逐日率进朔与赤黄宫界实际输出_chatgpt.json",
+        "工具/研究资产_chatgpt/existing_data_index.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b002.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b003.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b004.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b005.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b006.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b007.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b008.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b009.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b010.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b011.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b012.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b013.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b014.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b015.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b016.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b017.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b018.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b019.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b020.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b021.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b022.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b023.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v10.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v11.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v12.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v13.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v14.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v15.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v16.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v17.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v18.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v19.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v20.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v21.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v22.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v23.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v24.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v25.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v26.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v27.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v28.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v29.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v3.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v30.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v31.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v32.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v33.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v34.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v35.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v36.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v37.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v38.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v39.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v4.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v40.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v41.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v42.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v43.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v44.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v45.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v46.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v5.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v6.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v7.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v8.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v9.json",
+        "工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json",
+        "工具/研究资产_chatgpt/inventory/实验.json",
+        "工具/研究资产_chatgpt/registry.json",
+        "研究整理/GZ447_季节进朔与双历临界判别_chatgpt.md"
+      ]
+    },
+    {
+      "keyword": "GZ532_民日",
+      "paths": [
+        "凭证/GZ532转GZ533_五星联合绝对宿度输出合同_chatgpt.md",
+        "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
+        "实验/GZ532_民日承接及半辰宿度接口_chatgpt.py",
+        "工具/研究资产_chatgpt/existing_data_index.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b002.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b003.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b004.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b005.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b006.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b007.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b008.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b009.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b010.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b011.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b012.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b013.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b014.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b015.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b016.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b017.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b018.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b019.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b020.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b021.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b022.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b023.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v10.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v11.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v12.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v13.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v14.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v15.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v16.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v17.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v18.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v19.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v2.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v20.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v21.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v22.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v23.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v24.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v25.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v26.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v27.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v28.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v29.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v3.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v30.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v31.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v32.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v33.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v34.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v35.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v36.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v37.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v38.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v39.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v4.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v40.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v41.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v42.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v43.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v44.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v45.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v46.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v5.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v6.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v7.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v8.json",
+        "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v9.json",
+        "工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json",
+        "工具/研究资产_chatgpt/inventory/实验.json",
+        "工具/研究资产_chatgpt/inventory/研究整理.json",
+        "研究整理/GZ532_民日接缝与绝对宿度输出合同_chatgpt.md"
+      ]
+    },
+    {
+      "keyword": "jiyuan.solar.event.anchor.v1",
+      "paths": [
+        "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json",
+        "凭证/研究资产迁移接续_chatgpt.md",
+        "原始证据/GZ584_四相定日注历双地址及加时日躔有限请求_chatgpt.md",
+        "工具/研究资产_chatgpt/README.md",
+        "工具/研究资产_chatgpt/full_repo_acceptance.mjs",
+        "工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json",
+        "工具/研究资产_chatgpt/migration_status.json",
+        "工具/研究资产_chatgpt/operators_v2.mjs",
+        "工具/研究资产_chatgpt/registry.json",
+        "工具/研究资产_chatgpt/semantic_index.json",
+        "研究整理/GZ584_状态与日志增量_chatgpt.md"
+      ]
+    }
+  ],
+  "reviews": {
+    "凭证/GZ447转GZ448_纪元统元精度与宫界全表留出_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "GZ447→448 handoff summarizes three precision candidates and historical labels; references source/output already reviewed; no same event coordinate."
+    },
+    "凭证/GZ532转GZ533_五星联合绝对宿度输出合同_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "GZ532→533 handoff records 120 day seams, 3652 host encoding checks, not this printed-table conditional event."
+    },
+    "凭证/GZ584_加时日躔条件接口精确请求草案_chatgpt.json": {
+      "disposition": "RELATED",
+      "reason": "Active UNDECIDED plan exact request/keywords and scope; same fixture as source QA, not formal authorization."
+    },
+    "凭证/研究资产迁移接续_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "已实读接续末段，记录固定89项审核与同fixture回归范围；无新历算。"
+    },
+    "原始证据/GZ584_四相定日注历双地址及加时日躔有限请求_chatgpt.md": {
+      "disposition": "REUSE",
+      "reason": "L472 physical vs label dates and L473 signed daily rate continuous source contract; use existing derivation, no historical midnight anchor supplied."
+    },
+    "实验/GZ447_逐日率进朔与赤黄宫界_chatgpt.js": {
+      "disposition": "REUSE",
+      "reason": "GZ447 source local solar correction, physical and seasonal date labels, separate parabolic palace test; reuse upstream candidates without rerun; lacks L473 event output."
+    },
+    "实验/GZ447_逐日率进朔与赤黄宫界实际输出_chatgpt.json": {
+      "disposition": "REUSE",
+      "reason": "GZ447 stored five rows with three precision models, 1135 physical/label split, 1167 threshold competition; not current synthetic coordinates."
+    },
+    "实验/GZ532_民日承接及半辰宿度接口_chatgpt.py": {
+      "disposition": "REUSE",
+      "reason": "GZ532 exact Fraction civil midnight/rate and yearly generated Huangdao boundaries, not printed table or dual-label event fixture; reuse upstream structure."
+    },
+    "工具/研究资产_chatgpt/README.md": {
+      "disposition": "RELATED",
+      "reason": "README documents 30 operators and current UNDECIDED source QA task, not publication."
+    },
+    "工具/研究资产_chatgpt/existing_data_index.json": {
+      "disposition": "RELATED",
+      "reason": "Data index exact GZ447 result blob and GZ532 report blob as candidate references, not additional data."
+    },
+    "工具/研究资产_chatgpt/full_repo_acceptance.mjs": {
+      "disposition": "RELATED",
+      "reason": "Full acceptance embeds identical input for source QA and blocked CLI controls; CI success does not publish result."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json": {
+      "disposition": "RELATED",
+      "reason": "Old 681 path mechanical baseline contains three exact asset references GZ447 source/result and GZ532 report with UNREVIEWED historical tags; no new event."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b002.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b003.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b004.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b005.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b006.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b007.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b008.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b009.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b010.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b011.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b012.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b013.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b014.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b015.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b016.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b017.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b018.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b019.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b020.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b021.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source + stored result); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b022.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source + stored result); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b023.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source + stored result); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v10.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v11.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v12.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v13.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v14.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v15.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v16.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v17.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v18.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v19.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v2.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report only); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v20.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v21.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v22.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v23.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v24.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v25.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v26.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v27.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v28.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v29.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v3.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v30.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v31.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v32.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v33.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v34.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v35.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v36.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v37.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v38.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v39.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v4.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v40.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v41.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v42.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v43.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v44.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v45.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v46.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v5.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v6.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v7.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v8.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v9.json": {
+      "disposition": "RELATED",
+      "reason": "Actually read fixed historical review JSON and extracted all matching review rows (GZ532 report + GZ447 source); only references existing blob and old REUSE reasons, no event solver or new result, no other matching fields."
+    },
+    "工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json": {
+      "disposition": "RELATED",
+      "reason": "本轮实际回读固定89项审核台账，引用原证与既存结果，非独立数值证据。"
+    },
+    "工具/研究资产_chatgpt/inventory/实验.json": {
+      "disposition": "RELATED",
+      "reason": "Experiment shard path+blob inventory points to GZ447 JS/result and GZ532 Python, no semantic equivalence or independent result."
+    },
+    "工具/研究资产_chatgpt/inventory/研究整理.json": {
+      "disposition": "RELATED",
+      "reason": "Report shard path+blob inventory points to GZ532 report only."
+    },
+    "工具/研究资产_chatgpt/migration_status.json": {
+      "disposition": "RELATED",
+      "reason": "Machine currentRequest identifies active plan and unreviewed gate; previous terminal GZ583 retained."
+    },
+    "工具/研究资产_chatgpt/operators_v2.mjs": {
+      "disposition": "REUSE",
+      "reason": "Current operator typed adapter and independent frame, same event input; source QA implementation already exists; not another registered equivalent."
+    },
+    "工具/研究资产_chatgpt/registry.json": {
+      "disposition": "RELATED",
+      "reason": "Registry current operator cachedRecords0 and explicit printed-table contract; old GZ447 source ref, no same formal result."
+    },
+    "工具/研究资产_chatgpt/semantic_index.json": {
+      "disposition": "RELATED",
+      "reason": "Semantic topic links GZ447/GZ532/GZ584, REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED."
+    },
+    "研究整理/GZ447_季节进朔与双历临界判别_chatgpt.md": {
+      "disposition": "REUSE",
+      "reason": "GZ447 report three precision candidates, dated labels and separate palace mapping; no native true longitude for target."
+    },
+    "研究整理/GZ532_民日接缝与绝对宿度输出合同_chatgpt.md": {
+      "disposition": "REUSE",
+      "reason": "GZ532 five-year midnight seam and year-specific generated boundaries; no same printed-table fixture, use prior results as upstream."
+    },
+    "研究整理/GZ584_状态与日志增量_chatgpt.md": {
+      "disposition": "RELATED",
+      "reason": "已实读状态日志增量，记录固定89项裁决及未授权门禁，无新历算。"
+    }
+  },
+  "decision": {
+    "fromPlanHash": "7a7d81c7f69de6c28e5279a458800e03404eff78ba54f99bc3683827cfa420d5",
+    "head": "aaf352d681bbd9399a7b24a76375fa41fc4838c9",
+    "disposition": "REGRESSION",
+    "reason": "同一合成fixture已有源码QA；本次仅统一引擎实际授权、签名、发布和回读回归，不增加数学或历史主张。"
+  }
+}

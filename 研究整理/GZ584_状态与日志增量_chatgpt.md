@@ -14,3 +14,9 @@
 
 
 2026-12-04 GZ584续｜FIXED_SNAPSHOT_SEMANTIC_REVIEW_COMPLETE_NOT_AUTHORIZED：固定前驱e373230908041cf6319c2d64b32da17faf93da7f，CI47323510147/job145008684714 SUCCESS，Node27/27、12902跟踪路径/缺失0；实解完整两块精确清单89路径/hash8279db8b58e1f3bf971d84747b3e589f1f3d5eb1fce5bd24b83ae090a93152cb（CI刊值未独立重算），旧广词935不重新审。实际逐路径读取89/89（REUSE 7 RELATED 82），含68份历史审核JSON实读匹配字段，索引仅引用GZ447/GZ532旧对象；一次连接中断小批重试成功。逐路径对象及理由 工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json。另实读模块6e759c53、源码QA82acc2b1（15/15，a即计划fixture）、lifecycle_index 0b5cc1cf，registry cachedRecords0；推荐REGRESSION而非新数学，旧数据仅复用，不重新历算。该固定HEAD审完不等提交后新HEAD授权：下一仅核新CI精确清单同path/blob继承、变更主接续/状态与新增台账实际审，真实prepare/finalize/authorize/publish；UNDECIDED未变、无新生产run，30算子旧51seed及GZ583正式结果、226现代行不变。原生真实日率/整数舍位、L488、原刻/E4/E5仍BLOCKED/OPEN，main/master冻结。
+
+
+# GZ584→GZ585 定相条件回归验收与历史太阳输入
+2026-12-04｜GZ584 REGRESSION_PUBLISHED / NATIVE_RECONSTRUCTION_BLOCKED。实际授权HEAD aaf352d681bbd9399a7b24a76375fa41fc4838c9，CI47324691652/job145012713803整体SUCCESS；正式90/90，87同对象+3实际审核。17日志块独立重构，SHA256 26a6eda16658744f236d13b7f9e28b6c84855fad3136090c56a608011e3598df，同core算法在V8复核总包、六文件、签名和值及原37事件前缀，全部一致。结果key c7e5ce75a1dfc5fe2ea40ae3be140914a46a23a4e3d6a9df3389ba0810bdc840；resultHash 06dbadd5002b927962c92387bd87604165ed71f306cc32d9e51eebd254c758e8；preflightHash 013962c4045ebee2c686b7210483c7bacb914e87a3e50f78356f718886c2aea4；1新增、第二次0新增/1复用、38事件/pending0（CI审计）。实际S=M=18627/800，牛227/800，次日反事实833/800；与旧QA a完全相同，非新数学。已用原子Git提交产物与状态，恢复原工作流blob d963fd53f6aaa8c460f55491b9e96859a0d3400d；发布提交须另核CI。GZ583正式结果及51 seed、30算子、226现代行不变。
+有限任务结束：禁止重复90项审核及同签名；当前只读复用。缺真实历史B_n/e_n、年度宿表与原整数舍位，L488九道原生输入、原刻、E4/E5保持。源码范围同/次日，退日与望/下弦独立输出未完全测试；不扩展本次正式fixture。
+下一GZ585是独立历史输入交集任务：先实读GZ447/530/531/532存量（1135五月癸酉物理定相、甲戌注历，及其他现存候选日期），对比同历同年B_n/e_n与年度宿表是否已存在。只找一个已有数据可组合的物理日期；同合同直接REUSE。若需生成独立历史条件数值，注册明确参考系（真实年度表 vs 本刊表分开）并另做有限预检；缺前置即BLOCKED，不冒古实测，不自动扩大到九道或全历。优先完成排盘真实时刻与坐标输入链，不重开已结束的合成回归。
