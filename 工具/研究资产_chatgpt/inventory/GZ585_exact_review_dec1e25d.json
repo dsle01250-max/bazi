@@ -1,0 +1,1016 @@
+{
+  "schema": 1,
+  "status": "FIXED_SNAPSHOT_SEMANTIC_REVIEW_COMPLETE_NOT_AUTHORIZED",
+  "head": "dec1e25d1e477a64a0fcbc07b1a1ee7d23e86ef7",
+  "ciRun": 47329203095,
+  "job": 145028164521,
+  "taskId": "jiyuan.historical.solar.anchor.input-intersection",
+  "inventoryHash": "bdd300808aaff103a8f00f3c18222006cefdf5df71dd70862b385c0009310453",
+  "inventoryHashSource": "CI log; not independently recomputed",
+  "plan": "凭证/GZ585_纪元1135定朔太阳两日输入精确请求草案_chatgpt.json",
+  "total": 82,
+  "reviewed": 82,
+  "remaining": 0,
+  "counts": {
+    "RELATED": 77,
+    "REUSE": 5
+  },
+  "reviewMethod": "Actual 54 ledger reads (three batches of 18), exact object checks, recursive string field check; 28 others actual fetch and source/JSON contract review, earlier pinned full source reused; one initial large batch exceeded connector call limit, discarded then recovered in small batches.",
+  "dateAudit": {
+    "source446": "72f63965683789f503767ffa68533c41df67f446",
+    "source447": "ff9c9351edff14960ed44d6186f654f36a8238d8",
+    "firstMeanJDN": 2135573,
+    "firstMeanRemainder": 4404,
+    "monthIndex": 7,
+    "P": 215278,
+    "D": 7290,
+    "total": 1511350,
+    "carry": 207,
+    "rem": 2320,
+    "storedRemainder": 2320,
+    "meanJDN": 2135780,
+    "physicalJDN": 2135780,
+    "calendarJDN": 2135781,
+    "winterJDN": 2135600,
+    "winterRemainder": 5010,
+    "daysFromWinter": 180,
+    "physicalJulian": "1135-06-13",
+    "calendarJulian": "1135-06-14",
+    "physicalDateMatch": true,
+    "calendarDateMatch": true,
+    "physicalGanzhi": "癸酉",
+    "calendarGanzhi": "甲戌",
+    "sourceMeanGanzhi": "癸酉",
+    "sourceCalendarGanzhi": "甲戌",
+    "qiAddressNumerator": 1309510,
+    "qiAddressDenominator": 7290,
+    "scope": "integer address cross-check of stored rows only; no new solar or lunar calculation"
+  },
+  "recommendation": "NEW conditional two-day slice only, not authorized; use original GZ532 functions directly where possible; frozen 82 snapshot only, changed plan/registration must recheck current HEAD.",
+  "reviews": [
+    {
+      "path": "凭证/GZ448转GZ449_历策步长与宫界反推宿宽_chatgpt.md",
+      "blob": "a95ba833e4bb8be9b138dbae1f6c378751bded72",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ448 handoff: 1106/1135 width model and rounding counterexample; points to stored table, not daily B/r."
+    },
+    {
+      "path": "凭证/GZ530转GZ531_岁周宿度尺度与民日接口_chatgpt.md",
+      "blob": "6ccac153d421ef16a74291b7664a72ba3b7120d9",
+      "keywords": [
+        "GZ530_黄赤逆变换"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ530 handoff: rate integral and unresolved civil-day predecessor; 5-year diagnostics not 1135 two-day output."
+    },
+    {
+      "path": "凭证/GZ532转GZ533_五星联合绝对宿度输出合同_chatgpt.md",
+      "blob": "215a2e6c9e135c29b65f1542dbeecdc658e53c99",
+      "keywords": [
+        "GZ532_民日承接"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ532 handoff: 120 nonzero civil seams and constructed host roundtrip; not saved 1135 coordinates."
+    },
+    {
+      "path": "凭证/GZ584转GZ585_定相条件回归验收与历史太阳输入_chatgpt.md",
+      "blob": "ba52f9e18ff7f81c69a82418c208eba84cc78f25",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ584 terminal synthetic publication and next historical source task, no native B/r."
+    },
+    {
+      "path": "凭证/GZ585_纪元1135定朔太阳两日输入精确请求草案_chatgpt.json",
+      "blob": "ddf41ac46a2ecbecb0e9fec7979574f6794dcdc3",
+      "keywords": [
+        "1135五月",
+        "1135年五月",
+        "GZ532_民日承接",
+        "GZ448_黄赤全表",
+        "GZ530_黄赤逆变换",
+        "jiyuan.solar.historical.civil.slice.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Exact current UNDECIDED draft, source pins and bounded two-day request; no result."
+    },
+    {
+      "path": "凭证/研究资产迁移接续_chatgpt.md",
+      "blob": "15a29e8075b271254a92c15f40a7c1a43f7fe863",
+      "keywords": [
+        "1135五月",
+        "jiyuan.solar.historical.civil.slice.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Main handoff documents terminal GZ583/584 and prior GZ585 reuse/blockers, no historical two-day result."
+    },
+    {
+      "path": "原始证据/GZ446_宋史纪元开禧朔法与进朔奏议_chatgpt.md",
+      "blob": "67543f61065b3179796a8587d232e925f6ce4502",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ446 source: native constants, uncertain report 7180 unit and date-window anchor, not solar position."
+    },
+    {
+      "path": "原始证据/GZ447_纪元统元逐日朏朒与历日异法_chatgpt.md",
+      "blob": "b6764f212eec2bebc4b61e0a601f4af7e9a9487b",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ447 source: physical vs calendar date, seasonal threshold proxy, explicitly no true daily solar longitude."
+    },
+    {
+      "path": "原始证据/GZ584_四相定日注历双地址及加时日躔有限请求_chatgpt.md",
+      "blob": "89810c7cb24b59d28bf8989ff598f54492010ae1",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ584 source: L473 conditional input contract and stored conjunction candidates, not B/r."
+    },
+    {
+      "path": "原始证据/GZ585_1135年度宿宽存量与两日精确请求_chatgpt.md",
+      "blob": "0eeb5cb3759a696251ceaeba4e3dc7e677c5ac58",
+      "keywords": [
+        "jiyuan.solar.historical.civil.slice.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ585 source: two 1135 lodge-width candidates and search draft; no run."
+    },
+    {
+      "path": "原始证据/GZ585_纪元历史定朔与太阳逐日输入交集审计_chatgpt.md",
+      "blob": "a3ca576dc752cba485f66200906f917a1546c0d3",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ585 previous source: empty year intersection and frame mismatch, no new solar run."
+    },
+    {
+      "path": "实验/GZ447_逐日率进朔与赤黄宫界_chatgpt.js",
+      "blob": "c0607b00fd1f1b649bedad84d323d0cc12240a23",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ447 source gives month index 7, event corrections and calendar labels; reuse stored event, do not rerun."
+    },
+    {
+      "path": "实验/GZ447_逐日率进朔与赤黄宫界实际输出_chatgpt.json",
+      "blob": "ff9c9351edff14960ed44d6186f654f36a8238d8",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ447 stored continuous 5361.919055687527/7290 and physical 癸酉 / calendar 甲戌; no B/r."
+    },
+    {
+      "path": "实验/GZ448_黄赤全表与宫界实际输出_chatgpt.json",
+      "blob": "0f550ad7e174866d7b0cdc51df40a572055d9e62",
+      "keywords": [
+        "1135五月",
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ448 stored 1135 div1000/div10000 28-width arrays and precision sensitivity; no B/r."
+    },
+    {
+      "path": "实验/GZ448_黄赤全表与宫界精度诊断_chatgpt.js",
+      "blob": "48a120009c145eea5a95273f73d4c1257ec5b712",
+      "keywords": [
+        "1135五月",
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ448 implementation uses printed ring q=sum/4 and local time correction sensitivity, no civil series."
+    },
+    {
+      "path": "实验/GZ530_黄赤逆变换与逐日盈缩过宫消融_chatgpt.py",
+      "blob": "fdd0c66d54c90971051f1a2c07b0dcdb0bc7f005",
+      "keywords": [
+        "GZ530_黄赤逆变换"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ530 actual source rate construction and five-year non-civil samples; reuse algorithm not regenerate old outputs."
+    },
+    {
+      "path": "实验/GZ532_民日承接及半辰宿度接口_chatgpt.py",
+      "blob": "e04ac599b93872fc63a5e9ddf4b037a10799c493",
+      "keywords": [
+        "GZ532_民日承接"
+      ],
+      "disposition": "REUSE",
+      "reason": "GZ532 actual source contains civil(y), anchors(y), edges(y); original tested years exclude 1135. Reuse functions."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/existing_data_index.json",
+      "blob": "eb10cea219d5f9cec23190d17593a23f72c2578e",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Data index points to GZ448 output blob, candidate metadata only."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+      "blob": "8e46a8038aaee6793830992382ff8f73a638170b",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ583 old search inventory references GZ448 source/output, not a new result."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json",
+      "blob": "5a394c27138a47ff9b2dbd5417653fb9c6fa77ab",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b002.json",
+      "blob": "9d663501e0a6f8cce178c2de532d4066c1177853",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b003.json",
+      "blob": "342c8fffd56e5b8815a09014b4dfaae6bb0e55ee",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b004.json",
+      "blob": "4d81f0d30b173a745645a67c73bbfe39eb84fee1",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b005.json",
+      "blob": "aedd04e152c52e3fc42dbb032019c06f15ec9461",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b006.json",
+      "blob": "d93a7cdb4a3c8f543fc0c5f42cf7dde8e58b9a5e",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b007.json",
+      "blob": "c8b633f7a1b240a4b46b106ad2bbe39bc8842487",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b008.json",
+      "blob": "5826d7c3764e7cf026e126060f0ac6a2857e9e50",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b009.json",
+      "blob": "263864db357bbe14f6e84cb22a9dfa6486f344d6",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b010.json",
+      "blob": "3fa5c391aadbada06ced19fe1e44319c3a6e76db",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b011.json",
+      "blob": "24acc3bfb7475703844022840394c908e5c83dbd",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b012.json",
+      "blob": "69cdeb79a864fa455ad7b5970c5923e349d36979",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b013.json",
+      "blob": "7c91c22917d070c4a50fdb452fbedef0f97c4956",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b014.json",
+      "blob": "c2581e24db40b595e663a625ce375a4b9fde1ba3",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b015.json",
+      "blob": "ed28c59e51a9832d3ffef4b494f604475753b76b",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b016.json",
+      "blob": "280f335cf841612ff1cc045988d118913d2c633f",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b017.json",
+      "blob": "efde6ea636c3347bcb93bbfd8a114c0e5a144012",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b018.json",
+      "blob": "293bcb8d06fa8a1da577537b3a48f11f5700ad50",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b019.json",
+      "blob": "c93efa916c0377b38b0d0dfcc50664325893dc17",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b020.json",
+      "blob": "0d62fb0b8a69fc6589bdac86f46fe9fd29a3d5b8",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b021.json",
+      "blob": "292f4a2b23eab87ae0327c96280ff065ab7ac4c7",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b022.json",
+      "blob": "7eeaeffd41592dfd3241b58ecd96383b411b285b",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b023.json",
+      "blob": "923582840bad02ae22244bed006d47fcf972b43d",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v16.json",
+      "blob": "60656fe960ee9ee3dc46427f501a7437721ee9a5",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v17.json",
+      "blob": "4f2a9c6276371f63efff2be06930013399517f97",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v18.json",
+      "blob": "898d6076517634598b4903e740264c06c4c6f955",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v19.json",
+      "blob": "0ee42f967d1b1c2bcbe7aad1083c5fb42630bb00",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v20.json",
+      "blob": "cbf59dff14592f7b839cf9a5cf7def48d52eafc7",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v21.json",
+      "blob": "fd40fc117f5d4b429b452bcb3c8ad1ed09ec3903",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v22.json",
+      "blob": "0820c67e6408fbf4faf3d5d444e499df55623fa5",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v23.json",
+      "blob": "fe77ea146e4d6081302279cd651a4b5776cbe539",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v24.json",
+      "blob": "07641e3b2c277cfe7dcd1d2f4ddd7caa929301f0",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v25.json",
+      "blob": "f3fc6ebe8f57aa3e48ea409926189bfe7a1415be",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v26.json",
+      "blob": "280a7ca815044be77c6a55cd964caa70334f7923",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v27.json",
+      "blob": "647304f33f79a1112bb78d71ac17b814a240f52f",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v28.json",
+      "blob": "639948730bf1b77c921e4a3fa12e30aa0c104ad9",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v29.json",
+      "blob": "14f3b23e85164d464dc998185950307eb3a2c359",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v30.json",
+      "blob": "50f6541f5179bbe5fec5aff977d469e5c3c6d012",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v31.json",
+      "blob": "27f65145676a42854c643fc3d3fdc47da886745a",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v32.json",
+      "blob": "9b87bbc92545c57dc84a733a04b3f5787cdf61cf",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v33.json",
+      "blob": "68ea21f5e92bd2f74bc24945faa41227922efb3c",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v34.json",
+      "blob": "456d67cd423098fa75196c6982f4b3c68483ae4d",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v35.json",
+      "blob": "341d3b8eeeabea56ae062032103a21b56a77c4e3",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v36.json",
+      "blob": "0a6a5729e5d6bacf1ca697c9f465820e7dc1a358",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v37.json",
+      "blob": "ca7c39a30fec1b1806e5d39ed09ec5b5005c678b",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v38.json",
+      "blob": "607a06a59fb17933d571198596fa43cad14e687a",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v39.json",
+      "blob": "3a52e7c438826f27c8a666a8709a3c295ecc4b0c",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v40.json",
+      "blob": "133e95d40f061d807f64cb9c3be525d5f2a0680d",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v41.json",
+      "blob": "264c5b1341ea6c7d3a459ef345998cbd72676ca4",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v42.json",
+      "blob": "bd8ed873f68356284275fbbf15bb7e918d600505",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v43.json",
+      "blob": "a71e6826a3d24864d3e24d6fd0841feceb9ad61e",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v44.json",
+      "blob": "20292d37142435a08096a433dc8e9b75fd3ef1ff",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v45.json",
+      "blob": "f6c7d167d37ae232d8355cc1b464d597a447b136",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v46.json",
+      "blob": "bf87e103d2848d040a8f2776340423e2cd07529d",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "Actual JSON read in 3 batches of 18; only matching string fields $.reviews.153.path and $.reviews.154.path point to GZ448 source and output; identical cited object IDs and old reasons. No new civil-day B/r data.",
+      "matchedSourceBlobs": [
+        "48a120009c145eea5a95273f73d4c1257ec5b712",
+        "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+      ]
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ584_solar_event_review_e3732309.json",
+      "blob": "53b04a069e5429a0a968094a14d4becd8ed18ab3",
+      "keywords": [
+        "GZ532_民日承接"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ584 review ledger GZ532 source record explicitly conditional and not printed-table event output."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/实验.json",
+      "blob": "6615d829385c35dfb6c33fc7b684c56b807febfc",
+      "keywords": [
+        "GZ532_民日承接",
+        "GZ448_黄赤全表",
+        "GZ530_黄赤逆变换"
+      ],
+      "disposition": "RELATED",
+      "reason": "Experiment inventory entries point to old GZ448/530/532 objects; path/blob index only."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/migration_status.json",
+      "blob": "22449d3a6e8891542be8c440643dc0d5faba0dc4",
+      "keywords": [
+        "jiyuan.solar.historical.civil.slice.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "Machine state points to active unregistered request; no computation result."
+    },
+    {
+      "path": "工具/研究资产_chatgpt/publications/solar-event-regression-20261204/preflight.json",
+      "blob": "7e2c188799864870f31de8e991e4b8be8de04f1e",
+      "keywords": [
+        "GZ532_民日承接"
+      ],
+      "disposition": "RELATED",
+      "reason": "Previous GZ584 preflight references GZ532; authorization was for different synthetic printed-table task."
+    },
+    {
+      "path": "研究整理/GZ446_纪元开禧经朔与进朔阈值_chatgpt.md",
+      "blob": "acf919c4318b1d07b707f4a7473faefdafd08707",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ446 report: saved winter JDN/mean date anchor, 1135 May not calculated in GZ446; reuse anchor from actual JSON."
+    },
+    {
+      "path": "研究整理/GZ447_季节进朔与双历临界判别_chatgpt.md",
+      "blob": "9a4ea002080764ad27dad5b8f44c89c557b2c72b",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ447 report: date match and near threshold, unresolved unit and no true solar angle."
+    },
+    {
+      "path": "研究整理/GZ448_黄道全表留出与宫界参数异层_chatgpt.md",
+      "blob": "66aa33d283c239532b218ee234583c58633bb5aa",
+      "keywords": [
+        "GZ448_黄赤全表"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ448 report: 27/28 candidate table, room mismatch, not daily civil data."
+    },
+    {
+      "path": "研究整理/GZ584_状态与日志增量_chatgpt.md",
+      "blob": "86490693814f13accd13beb9f8f079a1e4ef4542",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ584 status: prior synthetic regression and missing historical B/r."
+    },
+    {
+      "path": "研究整理/GZ585_状态与日志增量_chatgpt.md",
+      "blob": "55cf19977b73a6c4f3125869c1f80fc221ce554b",
+      "keywords": [
+        "1135五月"
+      ],
+      "disposition": "RELATED",
+      "reason": "GZ585 status: existing source audit and exact draft, no historical two-day result."
+    }
+  ]
+}
