@@ -1,0 +1,377 @@
+{
+  "scope": "Conditional exact clock units, not a historical civil-time conversion or an established interpretation of fen; all cuts measured from an assumed 120-minute Zi interval; source variant3/4 independent of arithmetic. Tick=1/25s.",
+  "models": [
+    {
+      "N": 96,
+      "fen": 10,
+      "late": 3,
+      "A": 74250,
+      "B": 83250,
+      "gap": 22500,
+      "cutStartMinute": 49.5,
+      "cutEndMinute": 64.5,
+      "gapMinute": 15,
+      "midnightMinusFirstMinute": 10.5
+    },
+    {
+      "N": 96,
+      "fen": 10,
+      "late": 4,
+      "A": 74250,
+      "B": 105750,
+      "gap": 0,
+      "cutStartMinute": 49.5,
+      "cutEndMinute": 49.5,
+      "gapMinute": 0,
+      "midnightMinusFirstMinute": 10.5
+    },
+    {
+      "N": 96,
+      "fen": 60,
+      "late": 3,
+      "A": 68625,
+      "B": 70125,
+      "gap": 41250,
+      "cutStartMinute": 45.75,
+      "cutEndMinute": 73.25,
+      "gapMinute": 27.5,
+      "midnightMinusFirstMinute": 14.25
+    },
+    {
+      "N": 96,
+      "fen": 60,
+      "late": 4,
+      "A": 68625,
+      "B": 92625,
+      "gap": 18750,
+      "cutStartMinute": 45.75,
+      "cutEndMinute": 58.25,
+      "gapMinute": 12.5,
+      "midnightMinusFirstMinute": 14.25
+    },
+    {
+      "N": 100,
+      "fen": 10,
+      "late": 3,
+      "A": 71280,
+      "B": 79920,
+      "gap": 28800,
+      "cutStartMinute": 47.52,
+      "cutEndMinute": 66.72,
+      "gapMinute": 19.2,
+      "midnightMinusFirstMinute": 12.48
+    },
+    {
+      "N": 100,
+      "fen": 10,
+      "late": 4,
+      "A": 71280,
+      "B": 101520,
+      "gap": 7200,
+      "cutStartMinute": 47.52,
+      "cutEndMinute": 52.32,
+      "gapMinute": 4.8,
+      "midnightMinusFirstMinute": 12.48
+    },
+    {
+      "N": 100,
+      "fen": 60,
+      "late": 3,
+      "A": 65880,
+      "B": 67320,
+      "gap": 46800,
+      "cutStartMinute": 43.92,
+      "cutEndMinute": 75.12,
+      "gapMinute": 31.2,
+      "midnightMinusFirstMinute": 16.08
+    },
+    {
+      "N": 100,
+      "fen": 60,
+      "late": 4,
+      "A": 65880,
+      "B": 88920,
+      "gap": 25200,
+      "cutStartMinute": 43.92,
+      "cutEndMinute": 60.72,
+      "gapMinute": 16.8,
+      "midnightMinusFirstMinute": 16.08
+    },
+    {
+      "N": 120,
+      "fen": 10,
+      "late": 3,
+      "A": 59400,
+      "B": 66600,
+      "gap": 54000,
+      "cutStartMinute": 39.6,
+      "cutEndMinute": 75.6,
+      "gapMinute": 36,
+      "midnightMinusFirstMinute": 20.4
+    },
+    {
+      "N": 120,
+      "fen": 10,
+      "late": 4,
+      "A": 59400,
+      "B": 84600,
+      "gap": 36000,
+      "cutStartMinute": 39.6,
+      "cutEndMinute": 63.6,
+      "gapMinute": 24,
+      "midnightMinusFirstMinute": 20.4
+    },
+    {
+      "N": 120,
+      "fen": 60,
+      "late": 3,
+      "A": 54900,
+      "B": 56100,
+      "gap": 69000,
+      "cutStartMinute": 36.6,
+      "cutEndMinute": 82.6,
+      "gapMinute": 46,
+      "midnightMinusFirstMinute": 23.4
+    },
+    {
+      "N": 120,
+      "fen": 60,
+      "late": 4,
+      "A": 54900,
+      "B": 74100,
+      "gap": 51000,
+      "cutStartMinute": 36.6,
+      "cutEndMinute": 70.6,
+      "gapMinute": 34,
+      "midnightMinusFirstMinute": 23.4
+    }
+  ],
+  "monthZi": [
+    [
+      "壬",
+      "水",
+      7
+    ],
+    [
+      "癸",
+      "水",
+      23
+    ]
+  ],
+  "comparison": [
+    {
+      "k": "month7/30",
+      "minute": 28,
+      "against96decimalMinutes": 21.5
+    },
+    {
+      "k": "weight3/10",
+      "minute": 36,
+      "against96decimalMinutes": 13.5
+    },
+    {
+      "k": "month10/30",
+      "minute": 40,
+      "against96decimalMinutes": 9.5
+    },
+    {
+      "k": "3.3/8",
+      "minute": 49.5,
+      "against96decimalMinutes": 0
+    },
+    {
+      "k": "half",
+      "minute": 60,
+      "against96decimalMinutes": 10.5
+    },
+    {
+      "k": "3.3/7",
+      "minute": 56.57142857142857,
+      "against96decimalMinutes": 7.07142857142857
+    }
+  ],
+  "smallKePlacement": [
+    {
+      "name": "two small at end of halves; omit both",
+      "cut": 71280,
+      "min": 47.52,
+      "midnightMinusMin": 12.48
+    },
+    {
+      "name": "two small at beginning of halves; first small included",
+      "cut": 74880,
+      "min": 49.92,
+      "midnightMinusMin": 10.08
+    }
+  ],
+  "probes": [
+    {
+      "min": 36,
+      "clock": "23:36",
+      "D96": "壬",
+      "D100": "壬",
+      "variant7": "壬",
+      "ratio30": "癸",
+      "half": "壬",
+      "month7": "癸"
+    },
+    {
+      "min": 40,
+      "clock": "23:40",
+      "D96": "壬",
+      "D100": "壬",
+      "variant7": "壬",
+      "ratio30": "癸",
+      "half": "壬",
+      "month7": "癸"
+    },
+    {
+      "min": 44,
+      "clock": "23:44",
+      "D96": "壬",
+      "D100": "壬",
+      "variant7": "壬",
+      "ratio30": "癸",
+      "half": "壬",
+      "month7": "癸"
+    },
+    {
+      "min": 48,
+      "clock": "23:48",
+      "D96": "壬",
+      "D100": null,
+      "variant7": "壬",
+      "ratio30": "癸",
+      "half": "壬",
+      "month7": "癸"
+    },
+    {
+      "min": 50,
+      "clock": "23:50",
+      "D96": "癸",
+      "D100": null,
+      "variant7": null,
+      "ratio30": "癸",
+      "half": "壬",
+      "month7": "癸"
+    },
+    {
+      "min": 53,
+      "clock": "23:53",
+      "D96": "癸",
+      "D100": "癸",
+      "variant7": null,
+      "ratio30": "癸",
+      "half": "壬",
+      "month7": "癸"
+    },
+    {
+      "min": 59,
+      "clock": "23:59",
+      "D96": "癸",
+      "D100": "癸",
+      "variant7": null,
+      "ratio30": "癸",
+      "half": "壬",
+      "month7": "癸"
+    },
+    {
+      "min": 60,
+      "clock": "00:00",
+      "D96": "癸",
+      "D100": "癸",
+      "variant7": null,
+      "ratio30": "癸",
+      "half": "癸",
+      "month7": "癸"
+    },
+    {
+      "min": 61,
+      "clock": "00:01",
+      "D96": "癸",
+      "D100": "癸",
+      "variant7": null,
+      "ratio30": "癸",
+      "half": "癸",
+      "month7": "癸"
+    },
+    {
+      "min": 119,
+      "clock": "00:59",
+      "D96": "癸",
+      "D100": "癸",
+      "variant7": "癸",
+      "ratio30": "癸",
+      "half": "癸",
+      "month7": "癸"
+    }
+  ],
+  "dayBoundary": [
+    {
+      "dayStem": 0,
+      "lateZiPrevious": 0,
+      "lateZiNext": 2,
+      "earlyZi": 2
+    },
+    {
+      "dayStem": 1,
+      "lateZiPrevious": 2,
+      "lateZiNext": 4,
+      "earlyZi": 4
+    },
+    {
+      "dayStem": 2,
+      "lateZiPrevious": 4,
+      "lateZiNext": 6,
+      "earlyZi": 6
+    },
+    {
+      "dayStem": 3,
+      "lateZiPrevious": 6,
+      "lateZiNext": 8,
+      "earlyZi": 8
+    },
+    {
+      "dayStem": 4,
+      "lateZiPrevious": 8,
+      "lateZiNext": 0,
+      "earlyZi": 0
+    },
+    {
+      "dayStem": 5,
+      "lateZiPrevious": 0,
+      "lateZiNext": 2,
+      "earlyZi": 2
+    },
+    {
+      "dayStem": 6,
+      "lateZiPrevious": 2,
+      "lateZiNext": 4,
+      "earlyZi": 4
+    },
+    {
+      "dayStem": 7,
+      "lateZiPrevious": 4,
+      "lateZiNext": 6,
+      "earlyZi": 6
+    },
+    {
+      "dayStem": 8,
+      "lateZiPrevious": 6,
+      "lateZiNext": 8,
+      "earlyZi": 8
+    },
+    {
+      "dayStem": 9,
+      "lateZiPrevious": 8,
+      "lateZiNext": 0,
+      "earlyZi": 0
+    }
+  ],
+  "assertions": {
+    "full96decimal8": true,
+    "variant96decimal7Gap15": true,
+    "allLateStemShift2": true,
+    "monthZiStemOrder": true
+  }
+}
