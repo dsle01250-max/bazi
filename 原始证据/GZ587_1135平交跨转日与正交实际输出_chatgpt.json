@@ -1,0 +1,155 @@
+{
+  "scope": "E1 conditional continuous historical date; E2 electronic sources, not native integer, not independent observation",
+  "meanJDN": 2135780,
+  "meanIntegral": {
+    "exact": "76187037047380/1",
+    "decimal": 76187037047380
+  },
+  "meanRemainder": {
+    "exact": "2320/1",
+    "decimal": 2320
+  },
+  "R": {
+    "exact": "23487716/125",
+    "decimal": 187901.728
+  },
+  "distanceDays": {
+    "exact": "130942/91125",
+    "decimal": 1.4369492455418382
+  },
+  "A": {
+    "exact": "130951/729",
+    "decimal": 179.63100137174212
+  },
+  "W": {
+    "exact": "708520180078249/340122240000000",
+    "decimal": 2.0831339346649282
+  },
+  "flatJDN": 2135781,
+  "flatHour": 18.12464197530864,
+  "flatRemainder": {
+    "exact": "137634/25",
+    "decimal": 5505.36
+  },
+  "nightTurnRow": 21,
+  "nightTurnRemainder": {
+    "exact": "2509621/500",
+    "decimal": 5019.242
+  },
+  "eventTurnRow": 22,
+  "eventTurnRemainder": {
+    "exact": "1617301/500",
+    "decimal": 3234.602
+  },
+  "fixedOverrun": {
+    "exact": "1617301/500",
+    "decimal": 3234.602
+  },
+  "PfixedMinusReaddress": {
+    "exact": "-971974/30375",
+    "decimal": -31.999144032921812
+  },
+  "correctedTimeDifferenceSeconds": {
+    "exact": "62206336/164025",
+    "decimal": 379.2491144642585
+  },
+  "result": [
+    {
+      "name": "fixed_row21_tail_extrapolation",
+      "P": {
+        "exact": "-1110658/375",
+        "decimal": -2961.7546666666667
+      },
+      "correctedJDN": 2135782,
+      "correctedHour": 3.8752746227709194,
+      "correctedTurnRow": 22,
+      "correctedTurnRemainder": {
+        "exact": "1858907/300",
+        "decimal": 6196.356666666667
+      },
+      "L": {
+        "exact": "53235970895672955971/264955224960000000",
+        "decimal": 200.92440488278703
+      },
+      "lodge": "井",
+      "within": {
+        "exact": "15504535235552736629291/662388062400000000000",
+        "decimal": 23.407026961470095
+      },
+      "nextL": {
+        "exact": "52848386233143579971/264955224960000000",
+        "decimal": 199.4615740871766
+      },
+      "speedAngle": {
+        "exact": "341946654640523981/1700611200000000",
+        "decimal": 201.0727993797312
+      },
+      "speedMinusAnchor": {
+        "exact": "6320392444811/42591825000000",
+        "decimal": 0.14839449694421405
+      },
+      "mixedTimeSpeedMinusAnchor": {
+        "exact": "2513501084011/42591825000000",
+        "decimal": 0.059013697675809856
+      }
+    },
+    {
+      "name": "event_row22_readdress",
+      "P": {
+        "exact": "-88991324/30375",
+        "decimal": -2929.755522633745
+      },
+      "correctedJDN": 2135782,
+      "correctedHour": 3.769927646530847,
+      "correctedTurnRow": 22,
+      "correctedTurnRemainder": {
+        "exact": "748969439/121500",
+        "decimal": 6164.357522633745
+      },
+      "L": {
+        "exact": "53235970895672955971/264955224960000000",
+        "decimal": 200.92440488278703
+      },
+      "lodge": "井",
+      "within": {
+        "exact": "15504535235552736629291/662388062400000000000",
+        "decimal": 23.407026961470095
+      },
+      "nextL": {
+        "exact": "52848386233143579971/264955224960000000",
+        "decimal": 199.4615740871766
+      },
+      "speedAngle": {
+        "exact": "341845217692106573/1700611200000000",
+        "decimal": 201.01315203152052
+      },
+      "speedMinusAnchor": {
+        "exact": "76543036319167/862484456250000",
+        "decimal": 0.088747148733519
+      },
+      "mixedTimeSpeedMinusAnchor": {
+        "exact": "286370783567/862484456250000",
+        "decimal": 0.00033203008064877225
+      }
+    }
+  ],
+  "checks": {
+    "meanRemainder": true,
+    "meanTurnMatches": true,
+    "meanQiMatches": true,
+    "meanAddressMatches": true,
+    "periodRemainderZero": true,
+    "nightToEventTurn": true,
+    "sameAngle": true,
+    "correctionDifferenceNonzero": true,
+    "bothCrossCivilDay": true,
+    "row21EndMatchesRow22": true
+  },
+  "sourceBlobs": {
+    "实验/GZ446_经朔整数与朏朒代理实际输出_chatgpt.json": "72f63965683789f503767ffa68533c41df67f446",
+    "实验/GZ447_逐日率进朔与赤黄宫界实际输出_chatgpt.json": "ff9c9351edff14960ed44d6186f654f36a8238d8",
+    "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/report.json": "80203351b96b26ec40fd0b8561485739f9a19af9",
+    "原始证据/GZ583_纪元月离二十八行电子原表结构化_chatgpt.json": "e69ebddcde5dbeb2406a78acbbee39635c8e21eb",
+    "工具/研究资产_chatgpt/jiyuan_anchor_v1.mjs": "e47e20b8d0c86c6ae64d81c52e7a05a62bfd34b7"
+  }
+}
