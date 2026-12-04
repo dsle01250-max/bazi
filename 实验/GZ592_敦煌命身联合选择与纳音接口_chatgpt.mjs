@@ -7,12 +7,12 @@ const y=6,d=5,targetM=3,targetB=9,solar=branch(6),moonText=branch(5),moonTrue=br
 const lodges=[..."角亢氐房心尾箕斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸"];
 // received Wu Xing Jing Ji v28: ninth month angle lodge, count back from first day, each lodge one day.
 // Mapping 参->申 is directly in its worked example; not generated from modern equal longitude.
-const approxLodge=lodges[mod(lodges.indexOf("角")-(9-1),28)],approx27=[...lodges].filter(x=>x!=="牛"),approxLodge27=approx27[mod(approx27.indexOf("角")-8,27)];if(approxLodge!=="参"||approxLodge27!=="参")throw Error("lodge");
+const approx27=[...lodges].filter(x=>x!=="牛"),moonDirections=[lodges,approx27].flatMap(r=>[-1,1].map(step=>{const e=r[mod(r.indexOf("危")+step*9,r.length)],x=r[mod(r.indexOf("角")+step*8,r.length)];return {cycle:r.length,step,example:e,exampleMatches:e==="参",ninthMonthNinthDay:x,bodyBranch:x==="参"?"申":null,reason:x==="参"?"explicit source example maps 参 to 申":"host-to-palace unresolved; no forced label"}}));if(moonDirections.filter(r=>r.exampleMatches).length!==2||moonDirections.filter(r=>r.exampleMatches).some(r=>r.step!==1))throw Error("original example discriminator");
 const score=(m,b)=>({matches:[m===targetM,b===null?null:b===targetB],both:b!==null&&m===targetM&&b===targetB});
 const rows=[];
 for(const [time,h,asc,ascRange] of [["申",8,337.224,[314.462,337.224,2.742]],["辰",4,216.620,[204.780,216.620,228.417]]]){
  const a=branch(Math.floor(asc/30)),solarM=mod(solar+3-h,12);
- const candidates=[["ASC_DESC",a,mod(a+6,12)],["DAY_LODGE_OPPOSITE",lodge,mod(lodge+6,12)],["WUXING_SUN_TEXT_MOON",solarM,moonText],["WUXING_SUN_DAY_LODGE",solarM,lodge],["WUXING_SUN_MONTH_TABLE_MOON",solarM,8],["WUXING_SUN_TRUE_MOON",solarM,time==="申"?moonTrue:null]];
+ const candidates=[["ASC_DESC",a,mod(a+6,12)],["DAY_LODGE_OPPOSITE",lodge,mod(lodge+6,12)],["WUXING_SUN_TEXT_MOON",solarM,moonText],["WUXING_SUN_DAY_LODGE",solarM,lodge],["WUXING_SUN_MONTH_TABLE_LITERAL_REVERSE",solarM,8],["WUXING_SUN_MONTH_TABLE_EXAMPLE_DIRECTION",solarM,null],["WUXING_SUN_TRUE_MOON",solarM,time==="申"?moonTrue:null]];
  for(const [model,m,b] of candidates)rows.push({time,model,month:null,m:loc(m),b:b===null?null:loc(b),score:score(m,b)});
  const monthModels=[];
  for(const n of [9,8]){
@@ -24,7 +24,7 @@ for(const [time,h,asc,ascRange] of [["申",8,337.224,[314.462,337.224,2.742]],["
  const t=rows.filter(r=>r.time===time); if(t.filter(r=>r.score.both).length!==(time==="申"?1:2))throw Error("joint score");
  rows.push({time,model:"DOWNSTREAM_CODE_LEDGER",monthModels,yearLu:g203.rows[6],hourCode:pair(H(d,h),h),trueAscSamples:ascRange,ascMidpoint:a,solarM:loc(solarM)});
 }
-return{scope:"Conditional reconstruction of joint fate/body selector and downstream codes, not historically attributed later rule or independent sample. Reuse J37 and GZ203/509. No new ephemeris.",target:{m:loc(targetM),b:loc(targetB)},moonApprox:{month:9,day:9,lodge28:approxLodge,lodge27:approxLodge27,body:loc(8)},rows,oppositionIdentity:"ZW B-M=2h (mod12), opposite iff h=3 or 9; neither Shen nor Chen."};
+return{scope:"Conditional reconstruction of joint fate/body selector and downstream codes, not historically attributed later rule or independent sample. Reuse J37 and GZ203/509. No new ephemeris.",target:{m:loc(targetM),b:loc(targetB)},moonApprox:{month:9,day:9,sourceExample:"正月初十，危→参→申",directionCandidates:moonDirections,scope:"Printed reverse conflicts with both conventional ring sequences; example-compatible forward gives 牛 or 女; exact palace not assigned without same-source mapping. Literal reverse gives 参 but fails source example."},rows,oppositionIdentity:"ZW B-M=2h (mod12), opposite iff h=3 or 9; neither Shen nor Chen."};
 }
 const paths=["凭证/历推J37_P4071七政黄经与申辰双时刻全球并列源证账_chatgpt.md","实验/GZ203_禄位遁干与安命实际输出_chatgpt.json","研究整理/GZ509_项目记忆与验收缺口审计_chatgpt.md","实验/GZ203_禄位遁干与五星捷论安命接口_chatgpt.js"];
 console.log(JSON.stringify(research(...paths.map((p,i)=>i===1?JSON.parse(readFileSync(p,'utf8')):readFileSync(p,'utf8'))),null,2));
