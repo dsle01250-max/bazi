@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "request": {
+    "operator": "jiyuan.node.anchor.v1",
+    "preset": "raw",
+    "params": {},
+    "input": {
+      "jiyuanAnchor": {
+        "frame": "jiyuan.S79.L477_L482.same_epoch_ancient_degrees",
+        "d": "1",
+        "A": "20",
+        "W": "5",
+        "P": "0"
+      }
+    }
+  },
+  "keywords": [
+    "纪元正交",
+    "紀元正交",
+    "五千四百五十三",
+    "交终度",
+    "交終度",
+    "jiyuan.node.anchor.v1",
+    "72900/5453"
+  ],
+  "delta": "查重后仅实现并验证同历同历元连续有理条件初锚、时间朏减朒加与独立刊交终角递推的明确输入合同；旧角桥/重锚残差仅复用，若相同合同已存在则REUSE",
+  "scope": "宋史79 L477–482、宋80交终分/度；单一合成输入fixture；不恢复历元绝对初值、月表、原整数舍位、九道、E4/E5；不运行观天或现代星历。请求仅草案，须先注册并完整当前HEAD prepare和逐路径审核；不能直接运行。",
+  "reused": [
+    "jiyuan.node.longitude-interface@1",
+    "jiyuan.node.correction-interfaces@1",
+    "jiyuan.node.angle-period-closure@1",
+    "jiyuan.node.synodic-reanchor-closure@1",
+    "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md@e77c4e15c769c4e75a7e00dc05f494b6c7305ecd",
+    "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md@63d2f8fe91f7932600a2e568f471064abc6e9104"
+  ],
+  "disposition": "UNDECIDED",
+  "candidateSource": "实验/GZ583_纪元正交条件算子合同草案_chatgpt.mjs",
+  "candidateBlob": "452c11b83b2fcd9c05ff2dc0f2afeba233d99389",
+  "note": "有理合成fixture已做11项源码QA，不是历史生产运行。检索词具体化只是新请求草案，不改变旧广词预检规则或范围，不把916路径等同新请求审查；原AGENTS读回异常仍待确认。"
+}
