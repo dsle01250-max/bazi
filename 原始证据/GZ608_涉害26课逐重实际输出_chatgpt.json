@@ -1,0 +1,2876 @@
+{
+  "scope": "Single visual transcription of explicitly selected comparative rows, not independent historical observations. Inclusive/exclusive origin and season-first with inclusive depth tie; first lesson is local remaining tie candidate, not full global tie rule.",
+  "summary": {
+    "n": 26,
+    "ordinary": 24,
+    "old": 20,
+    "exclusive": 20,
+    "inclusive": 26,
+    "season": 3,
+    "exclusiveCounts": 0,
+    "inclusiveCounts": 26,
+    "oldTableSame": 1,
+    "oldTableOther": 24,
+    "oldTableOCR": 1,
+    "oldDiffCoverage": 17,
+    "oldDiffCheck": 17
+  },
+  "results": [
+    {
+      "page": 13,
+      "day": "甲申",
+      "up": "戌",
+      "d": 0,
+      "b": 8,
+      "k": 8,
+      "expect": "子申辰",
+      "other": "戌午寅",
+      "nOther": 4,
+      "nExpect": 5,
+      "old": "子申辰",
+      "oldKind": "涉害",
+      "oldTable": "戌午寅",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "戌",
+          "g": "寅",
+          "lo": 0,
+          "i": 0,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "寅",
+              "n": 2
+            },
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "子",
+          "g": "辰",
+          "lo": 2,
+          "i": 3,
+          "ex": 4,
+          "inc": 5,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "子申辰",
+      "inclusive": "子申辰",
+      "season": "戌午寅",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 13,
+      "day": "甲午",
+      "up": "子",
+      "d": 0,
+      "b": 6,
+      "k": 10,
+      "expect": "寅子戌",
+      "other": "戌申午",
+      "nOther": 2,
+      "nExpect": 6,
+      "old": "寅子戌",
+      "oldKind": "涉害",
+      "oldTable": "戌申午",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "戌",
+          "g": "子",
+          "lo": 4,
+          "i": 1,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "子",
+              "n": 1
+            },
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "寅",
+          "g": "辰",
+          "lo": 2,
+          "i": 3,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "寅子戌",
+      "inclusive": "寅子戌",
+      "season": "戌申午",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 13,
+      "day": "甲辰",
+      "up": "子",
+      "d": 0,
+      "b": 4,
+      "k": 10,
+      "expect": "寅子戌",
+      "other": "戌申午",
+      "nOther": 2,
+      "nExpect": 6,
+      "old": "寅子戌",
+      "oldKind": "涉害",
+      "oldTable": "戌申午",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "戌",
+          "g": "子",
+          "lo": 4,
+          "i": 1,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "子",
+              "n": 1
+            },
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "寅",
+          "g": "辰",
+          "lo": 2,
+          "i": 2,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "寅子戌",
+      "inclusive": "寅子戌",
+      "season": "戌申午",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 13,
+      "day": "甲辰",
+      "up": "未",
+      "d": 0,
+      "b": 4,
+      "k": 5,
+      "expect": "子巳戌",
+      "other": "寅未子",
+      "nOther": 2,
+      "nExpect": 3,
+      "old": "寅未子",
+      "oldKind": "涉害",
+      "oldTable": "寅未子",
+      "oldTableStatus": "same",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "子",
+          "g": "未",
+          "lo": 2,
+          "i": 1,
+          "ex": 1,
+          "inc": 3,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "寅",
+          "g": "酉",
+          "lo": 3,
+          "i": 3,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "酉",
+              "n": 1
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "寅未子",
+      "inclusive": "子巳戌",
+      "season": "寅未子",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    },
+    {
+      "page": 13,
+      "day": "甲辰",
+      "up": "戌",
+      "d": 0,
+      "b": 4,
+      "k": 8,
+      "expect": "子申辰",
+      "other": "戌午寅",
+      "nOther": 4,
+      "nExpect": 5,
+      "old": "子申辰",
+      "oldKind": "涉害",
+      "oldTable": "戊午寅",
+      "oldTableStatus": "OCR",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "戌",
+          "g": "寅",
+          "lo": 0,
+          "i": 0,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "寅",
+              "n": 2
+            },
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "子",
+          "g": "辰",
+          "lo": 2,
+          "i": 2,
+          "ex": 4,
+          "inc": 5,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "子申辰",
+      "inclusive": "子申辰",
+      "season": "戌午寅",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 13,
+      "day": "乙卯",
+      "up": "寅",
+      "d": 1,
+      "b": 3,
+      "k": 10,
+      "expect": "亥酉未",
+      "other": "丑亥酉",
+      "nOther": 2,
+      "nExpect": 6,
+      "old": "亥酉未",
+      "oldKind": "涉害",
+      "oldTable": "丑亥酉",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 0
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "丑",
+          "lo": 2,
+          "i": 3,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "亥酉未",
+      "inclusive": "亥酉未",
+      "season": "丑亥酉",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 13,
+      "day": "乙卯",
+      "up": "申",
+      "d": 1,
+      "b": 3,
+      "k": 4,
+      "expect": "亥卯未",
+      "other": "未亥卯",
+      "nOther": 2,
+      "nExpect": 3,
+      "old": "未亥卯",
+      "oldKind": "涉害",
+      "oldTable": "未亥卯",
+      "oldTableStatus": "same",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "未",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "未",
+          "lo": 2,
+          "i": 3,
+          "ex": 1,
+          "inc": 3,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "未亥卯",
+      "inclusive": "亥卯未",
+      "season": "未亥卯",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    },
+    {
+      "page": 14,
+      "day": "乙卯",
+      "up": "亥",
+      "d": 1,
+      "b": 3,
+      "k": 7,
+      "expect": "午丑申",
+      "other": "戌巳子",
+      "nOther": 2,
+      "nExpect": 4,
+      "old": "午丑申",
+      "oldKind": "涉害",
+      "oldTable": "戌巳子",
+      "oldTableStatus": "diff",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "午",
+          "g": "亥",
+          "lo": 4,
+          "i": 1,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "亥",
+              "n": 2
+            },
+            {
+              "g": "子",
+              "n": 1
+            },
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            },
+            {
+              "g": "巳",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "戌",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "午丑申",
+      "inclusive": "午丑申",
+      "season": "午丑申",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    },
+    {
+      "page": 14,
+      "day": "丁卯",
+      "up": "巳",
+      "d": 3,
+      "b": 3,
+      "k": 10,
+      "expect": "亥酉未",
+      "other": "丑亥酉",
+      "nOther": 2,
+      "nExpect": 6,
+      "old": "亥酉未",
+      "oldKind": "涉害",
+      "oldTable": "亥酉未",
+      "oldTableStatus": "same",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 0
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "丑",
+          "lo": 2,
+          "i": 3,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "亥酉未",
+      "inclusive": "亥酉未",
+      "season": "丑亥酉",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "丁卯",
+      "up": "亥",
+      "d": 3,
+      "b": 3,
+      "k": 4,
+      "expect": "亥卯未",
+      "other": "未亥卯",
+      "nOther": 2,
+      "nExpect": 3,
+      "old": "未亥卯",
+      "oldKind": "涉害",
+      "oldTable": "未亥卯",
+      "oldTableStatus": "same",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "未",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "未",
+          "lo": 2,
+          "i": 3,
+          "ex": 1,
+          "inc": 3,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "未亥卯",
+      "inclusive": "亥卯未",
+      "season": "未亥卯",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    },
+    {
+      "page": 14,
+      "day": "己卯",
+      "up": "巳",
+      "d": 5,
+      "b": 3,
+      "k": 10,
+      "expect": "亥酉未",
+      "other": "丑亥酉",
+      "nOther": 2,
+      "nExpect": 6,
+      "old": "亥酉未",
+      "oldKind": "涉害",
+      "oldTable": "丑亥酉",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 0
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "丑",
+          "lo": 2,
+          "i": 3,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "亥酉未",
+      "inclusive": "亥酉未",
+      "season": "丑亥酉",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "己卯",
+      "up": "亥",
+      "d": 5,
+      "b": 3,
+      "k": 4,
+      "expect": "亥卯未",
+      "other": "未亥卯",
+      "nOther": 2,
+      "nExpect": 3,
+      "old": "未亥卯",
+      "oldKind": "涉害",
+      "oldTable": "未亥卯",
+      "oldTableStatus": "same",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "亥",
+          "g": "未",
+          "lo": 2,
+          "i": 0,
+          "ex": 1,
+          "inc": 3,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "u": "未",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "未亥卯",
+      "inclusive": "亥卯未",
+      "season": "未亥卯",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    },
+    {
+      "page": 14,
+      "day": "己亥",
+      "up": "亥",
+      "d": 5,
+      "b": 11,
+      "k": 4,
+      "expect": "亥卯未",
+      "other": "未亥卯",
+      "nOther": 2,
+      "nExpect": 3,
+      "old": "未亥卯",
+      "oldKind": "涉害",
+      "oldTable": "未亥卯",
+      "oldTableStatus": "same",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "亥",
+          "g": "未",
+          "lo": 2,
+          "i": 0,
+          "ex": 1,
+          "inc": 3,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "u": "未",
+          "g": "卯",
+          "lo": 0,
+          "i": 3,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "未亥卯",
+      "inclusive": "亥卯未",
+      "season": "未亥卯",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    },
+    {
+      "page": 14,
+      "day": "己丑",
+      "up": "卯",
+      "d": 5,
+      "b": 1,
+      "k": 8,
+      "expect": "卯亥未",
+      "other": "巳丑酉",
+      "nOther": 2,
+      "nExpect": 4,
+      "old": "卯亥未",
+      "oldKind": "涉害",
+      "oldTable": "巳丑酉",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "卯",
+          "g": "未",
+          "lo": 2,
+          "i": 0,
+          "ex": 2,
+          "inc": 4,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "巳",
+          "g": "酉",
+          "lo": 3,
+          "i": 3,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "酉",
+              "n": 1
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 0
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "卯亥未",
+      "inclusive": "卯亥未",
+      "season": "巳丑酉",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "己酉",
+      "up": "卯",
+      "d": 5,
+      "b": 9,
+      "k": 8,
+      "expect": "卯亥未",
+      "other": "巳丑酉",
+      "nOther": 2,
+      "nExpect": 4,
+      "old": "卯亥未",
+      "oldKind": "涉害",
+      "oldTable": "巳丑酉",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "卯",
+          "g": "未",
+          "lo": 2,
+          "i": 0,
+          "ex": 2,
+          "inc": 4,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "巳",
+          "g": "酉",
+          "lo": 3,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "酉",
+              "n": 1
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 0
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "卯亥未",
+      "inclusive": "卯亥未",
+      "season": "巳丑酉",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "庚午",
+      "up": "辰",
+      "d": 6,
+      "b": 6,
+      "k": 8,
+      "expect": "子申辰",
+      "other": "戌午寅",
+      "nOther": 4,
+      "nExpect": 5,
+      "old": "子申辰",
+      "oldKind": "涉害",
+      "oldTable": "戌午寅",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "子",
+          "g": "辰",
+          "lo": 2,
+          "i": 1,
+          "ex": 4,
+          "inc": 5,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "戌",
+          "g": "寅",
+          "lo": 0,
+          "i": 3,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "寅",
+              "n": 2
+            },
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "子申辰",
+      "inclusive": "子申辰",
+      "season": "戌午寅",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "庚寅",
+      "up": "辰",
+      "d": 6,
+      "b": 2,
+      "k": 8,
+      "expect": "子申辰",
+      "other": "戌午寅",
+      "nOther": 4,
+      "nExpect": 5,
+      "old": "子申辰",
+      "oldKind": "涉害",
+      "oldTable": "戌午寅",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "子",
+          "g": "辰",
+          "lo": 2,
+          "i": 1,
+          "ex": 4,
+          "inc": 5,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "戌",
+          "g": "寅",
+          "lo": 0,
+          "i": 2,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "寅",
+              "n": 2
+            },
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "子申辰",
+      "inclusive": "子申辰",
+      "season": "戌午寅",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "庚午",
+      "up": "午",
+      "d": 6,
+      "b": 6,
+      "k": 10,
+      "expect": "寅子戌",
+      "other": "午辰寅",
+      "nOther": 4,
+      "nExpect": 6,
+      "old": "寅子戌",
+      "oldKind": "涉害",
+      "oldTable": "午辰寅",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "午",
+          "g": "申",
+          "lo": 3,
+          "i": 0,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "申",
+              "n": 2
+            },
+            {
+              "g": "酉",
+              "n": 1
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 0
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            },
+            {
+              "g": "巳",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "寅",
+          "g": "辰",
+          "lo": 2,
+          "i": 3,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "寅子戌",
+      "inclusive": "寅子戌",
+      "season": "午辰寅",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "庚辰",
+      "up": "午",
+      "d": 6,
+      "b": 4,
+      "k": 10,
+      "expect": "寅子戌",
+      "other": "午辰寅",
+      "nOther": 4,
+      "nExpect": 6,
+      "old": "寅子戌",
+      "oldKind": "涉害",
+      "oldTable": "午辰寅",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "午",
+          "g": "申",
+          "lo": 3,
+          "i": 0,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "申",
+              "n": 2
+            },
+            {
+              "g": "酉",
+              "n": 1
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 0
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            },
+            {
+              "g": "巳",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "寅",
+          "g": "辰",
+          "lo": 2,
+          "i": 2,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "寅子戌",
+      "inclusive": "寅子戌",
+      "season": "午辰寅",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "辛卯",
+      "up": "寅",
+      "d": 7,
+      "b": 3,
+      "k": 4,
+      "expect": "亥卯未",
+      "other": "未亥卯",
+      "nOther": 2,
+      "nExpect": 3,
+      "old": "未亥卯",
+      "oldKind": "涉害",
+      "oldTable": "未亥卯",
+      "oldTableStatus": "same",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "未",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "未",
+          "lo": 2,
+          "i": 3,
+          "ex": 1,
+          "inc": 3,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "未亥卯",
+      "inclusive": "亥卯未",
+      "season": "未亥卯",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    },
+    {
+      "page": 14,
+      "day": "辛卯",
+      "up": "申",
+      "d": 7,
+      "b": 3,
+      "k": 10,
+      "expect": "亥酉未",
+      "other": "丑亥酉",
+      "nOther": 2,
+      "nExpect": 6,
+      "old": "亥酉未",
+      "oldKind": "涉害",
+      "oldTable": "丑亥酉",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 0
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "丑",
+          "lo": 2,
+          "i": 3,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "亥酉未",
+      "inclusive": "亥酉未",
+      "season": "丑亥酉",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 14,
+      "day": "癸酉",
+      "up": "申",
+      "d": 9,
+      "b": 9,
+      "k": 7,
+      "expect": "亥午丑",
+      "other": "卯戌巳",
+      "nOther": 4,
+      "nExpect": 5,
+      "old": "亥午丑",
+      "oldKind": "涉害",
+      "oldTable": "卯戌巳",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "卯",
+          "g": "申",
+          "lo": 3,
+          "i": 1,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "申",
+              "n": 2
+            },
+            {
+              "g": "酉",
+              "n": 1
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 0
+            },
+            {
+              "g": "寅",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "辰",
+          "lo": 2,
+          "i": 3,
+          "ex": 4,
+          "inc": 5,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "亥午丑",
+      "inclusive": "亥午丑",
+      "season": "卯戌巳",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 15,
+      "day": "癸未",
+      "up": "酉",
+      "d": 9,
+      "b": 7,
+      "k": 8,
+      "expect": "卯亥未",
+      "other": "巳丑酉",
+      "nOther": 2,
+      "nExpect": 4,
+      "old": "卯亥未",
+      "oldKind": "涉害",
+      "oldTable": "巳丑酉",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "g": "酉",
+          "lo": 3,
+          "i": 1,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "酉",
+              "n": 1
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 0
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "卯",
+          "g": "未",
+          "lo": 2,
+          "i": 2,
+          "ex": 2,
+          "inc": 4,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            },
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "卯亥未",
+      "inclusive": "卯亥未",
+      "season": "巳丑酉",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 15,
+      "day": "癸卯",
+      "up": "亥",
+      "d": 9,
+      "b": 3,
+      "k": 10,
+      "expect": "亥酉未",
+      "other": "丑亥酉",
+      "nOther": 2,
+      "nExpect": 6,
+      "old": "亥酉未",
+      "oldKind": "涉害",
+      "oldTable": "丑亥酉",
+      "oldTableStatus": "diff",
+      "oldDifference": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "g": "卯",
+          "lo": 0,
+          "i": 2,
+          "ex": 1,
+          "inc": 2,
+          "rank": 1,
+          "steps": [
+            {
+              "g": "卯",
+              "n": 1
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 0
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 0
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 0
+            },
+            {
+              "g": "亥",
+              "n": 0
+            },
+            {
+              "g": "子",
+              "n": 0
+            }
+          ]
+        },
+        {
+          "u": "亥",
+          "g": "丑",
+          "lo": 2,
+          "i": 3,
+          "ex": 5,
+          "inc": 6,
+          "rank": 0,
+          "steps": [
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 1
+            },
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "exclusive": "亥酉未",
+      "inclusive": "亥酉未",
+      "season": "丑亥酉",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": true
+    },
+    {
+      "page": 15,
+      "day": "戊辰",
+      "up": "亥",
+      "d": 4,
+      "b": 4,
+      "k": 6,
+      "expect": "亥巳亥",
+      "other": "巳亥巳",
+      "nOther": 4,
+      "nExpect": 4,
+      "old": "亥巳亥",
+      "oldKind": "反吟有克",
+      "oldTable": "巳亥巳",
+      "oldTableStatus": "diff",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "亥",
+          "g": "巳",
+          "lo": 2,
+          "i": 0,
+          "ex": 3,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "u": "巳",
+          "g": "亥",
+          "lo": 4,
+          "i": 1,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "亥",
+              "n": 2
+            },
+            {
+              "g": "子",
+              "n": 1
+            },
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "亥巳亥",
+      "inclusive": "亥巳亥",
+      "season": "亥巳亥",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    },
+    {
+      "page": 15,
+      "day": "戊戌",
+      "up": "亥",
+      "d": 4,
+      "b": 10,
+      "k": 6,
+      "expect": "亥巳亥",
+      "other": "巳亥巳",
+      "nOther": 4,
+      "nExpect": 4,
+      "old": "亥巳亥",
+      "oldKind": "反吟有克",
+      "oldTable": "巳亥巳",
+      "oldTableStatus": "diff",
+      "oldDifference": false,
+      "candidates": [
+        {
+          "u": "亥",
+          "g": "巳",
+          "lo": 2,
+          "i": 0,
+          "ex": 3,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "巳",
+              "n": 1
+            },
+            {
+              "g": "午",
+              "n": 0
+            },
+            {
+              "g": "未",
+              "n": 2
+            },
+            {
+              "g": "申",
+              "n": 0
+            },
+            {
+              "g": "酉",
+              "n": 0
+            },
+            {
+              "g": "戌",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "u": "巳",
+          "g": "亥",
+          "lo": 4,
+          "i": 1,
+          "ex": 2,
+          "inc": 4,
+          "rank": 2,
+          "steps": [
+            {
+              "g": "亥",
+              "n": 2
+            },
+            {
+              "g": "子",
+              "n": 1
+            },
+            {
+              "g": "丑",
+              "n": 1
+            },
+            {
+              "g": "寅",
+              "n": 0
+            },
+            {
+              "g": "卯",
+              "n": 0
+            },
+            {
+              "g": "辰",
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "exclusive": "亥巳亥",
+      "inclusive": "亥巳亥",
+      "season": "亥巳亥",
+      "counts": {
+        "exclusive": false,
+        "inclusive": true
+      },
+      "oldCandidateCheck": null
+    }
+  ],
+  "assertions": {
+    "n26": true,
+    "unique26": true,
+    "oldCandidateCheck": true,
+    "replication": true
+  }
+}
