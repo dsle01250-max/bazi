@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "request": {
+    "operator": "jiyuan.solar.historical.civil.slice.v1",
+    "preset": "raw",
+    "params": {},
+    "input": {
+      "jiyuanHistoricalSolarSlice": {
+        "frame": "jiyuan.S79.L274.L329.L334.L473.civil_slice.conditional",
+        "calculationYear": 1135,
+        "eventLabel": "1135五月",
+        "eventBlob": "ff9c9351edff14960ed44d6186f654f36a8238d8",
+        "eventRowIndex": 2,
+        "physicalDay": "癸酉",
+        "calendarDay": "甲戌",
+        "eventModel": "continuous",
+        "eventRemainderDecimal": "5361.919055687527",
+        "day法": 7290,
+        "dayOffsets": [
+          0,
+          1
+        ],
+        "rateIndex": [
+          0,
+          1
+        ],
+        "annualRateAllocation": [
+          false,
+          true
+        ],
+        "civilSourceBlob": "e04ac599b93872fc63a5e9ddf4b037a10799c493",
+        "hostSourceBlob": "0f550ad7e174866d7b0cdc51df40a572055d9e62",
+        "hostFrames": [
+          "GZ448_y1135_div1000_printed_ring_continuous",
+          "GZ532_exact_ring_annual_C4_candidate"
+        ],
+        "phaseIndex": 0
+      }
+    }
+  },
+  "keywords": [
+    "1135五月",
+    "1135年五月",
+    "GZ532_民日承接",
+    "GZ448_黄赤全表",
+    "GZ530_黄赤逆变换",
+    "jiyuan.solar.historical.civil.slice.v1"
+  ],
+  "delta": "在未有同合同已存两日数据的前提下，只迁移GZ532既有算法以生成1135五月物理癸酉与次日夜半、日率及相容黄道宿界；区分年度项、日率索引、刊环与精确环，保存全部候选，不复算GZ447定朔或GZ448已存表",
+  "scope": "单一历史日期索引、两日地址、0/1日率索引×年度项有/无的有限竞争。先用固定HEAD查重；已有同定义结果REUSE。GZ448刊环连续28宽直接读取，舍入闭合失败不修；GZ532精确环年度宿界若确需生成须显式前置，精确环末宿补余仅研究者候选。冻结GZ447连续小余原始存储十进制字符串（非历史精确分数），用原积年/经朔日干支与纪元年冬至民日映射验证日期，不能由注历甲戌倒取夜半。若两框架不能合法拼接分别报告BLOCKED，不隐式缩放。输出B0,B1,r0,r1, e_raw/e_eff区分、物理朔加时S、宿表ID/环/零点及宿内度，必要的接缝与次日反事实；仅条件算法候选，不是原生整数历或古盘。不得生成其它年份、九道或新全历。未注册、未计算。",
+  "reused": [
+    "GZ447 ff9c9351edff14960ed44d6186f654f36a8238d8",
+    "GZ448 0f550ad7e174866d7b0cdc51df40a572055d9e62",
+    "GZ449 fc8c243fbebf32ad9aa182792462ab68d1f677ed",
+    "GZ530 fdd0c66d54c90971051f1a2c07b0dcdb0bc7f005",
+    "GZ531 cf3b04d62fe05187eba5797b9eb48b53f3077a30",
+    "GZ532 e04ac599b93872fc63a5e9ddf4b037a10799c493"
+  ],
+  "disposition": "UNDECIDED",
+  "note": "Draft search only. Operator proposed, not registered. No production permission. If existing same-frame source is found do not implement new adapter; if genuinely missing, scope registration and re-prepare any modified plan before authorized execution."
+}
