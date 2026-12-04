@@ -1,0 +1,1661 @@
+{
+  "scope": "Exact discrete partition diagnostics. Weight n is count in group, not elapsed day. Modern labels/order for comparison. HeTu drop10 per Zhu Xi; Wuxing Dayi source provenance from GZ613; no historical derivation order claim. Relabeling is upper bound only.",
+  "checks": 15,
+  "labels": [
+    "水",
+    "火",
+    "木",
+    "金",
+    "土"
+  ],
+  "he": [
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "trunc": [
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5
+    ]
+  ],
+  "native": [
+    [
+      1,
+      8
+    ],
+    [
+      9
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "heWeights": [
+    7,
+    9,
+    11,
+    13,
+    5
+  ],
+  "nativeWeights": [
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "doubleHe": [
+    14,
+    18,
+    22,
+    26,
+    10
+  ],
+  "doubleNative": [
+    18,
+    18,
+    18,
+    18,
+    18
+  ],
+  "rows": [
+    {
+      "n": 1,
+      "he": "水",
+      "native": "水",
+      "same": true
+    },
+    {
+      "n": 2,
+      "he": "火",
+      "native": "金",
+      "same": false
+    },
+    {
+      "n": 3,
+      "he": "木",
+      "native": "木",
+      "same": true
+    },
+    {
+      "n": 4,
+      "he": "金",
+      "native": "土",
+      "same": false
+    },
+    {
+      "n": 5,
+      "he": "土",
+      "native": "土",
+      "same": true
+    },
+    {
+      "n": 6,
+      "he": "水",
+      "native": "木",
+      "same": false
+    },
+    {
+      "n": 7,
+      "he": "火",
+      "native": "金",
+      "same": false
+    },
+    {
+      "n": 8,
+      "he": "木",
+      "native": "水",
+      "same": false
+    },
+    {
+      "n": 9,
+      "he": "金",
+      "native": "火",
+      "same": false
+    }
+  ],
+  "matrix": [
+    [
+      1,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      9,
+      0
+    ],
+    [
+      8,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "sameWeight": 9,
+  "minMove": 6,
+  "actualNativeRelabelWeight": 36,
+  "opposite": [
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5
+    ]
+  ],
+  "partitions": 945,
+  "equal": [
+    [
+      [
+        9
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  ],
+  "relabel": [
+    {
+      "p": [
+        "水",
+        "火",
+        "木",
+        "金",
+        "土"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "水",
+        "火",
+        "木",
+        "土",
+        "金"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "水",
+        "火",
+        "金",
+        "木",
+        "土"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 6
+    },
+    {
+      "p": [
+        "水",
+        "火",
+        "金",
+        "土",
+        "木"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 5
+    },
+    {
+      "p": [
+        "水",
+        "火",
+        "土",
+        "木",
+        "金"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 1
+    },
+    {
+      "p": [
+        "水",
+        "火",
+        "土",
+        "金",
+        "木"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 1
+    },
+    {
+      "p": [
+        "水",
+        "木",
+        "火",
+        "金",
+        "土"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 6
+    },
+    {
+      "p": [
+        "水",
+        "木",
+        "火",
+        "土",
+        "金"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 5
+    },
+    {
+      "p": [
+        "水",
+        "木",
+        "金",
+        "火",
+        "土"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 15
+    },
+    {
+      "p": [
+        "水",
+        "木",
+        "金",
+        "土",
+        "火"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 5
+    },
+    {
+      "p": [
+        "水",
+        "木",
+        "土",
+        "火",
+        "金"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 10
+    },
+    {
+      "p": [
+        "水",
+        "木",
+        "土",
+        "金",
+        "火"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 1
+    },
+    {
+      "p": [
+        "水",
+        "金",
+        "火",
+        "木",
+        "土"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 15
+    },
+    {
+      "p": [
+        "水",
+        "金",
+        "火",
+        "土",
+        "木"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 14
+    },
+    {
+      "p": [
+        "水",
+        "金",
+        "木",
+        "火",
+        "土"
+      ],
+      "matchDigits": 6,
+      "matchWeight": 27
+    },
+    {
+      "p": [
+        "水",
+        "金",
+        "木",
+        "土",
+        "火"
+      ],
+      "matchDigits": 5,
+      "matchWeight": 17
+    },
+    {
+      "p": [
+        "水",
+        "金",
+        "土",
+        "火",
+        "木"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 19
+    },
+    {
+      "p": [
+        "水",
+        "金",
+        "土",
+        "木",
+        "火"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 10
+    },
+    {
+      "p": [
+        "水",
+        "土",
+        "火",
+        "木",
+        "金"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 1
+    },
+    {
+      "p": [
+        "水",
+        "土",
+        "火",
+        "金",
+        "木"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 1
+    },
+    {
+      "p": [
+        "水",
+        "土",
+        "木",
+        "火",
+        "金"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 13
+    },
+    {
+      "p": [
+        "水",
+        "土",
+        "木",
+        "金",
+        "火"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 4
+    },
+    {
+      "p": [
+        "水",
+        "土",
+        "金",
+        "火",
+        "木"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 10
+    },
+    {
+      "p": [
+        "水",
+        "土",
+        "金",
+        "木",
+        "火"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 1
+    },
+    {
+      "p": [
+        "火",
+        "水",
+        "木",
+        "金",
+        "土"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "火",
+        "水",
+        "木",
+        "土",
+        "金"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 7
+    },
+    {
+      "p": [
+        "火",
+        "水",
+        "金",
+        "木",
+        "土"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 5
+    },
+    {
+      "p": [
+        "火",
+        "水",
+        "金",
+        "土",
+        "木"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 4
+    },
+    {
+      "p": [
+        "火",
+        "水",
+        "土",
+        "木",
+        "金"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "火",
+        "水",
+        "土",
+        "金",
+        "木"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "火",
+        "木",
+        "水",
+        "金",
+        "土"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 13
+    },
+    {
+      "p": [
+        "火",
+        "木",
+        "水",
+        "土",
+        "金"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 12
+    },
+    {
+      "p": [
+        "火",
+        "木",
+        "金",
+        "水",
+        "土"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 5
+    },
+    {
+      "p": [
+        "火",
+        "木",
+        "金",
+        "土",
+        "水"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 4
+    },
+    {
+      "p": [
+        "火",
+        "木",
+        "土",
+        "水",
+        "金"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "火",
+        "木",
+        "土",
+        "金",
+        "水"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "火",
+        "金",
+        "水",
+        "木",
+        "土"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 22
+    },
+    {
+      "p": [
+        "火",
+        "金",
+        "水",
+        "土",
+        "木"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 21
+    },
+    {
+      "p": [
+        "火",
+        "金",
+        "木",
+        "水",
+        "土"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 17
+    },
+    {
+      "p": [
+        "火",
+        "金",
+        "木",
+        "土",
+        "水"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 16
+    },
+    {
+      "p": [
+        "火",
+        "金",
+        "土",
+        "水",
+        "木"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "火",
+        "金",
+        "土",
+        "木",
+        "水"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "火",
+        "土",
+        "水",
+        "木",
+        "金"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "火",
+        "土",
+        "水",
+        "金",
+        "木"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "火",
+        "土",
+        "木",
+        "水",
+        "金"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 3
+    },
+    {
+      "p": [
+        "火",
+        "土",
+        "木",
+        "金",
+        "水"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 3
+    },
+    {
+      "p": [
+        "火",
+        "土",
+        "金",
+        "水",
+        "木"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "火",
+        "土",
+        "金",
+        "木",
+        "水"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "木",
+        "水",
+        "火",
+        "金",
+        "土"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 11
+    },
+    {
+      "p": [
+        "木",
+        "水",
+        "火",
+        "土",
+        "金"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 10
+    },
+    {
+      "p": [
+        "木",
+        "水",
+        "金",
+        "火",
+        "土"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 20
+    },
+    {
+      "p": [
+        "木",
+        "水",
+        "金",
+        "土",
+        "火"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 10
+    },
+    {
+      "p": [
+        "木",
+        "水",
+        "土",
+        "火",
+        "金"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 15
+    },
+    {
+      "p": [
+        "木",
+        "水",
+        "土",
+        "金",
+        "火"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 6
+    },
+    {
+      "p": [
+        "木",
+        "火",
+        "水",
+        "金",
+        "土"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 19
+    },
+    {
+      "p": [
+        "木",
+        "火",
+        "水",
+        "土",
+        "金"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 18
+    },
+    {
+      "p": [
+        "木",
+        "火",
+        "金",
+        "水",
+        "土"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 11
+    },
+    {
+      "p": [
+        "木",
+        "火",
+        "金",
+        "土",
+        "水"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 10
+    },
+    {
+      "p": [
+        "木",
+        "火",
+        "土",
+        "水",
+        "金"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 6
+    },
+    {
+      "p": [
+        "木",
+        "火",
+        "土",
+        "金",
+        "水"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 6
+    },
+    {
+      "p": [
+        "木",
+        "金",
+        "水",
+        "火",
+        "土"
+      ],
+      "matchDigits": 6,
+      "matchWeight": 37
+    },
+    {
+      "p": [
+        "木",
+        "金",
+        "水",
+        "土",
+        "火"
+      ],
+      "matchDigits": 5,
+      "matchWeight": 27
+    },
+    {
+      "p": [
+        "木",
+        "金",
+        "火",
+        "水",
+        "土"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 20
+    },
+    {
+      "p": [
+        "木",
+        "金",
+        "火",
+        "土",
+        "水"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 19
+    },
+    {
+      "p": [
+        "木",
+        "金",
+        "土",
+        "水",
+        "火"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 15
+    },
+    {
+      "p": [
+        "木",
+        "金",
+        "土",
+        "火",
+        "水"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 24
+    },
+    {
+      "p": [
+        "木",
+        "土",
+        "水",
+        "火",
+        "金"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 23
+    },
+    {
+      "p": [
+        "木",
+        "土",
+        "水",
+        "金",
+        "火"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 14
+    },
+    {
+      "p": [
+        "木",
+        "土",
+        "火",
+        "水",
+        "金"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 6
+    },
+    {
+      "p": [
+        "木",
+        "土",
+        "火",
+        "金",
+        "水"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 6
+    },
+    {
+      "p": [
+        "木",
+        "土",
+        "金",
+        "水",
+        "火"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 6
+    },
+    {
+      "p": [
+        "木",
+        "土",
+        "金",
+        "火",
+        "水"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 15
+    },
+    {
+      "p": [
+        "金",
+        "水",
+        "火",
+        "木",
+        "土"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 5
+    },
+    {
+      "p": [
+        "金",
+        "水",
+        "火",
+        "土",
+        "木"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 4
+    },
+    {
+      "p": [
+        "金",
+        "水",
+        "木",
+        "火",
+        "土"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 17
+    },
+    {
+      "p": [
+        "金",
+        "水",
+        "木",
+        "土",
+        "火"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 7
+    },
+    {
+      "p": [
+        "金",
+        "水",
+        "土",
+        "火",
+        "木"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "金",
+        "水",
+        "土",
+        "木",
+        "火"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "金",
+        "火",
+        "水",
+        "木",
+        "土"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 13
+    },
+    {
+      "p": [
+        "金",
+        "火",
+        "水",
+        "土",
+        "木"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 12
+    },
+    {
+      "p": [
+        "金",
+        "火",
+        "木",
+        "水",
+        "土"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "金",
+        "火",
+        "木",
+        "土",
+        "水"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 7
+    },
+    {
+      "p": [
+        "金",
+        "火",
+        "土",
+        "水",
+        "木"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "金",
+        "火",
+        "土",
+        "木",
+        "水"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "金",
+        "木",
+        "水",
+        "火",
+        "土"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 22
+    },
+    {
+      "p": [
+        "金",
+        "木",
+        "水",
+        "土",
+        "火"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 12
+    },
+    {
+      "p": [
+        "金",
+        "木",
+        "火",
+        "水",
+        "土"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 5
+    },
+    {
+      "p": [
+        "金",
+        "木",
+        "火",
+        "土",
+        "水"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 4
+    },
+    {
+      "p": [
+        "金",
+        "木",
+        "土",
+        "水",
+        "火"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "金",
+        "木",
+        "土",
+        "火",
+        "水"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "金",
+        "土",
+        "水",
+        "火",
+        "木"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 17
+    },
+    {
+      "p": [
+        "金",
+        "土",
+        "水",
+        "木",
+        "火"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "金",
+        "土",
+        "火",
+        "水",
+        "木"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "金",
+        "土",
+        "火",
+        "木",
+        "水"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "金",
+        "土",
+        "木",
+        "水",
+        "火"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 3
+    },
+    {
+      "p": [
+        "金",
+        "土",
+        "木",
+        "火",
+        "水"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 12
+    },
+    {
+      "p": [
+        "土",
+        "水",
+        "火",
+        "木",
+        "金"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "土",
+        "水",
+        "火",
+        "金",
+        "木"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "土",
+        "水",
+        "木",
+        "火",
+        "金"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 12
+    },
+    {
+      "p": [
+        "土",
+        "水",
+        "木",
+        "金",
+        "火"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 3
+    },
+    {
+      "p": [
+        "土",
+        "水",
+        "金",
+        "火",
+        "木"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "土",
+        "水",
+        "金",
+        "木",
+        "火"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "土",
+        "火",
+        "水",
+        "木",
+        "金"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "土",
+        "火",
+        "水",
+        "金",
+        "木"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "土",
+        "火",
+        "木",
+        "水",
+        "金"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 3
+    },
+    {
+      "p": [
+        "土",
+        "火",
+        "木",
+        "金",
+        "水"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 3
+    },
+    {
+      "p": [
+        "土",
+        "火",
+        "金",
+        "水",
+        "木"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "土",
+        "火",
+        "金",
+        "木",
+        "水"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "土",
+        "木",
+        "水",
+        "火",
+        "金"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 17
+    },
+    {
+      "p": [
+        "土",
+        "木",
+        "水",
+        "金",
+        "火"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 8
+    },
+    {
+      "p": [
+        "土",
+        "木",
+        "火",
+        "水",
+        "金"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "土",
+        "木",
+        "火",
+        "金",
+        "水"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "土",
+        "木",
+        "金",
+        "水",
+        "火"
+      ],
+      "matchDigits": 0,
+      "matchWeight": 0
+    },
+    {
+      "p": [
+        "土",
+        "木",
+        "金",
+        "火",
+        "水"
+      ],
+      "matchDigits": 1,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "土",
+        "金",
+        "水",
+        "火",
+        "木"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 26
+    },
+    {
+      "p": [
+        "土",
+        "金",
+        "水",
+        "木",
+        "火"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 17
+    },
+    {
+      "p": [
+        "土",
+        "金",
+        "火",
+        "水",
+        "木"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "土",
+        "金",
+        "火",
+        "木",
+        "水"
+      ],
+      "matchDigits": 2,
+      "matchWeight": 9
+    },
+    {
+      "p": [
+        "土",
+        "金",
+        "木",
+        "水",
+        "火"
+      ],
+      "matchDigits": 3,
+      "matchWeight": 12
+    },
+    {
+      "p": [
+        "土",
+        "金",
+        "木",
+        "火",
+        "水"
+      ],
+      "matchDigits": 4,
+      "matchWeight": 21
+    }
+  ],
+  "bestDigits": 6,
+  "bestWeight": 37,
+  "bestDigitsCases": [
+    {
+      "p": [
+        "水",
+        "金",
+        "木",
+        "火",
+        "土"
+      ],
+      "matchDigits": 6,
+      "matchWeight": 27
+    },
+    {
+      "p": [
+        "木",
+        "金",
+        "水",
+        "火",
+        "土"
+      ],
+      "matchDigits": 6,
+      "matchWeight": 37
+    }
+  ],
+  "bestWeightCases": [
+    {
+      "p": [
+        "木",
+        "金",
+        "水",
+        "火",
+        "土"
+      ],
+      "matchDigits": 6,
+      "matchWeight": 37
+    }
+  ],
+  "moves": [
+    {
+      "n": 1,
+      "from": "北",
+      "to": "北",
+      "unchanged": true
+    },
+    {
+      "n": 2,
+      "from": "南",
+      "to": "西南",
+      "unchanged": false
+    },
+    {
+      "n": 3,
+      "from": "东",
+      "to": "东",
+      "unchanged": true
+    },
+    {
+      "n": 4,
+      "from": "西",
+      "to": "东南",
+      "unchanged": false
+    },
+    {
+      "n": 5,
+      "from": "中",
+      "to": "中",
+      "unchanged": true
+    },
+    {
+      "n": 6,
+      "from": "北",
+      "to": "西北",
+      "unchanged": false
+    },
+    {
+      "n": 7,
+      "from": "南",
+      "to": "西",
+      "unchanged": false
+    },
+    {
+      "n": 8,
+      "from": "东",
+      "to": "东北",
+      "unchanged": false
+    },
+    {
+      "n": 9,
+      "from": "西",
+      "to": "南",
+      "unchanged": false
+    }
+  ]
+}

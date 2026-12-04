@@ -1,0 +1,17 @@
+// GZ649 new grouping/label diagnostic; frozen GZ613 original source groups.
+function run(prior){
+const labels=["水","火","木","金","土"], he=[[1,6],[2,7],[3,8],[4,9],[5,10]], trunc=he.map(a=>a.filter(n=>n!==10)), native=labels.map(l=>prior.counters.orig.filter(x=>x[0]===l).flatMap(x=>[x[1],x[2]].filter(n=>n!==null)));
+const sum=a=>a.reduce((a,b)=>a+b,0);const owner=(g,n)=>labels[g.findIndex(a=>a.includes(n))];const digits=Array.from({length:9},(_,i)=>i+1);const rows=digits.map(n=>({n,he:owner(trunc,n),native:owner(native,n),same:owner(trunc,n)===owner(native,n)}));
+const matrix=labels.map(a=>labels.map(b=>sum(rows.filter(r=>r.he===a&&r.native===b).map(r=>r.n))));
+const permutations=a=>a.length===0?[[]]:a.flatMap((v,i)=>permutations(a.filter((_,j)=>j!==i)).map(p=>[v,...p]));
+const relabel=permutations(labels).map(p=>({p,matchDigits:rows.filter(r=>p[labels.indexOf(r.he)]===r.native).length,matchWeight:sum(rows.filter(r=>p[labels.indexOf(r.he)]===r.native).map(r=>r.n))}));
+const bestDigits=Math.max(...relabel.map(r=>r.matchDigits)),bestWeight=Math.max(...relabel.map(r=>r.matchWeight));
+const pos={"北":[1,6],"南":[2,7],"东":[3,8],"西":[4,9],"中":[5,10]};const pos9={北:[1],西南:[2],东:[3],东南:[4],中:[5],西北:[6],西:[7],东北:[8],南:[9]};const loc=(o,n)=>Object.keys(o).find(k=>o[k].includes(n));const moves=digits.map(n=>({n,from:loc(pos,n),to:loc(pos9,n),unchanged:loc(pos,n)===loc(pos9,n)}));
+const hWeights=trunc.map(sum),nativeWeights=native.map(sum);const deficit=hWeights.map(v=>9-v);const minMove=sum(deficit.filter(x=>x>0));const sameWeight=sum(rows.filter(r=>r.same).map(r=>r.n));const double=o=>o.map(x=>2*x);
+// For a partition of 1..9 into four pairs and one singleton, equal 9 necessarily singles out 9.
+const parts=[];function pair(a,p){if(!a.length){parts.push(p);return;}const v=a[0];for(let i=1;i<a.length;i++)pair(a.filter((_,j)=>j!==0&&j!==i),p.concat([[v,a[i]]]));}for(let single of digits){let start=parts.length;pair(digits.filter(n=>n!==single),[[single]]);}
+const equal=parts.filter(p=>p.every(a=>sum(a)===9));const opposite=[[1,9],[2,8],[3,7],[4,6],[5]];
+const checks=[sum(he.map(sum))===55,sum(hWeights)===45,sum(nativeWeights)===45,nativeWeights.every(v=>v===9),rows.filter(r=>r.same).length===3,sameWeight===9,moves.filter(x=>x.unchanged).length===3,minMove===6,parts.length===945,equal.length===1,equal[0][0][0]===9,opposite.map(sum).join(",")==="10,10,10,10,5",matrix.every((r,i)=>sum(r)===hWeights[i]),labels.every((_,i)=>sum(matrix.map(r=>r[i]))===9),relabel.length===120];
+if(!checks.every(Boolean))throw Error(JSON.stringify({checks,rows,native,parts:parts.length,equal}));return {scope:"Exact discrete partition diagnostics. Weight n is count in group, not elapsed day. Modern labels/order for comparison. HeTu drop10 per Zhu Xi; Wuxing Dayi source provenance from GZ613; no historical derivation order claim. Relabeling is upper bound only.",checks:checks.length,labels,he,trunc,native,heWeights:hWeights,nativeWeights,doubleHe:double(hWeights),doubleNative:double(nativeWeights),rows,matrix,sameWeight,minMove,actualNativeRelabelWeight:45-sameWeight,opposite,partitions:parts.length,equal,relabel,bestDigits,bestWeight,bestDigitsCases:relabel.filter(x=>x.matchDigits===bestDigits),bestWeightCases:relabel.filter(x=>x.matchWeight===bestWeight),moves};}
+const prior={"counters":{"orig":[["水",1,8,8],["木",3,6,6],["土",5,4,4],["金",7,2,2],["火",9,null,0]]}};
+console.log(JSON.stringify(run(prior),null,2));
