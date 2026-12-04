@@ -1,0 +1,1905 @@
+{
+  "schema": 1,
+  "status": "FIXED_SNAPSHOT_SEMANTIC_REVIEW_COMPLETE_NOT_AUTHORIZED",
+  "head": "7d08814831eee1672ee9fe6b2d9b2387b9b3bd20",
+  "ciRun": 47318210366,
+  "job": 144990607111,
+  "taskId": "jiyuan.node.anchor.conditional.v1",
+  "inventoryHash": "5c9dc1ecb5a5b81f708af83aa1441a510b5ad8817af1ee8bd212af037eb06da3",
+  "inventoryHashSource": "CI log, not independently recomputed",
+  "plan": {
+    "schema": 1,
+    "request": {
+      "operator": "jiyuan.node.anchor.v1",
+      "preset": "raw",
+      "params": {},
+      "input": {
+        "jiyuanAnchor": {
+          "frame": "jiyuan.S79.L477_L482.same_epoch_ancient_degrees",
+          "d": "1",
+          "A": "20",
+          "W": "5",
+          "P": "0"
+        }
+      }
+    },
+    "keywords": [
+      "纪元正交",
+      "紀元正交",
+      "五千四百五十三",
+      "交终度",
+      "交終度",
+      "jiyuan.node.anchor.v1",
+      "72900/5453"
+    ],
+    "delta": "查重后仅实现并验证同历同历元连续有理条件初锚、时间朏减朒加与独立刊交终角递推的明确输入合同；旧角桥/重锚残差仅复用，若相同合同已存在则REUSE",
+    "scope": "宋史79 L477–482、宋80交终分/度；单一合成输入fixture；不恢复历元绝对初值、月表、原整数舍位、九道、E4/E5；不运行观天或现代星历。请求仅草案，须先注册并完整当前HEAD prepare和逐路径审核；不能直接运行。",
+    "reused": [
+      "jiyuan.node.longitude-interface@1",
+      "jiyuan.node.correction-interfaces@1",
+      "jiyuan.node.angle-period-closure@1",
+      "jiyuan.node.synodic-reanchor-closure@1",
+      "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md@e77c4e15c769c4e75a7e00dc05f494b6c7305ecd",
+      "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md@63d2f8fe91f7932600a2e568f471064abc6e9104"
+    ],
+    "disposition": "UNDECIDED",
+    "candidateSource": "实验/GZ583_纪元正交条件算子合同草案_chatgpt.mjs",
+    "candidateBlob": "452c11b83b2fcd9c05ff2dc0f2afeba233d99389",
+    "note": "有理合成fixture已做11项源码QA，不是历史生产运行。检索词具体化只是新请求草案，不改变旧广词预检规则或范围，不把916路径等同新请求审查；原AGENTS读回异常仍待确认。"
+  },
+  "total": 177,
+  "reviewed": 177,
+  "remaining": 0,
+  "counts": {
+    "REUSE": 12,
+    "RELATED": 164,
+    "IRRELEVANT": 1
+  },
+  "priorReview": "工具/研究资产_chatgpt/inventory/active_request_review_batch01_e4d7f12c.json",
+  "reviewMethod": "27 prior reviewed (26 same object carried, 1 updated), 1 newly matched prior review metadata, 69 actual cumulative JSON ledgers compared exact review-array prefixes, 45 actual search delta JSON reconstructed from 681-path baseline, 35 other actual source/contract reads. Per-path review reasons. Old metadata audit not historical fact or authority.",
+  "rows": [
+    {
+      "path": "research-log.md",
+      "object": "100644 blob 567cbe40dd8eb0ea61249b64d612fe0d84a32efd",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实查全文唯一精确命中为GZ69金交终原角363.7936/平均速差，历史日志非新算法。"
+    },
+    {
+      "path": "书籍/历算全书/ch023.txt",
+      "object": "100644 blob 4bcb85ba01db9313c97cf64b57f974b3a49cd0b3",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "IRRELEVANT",
+      "reason": "所核交终度命中为梅文鼎对大统日食交前后七度回卷的补订，不是宋79初锚或时间角度双合同。"
+    },
+    {
+      "path": "书籍/历算全书/ch025.txt",
+      "object": "100644 blob 965f871b70c0460bda2cc009f4ab4e99cbd7f6b6",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "梅文鼎大统交终度、交中度说明用月平行乘交终/半交数，且交前后七度补回卷；异历生成及回卷说明，不是纪元刊常数的独立验证。"
+    },
+    {
+      "path": "凭证/GZ582转GZ583_纪元正交月度与观天日度语义_chatgpt.md",
+      "object": "100644 blob ed58f8a7b519fdbc0637c81fa00ac581ab64e25b",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "原始任务范围及GZ582观天111相负控；宋79月度不同于77太阳日度，不能搬观天参数。"
+    },
+    {
+      "path": "凭证/GZ583_纪元正交与月度全文预检计划_chatgpt.json",
+      "object": "100644 blob 85ee9d691b961680f1b6b77bdd6a7e5c0e5b45ce",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度",
+        "jiyuan.node.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "旧空input九关键词UNDECIDED，不同于现显式fixture；保留历史宽检索，不当新请求授权。"
+    },
+    {
+      "path": "凭证/GZ583_纪元正交条件算子精确请求预检草案_chatgpt.json",
+      "object": "100644 blob 2477361eae16b7f547a04b02dee4caa508ffe440",
+      "keywords": [
+        "纪元正交",
+        "紀元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度",
+        "jiyuan.node.anchor.v1",
+        "72900/5453"
+      ],
+      "disposition": "RELATED",
+      "reason": "精确请求冻结d1/A20/W5/P0、七关键词、UNDECIDED；唯一fixture已在旧源码QA出现，若完成正式执行宜REGRESSION而非宣称新数学。"
+    },
+    {
+      "path": "凭证/GZ583_预检部分回执_纪元正交复用与文本检索门禁_chatgpt.md",
+      "object": "100644 blob cef5a5572c79a3f01347a0cd44a515c9dd96c15b",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "REUSE",
+      "reason": "原L475–482时角分离及既有GZ447/GZ529定位，原报告明确partial；复用语义和限制，非授权。"
+    },
+    {
+      "path": "凭证/GZ69转GZ70_唐93及62年表与独立相位_chatgpt.md",
+      "object": "100644 blob cf033a72a2bde0862b2eb1682c09e3312b411dd6",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "金5230日法、交终363.7936与唐罗计93/62方向，异历数值对照非纪元显式初锚。"
+    },
+    {
+      "path": "凭证/研究方法长期记忆_成果生命周期与强制发布门禁_20261203_chatgpt.md",
+      "object": "100644 blob d29abc078b490776898fa6c737c65b4cf50ec900",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际读完整操作及补修，固定HEAD审查、发布、结论分级为治理规范非算法结果。"
+    },
+    {
+      "path": "凭证/研究方法长期记忆_有限任务验收与增量预检防复发_20261204_chatgpt.md",
+      "object": "100644 blob 3aaa1f68728b391d635b511b20afefd4469da05e",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "有限任务、同计划增量、planHash/finalize与验收回执；实际当前HEAD授权门禁不放宽。"
+    },
+    {
+      "path": "凭证/研究资产迁移接续_chatgpt.md",
+      "object": "100644 blob 6b00e67fc996b8b110b78570f7741beeeacade25",
+      "keywords": [
+        "纪元正交",
+        "交终度",
+        "jiyuan.node.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "本轮实读新增151接续，前次27/176、单fixture回归建议及工程回执；更新工作状态非独立历算。"
+    },
+    {
+      "path": "原始证据/GZ574_崇天朏朒赋号与观天交会术_chatgpt.md",
+      "object": "100644 blob 42bbdceef569dd85a33d732fae1633ed4fb8a099",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "观天D12030等及183/2331属另一历制；旧符号证据可作负控，不作为纪元计算输入。"
+    },
+    {
+      "path": "原始证据/GZ582_原月闰平交正交日月度异法_chatgpt.md",
+      "object": "100644 blob 605beaa958d63d71cf55c9f82fb47b1c91dacac8",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "原GZ582观天太阳日度/乘率与纪元月度/不乘率分型；冻结旧观天结果，不复用其参数。"
+    },
+    {
+      "path": "原始证据/GZ583_5453交终角及朔望重锚双闭合手核_chatgpt.md",
+      "object": "100644 blob 63d2f8fe91f7932600a2e568f471064abc6e9104",
+      "keywords": [
+        "交终度",
+        "72900/5453"
+      ],
+      "disposition": "REUSE",
+      "reason": "桥残21/6816250=3/973750及重锚残1174579/3180189600已存；本请求只引用前者，非新发现。"
+    },
+    {
+      "path": "原始证据/GZ583_三历半交象先量化及角桥生成竞争_chatgpt.md",
+      "object": "100644 blob 8686129df811df8e3ddd006d6bb5a5c75c2e69aa",
+      "keywords": [
+        "72900/5453"
+      ],
+      "disposition": "RELATED",
+      "reason": "宋金元刊速与角桥不能混同；半交象先量化可解释刊角，生成方向不唯一；当前算子直接读刊交终角，不复算母常数。"
+    },
+    {
+      "path": "原始证据/GZ583_九道换锚非平移与全相位宿宽极值_chatgpt.md",
+      "object": "100644 blob 827e6fb0012cc9c6ab0ead3658a5b6a6769b25fd",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "固定权重合成宿宽换锚负控，涉及L484后；当前只产黄道绝对坐标候选而不转九道。"
+    },
+    {
+      "path": "原始证据/GZ583_四历正交接口分型与重锚闭合条件_chatgpt.md",
+      "object": "100644 blob 9946b84d9299a7e18f291ba8b778befd53fc7980",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "REUSE",
+      "reason": "已给L(i,n)连续初锚、均日锚重置条件；保留其反事实性质，不重复推导或宣称古历任意重锚。"
+    },
+    {
+      "path": "原始证据/GZ583_宋金元九道同构与次交中终异文_chatgpt.md",
+      "object": "100644 blob e9ae244ed935a5272df790fd81b7804f81ce8537",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "宋金元九道同构及元中/终异文属后续接口；宋L482明用交终角，不改当前J。"
+    },
+    {
+      "path": "原始证据/GZ583_庚午交终角桥与半交索引反证_chatgpt.md",
+      "object": "100644 blob 89e37d990e646bd8c61edc179cfec11140ce6059",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "庚午中交/终交索引竞争，与纪元原刊交终角不同；不得以半索引替代本算子固定完整交步长。"
+    },
+    {
+      "path": "原始证据/GZ583_月纬中途舍位反向跳变与绝对节点坐标桥_chatgpt.md",
+      "object": "100644 blob e1f286c9b25fbb10e3713d9b2dc45de4fe22fc0d",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "L174/L179月纬量化及条件C/J归一桥非当前连续初锚；不能当绝对节点或强制消去退行。"
+    },
+    {
+      "path": "原始证据/GZ583_正交坐标生成模块分型与明天常数识别异读_chatgpt.md",
+      "object": "100644 blob efef74cb6bdbbd75f581d59db25e0148be9216a6",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "72/75/77/79生成坐标分型，79 L488双输入仍未裁；本请求仅L477–482，不搬入明天常数或九道。"
+    },
+    {
+      "path": "原始证据/GZ583_正交时刻修正与固定节点退行量的连续化竞争_chatgpt.md",
+      "object": "100644 blob 50a9d3eaf9212fc0323fb67967ea22f409c004ed",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "平交/定交时标与固定空间步长分别，退行连续化94节点合成包络不属于当前输出，不重复。"
+    },
+    {
+      "path": "原始证据/GZ583_正交速要双路径包络实际输出_chatgpt.json",
+      "object": "100644 blob 9fedcecb6b964f97f4e19d99075c1cb805070e0f",
+      "keywords": [
+        "72900/5453"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际输出JSON记录61折点、名义T及缺尾、同址/改址最大残差；与当前初锚fixture不同，不重跑。"
+    },
+    {
+      "path": "原始证据/GZ583_正交速要同址抵消与改址残差精确包络_chatgpt.md",
+      "object": "100644 blob 2e2b3ee1091403e8d8fe60c37e6c8601005706a1",
+      "keywords": [
+        "72900/5453"
+      ],
+      "disposition": "RELATED",
+      "reason": "名义连续同址.001291604938、改址.285441937586；速要另一个算子，不能把它代替L482或再次加迟疾。"
+    },
+    {
+      "path": "原始证据/GZ583_纪元九道月离如加前宿异文与短转日考证_chatgpt.md",
+      "object": "100644 blob 1e60bf78bb49d2ccb3258df7004f40d914d5b450",
+      "keywords": [
+        "交终度",
+        "jiyuan.node.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "L492首宿累计和第28日缺尾独立于显式P的L477–482合同；保留原刻未定，禁止自动填尾。"
+    },
+    {
+      "path": "原始证据/GZ583_纪元卷八十交会常数与三类交修正_chatgpt.md",
+      "object": "100644 blob 0930c2afa36ce55ff75a943fb6a1c9ea96c03063",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "REUSE",
+      "reason": "冻结D7290、S215278/D、T198377.088/D、J363.7944；三修正分账，324/4127不进入L479。"
+    },
+    {
+      "path": "原始证据/GZ583_纪元正交双接口及交终度文本复核_chatgpt.md",
+      "object": "100644 blob e77c4e15c769c4e75a7e00dc05f494b6c7305ecd",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "REUSE",
+      "reason": "电子原术支持平交时距生成角锚和直接月朏朒修正时刻分开；signedP加号口径与本请求朏正朒负减号须区别。"
+    },
+    {
+      "path": "原证/AGENTS_历史接续原件_20261204_chatgpt.md",
+      "object": "100644 blob b7023cb77cb8daf3f4c97ef490cc7e9b46bb54b1",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实查全文唯一精确命中同GZ69金交终角残差，原blob无损归档，不是活动指令或独立算法。"
+    },
+    {
+      "path": "备忘/GZ69_状态增量_chatgpt.md",
+      "object": "100644 blob 7c3b4d3a69b69fd6b8c60a1cd4f7e2c799bf1823",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "金大明交终角差和罗计93/62同宿片段状态，非纪元同历参数。"
+    },
+    {
+      "path": "备忘/原始证据_20261127_GZ69_金唐罗计周期与号表_chatgpt.md",
+      "object": "100644 blob 1e19b9042de80bcf55ba26491afbac505e8fb9f9",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "金史21/22交终常数及唐罗计号表史源索引，保留跨历参数和历史传承区分。"
+    },
+    {
+      "path": "备忘/增量备忘_20261106_历推61L_百年1237望_固定本影阈值被1221与1297反证_chatgpt.md",
+      "object": "100644 blob 7072ad410e8ca9bcfe0f0d8367f7840d7ae16093",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "庚午1237望/215古候选与1221N/1268及1297P反证固定阈，39121积度与食分两支，非本请求初锚。"
+    },
+    {
+      "path": "备忘/增量备忘_20261106_历推62L_宋纪元金庚午月纬500_1375严格同构_正弦形状与临界否定_chatgpt.md",
+      "object": "100644 blob b239f4a4fa58a16020ae34355b36abae685607e8",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "500/1375同参连续同构、原Q/H差与中途舍位未锁；L174后月纬模块，不重算1001网格。"
+    },
+    {
+      "path": "备忘/增量备忘_20261106_历推63L_宋元月动角速度同构_庚午双路径三事件_1297入转换日_chatgpt.md",
+      "object": "100644 blob 600e47a2539a460fce56ccba50d5ad227bf0fe69",
+      "keywords": [
+        "五千四百五十三"
+      ],
+      "disposition": "REUSE",
+      "reason": "既有宋角桥v=72900/5453；63L交终小数.88由后续台账@2勘误为.088；庚午事件及月纬/食分双寄存器不是当前合成初锚运行。"
+    },
+    {
+      "path": "备忘/增量备忘_20261127_GZ69_金唐罗计月孛功能迁移_chatgpt.md",
+      "object": "100644 blob fae1071e8ac969637177db6ea6e58127b4ed8060",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "与GZ69状态/续凭证同一金交终参数及唐罗计功能迁移候选，非独立原生宋数据。"
+    },
+    {
+      "path": "实验/GZ583_纪元正交条件算子合同草案_chatgpt.mjs",
+      "object": "100644 blob 452c11b83b2fcd9c05ff2dc0f2afeba233d99389",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "REUSE",
+      "reason": "源函数、5组fixture及11项真实源码QA已存；当前唯一fixture d1 A20 W5 P0 与a完全一致。正式缓存尚无，仅发布回归候选，非新数学运行。"
+    },
+    {
+      "path": "实验/历推62L_宋纪元金庚午月纬同构_500与1375算子_正弦负控_chatgpt.py",
+      "object": "100644 blob 6b5ac0598fc9e3ec7ba92eff0879d0fc83b0342a",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际源码song_beta/yuan_beta及反事实单调阈值，不含L482 d/A/W/P初锚合同，不重新执行。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/acceptance/engineering_closure_a03d601c.json",
+      "object": "100644 blob f555068caacae75533753f8d37d4c03a56c3f025",
+      "keywords": [
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "旧固定HEAD工程真实验收、检索与网关测试回执，scope明确非新历史计算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/full_repo_acceptance_receipt.json",
+      "object": "100644 blob 14e4a4dd2c692d9a4fc496bc824a7ef6382a215e",
+      "keywords": [
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "旧074c5532工程Node与680路径检索回执，不是语义裁决。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/full_repo_acceptance.mjs",
+      "object": "100644 blob f50ef617685df5b9383c05695f8702e5184f6df1",
+      "keywords": [
+        "纪元正交",
+        "jiyuan.node.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际CI源码调用旧计划、syntheticContractChecks及精确活动检索；测试合成fixture非新历史run。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/full_repo_extension_receipt.json",
+      "object": "100644 blob 5a010079ec53ae60ac01b9508aab867348237d55",
+      "keywords": [
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "旧2eded848全库+13原Python样本验收，scope不含生产结果。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/active_request_review_batch01_e4d7f12c.json",
+      "object": "100644 blob 343fd0f52abfda9db621fca7d21ac762a425b945",
+      "keywords": [
+        "纪元正交",
+        "紀元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度",
+        "jiyuan.node.anchor.v1",
+        "72900/5453"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际解析27条裁决与149待审；固定前驱e4d7f12c，非生产授权；本轮逐对象承接26同对象与1变化。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ563-582.json",
+      "object": "100644 blob 67e7ed550b6cfb12afabf543e6e55d7def594920",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际解析recent按GZ分组路径/blob定位，scope明确非语义验收；GZ582对照不重跑。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_full_search_2eded848.json",
+      "object": "100644 blob 8e46a8038aaee6793830992382ff8f73a638170b",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际解析681路径674blob、94基线变更，原scope仅机械字面检索；用于重建45增量，不是新请求结果。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_incremental_review_f5178bde.json",
+      "object": "100644 blob 9af9dd2f75d520d31c55300560a08ad830b250c0",
+      "keywords": [
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际解析854继承+32新变=886条，32项review及生产授权false；旧范围的增量裁决，不能直接转为本请求收据。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b001.json",
+      "object": "100644 blob 5a394c27138a47ff9b2dbd5417653fb9c6fa77ab",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，250条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b002.json",
+      "object": "100644 blob 9d663501e0a6f8cce178c2de532d4066c1177853",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，275条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b003.json",
+      "object": "100644 blob 342c8fffd56e5b8815a09014b4dfaae6bb0e55ee",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，302条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b004.json",
+      "object": "100644 blob 4d81f0d30b173a745645a67c73bbfe39eb84fee1",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，328条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b005.json",
+      "object": "100644 blob aedd04e152c52e3fc42dbb032019c06f15ec9461",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，339条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b006.json",
+      "object": "100644 blob d93a7cdb4a3c8f543fc0c5f42cf7dde8e58b9a5e",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，352条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b007.json",
+      "object": "100644 blob c8b633f7a1b240a4b46b106ad2bbe39bc8842487",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，377条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b008.json",
+      "object": "100644 blob 5826d7c3764e7cf026e126060f0ac6a2857e9e50",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，402条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b009.json",
+      "object": "100644 blob 263864db357bbe14f6e84cb22a9dfa6486f344d6",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，436条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b010.json",
+      "object": "100644 blob 3fa5c391aadbada06ced19fe1e44319c3a6e76db",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，468条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b011.json",
+      "object": "100644 blob 24acc3bfb7475703844022840394c908e5c83dbd",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，493条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b012.json",
+      "object": "100644 blob 69cdeb79a864fa455ad7b5970c5923e349d36979",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，518条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b013.json",
+      "object": "100644 blob 7c91c22917d070c4a50fdb452fbedef0f97c4956",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，546条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b014.json",
+      "object": "100644 blob c2581e24db40b595e663a625ce375a4b9fde1ba3",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，576条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b015.json",
+      "object": "100644 blob ed28c59e51a9832d3ffef4b494f604475753b76b",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，604条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b016.json",
+      "object": "100644 blob 280f335cf841612ff1cc045988d118913d2c633f",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，634条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b017.json",
+      "object": "100644 blob efde6ea636c3347bcb93bbfd8a114c0e5a144012",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，661条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b018.json",
+      "object": "100644 blob 293bcb8d06fa8a1da577537b3a48f11f5700ad50",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，688条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b019.json",
+      "object": "100644 blob c93efa916c0377b38b0d0dfcc50664325893dc17",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，723条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b020.json",
+      "object": "100644 blob 0d62fb0b8a69fc6589bdac86f46fe9fd29a3d5b8",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，757条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b021.json",
+      "object": "100644 blob 292f4a2b23eab87ae0327c96280ff065ab7ac4c7",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，790条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b022.json",
+      "object": "100644 blob 7eeaeffd41592dfd3241b58ecd96383b411b285b",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，823条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_13b70918_dot_b023.json",
+      "object": "100644 blob 923582840bad02ae22244bed006d47fcf972b43d",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，855条reviews逐项等于b023（855条）前缀，固定13b70918旧宽范围，非新增独立算法或当前请求授权；相关原始资产另审。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v1.json",
+      "object": "100644 blob 14b7e66823f7fdbc6398855c2182f8022722b278",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，10条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v10.json",
+      "object": "100644 blob 03b0c3969ed95f9edd10ba6c869e3e398ab47d10",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，117条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v11.json",
+      "object": "100644 blob 4daacc1b0d730dfe777441c9010a0381f20f4d9d",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，121条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v12.json",
+      "object": "100644 blob 9f7c66f299c6604056c9f995c89683f37029dc1f",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，122条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v13.json",
+      "object": "100644 blob accc0d7e2499e7c41f49b32cfd9da1065169a17c",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，128条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v14.json",
+      "object": "100644 blob 1ddf70113e2c23cd5dc78101bbea8c4f6fe07f85",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，134条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v15.json",
+      "object": "100644 blob b678060365f8fe90deec82e4ed254f561c4eaa9f",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，142条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v16.json",
+      "object": "100644 blob 60656fe960ee9ee3dc46427f501a7437721ee9a5",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，155条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v17.json",
+      "object": "100644 blob 4f2a9c6276371f63efff2be06930013399517f97",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，162条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v18.json",
+      "object": "100644 blob 898d6076517634598b4903e740264c06c4c6f955",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，167条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v19.json",
+      "object": "100644 blob 0ee42f967d1b1c2bcbe7aad1083c5fb42630bb00",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，172条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v2.json",
+      "object": "100644 blob 3bd9dd461108538a2ad3aaa046ce7ed9ed857340",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，22条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v20.json",
+      "object": "100644 blob cbf59dff14592f7b839cf9a5cf7def48d52eafc7",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，175条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v21.json",
+      "object": "100644 blob fd40fc117f5d4b429b452bcb3c8ad1ed09ec3903",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，179条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v22.json",
+      "object": "100644 blob 0820c67e6408fbf4faf3d5d444e499df55623fa5",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，183条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v23.json",
+      "object": "100644 blob fe77ea146e4d6081302279cd651a4b5776cbe539",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，186条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v24.json",
+      "object": "100644 blob 07641e3b2c277cfe7dcd1d2f4ddd7caa929301f0",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，188条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v25.json",
+      "object": "100644 blob f3fc6ebe8f57aa3e48ea409926189bfe7a1415be",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，193条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v26.json",
+      "object": "100644 blob 280a7ca815044be77c6a55cd964caa70334f7923",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，197条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v27.json",
+      "object": "100644 blob 647304f33f79a1112bb78d71ac17b814a240f52f",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，201条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v28.json",
+      "object": "100644 blob 639948730bf1b77c921e4a3fa12e30aa0c104ad9",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，202条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v29.json",
+      "object": "100644 blob 14f3b23e85164d464dc998185950307eb3a2c359",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，202条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v3.json",
+      "object": "100644 blob 1c52ce340bda9b3dfeadba63a8d94516bf20da96",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，34条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v30.json",
+      "object": "100644 blob 50f6541f5179bbe5fec5aff977d469e5c3c6d012",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，203条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v31.json",
+      "object": "100644 blob 27f65145676a42854c643fc3d3fdc47da886745a",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，204条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v32.json",
+      "object": "100644 blob 9b87bbc92545c57dc84a733a04b3f5787cdf61cf",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，204条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v33.json",
+      "object": "100644 blob 68ea21f5e92bd2f74bc24945faa41227922efb3c",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，204条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v34.json",
+      "object": "100644 blob 456d67cd423098fa75196c6982f4b3c68483ae4d",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，205条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v35.json",
+      "object": "100644 blob 341d3b8eeeabea56ae062032103a21b56a77c4e3",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，206条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v36.json",
+      "object": "100644 blob 0a6a5729e5d6bacf1ca697c9f465820e7dc1a358",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，206条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v37.json",
+      "object": "100644 blob ca7c39a30fec1b1806e5d39ed09ec5b5005c678b",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，210条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v38.json",
+      "object": "100644 blob 607a06a59fb17933d571198596fa43cad14e687a",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，212条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v39.json",
+      "object": "100644 blob 3a52e7c438826f27c8a666a8709a3c295ecc4b0c",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，213条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v4.json",
+      "object": "100644 blob bf807df9d0aa613beb3a73f582198e1ebf7b213d",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，46条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v40.json",
+      "object": "100644 blob 133e95d40f061d807f64cb9c3be525d5f2a0680d",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，214条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v41.json",
+      "object": "100644 blob 264c5b1341ea6c7d3a459ef345998cbd72676ca4",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，215条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v42.json",
+      "object": "100644 blob bd8ed873f68356284275fbbf15bb7e918d600505",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，216条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v43.json",
+      "object": "100644 blob a71e6826a3d24864d3e24d6fd0841feceb9ad61e",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，217条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v44.json",
+      "object": "100644 blob 20292d37142435a08096a433dc8e9b75fd3ef1ff",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，220条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v45.json",
+      "object": "100644 blob f6c7d167d37ae232d8355cc1b464d597a447b136",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，220条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v46.json",
+      "object": "100644 blob bf87e103d2848d040a8f2776340423e2cd07529d",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，232条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v5.json",
+      "object": "100644 blob fd0d31ac7116130db09a8e32a5f71bf7b8121b4d",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，57条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v6.json",
+      "object": "100644 blob 956ea26237ce5a51d7131b96f816e8ab43ae7e8f",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，65条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v7.json",
+      "object": "100644 blob d0ab2fa6c083959e425ad9954d0c3a6b24bbcc11",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，103条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v8.json",
+      "object": "100644 blob 9ae1c3b4bcd729ae29cd374c44363ab62b839b23",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，107条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_reviewed_contracts_v9.json",
+      "object": "100644 blob 2baf0b335a920ef15251c6b48a9597ef6c0268bf",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取，111条reviews逐项等于v46（232条）前缀，旧范围历史累计审核，非当前请求授权；不重复历史历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_122a8035.json",
+      "object": "100644 blob 1bd3ecba41ec94d03636cb68b71de3e2ef797839",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建695路径/688独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_13b70918.json",
+      "object": "100644 blob 7b43e8a56107c431f5023543ecaede0a4e9243f1",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建855路径/848独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_275e865a.json",
+      "object": "100644 blob 2b6274ee969417d29943c55f912f1338c49b2516",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建780路径/773独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_2d9de1d6.json",
+      "object": "100644 blob e2b14d363e6732d1ce0461a807c56ff8d0b6a09a",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建762路径/755独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_33930613.json",
+      "object": "100644 blob 3b531b8ccd0e5ec2299dae12f2b3188e10f951fb",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建768路径/761独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_3edded20.json",
+      "object": "100644 blob 45ec21f522b92752d86442b3b5f3442b70657ed7",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建852路径/845独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_42931a12.json",
+      "object": "100644 blob 9131d291d7ad9d7211c0c84f4326f9c801209b1e",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建715路径/708独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_475f5c65.json",
+      "object": "100644 blob 4de0b6dddecfd72bd67f05223d0aa04f19c79e88",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建824路径/817独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_4d0c0c26.json",
+      "object": "100644 blob 3f46c70b1de3603942158214853ded0f1fa9299d",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建787路径/780独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_538e1b55.json",
+      "object": "100644 blob 07c132cfbc15cfb82125ccbc9d59d0aae10555a2",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建790路径/783独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_5523c599.json",
+      "object": "100644 blob 4c0d702e36a1869f339f52f980384200af8393a2",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建842路径/835独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_5943032c.json",
+      "object": "100644 blob 7060efa0bc9f393cf6bd8df015c574b0a1c8886d",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建709路径/702独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_5ef0e817.json",
+      "object": "100644 blob dc684acb4e71c38ff4e543e7a36c2caf758fda4c",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建744路径/737独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_60533bd8.json",
+      "object": "100644 blob 3e133d89389f8ed3b8f24a36167485e373b8a93c",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建807路径/800独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_66063221.json",
+      "object": "100644 blob 43970a283d118560b1c3dc4e3f74393b0a733a76",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建832路径/825独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_6f07684b.json",
+      "object": "100644 blob ce8057f696c10c8a795df2111c35e55546946ff7",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建777路径/770独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_7ffdb749.json",
+      "object": "100644 blob 5a4be9dd1bc635a5634389cb84ab473a8ece6182",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建700路径/693独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_830fc343.json",
+      "object": "100644 blob 7d7ce2b400fbca87267346cc349feced486ec900",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建795路径/788独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_98ff81d0.json",
+      "object": "100644 blob b723134ef9fa9c8c3f98fe9e24577bf9f107de22",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建759路径/752独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_9dda5395.json",
+      "object": "100644 blob 09a4642c584ca04169578652f16a806c60f5c958",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建720路径/713独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_9ee9e4e2.json",
+      "object": "100644 blob edfd18c636d0bc9ff82b2369516608cf8f87b122",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建750路径/743独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_9f180f6b.json",
+      "object": "100644 blob ffc7e6f5fac9243edac3bded9c80844da2c87183",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建818路径/811独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_a03d601c.json",
+      "object": "100644 blob 8dfb7a35a3cc65a90ac47caff8b30c5bffc44814",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建683路径/676独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_a14f5646.json",
+      "object": "100644 blob a0d2e5df6c2847ab585950396b71527984bb795a",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建847路径/840独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_ae4e1729.json",
+      "object": "100644 blob e7a87d2210d1601273e5805e6abaa3680d20e5e8",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建798路径/791独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_af3b0df7.json",
+      "object": "100644 blob 55473fe2a6cb1c357299ad77ccf320412a5c20cc",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建756路径/749独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_b5abeaea.json",
+      "object": "100644 blob 3163e7b01f66ff05065d94893a61d0800bea2e06",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建747路径/740独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_c36a129d.json",
+      "object": "100644 blob c9e9b4a2bf69e352749b5f50fa08242c6bb139f2",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建805路径/798独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_c43627ac.json",
+      "object": "100644 blob f05fbc0eb30152adae66b8f9ee17daad8b69bf23",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建821路径/814独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_c69070ee.json",
+      "object": "100644 blob 6ebb285f97502043e96178957f406f69f3c3ee09",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建827路径/820独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_c8be387a.json",
+      "object": "100644 blob 6cd8483bd5579e8fbba84029684253e31a488bb7",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建727路径/720独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_cfbc9bbf.json",
+      "object": "100644 blob 329a6cad0c8e3e56755e3a294377a1f3a33eee8d",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建771路径/764独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_d3888960.json",
+      "object": "100644 blob d4447534fec0c00029658b22fd09abfde9629e21",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建774路径/767独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_d931a026.json",
+      "object": "100644 blob a1c4bbca12b8fbbac063abf5d368f03937547f9c",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建732路径/725独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_dd3a8f83.json",
+      "object": "100644 blob a2f0aa30cb00f23ab36bc686dcce83634f9d9106",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建691路径/684独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_e28a31f1.json",
+      "object": "100644 blob c4fad87269d31063bee9f7a21fadff0c1ee73a11",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建815路径/808独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_e49bc86d.json",
+      "object": "100644 blob 16bb722211d05d0add32cb182d8a13419a4291d2",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建737路径/730独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_e73372f1.json",
+      "object": "100644 blob 53bb717aecb8a5f9106b34d799f0323bb1c8bbd6",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建704路径/697独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_f0e03338.json",
+      "object": "100644 blob 4e1bd11f02f1f43340d85154261e708d055a168f",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建753路径/746独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_f2bf5e07.json",
+      "object": "100644 blob c54998354c43e84eb6330612e0e06da6f39cacbb",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建783路径/776独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_f50cc857.json",
+      "object": "100644 blob 97ea1f258c197e569ebff26450b7433814861e13",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建687路径/680独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_f6406579.json",
+      "object": "100644 blob ef2a7e871ca7c55c2e7b9e49eae793cd0f77cd2a",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建802路径/795独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_f951ed84.json",
+      "object": "100644 blob 0909ea67446c7b1c81f3a86e79d116f5b1f56093",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建837路径/830独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_f959b8a5.json",
+      "object": "100644 blob 11a6998799e5447e19eea72a10d78a8efce61d17",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建812路径/805独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/GZ583_search_delta_fb7f3de6.json",
+      "object": "100644 blob ac5fa5f66304d80e9072f99b6ac5568ee4e793e7",
+      "keywords": [
+        "纪元正交",
+        "五千四百五十三",
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际JSON读取并按2eded848基线+changedRows−removedPaths重建765路径/758独立blob，与本件声明一致，全部row为UNREVIEWED；旧机械候选清单无新增历算或语义授权。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/inventory/凭证.json",
+      "object": "100644 blob 7159cbff4712e088e1e5e0a1bd7901653887e917",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际解析基线path+git-object目录索引，明确非语义验收，不增加独立证据。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/lifecycle_events.json",
+      "object": "100644 blob 314ca540e97e2b2db7dc866e2e54fad45504d57e",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "REUSE",
+      "reason": "实际读15条jiyuan.node版本，@2小数勘误、四个接口/闭合SUPPORTED在原scope内，native-reconstruction BLOCKED，均无结果key；不能当已发布缓存。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/lifecycle_hardening_receipt.json",
+      "object": "100644 blob 30cd2721e4636ab8a3666ed111c37fb0e8b96288",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "旧V8内存fixture21项、真实原证哈希和51 seed检查，非磁盘CLI或历史算法。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/lifecycle_index.json",
+      "object": "100644 blob 6a61eaaf13e41c804269ff3aa604de012e721c76",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "REUSE",
+      "reason": "实际索引jiyuan.node.*及period-transcription@2，旧事件派生结果、native-reconstruction阻塞；复用结论版本而非新数值。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/migration_status.json",
+      "object": "100644 blob 4df18a558964c48c466e2cbc38e615554dc779be",
+      "keywords": [
+        "纪元正交",
+        "jiyuan.node.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "当前活动请求和阶段已更新，旧宽词快照是历史，不用其review总数代替精确审查。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/operators_v2.mjs",
+      "object": "100644 blob ee476d3de01d9e4d81a5720fef702271bbf17ab2",
+      "keywords": [
+        "jiyuan.node.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际注册单独frame、inputKeys jiyuanAnchor、null默认拒绝、独立函数，无旧算子依赖；未运行生产。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/README.md",
+      "object": "100644 blob caae7a0af3de940a17c2a385ff36ddb27b18a3b0",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "资产复用入口和正式CLI流程，活动请求仍精确预检未授权，无新历算。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/registry.json",
+      "object": "100644 blob 9a686a14ab8d151bfc797c490c39f42276b4385f",
+      "keywords": [
+        "纪元正交",
+        "交终度",
+        "jiyuan.node.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "29算子中当前注册状态REGISTERED_CONDITIONAL_PENDING_AUTHORIZED_RUN，cachedRecords0，明示独立输入和历史边界；尚无正式缓存命中。"
+    },
+    {
+      "path": "工具/研究资产_chatgpt/semantic_index.json",
+      "object": "100644 blob 96c24c7349e2bccd75584f76929f5b4edfea9f30",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "实际索引jiyuan.node未执行的历史状态，非签名缓存或代码；与当前注册状态分开。"
+    },
+    {
+      "path": "研究整理/GZ574_太阳朏朒新符号与交点零相反例_chatgpt.md",
+      "object": "100644 blob 506d125942ef01ccd91318e767479ce030fd9ff4",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "观天新太阳符号及J/900与交终度差，旧现代星历比较，不搬观天相位常数。"
+    },
+    {
+      "path": "研究整理/GZ575_交点零相竞争与月去黄道度_chatgpt.md",
+      "object": "100644 blob 5f4b987749b31e5dfdf7d71bbf7450e1773d74ab",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "观天J末位与固定零相不可识别，128/138月纬候选，旧226相不重算。"
+    },
+    {
+      "path": "研究整理/GZ582_状态与日志增量_chatgpt.md",
+      "object": "100644 blob 0506691c93314cc8c416a0a7ba4cc27e93c1b96c",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "观天月闰/111相太阳度与月度负控状态，79独立接口的研究动机非新宋参数。"
+    },
+    {
+      "path": "研究整理/GZ583_5453与交终度及朔望重锚双闭合增量_chatgpt.md",
+      "object": "100644 blob 2b6b70f043390c099c31731e60cd571caa673a4f",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "REUSE",
+      "reason": "旧5453桥残及重锚双接缝、原表舍位反例的总结，直接复用不新算。"
+    },
+    {
+      "path": "研究整理/GZ583_全文查重首批语义裁决与旧接口勘误_chatgpt.md",
+      "object": "100644 blob 7cce759d3883ba97b15c0d62f03f05611df33d61",
+      "keywords": [
+        "交终度"
+      ],
+      "disposition": "REUSE",
+      "reason": "旧63L .88→.088勘误及62L/118L复用范围，日法桥仍7290，旧消费者待复验。"
+    },
+    {
+      "path": "研究整理/GZ583_原始任务范围收束与独立算子门禁_chatgpt.md",
+      "object": "100644 blob 841b4df92c152f78bd1f8aac863703158ae51514",
+      "keywords": [
+        "纪元正交",
+        "交终度",
+        "jiyuan.node.anchor.v1"
+      ],
+      "disposition": "RELATED",
+      "reason": "已界定条件输入与有限验收，不把原刻/九道当当前显式P算子的必要前置；旧无注册状态已过期。"
+    },
+    {
+      "path": "研究整理/GZ583_月离四分反射与七形状静态竞争增量_chatgpt.md",
+      "object": "100644 blob 40c79ff51a1b32807aa580a4a64ee6a8426ca62d",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "月离七形状静态对照、四分反射、28尾缺项，非显式P条件初锚。"
+    },
+    {
+      "path": "研究整理/GZ583_朏朒迟疾逆映射及特殊转日判别增量_chatgpt.md",
+      "object": "100644 blob d849e3f3af676aae074aba41a6187d13ee226fc6",
+      "keywords": [
+        "纪元正交"
+      ],
+      "disposition": "RELATED",
+      "reason": "同刻残差与重取表误差分型、四七日分段及28缺尾，原生P生成另项。"
+    },
+    {
+      "path": "研究整理/GZ583_正交四历分型与重锚判别增量_chatgpt.md",
+      "object": "100644 blob 1fb6d893bea83474745bd93c2fc70284b6b3c42c",
+      "keywords": [
+        "交终度",
+        "交終度"
+      ],
+      "disposition": "REUSE",
+      "reason": "已有四历接口分型及重锚候选的汇总，L488未裁；复用而非新公式。"
+    },
+    {
+      "path": "研究整理/GZ583_永久机制实施与部分预检增量_chatgpt.md",
+      "object": "100644 blob 1a4b38e6852c019eac65d3381d3b3ff118a0d802",
+      "keywords": [
+        "纪元正交",
+        "交终度"
+      ],
+      "disposition": "RELATED",
+      "reason": "旧17/21/15测试及三类修正记录，工程历史状态非当前新运行许可。"
+    }
+  ],
+  "pending": [],
+  "dispositionRecommendation": "REGRESSION; identical source QA fixture; no new math claim. Not a CLI receipt; live HEAD complete review and finalize required.",
+  "next": "Review only new audit file and changed handoff in next fixed snapshot if other paths unchanged. Use actual Git checkout CLI prepare/finalize and publication. No direct execution from connector or metadata."
+}
