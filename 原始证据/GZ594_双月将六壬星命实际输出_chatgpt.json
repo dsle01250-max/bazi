@@ -1,0 +1,370 @@
+{
+  "scope": "E1 conditional forward assembly; E2 source working example; NLC PDF visual single reader, not E4 actual natal chart or independent official almanac. No new solar calculation.",
+  "rows": [
+    {
+      "input": {
+        "J": 5,
+        "label": "授时口径（邢氏）",
+        "lessons": [
+          "戌壬",
+          "酉戌",
+          "卯辰",
+          "寅卯"
+        ],
+        "trans": [
+          "戌",
+          "酉",
+          "申"
+        ],
+        "gods": [
+          "白虎",
+          "太常",
+          "玄武"
+        ],
+        "fate": "寅",
+        "class": "知一",
+        "star": "木星"
+      },
+      "shift": 11,
+      "lessons": [
+        {
+          "upper": 10,
+          "lowerLabel": "壬",
+          "lowerElement": "水",
+          "label": "戌壬",
+          "upperElement": "土",
+          "direction": "上克下"
+        },
+        {
+          "upper": 9,
+          "lowerLabel": "戌",
+          "lowerElement": "土",
+          "label": "酉戌",
+          "upperElement": "金",
+          "direction": "无克"
+        },
+        {
+          "upper": 3,
+          "lowerLabel": "辰",
+          "lowerElement": "土",
+          "label": "卯辰",
+          "upperElement": "木",
+          "direction": "上克下"
+        },
+        {
+          "upper": 2,
+          "lowerLabel": "卯",
+          "lowerElement": "木",
+          "label": "寅卯",
+          "upperElement": "木",
+          "direction": "无克"
+        }
+      ],
+      "selected": "戌",
+      "className": "知一",
+      "transmissions": [
+        {
+          "branch": "戌",
+          "god": "白虎",
+          "element": "土",
+          "relativeToDayStem": "官鬼"
+        },
+        {
+          "branch": "酉",
+          "god": "太常",
+          "element": "金",
+          "relativeToDayStem": "父母"
+        },
+        {
+          "branch": "申",
+          "god": "玄武",
+          "element": "金",
+          "relativeToDayStem": "父母"
+        }
+      ],
+      "noble": {
+        "sky": "巳",
+        "ground": "午",
+        "direction": -1,
+        "fits": [
+          {
+            "noble": "巳",
+            "direction": -1,
+            "match": true
+          }
+        ]
+      },
+      "fate": "寅",
+      "fateCode": {
+        "label": "丙寅",
+        "nayin": "火"
+      },
+      "hourCode": {
+        "label": "丙午",
+        "nayin": "水"
+      },
+      "skyRing": [
+        {
+          "earth": "子",
+          "sky": "亥",
+          "god": "天空"
+        },
+        {
+          "earth": "丑",
+          "sky": "子",
+          "god": "青龙"
+        },
+        {
+          "earth": "寅",
+          "sky": "丑",
+          "god": "勾陈"
+        },
+        {
+          "earth": "卯",
+          "sky": "寅",
+          "god": "六合"
+        },
+        {
+          "earth": "辰",
+          "sky": "卯",
+          "god": "朱雀"
+        },
+        {
+          "earth": "巳",
+          "sky": "辰",
+          "god": "腾蛇"
+        },
+        {
+          "earth": "午",
+          "sky": "巳",
+          "god": "贵人"
+        },
+        {
+          "earth": "未",
+          "sky": "午",
+          "god": "天后"
+        },
+        {
+          "earth": "申",
+          "sky": "未",
+          "god": "太阴"
+        },
+        {
+          "earth": "酉",
+          "sky": "申",
+          "god": "玄武"
+        },
+        {
+          "earth": "戌",
+          "sky": "酉",
+          "god": "太常"
+        },
+        {
+          "earth": "亥",
+          "sky": "戌",
+          "god": "白虎"
+        }
+      ],
+      "checks": {
+        "four": true,
+        "three": true,
+        "gods": true,
+        "fate": true,
+        "class": true
+      }
+    },
+    {
+      "input": {
+        "J": 4,
+        "label": "大统口径（邢氏转述）",
+        "lessons": [
+          "酉壬",
+          "未酉",
+          "寅辰",
+          "子寅"
+        ],
+        "trans": [
+          "寅",
+          "子",
+          "戌"
+        ],
+        "gods": [
+          "六合",
+          "青龙",
+          "白虎"
+        ],
+        "fate": "丑",
+        "class": "元首",
+        "star": "土星"
+      },
+      "shift": 10,
+      "lessons": [
+        {
+          "upper": 9,
+          "lowerLabel": "壬",
+          "lowerElement": "水",
+          "label": "酉壬",
+          "upperElement": "金",
+          "direction": "无克"
+        },
+        {
+          "upper": 7,
+          "lowerLabel": "酉",
+          "lowerElement": "金",
+          "label": "未酉",
+          "upperElement": "土",
+          "direction": "无克"
+        },
+        {
+          "upper": 2,
+          "lowerLabel": "辰",
+          "lowerElement": "土",
+          "label": "寅辰",
+          "upperElement": "木",
+          "direction": "上克下"
+        },
+        {
+          "upper": 0,
+          "lowerLabel": "寅",
+          "lowerElement": "木",
+          "label": "子寅",
+          "upperElement": "水",
+          "direction": "无克"
+        }
+      ],
+      "selected": "寅",
+      "className": "元首",
+      "transmissions": [
+        {
+          "branch": "寅",
+          "god": "六合",
+          "element": "木",
+          "relativeToDayStem": "子孙"
+        },
+        {
+          "branch": "子",
+          "god": "青龙",
+          "element": "水",
+          "relativeToDayStem": "兄弟"
+        },
+        {
+          "branch": "戌",
+          "god": "白虎",
+          "element": "土",
+          "relativeToDayStem": "官鬼"
+        }
+      ],
+      "noble": {
+        "sky": "巳",
+        "ground": "未",
+        "direction": -1,
+        "fits": [
+          {
+            "noble": "巳",
+            "direction": -1,
+            "match": true
+          }
+        ]
+      },
+      "fate": "丑",
+      "fateCode": {
+        "label": "丁丑",
+        "nayin": "水"
+      },
+      "hourCode": {
+        "label": "丙午",
+        "nayin": "水"
+      },
+      "skyRing": [
+        {
+          "earth": "子",
+          "sky": "戌",
+          "god": "白虎"
+        },
+        {
+          "earth": "丑",
+          "sky": "亥",
+          "god": "天空"
+        },
+        {
+          "earth": "寅",
+          "sky": "子",
+          "god": "青龙"
+        },
+        {
+          "earth": "卯",
+          "sky": "丑",
+          "god": "勾陈"
+        },
+        {
+          "earth": "辰",
+          "sky": "寅",
+          "god": "六合"
+        },
+        {
+          "earth": "巳",
+          "sky": "卯",
+          "god": "朱雀"
+        },
+        {
+          "earth": "午",
+          "sky": "辰",
+          "god": "腾蛇"
+        },
+        {
+          "earth": "未",
+          "sky": "巳",
+          "god": "贵人"
+        },
+        {
+          "earth": "申",
+          "sky": "午",
+          "god": "天后"
+        },
+        {
+          "earth": "酉",
+          "sky": "未",
+          "god": "太阴"
+        },
+        {
+          "earth": "戌",
+          "sky": "申",
+          "god": "玄武"
+        },
+        {
+          "earth": "亥",
+          "sky": "酉",
+          "god": "太常"
+        }
+      ],
+      "checks": {
+        "four": true,
+        "three": true,
+        "gods": true,
+        "fate": true,
+        "class": true
+      }
+    }
+  ],
+  "changes": {
+    "lessons": 4,
+    "transmissions": 3,
+    "skyRing": 12
+  },
+  "relationChanges": 3,
+  "nobleSameSkyMap": true,
+  "fixedInput": {
+    "year": "己亥",
+    "day": "壬辰",
+    "hourBranch": "午",
+    "hourCode": {
+      "label": "丙午",
+      "nayin": "水"
+    }
+  },
+  "negativeControl": "Treating solar month general as the month pillar branch is not justified; no month pillar generated.",
+  "sourceBlobs": {
+    "实验/GZ203_禄位遁干与五星捷论安命接口_chatgpt.js": "507103225f88413bcdfbd9e14777f96f920acd46",
+    "原始证据/GZ593_早期时干与禄命反演实际输出_chatgpt.json": "9cda6ef58813ce88be60c79908caf5c6e3ebec72"
+  }
+}
