@@ -1,0 +1,4741 @@
+{
+  "scope": "Boolean eligibility masks independent of celestial feasibility; A fallback even without aspect; no lifespan estimation. Day/night and conjunction/opposition order from Moladot III i 8. Local scoring illustrative GZ606 mixed table; no physical birth charts, no accidental bonuses, no complete Ibn Ezra native scoring.",
+  "summaries": [
+    {
+      "night": false,
+      "opposition": false,
+      "counts": {
+        "S": 16,
+        "M": 8,
+        "Q": 4,
+        "F": 0,
+        "A": 4
+      },
+      "fallbackNoAspect": 2
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "counts": {
+        "S": 16,
+        "M": 8,
+        "Q": 4,
+        "F": 2,
+        "A": 2
+      },
+      "fallbackNoAspect": 1
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "counts": {
+        "S": 8,
+        "M": 16,
+        "Q": 4,
+        "F": 0,
+        "A": 4
+      },
+      "fallbackNoAspect": 2
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "counts": {
+        "S": 8,
+        "M": 16,
+        "Q": 4,
+        "F": 2,
+        "A": 2
+      },
+      "fallbackNoAspect": 1
+    }
+  ],
+  "transitions": {
+    "dayNightConj": 8,
+    "dayNightOpp": 8,
+    "phaseDay": 2,
+    "phaseNight": 2
+  },
+  "gateCounts": {
+    "daySun": 6,
+    "nightSun": 2,
+    "moon": 6,
+    "syzygy": 8
+  },
+  "gates": [
+    {
+      "h": 1,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 1,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": true,
+      "moon": true,
+      "syzygy": true
+    },
+    {
+      "h": 1,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 1,
+      "masculine": true,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": true,
+      "moon": true,
+      "syzygy": true
+    },
+    {
+      "h": 2,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 2,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 2,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 2,
+      "masculine": true,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 3,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 3,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 3,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 3,
+      "masculine": true,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 4,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 4,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 4,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 4,
+      "masculine": true,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 5,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 5,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 5,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 5,
+      "masculine": true,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 6,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 6,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 6,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 6,
+      "masculine": true,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 7,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 7,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": true,
+      "syzygy": true
+    },
+    {
+      "h": 7,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 7,
+      "masculine": true,
+      "aspect": true,
+      "daySun": true,
+      "nightSun": false,
+      "moon": true,
+      "syzygy": true
+    },
+    {
+      "h": 8,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 8,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 8,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 8,
+      "masculine": true,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 9,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 9,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 9,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 9,
+      "masculine": true,
+      "aspect": true,
+      "daySun": true,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 10,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 10,
+      "masculine": false,
+      "aspect": true,
+      "daySun": true,
+      "nightSun": false,
+      "moon": true,
+      "syzygy": true
+    },
+    {
+      "h": 10,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 10,
+      "masculine": true,
+      "aspect": true,
+      "daySun": true,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": true
+    },
+    {
+      "h": 11,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 11,
+      "masculine": false,
+      "aspect": true,
+      "daySun": true,
+      "nightSun": false,
+      "moon": true,
+      "syzygy": true
+    },
+    {
+      "h": 11,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 11,
+      "masculine": true,
+      "aspect": true,
+      "daySun": true,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": true
+    },
+    {
+      "h": 12,
+      "masculine": false,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 12,
+      "masculine": false,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 12,
+      "masculine": true,
+      "aspect": false,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    },
+    {
+      "h": 12,
+      "masculine": true,
+      "aspect": true,
+      "daySun": false,
+      "nightSun": false,
+      "moon": false,
+      "syzygy": false
+    }
+  ],
+  "grid": [
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 0,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": false
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 1,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 2,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 3,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 4,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 5,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 6,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 7,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 8,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": false
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 9,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 10,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 11,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 12,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 13,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 14,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 15,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 16,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 17,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 18,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 19,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 20,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 21,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 22,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 23,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 24,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 25,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 26,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 27,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 28,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 29,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 30,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": false,
+      "mask": 31,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 0,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": false
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 1,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 2,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 3,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 4,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 5,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 6,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 7,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 8,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "F",
+      "encoded": "F",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 9,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 10,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 11,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 12,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 13,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 14,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 15,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 16,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 17,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 18,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 19,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 20,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 21,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 22,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 23,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 24,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "F",
+      "encoded": "F",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 25,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 26,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 27,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 28,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 29,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 30,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": false,
+      "opposition": true,
+      "mask": 31,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 0,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": false
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 1,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 2,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 3,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 4,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 5,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 6,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 7,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 8,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": false
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 9,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 10,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 11,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 12,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 13,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 14,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 15,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 16,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 17,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 18,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 19,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 20,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 21,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 22,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 23,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 24,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 25,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 26,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 27,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 28,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 29,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 30,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": false,
+      "mask": 31,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 0,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": false
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 1,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 2,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 3,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 4,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 5,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 6,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 7,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 8,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "F",
+      "encoded": "F",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 9,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 10,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 11,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 12,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 13,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 14,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 15,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": false
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 16,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "A",
+      "encoded": "A",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 17,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 18,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 19,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 20,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 21,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 22,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 23,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": false,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 24,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "F",
+      "encoded": "F",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 25,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 26,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 27,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": false,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 28,
+      "eligible": {
+        "S": false,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "Q",
+      "encoded": "Q",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 29,
+      "eligible": {
+        "S": true,
+        "M": false,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "S",
+      "encoded": "S",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 30,
+      "eligible": {
+        "S": false,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    },
+    {
+      "night": true,
+      "opposition": true,
+      "mask": 31,
+      "eligible": {
+        "S": true,
+        "M": true,
+        "Q": true,
+        "F": true,
+        "A": true
+      },
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "selected": "M",
+      "encoded": "M",
+      "qualified": true
+    }
+  ],
+  "staticBest": 108,
+  "bestPolicies": [
+    {
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "match": 108
+    },
+    {
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A",
+        "F"
+      ],
+      "match": 108
+    },
+    {
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "match": 108
+    },
+    {
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A",
+        "F"
+      ],
+      "match": 108
+    }
+  ],
+  "policies": [
+    {
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "F",
+        "A"
+      ],
+      "match": 108
+    },
+    {
+      "order": [
+        "S",
+        "M",
+        "Q",
+        "A",
+        "F"
+      ],
+      "match": 108
+    },
+    {
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "F",
+        "A"
+      ],
+      "match": 108
+    },
+    {
+      "order": [
+        "M",
+        "S",
+        "Q",
+        "A",
+        "F"
+      ],
+      "match": 108
+    },
+    {
+      "order": [
+        "S",
+        "M",
+        "F",
+        "Q",
+        "A"
+      ],
+      "match": 100
+    },
+    {
+      "order": [
+        "M",
+        "S",
+        "F",
+        "Q",
+        "A"
+      ],
+      "match": 100
+    },
+    {
+      "order": [
+        "S",
+        "M",
+        "F",
+        "A",
+        "Q"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "S",
+        "M",
+        "A",
+        "Q",
+        "F"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "S",
+        "M",
+        "A",
+        "F",
+        "Q"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "S",
+        "Q",
+        "M",
+        "F",
+        "A"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "S",
+        "Q",
+        "M",
+        "A",
+        "F"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "M",
+        "S",
+        "F",
+        "A",
+        "Q"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "M",
+        "S",
+        "A",
+        "Q",
+        "F"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "M",
+        "S",
+        "A",
+        "F",
+        "Q"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "M",
+        "Q",
+        "S",
+        "F",
+        "A"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "M",
+        "Q",
+        "S",
+        "A",
+        "F"
+      ],
+      "match": 92
+    },
+    {
+      "order": [
+        "S",
+        "Q",
+        "F",
+        "M",
+        "A"
+      ],
+      "match": 84
+    },
+    {
+      "order": [
+        "S",
+        "F",
+        "M",
+        "Q",
+        "A"
+      ],
+      "match": 84
+    },
+    {
+      "order": [
+        "M",
+        "Q",
+        "F",
+        "S",
+        "A"
+      ],
+      "match": 84
+    },
+    {
+      "order": [
+        "M",
+        "F",
+        "S",
+        "Q",
+        "A"
+      ],
+      "match": 84
+    },
+    {
+      "order": [
+        "S",
+        "Q",
+        "F",
+        "A",
+        "M"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "S",
+        "Q",
+        "A",
+        "M",
+        "F"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "S",
+        "Q",
+        "A",
+        "F",
+        "M"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "S",
+        "F",
+        "M",
+        "A",
+        "Q"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "S",
+        "F",
+        "Q",
+        "M",
+        "A"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "M",
+        "Q",
+        "F",
+        "A",
+        "S"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "M",
+        "Q",
+        "A",
+        "S",
+        "F"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "M",
+        "Q",
+        "A",
+        "F",
+        "S"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "M",
+        "F",
+        "S",
+        "A",
+        "Q"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "M",
+        "F",
+        "Q",
+        "S",
+        "A"
+      ],
+      "match": 76
+    },
+    {
+      "order": [
+        "S",
+        "F",
+        "Q",
+        "A",
+        "M"
+      ],
+      "match": 68
+    },
+    {
+      "order": [
+        "M",
+        "F",
+        "Q",
+        "A",
+        "S"
+      ],
+      "match": 68
+    },
+    {
+      "order": [
+        "Q",
+        "S",
+        "M",
+        "F",
+        "A"
+      ],
+      "match": 68
+    },
+    {
+      "order": [
+        "Q",
+        "S",
+        "M",
+        "A",
+        "F"
+      ],
+      "match": 68
+    },
+    {
+      "order": [
+        "Q",
+        "M",
+        "S",
+        "F",
+        "A"
+      ],
+      "match": 68
+    },
+    {
+      "order": [
+        "Q",
+        "M",
+        "S",
+        "A",
+        "F"
+      ],
+      "match": 68
+    },
+    {
+      "order": [
+        "S",
+        "F",
+        "A",
+        "M",
+        "Q"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "S",
+        "F",
+        "A",
+        "Q",
+        "M"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "S",
+        "A",
+        "M",
+        "Q",
+        "F"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "S",
+        "A",
+        "M",
+        "F",
+        "Q"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "S",
+        "A",
+        "Q",
+        "M",
+        "F"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "S",
+        "A",
+        "Q",
+        "F",
+        "M"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "S",
+        "A",
+        "F",
+        "M",
+        "Q"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "S",
+        "A",
+        "F",
+        "Q",
+        "M"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "M",
+        "F",
+        "A",
+        "S",
+        "Q"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "M",
+        "F",
+        "A",
+        "Q",
+        "S"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "M",
+        "A",
+        "S",
+        "Q",
+        "F"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "M",
+        "A",
+        "S",
+        "F",
+        "Q"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "M",
+        "A",
+        "Q",
+        "S",
+        "F"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "M",
+        "A",
+        "Q",
+        "F",
+        "S"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "M",
+        "A",
+        "F",
+        "S",
+        "Q"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "M",
+        "A",
+        "F",
+        "Q",
+        "S"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "Q",
+        "S",
+        "F",
+        "M",
+        "A"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "Q",
+        "M",
+        "F",
+        "S",
+        "A"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "F",
+        "S",
+        "M",
+        "Q",
+        "A"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "F",
+        "M",
+        "S",
+        "Q",
+        "A"
+      ],
+      "match": 60
+    },
+    {
+      "order": [
+        "Q",
+        "S",
+        "F",
+        "A",
+        "M"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "Q",
+        "S",
+        "A",
+        "M",
+        "F"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "Q",
+        "S",
+        "A",
+        "F",
+        "M"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "Q",
+        "M",
+        "F",
+        "A",
+        "S"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "Q",
+        "M",
+        "A",
+        "S",
+        "F"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "Q",
+        "M",
+        "A",
+        "F",
+        "S"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "F",
+        "S",
+        "M",
+        "A",
+        "Q"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "F",
+        "S",
+        "Q",
+        "M",
+        "A"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "F",
+        "M",
+        "S",
+        "A",
+        "Q"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "F",
+        "M",
+        "Q",
+        "S",
+        "A"
+      ],
+      "match": 52
+    },
+    {
+      "order": [
+        "Q",
+        "F",
+        "S",
+        "M",
+        "A"
+      ],
+      "match": 48
+    },
+    {
+      "order": [
+        "Q",
+        "F",
+        "M",
+        "S",
+        "A"
+      ],
+      "match": 48
+    },
+    {
+      "order": [
+        "F",
+        "S",
+        "Q",
+        "A",
+        "M"
+      ],
+      "match": 44
+    },
+    {
+      "order": [
+        "F",
+        "M",
+        "Q",
+        "A",
+        "S"
+      ],
+      "match": 44
+    },
+    {
+      "order": [
+        "Q",
+        "F",
+        "S",
+        "A",
+        "M"
+      ],
+      "match": 40
+    },
+    {
+      "order": [
+        "Q",
+        "F",
+        "M",
+        "A",
+        "S"
+      ],
+      "match": 40
+    },
+    {
+      "order": [
+        "F",
+        "Q",
+        "S",
+        "M",
+        "A"
+      ],
+      "match": 40
+    },
+    {
+      "order": [
+        "F",
+        "Q",
+        "M",
+        "S",
+        "A"
+      ],
+      "match": 40
+    },
+    {
+      "order": [
+        "F",
+        "S",
+        "A",
+        "M",
+        "Q"
+      ],
+      "match": 36
+    },
+    {
+      "order": [
+        "F",
+        "S",
+        "A",
+        "Q",
+        "M"
+      ],
+      "match": 36
+    },
+    {
+      "order": [
+        "F",
+        "M",
+        "A",
+        "S",
+        "Q"
+      ],
+      "match": 36
+    },
+    {
+      "order": [
+        "F",
+        "M",
+        "A",
+        "Q",
+        "S"
+      ],
+      "match": 36
+    },
+    {
+      "order": [
+        "F",
+        "Q",
+        "S",
+        "A",
+        "M"
+      ],
+      "match": 32
+    },
+    {
+      "order": [
+        "F",
+        "Q",
+        "M",
+        "A",
+        "S"
+      ],
+      "match": 32
+    },
+    {
+      "order": [
+        "Q",
+        "F",
+        "A",
+        "S",
+        "M"
+      ],
+      "match": 28
+    },
+    {
+      "order": [
+        "Q",
+        "F",
+        "A",
+        "M",
+        "S"
+      ],
+      "match": 28
+    },
+    {
+      "order": [
+        "Q",
+        "A",
+        "S",
+        "M",
+        "F"
+      ],
+      "match": 28
+    },
+    {
+      "order": [
+        "Q",
+        "A",
+        "S",
+        "F",
+        "M"
+      ],
+      "match": 28
+    },
+    {
+      "order": [
+        "Q",
+        "A",
+        "M",
+        "S",
+        "F"
+      ],
+      "match": 28
+    },
+    {
+      "order": [
+        "Q",
+        "A",
+        "M",
+        "F",
+        "S"
+      ],
+      "match": 28
+    },
+    {
+      "order": [
+        "Q",
+        "A",
+        "F",
+        "S",
+        "M"
+      ],
+      "match": 28
+    },
+    {
+      "order": [
+        "Q",
+        "A",
+        "F",
+        "M",
+        "S"
+      ],
+      "match": 28
+    },
+    {
+      "order": [
+        "F",
+        "Q",
+        "A",
+        "S",
+        "M"
+      ],
+      "match": 20
+    },
+    {
+      "order": [
+        "F",
+        "Q",
+        "A",
+        "M",
+        "S"
+      ],
+      "match": 20
+    },
+    {
+      "order": [
+        "F",
+        "A",
+        "S",
+        "M",
+        "Q"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "F",
+        "A",
+        "S",
+        "Q",
+        "M"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "F",
+        "A",
+        "M",
+        "S",
+        "Q"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "F",
+        "A",
+        "M",
+        "Q",
+        "S"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "F",
+        "A",
+        "Q",
+        "S",
+        "M"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "F",
+        "A",
+        "Q",
+        "M",
+        "S"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "S",
+        "M",
+        "Q",
+        "F"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "S",
+        "M",
+        "F",
+        "Q"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "S",
+        "Q",
+        "M",
+        "F"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "S",
+        "Q",
+        "F",
+        "M"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "S",
+        "F",
+        "M",
+        "Q"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "S",
+        "F",
+        "Q",
+        "M"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "M",
+        "S",
+        "Q",
+        "F"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "M",
+        "S",
+        "F",
+        "Q"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "M",
+        "Q",
+        "S",
+        "F"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "M",
+        "Q",
+        "F",
+        "S"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "M",
+        "F",
+        "S",
+        "Q"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "M",
+        "F",
+        "Q",
+        "S"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "Q",
+        "S",
+        "M",
+        "F"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "Q",
+        "S",
+        "F",
+        "M"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "Q",
+        "M",
+        "S",
+        "F"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "Q",
+        "M",
+        "F",
+        "S"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "Q",
+        "F",
+        "S",
+        "M"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "Q",
+        "F",
+        "M",
+        "S"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "F",
+        "S",
+        "M",
+        "Q"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "F",
+        "S",
+        "Q",
+        "M"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "F",
+        "M",
+        "S",
+        "Q"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "F",
+        "M",
+        "Q",
+        "S"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "F",
+        "Q",
+        "S",
+        "M"
+      ],
+      "match": 12
+    },
+    {
+      "order": [
+        "A",
+        "F",
+        "Q",
+        "M",
+        "S"
+      ],
+      "match": 12
+    }
+  ],
+  "examples": [
+    {
+      "loc": {
+        "S": {
+          "d": 0.5,
+          "roles": [
+            "火",
+            "日",
+            "木",
+            "日",
+            "火"
+          ],
+          "v": [
+            0,
+            2,
+            6,
+            7,
+            0,
+            0,
+            0
+          ],
+          "winner": "日"
+        },
+        "M": {
+          "d": 38.5,
+          "roles": [
+            "金",
+            "月",
+            "水",
+            "金",
+            "水"
+          ],
+          "v": [
+            0,
+            0,
+            0,
+            0,
+            8,
+            3,
+            4
+          ],
+          "winner": "金"
+        },
+        "Q": {
+          "d": 68.5,
+          "roles": [
+            "水",
+            null,
+            "木",
+            "土",
+            "木"
+          ],
+          "v": [
+            3,
+            3,
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "winner": "水"
+        },
+        "F": {
+          "d": 98.5,
+          "roles": [
+            "月",
+            "木",
+            "金",
+            "金",
+            "金"
+          ],
+          "v": [
+            0,
+            4,
+            0,
+            0,
+            6,
+            0,
+            5
+          ],
+          "winner": "金"
+        },
+        "A": {
+          "d": 128.5,
+          "roles": [
+            "日",
+            null,
+            "金",
+            "日",
+            "土"
+          ],
+          "v": [
+            1,
+            0,
+            0,
+            8,
+            2,
+            0,
+            0
+          ],
+          "winner": "日"
+        }
+      },
+      "sum": [
+        4,
+        9,
+        6,
+        15,
+        16,
+        8,
+        9
+      ],
+      "global": "金",
+      "ordered": "S",
+      "localWinner": "日"
+    },
+    {
+      "loc": {
+        "S": {
+          "d": 38.5,
+          "roles": [
+            "金",
+            "月",
+            "水",
+            "金",
+            "水"
+          ],
+          "v": [
+            0,
+            0,
+            0,
+            0,
+            8,
+            3,
+            4
+          ],
+          "winner": "金"
+        },
+        "M": {
+          "d": 0.5,
+          "roles": [
+            "火",
+            "日",
+            "木",
+            "日",
+            "火"
+          ],
+          "v": [
+            0,
+            2,
+            6,
+            7,
+            0,
+            0,
+            0
+          ],
+          "winner": "日"
+        },
+        "Q": {
+          "d": 68.5,
+          "roles": [
+            "水",
+            null,
+            "木",
+            "土",
+            "木"
+          ],
+          "v": [
+            3,
+            3,
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "winner": "水"
+        },
+        "F": {
+          "d": 98.5,
+          "roles": [
+            "月",
+            "木",
+            "金",
+            "金",
+            "金"
+          ],
+          "v": [
+            0,
+            4,
+            0,
+            0,
+            6,
+            0,
+            5
+          ],
+          "winner": "金"
+        },
+        "A": {
+          "d": 128.5,
+          "roles": [
+            "日",
+            null,
+            "金",
+            "日",
+            "土"
+          ],
+          "v": [
+            1,
+            0,
+            0,
+            8,
+            2,
+            0,
+            0
+          ],
+          "winner": "日"
+        }
+      },
+      "sum": [
+        4,
+        9,
+        6,
+        15,
+        16,
+        8,
+        9
+      ],
+      "global": "金",
+      "ordered": "S",
+      "localWinner": "金"
+    }
+  ],
+  "assertions": {
+    "oldAries": true,
+    "grid128": true,
+    "lex128": true,
+    "noStatic": true,
+    "aggregateSame": true,
+    "selectedLocalDiff": true,
+    "phaseSkip": true
+  }
+}
