@@ -234,7 +234,7 @@
       "taskId": "jiyuan.historical.solar.frame.bridge",
       "operator": "jiyuan.solar.frame.bridge.conditional.v1",
       "plan": "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
-      "stage": "UNDECIDED_SEARCH_ONLY_OPERATOR_PROPOSED_NOT_REGISTERED",
+      "stage": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_AUTHORIZED",
       "originHead": "5722bc936e5730ad6c9bd1b4f763694073b6eb65",
       "terminal": false,
       "exit": "same-contract REUSE or scoped conditional bridge NEW published after complete preflight or documented BLOCKED",
@@ -245,16 +245,19 @@
         "L488",
         "E4 E5"
       ],
-      "note": "No historical bridge executed; static stored-array QA only. Previous GZ585 terminal preserved."
+      "note": "Fixed 78 exact paths reviewed, 62 same objects substantively reconsidered for new contract, 16 current reads. Synthetic source QA 15/15; original UNDECIDED plan unchanged, no historical bridge evaluated.",
+      "reviewedHead": "d55bf58ca513919a39a937c755cacafd6f478963",
+      "reviewedPaths": 78,
+      "reviewReceipt": "工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json"
     },
     "historicalSnapshotNotice": "permanentSearchInventoryLatest/partialReview/semanticContextExtraction are pinned old snapshots, not current review totals. Live active exact request uses current HEAD.",
     "nextTask": {
       "round": "GZ586",
       "taskId": "jiyuan.historical.solar.frame.bridge",
-      "stage": "EXACT_SEARCH_DRAFT_READY",
-      "scope": "仅连续A/B桥条件，已存四点，先完整精确查重；有同合同REUSE，否则最小迁移GZ531逆及已存投影，完整预检后才运行；C刊表与九道保持BLOCKED。",
+      "stage": "REGISTERED_SOURCE_QA_REVIEW_DELTA_REQUIRED",
+      "scope": "核新CI增量清单，完整正式prepare/finalize NEW/authorize/publish后首次四点桥；不重跑历史日躔、刊表保持BLOCKED。",
       "handoff": "凭证/GZ586_纪元连续双环同点桥接有限请求草案_chatgpt.json",
-      "latestEvidence": "原始证据/GZ586_刊环连续模型与刊表分层及坐标桥合同_chatgpt.md",
+      "latestEvidence": "原始证据/GZ586_连续双环逆变换注册与合成验收_chatgpt.md",
       "latestStatus": "研究整理/GZ586_状态与日志增量_chatgpt.md"
     },
     "previousTerminalRequest": {

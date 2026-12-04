@@ -1428,6 +1428,47 @@
         "report": "工具/研究资产_chatgpt/publications/historical-civil-slice-20261204/report.json",
         "claim": "jiyuan.solar.historical.civil.slice.conditional-date@1"
       }
+    },
+    "jiyuan.solar.frame.bridge.conditional.v1": {
+      "version": 1,
+      "params": [],
+      "dependencies": [],
+      "inputKeys": [
+        "jiyuanSolarFrameBridge"
+      ],
+      "source": "GZ586 GZ531 inverse composition; pinned GZ585/GZ448",
+      "status": "REGISTERED_CONDITIONAL_SOURCE_QA_NOT_PUBLISHED",
+      "implementation": "jiyuan_solar_frame_bridge_v1.mjs via operators_v2.mjs",
+      "inputContract": "exact fixed request, four stored GZ585 points and GZ448 1135 continuous widths, common red candidate",
+      "outputContract": "both zeros and cycles, red intermediate, continuous C0 output, 28 boundary residuals, inverse, global scale negative control, historical printed table BLOCKED",
+      "limits": "binary64 candidate, not independent physical coordinate or historical integer, no new solar ephemeris or nine roads",
+      "sixDimensions": {
+        "decomposition": "SCOPED",
+        "understanding": "CONDITIONAL",
+        "dependencies": "PINNED_STORED_INPUTS_AND_SOURCE",
+        "execution": "SYNTHETIC_SOURCE_QA_ONLY",
+        "historical": "UNCHANGED_OPEN",
+        "assembly": "NOT_PUBLISHED"
+      },
+      "cachedRecords": 0,
+      "sources": [
+        {
+          "path": "实验/GZ531_岁周岁差恒等及全周接缝_chatgpt.py",
+          "blob": "cf3b04d62fe05187eba5797b9eb48b53f3077a30"
+        },
+        {
+          "path": "工具/研究资产_chatgpt/runs/b54c96602214e72696805f3d5746d82bd8301a246e95f03e25916d9521678e23.json",
+          "blob": "54eebee7a4fa0286de8d51a042c60ef0f6b2e91c"
+        },
+        {
+          "path": "实验/GZ448_黄赤全表与宫界实际输出_chatgpt.json",
+          "blob": "0f550ad7e174866d7b0cdc51df40a572055d9e62"
+        },
+        {
+          "path": "实验/GZ448_黄赤全表与宫界精度诊断_chatgpt.js",
+          "blob": "48a120009c145eea5a95273f73d4c1257ec5b712"
+        }
+      ]
     }
   },
   "history": "All old historical status/counterexamples preserved; E4/E5 not upgraded. Conditional chart frozen at GZ577/578 leap-4 fixture only; no historical choice or personal prediction.",

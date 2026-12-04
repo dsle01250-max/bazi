@@ -1,0 +1,6 @@
+# GZ586 连续双环逆变换注册与合成验收
+
+
+2026-12-04 GZ586续｜REGISTERED_CONDITIONAL_SOURCE_QA_NOT_AUTHORIZED：前驱d55bf58ca513919a39a937c755cacafd6f478963 CI47337923842/job145057964382 SUCCESS，28/28，12926路径缺失0；精确78项，独立重构hash 494fa019503f91d203128a08d8e57bd0bcfff175eaea16f3968234aa01a8dc17，62同对象按新合同重新判理由、16实际读取，3 REUSE/75 RELATED，台账 工具/研究资产_chatgpt/inventory/GZ586_exact_review_d55bf58c.json。同范围未见四点共同赤道桥。实读GZ531逆公式及既存GZ585签名和值、GZ448存量，注册jiyuan.solar.frame.bridge.conditional.v1，源内冻结四点分数字符串/两环表、C/W/斗初等；仅合成夹具实际V8 15/15，边界误差0、象限折点2.842170943040401e-14、往返5.684341886080802e-14、全周比例边界负控0.08777388888887572。GZ531原逆式有理化以减消差，binary64非精确代数；未运行真实1135桥，未重算GZ585/448或九道，C刊表保持BLOCKED。原证 原始证据/GZ586_连续双环逆变换注册与合成验收_chatgpt.md、合成QA 原始证据/GZ586_连续双环合成QA_chatgpt.json；32算子、51旧seed、226现代行、3正式结果保持，原UNDECIDED计划不变。下一核新CI完整增量、同对象重核与新增变更实际审核，正式prepare/finalize NEW/authorize/publish；原刻/E4/E5保持，main/master冻结。
+
+算法：以GZ531 C4的lift为基础，F(x)=W+lift(x−W)−P(0)，逆为 W+invLift(y+P(0)−W)。GZ531 m的两根用分子1000z有理化避免减相近数；两环同名赤道前27宿边界恒等，末宿斜率(C0−last)/(C−last)，反向交换环。运行时验证输入历史W−D(W)对原存量H，按赤道边界投影与已存A/B边界对照（不重生成年度历），检验28边界、8折点/环、四点逆回转、宿标签和全周比例负控。历史输入由已发布结果key/hash及blob和GZ448实际blob冻结到helper签名，未调用有效历史包装。合成采用人为360/359.9与W2/2.1，5段而非28实际宿，QA不证明历史。刊环约分表另型不输出。固定计划未授权，需新CI增量审后正式运行。

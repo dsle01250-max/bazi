@@ -10,6 +10,7 @@ import './operators_v2.mjs';
 import {syntheticContractChecks} from './jiyuan_anchor_v1.mjs';
 import {solarEventSourceChecks} from './jiyuan_solar_event_v1.mjs';
 import {historicalSolarSliceSourceChecks} from './jiyuan_historical_solar_slice_v1.mjs';
+import {solarFrameBridgeSourceChecks} from './jiyuan_solar_frame_bridge_v1.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url)), repo=path.resolve(here,'../..');
 const out=path.resolve(process.argv[2]||path.join(os.tmpdir(),'research-acceptance'));
 fs.mkdirSync(out,{recursive:true});
@@ -111,6 +112,7 @@ try{
   artifact('jiyuan-solar-event-source-qa',v);return {passed:Object.keys(v.checks).length,productionRun:false};
  });
  check('GZ585 bounded civil slice synthetic source QA and default guard',()=>{const v=historicalSolarSliceSourceChecks();assert.ok(Object.values(v.checks).every(Boolean));assert.equal(Object.keys(v.checks).length,16);assert.ok(read('registry.json').operators['jiyuan.solar.historical.civil.slice.v1']);artifact('gz585-synthetic-source-qa',v);return {passed:Object.keys(v.checks).length,productionRun:false};});
+ check('GZ586 continuous bridge synthetic source QA',()=>{const v=solarFrameBridgeSourceChecks();assert.ok(Object.values(v.checks).every(Boolean));assert.equal(Object.keys(v.checks).length,15);assert.ok(read('registry.json').operators['jiyuan.solar.frame.bridge.conditional.v1']);artifact('gz586-synthetic-source-qa',v);return {passed:Object.keys(v.checks).length,productionRun:false};});
  check('active exact request full search and object inventory',()=>{
   const active=read('migration_status.json').lifecycle.currentRequest;
   assert.ok(active.taskId&&active.plan&&active.operator);const planPath=path.join(repo,active.plan),v=parse(['prepare',planPath]);

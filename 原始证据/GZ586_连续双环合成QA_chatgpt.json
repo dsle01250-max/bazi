@@ -1,0 +1,26 @@
+{
+  "scope": "synthetic source QA only",
+  "checks": {
+    "boundary": true,
+    "branchCuts": true,
+    "roundtrip": true,
+    "identity": true,
+    "reversed": true,
+    "redIdentity": true,
+    "tail": true,
+    "host": true,
+    "globalNegative": true,
+    "zero": true,
+    "badPoints": true,
+    "badRed": true,
+    "badCycle": true,
+    "badSaved": true,
+    "frozenInput": true
+  },
+  "diagnostics": {
+    "boundaryMax": 0,
+    "branchMax": 2.842170943040401e-14,
+    "roundTripMax": 5.684341886080802e-14,
+    "globalBoundaryMax": 0.08777388888887572
+  }
+}
