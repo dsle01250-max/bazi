@@ -1,0 +1,2 @@
+# GZ712→GZ713
+2026-12-06 GZ712｜MAGIC_72_18_MAINLINE / DIRECT_RESEARCH_EXECUTED / CONDITIONAL_E1_E2：前驱45468f9aa0c4f99aada3d0bc922045dfe2053e77 CI47553280727 success。实读俞樾L29–39、山东大学L103–115、唐27及CTP检索；复用GZ711/694。V8 29482 checks；京73+俞80差四季28/80日，80民日相位差0..2，纪元240季480端点整/半卦距离及同址详JSON；未得土王原生桥。GZ713追十一辰余、73分与候气门控，原影/全库查重/九筹等仍BLOCKED，E3/E4/E5不升，main/master冻结。原始证据/GZ712_四正七十三加七合日与纪元季土边界反证_chatgpt.md、实验/GZ712_四正七十三加七合日与纪元季土边界反证_chatgpt.mjs、原始证据/GZ712_四正七十三加七合日与纪元季土边界反证实际输出_chatgpt.json。
