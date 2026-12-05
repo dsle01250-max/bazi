@@ -1,0 +1,268 @@
+{
+  "scope": "Frozen GZ614 day-nayin and GZ716 dates. Wind branch table from Fengjiao shu, later textual reconstruction. Uniform Cartesian counts are address counts, not historical frequency or weather validation.",
+  "checks": 75,
+  "tones": [
+    "土",
+    "火",
+    "水",
+    "金",
+    "木"
+  ],
+  "branchTable": [
+    {
+      "branch": "子",
+      "tone": "土",
+      "half": "阳",
+      "weight": 1
+    },
+    {
+      "branch": "丑",
+      "tone": "火",
+      "half": "阳",
+      "weight": 3
+    },
+    {
+      "branch": "寅",
+      "tone": "火",
+      "half": "阳",
+      "weight": 3
+    },
+    {
+      "branch": "卯",
+      "tone": "水",
+      "half": "阳",
+      "weight": 5
+    },
+    {
+      "branch": "辰",
+      "tone": "金",
+      "half": "阳",
+      "weight": 7
+    },
+    {
+      "branch": "巳",
+      "tone": "木",
+      "half": "阳",
+      "weight": 9
+    },
+    {
+      "branch": "午",
+      "tone": "土",
+      "half": "阴",
+      "weight": 1
+    },
+    {
+      "branch": "未",
+      "tone": "火",
+      "half": "阴",
+      "weight": 3
+    },
+    {
+      "branch": "申",
+      "tone": "火",
+      "half": "阴",
+      "weight": 3
+    },
+    {
+      "branch": "酉",
+      "tone": "水",
+      "half": "阴",
+      "weight": 5
+    },
+    {
+      "branch": "戌",
+      "tone": "金",
+      "half": "阴",
+      "weight": 7
+    },
+    {
+      "branch": "亥",
+      "tone": "木",
+      "half": "阴",
+      "weight": 9
+    }
+  ],
+  "matrix": [
+    [
+      2,
+      4,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      4,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      4,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      4,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      4,
+      2,
+      2,
+      2
+    ]
+  ],
+  "byBranch": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "dateMatch": [
+    "丙寅",
+    "己巳",
+    "庚午",
+    "庚辰",
+    "乙酉",
+    "己丑",
+    "丙申",
+    "己亥",
+    "庚子",
+    "庚戌",
+    "乙卯",
+    "己未"
+  ],
+  "pairs": [
+    48,
+    192,
+    48,
+    48,
+    48
+  ],
+  "triples": [
+    96,
+    768,
+    96,
+    96,
+    96
+  ],
+  "polarity": [
+    24,
+    192,
+    24,
+    24,
+    24
+  ],
+  "totalAddresses": 103680,
+  "actual": {
+    "day": "戊午",
+    "dateOffset": 76,
+    "dayTone": "火",
+    "dayBranchTone": "土",
+    "start": "申",
+    "direction": "寅",
+    "stop": "丑",
+    "startToStopBranchSteps": 5,
+    "halfLabels": [
+      "阴",
+      "阳",
+      "阳"
+    ],
+    "dayHex": [
+      "需",
+      "需"
+    ],
+    "second17": "戊子"
+  },
+  "weights": {
+    "dayNayin": 300,
+    "branch": 56
+  }
+}
