@@ -1,0 +1,5388 @@
+{
+  "scope": "Gao modern reconstruction from text; raw qi table offset inferred from ten named anchors, not independent verification; no historic day durations.",
+  "checks": 75,
+  "rows": [
+    {
+      "year": 1,
+      "names": [
+        "乾",
+        "坤"
+      ],
+      "base": [
+        "子",
+        "未"
+      ],
+      "starts": [
+        "子",
+        "未"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "乾",
+          "line": 1,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "乾",
+          "line": 2,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "乾",
+          "line": 3,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "乾",
+          "line": 4,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "乾",
+          "line": 5,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "乾",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "坤",
+          "line": 1,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "坤",
+          "line": 2,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "坤",
+          "line": 3,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "坤",
+          "line": 4,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "坤",
+          "line": 5,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "坤",
+          "line": 6,
+          "bit": "0",
+          "branch": "酉"
+        }
+      ],
+      "monthBits": "101010101010"
+    },
+    {
+      "year": 2,
+      "names": [
+        "屯",
+        "蒙"
+      ],
+      "base": [
+        "寅",
+        "巳"
+      ],
+      "starts": [
+        "丑",
+        "寅"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "屯",
+          "line": 1,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "屯",
+          "line": 2,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "屯",
+          "line": 3,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "屯",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "屯",
+          "line": 5,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "屯",
+          "line": 6,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "蒙",
+          "line": 1,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "蒙",
+          "line": 2,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "蒙",
+          "line": 3,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "蒙",
+          "line": 4,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "蒙",
+          "line": 5,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "蒙",
+          "line": 6,
+          "bit": "1",
+          "branch": "辰"
+        }
+      ],
+      "monthBits": "110010000100"
+    },
+    {
+      "year": 3,
+      "names": [
+        "需",
+        "讼"
+      ],
+      "base": [
+        "辰",
+        "卯"
+      ],
+      "starts": [
+        "辰",
+        "卯"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "需",
+          "line": 1,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "需",
+          "line": 2,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "需",
+          "line": 3,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "需",
+          "line": 4,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "需",
+          "line": 5,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "需",
+          "line": 6,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "讼",
+          "line": 1,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "讼",
+          "line": 2,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "讼",
+          "line": 3,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "讼",
+          "line": 4,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "讼",
+          "line": 5,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "讼",
+          "line": 6,
+          "bit": "1",
+          "branch": "巳"
+        }
+      ],
+      "monthBits": "110011111100"
+    },
+    {
+      "year": 4,
+      "names": [
+        "师",
+        "比"
+      ],
+      "base": [
+        "午",
+        "丑"
+      ],
+      "starts": [
+        "巳",
+        "午"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "师",
+          "line": 1,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "师",
+          "line": 2,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "师",
+          "line": 3,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "师",
+          "line": 4,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "师",
+          "line": 5,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "师",
+          "line": 6,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "比",
+          "line": 1,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "比",
+          "line": 2,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "比",
+          "line": 3,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "比",
+          "line": 4,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "比",
+          "line": 5,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "比",
+          "line": 6,
+          "bit": "0",
+          "branch": "申"
+        }
+      ],
+      "monthBits": "000000010010"
+    },
+    {
+      "year": 5,
+      "names": [
+        "小畜",
+        "履"
+      ],
+      "base": [
+        "申",
+        "亥"
+      ],
+      "starts": [
+        "申",
+        "亥"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "小畜",
+          "line": 1,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "小畜",
+          "line": 2,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "小畜",
+          "line": 3,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "小畜",
+          "line": 4,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "小畜",
+          "line": 5,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "小畜",
+          "line": 6,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "履",
+          "line": 1,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "履",
+          "line": 2,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "履",
+          "line": 3,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "履",
+          "line": 4,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "履",
+          "line": 5,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "履",
+          "line": 6,
+          "bit": "1",
+          "branch": "丑"
+        }
+      ],
+      "monthBits": "110111101111"
+    },
+    {
+      "year": 6,
+      "names": [
+        "泰",
+        "否"
+      ],
+      "base": [
+        "戌",
+        "酉"
+      ],
+      "starts": [
+        "戌",
+        "酉"
+      ],
+      "steps": [
+        2,
+        2
+      ],
+      "even": true,
+      "special": true,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "泰",
+          "line": 1,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "泰",
+          "line": 2,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "泰",
+          "line": 3,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "泰",
+          "line": 4,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "泰",
+          "line": 5,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "泰",
+          "line": 6,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "否",
+          "line": 1,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "否",
+          "line": 2,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "否",
+          "line": 3,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "否",
+          "line": 4,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "否",
+          "line": 5,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "否",
+          "line": 6,
+          "bit": "1",
+          "branch": "未"
+        }
+      ],
+      "monthBits": "101101010010"
+    },
+    {
+      "year": 7,
+      "names": [
+        "同人",
+        "大有"
+      ],
+      "base": [
+        "子",
+        "未"
+      ],
+      "starts": [
+        "子",
+        "未"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "同人",
+          "line": 1,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "同人",
+          "line": 2,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "同人",
+          "line": 3,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "同人",
+          "line": 4,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "同人",
+          "line": 5,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "同人",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "大有",
+          "line": 1,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "大有",
+          "line": 2,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "大有",
+          "line": 3,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "大有",
+          "line": 4,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "大有",
+          "line": 5,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "大有",
+          "line": 6,
+          "bit": "1",
+          "branch": "酉"
+        }
+      ],
+      "monthBits": "110111111110"
+    },
+    {
+      "year": 8,
+      "names": [
+        "谦",
+        "豫"
+      ],
+      "base": [
+        "寅",
+        "巳"
+      ],
+      "starts": [
+        "丑",
+        "寅"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "谦",
+          "line": 1,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "谦",
+          "line": 2,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "谦",
+          "line": 3,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "谦",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "谦",
+          "line": 5,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "谦",
+          "line": 6,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "豫",
+          "line": 1,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "豫",
+          "line": 2,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "豫",
+          "line": 3,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "豫",
+          "line": 4,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "豫",
+          "line": 5,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "豫",
+          "line": 6,
+          "bit": "0",
+          "branch": "辰"
+        }
+      ],
+      "monthBits": "000001001000"
+    },
+    {
+      "year": 9,
+      "names": [
+        "随",
+        "蛊"
+      ],
+      "base": [
+        "辰",
+        "卯"
+      ],
+      "starts": [
+        "辰",
+        "卯"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "随",
+          "line": 1,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "随",
+          "line": 2,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "随",
+          "line": 3,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "随",
+          "line": 4,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "随",
+          "line": 5,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "随",
+          "line": 6,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "蛊",
+          "line": 1,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "蛊",
+          "line": 2,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "蛊",
+          "line": 3,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "蛊",
+          "line": 4,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "蛊",
+          "line": 5,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "蛊",
+          "line": 6,
+          "bit": "1",
+          "branch": "巳"
+        }
+      ],
+      "monthBits": "110011000011"
+    },
+    {
+      "year": 10,
+      "names": [
+        "临",
+        "观"
+      ],
+      "base": [
+        "午",
+        "丑"
+      ],
+      "starts": [
+        "巳",
+        "午"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "临",
+          "line": 1,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "临",
+          "line": 2,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "临",
+          "line": 3,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "临",
+          "line": 4,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "临",
+          "line": 5,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "临",
+          "line": 6,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "观",
+          "line": 1,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "观",
+          "line": 2,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "观",
+          "line": 3,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "观",
+          "line": 4,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "观",
+          "line": 5,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "观",
+          "line": 6,
+          "bit": "1",
+          "branch": "申"
+        }
+      ],
+      "monthBits": "000001011010"
+    },
+    {
+      "year": 11,
+      "names": [
+        "噬嗑",
+        "贲"
+      ],
+      "base": [
+        "申",
+        "亥"
+      ],
+      "starts": [
+        "申",
+        "亥"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "噬嗑",
+          "line": 1,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "噬嗑",
+          "line": 2,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "噬嗑",
+          "line": 3,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "噬嗑",
+          "line": 4,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "噬嗑",
+          "line": 5,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "噬嗑",
+          "line": 6,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "贲",
+          "line": 1,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "贲",
+          "line": 2,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "贲",
+          "line": 3,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "贲",
+          "line": 4,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "贲",
+          "line": 5,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "贲",
+          "line": 6,
+          "bit": "1",
+          "branch": "丑"
+        }
+      ],
+      "monthBits": "011000111001"
+    },
+    {
+      "year": 12,
+      "names": [
+        "剥",
+        "复"
+      ],
+      "base": [
+        "戌",
+        "酉"
+      ],
+      "starts": [
+        "戌",
+        "酉"
+      ],
+      "steps": [
+        2,
+        2
+      ],
+      "even": true,
+      "special": true,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "剥",
+          "line": 1,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "剥",
+          "line": 2,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "剥",
+          "line": 3,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "剥",
+          "line": 4,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "剥",
+          "line": 5,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "剥",
+          "line": 6,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "复",
+          "line": 1,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "复",
+          "line": 2,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "复",
+          "line": 3,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "复",
+          "line": 4,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "复",
+          "line": 5,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "复",
+          "line": 6,
+          "bit": "0",
+          "branch": "未"
+        }
+      ],
+      "monthBits": "000000001100"
+    },
+    {
+      "year": 13,
+      "names": [
+        "无妄",
+        "大畜"
+      ],
+      "base": [
+        "子",
+        "未"
+      ],
+      "starts": [
+        "子",
+        "未"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "无妄",
+          "line": 1,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "无妄",
+          "line": 2,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "无妄",
+          "line": 3,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "无妄",
+          "line": 4,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "无妄",
+          "line": 5,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "无妄",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "大畜",
+          "line": 1,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "大畜",
+          "line": 2,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "大畜",
+          "line": 3,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "大畜",
+          "line": 4,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "大畜",
+          "line": 5,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "大畜",
+          "line": 6,
+          "bit": "1",
+          "branch": "酉"
+        }
+      ],
+      "monthBits": "100101111110"
+    },
+    {
+      "year": 14,
+      "names": [
+        "颐",
+        "大过"
+      ],
+      "base": [
+        "寅",
+        "巳"
+      ],
+      "starts": [
+        "丑",
+        "寅"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "颐",
+          "line": 1,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "颐",
+          "line": 2,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "颐",
+          "line": 3,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "颐",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "颐",
+          "line": 5,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "颐",
+          "line": 6,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "大过",
+          "line": 1,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "大过",
+          "line": 2,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "大过",
+          "line": 3,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "大过",
+          "line": 4,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "大过",
+          "line": 5,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "大过",
+          "line": 6,
+          "bit": "0",
+          "branch": "辰"
+        }
+      ],
+      "monthBits": "110000101011"
+    },
+    {
+      "year": 15,
+      "names": [
+        "坎",
+        "离"
+      ],
+      "base": [
+        "辰",
+        "卯"
+      ],
+      "starts": [
+        "辰",
+        "卯"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "坎",
+          "line": 1,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "坎",
+          "line": 2,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "坎",
+          "line": 3,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "坎",
+          "line": 4,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "坎",
+          "line": 5,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "坎",
+          "line": 6,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "离",
+          "line": 1,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "离",
+          "line": 2,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "离",
+          "line": 3,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "离",
+          "line": 4,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "离",
+          "line": 5,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "离",
+          "line": 6,
+          "bit": "1",
+          "branch": "巳"
+        }
+      ],
+      "monthBits": "100101100101"
+    },
+    {
+      "year": 16,
+      "names": [
+        "咸",
+        "恒"
+      ],
+      "base": [
+        "午",
+        "丑"
+      ],
+      "starts": [
+        "巳",
+        "午"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "咸",
+          "line": 1,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "咸",
+          "line": 2,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "咸",
+          "line": 3,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "咸",
+          "line": 4,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "咸",
+          "line": 5,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "咸",
+          "line": 6,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "恒",
+          "line": 1,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "恒",
+          "line": 2,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "恒",
+          "line": 3,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "恒",
+          "line": 4,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "恒",
+          "line": 5,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "恒",
+          "line": 6,
+          "bit": "0",
+          "branch": "申"
+        }
+      ],
+      "monthBits": "111010000101"
+    },
+    {
+      "year": 17,
+      "names": [
+        "遯",
+        "大壮"
+      ],
+      "base": [
+        "申",
+        "亥"
+      ],
+      "starts": [
+        "申",
+        "亥"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "遯",
+          "line": 1,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "遯",
+          "line": 2,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "遯",
+          "line": 3,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "遯",
+          "line": 4,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "遯",
+          "line": 5,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "遯",
+          "line": 6,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "大壮",
+          "line": 1,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "大壮",
+          "line": 2,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "大壮",
+          "line": 3,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "大壮",
+          "line": 4,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "大壮",
+          "line": 5,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "大壮",
+          "line": 6,
+          "bit": "0",
+          "branch": "丑"
+        }
+      ],
+      "monthBits": "101011110101"
+    },
+    {
+      "year": 18,
+      "names": [
+        "晋",
+        "明夷"
+      ],
+      "base": [
+        "戌",
+        "酉"
+      ],
+      "starts": [
+        "戌",
+        "酉"
+      ],
+      "steps": [
+        2,
+        2
+      ],
+      "even": true,
+      "special": true,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "晋",
+          "line": 1,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "晋",
+          "line": 2,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "晋",
+          "line": 3,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "晋",
+          "line": 4,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "晋",
+          "line": 5,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "晋",
+          "line": 6,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "明夷",
+          "line": 1,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "明夷",
+          "line": 2,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "明夷",
+          "line": 3,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "明夷",
+          "line": 4,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "明夷",
+          "line": 5,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "明夷",
+          "line": 6,
+          "bit": "0",
+          "branch": "未"
+        }
+      ],
+      "monthBits": "010010001100"
+    },
+    {
+      "year": 19,
+      "names": [
+        "家人",
+        "睽"
+      ],
+      "base": [
+        "子",
+        "未"
+      ],
+      "starts": [
+        "子",
+        "未"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "家人",
+          "line": 1,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "家人",
+          "line": 2,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "家人",
+          "line": 3,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "家人",
+          "line": 4,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "家人",
+          "line": 5,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "家人",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "睽",
+          "line": 1,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "睽",
+          "line": 2,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "睽",
+          "line": 3,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "睽",
+          "line": 4,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "睽",
+          "line": 5,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "睽",
+          "line": 6,
+          "bit": "1",
+          "branch": "酉"
+        }
+      ],
+      "monthBits": "110011011110"
+    },
+    {
+      "year": 20,
+      "names": [
+        "蹇",
+        "解"
+      ],
+      "base": [
+        "寅",
+        "巳"
+      ],
+      "starts": [
+        "丑",
+        "寅"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "蹇",
+          "line": 1,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "蹇",
+          "line": 2,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "蹇",
+          "line": 3,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "蹇",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "蹇",
+          "line": 5,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "蹇",
+          "line": 6,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "解",
+          "line": 1,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "解",
+          "line": 2,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "解",
+          "line": 3,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "解",
+          "line": 4,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "解",
+          "line": 5,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "解",
+          "line": 6,
+          "bit": "0",
+          "branch": "辰"
+        }
+      ],
+      "monthBits": "100001001100"
+    },
+    {
+      "year": 21,
+      "names": [
+        "损",
+        "益"
+      ],
+      "base": [
+        "辰",
+        "卯"
+      ],
+      "starts": [
+        "辰",
+        "卯"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "损",
+          "line": 1,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "损",
+          "line": 2,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "损",
+          "line": 3,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "损",
+          "line": 4,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "损",
+          "line": 5,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "损",
+          "line": 6,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "益",
+          "line": 1,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "益",
+          "line": 2,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "益",
+          "line": 3,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "益",
+          "line": 4,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "益",
+          "line": 5,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "益",
+          "line": 6,
+          "bit": "1",
+          "branch": "巳"
+        }
+      ],
+      "monthBits": "001111110000"
+    },
+    {
+      "year": 22,
+      "names": [
+        "夬",
+        "姤"
+      ],
+      "base": [
+        "午",
+        "丑"
+      ],
+      "starts": [
+        "巳",
+        "午"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "夬",
+          "line": 1,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "夬",
+          "line": 2,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "夬",
+          "line": 3,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "夬",
+          "line": 4,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "夬",
+          "line": 5,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "夬",
+          "line": 6,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "姤",
+          "line": 1,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "姤",
+          "line": 2,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "姤",
+          "line": 3,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "姤",
+          "line": 4,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "姤",
+          "line": 5,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "姤",
+          "line": 6,
+          "bit": "1",
+          "branch": "申"
+        }
+      ],
+      "monthBits": "111011011111"
+    },
+    {
+      "year": 23,
+      "names": [
+        "萃",
+        "升"
+      ],
+      "base": [
+        "申",
+        "亥"
+      ],
+      "starts": [
+        "申",
+        "亥"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "萃",
+          "line": 1,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "萃",
+          "line": 2,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "萃",
+          "line": 3,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "萃",
+          "line": 4,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "萃",
+          "line": 5,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "萃",
+          "line": 6,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "升",
+          "line": 1,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "升",
+          "line": 2,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "升",
+          "line": 3,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "升",
+          "line": 4,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "升",
+          "line": 5,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "升",
+          "line": 6,
+          "bit": "0",
+          "branch": "丑"
+        }
+      ],
+      "monthBits": "001010010100"
+    },
+    {
+      "year": 24,
+      "names": [
+        "困",
+        "井"
+      ],
+      "base": [
+        "戌",
+        "酉"
+      ],
+      "starts": [
+        "戌",
+        "酉"
+      ],
+      "steps": [
+        2,
+        2
+      ],
+      "even": true,
+      "special": true,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "困",
+          "line": 1,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "困",
+          "line": 2,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "困",
+          "line": 3,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "困",
+          "line": 4,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "困",
+          "line": 5,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "困",
+          "line": 6,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "井",
+          "line": 1,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "井",
+          "line": 2,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "井",
+          "line": 3,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "井",
+          "line": 4,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "井",
+          "line": 5,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "井",
+          "line": 6,
+          "bit": "0",
+          "branch": "未"
+        }
+      ],
+      "monthBits": "110011100001"
+    },
+    {
+      "year": 25,
+      "names": [
+        "革",
+        "鼎"
+      ],
+      "base": [
+        "子",
+        "未"
+      ],
+      "starts": [
+        "子",
+        "未"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "革",
+          "line": 1,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "革",
+          "line": 2,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "革",
+          "line": 3,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "革",
+          "line": 4,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "革",
+          "line": 5,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "革",
+          "line": 6,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "鼎",
+          "line": 1,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "鼎",
+          "line": 2,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "鼎",
+          "line": 3,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "鼎",
+          "line": 4,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "鼎",
+          "line": 5,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "鼎",
+          "line": 6,
+          "bit": "1",
+          "branch": "酉"
+        }
+      ],
+      "monthBits": "110111101100"
+    },
+    {
+      "year": 26,
+      "names": [
+        "震",
+        "艮"
+      ],
+      "base": [
+        "寅",
+        "巳"
+      ],
+      "starts": [
+        "丑",
+        "寅"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "震",
+          "line": 1,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "震",
+          "line": 2,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "震",
+          "line": 3,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "震",
+          "line": 4,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "震",
+          "line": 5,
+          "bit": "0",
+          "branch": "酉"
+        },
+        {
+          "name": "震",
+          "line": 6,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "艮",
+          "line": 1,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "艮",
+          "line": 2,
+          "bit": "0",
+          "branch": "子"
+        },
+        {
+          "name": "艮",
+          "line": 3,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "艮",
+          "line": 4,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "艮",
+          "line": 5,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "艮",
+          "line": 6,
+          "bit": "1",
+          "branch": "辰"
+        }
+      ],
+      "monthBits": "010010010010"
+    },
+    {
+      "year": 27,
+      "names": [
+        "渐",
+        "归妹"
+      ],
+      "base": [
+        "辰",
+        "卯"
+      ],
+      "starts": [
+        "辰",
+        "卯"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "渐",
+          "line": 1,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "渐",
+          "line": 2,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "渐",
+          "line": 3,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "渐",
+          "line": 4,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "渐",
+          "line": 5,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "渐",
+          "line": 6,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "归妹",
+          "line": 1,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "归妹",
+          "line": 2,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "归妹",
+          "line": 3,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "归妹",
+          "line": 4,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "归妹",
+          "line": 5,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "归妹",
+          "line": 6,
+          "bit": "0",
+          "branch": "巳"
+        }
+      ],
+      "monthBits": "111100001100"
+    },
+    {
+      "year": 28,
+      "names": [
+        "丰",
+        "旅"
+      ],
+      "base": [
+        "午",
+        "丑"
+      ],
+      "starts": [
+        "巳",
+        "午"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "丰",
+          "line": 1,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "丰",
+          "line": 2,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "丰",
+          "line": 3,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "丰",
+          "line": 4,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "丰",
+          "line": 5,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "丰",
+          "line": 6,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "旅",
+          "line": 1,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "旅",
+          "line": 2,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "旅",
+          "line": 3,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "旅",
+          "line": 4,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "旅",
+          "line": 5,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "旅",
+          "line": 6,
+          "bit": "1",
+          "branch": "申"
+        }
+      ],
+      "monthBits": "101001001101"
+    },
+    {
+      "year": 29,
+      "names": [
+        "巽",
+        "兑"
+      ],
+      "base": [
+        "申",
+        "亥"
+      ],
+      "starts": [
+        "申",
+        "亥"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "巽",
+          "line": 1,
+          "bit": "0",
+          "branch": "申"
+        },
+        {
+          "name": "巽",
+          "line": 2,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "巽",
+          "line": 3,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "巽",
+          "line": 4,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "巽",
+          "line": 5,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "巽",
+          "line": 6,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "兑",
+          "line": 1,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "兑",
+          "line": 2,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "兑",
+          "line": 3,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "兑",
+          "line": 4,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "兑",
+          "line": 5,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "兑",
+          "line": 6,
+          "bit": "0",
+          "branch": "丑"
+        }
+      ],
+      "monthBits": "100111100111"
+    },
+    {
+      "year": 30,
+      "names": [
+        "涣",
+        "节"
+      ],
+      "base": [
+        "戌",
+        "酉"
+      ],
+      "starts": [
+        "戌",
+        "酉"
+      ],
+      "steps": [
+        2,
+        2
+      ],
+      "even": true,
+      "special": true,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "涣",
+          "line": 1,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "涣",
+          "line": 2,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "涣",
+          "line": 3,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "涣",
+          "line": 4,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "涣",
+          "line": 5,
+          "bit": "1",
+          "branch": "午"
+        },
+        {
+          "name": "涣",
+          "line": 6,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "节",
+          "line": 1,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "节",
+          "line": 2,
+          "bit": "1",
+          "branch": "亥"
+        },
+        {
+          "name": "节",
+          "line": 3,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "节",
+          "line": 4,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "节",
+          "line": 5,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "节",
+          "line": 6,
+          "bit": "0",
+          "branch": "未"
+        }
+      ],
+      "monthBits": "100001101101"
+    },
+    {
+      "year": 31,
+      "names": [
+        "中孚",
+        "小过"
+      ],
+      "base": [
+        "子",
+        "未"
+      ],
+      "starts": [
+        "子",
+        "未"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": false,
+      "special": false,
+      "adjust": false,
+      "addr": [
+        {
+          "name": "中孚",
+          "line": 1,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "中孚",
+          "line": 2,
+          "bit": "1",
+          "branch": "寅"
+        },
+        {
+          "name": "中孚",
+          "line": 3,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "中孚",
+          "line": 4,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "中孚",
+          "line": 5,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "中孚",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "小过",
+          "line": 1,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "小过",
+          "line": 2,
+          "bit": "0",
+          "branch": "巳"
+        },
+        {
+          "name": "小过",
+          "line": 3,
+          "bit": "1",
+          "branch": "卯"
+        },
+        {
+          "name": "小过",
+          "line": 4,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "小过",
+          "line": 5,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "小过",
+          "line": 6,
+          "bit": "0",
+          "branch": "酉"
+        }
+      ],
+      "monthBits": "111100001010"
+    },
+    {
+      "year": 32,
+      "names": [
+        "既济",
+        "未济"
+      ],
+      "base": [
+        "寅",
+        "巳"
+      ],
+      "starts": [
+        "丑",
+        "寅"
+      ],
+      "steps": [
+        2,
+        -2
+      ],
+      "even": true,
+      "special": false,
+      "adjust": true,
+      "addr": [
+        {
+          "name": "既济",
+          "line": 1,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "既济",
+          "line": 2,
+          "bit": "0",
+          "branch": "卯"
+        },
+        {
+          "name": "既济",
+          "line": 3,
+          "bit": "1",
+          "branch": "巳"
+        },
+        {
+          "name": "既济",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "既济",
+          "line": 5,
+          "bit": "1",
+          "branch": "酉"
+        },
+        {
+          "name": "既济",
+          "line": 6,
+          "bit": "0",
+          "branch": "亥"
+        },
+        {
+          "name": "未济",
+          "line": 1,
+          "bit": "0",
+          "branch": "寅"
+        },
+        {
+          "name": "未济",
+          "line": 2,
+          "bit": "1",
+          "branch": "子"
+        },
+        {
+          "name": "未济",
+          "line": 3,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "未济",
+          "line": 4,
+          "bit": "1",
+          "branch": "申"
+        },
+        {
+          "name": "未济",
+          "line": 5,
+          "bit": "0",
+          "branch": "午"
+        },
+        {
+          "name": "未济",
+          "line": 6,
+          "bit": "1",
+          "branch": "辰"
+        }
+      ],
+      "monthBits": "110011001100"
+    }
+  ],
+  "classes": [
+    {
+      "name": "乾",
+      "year": 1,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "坤",
+      "year": 1,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "屯",
+      "year": 2,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "蒙",
+      "year": 2,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "需",
+      "year": 3,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "讼",
+      "year": 3,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "师",
+      "year": 4,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "比",
+      "year": 4,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "小畜",
+      "year": 5,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "履",
+      "year": 5,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "泰",
+      "year": 6,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "否",
+      "year": 6,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "同人",
+      "year": 7,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "大有",
+      "year": 7,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "谦",
+      "year": 8,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "豫",
+      "year": 8,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "随",
+      "year": 9,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "蛊",
+      "year": 9,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "临",
+      "year": 10,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "观",
+      "year": 10,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "噬嗑",
+      "year": 11,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "贲",
+      "year": 11,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "剥",
+      "year": 12,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "复",
+      "year": 12,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "无妄",
+      "year": 13,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "大畜",
+      "year": 13,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "颐",
+      "year": 14,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "大过",
+      "year": 14,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "坎",
+      "year": 15,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "离",
+      "year": 15,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "咸",
+      "year": 16,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "恒",
+      "year": 16,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "遯",
+      "year": 17,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "大壮",
+      "year": 17,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "晋",
+      "year": 18,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "明夷",
+      "year": 18,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "家人",
+      "year": 19,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "睽",
+      "year": 19,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "蹇",
+      "year": 20,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "解",
+      "year": 20,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "损",
+      "year": 21,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "益",
+      "year": 21,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "夬",
+      "year": 22,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "姤",
+      "year": 22,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "萃",
+      "year": 23,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "升",
+      "year": 23,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "困",
+      "year": 24,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "井",
+      "year": 24,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "革",
+      "year": 25,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "鼎",
+      "year": 25,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "震",
+      "year": 26,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "艮",
+      "year": 26,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "渐",
+      "year": 27,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "归妹",
+      "year": 27,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "丰",
+      "year": 28,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "旅",
+      "year": 28,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "巽",
+      "year": 29,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "兑",
+      "year": 29,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "涣",
+      "year": 30,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "节",
+      "year": 30,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "中孚",
+      "year": 31,
+      "position": "阳",
+      "yearParity": "阳",
+      "mixed": false,
+      "activeMixed": false
+    },
+    {
+      "name": "小过",
+      "year": 31,
+      "position": "阴",
+      "yearParity": "阳",
+      "mixed": true,
+      "activeMixed": false
+    },
+    {
+      "name": "既济",
+      "year": 32,
+      "position": "阳",
+      "yearParity": "阴",
+      "mixed": true,
+      "activeMixed": true
+    },
+    {
+      "name": "未济",
+      "year": 32,
+      "position": "阴",
+      "yearParity": "阴",
+      "mixed": false,
+      "activeMixed": false
+    }
+  ],
+  "mixed": 32,
+  "activeMixed": 16,
+  "adjusted": 11,
+  "special": [
+    {
+      "year": 6,
+      "names": [
+        "泰",
+        "否"
+      ]
+    },
+    {
+      "year": 12,
+      "names": [
+        "剥",
+        "复"
+      ]
+    },
+    {
+      "year": 18,
+      "names": [
+        "晋",
+        "明夷"
+      ]
+    },
+    {
+      "year": 24,
+      "names": [
+        "困",
+        "井"
+      ]
+    },
+    {
+      "year": 30,
+      "names": [
+        "涣",
+        "节"
+      ]
+    }
+  ],
+  "checksNamed": [
+    [
+      "乾",
+      "子"
+    ],
+    [
+      "坤",
+      "未"
+    ],
+    [
+      "屯",
+      "丑"
+    ],
+    [
+      "蒙",
+      "寅"
+    ],
+    [
+      "泰",
+      "戌"
+    ],
+    [
+      "否",
+      "酉"
+    ],
+    [
+      "中孚",
+      "子"
+    ],
+    [
+      "小过",
+      "未"
+    ]
+  ],
+  "offsetScores": [
+    {
+      "offset": 0,
+      "anchors": 5
+    },
+    {
+      "offset": 1,
+      "anchors": 6
+    },
+    {
+      "offset": 2,
+      "anchors": 8
+    },
+    {
+      "offset": 3,
+      "anchors": 10
+    },
+    {
+      "offset": 4,
+      "anchors": 6
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "中孚",
+      "gao": "子",
+      "qi": "子",
+      "delta": 0
+    },
+    {
+      "name": "复",
+      "gao": "酉",
+      "qi": "子",
+      "delta": 9
+    },
+    {
+      "name": "屯",
+      "gao": "丑",
+      "qi": "丑",
+      "delta": 0
+    },
+    {
+      "name": "谦",
+      "gao": "丑",
+      "qi": "丑",
+      "delta": 0
+    },
+    {
+      "name": "睽",
+      "gao": "未",
+      "qi": "丑",
+      "delta": 6
+    },
+    {
+      "name": "升",
+      "gao": "亥",
+      "qi": "丑",
+      "delta": 10
+    },
+    {
+      "name": "临",
+      "gao": "巳",
+      "qi": "丑",
+      "delta": 4
+    },
+    {
+      "name": "小过",
+      "gao": "未",
+      "qi": "寅",
+      "delta": 5
+    },
+    {
+      "name": "蒙",
+      "gao": "寅",
+      "qi": "寅",
+      "delta": 0
+    },
+    {
+      "name": "益",
+      "gao": "卯",
+      "qi": "寅",
+      "delta": 1
+    },
+    {
+      "name": "渐",
+      "gao": "辰",
+      "qi": "寅",
+      "delta": 2
+    },
+    {
+      "name": "泰",
+      "gao": "戌",
+      "qi": "寅",
+      "delta": 8
+    },
+    {
+      "name": "需",
+      "gao": "辰",
+      "qi": "卯",
+      "delta": 1
+    },
+    {
+      "name": "随",
+      "gao": "辰",
+      "qi": "卯",
+      "delta": 1
+    },
+    {
+      "name": "晋",
+      "gao": "戌",
+      "qi": "卯",
+      "delta": 7
+    },
+    {
+      "name": "解",
+      "gao": "寅",
+      "qi": "卯",
+      "delta": 11
+    },
+    {
+      "name": "大壮",
+      "gao": "亥",
+      "qi": "卯",
+      "delta": 8
+    },
+    {
+      "name": "豫",
+      "gao": "寅",
+      "qi": "辰",
+      "delta": 10
+    },
+    {
+      "name": "讼",
+      "gao": "卯",
+      "qi": "辰",
+      "delta": 11
+    },
+    {
+      "name": "蛊",
+      "gao": "卯",
+      "qi": "辰",
+      "delta": 11
+    },
+    {
+      "name": "革",
+      "gao": "子",
+      "qi": "辰",
+      "delta": 8
+    },
+    {
+      "name": "夬",
+      "gao": "巳",
+      "qi": "辰",
+      "delta": 1
+    },
+    {
+      "name": "旅",
+      "gao": "午",
+      "qi": "巳",
+      "delta": 1
+    },
+    {
+      "name": "师",
+      "gao": "巳",
+      "qi": "巳",
+      "delta": 0
+    },
+    {
+      "name": "比",
+      "gao": "午",
+      "qi": "巳",
+      "delta": 1
+    },
+    {
+      "name": "小畜",
+      "gao": "申",
+      "qi": "巳",
+      "delta": 3
+    },
+    {
+      "name": "乾",
+      "gao": "子",
+      "qi": "巳",
+      "delta": 7
+    },
+    {
+      "name": "大有",
+      "gao": "未",
+      "qi": "午",
+      "delta": 1
+    },
+    {
+      "name": "家人",
+      "gao": "子",
+      "qi": "午",
+      "delta": 6
+    },
+    {
+      "name": "井",
+      "gao": "酉",
+      "qi": "午",
+      "delta": 3
+    },
+    {
+      "name": "咸",
+      "gao": "巳",
+      "qi": "午",
+      "delta": 11
+    },
+    {
+      "name": "姤",
+      "gao": "午",
+      "qi": "午",
+      "delta": 0
+    },
+    {
+      "name": "鼎",
+      "gao": "未",
+      "qi": "未",
+      "delta": 0
+    },
+    {
+      "name": "丰",
+      "gao": "巳",
+      "qi": "未",
+      "delta": 10
+    },
+    {
+      "name": "涣",
+      "gao": "戌",
+      "qi": "未",
+      "delta": 3
+    },
+    {
+      "name": "履",
+      "gao": "亥",
+      "qi": "未",
+      "delta": 4
+    },
+    {
+      "name": "遯",
+      "gao": "申",
+      "qi": "未",
+      "delta": 1
+    },
+    {
+      "name": "恒",
+      "gao": "午",
+      "qi": "申",
+      "delta": 10
+    },
+    {
+      "name": "节",
+      "gao": "酉",
+      "qi": "申",
+      "delta": 1
+    },
+    {
+      "name": "同人",
+      "gao": "子",
+      "qi": "申",
+      "delta": 4
+    },
+    {
+      "name": "损",
+      "gao": "辰",
+      "qi": "申",
+      "delta": 8
+    },
+    {
+      "name": "否",
+      "gao": "酉",
+      "qi": "申",
+      "delta": 1
+    },
+    {
+      "name": "巽",
+      "gao": "申",
+      "qi": "酉",
+      "delta": 11
+    },
+    {
+      "name": "萃",
+      "gao": "申",
+      "qi": "酉",
+      "delta": 11
+    },
+    {
+      "name": "大畜",
+      "gao": "未",
+      "qi": "酉",
+      "delta": 10
+    },
+    {
+      "name": "贲",
+      "gao": "亥",
+      "qi": "酉",
+      "delta": 2
+    },
+    {
+      "name": "观",
+      "gao": "午",
+      "qi": "酉",
+      "delta": 9
+    },
+    {
+      "name": "归妹",
+      "gao": "卯",
+      "qi": "戌",
+      "delta": 5
+    },
+    {
+      "name": "无妄",
+      "gao": "子",
+      "qi": "戌",
+      "delta": 2
+    },
+    {
+      "name": "明夷",
+      "gao": "酉",
+      "qi": "戌",
+      "delta": 11
+    },
+    {
+      "name": "困",
+      "gao": "戌",
+      "qi": "戌",
+      "delta": 0
+    },
+    {
+      "name": "剥",
+      "gao": "戌",
+      "qi": "戌",
+      "delta": 0
+    },
+    {
+      "name": "艮",
+      "gao": "寅",
+      "qi": "亥",
+      "delta": 3
+    },
+    {
+      "name": "既济",
+      "gao": "丑",
+      "qi": "亥",
+      "delta": 2
+    },
+    {
+      "name": "噬嗑",
+      "gao": "申",
+      "qi": "亥",
+      "delta": 9
+    },
+    {
+      "name": "大过",
+      "gao": "寅",
+      "qi": "亥",
+      "delta": 3
+    },
+    {
+      "name": "坤",
+      "gao": "未",
+      "qi": "亥",
+      "delta": 8
+    },
+    {
+      "name": "未济",
+      "gao": "寅",
+      "qi": "子",
+      "delta": 2
+    },
+    {
+      "name": "蹇",
+      "gao": "丑",
+      "qi": "子",
+      "delta": 1
+    },
+    {
+      "name": "颐",
+      "gao": "丑",
+      "qi": "子",
+      "delta": 1
+    }
+  ],
+  "hist": [
+    9,
+    12,
+    5,
+    5,
+    3,
+    2,
+    2,
+    2,
+    5,
+    3,
+    5,
+    7
+  ],
+  "affine": [
+    {
+      "sign": 1,
+      "k": 0,
+      "hits": 9
+    },
+    {
+      "sign": 1,
+      "k": 1,
+      "hits": 12
+    },
+    {
+      "sign": 1,
+      "k": 2,
+      "hits": 5
+    },
+    {
+      "sign": 1,
+      "k": 3,
+      "hits": 5
+    },
+    {
+      "sign": 1,
+      "k": 4,
+      "hits": 3
+    },
+    {
+      "sign": 1,
+      "k": 5,
+      "hits": 2
+    },
+    {
+      "sign": 1,
+      "k": 6,
+      "hits": 2
+    },
+    {
+      "sign": 1,
+      "k": 7,
+      "hits": 2
+    },
+    {
+      "sign": 1,
+      "k": 8,
+      "hits": 5
+    },
+    {
+      "sign": 1,
+      "k": 9,
+      "hits": 3
+    },
+    {
+      "sign": 1,
+      "k": 10,
+      "hits": 5
+    },
+    {
+      "sign": 1,
+      "k": 11,
+      "hits": 7
+    },
+    {
+      "sign": -1,
+      "k": 0,
+      "hits": 7
+    },
+    {
+      "sign": -1,
+      "k": 1,
+      "hits": 8
+    },
+    {
+      "sign": -1,
+      "k": 2,
+      "hits": 6
+    },
+    {
+      "sign": -1,
+      "k": 3,
+      "hits": 3
+    },
+    {
+      "sign": -1,
+      "k": 4,
+      "hits": 3
+    },
+    {
+      "sign": -1,
+      "k": 5,
+      "hits": 8
+    },
+    {
+      "sign": -1,
+      "k": 6,
+      "hits": 6
+    },
+    {
+      "sign": -1,
+      "k": 7,
+      "hits": 6
+    },
+    {
+      "sign": -1,
+      "k": 8,
+      "hits": 5
+    },
+    {
+      "sign": -1,
+      "k": 9,
+      "hits": 3
+    },
+    {
+      "sign": -1,
+      "k": 10,
+      "hits": 2
+    },
+    {
+      "sign": -1,
+      "k": 11,
+      "hits": 3
+    }
+  ],
+  "affineMax": 12,
+  "competing": [
+    {
+      "names": [
+        "乾",
+        "坤"
+      ],
+      "gao": [
+        "子",
+        "未"
+      ],
+      "huang": [
+        "子",
+        "未"
+      ],
+      "gaoSteps": [
+        2,
+        -2
+      ],
+      "huangSteps": [
+        2,
+        -2
+      ],
+      "clash": 0,
+      "bitClash": 0
+    },
+    {
+      "names": [
+        "屯",
+        "蒙"
+      ],
+      "gao": [
+        "丑",
+        "寅"
+      ],
+      "huang": [
+        "丑",
+        "寅"
+      ],
+      "gaoSteps": [
+        2,
+        -2
+      ],
+      "huangSteps": [
+        2,
+        -2
+      ],
+      "clash": 0,
+      "bitClash": 0
+    },
+    {
+      "names": [
+        "泰",
+        "否"
+      ],
+      "gao": [
+        "戌",
+        "酉"
+      ],
+      "huang": [
+        "寅",
+        "申"
+      ],
+      "gaoSteps": [
+        2,
+        2
+      ],
+      "huangSteps": [
+        1,
+        1
+      ],
+      "clash": 11,
+      "bitClash": 6
+    },
+    {
+      "names": [
+        "师",
+        "比"
+      ],
+      "gao": [
+        "巳",
+        "午"
+      ],
+      "huang": [
+        "巳",
+        "午"
+      ],
+      "gaoSteps": [
+        2,
+        -2
+      ],
+      "huangSteps": [
+        2,
+        -2
+      ],
+      "clash": 0,
+      "bitClash": 0
+    },
+    {
+      "names": [
+        "中孚",
+        "小过"
+      ],
+      "gao": [
+        "子",
+        "未"
+      ],
+      "huang": [
+        "子",
+        "未"
+      ],
+      "gaoSteps": [
+        2,
+        -2
+      ],
+      "huangSteps": [
+        2,
+        -2
+      ],
+      "clash": 0,
+      "bitClash": 0
+    }
+  ],
+  "seasonal": [
+    {
+      "year": 1,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "乾",
+          "line": 3,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "乾",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "坤",
+          "line": 1,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "坤",
+          "line": 4,
+          "bit": "0",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 2,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "屯",
+          "line": 1,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "屯",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "蒙",
+          "line": 3,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "蒙",
+          "line": 6,
+          "bit": "1",
+          "branch": "辰"
+        }
+      ]
+    },
+    {
+      "year": 3,
+      "yang": 3,
+      "yin": 1,
+      "xi": 132,
+      "selected": [
+        {
+          "name": "需",
+          "line": 1,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "需",
+          "line": 4,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "讼",
+          "line": 2,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "讼",
+          "line": 5,
+          "bit": "1",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 4,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "师",
+          "line": 2,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "师",
+          "line": 5,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "比",
+          "line": 2,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "比",
+          "line": 5,
+          "bit": "1",
+          "branch": "戌"
+        }
+      ]
+    },
+    {
+      "year": 5,
+      "yang": 3,
+      "yin": 1,
+      "xi": 132,
+      "selected": [
+        {
+          "name": "小畜",
+          "line": 2,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "小畜",
+          "line": 5,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "履",
+          "line": 3,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "履",
+          "line": 6,
+          "bit": "1",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 6,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "泰",
+          "line": 1,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "泰",
+          "line": 4,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "否",
+          "line": 3,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "否",
+          "line": 6,
+          "bit": "1",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 7,
+      "yang": 4,
+      "yin": 0,
+      "xi": 144,
+      "selected": [
+        {
+          "name": "同人",
+          "line": 3,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "同人",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "大有",
+          "line": 1,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "大有",
+          "line": 4,
+          "bit": "1",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 8,
+      "yang": 0,
+      "yin": 4,
+      "xi": 96,
+      "selected": [
+        {
+          "name": "谦",
+          "line": 1,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "谦",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "豫",
+          "line": 3,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "豫",
+          "line": 6,
+          "bit": "0",
+          "branch": "辰"
+        }
+      ]
+    },
+    {
+      "year": 9,
+      "yang": 3,
+      "yin": 1,
+      "xi": 132,
+      "selected": [
+        {
+          "name": "随",
+          "line": 1,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "随",
+          "line": 4,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "蛊",
+          "line": 2,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "蛊",
+          "line": 5,
+          "bit": "0",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 10,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "临",
+          "line": 2,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "临",
+          "line": 5,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "观",
+          "line": 2,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "观",
+          "line": 5,
+          "bit": "1",
+          "branch": "戌"
+        }
+      ]
+    },
+    {
+      "year": 11,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "噬嗑",
+          "line": 2,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "噬嗑",
+          "line": 5,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "贲",
+          "line": 3,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "贲",
+          "line": 6,
+          "bit": "1",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 12,
+      "yang": 0,
+      "yin": 4,
+      "xi": 96,
+      "selected": [
+        {
+          "name": "剥",
+          "line": 1,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "剥",
+          "line": 4,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "复",
+          "line": 3,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "复",
+          "line": 6,
+          "bit": "0",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 13,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "无妄",
+          "line": 3,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "无妄",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "大畜",
+          "line": 1,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "大畜",
+          "line": 4,
+          "bit": "0",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 14,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "颐",
+          "line": 1,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "颐",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "大过",
+          "line": 3,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "大过",
+          "line": 6,
+          "bit": "0",
+          "branch": "辰"
+        }
+      ]
+    },
+    {
+      "year": 15,
+      "yang": 0,
+      "yin": 4,
+      "xi": 96,
+      "selected": [
+        {
+          "name": "坎",
+          "line": 1,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "坎",
+          "line": 4,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "离",
+          "line": 2,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "离",
+          "line": 5,
+          "bit": "0",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 16,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "咸",
+          "line": 2,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "咸",
+          "line": 5,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "恒",
+          "line": 2,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "恒",
+          "line": 5,
+          "bit": "0",
+          "branch": "戌"
+        }
+      ]
+    },
+    {
+      "year": 17,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "遯",
+          "line": 2,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "遯",
+          "line": 5,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "大壮",
+          "line": 3,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "大壮",
+          "line": 6,
+          "bit": "0",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 18,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "晋",
+          "line": 1,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "晋",
+          "line": 4,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "明夷",
+          "line": 3,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "明夷",
+          "line": 6,
+          "bit": "0",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 19,
+      "yang": 4,
+      "yin": 0,
+      "xi": 144,
+      "selected": [
+        {
+          "name": "家人",
+          "line": 3,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "家人",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "睽",
+          "line": 1,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "睽",
+          "line": 4,
+          "bit": "1",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 20,
+      "yang": 0,
+      "yin": 4,
+      "xi": 96,
+      "selected": [
+        {
+          "name": "蹇",
+          "line": 1,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "蹇",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "解",
+          "line": 3,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "解",
+          "line": 6,
+          "bit": "0",
+          "branch": "辰"
+        }
+      ]
+    },
+    {
+      "year": 21,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "损",
+          "line": 1,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "损",
+          "line": 4,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "益",
+          "line": 2,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "益",
+          "line": 5,
+          "bit": "1",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 22,
+      "yang": 4,
+      "yin": 0,
+      "xi": 144,
+      "selected": [
+        {
+          "name": "夬",
+          "line": 2,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "夬",
+          "line": 5,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "姤",
+          "line": 2,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "姤",
+          "line": 5,
+          "bit": "1",
+          "branch": "戌"
+        }
+      ]
+    },
+    {
+      "year": 23,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "萃",
+          "line": 2,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "萃",
+          "line": 5,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "升",
+          "line": 3,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "升",
+          "line": 6,
+          "bit": "0",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 24,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "困",
+          "line": 1,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "困",
+          "line": 4,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "井",
+          "line": 3,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "井",
+          "line": 6,
+          "bit": "0",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 25,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "革",
+          "line": 3,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "革",
+          "line": 6,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "鼎",
+          "line": 1,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "鼎",
+          "line": 4,
+          "bit": "1",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 26,
+      "yang": 4,
+      "yin": 0,
+      "xi": 144,
+      "selected": [
+        {
+          "name": "震",
+          "line": 1,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "震",
+          "line": 4,
+          "bit": "1",
+          "branch": "未"
+        },
+        {
+          "name": "艮",
+          "line": 3,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "艮",
+          "line": 6,
+          "bit": "1",
+          "branch": "辰"
+        }
+      ]
+    },
+    {
+      "year": 27,
+      "yang": 1,
+      "yin": 3,
+      "xi": 108,
+      "selected": [
+        {
+          "name": "渐",
+          "line": 1,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "渐",
+          "line": 4,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "归妹",
+          "line": 2,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "归妹",
+          "line": 5,
+          "bit": "0",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 28,
+      "yang": 0,
+      "yin": 4,
+      "xi": 96,
+      "selected": [
+        {
+          "name": "丰",
+          "line": 2,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "丰",
+          "line": 5,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "旅",
+          "line": 2,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "旅",
+          "line": 5,
+          "bit": "0",
+          "branch": "戌"
+        }
+      ]
+    },
+    {
+      "year": 29,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "巽",
+          "line": 2,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "巽",
+          "line": 5,
+          "bit": "1",
+          "branch": "辰"
+        },
+        {
+          "name": "兑",
+          "line": 3,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "兑",
+          "line": 6,
+          "bit": "0",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 30,
+      "yang": 0,
+      "yin": 4,
+      "xi": 96,
+      "selected": [
+        {
+          "name": "涣",
+          "line": 1,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "涣",
+          "line": 4,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "节",
+          "line": 3,
+          "bit": "0",
+          "branch": "丑"
+        },
+        {
+          "name": "节",
+          "line": 6,
+          "bit": "0",
+          "branch": "未"
+        }
+      ]
+    },
+    {
+      "year": 31,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "中孚",
+          "line": 3,
+          "bit": "0",
+          "branch": "辰"
+        },
+        {
+          "name": "中孚",
+          "line": 6,
+          "bit": "1",
+          "branch": "戌"
+        },
+        {
+          "name": "小过",
+          "line": 1,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "小过",
+          "line": 4,
+          "bit": "1",
+          "branch": "丑"
+        }
+      ]
+    },
+    {
+      "year": 32,
+      "yang": 2,
+      "yin": 2,
+      "xi": 120,
+      "selected": [
+        {
+          "name": "既济",
+          "line": 1,
+          "bit": "1",
+          "branch": "丑"
+        },
+        {
+          "name": "既济",
+          "line": 4,
+          "bit": "0",
+          "branch": "未"
+        },
+        {
+          "name": "未济",
+          "line": 3,
+          "bit": "0",
+          "branch": "戌"
+        },
+        {
+          "name": "未济",
+          "line": 6,
+          "bit": "1",
+          "branch": "辰"
+        }
+      ]
+    }
+  ],
+  "histXi": {
+    "96": 6,
+    "108": 1,
+    "120": 18,
+    "132": 3,
+    "144": 4
+  },
+  "startHist": {
+    "子": 6,
+    "未": 6,
+    "丑": 6,
+    "寅": 6,
+    "辰": 5,
+    "卯": 5,
+    "巳": 5,
+    "午": 5,
+    "申": 5,
+    "亥": 5,
+    "戌": 5,
+    "酉": 5
+  }
+}
