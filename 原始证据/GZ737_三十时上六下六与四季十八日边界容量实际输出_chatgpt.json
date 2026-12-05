@@ -1,0 +1,836 @@
+{
+  "scope": "Guanzi four-season text count and excavated-text transcription of 6-day subdivisions. Nominal 360-day masks, arbitrary label selections and phase shifts are diagnostic; 366 alternatives not actual historical calendar.",
+  "checks": 9,
+  "seasons": [
+    {
+      "name": "春",
+      "n": 8,
+      "start": 0,
+      "end": 96,
+      "duration": 96,
+      "residual": 24,
+      "targetEnd": 90,
+      "delta": 6
+    },
+    {
+      "name": "夏",
+      "n": 7,
+      "start": 96,
+      "end": 180,
+      "duration": 84,
+      "residual": 12,
+      "targetEnd": 180,
+      "delta": 0
+    },
+    {
+      "name": "秋",
+      "n": 8,
+      "start": 180,
+      "end": 276,
+      "duration": 96,
+      "residual": 24,
+      "targetEnd": 270,
+      "delta": 6
+    },
+    {
+      "name": "冬",
+      "n": 7,
+      "start": 276,
+      "end": 360,
+      "duration": 84,
+      "residual": 12,
+      "targetEnd": 360,
+      "delta": 0
+    }
+  ],
+  "nativeSplits": [
+    {
+      "name": "春",
+      "whole12": 8,
+      "half6": 16,
+      "nonSoilHalf6": 12,
+      "soilHalf6": 4,
+      "nominalQuarterHalf6": 15,
+      "shiftEndHalf6": 1
+    },
+    {
+      "name": "夏",
+      "whole12": 7,
+      "half6": 14,
+      "nonSoilHalf6": 12,
+      "soilHalf6": 2,
+      "nominalQuarterHalf6": 15,
+      "shiftEndHalf6": 0
+    },
+    {
+      "name": "秋",
+      "whole12": 8,
+      "half6": 16,
+      "nonSoilHalf6": 12,
+      "soilHalf6": 4,
+      "nominalQuarterHalf6": 15,
+      "shiftEndHalf6": 1
+    },
+    {
+      "name": "冬",
+      "whole12": 7,
+      "half6": 14,
+      "nonSoilHalf6": 12,
+      "soilHalf6": 2,
+      "nominalQuarterHalf6": 15,
+      "shiftEndHalf6": 0
+    }
+  ],
+  "originalHits": 60,
+  "grids": [
+    {
+      "w": 12,
+      "phases": [
+        {
+          "p": 0,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            72,
+            168,
+            252,
+            348,
+            84,
+            156
+          ],
+          "overlapHistogram": {
+            "0": 22,
+            "6": 4,
+            "12": 4
+          }
+        },
+        {
+          "p": 1,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            73,
+            253,
+            169,
+            349,
+            157,
+            337
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "1": 2,
+            "5": 2,
+            "7": 2,
+            "11": 2,
+            "12": 2
+          }
+        },
+        {
+          "p": 2,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            74,
+            254,
+            170,
+            350,
+            158,
+            338
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "2": 2,
+            "4": 2,
+            "8": 2,
+            "10": 2,
+            "12": 2
+          }
+        },
+        {
+          "p": 3,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            75,
+            255,
+            159,
+            171,
+            339,
+            351
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "3": 4,
+            "9": 4,
+            "12": 2
+          }
+        },
+        {
+          "p": 4,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            76,
+            256,
+            160,
+            340,
+            172,
+            352
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "2": 2,
+            "4": 2,
+            "8": 2,
+            "10": 2,
+            "12": 2
+          }
+        },
+        {
+          "p": 5,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            77,
+            257,
+            161,
+            341,
+            173,
+            353
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "1": 2,
+            "5": 2,
+            "7": 2,
+            "11": 2,
+            "12": 2
+          }
+        },
+        {
+          "p": 6,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            78,
+            162,
+            258,
+            342,
+            66,
+            174
+          ],
+          "overlapHistogram": {
+            "0": 22,
+            "6": 4,
+            "12": 4
+          }
+        },
+        {
+          "p": 7,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            163,
+            343,
+            79,
+            259,
+            67,
+            247
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "1": 2,
+            "5": 2,
+            "7": 2,
+            "11": 2,
+            "12": 2
+          }
+        },
+        {
+          "p": 8,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            164,
+            344,
+            80,
+            260,
+            68,
+            248
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "2": 2,
+            "4": 2,
+            "8": 2,
+            "10": 2,
+            "12": 2
+          }
+        },
+        {
+          "p": 9,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            165,
+            345,
+            69,
+            81,
+            249,
+            261
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "3": 4,
+            "9": 4,
+            "12": 2
+          }
+        },
+        {
+          "p": 10,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            166,
+            346,
+            70,
+            250,
+            82,
+            262
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "2": 2,
+            "4": 2,
+            "8": 2,
+            "10": 2,
+            "12": 2
+          }
+        },
+        {
+          "p": 11,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            167,
+            347,
+            71,
+            251,
+            83,
+            263
+          ],
+          "overlapHistogram": {
+            "0": 20,
+            "1": 2,
+            "5": 2,
+            "7": 2,
+            "11": 2,
+            "12": 2
+          }
+        }
+      ],
+      "max": 60,
+      "exactPhases": []
+    },
+    {
+      "w": 6,
+      "phases": [
+        {
+          "p": 0,
+          "hits": 72,
+          "misplaced": 0,
+          "exact": true,
+          "witness": [
+            72,
+            78,
+            84,
+            162,
+            168,
+            174,
+            252,
+            258,
+            264,
+            342,
+            348,
+            354
+          ],
+          "overlapHistogram": {
+            "0": 48,
+            "6": 12
+          }
+        },
+        {
+          "p": 1,
+          "hits": 68,
+          "misplaced": 4,
+          "exact": false,
+          "witness": [
+            73,
+            79,
+            163,
+            169,
+            253,
+            259,
+            343,
+            349,
+            85,
+            175,
+            265,
+            355
+          ],
+          "overlapHistogram": {
+            "0": 44,
+            "1": 4,
+            "5": 4,
+            "6": 8
+          }
+        },
+        {
+          "p": 2,
+          "hits": 64,
+          "misplaced": 8,
+          "exact": false,
+          "witness": [
+            74,
+            80,
+            164,
+            170,
+            254,
+            260,
+            344,
+            350,
+            86,
+            176,
+            266,
+            356
+          ],
+          "overlapHistogram": {
+            "0": 44,
+            "2": 4,
+            "4": 4,
+            "6": 8
+          }
+        },
+        {
+          "p": 3,
+          "hits": 60,
+          "misplaced": 12,
+          "exact": false,
+          "witness": [
+            75,
+            81,
+            165,
+            171,
+            255,
+            261,
+            345,
+            351,
+            69,
+            87,
+            159,
+            177
+          ],
+          "overlapHistogram": {
+            "0": 44,
+            "3": 8,
+            "6": 8
+          }
+        },
+        {
+          "p": 4,
+          "hits": 64,
+          "misplaced": 8,
+          "exact": false,
+          "witness": [
+            76,
+            82,
+            166,
+            172,
+            256,
+            262,
+            346,
+            352,
+            70,
+            160,
+            250,
+            340
+          ],
+          "overlapHistogram": {
+            "0": 44,
+            "2": 4,
+            "4": 4,
+            "6": 8
+          }
+        },
+        {
+          "p": 5,
+          "hits": 68,
+          "misplaced": 4,
+          "exact": false,
+          "witness": [
+            77,
+            83,
+            167,
+            173,
+            257,
+            263,
+            347,
+            353,
+            71,
+            161,
+            251,
+            341
+          ],
+          "overlapHistogram": {
+            "0": 44,
+            "1": 4,
+            "5": 4,
+            "6": 8
+          }
+        }
+      ],
+      "max": 72,
+      "exactPhases": [
+        0
+      ]
+    },
+    {
+      "w": 3,
+      "phases": [
+        {
+          "p": 0,
+          "hits": 72,
+          "misplaced": 0,
+          "exact": true,
+          "witness": [
+            72,
+            75,
+            78,
+            81,
+            84,
+            87,
+            162,
+            165,
+            168,
+            171,
+            174,
+            177,
+            252,
+            255,
+            258,
+            261,
+            264,
+            267,
+            342,
+            345,
+            348,
+            351,
+            354,
+            357
+          ],
+          "overlapHistogram": {
+            "0": 96,
+            "3": 24
+          }
+        },
+        {
+          "p": 1,
+          "hits": 68,
+          "misplaced": 4,
+          "exact": false,
+          "witness": [
+            73,
+            76,
+            79,
+            82,
+            85,
+            163,
+            166,
+            169,
+            172,
+            175,
+            253,
+            256,
+            259,
+            262,
+            265,
+            343,
+            346,
+            349,
+            352,
+            355,
+            88,
+            178,
+            268,
+            358
+          ],
+          "overlapHistogram": {
+            "0": 92,
+            "1": 4,
+            "2": 4,
+            "3": 20
+          }
+        },
+        {
+          "p": 2,
+          "hits": 68,
+          "misplaced": 4,
+          "exact": false,
+          "witness": [
+            74,
+            77,
+            80,
+            83,
+            86,
+            164,
+            167,
+            170,
+            173,
+            176,
+            254,
+            257,
+            260,
+            263,
+            266,
+            344,
+            347,
+            350,
+            353,
+            356,
+            71,
+            161,
+            251,
+            341
+          ],
+          "overlapHistogram": {
+            "0": 92,
+            "1": 4,
+            "2": 4,
+            "3": 20
+          }
+        }
+      ],
+      "max": 72,
+      "exactPhases": [
+        0
+      ]
+    }
+  ],
+  "continuousMax": 18,
+  "continuousHistogram": {
+    "0": 4,
+    "1": 8,
+    "2": 8,
+    "3": 8,
+    "4": 8,
+    "5": 8,
+    "6": 8,
+    "7": 8,
+    "8": 8,
+    "9": 8,
+    "10": 8,
+    "11": 8,
+    "12": 8,
+    "13": 8,
+    "14": 8,
+    "15": 8,
+    "16": 8,
+    "17": 8,
+    "18": 220
+  },
+  "yearModels": [
+    {
+      "name": "360",
+      "n": 360,
+      "half": 180,
+      "residual": 0,
+      "step": 6
+    },
+    {
+      "name": "366半岁插余",
+      "n": 366,
+      "half": 183,
+      "residual": 3,
+      "step": 6
+    },
+    {
+      "name": "366均匀缩放",
+      "n": 366,
+      "half": 183,
+      "residual": 0,
+      "step": 6.1
+    }
+  ],
+  "phaseFromSolstice": {
+    "nominalSpringStart": 36,
+    "nominalLiChun": 45,
+    "delta": -9
+  },
+  "priorResolution": [
+    {
+      "w": 1,
+      "labels": 180,
+      "exactBudgetPossible": true,
+      "minimumSymmetricDifference": 0,
+      "bestSize": 72,
+      "hits": 72,
+      "mixedCells": []
+    },
+    {
+      "w": 3,
+      "labels": 60,
+      "exactBudgetPossible": true,
+      "minimumSymmetricDifference": 0,
+      "bestSize": 72,
+      "hits": 72,
+      "mixedCells": []
+    },
+    {
+      "w": 5,
+      "labels": 36,
+      "exactBudgetPossible": false,
+      "minimumSymmetricDifference": 8,
+      "bestSize": 80,
+      "hits": 72,
+      "mixedCells": [
+        {
+          "key": 14,
+          "target": 6,
+          "days": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            250,
+            251,
+            252,
+            253,
+            254
+          ]
+        },
+        {
+          "key": 32,
+          "target": 6,
+          "days": [
+            160,
+            161,
+            162,
+            163,
+            164,
+            340,
+            341,
+            342,
+            343,
+            344
+          ]
+        }
+      ]
+    },
+    {
+      "w": 15,
+      "labels": 12,
+      "exactBudgetPossible": false,
+      "minimumSymmetricDifference": 12,
+      "bestSize": 60,
+      "hits": 60,
+      "mixedCells": [
+        {
+          "key": 4,
+          "target": 6,
+          "days": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254
+          ]
+        },
+        {
+          "key": 10,
+          "target": 6,
+          "days": [
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344
+          ]
+        }
+      ]
+    }
+  ],
+  "priorCivilInputKeys": [
+    "scope",
+    "constants",
+    "labels",
+    "hist",
+    "sampleColumns",
+    "sample",
+    "phaseColumns",
+    "phaseRows",
+    "assertions"
+  ]
+}
