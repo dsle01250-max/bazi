@@ -1,0 +1,397 @@
+{
+  "scope": "Historical symbolic addresses only; no empirical predictions. Reuse frozen GZ717 F and GZ614 N; independent Cartesian comparisons, no mixed-case precedence.",
+  "checks": 8676,
+  "six": [
+    {
+      "root": "庚",
+      "trigram": "震",
+      "branches": [
+        "子",
+        "午"
+      ],
+      "tone": "土"
+    },
+    {
+      "root": "辛",
+      "trigram": "巽",
+      "branches": [
+        "丑",
+        "未"
+      ],
+      "tone": "火"
+    },
+    {
+      "root": "戊",
+      "trigram": "坎",
+      "branches": [
+        "寅",
+        "申"
+      ],
+      "tone": "火"
+    },
+    {
+      "root": "己",
+      "trigram": "離",
+      "branches": [
+        "卯",
+        "酉"
+      ],
+      "tone": "水"
+    },
+    {
+      "root": "丙",
+      "trigram": "艮",
+      "branches": [
+        "辰",
+        "戌"
+      ],
+      "tone": "金"
+    },
+    {
+      "root": "丁",
+      "trigram": "兌",
+      "branches": [
+        "巳",
+        "亥"
+      ],
+      "tone": "木"
+    }
+  ],
+  "folds": [
+    {
+      "merged": [
+        "庚",
+        "辛"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "庚",
+        "戊"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "庚",
+        "己"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "庚",
+        "丙"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "庚",
+        "丁"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "辛",
+        "戊"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "辛",
+        "己"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "辛",
+        "丙"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "辛",
+        "丁"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "戊",
+        "己"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "戊",
+        "丙"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "戊",
+        "丁"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "己",
+        "丙"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "己",
+        "丁"
+      ],
+      "samePair": 32
+    },
+    {
+      "merged": [
+        "丙",
+        "丁"
+      ],
+      "samePair": 32
+    }
+  ],
+  "pairs": {
+    "sameBranch": 12,
+    "opposite": 12,
+    "differentRootSameTone": 8,
+    "differentTone": 112
+  },
+  "cross": [
+    [
+      "丑",
+      "寅"
+    ],
+    [
+      "丑",
+      "申"
+    ],
+    [
+      "寅",
+      "丑"
+    ],
+    [
+      "寅",
+      "未"
+    ],
+    [
+      "未",
+      "寅"
+    ],
+    [
+      "未",
+      "申"
+    ],
+    [
+      "申",
+      "丑"
+    ],
+    [
+      "申",
+      "未"
+    ]
+  ],
+  "seasonal": {
+    "土": 0,
+    "火": 2,
+    "水": 0,
+    "金": 2,
+    "木": 0
+  },
+  "relationLabels": [
+    "equal",
+    "host_controls",
+    "guest_controls",
+    "generates"
+  ],
+  "table": [
+    [
+      384,
+      336,
+      336,
+      672
+    ],
+    [
+      336,
+      384,
+      336,
+      672
+    ],
+    [
+      336,
+      336,
+      384,
+      672
+    ],
+    [
+      672,
+      672,
+      672,
+      1440
+    ]
+  ],
+  "byDay": {
+    "土": [
+      [
+        48,
+        48,
+        48,
+        144
+      ],
+      [
+        48,
+        48,
+        48,
+        144
+      ],
+      [
+        48,
+        48,
+        48,
+        144
+      ],
+      [
+        144,
+        144,
+        144,
+        432
+      ]
+    ],
+    "火": [
+      [
+        192,
+        96,
+        96,
+        192
+      ],
+      [
+        96,
+        48,
+        48,
+        96
+      ],
+      [
+        96,
+        48,
+        48,
+        96
+      ],
+      [
+        192,
+        96,
+        96,
+        192
+      ]
+    ],
+    "水": [
+      [
+        48,
+        48,
+        96,
+        96
+      ],
+      [
+        48,
+        48,
+        96,
+        96
+      ],
+      [
+        96,
+        96,
+        192,
+        192
+      ],
+      [
+        96,
+        96,
+        192,
+        192
+      ]
+    ],
+    "金": [
+      [
+        48,
+        96,
+        48,
+        96
+      ],
+      [
+        96,
+        192,
+        96,
+        192
+      ],
+      [
+        48,
+        96,
+        48,
+        96
+      ],
+      [
+        96,
+        192,
+        96,
+        192
+      ]
+    ],
+    "木": [
+      [
+        48,
+        48,
+        48,
+        144
+      ],
+      [
+        48,
+        48,
+        48,
+        144
+      ],
+      [
+        48,
+        48,
+        48,
+        144
+      ],
+      [
+        144,
+        144,
+        144,
+        432
+      ]
+    ]
+  },
+  "diagonal": 2592,
+  "offDiagonal": 6048,
+  "actual": {
+    "case": "戊午",
+    "time": "申",
+    "direction": "寅",
+    "relation": "equal",
+    "differentRoot": false,
+    "stop": "丑",
+    "stopRoot": 1
+  },
+  "nativeExample": {
+    "day": "甲子",
+    "time": [
+      "巳",
+      "亥"
+    ],
+    "relation": "guest_controls"
+  }
+}
