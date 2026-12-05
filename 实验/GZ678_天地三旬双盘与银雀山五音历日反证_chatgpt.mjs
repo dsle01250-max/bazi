@@ -1,0 +1,20 @@
+import fs from 'node:fs';
+function run(old,shifa){
+ const dirs=["西","北","东","南"],mod=(n,m)=>(n%m+m)%m,rawT="西北东南西北东南西北东南",rawD="西南东北西南东北西南东北",E=["木","火","土","金","水"];
+ const pairs=Array.from({length:12},(_,i)=>({monthGroup:Math.floor(i/3),xun:i%3,t:dirs[i%4],d:dirs[mod(-i,4)],rawT:rawT[i],rawD:rawD[i]}));
+ const annual=Array.from({length:360},(_,d)=>({day:d,m:Math.floor(d/30),xun:Math.floor(d%30/10),state:Math.floor(d/10)%4,soil:d%90>=72}));
+ const mask=Array.from({length:16},(_,b)=>({b,n:annual.filter(r=>b>>r.state&1).length,overlap:annual.filter(r=>r.soil&&(b>>r.state&1)).length,same:annual.filter(r=>r.soil===Boolean(b>>r.state&1)).length}));
+ const earthByState=Array.from({length:4},(_,s)=>annual.filter(r=>r.state===s&&r.soil).length);
+ const hist={},profiles=[];for(let b=0;b<4096;b++){let lengths=Array.from({length:12},(_,m)=>29+(b>>m&1)),n=lengths.reduce((a,c)=>a+c,0),d=0,same=0,both=0,central=0,continuous=0;for(let m=0;m<12;m++)for(let i=0;i<lengths[m];i++,d++){let a=mod(3*m+Math.floor(i/10),4),c=mod(Math.floor(d/10),4);same+=+(a===c);both+=+(a===c&&a%2===0);central+=+(a%2===0);continuous+=+(c%2===0);}
+ let h=hist[n]??={n:0,minSame:Infinity,maxSame:0,sumSame:0,minCoincidence:Infinity,maxCoincidence:0};h.n++;h.minSame=Math.min(h.minSame,same);h.maxSame=Math.max(h.maxSame,same);h.sumSame+=same;h.minCoincidence=Math.min(h.minCoincidence,central);h.maxCoincidence=Math.max(h.maxCoincidence,central);profiles.push({b,n,same,both,central,continuous});}
+ const raw=[["宫","土",1198,"庚子 辛丑 庚午 辛未 戊申 乙酉"],["商","金",984,"庚辰 辛巳"],["角","木",931,"戊戌 乙亥 戊亥 己巳 庚寅"],["徵","火",1475,"丙寅 丁卯 甲戌 乙亥 丙申"],["羽","水",960,"壬辰 庚巳 壬戌 癸亥"]];
+ const byP=Object.fromEntries(old.sex.map(x=>[x.pillar,x])),tones=raw.flatMap(([tone,el,slip,s])=>s.split(" ").map(p=>({tone,el,slip,p,actual:byP[p]?.element??null,match:byP[p]?.element===el,shifa:byP[p]?shifa.groups[byP[p].i]:null})));
+ const proposed={"1198:乙酉":"己酉","931:乙亥":"己亥","931:戊亥":"戊辰","960:庚巳":"癸巳"};
+ const edits=tones.filter(x=>!x.match).map(x=>({...x,candidate:proposed[x.slip+":"+x.p]??null,matchAfter:byP[proposed[x.slip+":"+x.p]]?.element===x.el,sourceBracket:x.slip===931&&x.p==="戊亥"}));
+ const tonesPhase=Array.from({length:60},(_,p)=>({p,match:tones.filter(x=>byP[x.p]&&old.sex[mod(byP[x.p].i+p,60)].element===x.el).length,shiMatch:tones.filter(x=>byP[x.p]&&shifa.groups[mod(byP[x.p].i+p,60)]===x.el).length}));
+ const maps=Array.from({length:60},(_,p)=>({p,same:old.sex.filter((x,i)=>x.element===shifa.groups[mod(i+p,60)]).length,soilOverlap:old.sex.filter((x,i)=>x.element==="土"&&shifa.groups[mod(i+p,60)]==="土").length}));
+ const host=["甲辰","乙巳","丙午","丁未","戊申","己酉"].map(p=>({p,e:byP[p].element,shi:shifa.groups[byP[p].i]})),guest=["壬子","癸丑"].map(p=>({p,e:byP[p].element,shi:shifa.groups[byP[p].i]}));
+ const checks=[pairs.every(r=>r.t===r.rawT&&r.d===r.rawD),new Set(pairs.map(r=>r.t+r.d)).size===4,annual.filter(r=>r.state%2===0).length===180,earthByState.every(n=>n===18),Math.max(...mask.map(x=>x.same))===288,profiles.length===4096,hist[354].n===924,hist[355].n===792,hist[360].minSame===360,tones.length===22,tones.filter(x=>x.match).length===18,tones.filter(x=>x.actual===null).length===2,edits.length===4,edits.every(x=>x.matchAfter),old.sex.length===60,shifa.groups.length===60,host.length===6,guest.length===2];
+ if(!checks.every(Boolean))throw Error(JSON.stringify({checks,tones,edits,earthByState,hist}));return {scope:"Shifa lunar month ordinal xun conditional interpretation; all 4096 synthetic 29/30 month length patterns (not historical year), no intercalation. Yinqueshan five-tone fragment transcription via secondary publication; bracketed and hypothetical single-character corrections separated, not emendation. GZ614/GZ677 stored tables reused. No divination efficacy or military use.",checks:checks.length,pairs,annual,mask,earthByState,hist,profiles,tones,edits,tonesPhase,maps,host,guest};
+}
+const paths=["原始证据/GZ614_五方配筹与纳音实际输出_chatgpt.json","原始证据/GZ677_式法五行上朔三百格与刑德一日移相实际输出_chatgpt.json"];console.log(JSON.stringify(run(...paths.map((path,i)=>JSON.parse(fs.readFileSync(process.argv[i+2]??path,'utf8'))))));
