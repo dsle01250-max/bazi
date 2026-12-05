@@ -1,0 +1,548 @@
+{
+  "scope": "Explicit source lifecycle stages; conditional nominal 360-day capacity test on frozen GZ634 daily labels. No historical derivation of 3-day allocation or actual solar/lunar dates; second table order conditional.",
+  "checks": 19,
+  "compare": [
+    {
+      "e": "木",
+      "birth": "亥",
+      "death": "未",
+      "birth2": "亥",
+      "dead2": "午",
+      "burial": "未"
+    },
+    {
+      "e": "火",
+      "birth": "寅",
+      "death": "戌",
+      "birth2": "寅",
+      "dead2": "酉",
+      "burial": "戌"
+    },
+    {
+      "e": "金",
+      "birth": "巳",
+      "death": "丑",
+      "birth2": "巳",
+      "dead2": "子",
+      "burial": "丑"
+    },
+    {
+      "e": "水",
+      "birth": "申",
+      "death": "辰",
+      "birth2": "申",
+      "dead2": "卯",
+      "burial": "辰"
+    }
+  ],
+  "offsets": [
+    {
+      "k": 0,
+      "birth": 4,
+      "death": 0,
+      "burial": 4
+    },
+    {
+      "k": 1,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 2,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 3,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 4,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 5,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 6,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 7,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 8,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 9,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 10,
+      "birth": 0,
+      "death": 0,
+      "burial": 0
+    },
+    {
+      "k": 11,
+      "birth": 0,
+      "death": 4,
+      "burial": 0
+    }
+  ],
+  "grid": [
+    {
+      "phase": 0,
+      "scores": {
+        "main": {
+          "misses": 0,
+          "mixed": 0
+        },
+        "human": {
+          "misses": 4,
+          "mixed": 4
+        },
+        "stem": {
+          "misses": 15,
+          "mixed": 15
+        },
+        "element": {
+          "misses": 11,
+          "mixed": 11
+        },
+        "late": {
+          "misses": 0,
+          "mixed": 0
+        }
+      }
+    },
+    {
+      "phase": 1,
+      "scores": {
+        "main": {
+          "misses": 8,
+          "mixed": 8
+        },
+        "human": {
+          "misses": 7,
+          "mixed": 7
+        },
+        "stem": {
+          "misses": 10,
+          "mixed": 10
+        },
+        "element": {
+          "misses": 8,
+          "mixed": 8
+        },
+        "late": {
+          "misses": 8,
+          "mixed": 8
+        }
+      }
+    },
+    {
+      "phase": 2,
+      "scores": {
+        "main": {
+          "misses": 8,
+          "mixed": 8
+        },
+        "human": {
+          "misses": 5,
+          "mixed": 5
+        },
+        "stem": {
+          "misses": 19,
+          "mixed": 19
+        },
+        "element": {
+          "misses": 13,
+          "mixed": 13
+        },
+        "late": {
+          "misses": 8,
+          "mixed": 8
+        }
+      }
+    }
+  ],
+  "perSeason": [
+    {
+      "season": "木",
+      "month": "辰",
+      "segments": [
+        {
+          "stem": "乙",
+          "n": 7
+        },
+        {
+          "stem": "壬",
+          "n": 5
+        },
+        {
+          "stem": "戊",
+          "n": 18
+        }
+      ],
+      "firstBoundary": 7,
+      "secondBoundary": 12,
+      "gridErrorsAtPhase0": 1
+    },
+    {
+      "season": "火",
+      "month": "未",
+      "segments": [
+        {
+          "stem": "丁",
+          "n": 7
+        },
+        {
+          "stem": "甲",
+          "n": 5
+        },
+        {
+          "stem": "己",
+          "n": 18
+        }
+      ],
+      "firstBoundary": 7,
+      "secondBoundary": 12,
+      "gridErrorsAtPhase0": 1
+    },
+    {
+      "season": "金",
+      "month": "戌",
+      "segments": [
+        {
+          "stem": "辛",
+          "n": 7
+        },
+        {
+          "stem": "丙",
+          "n": 5
+        },
+        {
+          "stem": "戊",
+          "n": 18
+        }
+      ],
+      "firstBoundary": 7,
+      "secondBoundary": 12,
+      "gridErrorsAtPhase0": 1
+    },
+    {
+      "season": "水",
+      "month": "丑",
+      "segments": [
+        {
+          "stem": "癸",
+          "n": 7
+        },
+        {
+          "stem": "庚",
+          "n": 5
+        },
+        {
+          "stem": "己",
+          "n": 18
+        }
+      ],
+      "firstBoundary": 7,
+      "secondBoundary": 12,
+      "gridErrorsAtPhase0": 1
+    }
+  ],
+  "alternatives": [
+    {
+      "name": "首套",
+      "lengths": [
+        7,
+        5,
+        18
+      ],
+      "boundaries": [
+        7,
+        12
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "error": 1,
+          "exact": false
+        },
+        {
+          "phase": 1,
+          "error": 1,
+          "exact": false
+        },
+        {
+          "phase": 2,
+          "error": 2,
+          "exact": false
+        }
+      ]
+    },
+    {
+      "name": "辰月第二套文本按列倒置为候选",
+      "lengths": [
+        9,
+        3,
+        18
+      ],
+      "boundaries": [
+        9,
+        12
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "error": 0,
+          "exact": true
+        },
+        {
+          "phase": 1,
+          "error": 2,
+          "exact": false
+        },
+        {
+          "phase": 2,
+          "error": 2,
+          "exact": false
+        }
+      ]
+    },
+    {
+      "name": "醉醒子主气（不把客气排他化）",
+      "lengths": [
+        12,
+        18
+      ],
+      "boundaries": [
+        12
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "error": 0,
+          "exact": true
+        },
+        {
+          "phase": 1,
+          "error": 1,
+          "exact": false
+        },
+        {
+          "phase": 2,
+          "error": 1,
+          "exact": false
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "element": "木",
+      "sheng": "亥",
+      "mu": "未",
+      "range": 8
+    },
+    {
+      "element": "火",
+      "sheng": "寅",
+      "mu": "戌",
+      "range": 8
+    },
+    {
+      "element": "金",
+      "sheng": "巳",
+      "mu": "丑",
+      "range": 8
+    },
+    {
+      "element": "水",
+      "sheng": "申",
+      "mu": "辰",
+      "range": 8
+    }
+  ],
+  "priorResolution": [
+    {
+      "w": 1,
+      "labels": 180,
+      "exactBudgetPossible": true,
+      "minimumSymmetricDifference": 0,
+      "bestSize": 72,
+      "hits": 72,
+      "mixedCells": []
+    },
+    {
+      "w": 3,
+      "labels": 60,
+      "exactBudgetPossible": true,
+      "minimumSymmetricDifference": 0,
+      "bestSize": 72,
+      "hits": 72,
+      "mixedCells": []
+    },
+    {
+      "w": 5,
+      "labels": 36,
+      "exactBudgetPossible": false,
+      "minimumSymmetricDifference": 8,
+      "bestSize": 80,
+      "hits": 72,
+      "mixedCells": [
+        {
+          "key": 14,
+          "target": 6,
+          "days": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            250,
+            251,
+            252,
+            253,
+            254
+          ]
+        },
+        {
+          "key": 32,
+          "target": 6,
+          "days": [
+            160,
+            161,
+            162,
+            163,
+            164,
+            340,
+            341,
+            342,
+            343,
+            344
+          ]
+        }
+      ]
+    },
+    {
+      "w": 15,
+      "labels": 12,
+      "exactBudgetPossible": false,
+      "minimumSymmetricDifference": 12,
+      "bestSize": 60,
+      "hits": 60,
+      "mixedCells": [
+        {
+          "key": 4,
+          "target": 6,
+          "days": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254
+          ]
+        },
+        {
+          "key": 10,
+          "target": 6,
+          "days": [
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344
+          ]
+        }
+      ]
+    }
+  ],
+  "priorEarthVariants": [
+    "scope",
+    "sourceAnchors",
+    "stemAnchors",
+    "stemVariants",
+    "whole",
+    "earthFour",
+    "season",
+    "gates",
+    "alias",
+    "trigram",
+    "durationModels",
+    "fold",
+    "burialCollision",
+    "assertions"
+  ]
+}

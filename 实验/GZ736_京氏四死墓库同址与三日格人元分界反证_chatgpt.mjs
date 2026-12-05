@@ -1,0 +1,17 @@
+import {readFileSync} from "node:fs";
+function experiment(a,b,c){
+ let checks=0;const ck=x=>{if(!x)throw Error("check "+checks);checks++},mod=(x,n)=>(x%n+n)%n,z="子丑寅卯辰巳午未申酉戌亥",sum=v=>v.reduce((s,n)=>s+n,0);
+ const life={木:["亥","未"],火:["寅","戌"],金:["巳","丑"],水:["申","辰"]};
+ const compare=Object.entries(life).map(([e,[birth,death]])=>{let i=b.lifeStart[e],birth2=b.months[i],dead2=b.months[(i+b.stage.indexOf("死"))%12],burial=b.months[(i+b.stage.indexOf("葬"))%12];ck(birth===birth2&&death===burial&&mod(z.indexOf(death)-z.indexOf(dead2),12)===1);return {e,birth,death,birth2,dead2,burial};});
+ const offsets=Array.from({length:12},(_,k)=>({k,birth:compare.filter(x=>mod(z.indexOf(x.birth)+k,12)===z.indexOf(x.birth2)).length,death:compare.filter(x=>mod(z.indexOf(x.death)+k,12)===z.indexOf(x.dead2)).length,burial:compare.filter(x=>mod(z.indexOf(x.death)+k,12)===z.indexOf(x.burial)).length}));ck(Math.max(...offsets.map(x=>x.birth+x.death))===4);ck(offsets[0].birth+offsets[0].burial===8);
+ // GZ634 frozen day labels; compare only new 3-day constant-cell capacity.
+ const days=b.rows;ck(days.length===360&&days.every((d,i)=>d.i===i));const fields={main:d=>d.base==="土",human:d=>d.human==="土",stem:d=>d.stem,element:d=>d.human,late:d=>d.actualLate};
+ const grid=[];for(let phase=0;phase<3;phase++){let groups=Array.from({length:120},(_,k)=>Array.from({length:3},(_,j)=>days[mod(phase+3*k+j,360)]));let scores={};for(let [name,key] of Object.entries(fields)){let misses=0,mixed=0;for(let g of groups){let counts={};for(let d of g){let x=String(key(d));counts[x]=(counts[x]||0)+1;}misses+=3-Math.max(...Object.values(counts));mixed+=+(Object.keys(counts).length>1);}scores[name]={misses,mixed};}grid.push({phase,scores});}
+ const last=days.filter(d=>d.m%3===2);ck(last.length===120);const perSeason=b.seasonal.map((s,i)=>{let x=last.filter(d=>d.m===i*3+2);let segments=[];for(let d of x){let p=segments.at(-1);if(p&&p.stem===d.stem)p.n++;else segments.push({stem:d.stem,n:1});}ck(sum(segments.map(x=>x.n))===30);ck(segments.at(-1).n===18);let boundary=segments[0].n;return {season:s.season,month:s.last,segments,firstBoundary:boundary,secondBoundary:12,gridErrorsAtPhase0:Math.min(boundary%3,3-boundary%3)};});
+ const alternatives=[{name:"首套",lengths:[7,5,18]},{name:"辰月第二套文本按列倒置为候选",lengths:[9,3,18]},{name:"醉醒子主气（不把客气排他化）",lengths:[12,18]}].map(v=>{const boundaries=v.lengths.slice(0,-1).map((_,i)=>sum(v.lengths.slice(0,i+1)));const phases=Array.from({length:3},(_,phase)=>({phase,error:sum(boundaries.map(t=>Math.min(mod(t-phase,3),mod(phase-t,3)))),exact:boundaries.every(t=>mod(t-phase,3)===0)}));return {...v,boundaries,phases}});
+ ck(alternatives[0].phases.every(x=>!x.exact));ck(alternatives[1].phases[0].exact&&alternatives[2].phases[0].exact);
+ const stages=compare.map(x=>({element:x.e,sheng:x.birth,mu:x.death,range:mod(z.indexOf(x.death)-z.indexOf(x.birth),12)}));ck(stages.every(x=>x.range===8));
+ return {scope:"Explicit source lifecycle stages; conditional nominal 360-day capacity test on frozen GZ634 daily labels. No historical derivation of 3-day allocation or actual solar/lunar dates; second table order conditional.",checks,compare,offsets,grid,perSeason,alternatives,stages,priorResolution:a.resolution,priorEarthVariants:Object.keys(c)};
+}
+const load=p=>JSON.parse(readFileSync(new URL("../"+p,import.meta.url),"utf8"));
+console.log(JSON.stringify(experiment(...["原始证据/GZ735_京氏气址月将二倍速可逆与季土细分容量实际输出_chatgpt.json","原始证据/GZ634_四土生命周期与主客门控实际输出_chatgpt.json","原始证据/GZ635_土多重生死与功能门控实际输出_chatgpt.json"].map(load)),null,2));
