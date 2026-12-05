@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+function experiment(old){
+let checks=0;const ok=x=>{if(!x)throw Error("check "+(checks+1));checks++};
+const names=["萌养拓桓辟伫缩瘠蓄","燧溉奔飙梁戢伏危晦","滋毓飘盈居稼霖暮潜","霁虚极阜包妄昃垂裂","兆畏留敌迸晕去幸恬","泉郁违决照濡依萚设","立乳迅暄欢翳枯圯毙","凝惕旭涸转摧湴阻穸"].join("").split("");
+const rawTrigram=["震离兑乾巽坎艮坤乾","离兑乾巽坎艮坤震离","兑乾巽坎艮坤震离兑","乾巽坎艮坤震离兑乾","巽坎艮坤震离兑乾巽","坎艮坤震离兑乾巽坎","艮坤震离兑乾巽坎艮","坤震离兑乾巽坎艮坤"].join("").split("");
+const trigram="震离兑乾巽坎艮坤",stage="元息进隆中杀退消徂",terms="冬至 小寒 大寒 立春 雨水 惊蛰 春分 清明 谷雨 立夏 小满 芒种 夏至 小暑 大暑 立秋 处暑 白露 秋分 寒露 霜降 立冬 小雪 大雪".split(" ");
+const rows=names.map((name,n)=>({n,name,outerGroup:Math.floor(n/9)+1,outerIndex:n%9+1,stage:stage[n%9],innerGroup:Math.floor(n/8)+1,innerIndex:n%8+1,rawInnerIndex:n===33?1:n%8+1,rawTrigram:rawTrigram[n],trigram:trigram[n%8],term:n%3===0?terms[n/3]:null,day:5*n}));
+ok(rows.length===72);ok(rows.filter(x=>x.rawTrigram!==x.trigram).map(x=>x.n).join()==="8");ok(rows.filter(x=>x.rawInnerIndex!==x.innerIndex).map(x=>x.n).join()==="33");ok(new Set(rows.map(x=>`${x.outerIndex},${x.innerIndex}`)).size===72);ok(new Set(rows.map(x=>`${x.outerIndex},${x.rawInnerIndex}`)).size===71);ok(rows.filter(x=>x.term).length===24);ok(rows.filter(x=>x.term).every((x,i)=>x.day===i*15));
+const mod=(x,m)=>(x%m+m)%m;
+const days=rows.flatMap(x=>Array.from({length:5},(_,j)=>{let d=x.day+j,prior=old.rows[mod(d-45,360)];return{d,n:x.n,stage:x.outerIndex,trigram:x.innerIndex,section:x.outerGroup,position:j+1,soil:prior.soil}}));ok(days.length===360&&days.filter(x=>x.soil).length===72);ok(new Set(days.map(x=>`${x.stage},${x.trigram},${x.position}`)).size===360);
+const blocks=rows.map(x=>({n:x.n,soil:days.filter(y=>y.n===x.n&&y.soil).length}));ok(blocks.filter(x=>x.soil===5).length===12&&blocks.filter(x=>x.soil===3).length===4);const minerr=blocks.reduce((s,x)=>s+Math.min(x.soil,5-x.soil),0);ok(minerr===8);const budget=[70,75].map(n=>({n,bestIntersection:blocks.map(x=>x.soil).sort((a,b)=>b-a).slice(0,n/5).reduce((a,b)=>a+b,0)}));ok(budget[0].bestIntersection===66&&budget[1].bestIntersection===69);
+const byStage=Array.from({length:9},(_,i)=>({stage:i+1,n:days.filter(x=>x.stage===i+1).length,soil:days.filter(x=>x.stage===i+1&&x.soil).length}));ok(byStage.every(x=>x.n===40));ok(byStage.map(x=>x.soil).join()==="0,0,0,0,0,12,20,20,20");
+const anchors=[{name:"原",n:0,phen:"蚯蚓结",late:0,early:3},{name:"潜",n:1,phen:"麋角解",late:1,early:4},{name:"守",n:2,phen:"水泉动",late:2,early:5},{name:"移",n:78,phen:"虎始交",late:70,early:0},{name:"堕",n:79,phen:"荔挺出",late:71,early:2}];
+const anchorModels=[81,80,90].flatMap(step=>["late","early"].map(system=>{const a=anchors.map(x=>{let ideal=x[system]*90,pred=x.n*step;let residual=mod(pred-ideal+3240,6480)-3240;return {...x,predTicks:pred,idealTicks:ideal,residualTicks:residual}});return {step,system,a,mae:a.reduce((s,x)=>s+Math.abs(x.residualTicks),0)/90,max:Math.max(...a.map(x=>Math.abs(x.residualTicks)))/18}}));ok(anchorModels[0].max===1&&anchorModels[2].max>3);ok(anchorModels[0].mae===.6);
+return{scope:"Textual named anchors from Ming Tushu Bian applied to ideal equal 5-day hou, no historical civil-date claim. 18 ticks/day exact. Fan number 4.5 is conditional. Separate Canliang Tongji 72-row chart, raw aliases normalized only for orthographic variants, numeric/trigram suspect entries preserved; source images unavailable.",checks,rows,days,blocks,minerr,budget,byStage,anchors,anchorModels};
+}
+console.log(JSON.stringify(experiment(JSON.parse(fs.readFileSync(process.argv[2],'utf8')))));
