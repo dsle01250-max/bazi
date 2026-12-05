@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+function run(old,wu){
+ const D=["东","西","南","北","中"],X=D.slice(0,4),mod=(n,m)=>(n%m+m)%m,stem="甲乙丙丁戊己庚辛壬癸",br="子丑寅卯辰巳午未申酉戌亥",gz=d=>stem[d%10]+br[d%12];
+ const tao=["东南","西","西南","北","东","东","西北","南","东北","东南"],colors={东南:"东",西南:"南",西北:"西",东北:"北"};
+ const annual=Array.from({length:60},(_,y)=>{let d=D[y%5],a=X[y%4],c=X[(y+3)%4],b=X[(y+2)%4],t=tao[y%10];return {y,pillar:gz(y),d,huainan:a,yiC:c,oguraB:b,tao:t,taoColor:colors[t]??t}});
+ const annualStats={};for(let k of ["huainan","yiC","oguraB","tao","taoColor"]){let a=annual.slice(0,20).filter(r=>r.d===r[k]).map(r=>r.y),p=Array.from({length:20},(_,i)=>i+1).find(p=>annual.slice(p).every((r,i)=>r.d===annual[i].d&&r[k]===annual[i][k]));annualStats[k]={matches:a,period:p,center:annual.slice(0,20).filter(r=>r[k]==="中").length};}
+ const aX=["东南","西","西南","北","中侧","东","西北","南","东北","中"],bX=["东南","西","西南","北","东","东","西北","南","东北","东南"],bD=["东","西","南","北","东","东","西","南","北","中"];
+ const small=Array.from({length:10},(_,i)=>({i,start:gz(i*6),aX:aX[i],aDWest:i%2===1?aX[i]:"西",aDSouth:i%2===1?aX[i]:"南",bX:bX[i],bD:bD[i]}));
+ const target=Array.from({length:360},(_,d)=>d%90>=72),names=["aFamily","aProper","aDWest","aDSouth","bX","bD"];
+ const phases=Array.from({length:60},(_,phase)=>{let z=Object.fromEntries(names.map(k=>[k,{total:0,overlap:0,same:0}]));for(let d=0;d<360;d++){let r=small[Math.floor(mod(d+phase,60)/6)],v={aFamily:["中","中侧"].includes(r.aX),aProper:r.aX==="中",aDWest:r.aDWest==="中",aDSouth:r.aDSouth==="中",bX:r.bX==="中",bD:r.bD==="中"};for(let k of names){z[k].total+=+v[k];z[k].overlap+=+(v[k]&&target[d]);z[k].same+=+(v[k]===target[d]);}}return {phase,z};});
+ const stats=Object.fromEntries(names.map(k=>[k,{total:phases[0].z[k].total,phase0:phases[0].z[k],min:Math.min(...phases.map(x=>x.z[k].overlap)),max:Math.max(...phases.map(x=>x.z[k].overlap)),best:Math.max(...phases.map(x=>x.z[k].same))}]));
+ const weights=old.M.map(r=>({month:r.b,sum:Object.values(r.weight).reduce((a,b)=>a+b,0)}));
+ const annualNamed=annual.filter(r=>["癸酉","甲寅"].includes(r.pillar)).map(r=>({pillar:r.pillar,expected:r.pillar==="癸酉"?"中":"东",d:r.d}));
+ const checks=[annual.length===60,annualStats.huainan.matches.join(",")==="0,1,2,3",annualStats.yiC.matches.join(",")==="5,6,7,8",annualStats.oguraB.matches.join(",")==="10,11,12,13",annualStats.tao.matches.length===8,annualStats.taoColor.matches.length===16,annualStats.tao.period===10,annualStats.huainan.period===20,annualNamed.every(r=>r.d===r.expected),small.map(r=>r.start).join(",")==="甲子,庚午,丙子,壬午,戊子,甲午,庚子,丙午,壬子,戊午",stats.aFamily.total===72,stats.aProper.total===36,stats.bX.total===0,stats.bD.total===36,stats.aFamily.max===24,stats.bD.max===12,weights.reduce((a,b)=>a+b.sum,0)===75,wu.counters.tokens.length===45];
+ if(!checks.every(Boolean))throw Error(JSON.stringify({checks,annualStats,stats,weights}));return {scope:"Huainan and Qian annual 4/5 model vs modern rival readings of Mawangdui Yi; Tao 10-year repetition of published table, color projection separate. Six-day small circuit from secondary transcription and editorial reconstruction, central side distinct. 360 nominal phase scan only; no historical day validation.",checks:checks.length,annual,annualStats,annualNamed,small,phases,stats,weights};
+}
+const paths=["原始证据/GZ674_淮南五行三辰与火土排他预算容量反证实际输出_chatgpt.json","原始证据/GZ613_五方九筹与休旺双输出实际结果_chatgpt.json"];console.log(JSON.stringify(run(...paths.map((path,i)=>JSON.parse(fs.readFileSync(process.argv[i+2]??path,'utf8'))))));
