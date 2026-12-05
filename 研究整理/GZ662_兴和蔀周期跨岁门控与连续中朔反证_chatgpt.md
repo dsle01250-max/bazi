@@ -1,0 +1,6 @@
+# GZ662 研究整理
+
+V8 23/23。D/Y/M/Q沿GZ661，新增 C(t)=floor((floor(t/D)*D+D−1)/M)，E(t)=floor(t/M)，冬至锚各取C/E，跨年闰量由相邻锚差13判定。16860年6210闰两法总量相同，r>=515共1410，冬至民日换月271全在其中；精确闰转民日常271及反向271。守卫515只是宽区间：距下朔2.469641319日，平朔夜半同日必要阈值543，仍依日相位，不裁历史515缘由。两法均闰5939，地址差0/1/2分别2854/3063/22，连续跨月链长恰等差，Q−M=.906410910日，2(Q−M)>1故连续链最多2；双移2例第一章与GZ661旧输出一致。保存30相位每年编码、全部271锚事件和22双移逐项原整数；非定朔/定气。
+具名留出 [{"mode":"exact","tests":[{"label":5,"leap":false,"pillar":45,"name":"五月己酉","day":2,"match":true},{"label":5,"leap":false,"pillar":48,"name":"五月壬子","day":5,"match":true},{"label":5,"leap":true,"pillar":25,"name":"闰月己丑","day":null,"match":false},{"label":6,"leap":false,"pillar":48,"name":"六月壬子","day":36,"match":false}]},{"mode":"civil","tests":[{"label":5,"leap":false,"pillar":45,"name":"五月己酉","day":2,"match":true},{"label":5,"leap":false,"pillar":48,"name":"五月壬子","day":5,"match":true},{"label":5,"leap":true,"pillar":25,"name":"闰月己丑","day":13,"match":true},{"label":6,"leap":false,"pillar":48,"name":"六月壬子","day":6,"match":true}]}]。兴和二年魏书帝纪月序和闰月己丑/六月壬子可区分条件月模型；武定元年正月朔对照[{"mode":"exact","month":{"i":2,"label":1,"leap":false,"startPillar":58,"length":30}},{"mode":"civil","month":{"i":2,"label":1,"leap":false,"startPillar":58,"length":30}}]，原刻及实际颁历/定朔尚未裁。不提升E3/E4/E5。
+## 接续
+GZ663 转唐大衍历本议中央五六与蓍策/岁实转换，保留515阈值真实来源、定朔改正和独立具名历日复验为旁支。九筹→历日、75日、刘牧配日、皇极日躔、太玄8残行仍BLOCKED，CAL-JY/1059前D→H保留，main/master冻结。
