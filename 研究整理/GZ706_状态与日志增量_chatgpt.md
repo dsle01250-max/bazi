@@ -1,0 +1,2 @@
+# GZ706 状态与日志增量
+[ChatGPT-Web] 2026-12-06 GZ706｜MAGIC_72_18_MAINLINE / DIRECT_RESEARCH_EXECUTED / CONDITIONAL_E1_E2：前驱193855c4b0b190c34a3c5afe090da4a7c73a5b4f CI47549318800 success。实读仕学备余2 L43–59、CTP异OCR、USNO近似黄经及VSOP冬至表L228–324；复用GZ705。V8 1862 checks；103年平气余540.75，近似定气余540.003902，六门控闰数9/9/9/9/9/9,冬夏4+5/5+4/7+2/9+0/9+0/8+1; 分散18日稳定重排648逆序，仿射最大交4/18，非原术。GZ707追原历/伏位具名盘，原影/全库查重/九筹等仍BLOCKED，E3/E4/E5不升，main/master冻结。原始证据/GZ706_九闰百三年双节门控与旬界土旺重排反证_chatgpt.md、实验/GZ706_九闰百三年双节门控与旬界土旺重排反证_chatgpt.mjs、原始证据/GZ706_九闰百三年双节门控与旬界土旺重排反证实际输出_chatgpt.json。
