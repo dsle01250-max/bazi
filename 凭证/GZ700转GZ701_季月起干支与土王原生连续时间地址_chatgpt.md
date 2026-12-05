@@ -1,0 +1,2 @@
+# GZ700→GZ701 接续
+2026-12-06 GZ700｜MAGIC_72_18_MAINLINE / DIRECT_RESEARCH_EXECUTED / CONDITIONAL_E1_E2：前驱954b05c56a38fc5b2f4a5b1f226816fb3b128e75 CI47545398670 success。实读协纪5 L161–176/10 L465–487、时宪笺释及CTP异OCR、颁历检索；复用GZ699/694实际JSON。V8 22323 checks；单年季+季月位+日柱0误，21600地址逆算全中，跨60相位同映射最低错2880，恰4320最佳交2592；纪元240季单独0误，跨年池化见JSON。GZ701追季月起柱与土王原生时间地址/阴阳土，原页/全库查重/九筹等仍BLOCKED，E3/E4/E5不升，main/master冻结。原始证据/GZ700_五墓干支复合与季月定位跨年反证_chatgpt.md、实验/GZ700_五墓干支复合与季月定位跨年反证_chatgpt.mjs、原始证据/GZ700_五墓干支复合与季月定位跨年反证实际输出_chatgpt.json。
