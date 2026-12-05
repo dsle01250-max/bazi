@@ -1,0 +1,1015 @@
+{
+  "scope": "Native line partitions as stated by Hu Wei; six-line choice and D4 fixed-grid comparison diagnostic only. No temporal allocation inferred.",
+  "checks": 47,
+  "grid": [
+    [
+      4,
+      9,
+      2
+    ],
+    [
+      3,
+      5,
+      7
+    ],
+    [
+      8,
+      1,
+      6
+    ]
+  ],
+  "native": [
+    {
+      "line": [
+        4,
+        9,
+        2
+      ],
+      "single": 9,
+      "merged": [
+        4,
+        2
+      ],
+      "output": [
+        6,
+        9
+      ]
+    },
+    {
+      "line": [
+        3,
+        5,
+        7
+      ],
+      "single": 7,
+      "merged": [
+        3,
+        5
+      ],
+      "output": [
+        7,
+        8
+      ]
+    },
+    {
+      "line": [
+        8,
+        1,
+        6
+      ],
+      "single": 6,
+      "merged": [
+        8,
+        1
+      ],
+      "output": [
+        6,
+        9
+      ]
+    },
+    {
+      "line": [
+        4,
+        3,
+        8
+      ],
+      "single": 8,
+      "merged": [
+        4,
+        3
+      ],
+      "output": [
+        7,
+        8
+      ]
+    },
+    {
+      "line": [
+        9,
+        5,
+        1
+      ],
+      "single": 9,
+      "merged": [
+        5,
+        1
+      ],
+      "output": [
+        6,
+        9
+      ]
+    },
+    {
+      "line": [
+        2,
+        7,
+        6
+      ],
+      "single": 7,
+      "merged": [
+        2,
+        6
+      ],
+      "output": [
+        7,
+        8
+      ]
+    },
+    {
+      "line": [
+        4,
+        5,
+        6
+      ],
+      "single": 6,
+      "merged": [
+        4,
+        5
+      ],
+      "output": [
+        6,
+        9
+      ]
+    },
+    {
+      "line": [
+        2,
+        5,
+        8
+      ],
+      "single": 8,
+      "merged": [
+        2,
+        5
+      ],
+      "output": [
+        7,
+        8
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "singles": [
+        9,
+        7,
+        8,
+        8,
+        9,
+        7,
+        6,
+        8
+      ],
+      "hist": {
+        "6": 1,
+        "7": 2,
+        "8": 3,
+        "9": 2
+      },
+      "balanced": false,
+      "pair69": 3
+    },
+    {
+      "singles": [
+        9,
+        7,
+        8,
+        8,
+        9,
+        6,
+        6,
+        8
+      ],
+      "hist": {
+        "6": 2,
+        "7": 1,
+        "8": 3,
+        "9": 2
+      },
+      "balanced": false,
+      "pair69": 4
+    },
+    {
+      "singles": [
+        9,
+        7,
+        6,
+        8,
+        9,
+        7,
+        6,
+        8
+      ],
+      "hist": {
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2
+      },
+      "balanced": true,
+      "pair69": 4
+    },
+    {
+      "singles": [
+        9,
+        7,
+        6,
+        8,
+        9,
+        6,
+        6,
+        8
+      ],
+      "hist": {
+        "6": 3,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "balanced": false,
+      "pair69": 5
+    }
+  ],
+  "pairCounts": {
+    "6": 4,
+    "7": 4,
+    "8": 4,
+    "9": 4
+  },
+  "incidence": {
+    "1": 2,
+    "2": 3,
+    "3": 2,
+    "4": 3,
+    "5": 4,
+    "6": 3,
+    "7": 2,
+    "8": 3,
+    "9": 2
+  },
+  "allLineWeight": 120,
+  "sixLine": [
+    {
+      "omitted": [
+        0,
+        1
+      ],
+      "weights": {
+        "水": 26,
+        "木": 21,
+        "土": 23,
+        "金": 11,
+        "火": 9
+      },
+      "soil": 23,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        0,
+        2
+      ],
+      "weights": {
+        "水": 17,
+        "木": 18,
+        "土": 28,
+        "金": 18,
+        "火": 9
+      },
+      "soil": 28,
+      "centerWeight": 20,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        0,
+        3
+      ],
+      "weights": {
+        "水": 18,
+        "木": 21,
+        "土": 24,
+        "金": 18,
+        "火": 9
+      },
+      "soil": 24,
+      "centerWeight": 20,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        0,
+        4
+      ],
+      "weights": {
+        "水": 25,
+        "木": 24,
+        "土": 23,
+        "金": 18,
+        "火": 0
+      },
+      "soil": 23,
+      "centerWeight": 15,
+      "uniquePalaces": 8,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        0,
+        5
+      ],
+      "weights": {
+        "水": 26,
+        "木": 18,
+        "土": 28,
+        "金": 9,
+        "火": 9
+      },
+      "soil": 28,
+      "centerWeight": 20,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        0,
+        6
+      ],
+      "weights": {
+        "水": 26,
+        "木": 18,
+        "土": 19,
+        "金": 18,
+        "火": 9
+      },
+      "soil": 19,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        0,
+        7
+      ],
+      "weights": {
+        "水": 18,
+        "木": 24,
+        "土": 23,
+        "金": 16,
+        "火": 9
+      },
+      "soil": 23,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        1,
+        2
+      ],
+      "weights": {
+        "水": 17,
+        "木": 15,
+        "土": 27,
+        "金": 13,
+        "火": 18
+      },
+      "soil": 27,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        1,
+        3
+      ],
+      "weights": {
+        "水": 18,
+        "木": 18,
+        "土": 23,
+        "金": 13,
+        "火": 18
+      },
+      "soil": 23,
+      "centerWeight": 15,
+      "uniquePalaces": 8,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        1,
+        4
+      ],
+      "weights": {
+        "水": 25,
+        "木": 21,
+        "土": 22,
+        "金": 13,
+        "火": 9
+      },
+      "soil": 22,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        1,
+        5
+      ],
+      "weights": {
+        "水": 26,
+        "木": 15,
+        "土": 27,
+        "金": 4,
+        "火": 18
+      },
+      "soil": 27,
+      "centerWeight": 15,
+      "uniquePalaces": 8,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        1,
+        6
+      ],
+      "weights": {
+        "水": 26,
+        "木": 15,
+        "土": 18,
+        "金": 13,
+        "火": 18
+      },
+      "soil": 18,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        1,
+        7
+      ],
+      "weights": {
+        "水": 18,
+        "木": 21,
+        "土": 22,
+        "金": 11,
+        "火": 18
+      },
+      "soil": 22,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        2,
+        3
+      ],
+      "weights": {
+        "水": 9,
+        "木": 15,
+        "土": 28,
+        "金": 20,
+        "火": 18
+      },
+      "soil": 28,
+      "centerWeight": 20,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        2,
+        4
+      ],
+      "weights": {
+        "水": 16,
+        "木": 18,
+        "土": 27,
+        "金": 20,
+        "火": 9
+      },
+      "soil": 27,
+      "centerWeight": 15,
+      "uniquePalaces": 8,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        2,
+        5
+      ],
+      "weights": {
+        "水": 17,
+        "木": 12,
+        "土": 32,
+        "金": 11,
+        "火": 18
+      },
+      "soil": 32,
+      "centerWeight": 20,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        2,
+        6
+      ],
+      "weights": {
+        "水": 17,
+        "木": 12,
+        "土": 23,
+        "金": 20,
+        "火": 18
+      },
+      "soil": 23,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        2,
+        7
+      ],
+      "weights": {
+        "水": 9,
+        "木": 18,
+        "土": 27,
+        "金": 18,
+        "火": 18
+      },
+      "soil": 27,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        3,
+        4
+      ],
+      "weights": {
+        "水": 17,
+        "木": 21,
+        "土": 23,
+        "金": 20,
+        "火": 9
+      },
+      "soil": 23,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        3,
+        5
+      ],
+      "weights": {
+        "水": 18,
+        "木": 15,
+        "土": 28,
+        "金": 11,
+        "火": 18
+      },
+      "soil": 28,
+      "centerWeight": 20,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        3,
+        6
+      ],
+      "weights": {
+        "水": 18,
+        "木": 15,
+        "土": 19,
+        "金": 20,
+        "火": 18
+      },
+      "soil": 19,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        3,
+        7
+      ],
+      "weights": {
+        "水": 10,
+        "木": 21,
+        "土": 23,
+        "金": 18,
+        "火": 18
+      },
+      "soil": 23,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        4,
+        5
+      ],
+      "weights": {
+        "水": 25,
+        "木": 18,
+        "土": 27,
+        "金": 11,
+        "火": 9
+      },
+      "soil": 27,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        4,
+        6
+      ],
+      "weights": {
+        "水": 25,
+        "木": 18,
+        "土": 18,
+        "金": 20,
+        "火": 9
+      },
+      "soil": 18,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        4,
+        7
+      ],
+      "weights": {
+        "水": 17,
+        "木": 24,
+        "土": 22,
+        "金": 18,
+        "火": 9
+      },
+      "soil": 22,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        5,
+        6
+      ],
+      "weights": {
+        "水": 26,
+        "木": 12,
+        "土": 23,
+        "金": 11,
+        "火": 18
+      },
+      "soil": 23,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        5,
+        7
+      ],
+      "weights": {
+        "水": 18,
+        "木": 18,
+        "土": 27,
+        "金": 9,
+        "火": 18
+      },
+      "soil": 27,
+      "centerWeight": 15,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        6,
+        7
+      ],
+      "weights": {
+        "水": 18,
+        "木": 18,
+        "土": 18,
+        "金": 18,
+        "火": 18
+      },
+      "soil": 18,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": true
+    }
+  ],
+  "soilRange": [
+    18,
+    32
+  ],
+  "soil18": [
+    {
+      "omitted": [
+        1,
+        6
+      ],
+      "weights": {
+        "水": 26,
+        "木": 15,
+        "土": 18,
+        "金": 13,
+        "火": 18
+      },
+      "soil": 18,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        4,
+        6
+      ],
+      "weights": {
+        "水": 25,
+        "木": 18,
+        "土": 18,
+        "金": 20,
+        "火": 9
+      },
+      "soil": 18,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": false
+    },
+    {
+      "omitted": [
+        6,
+        7
+      ],
+      "weights": {
+        "水": 18,
+        "木": 18,
+        "土": 18,
+        "金": 18,
+        "火": 18
+      },
+      "soil": 18,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": true
+    }
+  ],
+  "allEqual": [
+    {
+      "omitted": [
+        6,
+        7
+      ],
+      "weights": {
+        "水": 18,
+        "木": 18,
+        "土": 18,
+        "金": 18,
+        "火": 18
+      },
+      "soil": 18,
+      "centerWeight": 10,
+      "uniquePalaces": 9,
+      "allEqual": true
+    }
+  ],
+  "centerRange": [
+    10,
+    20
+  ],
+  "prior": [
+    "兑",
+    "乾",
+    "巽",
+    "离",
+    "中",
+    "坎",
+    "震",
+    "坤",
+    "艮"
+  ],
+  "later": [
+    "巽",
+    "离",
+    "坤",
+    "震",
+    "中",
+    "兑",
+    "艮",
+    "坎",
+    "乾"
+  ],
+  "d4": [
+    {
+      "refl": false,
+      "k": 0,
+      "trans": [
+        "兑",
+        "乾",
+        "巽",
+        "离",
+        "中",
+        "坎",
+        "震",
+        "坤",
+        "艮"
+      ],
+      "agree": 0
+    },
+    {
+      "refl": false,
+      "k": 1,
+      "trans": [
+        "震",
+        "离",
+        "兑",
+        "坤",
+        "中",
+        "乾",
+        "艮",
+        "坎",
+        "巽"
+      ],
+      "agree": 3
+    },
+    {
+      "refl": false,
+      "k": 2,
+      "trans": [
+        "艮",
+        "坤",
+        "震",
+        "坎",
+        "中",
+        "离",
+        "巽",
+        "乾",
+        "兑"
+      ],
+      "agree": 0
+    },
+    {
+      "refl": false,
+      "k": 3,
+      "trans": [
+        "巽",
+        "坎",
+        "艮",
+        "乾",
+        "中",
+        "坤",
+        "兑",
+        "离",
+        "震"
+      ],
+      "agree": 1
+    },
+    {
+      "refl": true,
+      "k": 0,
+      "trans": [
+        "巽",
+        "乾",
+        "兑",
+        "坎",
+        "中",
+        "离",
+        "艮",
+        "坤",
+        "震"
+      ],
+      "agree": 2
+    },
+    {
+      "refl": true,
+      "k": 1,
+      "trans": [
+        "艮",
+        "坎",
+        "巽",
+        "坤",
+        "中",
+        "乾",
+        "震",
+        "离",
+        "兑"
+      ],
+      "agree": 0
+    },
+    {
+      "refl": true,
+      "k": 2,
+      "trans": [
+        "震",
+        "坤",
+        "艮",
+        "离",
+        "中",
+        "坎",
+        "兑",
+        "乾",
+        "巽"
+      ],
+      "agree": 0
+    },
+    {
+      "refl": true,
+      "k": 3,
+      "trans": [
+        "兑",
+        "离",
+        "震",
+        "乾",
+        "中",
+        "坤",
+        "巽",
+        "坎",
+        "艮"
+      ],
+      "agree": 2
+    }
+  ],
+  "maxAgree": 3,
+  "opposites": {
+    "prior": [
+      "兑艮",
+      "乾坤",
+      "巽震",
+      "坎离"
+    ],
+    "later": [
+      "乾巽",
+      "坎离",
+      "坤艮",
+      "兑震"
+    ],
+    "intersection": [
+      "坎离"
+    ]
+  },
+  "pairGeometry": [
+    {
+      "pair": [
+        7,
+        8
+      ],
+      "distanceSquared": 5,
+      "sharedMagicLine": false
+    },
+    {
+      "pair": [
+        9,
+        6
+      ],
+      "distanceSquared": 5,
+      "sharedMagicLine": false
+    }
+  ],
+  "oldCounterBudget": {
+    "lunar": 27,
+    "wind": 27,
+    "common": 18,
+    "parents": 9,
+    "center": 9,
+    "all": 36
+  },
+  "oldCounts": {
+    "乾": 3,
+    "坤": 6,
+    "震": 5,
+    "巽": 4,
+    "坎": 5,
+    "离": 4,
+    "艮": 5,
+    "兑": 4
+  }
+}
