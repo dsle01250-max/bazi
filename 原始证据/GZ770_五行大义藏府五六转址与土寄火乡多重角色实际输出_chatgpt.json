@@ -1,0 +1,436 @@
+{
+  "scope": "Wuxing Dayi Kyoto v3 L29–47, NLC selected pages. Historical classifications and symbolic relations only, not medical/astronomical predictive validity. Ritual first permutation uses winter kidney per explicit Yue Ling statement; '祭者必三' not used to fill missing items. The three selected sense systems are Jiayi, Dao another saying, Guanzi; other sources remain separate. Physical site projection is a diagnostic from explicit mouth/tongue co-location, not literal physiology. Six qi yin yang wind rain darkness brightness not equated with later six climatic qi. GZ769/763 frozen. Five affairs Kun read with eight-terms from GZ769 is cross-context diagnostic, not calendar rule.",
+  "checks": [
+    "four of five phase assignments differ, ritual first all match ancient",
+    "ritual first is one four-cycle plus fixed water, not production or control",
+    "only liver and kidney invariant in three selected sense schemes",
+    "five functional roles at four sites, one pair co-located",
+    "six distinct qi at five element addresses, duplicate water",
+    "same element pair scheme five matches one isolated",
+    "cross scheme all six outputs controlling organ, only earth double",
+    "five cross-pairs match frozen color husband group, partner intrinsic phase matches",
+    "virtue competing assignment swaps earth water only",
+    "five affairs select five of eight gua but Kun selects Lq, not independent center"
+  ],
+  "organs": [
+    {
+      "element": "木",
+      "now": "肝",
+      "ancient": "脾",
+      "ritual": [
+        "脾",
+        "腎"
+      ],
+      "ritualFirst": "脾",
+      "mappedPhase": "土"
+    },
+    {
+      "element": "火",
+      "now": "心",
+      "ancient": "肺",
+      "ritual": [
+        "肺",
+        "心",
+        "肝"
+      ],
+      "ritualFirst": "肺",
+      "mappedPhase": "金"
+    },
+    {
+      "element": "土",
+      "now": "脾",
+      "ancient": "心",
+      "ritual": [
+        "心",
+        "肺"
+      ],
+      "ritualFirst": "心",
+      "mappedPhase": "火"
+    },
+    {
+      "element": "金",
+      "now": "肺",
+      "ancient": "肝",
+      "ritual": [
+        "肝",
+        "心",
+        "肺"
+      ],
+      "ritualFirst": "肝",
+      "mappedPhase": "木"
+    },
+    {
+      "element": "水",
+      "now": "腎",
+      "ancient": "腎",
+      "ritual": [
+        "腎",
+        "脾"
+      ],
+      "ritualFirst": "腎",
+      "mappedPhase": "水"
+    }
+  ],
+  "cycles": [
+    [
+      "木",
+      "土",
+      "火",
+      "金"
+    ],
+    [
+      "水"
+    ]
+  ],
+  "senses": [
+    {
+      "organ": "肝",
+      "element": "木",
+      "jiayi": "目",
+      "dao": "目",
+      "guanzi": "目"
+    },
+    {
+      "organ": "心",
+      "element": "火",
+      "jiayi": "舌",
+      "dao": "鼻",
+      "guanzi": "下竅"
+    },
+    {
+      "organ": "脾",
+      "element": "土",
+      "jiayi": "口",
+      "dao": "舌",
+      "guanzi": "鼻"
+    },
+    {
+      "organ": "肺",
+      "element": "金",
+      "jiayi": "鼻",
+      "dao": "口",
+      "guanzi": "口"
+    },
+    {
+      "organ": "腎",
+      "element": "水",
+      "jiayi": "耳",
+      "dao": "耳",
+      "guanzi": "耳"
+    }
+  ],
+  "pairs": [
+    {
+      "a": "jiayi",
+      "b": "dao",
+      "match": [
+        "肝",
+        "腎"
+      ]
+    },
+    {
+      "a": "jiayi",
+      "b": "guanzi",
+      "match": [
+        "肝",
+        "腎"
+      ]
+    },
+    {
+      "a": "dao",
+      "b": "guanzi",
+      "match": [
+        "肝",
+        "肺",
+        "腎"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "organ": "肝",
+      "site": "目",
+      "role": "目"
+    },
+    {
+      "organ": "心",
+      "site": "口",
+      "role": "舌"
+    },
+    {
+      "organ": "脾",
+      "site": "口",
+      "role": "口"
+    },
+    {
+      "organ": "肺",
+      "site": "鼻",
+      "role": "鼻"
+    },
+    {
+      "organ": "腎",
+      "site": "耳",
+      "role": "耳"
+    }
+  ],
+  "fu": [
+    {
+      "name": "膽",
+      "element": "木",
+      "qi": "風",
+      "same": "肝",
+      "cross": "肺",
+      "crossPhase": "金"
+    },
+    {
+      "name": "小腸",
+      "element": "火",
+      "qi": "陰",
+      "same": "心",
+      "cross": "腎",
+      "crossPhase": "水"
+    },
+    {
+      "name": "胃",
+      "element": "土",
+      "qi": "明",
+      "same": "脾",
+      "cross": "肝",
+      "crossPhase": "木"
+    },
+    {
+      "name": "大腸",
+      "element": "金",
+      "qi": "雨",
+      "same": "肺",
+      "cross": "心",
+      "crossPhase": "火"
+    },
+    {
+      "name": "膀胱",
+      "element": "水",
+      "qi": "陽",
+      "same": "腎",
+      "cross": "脾",
+      "crossPhase": "土"
+    },
+    {
+      "name": "三焦",
+      "element": "水",
+      "qi": "晦",
+      "same": null,
+      "cross": "脾",
+      "crossPhase": "土"
+    }
+  ],
+  "cross": [
+    {
+      "organ": "肝",
+      "element": "木",
+      "fu": [
+        "胃"
+      ],
+      "targetPhase": "土",
+      "stemPair": "甲己",
+      "colorPair": "己甲",
+      "matches": true
+    },
+    {
+      "organ": "心",
+      "element": "火",
+      "fu": [
+        "大腸"
+      ],
+      "targetPhase": "金",
+      "stemPair": "丙辛",
+      "colorPair": "丙辛",
+      "matches": true
+    },
+    {
+      "organ": "脾",
+      "element": "土",
+      "fu": [
+        "膀胱",
+        "三焦"
+      ],
+      "targetPhase": "水",
+      "stemPair": "戊癸",
+      "colorPair": "戊癸",
+      "matches": true
+    },
+    {
+      "organ": "肺",
+      "element": "金",
+      "fu": [
+        "膽"
+      ],
+      "targetPhase": "木",
+      "stemPair": "庚乙",
+      "colorPair": "乙庚",
+      "matches": true
+    },
+    {
+      "organ": "腎",
+      "element": "水",
+      "fu": [
+        "小腸"
+      ],
+      "targetPhase": "火",
+      "stemPair": "壬丁",
+      "colorPair": "丁壬",
+      "matches": true
+    }
+  ],
+  "virt": [
+    {
+      "element": "木",
+      "virtue": "仁",
+      "zheng": "仁",
+      "affair": "貌",
+      "gua": "震",
+      "planet": "歳星",
+      "weather": "雨",
+      "organ": "肝"
+    },
+    {
+      "element": "火",
+      "virtue": "禮",
+      "zheng": "禮",
+      "affair": "視",
+      "gua": "離",
+      "planet": "熒惑",
+      "weather": "燠",
+      "organ": "心"
+    },
+    {
+      "element": "土",
+      "virtue": "信",
+      "zheng": "智",
+      "affair": "思",
+      "gua": "坤",
+      "planet": "鎭星",
+      "weather": "風",
+      "organ": "脾"
+    },
+    {
+      "element": "金",
+      "virtue": "義",
+      "zheng": "義",
+      "affair": "言",
+      "gua": "兌",
+      "planet": "太白",
+      "weather": "陽",
+      "organ": "肺"
+    },
+    {
+      "element": "水",
+      "virtue": "智",
+      "zheng": "信",
+      "affair": "聽",
+      "gua": "坎",
+      "planet": "辰星",
+      "weather": "寒",
+      "organ": "腎"
+    }
+  ],
+  "joins": [
+    {
+      "element": "木",
+      "virtue": "仁",
+      "zheng": "仁",
+      "affair": "貌",
+      "gua": "震",
+      "planet": "歳星",
+      "weather": "雨",
+      "organ": "肝",
+      "eightTerm": "春分",
+      "eightColor": "青",
+      "colorGroup": "木",
+      "tonePhase": "金"
+    },
+    {
+      "element": "火",
+      "virtue": "禮",
+      "zheng": "禮",
+      "affair": "視",
+      "gua": "離",
+      "planet": "熒惑",
+      "weather": "燠",
+      "organ": "心",
+      "eightTerm": "夏至",
+      "eightColor": "赤",
+      "colorGroup": "火",
+      "tonePhase": "土"
+    },
+    {
+      "element": "土",
+      "virtue": "信",
+      "zheng": "智",
+      "affair": "思",
+      "gua": "坤",
+      "planet": "鎭星",
+      "weather": "風",
+      "organ": "脾",
+      "eightTerm": "立秋",
+      "eightColor": "黄",
+      "colorGroup": "土",
+      "tonePhase": "木"
+    },
+    {
+      "element": "金",
+      "virtue": "義",
+      "zheng": "義",
+      "affair": "言",
+      "gua": "兌",
+      "planet": "太白",
+      "weather": "陽",
+      "organ": "肺",
+      "eightTerm": "秋分",
+      "eightColor": "白",
+      "colorGroup": "金",
+      "tonePhase": "水"
+    },
+    {
+      "element": "水",
+      "virtue": "智",
+      "zheng": "信",
+      "affair": "聽",
+      "gua": "坎",
+      "planet": "辰星",
+      "weather": "寒",
+      "organ": "腎",
+      "eightTerm": "冬至",
+      "eightColor": "黑",
+      "colorGroup": "水",
+      "tonePhase": "火"
+    }
+  ],
+  "stateCounts": {
+    "samePartner": 5,
+    "crossPartner": 6,
+    "fu": 6,
+    "organ": 5,
+    "physicalSenseSites": 4
+  },
+  "centralText": [
+    "土寄治於火鄕",
+    "三焦孤立",
+    "脾配二府",
+    "土總四行",
+    "思者心爲五事之主、猶土體爲五行主也"
+  ],
+  "spiritCounts": [
+    {
+      "type": "三魂七魄",
+      "yang": 3,
+      "yin": 7,
+      "total": 10
+    },
+    {
+      "type": "五藏神五魂六府神六魄",
+      "yang": 5,
+      "yin": 6,
+      "total": 11
+    }
+  ]
+}
