@@ -1,0 +1,421 @@
+{
+  "scope": "Received texts, 1632 signed appended instructions distinct from Song compilation; no original folio inspection. Four textual examples, correlated fields, not independent historical birth/event charts. Conditional Gen=Yin double-hour from named Bing Yin day, not physical date. Raw center vs hosted display kept distinct. Reuse frozen GZ800/GZ626 rows, no whole-table regeneration. Nominal visits not verified calendar scheduling.",
+  "checks": [
+    "four text examples fixed 20/20 relative 19/20",
+    "Bing Yin day Yin hour is Geng Yin, decan two",
+    "Bing day gate offset two star zero",
+    "four Gen palace placements independent model",
+    "rigid upper plate no fit four",
+    "relative center host3 only restores visible positions but not raw",
+    "Yin L54 vs L56 two swapped stems",
+    "all 12 deity address constraints match yin reversal",
+    "same direction yin fails all four",
+    "rim opposition equals ten complement",
+    "18x60 distinct labels versus 72x60 nominal visits"
+  ],
+  "cases": [
+    {
+      "id": "Y1-YiChou",
+      "s": 1,
+      "t": 1,
+      "src": {
+        "o": 1,
+        "v": 9,
+        "d": 2,
+        "star": "蓬",
+        "gate": "休"
+      },
+      "model": {
+        "o": 1,
+        "v": 9,
+        "d": 2,
+        "star": "蓬",
+        "gate": "休"
+      },
+      "alternative": {
+        "o": 1,
+        "v": 9,
+        "d": 2,
+        "star": "蓬",
+        "gate": "休"
+      },
+      "match": 5,
+      "altMatch": 5
+    },
+    {
+      "id": "N9-YiChou",
+      "s": -1,
+      "t": 1,
+      "src": {
+        "o": 9,
+        "v": 1,
+        "d": 8,
+        "star": "英",
+        "gate": "景"
+      },
+      "model": {
+        "o": 9,
+        "v": 1,
+        "d": 8,
+        "star": "英",
+        "gate": "景"
+      },
+      "alternative": {
+        "o": 9,
+        "v": 1,
+        "d": 8,
+        "star": "英",
+        "gate": "景"
+      },
+      "match": 5,
+      "altMatch": 5
+    },
+    {
+      "id": "Y1-BingYin",
+      "s": 1,
+      "t": 2,
+      "src": {
+        "o": 1,
+        "v": 8,
+        "d": 3,
+        "star": "蓬",
+        "gate": "休"
+      },
+      "model": {
+        "o": 1,
+        "v": 8,
+        "d": 3,
+        "star": "蓬",
+        "gate": "休"
+      },
+      "alternative": {
+        "o": 1,
+        "v": 8,
+        "d": 3,
+        "star": "蓬",
+        "gate": "休"
+      },
+      "match": 5,
+      "altMatch": 5
+    },
+    {
+      "id": "Y1-Bing-day-Gen",
+      "s": 1,
+      "t": 26,
+      "src": {
+        "o": 3,
+        "v": 3,
+        "d": 9,
+        "star": "冲",
+        "gate": "伤"
+      },
+      "model": {
+        "o": 3,
+        "v": 3,
+        "d": 9,
+        "star": "冲",
+        "gate": "伤"
+      },
+      "alternative": {
+        "o": 3,
+        "v": 5,
+        "d": 9,
+        "star": "冲",
+        "gate": "伤"
+      },
+      "match": 5,
+      "altMatch": 4
+    }
+  ],
+  "placements": [
+    {
+      "field": "开门",
+      "from": 6,
+      "k": 2,
+      "p": 8,
+      "kind": "gate",
+      "pred": 8
+    },
+    {
+      "field": "天丙",
+      "from": 8,
+      "k": 0,
+      "p": 8,
+      "kind": "star",
+      "pred": 8
+    },
+    {
+      "field": "地丙",
+      "from": 8,
+      "k": 0,
+      "p": 8,
+      "kind": "earth",
+      "pred": 8
+    },
+    {
+      "field": "天任",
+      "from": 8,
+      "k": 0,
+      "p": 8,
+      "kind": "star",
+      "pred": 8
+    }
+  ],
+  "rigid": [
+    {
+      "k": 0,
+      "score": 3
+    },
+    {
+      "k": 1,
+      "score": 1
+    },
+    {
+      "k": 2,
+      "score": 2
+    },
+    {
+      "k": 3,
+      "score": 1
+    },
+    {
+      "k": 4,
+      "score": 1
+    },
+    {
+      "k": 5,
+      "score": 1
+    },
+    {
+      "k": 6,
+      "score": 1
+    },
+    {
+      "k": 7,
+      "score": 1
+    }
+  ],
+  "relativeHosts": [
+    {
+      "host": 1,
+      "raw": 5,
+      "display": 1,
+      "delta": 6,
+      "score": 2
+    },
+    {
+      "host": 8,
+      "raw": 5,
+      "display": 8,
+      "delta": 7,
+      "score": 2
+    },
+    {
+      "host": 3,
+      "raw": 5,
+      "display": 3,
+      "delta": 0,
+      "score": 4
+    },
+    {
+      "host": 4,
+      "raw": 5,
+      "display": 4,
+      "delta": 1,
+      "score": 2
+    },
+    {
+      "host": 9,
+      "raw": 5,
+      "display": 9,
+      "delta": 2,
+      "score": 2
+    },
+    {
+      "host": 2,
+      "raw": 5,
+      "display": 2,
+      "delta": 3,
+      "score": 2
+    },
+    {
+      "host": 7,
+      "raw": 5,
+      "display": 7,
+      "delta": 4,
+      "score": 2
+    },
+    {
+      "host": 6,
+      "raw": 5,
+      "display": 6,
+      "delta": 5,
+      "score": 2
+    }
+  ],
+  "literalYin": {
+    "戊": 9,
+    "己": 8,
+    "庚": 7,
+    "辛": 6,
+    "壬": 5,
+    "癸": 4,
+    "乙": 3,
+    "丙": 2,
+    "丁": 1
+  },
+  "normalizedYin": {
+    "戊": 9,
+    "己": 8,
+    "庚": 7,
+    "辛": 6,
+    "壬": 5,
+    "癸": 4,
+    "乙": 1,
+    "丙": 2,
+    "丁": 3
+  },
+  "yinDifferences": [
+    "乙",
+    "丁"
+  ],
+  "deities": [
+    {
+      "id": "Taibai",
+      "s": 1,
+      "anchor": 9,
+      "obs": [
+        4,
+        3,
+        7,
+        6
+      ],
+      "expected": [
+        4,
+        3,
+        7,
+        6
+      ],
+      "sameDirection": [
+        4,
+        3,
+        7,
+        6
+      ],
+      "numeric": [
+        8,
+        7,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "JingyouYang",
+      "s": 1,
+      "anchor": 8,
+      "obs": [
+        1,
+        6,
+        4,
+        9
+      ],
+      "expected": [
+        1,
+        6,
+        4,
+        9
+      ],
+      "sameDirection": [
+        1,
+        6,
+        4,
+        9
+      ],
+      "numeric": [
+        7,
+        6,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "JingyouYinCADAL",
+      "s": -1,
+      "anchor": 2,
+      "obs": [
+        7,
+        6,
+        4,
+        3
+      ],
+      "expected": [
+        7,
+        6,
+        4,
+        3
+      ],
+      "sameDirection": [
+        9,
+        4,
+        6,
+        1
+      ],
+      "numeric": [
+        3,
+        4,
+        9,
+        8
+      ]
+    }
+  ],
+  "mirrored": [
+    {
+      "p": 1,
+      "opp": 9,
+      "numeric": 9
+    },
+    {
+      "p": 8,
+      "opp": 2,
+      "numeric": 2
+    },
+    {
+      "p": 3,
+      "opp": 7,
+      "numeric": 7
+    },
+    {
+      "p": 4,
+      "opp": 6,
+      "numeric": 6
+    },
+    {
+      "p": 9,
+      "opp": 1,
+      "numeric": 1
+    },
+    {
+      "p": 2,
+      "opp": 8,
+      "numeric": 8
+    },
+    {
+      "p": 7,
+      "opp": 3,
+      "numeric": 3
+    },
+    {
+      "p": 6,
+      "opp": 4,
+      "numeric": 4
+    }
+  ],
+  "counts": {
+    "layout": 18,
+    "perLayout": 60,
+    "uniqueLabelPairs": 1080,
+    "nominalSeasonUnits": 72,
+    "nominalVisits": 4320,
+    "ratio": 4
+  }
+}
