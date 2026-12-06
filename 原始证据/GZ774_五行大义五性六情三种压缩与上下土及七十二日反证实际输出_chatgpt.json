@@ -1,0 +1,1885 @@
+{
+  "scope": "Wuxing Dayi v4 L82–104, NLC pp81–87; Han Shu 75 L174–175 and Chunqiu Fanlu v13 electronic. All symbolic historic classifications, not scientific or personal judgments. Source roles only: Fu annotation 6 qi, emotion direction, fu intrinsic. Six emotion partition reused from GZ719, not re-enumerating old wind-angle. Upper center as source statement, not proof of cube. Branch punishment comparison uses GZ768, not same as phase-刑 attribution. Continuous five 72-day blocks are diagnostic interpretation of the sequential wording; anchor parsing not resolved. Nominal 30-day month centered in 未 per GZ773. Host table preserves explicit cases in Han Shu only, no general predictor; third/fourth cases known guest wording, not inference from inputs alone. No actual historical day/time or astronomical prediction.",
+  "checks": [
+    "six emotion groups exactly reuse GZ719 and partition twelve branches",
+    "all six qi-fu junctions agree with previous chapter",
+    "three five-phase projections disagree in different subsets",
+    "all three 6-to-5 projections each merge one different pair and any two restore all six",
+    "four non-earth emotion groups preserve birth and peak; two earth groups preserve burial",
+    "upper group contains wood/water burial and lower fire/metal burial",
+    "opposition swaps six emotion groups in three pairs",
+    "branch punishment and emotion group do not generally commute",
+    "any one contiguous 72-day earth block overlaps four 18-day windows at most 18",
+    "seasonal house sixth month earth gives 30 nominal days with 18 target overlap",
+    "four terminal earth windows are identical to frozen GZ773 target distribution",
+    "same day/time input can change guest classification when host information supplied"
+  ],
+  "rows": [
+    {
+      "i": 0,
+      "dir": "北",
+      "nature": "智",
+      "emotion": "好",
+      "branches": "申子",
+      "phase": "水",
+      "qi": "陽",
+      "qiPhase": "木",
+      "fu": "膀胱",
+      "organPhase": "水",
+      "pairedQi": "陽",
+      "role": "貪狼",
+      "coords": [
+        {
+          "z": "申",
+          "r": 0,
+          "t": "水",
+          "branchPunishment": "寅"
+        },
+        {
+          "z": "子",
+          "r": 1,
+          "t": "水",
+          "branchPunishment": "卯"
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "dir": "東",
+      "nature": "仁",
+      "emotion": "怒",
+      "branches": "亥卯",
+      "phase": "木",
+      "qi": "風",
+      "qiPhase": "木",
+      "fu": "膽",
+      "organPhase": "木",
+      "pairedQi": "風",
+      "role": "陰賊",
+      "coords": [
+        {
+          "z": "亥",
+          "r": 0,
+          "t": "木",
+          "branchPunishment": "亥"
+        },
+        {
+          "z": "卯",
+          "r": 1,
+          "t": "木",
+          "branchPunishment": "子"
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "dir": "南",
+      "nature": "禮",
+      "emotion": "惡",
+      "branches": "寅午",
+      "phase": "火",
+      "qi": "陰",
+      "qiPhase": "土",
+      "fu": "小腸",
+      "organPhase": "火",
+      "pairedQi": "陰",
+      "role": "廉貞",
+      "coords": [
+        {
+          "z": "寅",
+          "r": 0,
+          "t": "火",
+          "branchPunishment": "巳"
+        },
+        {
+          "z": "午",
+          "r": 1,
+          "t": "火",
+          "branchPunishment": "午"
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "dir": "西",
+      "nature": "義",
+      "emotion": "喜",
+      "branches": "巳酉",
+      "phase": "金",
+      "qi": "雨",
+      "qiPhase": "金",
+      "fu": "大腸",
+      "organPhase": "金",
+      "pairedQi": "雨",
+      "role": "寬大",
+      "coords": [
+        {
+          "z": "巳",
+          "r": 0,
+          "t": "金",
+          "branchPunishment": "申"
+        },
+        {
+          "z": "酉",
+          "r": 1,
+          "t": "金",
+          "branchPunishment": "酉"
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "dir": "上兼中央",
+      "nature": "惡",
+      "emotion": "樂",
+      "branches": "辰未",
+      "phase": "土",
+      "qi": "明",
+      "qiPhase": "火",
+      "fu": "胃",
+      "organPhase": "土",
+      "pairedQi": "明",
+      "role": "姧邪",
+      "coords": [
+        {
+          "z": "辰",
+          "r": 2,
+          "t": "水",
+          "branchPunishment": "辰"
+        },
+        {
+          "z": "未",
+          "r": 2,
+          "t": "木",
+          "branchPunishment": "丑"
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "dir": "下",
+      "nature": "信",
+      "emotion": "哀",
+      "branches": "戌丑",
+      "phase": "土",
+      "qi": "晦",
+      "qiPhase": "水",
+      "fu": "三焦",
+      "organPhase": "水",
+      "pairedQi": "晦",
+      "role": "公正",
+      "coords": [
+        {
+          "z": "戌",
+          "r": 2,
+          "t": "火",
+          "branchPunishment": "未"
+        },
+        {
+          "z": "丑",
+          "r": 2,
+          "t": "金",
+          "branchPunishment": "戌"
+        }
+      ]
+    }
+  ],
+  "matches": {
+    "dirQi": [
+      "怒",
+      "喜"
+    ],
+    "dirFu": [
+      "好",
+      "怒",
+      "惡",
+      "喜",
+      "樂"
+    ],
+    "qiFu": [
+      "怒",
+      "喜",
+      "哀"
+    ]
+  },
+  "merge": {
+    "phase": [
+      "樂",
+      "哀"
+    ],
+    "qiPhase": [
+      "好",
+      "怒"
+    ],
+    "organPhase": [
+      "好",
+      "哀"
+    ]
+  },
+  "pairs": [
+    {
+      "from": "好",
+      "to": [
+        "惡"
+      ]
+    },
+    {
+      "from": "怒",
+      "to": [
+        "喜"
+      ]
+    },
+    {
+      "from": "惡",
+      "to": [
+        "好"
+      ]
+    },
+    {
+      "from": "喜",
+      "to": [
+        "怒"
+      ]
+    },
+    {
+      "from": "樂",
+      "to": [
+        "哀"
+      ]
+    },
+    {
+      "from": "哀",
+      "to": [
+        "樂"
+      ]
+    }
+  ],
+  "xrel": [
+    {
+      "emotion": "好",
+      "out": [
+        "惡",
+        "怒"
+      ]
+    },
+    {
+      "emotion": "怒",
+      "out": [
+        "怒",
+        "好"
+      ]
+    },
+    {
+      "emotion": "惡",
+      "out": [
+        "喜",
+        "惡"
+      ]
+    },
+    {
+      "emotion": "喜",
+      "out": [
+        "好",
+        "喜"
+      ]
+    },
+    {
+      "emotion": "樂",
+      "out": [
+        "樂",
+        "哀"
+      ]
+    },
+    {
+      "emotion": "哀",
+      "out": [
+        "樂",
+        "哀"
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "start": 0,
+      "intersection": 18
+    },
+    {
+      "start": 1,
+      "intersection": 18
+    },
+    {
+      "start": 2,
+      "intersection": 18
+    },
+    {
+      "start": 3,
+      "intersection": 18
+    },
+    {
+      "start": 4,
+      "intersection": 18
+    },
+    {
+      "start": 5,
+      "intersection": 18
+    },
+    {
+      "start": 6,
+      "intersection": 18
+    },
+    {
+      "start": 7,
+      "intersection": 18
+    },
+    {
+      "start": 8,
+      "intersection": 18
+    },
+    {
+      "start": 9,
+      "intersection": 18
+    },
+    {
+      "start": 10,
+      "intersection": 18
+    },
+    {
+      "start": 11,
+      "intersection": 18
+    },
+    {
+      "start": 12,
+      "intersection": 18
+    },
+    {
+      "start": 13,
+      "intersection": 18
+    },
+    {
+      "start": 14,
+      "intersection": 18
+    },
+    {
+      "start": 15,
+      "intersection": 18
+    },
+    {
+      "start": 16,
+      "intersection": 18
+    },
+    {
+      "start": 17,
+      "intersection": 18
+    },
+    {
+      "start": 18,
+      "intersection": 18
+    },
+    {
+      "start": 19,
+      "intersection": 18
+    },
+    {
+      "start": 20,
+      "intersection": 18
+    },
+    {
+      "start": 21,
+      "intersection": 18
+    },
+    {
+      "start": 22,
+      "intersection": 18
+    },
+    {
+      "start": 23,
+      "intersection": 18
+    },
+    {
+      "start": 24,
+      "intersection": 18
+    },
+    {
+      "start": 25,
+      "intersection": 18
+    },
+    {
+      "start": 26,
+      "intersection": 18
+    },
+    {
+      "start": 27,
+      "intersection": 18
+    },
+    {
+      "start": 28,
+      "intersection": 17
+    },
+    {
+      "start": 29,
+      "intersection": 16
+    },
+    {
+      "start": 30,
+      "intersection": 15
+    },
+    {
+      "start": 31,
+      "intersection": 14
+    },
+    {
+      "start": 32,
+      "intersection": 13
+    },
+    {
+      "start": 33,
+      "intersection": 12
+    },
+    {
+      "start": 34,
+      "intersection": 11
+    },
+    {
+      "start": 35,
+      "intersection": 10
+    },
+    {
+      "start": 36,
+      "intersection": 9
+    },
+    {
+      "start": 37,
+      "intersection": 8
+    },
+    {
+      "start": 38,
+      "intersection": 7
+    },
+    {
+      "start": 39,
+      "intersection": 6
+    },
+    {
+      "start": 40,
+      "intersection": 5
+    },
+    {
+      "start": 41,
+      "intersection": 4
+    },
+    {
+      "start": 42,
+      "intersection": 3
+    },
+    {
+      "start": 43,
+      "intersection": 2
+    },
+    {
+      "start": 44,
+      "intersection": 1
+    },
+    {
+      "start": 45,
+      "intersection": 0
+    },
+    {
+      "start": 46,
+      "intersection": 1
+    },
+    {
+      "start": 47,
+      "intersection": 2
+    },
+    {
+      "start": 48,
+      "intersection": 3
+    },
+    {
+      "start": 49,
+      "intersection": 4
+    },
+    {
+      "start": 50,
+      "intersection": 5
+    },
+    {
+      "start": 51,
+      "intersection": 6
+    },
+    {
+      "start": 52,
+      "intersection": 7
+    },
+    {
+      "start": 53,
+      "intersection": 8
+    },
+    {
+      "start": 54,
+      "intersection": 9
+    },
+    {
+      "start": 55,
+      "intersection": 10
+    },
+    {
+      "start": 56,
+      "intersection": 11
+    },
+    {
+      "start": 57,
+      "intersection": 12
+    },
+    {
+      "start": 58,
+      "intersection": 13
+    },
+    {
+      "start": 59,
+      "intersection": 14
+    },
+    {
+      "start": 60,
+      "intersection": 15
+    },
+    {
+      "start": 61,
+      "intersection": 16
+    },
+    {
+      "start": 62,
+      "intersection": 17
+    },
+    {
+      "start": 63,
+      "intersection": 18
+    },
+    {
+      "start": 64,
+      "intersection": 18
+    },
+    {
+      "start": 65,
+      "intersection": 18
+    },
+    {
+      "start": 66,
+      "intersection": 18
+    },
+    {
+      "start": 67,
+      "intersection": 18
+    },
+    {
+      "start": 68,
+      "intersection": 18
+    },
+    {
+      "start": 69,
+      "intersection": 18
+    },
+    {
+      "start": 70,
+      "intersection": 18
+    },
+    {
+      "start": 71,
+      "intersection": 18
+    },
+    {
+      "start": 72,
+      "intersection": 18
+    },
+    {
+      "start": 73,
+      "intersection": 18
+    },
+    {
+      "start": 74,
+      "intersection": 18
+    },
+    {
+      "start": 75,
+      "intersection": 18
+    },
+    {
+      "start": 76,
+      "intersection": 18
+    },
+    {
+      "start": 77,
+      "intersection": 18
+    },
+    {
+      "start": 78,
+      "intersection": 18
+    },
+    {
+      "start": 79,
+      "intersection": 18
+    },
+    {
+      "start": 80,
+      "intersection": 18
+    },
+    {
+      "start": 81,
+      "intersection": 18
+    },
+    {
+      "start": 82,
+      "intersection": 18
+    },
+    {
+      "start": 83,
+      "intersection": 18
+    },
+    {
+      "start": 84,
+      "intersection": 18
+    },
+    {
+      "start": 85,
+      "intersection": 18
+    },
+    {
+      "start": 86,
+      "intersection": 18
+    },
+    {
+      "start": 87,
+      "intersection": 18
+    },
+    {
+      "start": 88,
+      "intersection": 18
+    },
+    {
+      "start": 89,
+      "intersection": 18
+    },
+    {
+      "start": 90,
+      "intersection": 18
+    },
+    {
+      "start": 91,
+      "intersection": 18
+    },
+    {
+      "start": 92,
+      "intersection": 18
+    },
+    {
+      "start": 93,
+      "intersection": 18
+    },
+    {
+      "start": 94,
+      "intersection": 18
+    },
+    {
+      "start": 95,
+      "intersection": 18
+    },
+    {
+      "start": 96,
+      "intersection": 18
+    },
+    {
+      "start": 97,
+      "intersection": 18
+    },
+    {
+      "start": 98,
+      "intersection": 18
+    },
+    {
+      "start": 99,
+      "intersection": 18
+    },
+    {
+      "start": 100,
+      "intersection": 18
+    },
+    {
+      "start": 101,
+      "intersection": 18
+    },
+    {
+      "start": 102,
+      "intersection": 18
+    },
+    {
+      "start": 103,
+      "intersection": 18
+    },
+    {
+      "start": 104,
+      "intersection": 18
+    },
+    {
+      "start": 105,
+      "intersection": 18
+    },
+    {
+      "start": 106,
+      "intersection": 18
+    },
+    {
+      "start": 107,
+      "intersection": 18
+    },
+    {
+      "start": 108,
+      "intersection": 18
+    },
+    {
+      "start": 109,
+      "intersection": 18
+    },
+    {
+      "start": 110,
+      "intersection": 18
+    },
+    {
+      "start": 111,
+      "intersection": 18
+    },
+    {
+      "start": 112,
+      "intersection": 18
+    },
+    {
+      "start": 113,
+      "intersection": 18
+    },
+    {
+      "start": 114,
+      "intersection": 18
+    },
+    {
+      "start": 115,
+      "intersection": 18
+    },
+    {
+      "start": 116,
+      "intersection": 18
+    },
+    {
+      "start": 117,
+      "intersection": 18
+    },
+    {
+      "start": 118,
+      "intersection": 17
+    },
+    {
+      "start": 119,
+      "intersection": 16
+    },
+    {
+      "start": 120,
+      "intersection": 15
+    },
+    {
+      "start": 121,
+      "intersection": 14
+    },
+    {
+      "start": 122,
+      "intersection": 13
+    },
+    {
+      "start": 123,
+      "intersection": 12
+    },
+    {
+      "start": 124,
+      "intersection": 11
+    },
+    {
+      "start": 125,
+      "intersection": 10
+    },
+    {
+      "start": 126,
+      "intersection": 9
+    },
+    {
+      "start": 127,
+      "intersection": 8
+    },
+    {
+      "start": 128,
+      "intersection": 7
+    },
+    {
+      "start": 129,
+      "intersection": 6
+    },
+    {
+      "start": 130,
+      "intersection": 5
+    },
+    {
+      "start": 131,
+      "intersection": 4
+    },
+    {
+      "start": 132,
+      "intersection": 3
+    },
+    {
+      "start": 133,
+      "intersection": 2
+    },
+    {
+      "start": 134,
+      "intersection": 1
+    },
+    {
+      "start": 135,
+      "intersection": 0
+    },
+    {
+      "start": 136,
+      "intersection": 1
+    },
+    {
+      "start": 137,
+      "intersection": 2
+    },
+    {
+      "start": 138,
+      "intersection": 3
+    },
+    {
+      "start": 139,
+      "intersection": 4
+    },
+    {
+      "start": 140,
+      "intersection": 5
+    },
+    {
+      "start": 141,
+      "intersection": 6
+    },
+    {
+      "start": 142,
+      "intersection": 7
+    },
+    {
+      "start": 143,
+      "intersection": 8
+    },
+    {
+      "start": 144,
+      "intersection": 9
+    },
+    {
+      "start": 145,
+      "intersection": 10
+    },
+    {
+      "start": 146,
+      "intersection": 11
+    },
+    {
+      "start": 147,
+      "intersection": 12
+    },
+    {
+      "start": 148,
+      "intersection": 13
+    },
+    {
+      "start": 149,
+      "intersection": 14
+    },
+    {
+      "start": 150,
+      "intersection": 15
+    },
+    {
+      "start": 151,
+      "intersection": 16
+    },
+    {
+      "start": 152,
+      "intersection": 17
+    },
+    {
+      "start": 153,
+      "intersection": 18
+    },
+    {
+      "start": 154,
+      "intersection": 18
+    },
+    {
+      "start": 155,
+      "intersection": 18
+    },
+    {
+      "start": 156,
+      "intersection": 18
+    },
+    {
+      "start": 157,
+      "intersection": 18
+    },
+    {
+      "start": 158,
+      "intersection": 18
+    },
+    {
+      "start": 159,
+      "intersection": 18
+    },
+    {
+      "start": 160,
+      "intersection": 18
+    },
+    {
+      "start": 161,
+      "intersection": 18
+    },
+    {
+      "start": 162,
+      "intersection": 18
+    },
+    {
+      "start": 163,
+      "intersection": 18
+    },
+    {
+      "start": 164,
+      "intersection": 18
+    },
+    {
+      "start": 165,
+      "intersection": 18
+    },
+    {
+      "start": 166,
+      "intersection": 18
+    },
+    {
+      "start": 167,
+      "intersection": 18
+    },
+    {
+      "start": 168,
+      "intersection": 18
+    },
+    {
+      "start": 169,
+      "intersection": 18
+    },
+    {
+      "start": 170,
+      "intersection": 18
+    },
+    {
+      "start": 171,
+      "intersection": 18
+    },
+    {
+      "start": 172,
+      "intersection": 18
+    },
+    {
+      "start": 173,
+      "intersection": 18
+    },
+    {
+      "start": 174,
+      "intersection": 18
+    },
+    {
+      "start": 175,
+      "intersection": 18
+    },
+    {
+      "start": 176,
+      "intersection": 18
+    },
+    {
+      "start": 177,
+      "intersection": 18
+    },
+    {
+      "start": 178,
+      "intersection": 18
+    },
+    {
+      "start": 179,
+      "intersection": 18
+    },
+    {
+      "start": 180,
+      "intersection": 18
+    },
+    {
+      "start": 181,
+      "intersection": 18
+    },
+    {
+      "start": 182,
+      "intersection": 18
+    },
+    {
+      "start": 183,
+      "intersection": 18
+    },
+    {
+      "start": 184,
+      "intersection": 18
+    },
+    {
+      "start": 185,
+      "intersection": 18
+    },
+    {
+      "start": 186,
+      "intersection": 18
+    },
+    {
+      "start": 187,
+      "intersection": 18
+    },
+    {
+      "start": 188,
+      "intersection": 18
+    },
+    {
+      "start": 189,
+      "intersection": 18
+    },
+    {
+      "start": 190,
+      "intersection": 18
+    },
+    {
+      "start": 191,
+      "intersection": 18
+    },
+    {
+      "start": 192,
+      "intersection": 18
+    },
+    {
+      "start": 193,
+      "intersection": 18
+    },
+    {
+      "start": 194,
+      "intersection": 18
+    },
+    {
+      "start": 195,
+      "intersection": 18
+    },
+    {
+      "start": 196,
+      "intersection": 18
+    },
+    {
+      "start": 197,
+      "intersection": 18
+    },
+    {
+      "start": 198,
+      "intersection": 18
+    },
+    {
+      "start": 199,
+      "intersection": 18
+    },
+    {
+      "start": 200,
+      "intersection": 18
+    },
+    {
+      "start": 201,
+      "intersection": 18
+    },
+    {
+      "start": 202,
+      "intersection": 18
+    },
+    {
+      "start": 203,
+      "intersection": 18
+    },
+    {
+      "start": 204,
+      "intersection": 18
+    },
+    {
+      "start": 205,
+      "intersection": 18
+    },
+    {
+      "start": 206,
+      "intersection": 18
+    },
+    {
+      "start": 207,
+      "intersection": 18
+    },
+    {
+      "start": 208,
+      "intersection": 17
+    },
+    {
+      "start": 209,
+      "intersection": 16
+    },
+    {
+      "start": 210,
+      "intersection": 15
+    },
+    {
+      "start": 211,
+      "intersection": 14
+    },
+    {
+      "start": 212,
+      "intersection": 13
+    },
+    {
+      "start": 213,
+      "intersection": 12
+    },
+    {
+      "start": 214,
+      "intersection": 11
+    },
+    {
+      "start": 215,
+      "intersection": 10
+    },
+    {
+      "start": 216,
+      "intersection": 9
+    },
+    {
+      "start": 217,
+      "intersection": 8
+    },
+    {
+      "start": 218,
+      "intersection": 7
+    },
+    {
+      "start": 219,
+      "intersection": 6
+    },
+    {
+      "start": 220,
+      "intersection": 5
+    },
+    {
+      "start": 221,
+      "intersection": 4
+    },
+    {
+      "start": 222,
+      "intersection": 3
+    },
+    {
+      "start": 223,
+      "intersection": 2
+    },
+    {
+      "start": 224,
+      "intersection": 1
+    },
+    {
+      "start": 225,
+      "intersection": 0
+    },
+    {
+      "start": 226,
+      "intersection": 1
+    },
+    {
+      "start": 227,
+      "intersection": 2
+    },
+    {
+      "start": 228,
+      "intersection": 3
+    },
+    {
+      "start": 229,
+      "intersection": 4
+    },
+    {
+      "start": 230,
+      "intersection": 5
+    },
+    {
+      "start": 231,
+      "intersection": 6
+    },
+    {
+      "start": 232,
+      "intersection": 7
+    },
+    {
+      "start": 233,
+      "intersection": 8
+    },
+    {
+      "start": 234,
+      "intersection": 9
+    },
+    {
+      "start": 235,
+      "intersection": 10
+    },
+    {
+      "start": 236,
+      "intersection": 11
+    },
+    {
+      "start": 237,
+      "intersection": 12
+    },
+    {
+      "start": 238,
+      "intersection": 13
+    },
+    {
+      "start": 239,
+      "intersection": 14
+    },
+    {
+      "start": 240,
+      "intersection": 15
+    },
+    {
+      "start": 241,
+      "intersection": 16
+    },
+    {
+      "start": 242,
+      "intersection": 17
+    },
+    {
+      "start": 243,
+      "intersection": 18
+    },
+    {
+      "start": 244,
+      "intersection": 18
+    },
+    {
+      "start": 245,
+      "intersection": 18
+    },
+    {
+      "start": 246,
+      "intersection": 18
+    },
+    {
+      "start": 247,
+      "intersection": 18
+    },
+    {
+      "start": 248,
+      "intersection": 18
+    },
+    {
+      "start": 249,
+      "intersection": 18
+    },
+    {
+      "start": 250,
+      "intersection": 18
+    },
+    {
+      "start": 251,
+      "intersection": 18
+    },
+    {
+      "start": 252,
+      "intersection": 18
+    },
+    {
+      "start": 253,
+      "intersection": 18
+    },
+    {
+      "start": 254,
+      "intersection": 18
+    },
+    {
+      "start": 255,
+      "intersection": 18
+    },
+    {
+      "start": 256,
+      "intersection": 18
+    },
+    {
+      "start": 257,
+      "intersection": 18
+    },
+    {
+      "start": 258,
+      "intersection": 18
+    },
+    {
+      "start": 259,
+      "intersection": 18
+    },
+    {
+      "start": 260,
+      "intersection": 18
+    },
+    {
+      "start": 261,
+      "intersection": 18
+    },
+    {
+      "start": 262,
+      "intersection": 18
+    },
+    {
+      "start": 263,
+      "intersection": 18
+    },
+    {
+      "start": 264,
+      "intersection": 18
+    },
+    {
+      "start": 265,
+      "intersection": 18
+    },
+    {
+      "start": 266,
+      "intersection": 18
+    },
+    {
+      "start": 267,
+      "intersection": 18
+    },
+    {
+      "start": 268,
+      "intersection": 18
+    },
+    {
+      "start": 269,
+      "intersection": 18
+    },
+    {
+      "start": 270,
+      "intersection": 18
+    },
+    {
+      "start": 271,
+      "intersection": 18
+    },
+    {
+      "start": 272,
+      "intersection": 18
+    },
+    {
+      "start": 273,
+      "intersection": 18
+    },
+    {
+      "start": 274,
+      "intersection": 18
+    },
+    {
+      "start": 275,
+      "intersection": 18
+    },
+    {
+      "start": 276,
+      "intersection": 18
+    },
+    {
+      "start": 277,
+      "intersection": 18
+    },
+    {
+      "start": 278,
+      "intersection": 18
+    },
+    {
+      "start": 279,
+      "intersection": 18
+    },
+    {
+      "start": 280,
+      "intersection": 18
+    },
+    {
+      "start": 281,
+      "intersection": 18
+    },
+    {
+      "start": 282,
+      "intersection": 18
+    },
+    {
+      "start": 283,
+      "intersection": 18
+    },
+    {
+      "start": 284,
+      "intersection": 18
+    },
+    {
+      "start": 285,
+      "intersection": 18
+    },
+    {
+      "start": 286,
+      "intersection": 18
+    },
+    {
+      "start": 287,
+      "intersection": 18
+    },
+    {
+      "start": 288,
+      "intersection": 18
+    },
+    {
+      "start": 289,
+      "intersection": 18
+    },
+    {
+      "start": 290,
+      "intersection": 18
+    },
+    {
+      "start": 291,
+      "intersection": 18
+    },
+    {
+      "start": 292,
+      "intersection": 18
+    },
+    {
+      "start": 293,
+      "intersection": 18
+    },
+    {
+      "start": 294,
+      "intersection": 18
+    },
+    {
+      "start": 295,
+      "intersection": 18
+    },
+    {
+      "start": 296,
+      "intersection": 18
+    },
+    {
+      "start": 297,
+      "intersection": 18
+    },
+    {
+      "start": 298,
+      "intersection": 17
+    },
+    {
+      "start": 299,
+      "intersection": 16
+    },
+    {
+      "start": 300,
+      "intersection": 15
+    },
+    {
+      "start": 301,
+      "intersection": 14
+    },
+    {
+      "start": 302,
+      "intersection": 13
+    },
+    {
+      "start": 303,
+      "intersection": 12
+    },
+    {
+      "start": 304,
+      "intersection": 11
+    },
+    {
+      "start": 305,
+      "intersection": 10
+    },
+    {
+      "start": 306,
+      "intersection": 9
+    },
+    {
+      "start": 307,
+      "intersection": 8
+    },
+    {
+      "start": 308,
+      "intersection": 7
+    },
+    {
+      "start": 309,
+      "intersection": 6
+    },
+    {
+      "start": 310,
+      "intersection": 5
+    },
+    {
+      "start": 311,
+      "intersection": 4
+    },
+    {
+      "start": 312,
+      "intersection": 3
+    },
+    {
+      "start": 313,
+      "intersection": 2
+    },
+    {
+      "start": 314,
+      "intersection": 1
+    },
+    {
+      "start": 315,
+      "intersection": 0
+    },
+    {
+      "start": 316,
+      "intersection": 1
+    },
+    {
+      "start": 317,
+      "intersection": 2
+    },
+    {
+      "start": 318,
+      "intersection": 3
+    },
+    {
+      "start": 319,
+      "intersection": 4
+    },
+    {
+      "start": 320,
+      "intersection": 5
+    },
+    {
+      "start": 321,
+      "intersection": 6
+    },
+    {
+      "start": 322,
+      "intersection": 7
+    },
+    {
+      "start": 323,
+      "intersection": 8
+    },
+    {
+      "start": 324,
+      "intersection": 9
+    },
+    {
+      "start": 325,
+      "intersection": 10
+    },
+    {
+      "start": 326,
+      "intersection": 11
+    },
+    {
+      "start": 327,
+      "intersection": 12
+    },
+    {
+      "start": 328,
+      "intersection": 13
+    },
+    {
+      "start": 329,
+      "intersection": 14
+    },
+    {
+      "start": 330,
+      "intersection": 15
+    },
+    {
+      "start": 331,
+      "intersection": 16
+    },
+    {
+      "start": 332,
+      "intersection": 17
+    },
+    {
+      "start": 333,
+      "intersection": 18
+    },
+    {
+      "start": 334,
+      "intersection": 18
+    },
+    {
+      "start": 335,
+      "intersection": 18
+    },
+    {
+      "start": 336,
+      "intersection": 18
+    },
+    {
+      "start": 337,
+      "intersection": 18
+    },
+    {
+      "start": 338,
+      "intersection": 18
+    },
+    {
+      "start": 339,
+      "intersection": 18
+    },
+    {
+      "start": 340,
+      "intersection": 18
+    },
+    {
+      "start": 341,
+      "intersection": 18
+    },
+    {
+      "start": 342,
+      "intersection": 18
+    },
+    {
+      "start": 343,
+      "intersection": 18
+    },
+    {
+      "start": 344,
+      "intersection": 18
+    },
+    {
+      "start": 345,
+      "intersection": 18
+    },
+    {
+      "start": 346,
+      "intersection": 18
+    },
+    {
+      "start": 347,
+      "intersection": 18
+    },
+    {
+      "start": 348,
+      "intersection": 18
+    },
+    {
+      "start": 349,
+      "intersection": 18
+    },
+    {
+      "start": 350,
+      "intersection": 18
+    },
+    {
+      "start": 351,
+      "intersection": 18
+    },
+    {
+      "start": 352,
+      "intersection": 18
+    },
+    {
+      "start": 353,
+      "intersection": 18
+    },
+    {
+      "start": 354,
+      "intersection": 18
+    },
+    {
+      "start": 355,
+      "intersection": 18
+    },
+    {
+      "start": 356,
+      "intersection": 18
+    },
+    {
+      "start": 357,
+      "intersection": 18
+    },
+    {
+      "start": 358,
+      "intersection": 18
+    },
+    {
+      "start": 359,
+      "intersection": 18
+    }
+  ],
+  "max": 18,
+  "anchorCases": [
+    {
+      "model": "first wood starts winter solstice",
+      "woodStart": 0,
+      "soilStart": 144,
+      "intersection": 9
+    },
+    {
+      "model": "first wood starts 72 days after winter solstice",
+      "woodStart": 72,
+      "soilStart": 216,
+      "intersection": 9
+    }
+  ],
+  "house": [
+    {
+      "month": 1,
+      "phase": "木",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 2,
+      "phase": "木",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 3,
+      "phase": "木",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 4,
+      "phase": "火",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 5,
+      "phase": "火",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 6,
+      "phase": "土",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 7,
+      "phase": "金",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 8,
+      "phase": "金",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 9,
+      "phase": "金",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 10,
+      "phase": "水",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 11,
+      "phase": "水",
+      "print": true,
+      "kyoto": true
+    },
+    {
+      "month": 12,
+      "phase": "水",
+      "print": true,
+      "kyoto": false
+    }
+  ],
+  "houseSoil": {
+    "count": 30,
+    "overlap": 18
+  },
+  "contextual": [
+    {
+      "day": "正",
+      "time": "邪",
+      "host": "未先知",
+      "guest": "正",
+      "attendant": "邪"
+    },
+    {
+      "day": "邪",
+      "time": "正",
+      "host": "未先知",
+      "guest": "邪",
+      "attendant": "正"
+    },
+    {
+      "day": "正",
+      "time": "正",
+      "host": "邪",
+      "guest": "正",
+      "attendant": "邪"
+    },
+    {
+      "day": "邪",
+      "time": "邪",
+      "host": "正",
+      "guest": "邪",
+      "attendant": "正"
+    },
+    {
+      "day": "正",
+      "time": "邪",
+      "host": "邪",
+      "guest": "邪",
+      "attendant": "邪"
+    },
+    {
+      "day": "邪",
+      "time": "正",
+      "host": "正",
+      "guest": "正",
+      "attendant": "正"
+    }
+  ],
+  "sourceVariants": [
+    "漢書電子本九辰未屬陰，疑九為衍字，未校原影，不改字",
+    "大義京都L102缺季冬十二月，館藏印87有十二月",
+    "大義引治順五行，今傳繁露卷13篇題治水五行，四庫土氣濕/溫異文"
+  ]
+}

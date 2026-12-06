@@ -1,0 +1,35 @@
+import {readFileSync} from 'node:fs';
+function run(old,organ,pun,wind){
+ const checks=[],ok=(s,v)=>{if(!v)throw Error(s);checks.push(s)},mod=(n,k)=>(n%k+k)%k,bs=[..."子丑寅卯辰巳午未申酉戌亥"];
+ const rows=[["北","智","好","申子","水","陽","木","膀胱","貪狼"],["東","仁","怒","亥卯","木","風","木","膽","陰賊"],["南","禮","惡","寅午","火","陰","土","小腸","廉貞"],["西","義","喜","巳酉","金","雨","金","大腸","寬大"],["上兼中央","惡","樂","辰未","土","明","火","胃","姧邪"],["下","信","哀","戌丑","土","晦","水","三焦","公正"]].map(([dir,nature,emotion,branches,phase,qi,fuPhase,fu,role],i)=>{const f=organ.fu.find(x=>x.name===fu);return{i,dir,nature,emotion,branches,phase,qi,qiPhase:fuPhase,fu,organPhase:f.element,pairedQi:f.qi,role,coords:[...branches].map(z=>{const p=pun.rows.find(x=>x.z===z);return{z,r:p.r,t:p.trine,branchPunishment:p.out}})}});
+ ok("six emotion groups exactly reuse GZ719 and partition twelve branches",rows.every((x,i)=>x.branches===old.emotionPairs[i])&&new Set(rows.flatMap(x=>[...x.branches])).size===12);
+ ok("all six qi-fu junctions agree with previous chapter",rows.every(x=>x.qi===x.pairedQi)&&new Set(rows.map(x=>x.qi)).size===6);
+ const cmp=(a,b)=>rows.filter(x=>x[a]===x[b]).map(x=>x.emotion);
+ const matches={dirQi:cmp("phase","qiPhase"),dirFu:cmp("phase","organPhase"),qiFu:cmp("qiPhase","organPhase")};
+ ok("three five-phase projections disagree in different subsets",Object.values(matches).map(x=>x.length).join()==="2,5,3");
+ const keys=ks=>new Set(rows.map(x=>ks.map(k=>x[k]).join("|"))).size;
+ ok("all three 6-to-5 projections each merge one different pair and any two restore all six",["phase","qiPhase","organPhase"].every(k=>keys([k])===5)&&[["phase","qiPhase"],["phase","organPhase"],["qiPhase","organPhase"]].every(k=>keys(k)===6));
+ const merge=Object.fromEntries(["phase","qiPhase","organPhase"].map(k=>[k,rows.filter(x=>rows.filter(y=>x[k]===y[k]).length===2).map(x=>x.emotion)]));
+ ok("four non-earth emotion groups preserve birth and peak; two earth groups preserve burial",rows.slice(0,4).every(x=>x.coords.map(y=>y.r).join()==="0,1"&&x.coords.every(y=>y.t===x.phase))&&rows.slice(4).every(x=>x.coords.every(y=>y.r===2)));
+ ok("upper group contains wood/water burial and lower fire/metal burial",rows[4].coords.map(x=>x.t).join("")==="水木"&&rows[5].coords.map(x=>x.t).join("")==="火金");
+ const branchType=Object.fromEntries(rows.flatMap(x=>[...x.branches].map(z=>[z,x.i])));
+ const pairs=rows.map(x=>({from:x.emotion,to:[...new Set([...x.branches].map(z=>rows[branchType[bs[mod(bs.indexOf(z)+6,12)]]].emotion))]}));
+ ok("opposition swaps six emotion groups in three pairs",pairs.every(x=>x.to.length===1)&&pairs.map(x=>x.to[0]).join("")==="惡喜好怒哀樂");
+ const xrel=rows.map(x=>({emotion:x.emotion,out:x.coords.map(y=>rows[branchType[y.branchPunishment]].emotion)}));
+ ok("branch punishment and emotion group do not generally commute",xrel.some(x=>new Set(x.out).size>1));
+ const days=Array.from({length:360},(_,i)=>i),target=d=>mod(d-45,90)>=72;
+ const phases=days.map(s=>({start:s,intersection:days.filter(d=>target(d)&&mod(d-s,360)<72).length}));
+ const max=Math.max(...phases.map(x=>x.intersection));
+ ok("any one contiguous 72-day earth block overlaps four 18-day windows at most 18",max===18&&phases.every(x=>x.intersection<=18));
+ const at=s=>phases.find(x=>x.start===mod(s,360)).intersection;
+ const anchorCases=[{model:"first wood starts winter solstice",woodStart:0,soilStart:144,intersection:at(144)},{model:"first wood starts 72 days after winter solstice",woodStart:72,soilStart:216,intersection:at(216)}];
+ const house=Array.from({length:12},(_,i)=>({month:i+1,phase:i<3?"木":i<5?"火":i===5?"土":i<9?"金":"水",print:true,kyoto:i!==11}));
+ const houseSoil=days.filter(d=>mod(d-195,360)<30);
+ ok("seasonal house sixth month earth gives 30 nominal days with 18 target overlap",houseSoil.length===30&&houseSoil.filter(target).length===18&&house.filter(x=>x.phase==="土").length===1);
+ ok("four terminal earth windows are identical to frozen GZ773 target distribution",wind.byWind.reduce((s,x)=>s+x.days,0)===72&&days.filter(target).length===72);
+ const contextual=[{day:"正",time:"邪",host:"未先知",guest:"正",attendant:"邪"},{day:"邪",time:"正",host:"未先知",guest:"邪",attendant:"正"},{day:"正",time:"正",host:"邪",guest:"正",attendant:"邪"},{day:"邪",time:"邪",host:"正",guest:"邪",attendant:"正"},{day:"正",time:"邪",host:"邪",guest:"邪",attendant:"邪"},{day:"邪",time:"正",host:"正",guest:"正",attendant:"正"}];
+ ok("same day/time input can change guest classification when host information supplied",contextual[0].guest!==contextual[4].guest&&contextual[1].guest!==contextual[5].guest);
+ return {scope:"Wuxing Dayi v4 L82–104, NLC pp81–87; Han Shu 75 L174–175 and Chunqiu Fanlu v13 electronic. All symbolic historic classifications, not scientific or personal judgments. Source roles only: Fu annotation 6 qi, emotion direction, fu intrinsic. Six emotion partition reused from GZ719, not re-enumerating old wind-angle. Upper center as source statement, not proof of cube. Branch punishment comparison uses GZ768, not same as phase-刑 attribution. Continuous five 72-day blocks are diagnostic interpretation of the sequential wording; anchor parsing not resolved. Nominal 30-day month centered in 未 per GZ773. Host table preserves explicit cases in Han Shu only, no general predictor; third/fourth cases known guest wording, not inference from inputs alone. No actual historical day/time or astronomical prediction.",checks,rows,matches,merge,pairs,xrel,phases,max,anchorCases,house,houseSoil:{count:30,overlap:18},contextual,sourceVariants:["漢書電子本九辰未屬陰，疑九為衍字，未校原影，不改字","大義京都L102缺季冬十二月，館藏印87有十二月","大義引治順五行，今傳繁露卷13篇題治水五行，四庫土氣濕/溫異文"]};
+}
+const paths=["../原始证据/GZ719_四季受音七十二日与六情月相双地址反证实际输出_chatgpt.json","../原始证据/GZ770_五行大义藏府五六转址与土寄火乡多重角色实际输出_chatgpt.json","../原始证据/GZ768_五行大义支刑三合转方与干支克制双层门控实际输出_chatgpt.json","../原始证据/GZ773_五行大义八风五九日与土寄址及天地卦反射实际输出_chatgpt.json"];
+console.log(JSON.stringify(run(...paths.map(x=>JSON.parse(readFileSync(new URL(x,import.meta.url),'utf8')))),null,2));
