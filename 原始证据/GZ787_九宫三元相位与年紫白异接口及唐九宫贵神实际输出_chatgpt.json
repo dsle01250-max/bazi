@@ -1,0 +1,326 @@
+{
+  "scope": "S2404 electronic text and later Qing rules are separate contracts. 60-year shift is modular equivalent, not an actual chronological correction. Month4 not assumed first month. Tang Huiyao temple fixed gods, color labels, and nine-year planetary sequence separate fields.",
+  "checks": [
+    "male birth and annual purple-white are phase-shifted by 3 for all sampled years",
+    "924 annual matches native male and year-start, different from later birth rule",
+    "one 60-year shift (+60) recovers both 924 birth fields, but not month4",
+    "no common 3-phase choice fits 924 and both later anchors",
+    "monthly 4 appears in month8 if later month convention held",
+    "all later first-month year classes exclude four",
+    "nine named gods and stars unique, colors only seven and phases five",
+    "white color loses 3 distinguishable palace identities",
+    "only Saturn shares direction phase at equal annual index"
+  ],
+  "years": [
+    {
+      "y": 924,
+      "m": 2,
+      "f": 1,
+      "annual": 5,
+      "month1": 2,
+      "yearDifference": 3
+    },
+    {
+      "y": 978,
+      "m": 2,
+      "f": 1,
+      "annual": 5,
+      "month1": 2,
+      "yearDifference": 3
+    },
+    {
+      "y": 982,
+      "m": 7,
+      "f": 5,
+      "annual": 1,
+      "month1": 8,
+      "yearDifference": 3
+    },
+    {
+      "y": 986,
+      "m": 3,
+      "f": 9,
+      "annual": 6,
+      "month1": 5,
+      "yearDifference": 3
+    },
+    {
+      "y": 1444,
+      "m": 4,
+      "f": 8,
+      "annual": 7,
+      "month1": 8,
+      "yearDifference": 3
+    },
+    {
+      "y": 1684,
+      "m": 7,
+      "f": 5,
+      "annual": 1,
+      "month1": 8,
+      "yearDifference": 3
+    }
+  ],
+  "source924": {
+    "y": 924,
+    "m": 5,
+    "f": 7,
+    "yearStart": 5,
+    "monthStart": 4,
+    "dayStart": 2
+  },
+  "epochs": [
+    {
+      "offset": -120,
+      "shiftedM": 5,
+      "shiftedF": 7,
+      "shiftedMonth1": 2
+    },
+    {
+      "offset": -60,
+      "shiftedM": 8,
+      "shiftedF": 4,
+      "shiftedMonth1": 2
+    },
+    {
+      "offset": 0,
+      "shiftedM": 2,
+      "shiftedF": 1,
+      "shiftedMonth1": 2
+    },
+    {
+      "offset": 60,
+      "shiftedM": 5,
+      "shiftedF": 7,
+      "shiftedMonth1": 2
+    },
+    {
+      "offset": 120,
+      "shiftedM": 8,
+      "shiftedF": 4,
+      "shiftedMonth1": 2
+    }
+  ],
+  "phases": [
+    {
+      "delta": 0,
+      "match978": 116,
+      "anchors": [
+        {
+          "y": 924,
+          "match": false
+        },
+        {
+          "y": 982,
+          "match": true
+        },
+        {
+          "y": 986,
+          "match": true
+        }
+      ]
+    },
+    {
+      "delta": 3,
+      "match978": 0,
+      "anchors": [
+        {
+          "y": 924,
+          "match": true
+        },
+        {
+          "y": 982,
+          "match": false
+        },
+        {
+          "y": 986,
+          "match": false
+        }
+      ]
+    },
+    {
+      "delta": 6,
+      "match978": 0,
+      "anchors": [
+        {
+          "y": 924,
+          "match": false
+        },
+        {
+          "y": 982,
+          "match": false
+        },
+        {
+          "y": 986,
+          "match": false
+        }
+      ]
+    }
+  ],
+  "monthly": [
+    {
+      "m": 1,
+      "star": 2
+    },
+    {
+      "m": 2,
+      "star": 1
+    },
+    {
+      "m": 3,
+      "star": 9
+    },
+    {
+      "m": 4,
+      "star": 8
+    },
+    {
+      "m": 5,
+      "star": 7
+    },
+    {
+      "m": 6,
+      "star": 6
+    },
+    {
+      "m": 7,
+      "star": 5
+    },
+    {
+      "m": 8,
+      "star": 4
+    },
+    {
+      "m": 9,
+      "star": 3
+    },
+    {
+      "m": 10,
+      "star": 2
+    },
+    {
+      "m": 11,
+      "star": 1
+    },
+    {
+      "m": 12,
+      "star": 9
+    }
+  ],
+  "typed": [
+    {
+      "n": 1,
+      "color": "白",
+      "god": "太一",
+      "star": "天蓬",
+      "phase": "水",
+      "planet": "罗睺"
+    },
+    {
+      "n": 2,
+      "color": "黑",
+      "god": "摄提",
+      "star": "天芮",
+      "phase": "土",
+      "planet": "土"
+    },
+    {
+      "n": 3,
+      "color": "碧",
+      "god": "轩辕",
+      "star": "天冲",
+      "phase": "木",
+      "planet": "水"
+    },
+    {
+      "n": 4,
+      "color": "绿",
+      "god": "招摇",
+      "star": "天辅",
+      "phase": "木",
+      "planet": "金"
+    },
+    {
+      "n": 5,
+      "color": "黄",
+      "god": "天符",
+      "star": "天禽",
+      "phase": "土",
+      "planet": "日"
+    },
+    {
+      "n": 6,
+      "color": "白",
+      "god": "青龙",
+      "star": "天心",
+      "phase": "金",
+      "planet": "火"
+    },
+    {
+      "n": 7,
+      "color": "赤",
+      "god": "咸池",
+      "star": "天柱",
+      "phase": "金",
+      "planet": "计都"
+    },
+    {
+      "n": 8,
+      "color": "白",
+      "god": "太阴",
+      "star": "天任",
+      "phase": "土",
+      "planet": "月"
+    },
+    {
+      "n": 9,
+      "color": "紫",
+      "god": "天一",
+      "star": "天英",
+      "phase": "火",
+      "planet": "木"
+    }
+  ],
+  "pc": [
+    {
+      "n": 2,
+      "color": "黑",
+      "god": "摄提",
+      "star": "天芮",
+      "phase": "土",
+      "planet": "土"
+    },
+    {
+      "n": 3,
+      "color": "碧",
+      "god": "轩辕",
+      "star": "天冲",
+      "phase": "木",
+      "planet": "水"
+    },
+    {
+      "n": 4,
+      "color": "绿",
+      "god": "招摇",
+      "star": "天辅",
+      "phase": "木",
+      "planet": "金"
+    },
+    {
+      "n": 6,
+      "color": "白",
+      "god": "青龙",
+      "star": "天心",
+      "phase": "金",
+      "planet": "火"
+    },
+    {
+      "n": 9,
+      "color": "紫",
+      "god": "天一",
+      "star": "天英",
+      "phase": "火",
+      "planet": "木"
+    }
+  ]
+}
