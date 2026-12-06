@@ -1,0 +1,314 @@
+{
+  "scope": "1660 secondary transcription relative holdout against frozen GZ628. No absolute epoch validation or original Japanese page. 1866 secondary civil labels without unequal-hour conversion. 1873 modern column Tokyo mean solar time; fixed shift counterfactual on same inputs, not native Tenpo Kyoto apparent time. Winter 1660 next Lichun predicted, not scored.",
+  "checks": [
+    "historical four pre-boundaries and three soil lengths",
+    "all eleven reported branches",
+    "reported relative omitted days",
+    "observed effective spans twelve and eighteen",
+    "1866 transcribed civil offsets",
+    "winter and summer discrepancies exceed nine hours in opposite directions",
+    "summer civil-day label separates operators",
+    "hybrid range exceeds stored Kansei range"
+  ],
+  "failedInitialAssertion": {
+    "condition": "hybridRange > 2 days",
+    "actual": 1.9048611111138598,
+    "pass": false,
+    "replacement": "compare measured ranges; post-hoc descriptive test, not preregistered cutoff"
+  },
+  "constants": {
+    "Y": 3068055,
+    "D": 8400,
+    "U": 67200,
+    "Q": 1022685,
+    "w": 31680,
+    "p": 6480,
+    "base": 3,
+    "nextP": 135,
+    "nextBase": 369,
+    "shift": 12.1747411317
+  },
+  "rows1660": [
+    {
+      "season": "春",
+      "n": 7,
+      "source": {
+        "preObs": 12,
+        "soilObs": 18,
+        "omitObs": [],
+        "branchObs": [
+          4,
+          6,
+          9
+        ]
+      },
+      "integerEighths": [
+        7412235,
+        8230383,
+        9457605
+      ],
+      "days": [
+        110,
+        122,
+        140
+      ],
+      "branch": [
+        4,
+        6,
+        9
+      ],
+      "pre": 12,
+      "soil": 18,
+      "omittedRelative": [],
+      "preEffective": 12,
+      "soilEffective": 18
+    },
+    {
+      "season": "夏",
+      "n": 13,
+      "source": {
+        "preObs": 12,
+        "soilObs": 19,
+        "omitObs": [
+          27
+        ],
+        "branchObs": [
+          7,
+          9,
+          1
+        ]
+      },
+      "integerEighths": [
+        13548345,
+        14366493,
+        15593715
+      ],
+      "days": [
+        201,
+        213,
+        232
+      ],
+      "branch": [
+        7,
+        9,
+        1
+      ],
+      "pre": 12,
+      "soil": 19,
+      "omittedRelative": [
+        27
+      ],
+      "preEffective": 12,
+      "soilEffective": 18
+    },
+    {
+      "season": "秋",
+      "n": 19,
+      "source": {
+        "preObs": 13,
+        "soilObs": 18,
+        "omitObs": [
+          6
+        ],
+        "branchObs": [
+          11,
+          1,
+          4
+        ]
+      },
+      "integerEighths": [
+        19684455,
+        20502603,
+        21729825
+      ],
+      "days": [
+        292,
+        305,
+        323
+      ],
+      "branch": [
+        11,
+        1,
+        4
+      ],
+      "pre": 13,
+      "soil": 18,
+      "omittedRelative": [
+        6
+      ],
+      "preEffective": 12,
+      "soilEffective": 18
+    },
+    {
+      "season": "冬",
+      "n": 25,
+      "source": {
+        "preObs": 12,
+        "soilObs": null,
+        "omitObs": [],
+        "branchObs": [
+          3,
+          5,
+          null
+        ]
+      },
+      "integerEighths": [
+        25820565,
+        26638713,
+        27865935
+      ],
+      "days": [
+        384,
+        396,
+        414
+      ],
+      "branch": [
+        3,
+        5,
+        8
+      ],
+      "pre": 12,
+      "soil": 18,
+      "omittedRelative": [],
+      "preEffective": 12,
+      "soilEffective": 18
+    }
+  ],
+  "omitted": [
+    19,
+    89,
+    158,
+    228,
+    298,
+    367,
+    437,
+    507,
+    576,
+    646,
+    716
+  ],
+  "rows1866": [
+    {
+      "season": "春",
+      "source": [
+        20,
+        3,
+        22,
+        29,
+        30
+      ],
+      "pre": 12,
+      "soil": 19
+    },
+    {
+      "season": "夏",
+      "source": [
+        25,
+        8,
+        28,
+        29,
+        29
+      ],
+      "pre": 12,
+      "soil": 20
+    },
+    {
+      "season": "秋",
+      "source": [
+        30,
+        13,
+        2,
+        30,
+        29
+      ],
+      "pre": 13,
+      "soil": 18
+    },
+    {
+      "season": "冬",
+      "source": [
+        1,
+        13,
+        30,
+        30,
+        30
+      ],
+      "pre": 12,
+      "soil": 17
+    }
+  ],
+  "rows1873": [
+    {
+      "season": "冬",
+      "source": [
+        "1873-01-05T14:19",
+        "1873-01-17T09:04",
+        "1873-02-04T02:09"
+      ],
+      "fixedOffsetDays": 12.1747411317,
+      "angleEntryOffsetDays": 11.78125,
+      "angleMinusFixedHours": -9.443787160736974,
+      "hybridSoilDays": 17.318314423857373,
+      "angleSoilDays": 17.711805555554747,
+      "hybridCivilSpan": 18,
+      "angleCivilSpan": 18,
+      "hybridEntryCoordinate": "1873-01-17T18:30"
+    },
+    {
+      "season": "春",
+      "source": [
+        "1873-04-05T02:31",
+        "1873-04-17T08:26",
+        "1873-05-05T20:48"
+      ],
+      "fixedOffsetDays": 12.1747411317,
+      "angleEntryOffsetDays": 12.246527777781012,
+      "angleMinusFixedHours": 1.7228795060073026,
+      "hybridSoilDays": 18.587064423860284,
+      "angleSoilDays": 18.515277777776646,
+      "hybridCivilSpan": 18,
+      "angleCivilSpan": 18,
+      "hybridEntryCoordinate": "1873-04-17T06:42"
+    },
+    {
+      "season": "夏",
+      "source": [
+        "1873-07-07T12:15",
+        "1873-07-20T02:14",
+        "1873-08-07T21:48"
+      ],
+      "fixedOffsetDays": 12.1747411317,
+      "angleEntryOffsetDays": 12.58263888888905,
+      "angleMinusFixedHours": 9.78954617260024,
+      "hybridSoilDays": 19.223175534971233,
+      "angleSoilDays": 18.815277777779556,
+      "hybridCivilSpan": 19,
+      "angleCivilSpan": 18,
+      "hybridEntryCoordinate": "1873-07-19T16:26"
+    },
+    {
+      "season": "秋",
+      "source": [
+        "1873-10-08T14:42",
+        "1873-10-20T17:00",
+        "1873-11-07T16:57"
+      ],
+      "fixedOffsetDays": 12.1747411317,
+      "angleEntryOffsetDays": 12.095833333332848,
+      "angleMinusFixedHours": -1.8937871607486159,
+      "hybridSoilDays": 17.919008868302626,
+      "angleSoilDays": 17.99791666666715,
+      "hybridCivilSpan": 18,
+      "angleCivilSpan": 18,
+      "hybridEntryCoordinate": "1873-10-20T18:53"
+    }
+  ],
+  "hybridRange": 1.9048611111138598,
+  "kanseiRange": 0.0033333333333338544,
+  "kanseiReuse": {
+    "civil": 74,
+    "continuous": 73.04333333333332,
+    "scaled": 73.0484715910544,
+    "nominal": 72
+  }
+}
