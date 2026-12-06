@@ -1,0 +1,554 @@
+{
+  "scope": "Modern compilation not original manuscripts. Direction pairs compared without conflating separate chapters; geometric reference explicitly the quoted cardinal/diagonal branch grouping. General sequence normalization flagged ambiguous You entry; no independent proof of original reading. Month index labels nominal; no lunar/solar boundary inference. Taibai Jia-day conditional, received Jia-Si typo retained. Historical techniques, no divination accuracy claims.",
+  "checks": [
+    "separate tables 12/8/13 observations",
+    "fixed eight direction projection not universal",
+    "same time different direction across chapters",
+    "wine table one multiple direction time",
+    "geometric direction plus stem reversible; variant five collisions",
+    "wine table has 65 expanded keys no collisions",
+    "eleven unambiguous positions reverse; ambiguous is compatible",
+    "six opposing pairs invariant under reversal",
+    "month general versus month build reflection",
+    "reflection not fixed translation",
+    "different frozen hour generators same ten-class counts",
+    "Taibai received example three hours conditional on Jia day"
+  ],
+  "directions": [
+    {
+      "id": "geometric",
+      "pairs": [
+        {
+          "b": 0,
+          "q": "坎"
+        },
+        {
+          "b": 1,
+          "q": "艮"
+        },
+        {
+          "b": 2,
+          "q": "艮"
+        },
+        {
+          "b": 3,
+          "q": "震"
+        },
+        {
+          "b": 4,
+          "q": "巽"
+        },
+        {
+          "b": 5,
+          "q": "巽"
+        },
+        {
+          "b": 6,
+          "q": "离"
+        },
+        {
+          "b": 7,
+          "q": "坤"
+        },
+        {
+          "b": 8,
+          "q": "坤"
+        },
+        {
+          "b": 9,
+          "q": "兑"
+        },
+        {
+          "b": 10,
+          "q": "乾"
+        },
+        {
+          "b": 11,
+          "q": "乾"
+        }
+      ],
+      "matched": 12,
+      "n": 12,
+      "expanded": 60,
+      "keys": 60,
+      "collisions": []
+    },
+    {
+      "id": "daily_time",
+      "pairs": [
+        {
+          "b": 0,
+          "q": "巽"
+        },
+        {
+          "b": 1,
+          "q": "艮"
+        },
+        {
+          "b": 2,
+          "q": "艮"
+        },
+        {
+          "b": 3,
+          "q": "震"
+        },
+        {
+          "b": 4,
+          "q": "巽"
+        },
+        {
+          "b": 5,
+          "q": "巽"
+        },
+        {
+          "b": 6,
+          "q": "离"
+        },
+        {
+          "b": 7,
+          "q": "坤"
+        },
+        {
+          "b": 8,
+          "q": "坤"
+        },
+        {
+          "b": 9,
+          "q": "兑"
+        },
+        {
+          "b": 10,
+          "q": "乾"
+        },
+        {
+          "b": 11,
+          "q": "坎"
+        }
+      ],
+      "matched": 10,
+      "n": 12,
+      "expanded": 60,
+      "keys": 55,
+      "collisions": [
+        [
+          "0|巽",
+          [
+            0,
+            40
+          ]
+        ],
+        [
+          "4|巽",
+          [
+            4,
+            24
+          ]
+        ],
+        [
+          "2|巽",
+          [
+            12,
+            52
+          ]
+        ],
+        [
+          "6|巽",
+          [
+            16,
+            36
+          ]
+        ],
+        [
+          "8|巽",
+          [
+            28,
+            48
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "eight_trigrams",
+      "pairs": [
+        {
+          "b": 8,
+          "q": "离"
+        },
+        {
+          "b": 7,
+          "q": "坤"
+        },
+        {
+          "b": 5,
+          "q": "兑"
+        },
+        {
+          "b": 11,
+          "q": "乾"
+        },
+        {
+          "b": 1,
+          "q": "坎"
+        },
+        {
+          "b": 3,
+          "q": "艮"
+        },
+        {
+          "b": 6,
+          "q": "震"
+        },
+        {
+          "b": 0,
+          "q": "巽"
+        }
+      ],
+      "matched": 2,
+      "n": 8,
+      "expanded": 40,
+      "keys": 40,
+      "collisions": []
+    },
+    {
+      "id": "wine",
+      "pairs": [
+        {
+          "b": 2,
+          "q": "艮"
+        },
+        {
+          "b": 3,
+          "q": "震"
+        },
+        {
+          "b": 4,
+          "q": "巽"
+        },
+        {
+          "b": 5,
+          "q": "巽"
+        },
+        {
+          "b": 5,
+          "q": "离"
+        },
+        {
+          "b": 6,
+          "q": "离"
+        },
+        {
+          "b": 7,
+          "q": "坤"
+        },
+        {
+          "b": 8,
+          "q": "兑"
+        },
+        {
+          "b": 9,
+          "q": "兑"
+        },
+        {
+          "b": 10,
+          "q": "乾"
+        },
+        {
+          "b": 11,
+          "q": "乾"
+        },
+        {
+          "b": 0,
+          "q": "坎"
+        },
+        {
+          "b": 1,
+          "q": "坎"
+        }
+      ],
+      "matched": 10,
+      "n": 12,
+      "expanded": 65,
+      "keys": 65,
+      "collisions": []
+    }
+  ],
+  "commonAB": [
+    {
+      "b": 7,
+      "q": "坤"
+    },
+    {
+      "b": 0,
+      "q": "巽"
+    }
+  ],
+  "generals": {
+    "observed": [
+      [
+        "天后"
+      ],
+      [
+        "天乙"
+      ],
+      [
+        "腾蛇"
+      ],
+      [
+        "朱雀"
+      ],
+      [
+        "六合"
+      ],
+      [
+        "勾陈"
+      ],
+      [
+        "青龙"
+      ],
+      [
+        "天空"
+      ],
+      [
+        "白虎"
+      ],
+      [
+        "白虎",
+        "太常"
+      ],
+      [
+        "玄武"
+      ],
+      [
+        "太阴"
+      ]
+    ],
+    "forwardNormalized": [
+      "天后",
+      "天乙",
+      "腾蛇",
+      "朱雀",
+      "六合",
+      "勾陈",
+      "青龙",
+      "天空",
+      "白虎",
+      "太常",
+      "玄武",
+      "太阴"
+    ],
+    "reverse": [
+      "太阴",
+      "玄武",
+      "太常",
+      "白虎",
+      "天空",
+      "青龙",
+      "勾陈",
+      "六合",
+      "朱雀",
+      "腾蛇",
+      "天乙",
+      "天后"
+    ],
+    "opp": [
+      [
+        "天后",
+        "青龙"
+      ],
+      [
+        "天乙",
+        "天空"
+      ],
+      [
+        "腾蛇",
+        "白虎"
+      ],
+      [
+        "朱雀",
+        "太常"
+      ],
+      [
+        "六合",
+        "玄武"
+      ],
+      [
+        "勾陈",
+        "太阴"
+      ]
+    ],
+    "oppB": [
+      [
+        "太阴",
+        "勾陈"
+      ],
+      [
+        "玄武",
+        "六合"
+      ],
+      [
+        "太常",
+        "朱雀"
+      ],
+      [
+        "白虎",
+        "腾蛇"
+      ],
+      [
+        "天空",
+        "天乙"
+      ],
+      [
+        "青龙",
+        "天后"
+      ]
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "j": 10,
+      "build": 2,
+      "monthGeneral": "戌",
+      "monthBuild": "寅"
+    },
+    {
+      "month": 2,
+      "j": 9,
+      "build": 3,
+      "monthGeneral": "酉",
+      "monthBuild": "卯"
+    },
+    {
+      "month": 3,
+      "j": 8,
+      "build": 4,
+      "monthGeneral": "申",
+      "monthBuild": "辰"
+    },
+    {
+      "month": 4,
+      "j": 7,
+      "build": 5,
+      "monthGeneral": "未",
+      "monthBuild": "巳"
+    },
+    {
+      "month": 5,
+      "j": 6,
+      "build": 6,
+      "monthGeneral": "午",
+      "monthBuild": "午"
+    },
+    {
+      "month": 6,
+      "j": 5,
+      "build": 7,
+      "monthGeneral": "巳",
+      "monthBuild": "未"
+    },
+    {
+      "month": 7,
+      "j": 4,
+      "build": 8,
+      "monthGeneral": "辰",
+      "monthBuild": "申"
+    },
+    {
+      "month": 8,
+      "j": 3,
+      "build": 9,
+      "monthGeneral": "卯",
+      "monthBuild": "酉"
+    },
+    {
+      "month": 9,
+      "j": 2,
+      "build": 10,
+      "monthGeneral": "寅",
+      "monthBuild": "戌"
+    },
+    {
+      "month": 10,
+      "j": 1,
+      "build": 11,
+      "monthGeneral": "丑",
+      "monthBuild": "亥"
+    },
+    {
+      "month": 11,
+      "j": 0,
+      "build": 0,
+      "monthGeneral": "子",
+      "monthBuild": "子"
+    },
+    {
+      "month": 12,
+      "j": 11,
+      "build": 1,
+      "monthGeneral": "亥",
+      "monthBuild": "丑"
+    }
+  ],
+  "hourClasses": {
+    "hist": [
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ]
+    ],
+    "same": 144,
+    "total": 720,
+    "taibai": [
+      {
+        "branch": "子",
+        "sourceStem": 0,
+        "han": [
+          0
+        ],
+        "tib": [
+          0
+        ]
+      },
+      {
+        "branch": "丑",
+        "sourceStem": 1,
+        "han": [
+          1
+        ],
+        "tib": [
+          3
+        ]
+      },
+      {
+        "branch": "寅",
+        "sourceStem": 2,
+        "han": [
+          2
+        ],
+        "tib": [
+          4
+        ]
+      }
+    ]
+  }
+}
