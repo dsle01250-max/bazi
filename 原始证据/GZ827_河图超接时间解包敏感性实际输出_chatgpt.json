@@ -1,0 +1,102 @@
+{
+  "scope": "conditional chronological interpretation sensitivity; nominal hour center, not native astronomical clock; same-day option, next resulting gate, and strict following civil day; signed literal backward is countermodel; source day and hour strings preserved in companion experiment",
+  "summary": {
+    "includeCivil": {
+      "n": 1728,
+      "tb": {
+        "min": -0.9166666666666666,
+        "max": 18.916666666666668,
+        "beforeJie": 11,
+        "atOrAfterMid": 156,
+        "atOrAfterNextJie": 0
+      },
+      "xy": {
+        "min": -0.9166666666666666,
+        "max": 19.75,
+        "beforeJie": 11,
+        "atOrAfterMid": 180,
+        "atOrAfterNextJie": 0
+      },
+      "signed": {
+        "min": -8.166666666666666,
+        "max": 14.833333333333334,
+        "beforeJie": 485,
+        "atOrAfterMid": 0,
+        "atOrAfterNextJie": 0
+      },
+      "diff": 576
+    },
+    "nextGate": {
+      "n": 1728,
+      "tb": {
+        "min": 0,
+        "max": 18.916666666666668,
+        "beforeJie": 0,
+        "atOrAfterMid": 156,
+        "atOrAfterNextJie": 0
+      },
+      "xy": {
+        "min": 0,
+        "max": 19.75,
+        "beforeJie": 0,
+        "atOrAfterMid": 180,
+        "atOrAfterNextJie": 0
+      },
+      "signed": {
+        "min": -8.166666666666666,
+        "max": 14.833333333333334,
+        "beforeJie": 485,
+        "atOrAfterMid": 0,
+        "atOrAfterNextJie": 0
+      },
+      "diff": 576
+    },
+    "strictDay": {
+      "n": 1728,
+      "tb": {
+        "min": 0.08333333333333337,
+        "max": 19.916666666666668,
+        "beforeJie": 0,
+        "atOrAfterMid": 242,
+        "atOrAfterNextJie": 0
+      },
+      "xy": {
+        "min": 0.08333333333333337,
+        "max": 20.75,
+        "beforeJie": 0,
+        "atOrAfterMid": 266,
+        "atOrAfterNextJie": 0
+      },
+      "signed": {
+        "min": -8.166666666666666,
+        "max": 14.833333333333334,
+        "beforeJie": 485,
+        "atOrAfterMid": 0,
+        "atOrAfterNextJie": 0
+      },
+      "diff": 576
+    }
+  },
+  "example": {
+    "source": "Xunyuan hypothetical 嘉庆庚午正月初一丙辰立春",
+    "anchorDay": 0,
+    "firstHai": 7,
+    "inclusiveForwardSix": 12,
+    "tbReverseAddress": "午",
+    "tbForwardLift": 14,
+    "xyOutput": "戊辰日癸亥时",
+    "verified": "given 丙辰+12=戊辰; 戊日 starts 壬子, 亥=癸亥; source example not confirmed actual calendar"
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
