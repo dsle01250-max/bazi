@@ -1,0 +1,467 @@
+{
+  "scope": "Conditional graph joins, not historical causal physics or proof of a hidden calendar. Four-season cycle uses one explicitly labeled inferred Kun-to-metal edge and association of gen/kun with chou/wei, not identity. Nominal year 360 starts spring; stem date selector is only one interpretation of Zhu Xi's ten-stem count, not his documented method. Half-year soil dates are a conditional application of 18-day windows, not in Yi Seo.",
+  "checks": [
+    "four typed seasonal edges",
+    "one central category permits 16 connections including 12 spurious",
+    "single binary field allows 8 connections including 4 spurious",
+    "two independent bits or full soil address exactly preserve edges",
+    "all ten stem phases have equal 72-day total",
+    "best overlap 16, worst 8",
+    "each phase repeats same count every season",
+    "two principal half-year gates cover 36 of the 72 seasonal soil dates",
+    "generation relation not identical to co-residence in Yi Seo"
+  ],
+  "edges": [
+    {
+      "from": "木",
+      "via": "辰",
+      "to": "火",
+      "status": "explicit L449–451/495"
+    },
+    {
+      "from": "火",
+      "via": "未",
+      "to": "金",
+      "status": "火→坤 explicit L451–457; 坤→金 inferred L459/478 and ordinary seasonal succession"
+    },
+    {
+      "from": "金",
+      "via": "戌",
+      "to": "水",
+      "status": "explicit L495"
+    },
+    {
+      "from": "水",
+      "via": "丑",
+      "to": "木",
+      "status": "水→艮→木 explicit L449; 丑 as anchor association L466/468, not identical"
+    }
+  ],
+  "projections": [
+    {
+      "fields": [],
+      "keys": 1,
+      "edges": [
+        "木木",
+        "木水",
+        "木火",
+        "木金",
+        "水木",
+        "水水",
+        "水火",
+        "水金",
+        "火木",
+        "火水",
+        "火火",
+        "火金",
+        "金木",
+        "金水",
+        "金火",
+        "金金"
+      ],
+      "spurious": [
+        "木木",
+        "木水",
+        "木金",
+        "水水",
+        "水火",
+        "水金",
+        "火木",
+        "火水",
+        "火火",
+        "金木",
+        "金火",
+        "金金"
+      ]
+    },
+    {
+      "fields": [
+        "anchor"
+      ],
+      "keys": 2,
+      "edges": [
+        "木木",
+        "木火",
+        "水木",
+        "水火",
+        "火水",
+        "火金",
+        "金水",
+        "金金"
+      ],
+      "spurious": [
+        "木木",
+        "水火",
+        "火水",
+        "金金"
+      ]
+    },
+    {
+      "fields": [
+        "governing"
+      ],
+      "keys": 2,
+      "edges": [
+        "木火",
+        "木金",
+        "水木",
+        "水水",
+        "火火",
+        "火金",
+        "金木",
+        "金水"
+      ],
+      "spurious": [
+        "木金",
+        "水水",
+        "火火",
+        "金木"
+      ]
+    },
+    {
+      "fields": [
+        "role"
+      ],
+      "keys": 2,
+      "edges": [
+        "木水",
+        "木火",
+        "水木",
+        "水金",
+        "火木",
+        "火金",
+        "金水",
+        "金火"
+      ],
+      "spurious": [
+        "木水",
+        "水金",
+        "火木",
+        "金火"
+      ]
+    },
+    {
+      "fields": [
+        "anchor",
+        "governing"
+      ],
+      "keys": 4,
+      "edges": [
+        "木火",
+        "水木",
+        "火金",
+        "金水"
+      ],
+      "spurious": []
+    },
+    {
+      "fields": [
+        "anchor",
+        "role"
+      ],
+      "keys": 4,
+      "edges": [
+        "木火",
+        "水木",
+        "火金",
+        "金水"
+      ],
+      "spurious": []
+    },
+    {
+      "fields": [
+        "governing",
+        "role"
+      ],
+      "keys": 4,
+      "edges": [
+        "木火",
+        "水木",
+        "火金",
+        "金水"
+      ],
+      "spurious": []
+    },
+    {
+      "fields": [
+        "soil"
+      ],
+      "keys": 4,
+      "edges": [
+        "木火",
+        "水木",
+        "火金",
+        "金水"
+      ],
+      "spurious": []
+    }
+  ],
+  "stem": [
+    {
+      "offset": 0,
+      "pred": 72,
+      "overlap": 16,
+      "fp": 56,
+      "fn": 56,
+      "seasonOverlap": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "offset": 1,
+      "pred": 72,
+      "overlap": 16,
+      "fp": 56,
+      "fn": 56,
+      "seasonOverlap": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "offset": 2,
+      "pred": 72,
+      "overlap": 16,
+      "fp": 56,
+      "fn": 56,
+      "seasonOverlap": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "offset": 3,
+      "pred": 72,
+      "overlap": 12,
+      "fp": 60,
+      "fn": 60,
+      "seasonOverlap": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "offset": 4,
+      "pred": 72,
+      "overlap": 8,
+      "fp": 64,
+      "fn": 64,
+      "seasonOverlap": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "offset": 5,
+      "pred": 72,
+      "overlap": 12,
+      "fp": 60,
+      "fn": 60,
+      "seasonOverlap": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "offset": 6,
+      "pred": 72,
+      "overlap": 16,
+      "fp": 56,
+      "fn": 56,
+      "seasonOverlap": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "offset": 7,
+      "pred": 72,
+      "overlap": 16,
+      "fp": 56,
+      "fn": 56,
+      "seasonOverlap": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "offset": 8,
+      "pred": 72,
+      "overlap": 16,
+      "fp": 56,
+      "fn": 56,
+      "seasonOverlap": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "offset": 9,
+      "pred": 72,
+      "overlap": 16,
+      "fp": 56,
+      "fn": 56,
+      "seasonOverlap": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "boundary": [
+    {
+      "boundary": 0,
+      "from": "水",
+      "to": "木",
+      "via": "丑",
+      "halfYearChange": true,
+      "soilDays": [
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359
+      ]
+    },
+    {
+      "boundary": 90,
+      "from": "木",
+      "to": "火",
+      "via": "辰",
+      "halfYearChange": false,
+      "soilDays": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "boundary": 180,
+      "from": "火",
+      "to": "金",
+      "via": "未",
+      "halfYearChange": true,
+      "soilDays": [
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ]
+    },
+    {
+      "boundary": 270,
+      "from": "金",
+      "to": "水",
+      "via": "戌",
+      "halfYearChange": false,
+      "soilDays": [
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "source": "翼玄4 L38",
+      "generation": [
+        "水"
+      ],
+      "use": [
+        "火"
+      ]
+    },
+    {
+      "source": "弘道 L449/451/476/497–502",
+      "generation": [
+        "水",
+        "火"
+      ],
+      "use": null,
+      "coResidenceRequired": [
+        "水"
+      ],
+      "coResidenceOptional": [
+        "火"
+      ]
+    }
+  ],
+  "oldCandidates": "588"
+}
