@@ -1,0 +1,616 @@
+{
+  "scope": "Gui-jing source lookup and Wu-xing-shu four-earth life cycle in Wuxing Dayi; 60-pillar joint lookup is a counterfactual diagnostic, not an ancient pairing rule; xun central movement generalized in GZ766; Korean Yi Seo late text compared structurally, not evidence for Sui provenance or time weights. Binary partition coding modern.",
+  "checks": [
+    "source phase to four-earth is injective, collapsed soil not",
+    "source branches are crown then office of corresponding earth in frozen four-earth lifecycle",
+    "joint source lookup 32, agreement 8, conflict 24",
+    "missing input cases preserved",
+    "two full same-source central pairs, four partial",
+    "all fixed central stem pairs have undefined Gui-jing stem source",
+    "three binary partitions balanced and pairwise orthogonal",
+    "role equals xor of anchor and governing",
+    "primary corner role agrees with yin soil of frozen human-element table"
+  ],
+  "rows": [
+    {
+      "phase": "木",
+      "ss": "甲乙",
+      "bs": "寅卯",
+      "soil": "辰",
+      "sourceStages": [
+        "冠带",
+        "临官"
+      ],
+      "grave": "水",
+      "stem": "戊",
+      "anchor": 0,
+      "governing": 0,
+      "role": 0
+    },
+    {
+      "phase": "火",
+      "ss": "丙丁",
+      "bs": "巳午",
+      "soil": "未",
+      "sourceStages": [
+        "冠带",
+        "临官"
+      ],
+      "grave": "木",
+      "stem": "己",
+      "anchor": 1,
+      "governing": 0,
+      "role": 1
+    },
+    {
+      "phase": "金",
+      "ss": "庚辛",
+      "bs": "申酉",
+      "soil": "戌",
+      "sourceStages": [
+        "冠带",
+        "临官"
+      ],
+      "grave": "火",
+      "stem": "戊",
+      "anchor": 1,
+      "governing": 1,
+      "role": 0
+    },
+    {
+      "phase": "水",
+      "ss": "壬癸",
+      "bs": "亥子",
+      "soil": "丑",
+      "sourceStages": [
+        "冠带",
+        "临官"
+      ],
+      "grave": "金",
+      "stem": "己",
+      "anchor": 0,
+      "governing": 1,
+      "role": 1
+    }
+  ],
+  "pillars": [
+    {
+      "i": 0,
+      "stem": "甲",
+      "branch": "子",
+      "s": "辰",
+      "z": "丑",
+      "kind": "conflict"
+    },
+    {
+      "i": 1,
+      "stem": "乙",
+      "branch": "丑",
+      "s": "辰",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 2,
+      "stem": "丙",
+      "branch": "寅",
+      "s": "未",
+      "z": "辰",
+      "kind": "conflict"
+    },
+    {
+      "i": 3,
+      "stem": "丁",
+      "branch": "卯",
+      "s": "未",
+      "z": "辰",
+      "kind": "conflict"
+    },
+    {
+      "i": 4,
+      "stem": "戊",
+      "branch": "辰",
+      "s": null,
+      "z": null,
+      "kind": "neither"
+    },
+    {
+      "i": 5,
+      "stem": "己",
+      "branch": "巳",
+      "s": null,
+      "z": "未",
+      "kind": "branch_only"
+    },
+    {
+      "i": 6,
+      "stem": "庚",
+      "branch": "午",
+      "s": "戌",
+      "z": "未",
+      "kind": "conflict"
+    },
+    {
+      "i": 7,
+      "stem": "辛",
+      "branch": "未",
+      "s": "戌",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 8,
+      "stem": "壬",
+      "branch": "申",
+      "s": "丑",
+      "z": "戌",
+      "kind": "conflict"
+    },
+    {
+      "i": 9,
+      "stem": "癸",
+      "branch": "酉",
+      "s": "丑",
+      "z": "戌",
+      "kind": "conflict"
+    },
+    {
+      "i": 10,
+      "stem": "甲",
+      "branch": "戌",
+      "s": "辰",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 11,
+      "stem": "乙",
+      "branch": "亥",
+      "s": "辰",
+      "z": "丑",
+      "kind": "conflict"
+    },
+    {
+      "i": 12,
+      "stem": "丙",
+      "branch": "子",
+      "s": "未",
+      "z": "丑",
+      "kind": "conflict"
+    },
+    {
+      "i": 13,
+      "stem": "丁",
+      "branch": "丑",
+      "s": "未",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 14,
+      "stem": "戊",
+      "branch": "寅",
+      "s": null,
+      "z": "辰",
+      "kind": "branch_only"
+    },
+    {
+      "i": 15,
+      "stem": "己",
+      "branch": "卯",
+      "s": null,
+      "z": "辰",
+      "kind": "branch_only"
+    },
+    {
+      "i": 16,
+      "stem": "庚",
+      "branch": "辰",
+      "s": "戌",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 17,
+      "stem": "辛",
+      "branch": "巳",
+      "s": "戌",
+      "z": "未",
+      "kind": "conflict"
+    },
+    {
+      "i": 18,
+      "stem": "壬",
+      "branch": "午",
+      "s": "丑",
+      "z": "未",
+      "kind": "conflict"
+    },
+    {
+      "i": 19,
+      "stem": "癸",
+      "branch": "未",
+      "s": "丑",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 20,
+      "stem": "甲",
+      "branch": "申",
+      "s": "辰",
+      "z": "戌",
+      "kind": "conflict"
+    },
+    {
+      "i": 21,
+      "stem": "乙",
+      "branch": "酉",
+      "s": "辰",
+      "z": "戌",
+      "kind": "conflict"
+    },
+    {
+      "i": 22,
+      "stem": "丙",
+      "branch": "戌",
+      "s": "未",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 23,
+      "stem": "丁",
+      "branch": "亥",
+      "s": "未",
+      "z": "丑",
+      "kind": "conflict"
+    },
+    {
+      "i": 24,
+      "stem": "戊",
+      "branch": "子",
+      "s": null,
+      "z": "丑",
+      "kind": "branch_only"
+    },
+    {
+      "i": 25,
+      "stem": "己",
+      "branch": "丑",
+      "s": null,
+      "z": null,
+      "kind": "neither"
+    },
+    {
+      "i": 26,
+      "stem": "庚",
+      "branch": "寅",
+      "s": "戌",
+      "z": "辰",
+      "kind": "conflict"
+    },
+    {
+      "i": 27,
+      "stem": "辛",
+      "branch": "卯",
+      "s": "戌",
+      "z": "辰",
+      "kind": "conflict"
+    },
+    {
+      "i": 28,
+      "stem": "壬",
+      "branch": "辰",
+      "s": "丑",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 29,
+      "stem": "癸",
+      "branch": "巳",
+      "s": "丑",
+      "z": "未",
+      "kind": "conflict"
+    },
+    {
+      "i": 30,
+      "stem": "甲",
+      "branch": "午",
+      "s": "辰",
+      "z": "未",
+      "kind": "conflict"
+    },
+    {
+      "i": 31,
+      "stem": "乙",
+      "branch": "未",
+      "s": "辰",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 32,
+      "stem": "丙",
+      "branch": "申",
+      "s": "未",
+      "z": "戌",
+      "kind": "conflict"
+    },
+    {
+      "i": 33,
+      "stem": "丁",
+      "branch": "酉",
+      "s": "未",
+      "z": "戌",
+      "kind": "conflict"
+    },
+    {
+      "i": 34,
+      "stem": "戊",
+      "branch": "戌",
+      "s": null,
+      "z": null,
+      "kind": "neither"
+    },
+    {
+      "i": 35,
+      "stem": "己",
+      "branch": "亥",
+      "s": null,
+      "z": "丑",
+      "kind": "branch_only"
+    },
+    {
+      "i": 36,
+      "stem": "庚",
+      "branch": "子",
+      "s": "戌",
+      "z": "丑",
+      "kind": "conflict"
+    },
+    {
+      "i": 37,
+      "stem": "辛",
+      "branch": "丑",
+      "s": "戌",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 38,
+      "stem": "壬",
+      "branch": "寅",
+      "s": "丑",
+      "z": "辰",
+      "kind": "conflict"
+    },
+    {
+      "i": 39,
+      "stem": "癸",
+      "branch": "卯",
+      "s": "丑",
+      "z": "辰",
+      "kind": "conflict"
+    },
+    {
+      "i": 40,
+      "stem": "甲",
+      "branch": "辰",
+      "s": "辰",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 41,
+      "stem": "乙",
+      "branch": "巳",
+      "s": "辰",
+      "z": "未",
+      "kind": "conflict"
+    },
+    {
+      "i": 42,
+      "stem": "丙",
+      "branch": "午",
+      "s": "未",
+      "z": "未",
+      "kind": "agree"
+    },
+    {
+      "i": 43,
+      "stem": "丁",
+      "branch": "未",
+      "s": "未",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 44,
+      "stem": "戊",
+      "branch": "申",
+      "s": null,
+      "z": "戌",
+      "kind": "branch_only"
+    },
+    {
+      "i": 45,
+      "stem": "己",
+      "branch": "酉",
+      "s": null,
+      "z": "戌",
+      "kind": "branch_only"
+    },
+    {
+      "i": 46,
+      "stem": "庚",
+      "branch": "戌",
+      "s": "戌",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 47,
+      "stem": "辛",
+      "branch": "亥",
+      "s": "戌",
+      "z": "丑",
+      "kind": "conflict"
+    },
+    {
+      "i": 48,
+      "stem": "壬",
+      "branch": "子",
+      "s": "丑",
+      "z": "丑",
+      "kind": "agree"
+    },
+    {
+      "i": 49,
+      "stem": "癸",
+      "branch": "丑",
+      "s": "丑",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 50,
+      "stem": "甲",
+      "branch": "寅",
+      "s": "辰",
+      "z": "辰",
+      "kind": "agree"
+    },
+    {
+      "i": 51,
+      "stem": "乙",
+      "branch": "卯",
+      "s": "辰",
+      "z": "辰",
+      "kind": "agree"
+    },
+    {
+      "i": 52,
+      "stem": "丙",
+      "branch": "辰",
+      "s": "未",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 53,
+      "stem": "丁",
+      "branch": "巳",
+      "s": "未",
+      "z": "未",
+      "kind": "agree"
+    },
+    {
+      "i": 54,
+      "stem": "戊",
+      "branch": "午",
+      "s": null,
+      "z": "未",
+      "kind": "branch_only"
+    },
+    {
+      "i": 55,
+      "stem": "己",
+      "branch": "未",
+      "s": null,
+      "z": null,
+      "kind": "neither"
+    },
+    {
+      "i": 56,
+      "stem": "庚",
+      "branch": "申",
+      "s": "戌",
+      "z": "戌",
+      "kind": "agree"
+    },
+    {
+      "i": 57,
+      "stem": "辛",
+      "branch": "酉",
+      "s": "戌",
+      "z": "戌",
+      "kind": "agree"
+    },
+    {
+      "i": 58,
+      "stem": "壬",
+      "branch": "戌",
+      "s": "丑",
+      "z": null,
+      "kind": "stem_only"
+    },
+    {
+      "i": 59,
+      "stem": "癸",
+      "branch": "亥",
+      "s": "丑",
+      "z": "丑",
+      "kind": "agree"
+    }
+  ],
+  "counts": {
+    "agree": 8,
+    "conflict": 24,
+    "stem_only": 16,
+    "branch_only": 8,
+    "neither": 4
+  },
+  "center": [
+    {
+      "start": "甲子",
+      "center": "辰巳",
+      "outputs": [
+        null,
+        "未"
+      ]
+    },
+    {
+      "start": "甲戌",
+      "center": "寅卯",
+      "outputs": [
+        "辰",
+        "辰"
+      ]
+    },
+    {
+      "start": "甲申",
+      "center": "子丑",
+      "outputs": [
+        "丑",
+        null
+      ]
+    },
+    {
+      "start": "甲午",
+      "center": "戌亥",
+      "outputs": [
+        null,
+        "丑"
+      ]
+    },
+    {
+      "start": "甲辰",
+      "center": "申酉",
+      "outputs": [
+        "戌",
+        "戌"
+      ]
+    },
+    {
+      "start": "甲寅",
+      "center": "午未",
+      "outputs": [
+        "未",
+        null
+      ]
+    }
+  ],
+  "oldCandidates": "588"
+}
