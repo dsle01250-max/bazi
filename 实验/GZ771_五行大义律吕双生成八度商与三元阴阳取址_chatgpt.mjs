@@ -1,0 +1,32 @@
+import {readFileSync} from 'node:fs';
+function run(old,comb){
+ const checks=[],ok=(name,v)=>{if(!v)throw Error(name);checks.push(name)},mod=(n,k)=>(n%k+k)%k,bs=[..."子丑寅卯辰巳午未申酉戌亥"];
+ const name=["黃鐘","林鐘","大蔟","南呂","姑洗","應鐘","蕤賓","大呂","夷則","夾鐘","無射","中呂"],z=[0,7,2,9,4,11,6,1,8,3,10,5],star=["星紀","鶉火","諏訾","壽星","大梁","折木","鶉首","玄枵","鶉尾","降婁","大火","實沈"],w=[81,54,72,48,64,42,56,76,51,68,45,60],hn=w.map((x,i)=>i===6?57:x);
+ const first=[2,4,2,4,2,4,4,2,4,2,4],alt=[2,4,2,4,2,4,2,4,2,4,2],exact=mult=>{let n=81,d=1;return [81,...mult.map(v=>{n*=v;d*=3;return n/d})]};
+ const A=exact(first),B=exact(alt),brMap=Object.fromEntries(comb.months.map(x=>[x.build,x]));
+ const rows=name.map((n,i)=>({i,name:n,branch:bs[z[i]],z:z[i],month:mod(z[i]-2,12)+1,star:star[i],starBranch:brMap[bs[z[i]]].conjunction,priorStar:brMap[bs[z[i]]].name.replace("析","折"),line:Math.floor(i/2)+1,yin:i%2===1,source:w[i],huainan:hn[i],exact:A[i],alternate:B[i],ratio:A[i]/B[i],sourceResidual:w[i]-A[i]}));
+ ok("generation order is +7 mod12 and all twelve unique",rows.every(x=>x.z===mod(7*x.i,12))&&new Set(z).size===12);
+ ok("all twelve source star labels agree with frozen conjunction mapping",rows.every(x=>x.star===x.priorStar&&bs[mod(1-x.z,12)]===x.starBranch));
+ const pairs=rows.filter(x=>!x.yin).map(x=>({line:x.line,husband:x.name,wife:rows[x.i+1].name,branchPair:x.branch+rows[x.i+1].branch,multiplier:first[x.i],alternateMultiplier:alt[x.i],monthStep:mod(rows[x.i+1].z-x.z,12)}));
+ ok("six same-line spouses all plus seven months",pairs.length===6&&pairs.every(x=>x.monthStep===7));
+ const parents=rows.filter(x=>x.yin&&x.i<11).map(x=>({from:x.name,to:rows[x.i+1].name,lineFrom:x.line,lineTo:rows[x.i+1].line}));
+ ok("five mother-child edges cross to next line",parents.length===5&&parents.every(x=>x.lineTo===x.lineFrom+1));
+ ok("two source generation operations differ on five edges but octave-related on all nodes",first.filter((x,i)=>x!==alt[i]).length===5&&rows.every(x=>Math.abs(x.ratio-([7,9,11].includes(x.i)?2:1))<1e-9));
+ const methods={floor:Math.floor,nearest:Math.round,ceil:Math.ceil};
+ const candidates=Object.entries(methods).flatMap(([method,f])=>["exact_then_round","round_each_step"].map(mode=>{let q=[81];for(let i=0;i<first.length;i++)q.push(mode==="exact_then_round"?f(A[i+1]):f(q[i]*first[i]/3));return{method,mode,values:q,dayiScore:q.filter((x,i)=>x===w[i]).length,huainanScore:q.filter((x,i)=>x===hn[i]).length}}));
+ ok("no single standard integer rounding rule recovers all twelve Dayi or Huainan values",candidates.every(x=>x.dayiScore<12&&x.huainanScore<12));
+ ok("source alternate R is not identical to quoted Huainan table",w.filter((v,i)=>v!==hn[i]).length===1&&w[6]===56&&hn[6]===57);
+ const expected=81*524288/531441,close=A[11]*4/3;
+ ok("hypothetical twelfth step does not close and exact comma ratio agrees",Math.abs(close-expected)<1e-9&&close<81);
+ const roles=["宮","徵","商","羽","角","變宮","變徵"],first7=rows.slice(0,7).map((x,i)=>({name:x.name,z:x.z,role:roles[i],sevenBeginnings:["天","地","人","秋","春","冬","夏"][i]}));
+ const base0=old.rotation.find(x=>x.b===0);
+ ok("five primary roles agree with frozen GZ742 Huangzhong rotation",base0.tones.every(x=>first7.some(y=>y.z===old.rotation.find(z=>z.base===x.pipe).b&&y.role===x.role.replace("徴","徵"))));
+ const three=[{role:"天",dynasty:"周",calendarBranch:"子",cal:0,actual:0,pipe:"黃鐘",l:9,pairedLine:"初九",hanLine:"初九"},{role:"地",dynasty:"殷",calendarBranch:"丑",cal:1,actual:7,pipe:"林鐘",l:6,pairedLine:"初六",hanLine:"初六"},{role:"人",dynasty:"夏",calendarBranch:"寅",cal:2,actual:2,pipe:"大蔟",l:8,pairedLine:"九二",hanLine:"九三"}];
+ ok("three origins use self for Yang, opposition for Yin, one source role mismatch",three.every(x=>x.actual===mod(x.cal+(x.cal%2)*6,12)&&name[z.indexOf(x.actual)]===x.pipe)&&three.filter(x=>x.pairedLine!==x.hanLine).length===1);
+ const inclusive=(start,end)=>mod(end-start,12)+1,monthCount={citedStart:12,huangzhongMonth:rows[0].month,linzhongMonth:rows[1].month,citedInclusive:inclusive(12,6),actualInclusive:inclusive(rows[0].month,rows[1].month)};
+ ok("seven tones and cited month count not same as native Huangzhong month inclusive count",monthCount.citedInclusive===7&&monthCount.actualInclusive===8);
+ const colors=[{dynasty:"周",element:"木",child:"火",color:"赤",direction:"左"},{dynasty:"殷",element:"水",mother:"金",color:"白",direction:"右"},{dynasty:"夏",element:"金",child:"水",color:"黑",direction:"左"}];
+ return{scope:"Wuxing Dayi v4 L7–38; NLC scan pp65–70. Generation address and spouse/child relation distinct from pitch length; arithmetic model follows explicit 2/3 and 4/3 only. Octave quotient conditional, not claim author explicitly defined octave normalization at this point. Text variant Huainan 57 vs Dayi 56 is from electronic independent title, not early manuscript; exact closure step hypothetical, not asserted source. GZ742 rotation and GZ767 monthly conjunction read-only. Three-origin source claims are historic textual schemes, not dates or actual dynasty practices. No real ephemeris.",checks,rows,pairs,parents,first,alt,candidates,close:{hypothetical:close,delta:close-81,lengthRatio:524288/531441,frequencyRatio:531441/524288,cents:1200*Math.log2(531441/524288)},first7,three,colors,monthCount,clocks:[{system:"遁甲",anchor:"二至後甲己日夜半甲子",span:180,unit:"日",double:360},{system:"太一",anchor:"甲子",span:360,unit:"年",parts:6},{system:"九宮",anchor:"己亥",span:300,unit:"年",parts:5,subCycle:9}],sourceInconsistency:{first:"蕤賓上生大呂",second:"蕤賓九四下生大呂六四",huainan:"蕤賓五十七",dayi:"蕤賓五十六",three:"大蔟九二 vs 正月乾之九三",seven:"自十二月至六月 vs 黄鐘十一月建"}};
+}
+const paths=["../原始证据/GZ742_京房六十律三百六十六日与中央土宫声双址反证实际输出_chatgpt.json","../原始证据/GZ767_五行大义六合逆行与五合五离德门控实际输出_chatgpt.json"];
+console.log(JSON.stringify(run(...paths.map(x=>JSON.parse(readFileSync(new URL(x,import.meta.url),'utf8')))),null,2));

@@ -1,0 +1,618 @@
+{
+  "scope": "Wuxing Dayi v4 L7–38; NLC scan pp65–70. Generation address and spouse/child relation distinct from pitch length; arithmetic model follows explicit 2/3 and 4/3 only. Octave quotient conditional, not claim author explicitly defined octave normalization at this point. Text variant Huainan 57 vs Dayi 56 is from electronic independent title, not early manuscript; exact closure step hypothetical, not asserted source. GZ742 rotation and GZ767 monthly conjunction read-only. Three-origin source claims are historic textual schemes, not dates or actual dynasty practices. No real ephemeris.",
+  "checks": [
+    "generation order is +7 mod12 and all twelve unique",
+    "all twelve source star labels agree with frozen conjunction mapping",
+    "six same-line spouses all plus seven months",
+    "five mother-child edges cross to next line",
+    "two source generation operations differ on five edges but octave-related on all nodes",
+    "no single standard integer rounding rule recovers all twelve Dayi or Huainan values",
+    "source alternate R is not identical to quoted Huainan table",
+    "hypothetical twelfth step does not close and exact comma ratio agrees",
+    "five primary roles agree with frozen GZ742 Huangzhong rotation",
+    "three origins use self for Yang, opposition for Yin, one source role mismatch",
+    "seven tones and cited month count not same as native Huangzhong month inclusive count"
+  ],
+  "rows": [
+    {
+      "i": 0,
+      "name": "黃鐘",
+      "branch": "子",
+      "z": 0,
+      "month": 11,
+      "star": "星紀",
+      "starBranch": "丑",
+      "priorStar": "星紀",
+      "line": 1,
+      "yin": false,
+      "source": 81,
+      "huainan": 81,
+      "exact": 81,
+      "alternate": 81,
+      "ratio": 1,
+      "sourceResidual": 0
+    },
+    {
+      "i": 1,
+      "name": "林鐘",
+      "branch": "未",
+      "z": 7,
+      "month": 6,
+      "star": "鶉火",
+      "starBranch": "午",
+      "priorStar": "鶉火",
+      "line": 1,
+      "yin": true,
+      "source": 54,
+      "huainan": 54,
+      "exact": 54,
+      "alternate": 54,
+      "ratio": 1,
+      "sourceResidual": 0
+    },
+    {
+      "i": 2,
+      "name": "大蔟",
+      "branch": "寅",
+      "z": 2,
+      "month": 1,
+      "star": "諏訾",
+      "starBranch": "亥",
+      "priorStar": "諏訾",
+      "line": 2,
+      "yin": false,
+      "source": 72,
+      "huainan": 72,
+      "exact": 72,
+      "alternate": 72,
+      "ratio": 1,
+      "sourceResidual": 0
+    },
+    {
+      "i": 3,
+      "name": "南呂",
+      "branch": "酉",
+      "z": 9,
+      "month": 8,
+      "star": "壽星",
+      "starBranch": "辰",
+      "priorStar": "壽星",
+      "line": 2,
+      "yin": true,
+      "source": 48,
+      "huainan": 48,
+      "exact": 48,
+      "alternate": 48,
+      "ratio": 1,
+      "sourceResidual": 0
+    },
+    {
+      "i": 4,
+      "name": "姑洗",
+      "branch": "辰",
+      "z": 4,
+      "month": 3,
+      "star": "大梁",
+      "starBranch": "酉",
+      "priorStar": "大梁",
+      "line": 3,
+      "yin": false,
+      "source": 64,
+      "huainan": 64,
+      "exact": 64,
+      "alternate": 64,
+      "ratio": 1,
+      "sourceResidual": 0
+    },
+    {
+      "i": 5,
+      "name": "應鐘",
+      "branch": "亥",
+      "z": 11,
+      "month": 10,
+      "star": "折木",
+      "starBranch": "寅",
+      "priorStar": "折木",
+      "line": 3,
+      "yin": true,
+      "source": 42,
+      "huainan": 42,
+      "exact": 42.666666666666664,
+      "alternate": 42.666666666666664,
+      "ratio": 1,
+      "sourceResidual": -0.6666666666666643
+    },
+    {
+      "i": 6,
+      "name": "蕤賓",
+      "branch": "午",
+      "z": 6,
+      "month": 5,
+      "star": "鶉首",
+      "starBranch": "未",
+      "priorStar": "鶉首",
+      "line": 4,
+      "yin": false,
+      "source": 56,
+      "huainan": 57,
+      "exact": 56.888888888888886,
+      "alternate": 56.888888888888886,
+      "ratio": 1,
+      "sourceResidual": -0.8888888888888857
+    },
+    {
+      "i": 7,
+      "name": "大呂",
+      "branch": "丑",
+      "z": 1,
+      "month": 12,
+      "star": "玄枵",
+      "starBranch": "子",
+      "priorStar": "玄枵",
+      "line": 4,
+      "yin": true,
+      "source": 76,
+      "huainan": 76,
+      "exact": 75.85185185185185,
+      "alternate": 37.925925925925924,
+      "ratio": 2,
+      "sourceResidual": 0.14814814814815236
+    },
+    {
+      "i": 8,
+      "name": "夷則",
+      "branch": "申",
+      "z": 8,
+      "month": 7,
+      "star": "鶉尾",
+      "starBranch": "巳",
+      "priorStar": "鶉尾",
+      "line": 5,
+      "yin": false,
+      "source": 51,
+      "huainan": 51,
+      "exact": 50.5679012345679,
+      "alternate": 50.5679012345679,
+      "ratio": 1,
+      "sourceResidual": 0.4320987654321016
+    },
+    {
+      "i": 9,
+      "name": "夾鐘",
+      "branch": "卯",
+      "z": 3,
+      "month": 2,
+      "star": "降婁",
+      "starBranch": "戌",
+      "priorStar": "降婁",
+      "line": 5,
+      "yin": true,
+      "source": 68,
+      "huainan": 68,
+      "exact": 67.42386831275721,
+      "alternate": 33.711934156378604,
+      "ratio": 2,
+      "sourceResidual": 0.5761316872427926
+    },
+    {
+      "i": 10,
+      "name": "無射",
+      "branch": "戌",
+      "z": 10,
+      "month": 9,
+      "star": "大火",
+      "starBranch": "卯",
+      "priorStar": "大火",
+      "line": 6,
+      "yin": false,
+      "source": 45,
+      "huainan": 45,
+      "exact": 44.94924554183813,
+      "alternate": 44.94924554183813,
+      "ratio": 1,
+      "sourceResidual": 0.050754458161868854
+    },
+    {
+      "i": 11,
+      "name": "中呂",
+      "branch": "巳",
+      "z": 5,
+      "month": 4,
+      "star": "實沈",
+      "starBranch": "申",
+      "priorStar": "實沈",
+      "line": 6,
+      "yin": true,
+      "source": 60,
+      "huainan": 60,
+      "exact": 59.93232738911751,
+      "alternate": 29.966163694558755,
+      "ratio": 2,
+      "sourceResidual": 0.06767261088248944
+    }
+  ],
+  "pairs": [
+    {
+      "line": 1,
+      "husband": "黃鐘",
+      "wife": "林鐘",
+      "branchPair": "子未",
+      "multiplier": 2,
+      "alternateMultiplier": 2,
+      "monthStep": 7
+    },
+    {
+      "line": 2,
+      "husband": "大蔟",
+      "wife": "南呂",
+      "branchPair": "寅酉",
+      "multiplier": 2,
+      "alternateMultiplier": 2,
+      "monthStep": 7
+    },
+    {
+      "line": 3,
+      "husband": "姑洗",
+      "wife": "應鐘",
+      "branchPair": "辰亥",
+      "multiplier": 2,
+      "alternateMultiplier": 2,
+      "monthStep": 7
+    },
+    {
+      "line": 4,
+      "husband": "蕤賓",
+      "wife": "大呂",
+      "branchPair": "午丑",
+      "multiplier": 4,
+      "alternateMultiplier": 2,
+      "monthStep": 7
+    },
+    {
+      "line": 5,
+      "husband": "夷則",
+      "wife": "夾鐘",
+      "branchPair": "申卯",
+      "multiplier": 4,
+      "alternateMultiplier": 2,
+      "monthStep": 7
+    },
+    {
+      "line": 6,
+      "husband": "無射",
+      "wife": "中呂",
+      "branchPair": "戌巳",
+      "multiplier": 4,
+      "alternateMultiplier": 2,
+      "monthStep": 7
+    }
+  ],
+  "parents": [
+    {
+      "from": "林鐘",
+      "to": "大蔟",
+      "lineFrom": 1,
+      "lineTo": 2
+    },
+    {
+      "from": "南呂",
+      "to": "姑洗",
+      "lineFrom": 2,
+      "lineTo": 3
+    },
+    {
+      "from": "應鐘",
+      "to": "蕤賓",
+      "lineFrom": 3,
+      "lineTo": 4
+    },
+    {
+      "from": "大呂",
+      "to": "夷則",
+      "lineFrom": 4,
+      "lineTo": 5
+    },
+    {
+      "from": "夾鐘",
+      "to": "無射",
+      "lineFrom": 5,
+      "lineTo": 6
+    }
+  ],
+  "first": [
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    4,
+    2,
+    4,
+    2,
+    4
+  ],
+  "alt": [
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2
+  ],
+  "candidates": [
+    {
+      "method": "floor",
+      "mode": "exact_then_round",
+      "values": [
+        81,
+        54,
+        72,
+        48,
+        64,
+        42,
+        56,
+        75,
+        50,
+        67,
+        44,
+        59
+      ],
+      "dayiScore": 7,
+      "huainanScore": 6
+    },
+    {
+      "method": "floor",
+      "mode": "round_each_step",
+      "values": [
+        81,
+        54,
+        72,
+        48,
+        64,
+        42,
+        56,
+        74,
+        49,
+        65,
+        43,
+        57
+      ],
+      "dayiScore": 7,
+      "huainanScore": 6
+    },
+    {
+      "method": "nearest",
+      "mode": "exact_then_round",
+      "values": [
+        81,
+        54,
+        72,
+        48,
+        64,
+        43,
+        57,
+        76,
+        51,
+        67,
+        45,
+        60
+      ],
+      "dayiScore": 9,
+      "huainanScore": 10
+    },
+    {
+      "method": "nearest",
+      "mode": "round_each_step",
+      "values": [
+        81,
+        54,
+        72,
+        48,
+        64,
+        43,
+        57,
+        76,
+        51,
+        68,
+        45,
+        60
+      ],
+      "dayiScore": 10,
+      "huainanScore": 11
+    },
+    {
+      "method": "ceil",
+      "mode": "exact_then_round",
+      "values": [
+        81,
+        54,
+        72,
+        48,
+        64,
+        43,
+        57,
+        76,
+        51,
+        68,
+        45,
+        60
+      ],
+      "dayiScore": 10,
+      "huainanScore": 11
+    },
+    {
+      "method": "ceil",
+      "mode": "round_each_step",
+      "values": [
+        81,
+        54,
+        72,
+        48,
+        64,
+        43,
+        58,
+        78,
+        52,
+        70,
+        47,
+        63
+      ],
+      "dayiScore": 5,
+      "huainanScore": 5
+    }
+  ],
+  "close": {
+    "hypothetical": 79.90976985215669,
+    "delta": -1.0902301478433145,
+    "lengthRatio": 0.9865403685451443,
+    "frequencyRatio": 1.0136432647705078,
+    "cents": 23.460010384649014
+  },
+  "first7": [
+    {
+      "name": "黃鐘",
+      "z": 0,
+      "role": "宮",
+      "sevenBeginnings": "天"
+    },
+    {
+      "name": "林鐘",
+      "z": 7,
+      "role": "徵",
+      "sevenBeginnings": "地"
+    },
+    {
+      "name": "大蔟",
+      "z": 2,
+      "role": "商",
+      "sevenBeginnings": "人"
+    },
+    {
+      "name": "南呂",
+      "z": 9,
+      "role": "羽",
+      "sevenBeginnings": "秋"
+    },
+    {
+      "name": "姑洗",
+      "z": 4,
+      "role": "角",
+      "sevenBeginnings": "春"
+    },
+    {
+      "name": "應鐘",
+      "z": 11,
+      "role": "變宮",
+      "sevenBeginnings": "冬"
+    },
+    {
+      "name": "蕤賓",
+      "z": 6,
+      "role": "變徵",
+      "sevenBeginnings": "夏"
+    }
+  ],
+  "three": [
+    {
+      "role": "天",
+      "dynasty": "周",
+      "calendarBranch": "子",
+      "cal": 0,
+      "actual": 0,
+      "pipe": "黃鐘",
+      "l": 9,
+      "pairedLine": "初九",
+      "hanLine": "初九"
+    },
+    {
+      "role": "地",
+      "dynasty": "殷",
+      "calendarBranch": "丑",
+      "cal": 1,
+      "actual": 7,
+      "pipe": "林鐘",
+      "l": 6,
+      "pairedLine": "初六",
+      "hanLine": "初六"
+    },
+    {
+      "role": "人",
+      "dynasty": "夏",
+      "calendarBranch": "寅",
+      "cal": 2,
+      "actual": 2,
+      "pipe": "大蔟",
+      "l": 8,
+      "pairedLine": "九二",
+      "hanLine": "九三"
+    }
+  ],
+  "colors": [
+    {
+      "dynasty": "周",
+      "element": "木",
+      "child": "火",
+      "color": "赤",
+      "direction": "左"
+    },
+    {
+      "dynasty": "殷",
+      "element": "水",
+      "mother": "金",
+      "color": "白",
+      "direction": "右"
+    },
+    {
+      "dynasty": "夏",
+      "element": "金",
+      "child": "水",
+      "color": "黑",
+      "direction": "左"
+    }
+  ],
+  "monthCount": {
+    "citedStart": 12,
+    "huangzhongMonth": 11,
+    "linzhongMonth": 6,
+    "citedInclusive": 7,
+    "actualInclusive": 8
+  },
+  "clocks": [
+    {
+      "system": "遁甲",
+      "anchor": "二至後甲己日夜半甲子",
+      "span": 180,
+      "unit": "日",
+      "double": 360
+    },
+    {
+      "system": "太一",
+      "anchor": "甲子",
+      "span": 360,
+      "unit": "年",
+      "parts": 6
+    },
+    {
+      "system": "九宮",
+      "anchor": "己亥",
+      "span": 300,
+      "unit": "年",
+      "parts": 5,
+      "subCycle": 9
+    }
+  ],
+  "sourceInconsistency": {
+    "first": "蕤賓上生大呂",
+    "second": "蕤賓九四下生大呂六四",
+    "huainan": "蕤賓五十七",
+    "dayi": "蕤賓五十六",
+    "three": "大蔟九二 vs 正月乾之九三",
+    "seven": "自十二月至六月 vs 黄鐘十一月建"
+  }
+}
