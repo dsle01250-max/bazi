@@ -1,0 +1,2431 @@
+{
+  "scope": "Kyoto Wuxing Dayi 4 L73–79 and NLC pp77–80. GZ613/769/771/772 frozen. Wind cycle nominal 360, winter solstice d=0, equal day slots, branch centers nominal 30-day intervals with Zi centered winter solstice. Branch-derived temporal model is conditional, source states spatial addresses, not equal month duration. Nine earth days per wind is explicit counterfactual, not original formula. Target four 18-day windows before four li. Reflection fitted only four source labels, diagonal outputs not attested. Gua mask uses lower bit for bottom line; no historical binary notation claim. Print p78 '艮在西北' vs preceding northeast and Kyoto northeast retained.",
+  "checks": [
+    "eight terms agree with frozen GZ769; eight wind day cells 360",
+    "four single branch and four double branch fibers, 30/60 not 45",
+    "only Kan-Li antipodal complement in this directional arrangement",
+    "four earth branch labels and Gen Kun projection overlap exactly Chou Wei",
+    "five-origin counters equal nine each",
+    "45-day repeated nine-earth budget cannot fill four terminal 18-day windows",
+    "sharp 36/72 upper bound attained, no claim of native internal ordering",
+    "no global phase aligns equal wind cells to unequal branch cells",
+    "four cited solar mansion labels recover sky trigram through frozen branch groups",
+    "unique dihedral fit reflection, not rotation, for four sky/earth pairs",
+    "Gen Chou opposition shares Di-yuan target Wei, no extra input required for identity"
+  ],
+  "rows": [
+    {
+      "g": "坎",
+      "i": 0,
+      "term": "冬至",
+      "wind": "廣莫",
+      "door": "寒門",
+      "phase": "水",
+      "branches": [
+        "子"
+      ],
+      "mask": 2,
+      "yang": 1,
+      "days": 45,
+      "lo": 0,
+      "hi": 45,
+      "branchDays": 30
+    },
+    {
+      "g": "艮",
+      "i": 1,
+      "term": "立春",
+      "wind": "條",
+      "door": "蒼門",
+      "phase": "土",
+      "branches": [
+        "丑",
+        "寅"
+      ],
+      "mask": 4,
+      "yang": 1,
+      "days": 45,
+      "lo": 45,
+      "hi": 90,
+      "branchDays": 60
+    },
+    {
+      "g": "震",
+      "i": 2,
+      "term": "春分",
+      "wind": "明庶",
+      "door": "開明門",
+      "phase": "木",
+      "branches": [
+        "卯"
+      ],
+      "mask": 1,
+      "yang": 1,
+      "days": 45,
+      "lo": 90,
+      "hi": 135,
+      "branchDays": 30
+    },
+    {
+      "g": "巽",
+      "i": 3,
+      "term": "立夏",
+      "wind": "淸明",
+      "door": "陽門",
+      "phase": "木",
+      "branches": [
+        "辰",
+        "巳"
+      ],
+      "mask": 6,
+      "yang": 2,
+      "days": 45,
+      "lo": 135,
+      "hi": 180,
+      "branchDays": 60
+    },
+    {
+      "g": "離",
+      "i": 4,
+      "term": "夏至",
+      "wind": "景",
+      "door": "暑門",
+      "phase": "火",
+      "branches": [
+        "午"
+      ],
+      "mask": 5,
+      "yang": 2,
+      "days": 45,
+      "lo": 180,
+      "hi": 225,
+      "branchDays": 30
+    },
+    {
+      "g": "坤",
+      "i": 5,
+      "term": "立秋",
+      "wind": "涼",
+      "door": "白門",
+      "phase": "土",
+      "branches": [
+        "未",
+        "申"
+      ],
+      "mask": 0,
+      "yang": 0,
+      "days": 45,
+      "lo": 225,
+      "hi": 270,
+      "branchDays": 60
+    },
+    {
+      "g": "兌",
+      "i": 6,
+      "term": "秋分",
+      "wind": "閶闔",
+      "door": "閶闔門",
+      "phase": "金",
+      "branches": [
+        "酉"
+      ],
+      "mask": 3,
+      "yang": 2,
+      "days": 45,
+      "lo": 270,
+      "hi": 315,
+      "branchDays": 30
+    },
+    {
+      "g": "乾",
+      "i": 7,
+      "term": "立冬",
+      "wind": "不周",
+      "door": "幽都門",
+      "phase": "金",
+      "branches": [
+        "戌",
+        "亥"
+      ],
+      "mask": 7,
+      "yang": 3,
+      "days": 45,
+      "lo": 315,
+      "hi": 360,
+      "branchDays": 60
+    }
+  ],
+  "pairs": [
+    {
+      "a": "坎",
+      "b": "離",
+      "maskA": 2,
+      "maskB": 5,
+      "phaseA": "水",
+      "phaseB": "火",
+      "complement": true
+    },
+    {
+      "a": "艮",
+      "b": "坤",
+      "maskA": 4,
+      "maskB": 0,
+      "phaseA": "土",
+      "phaseB": "土",
+      "complement": false
+    },
+    {
+      "a": "震",
+      "b": "兌",
+      "maskA": 1,
+      "maskB": 3,
+      "phaseA": "木",
+      "phaseB": "金",
+      "complement": false
+    },
+    {
+      "a": "巽",
+      "b": "乾",
+      "maskA": 6,
+      "maskB": 7,
+      "phaseA": "木",
+      "phaseB": "金",
+      "complement": false
+    }
+  ],
+  "earthGua": [
+    {
+      "z": "子",
+      "i": 0,
+      "g": "坎",
+      "ownEarth": false,
+      "earthGua": false
+    },
+    {
+      "z": "丑",
+      "i": 1,
+      "g": "艮",
+      "ownEarth": true,
+      "earthGua": true
+    },
+    {
+      "z": "寅",
+      "i": 2,
+      "g": "艮",
+      "ownEarth": false,
+      "earthGua": true
+    },
+    {
+      "z": "卯",
+      "i": 3,
+      "g": "震",
+      "ownEarth": false,
+      "earthGua": false
+    },
+    {
+      "z": "辰",
+      "i": 4,
+      "g": "巽",
+      "ownEarth": true,
+      "earthGua": false
+    },
+    {
+      "z": "巳",
+      "i": 5,
+      "g": "巽",
+      "ownEarth": false,
+      "earthGua": false
+    },
+    {
+      "z": "午",
+      "i": 6,
+      "g": "離",
+      "ownEarth": false,
+      "earthGua": false
+    },
+    {
+      "z": "未",
+      "i": 7,
+      "g": "坤",
+      "ownEarth": true,
+      "earthGua": true
+    },
+    {
+      "z": "申",
+      "i": 8,
+      "g": "坤",
+      "ownEarth": false,
+      "earthGua": true
+    },
+    {
+      "z": "酉",
+      "i": 9,
+      "g": "兌",
+      "ownEarth": false,
+      "earthGua": false
+    },
+    {
+      "z": "戌",
+      "i": 10,
+      "g": "乾",
+      "ownEarth": true,
+      "earthGua": false
+    },
+    {
+      "z": "亥",
+      "i": 11,
+      "g": "乾",
+      "ownEarth": false,
+      "earthGua": false
+    }
+  ],
+  "origins": {
+    "水": 9,
+    "木": 9,
+    "土": 9,
+    "金": 9,
+    "火": 9
+  },
+  "byWind": [
+    {
+      "g": "坎",
+      "days": 18,
+      "requiredToMatch": 18,
+      "earthBudgetAssumption": 9
+    },
+    {
+      "g": "艮",
+      "days": 0,
+      "requiredToMatch": 0,
+      "earthBudgetAssumption": 9
+    },
+    {
+      "g": "震",
+      "days": 18,
+      "requiredToMatch": 18,
+      "earthBudgetAssumption": 9
+    },
+    {
+      "g": "巽",
+      "days": 0,
+      "requiredToMatch": 0,
+      "earthBudgetAssumption": 9
+    },
+    {
+      "g": "離",
+      "days": 18,
+      "requiredToMatch": 18,
+      "earthBudgetAssumption": 9
+    },
+    {
+      "g": "坤",
+      "days": 0,
+      "requiredToMatch": 0,
+      "earthBudgetAssumption": 9
+    },
+    {
+      "g": "兌",
+      "days": 18,
+      "requiredToMatch": 18,
+      "earthBudgetAssumption": 9
+    },
+    {
+      "g": "乾",
+      "days": 0,
+      "requiredToMatch": 0,
+      "earthBudgetAssumption": 9
+    }
+  ],
+  "upper": 36,
+  "chosen": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323
+  ],
+  "phases": [
+    {
+      "s": 0,
+      "agreement": 180,
+      "soilAgreement": 270
+    },
+    {
+      "s": 1,
+      "agreement": 172,
+      "soilAgreement": 266
+    },
+    {
+      "s": 2,
+      "agreement": 164,
+      "soilAgreement": 262
+    },
+    {
+      "s": 3,
+      "agreement": 156,
+      "soilAgreement": 258
+    },
+    {
+      "s": 4,
+      "agreement": 148,
+      "soilAgreement": 254
+    },
+    {
+      "s": 5,
+      "agreement": 140,
+      "soilAgreement": 250
+    },
+    {
+      "s": 6,
+      "agreement": 132,
+      "soilAgreement": 246
+    },
+    {
+      "s": 7,
+      "agreement": 124,
+      "soilAgreement": 242
+    },
+    {
+      "s": 8,
+      "agreement": 116,
+      "soilAgreement": 238
+    },
+    {
+      "s": 9,
+      "agreement": 108,
+      "soilAgreement": 234
+    },
+    {
+      "s": 10,
+      "agreement": 100,
+      "soilAgreement": 230
+    },
+    {
+      "s": 11,
+      "agreement": 92,
+      "soilAgreement": 226
+    },
+    {
+      "s": 12,
+      "agreement": 84,
+      "soilAgreement": 222
+    },
+    {
+      "s": 13,
+      "agreement": 76,
+      "soilAgreement": 218
+    },
+    {
+      "s": 14,
+      "agreement": 68,
+      "soilAgreement": 214
+    },
+    {
+      "s": 15,
+      "agreement": 60,
+      "soilAgreement": 210
+    },
+    {
+      "s": 16,
+      "agreement": 56,
+      "soilAgreement": 206
+    },
+    {
+      "s": 17,
+      "agreement": 52,
+      "soilAgreement": 202
+    },
+    {
+      "s": 18,
+      "agreement": 48,
+      "soilAgreement": 198
+    },
+    {
+      "s": 19,
+      "agreement": 44,
+      "soilAgreement": 194
+    },
+    {
+      "s": 20,
+      "agreement": 40,
+      "soilAgreement": 190
+    },
+    {
+      "s": 21,
+      "agreement": 36,
+      "soilAgreement": 186
+    },
+    {
+      "s": 22,
+      "agreement": 32,
+      "soilAgreement": 182
+    },
+    {
+      "s": 23,
+      "agreement": 28,
+      "soilAgreement": 178
+    },
+    {
+      "s": 24,
+      "agreement": 24,
+      "soilAgreement": 174
+    },
+    {
+      "s": 25,
+      "agreement": 20,
+      "soilAgreement": 170
+    },
+    {
+      "s": 26,
+      "agreement": 16,
+      "soilAgreement": 166
+    },
+    {
+      "s": 27,
+      "agreement": 12,
+      "soilAgreement": 162
+    },
+    {
+      "s": 28,
+      "agreement": 8,
+      "soilAgreement": 158
+    },
+    {
+      "s": 29,
+      "agreement": 4,
+      "soilAgreement": 154
+    },
+    {
+      "s": 30,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 31,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 32,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 33,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 34,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 35,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 36,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 37,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 38,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 39,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 40,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 41,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 42,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 43,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 44,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 45,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 46,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 47,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 48,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 49,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 50,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 51,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 52,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 53,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 54,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 55,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 56,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 57,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 58,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 59,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 60,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 61,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 62,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 63,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 64,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 65,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 66,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 67,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 68,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 69,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 70,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 71,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 72,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 73,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 74,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 75,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 76,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 77,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 78,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 79,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 80,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 81,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 82,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 83,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 84,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 85,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 86,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 87,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 88,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 89,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 90,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 91,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 92,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 93,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 94,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 95,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 96,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 97,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 98,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 99,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 100,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 101,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 102,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 103,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 104,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 105,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 106,
+      "agreement": 0,
+      "soilAgreement": 154
+    },
+    {
+      "s": 107,
+      "agreement": 0,
+      "soilAgreement": 158
+    },
+    {
+      "s": 108,
+      "agreement": 0,
+      "soilAgreement": 162
+    },
+    {
+      "s": 109,
+      "agreement": 0,
+      "soilAgreement": 166
+    },
+    {
+      "s": 110,
+      "agreement": 0,
+      "soilAgreement": 170
+    },
+    {
+      "s": 111,
+      "agreement": 0,
+      "soilAgreement": 174
+    },
+    {
+      "s": 112,
+      "agreement": 0,
+      "soilAgreement": 178
+    },
+    {
+      "s": 113,
+      "agreement": 0,
+      "soilAgreement": 182
+    },
+    {
+      "s": 114,
+      "agreement": 0,
+      "soilAgreement": 186
+    },
+    {
+      "s": 115,
+      "agreement": 0,
+      "soilAgreement": 190
+    },
+    {
+      "s": 116,
+      "agreement": 0,
+      "soilAgreement": 194
+    },
+    {
+      "s": 117,
+      "agreement": 0,
+      "soilAgreement": 198
+    },
+    {
+      "s": 118,
+      "agreement": 0,
+      "soilAgreement": 202
+    },
+    {
+      "s": 119,
+      "agreement": 0,
+      "soilAgreement": 206
+    },
+    {
+      "s": 120,
+      "agreement": 0,
+      "soilAgreement": 210
+    },
+    {
+      "s": 121,
+      "agreement": 0,
+      "soilAgreement": 214
+    },
+    {
+      "s": 122,
+      "agreement": 0,
+      "soilAgreement": 218
+    },
+    {
+      "s": 123,
+      "agreement": 0,
+      "soilAgreement": 222
+    },
+    {
+      "s": 124,
+      "agreement": 0,
+      "soilAgreement": 226
+    },
+    {
+      "s": 125,
+      "agreement": 0,
+      "soilAgreement": 230
+    },
+    {
+      "s": 126,
+      "agreement": 0,
+      "soilAgreement": 234
+    },
+    {
+      "s": 127,
+      "agreement": 0,
+      "soilAgreement": 238
+    },
+    {
+      "s": 128,
+      "agreement": 0,
+      "soilAgreement": 242
+    },
+    {
+      "s": 129,
+      "agreement": 0,
+      "soilAgreement": 246
+    },
+    {
+      "s": 130,
+      "agreement": 0,
+      "soilAgreement": 250
+    },
+    {
+      "s": 131,
+      "agreement": 0,
+      "soilAgreement": 254
+    },
+    {
+      "s": 132,
+      "agreement": 0,
+      "soilAgreement": 258
+    },
+    {
+      "s": 133,
+      "agreement": 0,
+      "soilAgreement": 262
+    },
+    {
+      "s": 134,
+      "agreement": 0,
+      "soilAgreement": 266
+    },
+    {
+      "s": 135,
+      "agreement": 0,
+      "soilAgreement": 270
+    },
+    {
+      "s": 136,
+      "agreement": 0,
+      "soilAgreement": 274
+    },
+    {
+      "s": 137,
+      "agreement": 0,
+      "soilAgreement": 278
+    },
+    {
+      "s": 138,
+      "agreement": 0,
+      "soilAgreement": 282
+    },
+    {
+      "s": 139,
+      "agreement": 0,
+      "soilAgreement": 286
+    },
+    {
+      "s": 140,
+      "agreement": 0,
+      "soilAgreement": 290
+    },
+    {
+      "s": 141,
+      "agreement": 0,
+      "soilAgreement": 294
+    },
+    {
+      "s": 142,
+      "agreement": 0,
+      "soilAgreement": 298
+    },
+    {
+      "s": 143,
+      "agreement": 0,
+      "soilAgreement": 302
+    },
+    {
+      "s": 144,
+      "agreement": 0,
+      "soilAgreement": 306
+    },
+    {
+      "s": 145,
+      "agreement": 0,
+      "soilAgreement": 310
+    },
+    {
+      "s": 146,
+      "agreement": 0,
+      "soilAgreement": 314
+    },
+    {
+      "s": 147,
+      "agreement": 0,
+      "soilAgreement": 318
+    },
+    {
+      "s": 148,
+      "agreement": 0,
+      "soilAgreement": 322
+    },
+    {
+      "s": 149,
+      "agreement": 0,
+      "soilAgreement": 326
+    },
+    {
+      "s": 150,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 151,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 152,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 153,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 154,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 155,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 156,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 157,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 158,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 159,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 160,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 161,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 162,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 163,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 164,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 165,
+      "agreement": 0,
+      "soilAgreement": 330
+    },
+    {
+      "s": 166,
+      "agreement": 0,
+      "soilAgreement": 326
+    },
+    {
+      "s": 167,
+      "agreement": 0,
+      "soilAgreement": 322
+    },
+    {
+      "s": 168,
+      "agreement": 0,
+      "soilAgreement": 318
+    },
+    {
+      "s": 169,
+      "agreement": 0,
+      "soilAgreement": 314
+    },
+    {
+      "s": 170,
+      "agreement": 0,
+      "soilAgreement": 310
+    },
+    {
+      "s": 171,
+      "agreement": 0,
+      "soilAgreement": 306
+    },
+    {
+      "s": 172,
+      "agreement": 0,
+      "soilAgreement": 302
+    },
+    {
+      "s": 173,
+      "agreement": 0,
+      "soilAgreement": 298
+    },
+    {
+      "s": 174,
+      "agreement": 0,
+      "soilAgreement": 294
+    },
+    {
+      "s": 175,
+      "agreement": 0,
+      "soilAgreement": 290
+    },
+    {
+      "s": 176,
+      "agreement": 0,
+      "soilAgreement": 286
+    },
+    {
+      "s": 177,
+      "agreement": 0,
+      "soilAgreement": 282
+    },
+    {
+      "s": 178,
+      "agreement": 0,
+      "soilAgreement": 278
+    },
+    {
+      "s": 179,
+      "agreement": 0,
+      "soilAgreement": 274
+    },
+    {
+      "s": 180,
+      "agreement": 0,
+      "soilAgreement": 270
+    },
+    {
+      "s": 181,
+      "agreement": 0,
+      "soilAgreement": 266
+    },
+    {
+      "s": 182,
+      "agreement": 0,
+      "soilAgreement": 262
+    },
+    {
+      "s": 183,
+      "agreement": 0,
+      "soilAgreement": 258
+    },
+    {
+      "s": 184,
+      "agreement": 0,
+      "soilAgreement": 254
+    },
+    {
+      "s": 185,
+      "agreement": 0,
+      "soilAgreement": 250
+    },
+    {
+      "s": 186,
+      "agreement": 0,
+      "soilAgreement": 246
+    },
+    {
+      "s": 187,
+      "agreement": 0,
+      "soilAgreement": 242
+    },
+    {
+      "s": 188,
+      "agreement": 0,
+      "soilAgreement": 238
+    },
+    {
+      "s": 189,
+      "agreement": 0,
+      "soilAgreement": 234
+    },
+    {
+      "s": 190,
+      "agreement": 0,
+      "soilAgreement": 230
+    },
+    {
+      "s": 191,
+      "agreement": 0,
+      "soilAgreement": 226
+    },
+    {
+      "s": 192,
+      "agreement": 0,
+      "soilAgreement": 222
+    },
+    {
+      "s": 193,
+      "agreement": 0,
+      "soilAgreement": 218
+    },
+    {
+      "s": 194,
+      "agreement": 0,
+      "soilAgreement": 214
+    },
+    {
+      "s": 195,
+      "agreement": 0,
+      "soilAgreement": 210
+    },
+    {
+      "s": 196,
+      "agreement": 0,
+      "soilAgreement": 206
+    },
+    {
+      "s": 197,
+      "agreement": 0,
+      "soilAgreement": 202
+    },
+    {
+      "s": 198,
+      "agreement": 0,
+      "soilAgreement": 198
+    },
+    {
+      "s": 199,
+      "agreement": 0,
+      "soilAgreement": 194
+    },
+    {
+      "s": 200,
+      "agreement": 0,
+      "soilAgreement": 190
+    },
+    {
+      "s": 201,
+      "agreement": 0,
+      "soilAgreement": 186
+    },
+    {
+      "s": 202,
+      "agreement": 0,
+      "soilAgreement": 182
+    },
+    {
+      "s": 203,
+      "agreement": 0,
+      "soilAgreement": 178
+    },
+    {
+      "s": 204,
+      "agreement": 0,
+      "soilAgreement": 174
+    },
+    {
+      "s": 205,
+      "agreement": 0,
+      "soilAgreement": 170
+    },
+    {
+      "s": 206,
+      "agreement": 0,
+      "soilAgreement": 166
+    },
+    {
+      "s": 207,
+      "agreement": 0,
+      "soilAgreement": 162
+    },
+    {
+      "s": 208,
+      "agreement": 0,
+      "soilAgreement": 158
+    },
+    {
+      "s": 209,
+      "agreement": 0,
+      "soilAgreement": 154
+    },
+    {
+      "s": 210,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 211,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 212,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 213,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 214,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 215,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 216,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 217,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 218,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 219,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 220,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 221,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 222,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 223,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 224,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 225,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 226,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 227,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 228,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 229,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 230,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 231,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 232,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 233,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 234,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 235,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 236,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 237,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 238,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 239,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 240,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 241,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 242,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 243,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 244,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 245,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 246,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 247,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 248,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 249,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 250,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 251,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 252,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 253,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 254,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 255,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 256,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 257,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 258,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 259,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 260,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 261,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 262,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 263,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 264,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 265,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 266,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 267,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 268,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 269,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 270,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 271,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 272,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 273,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 274,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 275,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 276,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 277,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 278,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 279,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 280,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 281,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 282,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 283,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 284,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 285,
+      "agreement": 0,
+      "soilAgreement": 150
+    },
+    {
+      "s": 286,
+      "agreement": 4,
+      "soilAgreement": 154
+    },
+    {
+      "s": 287,
+      "agreement": 8,
+      "soilAgreement": 158
+    },
+    {
+      "s": 288,
+      "agreement": 12,
+      "soilAgreement": 162
+    },
+    {
+      "s": 289,
+      "agreement": 16,
+      "soilAgreement": 166
+    },
+    {
+      "s": 290,
+      "agreement": 20,
+      "soilAgreement": 170
+    },
+    {
+      "s": 291,
+      "agreement": 24,
+      "soilAgreement": 174
+    },
+    {
+      "s": 292,
+      "agreement": 28,
+      "soilAgreement": 178
+    },
+    {
+      "s": 293,
+      "agreement": 32,
+      "soilAgreement": 182
+    },
+    {
+      "s": 294,
+      "agreement": 36,
+      "soilAgreement": 186
+    },
+    {
+      "s": 295,
+      "agreement": 40,
+      "soilAgreement": 190
+    },
+    {
+      "s": 296,
+      "agreement": 44,
+      "soilAgreement": 194
+    },
+    {
+      "s": 297,
+      "agreement": 48,
+      "soilAgreement": 198
+    },
+    {
+      "s": 298,
+      "agreement": 52,
+      "soilAgreement": 202
+    },
+    {
+      "s": 299,
+      "agreement": 56,
+      "soilAgreement": 206
+    },
+    {
+      "s": 300,
+      "agreement": 60,
+      "soilAgreement": 210
+    },
+    {
+      "s": 301,
+      "agreement": 68,
+      "soilAgreement": 214
+    },
+    {
+      "s": 302,
+      "agreement": 76,
+      "soilAgreement": 218
+    },
+    {
+      "s": 303,
+      "agreement": 84,
+      "soilAgreement": 222
+    },
+    {
+      "s": 304,
+      "agreement": 92,
+      "soilAgreement": 226
+    },
+    {
+      "s": 305,
+      "agreement": 100,
+      "soilAgreement": 230
+    },
+    {
+      "s": 306,
+      "agreement": 108,
+      "soilAgreement": 234
+    },
+    {
+      "s": 307,
+      "agreement": 116,
+      "soilAgreement": 238
+    },
+    {
+      "s": 308,
+      "agreement": 124,
+      "soilAgreement": 242
+    },
+    {
+      "s": 309,
+      "agreement": 132,
+      "soilAgreement": 246
+    },
+    {
+      "s": 310,
+      "agreement": 140,
+      "soilAgreement": 250
+    },
+    {
+      "s": 311,
+      "agreement": 148,
+      "soilAgreement": 254
+    },
+    {
+      "s": 312,
+      "agreement": 156,
+      "soilAgreement": 258
+    },
+    {
+      "s": 313,
+      "agreement": 164,
+      "soilAgreement": 262
+    },
+    {
+      "s": 314,
+      "agreement": 172,
+      "soilAgreement": 266
+    },
+    {
+      "s": 315,
+      "agreement": 180,
+      "soilAgreement": 270
+    },
+    {
+      "s": 316,
+      "agreement": 188,
+      "soilAgreement": 274
+    },
+    {
+      "s": 317,
+      "agreement": 196,
+      "soilAgreement": 278
+    },
+    {
+      "s": 318,
+      "agreement": 204,
+      "soilAgreement": 282
+    },
+    {
+      "s": 319,
+      "agreement": 212,
+      "soilAgreement": 286
+    },
+    {
+      "s": 320,
+      "agreement": 220,
+      "soilAgreement": 290
+    },
+    {
+      "s": 321,
+      "agreement": 228,
+      "soilAgreement": 294
+    },
+    {
+      "s": 322,
+      "agreement": 236,
+      "soilAgreement": 298
+    },
+    {
+      "s": 323,
+      "agreement": 244,
+      "soilAgreement": 302
+    },
+    {
+      "s": 324,
+      "agreement": 252,
+      "soilAgreement": 306
+    },
+    {
+      "s": 325,
+      "agreement": 260,
+      "soilAgreement": 310
+    },
+    {
+      "s": 326,
+      "agreement": 268,
+      "soilAgreement": 314
+    },
+    {
+      "s": 327,
+      "agreement": 276,
+      "soilAgreement": 318
+    },
+    {
+      "s": 328,
+      "agreement": 284,
+      "soilAgreement": 322
+    },
+    {
+      "s": 329,
+      "agreement": 292,
+      "soilAgreement": 326
+    },
+    {
+      "s": 330,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 331,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 332,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 333,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 334,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 335,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 336,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 337,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 338,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 339,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 340,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 341,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 342,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 343,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 344,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 345,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 346,
+      "agreement": 292,
+      "soilAgreement": 326
+    },
+    {
+      "s": 347,
+      "agreement": 284,
+      "soilAgreement": 322
+    },
+    {
+      "s": 348,
+      "agreement": 276,
+      "soilAgreement": 318
+    },
+    {
+      "s": 349,
+      "agreement": 268,
+      "soilAgreement": 314
+    },
+    {
+      "s": 350,
+      "agreement": 260,
+      "soilAgreement": 310
+    },
+    {
+      "s": 351,
+      "agreement": 252,
+      "soilAgreement": 306
+    },
+    {
+      "s": 352,
+      "agreement": 244,
+      "soilAgreement": 302
+    },
+    {
+      "s": 353,
+      "agreement": 236,
+      "soilAgreement": 298
+    },
+    {
+      "s": 354,
+      "agreement": 228,
+      "soilAgreement": 294
+    },
+    {
+      "s": 355,
+      "agreement": 220,
+      "soilAgreement": 290
+    },
+    {
+      "s": 356,
+      "agreement": 212,
+      "soilAgreement": 286
+    },
+    {
+      "s": 357,
+      "agreement": 204,
+      "soilAgreement": 282
+    },
+    {
+      "s": 358,
+      "agreement": 196,
+      "soilAgreement": 278
+    },
+    {
+      "s": 359,
+      "agreement": 188,
+      "soilAgreement": 274
+    }
+  ],
+  "max": 300,
+  "best": [
+    {
+      "s": 330,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 331,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 332,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 333,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 334,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 335,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 336,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 337,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 338,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 339,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 340,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 341,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 342,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 343,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 344,
+      "agreement": 300,
+      "soilAgreement": 330
+    },
+    {
+      "s": 345,
+      "agreement": 300,
+      "soilAgreement": 330
+    }
+  ],
+  "sky": [
+    {
+      "local": "震",
+      "qi": "穀雨",
+      "su": "昴",
+      "sky": "兌",
+      "branch": "酉",
+      "derived": "兌",
+      "localIndex": 2,
+      "skyIndex": 6
+    },
+    {
+      "local": "兌",
+      "qi": "霜降",
+      "su": "房",
+      "sky": "震",
+      "branch": "卯",
+      "derived": "震",
+      "localIndex": 6,
+      "skyIndex": 2
+    },
+    {
+      "local": "坎",
+      "qi": "大寒",
+      "su": "虚",
+      "sky": "坎",
+      "branch": "子",
+      "derived": "坎",
+      "localIndex": 0,
+      "skyIndex": 0
+    },
+    {
+      "local": "離",
+      "qi": "大熱",
+      "su": "星",
+      "sky": "離",
+      "branch": "午",
+      "derived": "離",
+      "localIndex": 4,
+      "skyIndex": 4
+    }
+  ],
+  "fit": [
+    {
+      "a": 0,
+      "k": 1,
+      "score": 2
+    },
+    {
+      "a": 0,
+      "k": -1,
+      "score": 4
+    },
+    {
+      "a": 1,
+      "k": 1,
+      "score": 0
+    },
+    {
+      "a": 1,
+      "k": -1,
+      "score": 0
+    },
+    {
+      "a": 2,
+      "k": 1,
+      "score": 0
+    },
+    {
+      "a": 2,
+      "k": -1,
+      "score": 0
+    },
+    {
+      "a": 3,
+      "k": 1,
+      "score": 0
+    },
+    {
+      "a": 3,
+      "k": -1,
+      "score": 0
+    },
+    {
+      "a": 4,
+      "k": 1,
+      "score": 2
+    },
+    {
+      "a": 4,
+      "k": -1,
+      "score": 0
+    },
+    {
+      "a": 5,
+      "k": 1,
+      "score": 0
+    },
+    {
+      "a": 5,
+      "k": -1,
+      "score": 0
+    },
+    {
+      "a": 6,
+      "k": 1,
+      "score": 0
+    },
+    {
+      "a": 6,
+      "k": -1,
+      "score": 0
+    },
+    {
+      "a": 7,
+      "k": 1,
+      "score": 0
+    },
+    {
+      "a": 7,
+      "k": -1,
+      "score": 0
+    }
+  ],
+  "weights": {
+    "soilMansion": 120,
+    "soilBranchDays": 120,
+    "soilGuaBranchDays": 120,
+    "soilWindDays": 90,
+    "soilOriginBudgetDaysConditional": 72
+  },
+  "variant": "印78艮在西北 / 本段首句艮東北 / 京都艮在東北"
+}
