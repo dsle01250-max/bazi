@@ -1,0 +1,1084 @@
+{
+  "scope": "Wuxing Dayi Kyoto v2 L22–25/43–49 and checked NLC 1939 catalog print pp29,34–36. Generalizing explicitly exemplified Jiazi relocation to all six xun is conditional reconstruction, not six historical boards. Mathematical address rules, not predictive validity. GZ763/GZ765 read-only. Earlier D-to-H textual anchor separate, no historical implementation or exact date proved.",
+  "checks": [
+    "ten stem-de, twelve branch-de exact",
+    "stem-de agrees with frozen mixed stem partner",
+    "branch/stem combined de uses child phase and parity",
+    "independent de coordinates are not automatically legal pairs",
+    "all six lonely pairs match source, center relocation equals opposite",
+    "six center pairs cover all branches once",
+    "branch-de commutes with opposite but changes even-start pair partition",
+    "month de and punishment distance sum six and two shared gates",
+    "half-year swap of de and punishment and complementary six-line masks",
+    "equal yang counts do not identify de location",
+    "prior four line states retain motion independently"
+  ],
+  "stemSource": [
+    "甲",
+    "庚",
+    "丙",
+    "壬",
+    "戊",
+    "甲",
+    "庚",
+    "丙",
+    "壬",
+    "戊"
+  ],
+  "branchSource": [
+    "巳",
+    "午",
+    "未",
+    "申",
+    "酉",
+    "戌",
+    "亥",
+    "子",
+    "丑",
+    "寅",
+    "卯",
+    "辰"
+  ],
+  "combinedSource": [
+    "甲",
+    "辛",
+    "丙",
+    "丁",
+    "庚",
+    "己",
+    "戊",
+    "辛",
+    "壬",
+    "癸",
+    "庚",
+    "乙"
+  ],
+  "deRows": [
+    {
+      "branch": "子",
+      "phase": "水",
+      "branchDe": "巳",
+      "combinedDe": "甲",
+      "combinedPhase": "木",
+      "combinedPair": "甲子"
+    },
+    {
+      "branch": "丑",
+      "phase": "土",
+      "branchDe": "午",
+      "combinedDe": "辛",
+      "combinedPhase": "金",
+      "combinedPair": "辛丑"
+    },
+    {
+      "branch": "寅",
+      "phase": "木",
+      "branchDe": "未",
+      "combinedDe": "丙",
+      "combinedPhase": "火",
+      "combinedPair": "丙寅"
+    },
+    {
+      "branch": "卯",
+      "phase": "木",
+      "branchDe": "申",
+      "combinedDe": "丁",
+      "combinedPhase": "火",
+      "combinedPair": "丁卯"
+    },
+    {
+      "branch": "辰",
+      "phase": "土",
+      "branchDe": "酉",
+      "combinedDe": "庚",
+      "combinedPhase": "金",
+      "combinedPair": "庚辰"
+    },
+    {
+      "branch": "巳",
+      "phase": "火",
+      "branchDe": "戌",
+      "combinedDe": "己",
+      "combinedPhase": "土",
+      "combinedPair": "己巳"
+    },
+    {
+      "branch": "午",
+      "phase": "火",
+      "branchDe": "亥",
+      "combinedDe": "戊",
+      "combinedPhase": "土",
+      "combinedPair": "戊午"
+    },
+    {
+      "branch": "未",
+      "phase": "土",
+      "branchDe": "子",
+      "combinedDe": "辛",
+      "combinedPhase": "金",
+      "combinedPair": "辛未"
+    },
+    {
+      "branch": "申",
+      "phase": "金",
+      "branchDe": "丑",
+      "combinedDe": "壬",
+      "combinedPhase": "水",
+      "combinedPair": "壬申"
+    },
+    {
+      "branch": "酉",
+      "phase": "金",
+      "branchDe": "寅",
+      "combinedDe": "癸",
+      "combinedPhase": "水",
+      "combinedPair": "癸酉"
+    },
+    {
+      "branch": "戌",
+      "phase": "土",
+      "branchDe": "卯",
+      "combinedDe": "庚",
+      "combinedPhase": "金",
+      "combinedPair": "庚戌"
+    },
+    {
+      "branch": "亥",
+      "phase": "水",
+      "branchDe": "辰",
+      "combinedDe": "乙",
+      "combinedPhase": "木",
+      "combinedPair": "乙亥"
+    }
+  ],
+  "pillars": [
+    {
+      "i": 0,
+      "s": 0,
+      "z": 0,
+      "sd": 0,
+      "bd": 5,
+      "legal": false,
+      "key": "甲巳"
+    },
+    {
+      "i": 1,
+      "s": 1,
+      "z": 1,
+      "sd": 6,
+      "bd": 6,
+      "legal": true,
+      "key": "庚午"
+    },
+    {
+      "i": 2,
+      "s": 2,
+      "z": 2,
+      "sd": 2,
+      "bd": 7,
+      "legal": false,
+      "key": "丙未"
+    },
+    {
+      "i": 3,
+      "s": 3,
+      "z": 3,
+      "sd": 8,
+      "bd": 8,
+      "legal": true,
+      "key": "壬申"
+    },
+    {
+      "i": 4,
+      "s": 4,
+      "z": 4,
+      "sd": 4,
+      "bd": 9,
+      "legal": false,
+      "key": "戊酉"
+    },
+    {
+      "i": 5,
+      "s": 5,
+      "z": 5,
+      "sd": 0,
+      "bd": 10,
+      "legal": true,
+      "key": "甲戌"
+    },
+    {
+      "i": 6,
+      "s": 6,
+      "z": 6,
+      "sd": 6,
+      "bd": 11,
+      "legal": false,
+      "key": "庚亥"
+    },
+    {
+      "i": 7,
+      "s": 7,
+      "z": 7,
+      "sd": 2,
+      "bd": 0,
+      "legal": true,
+      "key": "丙子"
+    },
+    {
+      "i": 8,
+      "s": 8,
+      "z": 8,
+      "sd": 8,
+      "bd": 1,
+      "legal": false,
+      "key": "壬丑"
+    },
+    {
+      "i": 9,
+      "s": 9,
+      "z": 9,
+      "sd": 4,
+      "bd": 2,
+      "legal": true,
+      "key": "戊寅"
+    },
+    {
+      "i": 10,
+      "s": 0,
+      "z": 10,
+      "sd": 0,
+      "bd": 3,
+      "legal": false,
+      "key": "甲卯"
+    },
+    {
+      "i": 11,
+      "s": 1,
+      "z": 11,
+      "sd": 6,
+      "bd": 4,
+      "legal": true,
+      "key": "庚辰"
+    },
+    {
+      "i": 12,
+      "s": 2,
+      "z": 0,
+      "sd": 2,
+      "bd": 5,
+      "legal": false,
+      "key": "丙巳"
+    },
+    {
+      "i": 13,
+      "s": 3,
+      "z": 1,
+      "sd": 8,
+      "bd": 6,
+      "legal": true,
+      "key": "壬午"
+    },
+    {
+      "i": 14,
+      "s": 4,
+      "z": 2,
+      "sd": 4,
+      "bd": 7,
+      "legal": false,
+      "key": "戊未"
+    },
+    {
+      "i": 15,
+      "s": 5,
+      "z": 3,
+      "sd": 0,
+      "bd": 8,
+      "legal": true,
+      "key": "甲申"
+    },
+    {
+      "i": 16,
+      "s": 6,
+      "z": 4,
+      "sd": 6,
+      "bd": 9,
+      "legal": false,
+      "key": "庚酉"
+    },
+    {
+      "i": 17,
+      "s": 7,
+      "z": 5,
+      "sd": 2,
+      "bd": 10,
+      "legal": true,
+      "key": "丙戌"
+    },
+    {
+      "i": 18,
+      "s": 8,
+      "z": 6,
+      "sd": 8,
+      "bd": 11,
+      "legal": false,
+      "key": "壬亥"
+    },
+    {
+      "i": 19,
+      "s": 9,
+      "z": 7,
+      "sd": 4,
+      "bd": 0,
+      "legal": true,
+      "key": "戊子"
+    },
+    {
+      "i": 20,
+      "s": 0,
+      "z": 8,
+      "sd": 0,
+      "bd": 1,
+      "legal": false,
+      "key": "甲丑"
+    },
+    {
+      "i": 21,
+      "s": 1,
+      "z": 9,
+      "sd": 6,
+      "bd": 2,
+      "legal": true,
+      "key": "庚寅"
+    },
+    {
+      "i": 22,
+      "s": 2,
+      "z": 10,
+      "sd": 2,
+      "bd": 3,
+      "legal": false,
+      "key": "丙卯"
+    },
+    {
+      "i": 23,
+      "s": 3,
+      "z": 11,
+      "sd": 8,
+      "bd": 4,
+      "legal": true,
+      "key": "壬辰"
+    },
+    {
+      "i": 24,
+      "s": 4,
+      "z": 0,
+      "sd": 4,
+      "bd": 5,
+      "legal": false,
+      "key": "戊巳"
+    },
+    {
+      "i": 25,
+      "s": 5,
+      "z": 1,
+      "sd": 0,
+      "bd": 6,
+      "legal": true,
+      "key": "甲午"
+    },
+    {
+      "i": 26,
+      "s": 6,
+      "z": 2,
+      "sd": 6,
+      "bd": 7,
+      "legal": false,
+      "key": "庚未"
+    },
+    {
+      "i": 27,
+      "s": 7,
+      "z": 3,
+      "sd": 2,
+      "bd": 8,
+      "legal": true,
+      "key": "丙申"
+    },
+    {
+      "i": 28,
+      "s": 8,
+      "z": 4,
+      "sd": 8,
+      "bd": 9,
+      "legal": false,
+      "key": "壬酉"
+    },
+    {
+      "i": 29,
+      "s": 9,
+      "z": 5,
+      "sd": 4,
+      "bd": 10,
+      "legal": true,
+      "key": "戊戌"
+    },
+    {
+      "i": 30,
+      "s": 0,
+      "z": 6,
+      "sd": 0,
+      "bd": 11,
+      "legal": false,
+      "key": "甲亥"
+    },
+    {
+      "i": 31,
+      "s": 1,
+      "z": 7,
+      "sd": 6,
+      "bd": 0,
+      "legal": true,
+      "key": "庚子"
+    },
+    {
+      "i": 32,
+      "s": 2,
+      "z": 8,
+      "sd": 2,
+      "bd": 1,
+      "legal": false,
+      "key": "丙丑"
+    },
+    {
+      "i": 33,
+      "s": 3,
+      "z": 9,
+      "sd": 8,
+      "bd": 2,
+      "legal": true,
+      "key": "壬寅"
+    },
+    {
+      "i": 34,
+      "s": 4,
+      "z": 10,
+      "sd": 4,
+      "bd": 3,
+      "legal": false,
+      "key": "戊卯"
+    },
+    {
+      "i": 35,
+      "s": 5,
+      "z": 11,
+      "sd": 0,
+      "bd": 4,
+      "legal": true,
+      "key": "甲辰"
+    },
+    {
+      "i": 36,
+      "s": 6,
+      "z": 0,
+      "sd": 6,
+      "bd": 5,
+      "legal": false,
+      "key": "庚巳"
+    },
+    {
+      "i": 37,
+      "s": 7,
+      "z": 1,
+      "sd": 2,
+      "bd": 6,
+      "legal": true,
+      "key": "丙午"
+    },
+    {
+      "i": 38,
+      "s": 8,
+      "z": 2,
+      "sd": 8,
+      "bd": 7,
+      "legal": false,
+      "key": "壬未"
+    },
+    {
+      "i": 39,
+      "s": 9,
+      "z": 3,
+      "sd": 4,
+      "bd": 8,
+      "legal": true,
+      "key": "戊申"
+    },
+    {
+      "i": 40,
+      "s": 0,
+      "z": 4,
+      "sd": 0,
+      "bd": 9,
+      "legal": false,
+      "key": "甲酉"
+    },
+    {
+      "i": 41,
+      "s": 1,
+      "z": 5,
+      "sd": 6,
+      "bd": 10,
+      "legal": true,
+      "key": "庚戌"
+    },
+    {
+      "i": 42,
+      "s": 2,
+      "z": 6,
+      "sd": 2,
+      "bd": 11,
+      "legal": false,
+      "key": "丙亥"
+    },
+    {
+      "i": 43,
+      "s": 3,
+      "z": 7,
+      "sd": 8,
+      "bd": 0,
+      "legal": true,
+      "key": "壬子"
+    },
+    {
+      "i": 44,
+      "s": 4,
+      "z": 8,
+      "sd": 4,
+      "bd": 1,
+      "legal": false,
+      "key": "戊丑"
+    },
+    {
+      "i": 45,
+      "s": 5,
+      "z": 9,
+      "sd": 0,
+      "bd": 2,
+      "legal": true,
+      "key": "甲寅"
+    },
+    {
+      "i": 46,
+      "s": 6,
+      "z": 10,
+      "sd": 6,
+      "bd": 3,
+      "legal": false,
+      "key": "庚卯"
+    },
+    {
+      "i": 47,
+      "s": 7,
+      "z": 11,
+      "sd": 2,
+      "bd": 4,
+      "legal": true,
+      "key": "丙辰"
+    },
+    {
+      "i": 48,
+      "s": 8,
+      "z": 0,
+      "sd": 8,
+      "bd": 5,
+      "legal": false,
+      "key": "壬巳"
+    },
+    {
+      "i": 49,
+      "s": 9,
+      "z": 1,
+      "sd": 4,
+      "bd": 6,
+      "legal": true,
+      "key": "戊午"
+    },
+    {
+      "i": 50,
+      "s": 0,
+      "z": 2,
+      "sd": 0,
+      "bd": 7,
+      "legal": false,
+      "key": "甲未"
+    },
+    {
+      "i": 51,
+      "s": 1,
+      "z": 3,
+      "sd": 6,
+      "bd": 8,
+      "legal": true,
+      "key": "庚申"
+    },
+    {
+      "i": 52,
+      "s": 2,
+      "z": 4,
+      "sd": 2,
+      "bd": 9,
+      "legal": false,
+      "key": "丙酉"
+    },
+    {
+      "i": 53,
+      "s": 3,
+      "z": 5,
+      "sd": 8,
+      "bd": 10,
+      "legal": true,
+      "key": "壬戌"
+    },
+    {
+      "i": 54,
+      "s": 4,
+      "z": 6,
+      "sd": 4,
+      "bd": 11,
+      "legal": false,
+      "key": "戊亥"
+    },
+    {
+      "i": 55,
+      "s": 5,
+      "z": 7,
+      "sd": 0,
+      "bd": 0,
+      "legal": true,
+      "key": "甲子"
+    },
+    {
+      "i": 56,
+      "s": 6,
+      "z": 8,
+      "sd": 6,
+      "bd": 1,
+      "legal": false,
+      "key": "庚丑"
+    },
+    {
+      "i": 57,
+      "s": 7,
+      "z": 9,
+      "sd": 2,
+      "bd": 2,
+      "legal": true,
+      "key": "丙寅"
+    },
+    {
+      "i": 58,
+      "s": 8,
+      "z": 10,
+      "sd": 8,
+      "bd": 3,
+      "legal": false,
+      "key": "壬卯"
+    },
+    {
+      "i": 59,
+      "s": 9,
+      "z": 11,
+      "sd": 4,
+      "bd": 4,
+      "legal": true,
+      "key": "戊辰"
+    }
+  ],
+  "xun": [
+    {
+      "j": 0,
+      "start": "子",
+      "used": "子丑寅卯辰巳午未申酉",
+      "lonely": "戌亥",
+      "void": "辰巳",
+      "center": "辰巳",
+      "branchDeLonely": "卯辰",
+      "branchDeVoid": "酉戌",
+      "centerSet": [
+        4,
+        5
+      ],
+      "lonelySet": [
+        10,
+        11
+      ],
+      "elementSet": [
+        "土",
+        "水"
+      ]
+    },
+    {
+      "j": 1,
+      "start": "戌",
+      "used": "戌亥子丑寅卯辰巳午未",
+      "lonely": "申酉",
+      "void": "寅卯",
+      "center": "寅卯",
+      "branchDeLonely": "丑寅",
+      "branchDeVoid": "未申",
+      "centerSet": [
+        2,
+        3
+      ],
+      "lonelySet": [
+        8,
+        9
+      ],
+      "elementSet": [
+        "金"
+      ]
+    },
+    {
+      "j": 2,
+      "start": "申",
+      "used": "申酉戌亥子丑寅卯辰巳",
+      "lonely": "午未",
+      "void": "子丑",
+      "center": "子丑",
+      "branchDeLonely": "亥子",
+      "branchDeVoid": "巳午",
+      "centerSet": [
+        0,
+        1
+      ],
+      "lonelySet": [
+        6,
+        7
+      ],
+      "elementSet": [
+        "火",
+        "土"
+      ]
+    },
+    {
+      "j": 3,
+      "start": "午",
+      "used": "午未申酉戌亥子丑寅卯",
+      "lonely": "辰巳",
+      "void": "戌亥",
+      "center": "戌亥",
+      "branchDeLonely": "酉戌",
+      "branchDeVoid": "卯辰",
+      "centerSet": [
+        10,
+        11
+      ],
+      "lonelySet": [
+        4,
+        5
+      ],
+      "elementSet": [
+        "土",
+        "火"
+      ]
+    },
+    {
+      "j": 4,
+      "start": "辰",
+      "used": "辰巳午未申酉戌亥子丑",
+      "lonely": "寅卯",
+      "void": "申酉",
+      "center": "申酉",
+      "branchDeLonely": "未申",
+      "branchDeVoid": "丑寅",
+      "centerSet": [
+        8,
+        9
+      ],
+      "lonelySet": [
+        2,
+        3
+      ],
+      "elementSet": [
+        "木"
+      ]
+    },
+    {
+      "j": 5,
+      "start": "寅",
+      "used": "寅卯辰巳午未申酉戌亥",
+      "lonely": "子丑",
+      "void": "午未",
+      "center": "午未",
+      "branchDeLonely": "巳午",
+      "branchDeVoid": "亥子",
+      "centerSet": [
+        6,
+        7
+      ],
+      "lonelySet": [
+        0,
+        1
+      ],
+      "elementSet": [
+        "水",
+        "土"
+      ]
+    }
+  ],
+  "months": [
+    {
+      "z": "子",
+      "i": 0,
+      "hex": "復",
+      "mask": 1,
+      "yang": 1,
+      "changedLine": 1,
+      "dir": "增陽",
+      "de": "室",
+      "punishment": "野",
+      "rank": 0,
+      "pRank": 6
+    },
+    {
+      "z": "丑",
+      "i": 1,
+      "hex": "臨",
+      "mask": 3,
+      "yang": 2,
+      "changedLine": 2,
+      "dir": "增陽",
+      "de": "堂",
+      "punishment": "街",
+      "rank": 1,
+      "pRank": 5
+    },
+    {
+      "z": "寅",
+      "i": 2,
+      "hex": "泰",
+      "mask": 7,
+      "yang": 3,
+      "changedLine": 3,
+      "dir": "增陽",
+      "de": "庭",
+      "punishment": "巷",
+      "rank": 2,
+      "pRank": 4
+    },
+    {
+      "z": "卯",
+      "i": 3,
+      "hex": "大壯",
+      "mask": 15,
+      "yang": 4,
+      "changedLine": 4,
+      "dir": "增陽",
+      "de": "門",
+      "punishment": "門",
+      "rank": 3,
+      "pRank": 3
+    },
+    {
+      "z": "辰",
+      "i": 4,
+      "hex": "夬",
+      "mask": 31,
+      "yang": 5,
+      "changedLine": 5,
+      "dir": "增陽",
+      "de": "巷",
+      "punishment": "庭",
+      "rank": 4,
+      "pRank": 2
+    },
+    {
+      "z": "巳",
+      "i": 5,
+      "hex": "乾",
+      "mask": 63,
+      "yang": 6,
+      "changedLine": 6,
+      "dir": "增陽",
+      "de": "街",
+      "punishment": "堂",
+      "rank": 5,
+      "pRank": 1
+    },
+    {
+      "z": "午",
+      "i": 6,
+      "hex": "姤",
+      "mask": 62,
+      "yang": 5,
+      "changedLine": 1,
+      "dir": "減陽",
+      "de": "野",
+      "punishment": "室",
+      "rank": 6,
+      "pRank": 0
+    },
+    {
+      "z": "未",
+      "i": 7,
+      "hex": "遯",
+      "mask": 60,
+      "yang": 4,
+      "changedLine": 2,
+      "dir": "減陽",
+      "de": "街",
+      "punishment": "堂",
+      "rank": 5,
+      "pRank": 1
+    },
+    {
+      "z": "申",
+      "i": 8,
+      "hex": "否",
+      "mask": 56,
+      "yang": 3,
+      "changedLine": 3,
+      "dir": "減陽",
+      "de": "巷",
+      "punishment": "庭",
+      "rank": 4,
+      "pRank": 2
+    },
+    {
+      "z": "酉",
+      "i": 9,
+      "hex": "觀",
+      "mask": 48,
+      "yang": 2,
+      "changedLine": 4,
+      "dir": "減陽",
+      "de": "門",
+      "punishment": "門",
+      "rank": 3,
+      "pRank": 3
+    },
+    {
+      "z": "戌",
+      "i": 10,
+      "hex": "剥",
+      "mask": 32,
+      "yang": 1,
+      "changedLine": 5,
+      "dir": "減陽",
+      "de": "庭",
+      "punishment": "巷",
+      "rank": 2,
+      "pRank": 4
+    },
+    {
+      "z": "亥",
+      "i": 11,
+      "hex": "坤",
+      "mask": 0,
+      "yang": 0,
+      "changedLine": 6,
+      "dir": "減陽",
+      "de": "堂",
+      "punishment": "街",
+      "rank": 1,
+      "pRank": 5
+    }
+  ],
+  "collisions": [
+    {
+      "yang": 0,
+      "months": [
+        {
+          "z": "亥",
+          "de": "堂",
+          "punishment": "街"
+        }
+      ]
+    },
+    {
+      "yang": 1,
+      "months": [
+        {
+          "z": "子",
+          "de": "室",
+          "punishment": "野"
+        },
+        {
+          "z": "戌",
+          "de": "庭",
+          "punishment": "巷"
+        }
+      ]
+    },
+    {
+      "yang": 2,
+      "months": [
+        {
+          "z": "丑",
+          "de": "堂",
+          "punishment": "街"
+        },
+        {
+          "z": "酉",
+          "de": "門",
+          "punishment": "門"
+        }
+      ]
+    },
+    {
+      "yang": 3,
+      "months": [
+        {
+          "z": "寅",
+          "de": "庭",
+          "punishment": "巷"
+        },
+        {
+          "z": "申",
+          "de": "巷",
+          "punishment": "庭"
+        }
+      ]
+    },
+    {
+      "yang": 4,
+      "months": [
+        {
+          "z": "卯",
+          "de": "門",
+          "punishment": "門"
+        },
+        {
+          "z": "未",
+          "de": "街",
+          "punishment": "堂"
+        }
+      ]
+    },
+    {
+      "yang": 5,
+      "months": [
+        {
+          "z": "辰",
+          "de": "巷",
+          "punishment": "庭"
+        },
+        {
+          "z": "午",
+          "de": "野",
+          "punishment": "室"
+        }
+      ]
+    },
+    {
+      "yang": 6,
+      "months": [
+        {
+          "z": "巳",
+          "de": "街",
+          "punishment": "堂"
+        }
+      ]
+    }
+  ],
+  "sideAnchor": "立時之元、冬夏二至後、得甲己之日夜半、起甲子。"
+}
