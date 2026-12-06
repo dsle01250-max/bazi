@@ -1,0 +1,1426 @@
+{
+  "scope": "Abstract Lo Shu permutations and conditional time models; no claims of ancient entire-square numeric movement or actual meteorological effect. Wind same/opposite uses text only; other 6 unclassified. D4 seasonal conjugation uses numeric visit d mod9 and fixed center. 90-day two half cycles model assumed 9-day slots.",
+  "checks": [
+    "all permutations",
+    "D4 exactly",
+    "even ring only",
+    "numeric fly only identity magic",
+    "relative reading",
+    "season conjugation invariant",
+    "two independently phased halves",
+    "three-year 366 clock return"
+  ],
+  "permCount": 362880,
+  "sol": [
+    [
+      2,
+      7,
+      6,
+      9,
+      5,
+      1,
+      4,
+      3,
+      8
+    ],
+    [
+      2,
+      9,
+      4,
+      7,
+      5,
+      3,
+      6,
+      1,
+      8
+    ],
+    [
+      4,
+      3,
+      8,
+      9,
+      5,
+      1,
+      2,
+      7,
+      6
+    ],
+    [
+      4,
+      9,
+      2,
+      3,
+      5,
+      7,
+      8,
+      1,
+      6
+    ],
+    [
+      6,
+      1,
+      8,
+      7,
+      5,
+      3,
+      2,
+      9,
+      4
+    ],
+    [
+      6,
+      7,
+      2,
+      1,
+      5,
+      9,
+      8,
+      3,
+      4
+    ],
+    [
+      8,
+      1,
+      6,
+      3,
+      5,
+      7,
+      4,
+      9,
+      2
+    ],
+    [
+      8,
+      3,
+      4,
+      1,
+      5,
+      9,
+      6,
+      7,
+      2
+    ]
+  ],
+  "D4": [
+    [
+      4,
+      9,
+      2,
+      3,
+      5,
+      7,
+      8,
+      1,
+      6
+    ],
+    [
+      2,
+      9,
+      4,
+      7,
+      5,
+      3,
+      6,
+      1,
+      8
+    ],
+    [
+      8,
+      3,
+      4,
+      1,
+      5,
+      9,
+      6,
+      7,
+      2
+    ],
+    [
+      6,
+      7,
+      2,
+      1,
+      5,
+      9,
+      8,
+      3,
+      4
+    ],
+    [
+      6,
+      1,
+      8,
+      7,
+      5,
+      3,
+      2,
+      9,
+      4
+    ],
+    [
+      8,
+      1,
+      6,
+      3,
+      5,
+      7,
+      4,
+      9,
+      2
+    ],
+    [
+      2,
+      7,
+      6,
+      9,
+      5,
+      1,
+      4,
+      3,
+      8
+    ],
+    [
+      4,
+      3,
+      8,
+      9,
+      5,
+      1,
+      2,
+      7,
+      6
+    ]
+  ],
+  "ringStates": [
+    {
+      "k": 0,
+      "a": [
+        4,
+        9,
+        2,
+        3,
+        5,
+        7,
+        8,
+        1,
+        6
+      ],
+      "sums": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "magic": true,
+      "opposite": true
+    },
+    {
+      "k": 1,
+      "a": [
+        3,
+        4,
+        9,
+        8,
+        5,
+        2,
+        1,
+        6,
+        7
+      ],
+      "sums": [
+        16,
+        15,
+        14,
+        12,
+        15,
+        18,
+        15,
+        15
+      ],
+      "magic": false,
+      "opposite": true
+    },
+    {
+      "k": 2,
+      "a": [
+        8,
+        3,
+        4,
+        1,
+        5,
+        9,
+        6,
+        7,
+        2
+      ],
+      "sums": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "magic": true,
+      "opposite": true
+    },
+    {
+      "k": 3,
+      "a": [
+        1,
+        8,
+        3,
+        6,
+        5,
+        4,
+        7,
+        2,
+        9
+      ],
+      "sums": [
+        12,
+        15,
+        18,
+        14,
+        15,
+        16,
+        15,
+        15
+      ],
+      "magic": false,
+      "opposite": true
+    },
+    {
+      "k": 4,
+      "a": [
+        6,
+        1,
+        8,
+        7,
+        5,
+        3,
+        2,
+        9,
+        4
+      ],
+      "sums": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "magic": true,
+      "opposite": true
+    },
+    {
+      "k": 5,
+      "a": [
+        7,
+        6,
+        1,
+        2,
+        5,
+        8,
+        9,
+        4,
+        3
+      ],
+      "sums": [
+        14,
+        15,
+        16,
+        18,
+        15,
+        12,
+        15,
+        15
+      ],
+      "magic": false,
+      "opposite": true
+    },
+    {
+      "k": 6,
+      "a": [
+        2,
+        7,
+        6,
+        9,
+        5,
+        1,
+        4,
+        3,
+        8
+      ],
+      "sums": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "magic": true,
+      "opposite": true
+    },
+    {
+      "k": 7,
+      "a": [
+        9,
+        2,
+        7,
+        4,
+        5,
+        6,
+        3,
+        8,
+        1
+      ],
+      "sums": [
+        18,
+        15,
+        12,
+        16,
+        15,
+        14,
+        15,
+        15
+      ],
+      "magic": false,
+      "opposite": true
+    }
+  ],
+  "fly": [
+    {
+      "k": 0,
+      "a": [
+        4,
+        9,
+        2,
+        3,
+        5,
+        7,
+        8,
+        1,
+        6
+      ],
+      "sums": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "magic": true,
+      "center": 5,
+      "posFive": 4
+    },
+    {
+      "k": 1,
+      "a": [
+        5,
+        1,
+        3,
+        4,
+        6,
+        8,
+        9,
+        2,
+        7
+      ],
+      "sums": [
+        9,
+        18,
+        18,
+        18,
+        9,
+        18,
+        18,
+        18
+      ],
+      "magic": false,
+      "center": 6,
+      "posFive": 0
+    },
+    {
+      "k": 2,
+      "a": [
+        6,
+        2,
+        4,
+        5,
+        7,
+        9,
+        1,
+        3,
+        8
+      ],
+      "sums": [
+        12,
+        21,
+        12,
+        12,
+        12,
+        21,
+        21,
+        12
+      ],
+      "magic": false,
+      "center": 7,
+      "posFive": 3
+    },
+    {
+      "k": 3,
+      "a": [
+        7,
+        3,
+        5,
+        6,
+        8,
+        1,
+        2,
+        4,
+        9
+      ],
+      "sums": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        24,
+        15
+      ],
+      "magic": false,
+      "center": 8,
+      "posFive": 2
+    },
+    {
+      "k": 4,
+      "a": [
+        8,
+        4,
+        6,
+        7,
+        9,
+        2,
+        3,
+        5,
+        1
+      ],
+      "sums": [
+        18,
+        18,
+        9,
+        18,
+        18,
+        9,
+        18,
+        18
+      ],
+      "magic": false,
+      "center": 9,
+      "posFive": 7
+    },
+    {
+      "k": 5,
+      "a": [
+        9,
+        5,
+        7,
+        8,
+        1,
+        3,
+        4,
+        6,
+        2
+      ],
+      "sums": [
+        21,
+        12,
+        12,
+        21,
+        12,
+        12,
+        12,
+        12
+      ],
+      "magic": false,
+      "center": 1,
+      "posFive": 1
+    },
+    {
+      "k": 6,
+      "a": [
+        1,
+        6,
+        8,
+        9,
+        2,
+        4,
+        5,
+        7,
+        3
+      ],
+      "sums": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        6,
+        15
+      ],
+      "magic": false,
+      "center": 2,
+      "posFive": 6
+    },
+    {
+      "k": 7,
+      "a": [
+        2,
+        7,
+        9,
+        1,
+        3,
+        5,
+        6,
+        8,
+        4
+      ],
+      "sums": [
+        18,
+        9,
+        18,
+        9,
+        18,
+        18,
+        9,
+        18
+      ],
+      "magic": false,
+      "center": 3,
+      "posFive": 5
+    },
+    {
+      "k": 8,
+      "a": [
+        3,
+        8,
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        5
+      ],
+      "sums": [
+        12,
+        12,
+        21,
+        12,
+        21,
+        12,
+        12,
+        12
+      ],
+      "magic": false,
+      "center": 4,
+      "posFive": 8
+    }
+  ],
+  "wind": [
+    {
+      "s": 0,
+      "w": 0,
+      "source": 1,
+      "incoming": 1,
+      "relative": 0,
+      "status": "same"
+    },
+    {
+      "s": 0,
+      "w": 1,
+      "source": 1,
+      "incoming": 8,
+      "relative": 1,
+      "status": "other"
+    },
+    {
+      "s": 0,
+      "w": 2,
+      "source": 1,
+      "incoming": 3,
+      "relative": 2,
+      "status": "other"
+    },
+    {
+      "s": 0,
+      "w": 3,
+      "source": 1,
+      "incoming": 4,
+      "relative": 3,
+      "status": "other"
+    },
+    {
+      "s": 0,
+      "w": 4,
+      "source": 1,
+      "incoming": 9,
+      "relative": 4,
+      "status": "opposite"
+    },
+    {
+      "s": 0,
+      "w": 5,
+      "source": 1,
+      "incoming": 2,
+      "relative": 5,
+      "status": "other"
+    },
+    {
+      "s": 0,
+      "w": 6,
+      "source": 1,
+      "incoming": 7,
+      "relative": 6,
+      "status": "other"
+    },
+    {
+      "s": 0,
+      "w": 7,
+      "source": 1,
+      "incoming": 6,
+      "relative": 7,
+      "status": "other"
+    },
+    {
+      "s": 1,
+      "w": 0,
+      "source": 8,
+      "incoming": 1,
+      "relative": 7,
+      "status": "other"
+    },
+    {
+      "s": 1,
+      "w": 1,
+      "source": 8,
+      "incoming": 8,
+      "relative": 0,
+      "status": "same"
+    },
+    {
+      "s": 1,
+      "w": 2,
+      "source": 8,
+      "incoming": 3,
+      "relative": 1,
+      "status": "other"
+    },
+    {
+      "s": 1,
+      "w": 3,
+      "source": 8,
+      "incoming": 4,
+      "relative": 2,
+      "status": "other"
+    },
+    {
+      "s": 1,
+      "w": 4,
+      "source": 8,
+      "incoming": 9,
+      "relative": 3,
+      "status": "other"
+    },
+    {
+      "s": 1,
+      "w": 5,
+      "source": 8,
+      "incoming": 2,
+      "relative": 4,
+      "status": "opposite"
+    },
+    {
+      "s": 1,
+      "w": 6,
+      "source": 8,
+      "incoming": 7,
+      "relative": 5,
+      "status": "other"
+    },
+    {
+      "s": 1,
+      "w": 7,
+      "source": 8,
+      "incoming": 6,
+      "relative": 6,
+      "status": "other"
+    },
+    {
+      "s": 2,
+      "w": 0,
+      "source": 3,
+      "incoming": 1,
+      "relative": 6,
+      "status": "other"
+    },
+    {
+      "s": 2,
+      "w": 1,
+      "source": 3,
+      "incoming": 8,
+      "relative": 7,
+      "status": "other"
+    },
+    {
+      "s": 2,
+      "w": 2,
+      "source": 3,
+      "incoming": 3,
+      "relative": 0,
+      "status": "same"
+    },
+    {
+      "s": 2,
+      "w": 3,
+      "source": 3,
+      "incoming": 4,
+      "relative": 1,
+      "status": "other"
+    },
+    {
+      "s": 2,
+      "w": 4,
+      "source": 3,
+      "incoming": 9,
+      "relative": 2,
+      "status": "other"
+    },
+    {
+      "s": 2,
+      "w": 5,
+      "source": 3,
+      "incoming": 2,
+      "relative": 3,
+      "status": "other"
+    },
+    {
+      "s": 2,
+      "w": 6,
+      "source": 3,
+      "incoming": 7,
+      "relative": 4,
+      "status": "opposite"
+    },
+    {
+      "s": 2,
+      "w": 7,
+      "source": 3,
+      "incoming": 6,
+      "relative": 5,
+      "status": "other"
+    },
+    {
+      "s": 3,
+      "w": 0,
+      "source": 4,
+      "incoming": 1,
+      "relative": 5,
+      "status": "other"
+    },
+    {
+      "s": 3,
+      "w": 1,
+      "source": 4,
+      "incoming": 8,
+      "relative": 6,
+      "status": "other"
+    },
+    {
+      "s": 3,
+      "w": 2,
+      "source": 4,
+      "incoming": 3,
+      "relative": 7,
+      "status": "other"
+    },
+    {
+      "s": 3,
+      "w": 3,
+      "source": 4,
+      "incoming": 4,
+      "relative": 0,
+      "status": "same"
+    },
+    {
+      "s": 3,
+      "w": 4,
+      "source": 4,
+      "incoming": 9,
+      "relative": 1,
+      "status": "other"
+    },
+    {
+      "s": 3,
+      "w": 5,
+      "source": 4,
+      "incoming": 2,
+      "relative": 2,
+      "status": "other"
+    },
+    {
+      "s": 3,
+      "w": 6,
+      "source": 4,
+      "incoming": 7,
+      "relative": 3,
+      "status": "other"
+    },
+    {
+      "s": 3,
+      "w": 7,
+      "source": 4,
+      "incoming": 6,
+      "relative": 4,
+      "status": "opposite"
+    },
+    {
+      "s": 4,
+      "w": 0,
+      "source": 9,
+      "incoming": 1,
+      "relative": 4,
+      "status": "opposite"
+    },
+    {
+      "s": 4,
+      "w": 1,
+      "source": 9,
+      "incoming": 8,
+      "relative": 5,
+      "status": "other"
+    },
+    {
+      "s": 4,
+      "w": 2,
+      "source": 9,
+      "incoming": 3,
+      "relative": 6,
+      "status": "other"
+    },
+    {
+      "s": 4,
+      "w": 3,
+      "source": 9,
+      "incoming": 4,
+      "relative": 7,
+      "status": "other"
+    },
+    {
+      "s": 4,
+      "w": 4,
+      "source": 9,
+      "incoming": 9,
+      "relative": 0,
+      "status": "same"
+    },
+    {
+      "s": 4,
+      "w": 5,
+      "source": 9,
+      "incoming": 2,
+      "relative": 1,
+      "status": "other"
+    },
+    {
+      "s": 4,
+      "w": 6,
+      "source": 9,
+      "incoming": 7,
+      "relative": 2,
+      "status": "other"
+    },
+    {
+      "s": 4,
+      "w": 7,
+      "source": 9,
+      "incoming": 6,
+      "relative": 3,
+      "status": "other"
+    },
+    {
+      "s": 5,
+      "w": 0,
+      "source": 2,
+      "incoming": 1,
+      "relative": 3,
+      "status": "other"
+    },
+    {
+      "s": 5,
+      "w": 1,
+      "source": 2,
+      "incoming": 8,
+      "relative": 4,
+      "status": "opposite"
+    },
+    {
+      "s": 5,
+      "w": 2,
+      "source": 2,
+      "incoming": 3,
+      "relative": 5,
+      "status": "other"
+    },
+    {
+      "s": 5,
+      "w": 3,
+      "source": 2,
+      "incoming": 4,
+      "relative": 6,
+      "status": "other"
+    },
+    {
+      "s": 5,
+      "w": 4,
+      "source": 2,
+      "incoming": 9,
+      "relative": 7,
+      "status": "other"
+    },
+    {
+      "s": 5,
+      "w": 5,
+      "source": 2,
+      "incoming": 2,
+      "relative": 0,
+      "status": "same"
+    },
+    {
+      "s": 5,
+      "w": 6,
+      "source": 2,
+      "incoming": 7,
+      "relative": 1,
+      "status": "other"
+    },
+    {
+      "s": 5,
+      "w": 7,
+      "source": 2,
+      "incoming": 6,
+      "relative": 2,
+      "status": "other"
+    },
+    {
+      "s": 6,
+      "w": 0,
+      "source": 7,
+      "incoming": 1,
+      "relative": 2,
+      "status": "other"
+    },
+    {
+      "s": 6,
+      "w": 1,
+      "source": 7,
+      "incoming": 8,
+      "relative": 3,
+      "status": "other"
+    },
+    {
+      "s": 6,
+      "w": 2,
+      "source": 7,
+      "incoming": 3,
+      "relative": 4,
+      "status": "opposite"
+    },
+    {
+      "s": 6,
+      "w": 3,
+      "source": 7,
+      "incoming": 4,
+      "relative": 5,
+      "status": "other"
+    },
+    {
+      "s": 6,
+      "w": 4,
+      "source": 7,
+      "incoming": 9,
+      "relative": 6,
+      "status": "other"
+    },
+    {
+      "s": 6,
+      "w": 5,
+      "source": 7,
+      "incoming": 2,
+      "relative": 7,
+      "status": "other"
+    },
+    {
+      "s": 6,
+      "w": 6,
+      "source": 7,
+      "incoming": 7,
+      "relative": 0,
+      "status": "same"
+    },
+    {
+      "s": 6,
+      "w": 7,
+      "source": 7,
+      "incoming": 6,
+      "relative": 1,
+      "status": "other"
+    },
+    {
+      "s": 7,
+      "w": 0,
+      "source": 6,
+      "incoming": 1,
+      "relative": 1,
+      "status": "other"
+    },
+    {
+      "s": 7,
+      "w": 1,
+      "source": 6,
+      "incoming": 8,
+      "relative": 2,
+      "status": "other"
+    },
+    {
+      "s": 7,
+      "w": 2,
+      "source": 6,
+      "incoming": 3,
+      "relative": 3,
+      "status": "other"
+    },
+    {
+      "s": 7,
+      "w": 3,
+      "source": 6,
+      "incoming": 4,
+      "relative": 4,
+      "status": "opposite"
+    },
+    {
+      "s": 7,
+      "w": 4,
+      "source": 6,
+      "incoming": 9,
+      "relative": 5,
+      "status": "other"
+    },
+    {
+      "s": 7,
+      "w": 5,
+      "source": 6,
+      "incoming": 2,
+      "relative": 6,
+      "status": "other"
+    },
+    {
+      "s": 7,
+      "w": 6,
+      "source": 6,
+      "incoming": 7,
+      "relative": 7,
+      "status": "other"
+    },
+    {
+      "s": 7,
+      "w": 7,
+      "source": 6,
+      "incoming": 6,
+      "relative": 0,
+      "status": "same"
+    }
+  ],
+  "seasonMaps": 4096,
+  "best": 8,
+  "worst": 8,
+  "centerCounts": [
+    40
+  ],
+  "phases": [
+    {
+      "a": 0,
+      "b": 0,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "end": 9,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "end": 9,
+      "split": 9,
+      "adjacent": false
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "end": 9,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "end": 9,
+      "split": 9,
+      "adjacent": false
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "end": 9,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "end": 9,
+      "split": 9,
+      "adjacent": false
+    },
+    {
+      "a": 3,
+      "b": 0,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "end": 0,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "end": 9,
+      "split": 0,
+      "adjacent": false
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "end": 9,
+      "split": 9,
+      "adjacent": false
+    },
+    {
+      "a": 4,
+      "b": 0,
+      "end": 0,
+      "split": 9,
+      "adjacent": true
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "end": 0,
+      "split": 9,
+      "adjacent": false
+    },
+    {
+      "a": 4,
+      "b": 2,
+      "end": 0,
+      "split": 9,
+      "adjacent": false
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "end": 9,
+      "split": 9,
+      "adjacent": false
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "end": 9,
+      "split": 18,
+      "adjacent": false
+    }
+  ],
+  "clock": [
+    {
+      "sector": 0,
+      "palace": 1,
+      "start": 0,
+      "end": 46,
+      "dayPhase": 0
+    },
+    {
+      "sector": 1,
+      "palace": 8,
+      "start": 46,
+      "end": 92,
+      "dayPhase": 1
+    },
+    {
+      "sector": 2,
+      "palace": 3,
+      "start": 92,
+      "end": 138,
+      "dayPhase": 2
+    },
+    {
+      "sector": 3,
+      "palace": 4,
+      "start": 138,
+      "end": 183,
+      "dayPhase": 3
+    },
+    {
+      "sector": 4,
+      "palace": 9,
+      "start": 183,
+      "end": 229,
+      "dayPhase": 3
+    },
+    {
+      "sector": 5,
+      "palace": 2,
+      "start": 229,
+      "end": 275,
+      "dayPhase": 4
+    },
+    {
+      "sector": 6,
+      "palace": 7,
+      "start": 275,
+      "end": 321,
+      "dayPhase": 5
+    },
+    {
+      "sector": 7,
+      "palace": 6,
+      "start": 321,
+      "end": 366,
+      "dayPhase": 6
+    }
+  ],
+  "years": [
+    {
+      "y": 0,
+      "continuous": 0,
+      "reset": 0
+    },
+    {
+      "y": 1,
+      "continuous": 6,
+      "reset": 0
+    },
+    {
+      "y": 2,
+      "continuous": 3,
+      "reset": 0
+    },
+    {
+      "y": 3,
+      "continuous": 0,
+      "reset": 0
+    }
+  ]
+}
