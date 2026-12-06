@@ -1,0 +1,227 @@
+{
+  "scope": "1822 secondary transcription, not original calendar. 1835 uncorrected electronic diary, 1836 printed transcription screenshot, 1838 frozen date. Fixed-Y model uses NAOJ approximate age formula and two conditional hour origins; not full Kansei reconstruction or historical time-zone conversion. 1836 八ツ後 is not scored as precise hour.",
+  "checks": [
+    "four source intervals have 12 civil-day start offset",
+    "all entry offsets equal 12+2/12+1/100",
+    "continuous scaled model fits within one 0.01-day mark",
+    "unscaled nominal 12 and 18 fail all four continuous offsets",
+    "civil total differs from continuous and nominal",
+    "day pillar and 1838 anchor agree with frozen outputs",
+    "1835 conditional time anchor predicts both later civil dates",
+    "360 and 365 fail 1838 while 365.25 survives"
+  ],
+  "year1822": 365.242357955272,
+  "year1835": 365.242363615082,
+  "rows": [
+    {
+      "season": "春",
+      "source": [
+        16,
+        28,
+        17,
+        30,
+        [
+          8,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "startDelta": 12,
+      "endDelta": 19,
+      "before": 12.176666666666668,
+      "soil": 18.263333333333332,
+      "month": 30.439999999999998,
+      "errorBeforeMinutes": 2.766818146945127,
+      "errorSoilMinutes": 1.7502272204160363,
+      "errorMonthMinutes": 4.517045367358605
+    },
+    {
+      "season": "夏",
+      "source": [
+        20,
+        3,
+        21,
+        29,
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "startDelta": 12,
+      "endDelta": 18,
+      "before": 12.176666666666666,
+      "soil": 18.26,
+      "month": 30.436666666666667,
+      "errorBeforeMinutes": 2.766818146942569,
+      "errorSoilMinutes": -3.049772779579598,
+      "errorMonthMinutes": -0.28295463263702914
+    },
+    {
+      "season": "秋",
+      "source": [
+        23,
+        5,
+        23,
+        30,
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "startDelta": 12,
+      "endDelta": 18,
+      "before": 12.176666666666666,
+      "soil": 18.259999999999998,
+      "month": 30.436666666666664,
+      "errorBeforeMinutes": 2.766818146942569,
+      "errorSoilMinutes": -3.049772779584714,
+      "errorMonthMinutes": -0.28295463264214504
+    },
+    {
+      "season": "冬",
+      "source": [
+        25,
+        7,
+        26,
+        30,
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "startDelta": 12,
+      "endDelta": 19,
+      "before": 12.176666666666668,
+      "soil": 18.259999999999998,
+      "month": 30.436666666666667,
+      "errorBeforeMinutes": 2.766818146945127,
+      "errorSoilMinutes": -3.049772779584714,
+      "errorMonthMinutes": -0.28295463263702914
+    }
+  ],
+  "totals": {
+    "civil": 74,
+    "continuous": 73.04333333333332,
+    "scaled": 73.0484715910544,
+    "nominal": 72
+  },
+  "dated": [
+    {
+      "date": "1835-07-20",
+      "pillar": "癸丑",
+      "time": "辰四刻",
+      "jdn": 2391480,
+      "addr": 49,
+      "derived": "癸丑",
+      "n": 9,
+      "element": "木",
+      "dayOffset": 0,
+      "modelOffset": 0.33166666666666667,
+      "modelCivilOffset": 0,
+      "modelHour": 7.959999999999997,
+      "alternateModelHour": 8.959999999999999,
+      "alternateCivilOffset": 0
+    },
+    {
+      "date": "1836-07-19",
+      "pillar": "戊午",
+      "time": "八ツ後",
+      "jdn": 2391845,
+      "addr": 54,
+      "derived": "戊午",
+      "n": 3,
+      "element": "火",
+      "dayOffset": 365,
+      "modelOffset": 365.57403028174866,
+      "modelCivilOffset": 365,
+      "modelHour": 13.776726761967893,
+      "alternateModelHour": 14.776726761968348,
+      "alternateCivilOffset": 365
+    },
+    {
+      "date": "1838-07-20",
+      "pillar": "己巳",
+      "time": "date only",
+      "jdn": 2392576,
+      "addr": 5,
+      "derived": "己巳",
+      "n": 9,
+      "element": "木",
+      "dayOffset": 1096,
+      "modelOffset": 1096.0587575119127,
+      "modelCivilOffset": 1096,
+      "modelHour": 1.4101802859058807,
+      "alternateModelHour": 2.4101802859076997,
+      "alternateCivilOffset": 1096
+    }
+  ],
+  "rivals": [
+    {
+      "Y": 360,
+      "days": [
+        0,
+        360,
+        1080
+      ],
+      "match": 1
+    },
+    {
+      "Y": 365,
+      "days": [
+        0,
+        365,
+        1095
+      ],
+      "match": 2
+    },
+    {
+      "Y": 365.25,
+      "days": [
+        0,
+        365,
+        1096
+      ],
+      "match": 3
+    },
+    {
+      "Y": 365.242363615082,
+      "days": [
+        0,
+        365,
+        1096
+      ],
+      "match": 3
+    }
+  ]
+}
