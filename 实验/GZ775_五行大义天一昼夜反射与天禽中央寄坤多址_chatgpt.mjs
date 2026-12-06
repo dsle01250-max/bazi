@@ -1,0 +1,34 @@
+import {readFileSync} from 'node:fs';
+function run(comb,wind,old,sky){
+const checks=[],ok=(s,v)=>{if(!v)throw Error(s);checks.push(s)},mod=(x,n)=>(x%n+n)%n,bs=[..."子丑寅卯辰巳午未申酉戌亥"],gs=[..."甲乙丙丁戊己庚辛壬癸"],e=[..."木火土金水"],counts=(xs)=>Object.fromEntries(e.map(x=>[x,xs.filter(y=>y===x).length]));
+const gods=["神后","大吉","功曹","太衝","天剛","太一","勝先","小吉","傳送","從魁","河魁","微明"],gp=[..."水土木木土火火土金金土水"];
+const tg=[["甲戊庚","丑","未"],["乙己","子","申"],["丙丁","亥","酉"],["辛","午","寅"],["壬癸","巳","卯"]];
+const dayNight=tg.map(([st,d,n])=>({st,day:d,night:n,dayGod:gods[bs.indexOf(d)],nightGod:gods[bs.indexOf(n)],computed:bs[mod(8-bs.indexOf(d),12)],frozen:comb.rows.find(x=>x.z===d).CD}));
+ok("all five source day-night pairs exact reflection and frozen CD",dayNight.every(x=>x.computed===x.night&&x.frozen===x.night));
+ok("ten distinct day-night branches exclude two fixed addresses",new Set(dayNight.flatMap(x=>[x.day,x.night])).size===10&&bs.filter(z=>!dayNight.some(x=>x.day===z||x.night===z)).join("")==="辰戌");
+const palgroups=["甲戊庚壬","乙己辛","丙丁癸"],pnames=["玉堂","明堂","絳宮"],stems=gs.map(st=>({st,pal:pnames[palgroups.findIndex(x=>x.includes(st))],group:tg.findIndex(x=>x[0].includes(st)),day:dayNight[tg.findIndex(x=>x[0].includes(st))].day,night:dayNight[tg.findIndex(x=>x[0].includes(st))].night}));
+const keys=[...new Set(stems.map(x=>x.pal+"|"+x.group))],fibers=keys.map(k=>({key:k,stems:stems.filter(x=>x.pal+"|"+x.group===k).map(x=>x.st).join("")}));
+ok("three-palace and five-day groups joint six keys not ten",keys.length===6&&fibers.map(x=>x.stems.length).sort().join()==="1,1,1,2,2,3");
+const generals=["天一","騰蛇","朱雀","六合","勾陳","靑龍","天空","白虎","太裳","玄武","太陰","天后"],generalP=[..."土火火木土木土金土水金水"];
+ok("twelve branch gods and relative generals have same phase histogram",JSON.stringify(counts(gp))===JSON.stringify(counts(generalP)));
+const rotations=bs.flatMap((_,offset)=>[1,-1].map(sign=>({offset,sign,match:gp.filter((v,j)=>v===generalP[mod(sign*(j-offset),12)]).length})));
+const max=Math.max(...rotations.map(x=>x.match));
+ok("no cyclic or reflected relabeling identifies the two phase tables",max<12);
+const actual=stems.flatMap(x=>["day","night"].flatMap(t=>[1,-1].map(sign=>{let offset=bs.indexOf(x[t]);return{st:x.st,period:t,sign,offset,match:rotations.find(y=>y.offset===offset&&y.sign===sign).match}})));
+const actualMax=Math.max(...actual.map(x=>x.match));
+const nine=[["天逢","坎","坎","木","破軍"],["天内","坤","坤","水","破軍"],["天衝","震","震","金","破軍"],["天輔","巽","巽","土","武曲"],["天禽","中","坤","火","廉貞"],["天心","乾","乾","木","文曲"],["天柱","兌","兌","水","祿存"],["天任","艮","艮","金","巨門"],["天英","離","離","土","貪狼"]].map(([name,home,lodge,phase,star])=>({name,home,lodge,phase,star,homePhase:home==="中"?"土":wind.rows.find(x=>x.g===home).phase,lodgePhase:wind.rows.find(x=>x.g===lodge).phase}));
+ok("nine homes eight lodged addresses seven star names five god phases",new Set(nine.map(x=>x.home)).size===9&&new Set(nine.map(x=>x.lodge)).size===8&&new Set(nine.map(x=>x.star)).size===7&&new Set(nine.map(x=>x.phase)).size===5);
+ok("all nine god phases differ from home and lodged palace phase",nine.every(x=>x.phase!==x.homePhase&&x.phase!==x.lodgePhase));
+ok("lodged Kun contains water and fire gods; central Tianqin retains fire",nine.filter(x=>x.lodge==="坤").map(x=>x.phase).join("")==="水火"&&nine.find(x=>x.home==="中").name==="天禽");
+const firstNine=[["天一","離"],["太一","坎"],["天符","中"],["攝提","坤"],["軒轅","震"],["招搖","巽"],["靑龍","乾"],["咸池","兌"],["太陰","艮"]];
+const eight=[["軒轅","乾","辰星"],["時刑","兌","牛"],["招搖","坤","角"],["昊時","離","翼"],["天候","巽","觜"],["雷公","震","星"],["曲隆","艮","奎"],["咸池","坎","井"]].map(([name,g,su])=>{let m=sky.rows.find(x=>x.name===su);return{name,g,su,prior:firstNine.find(x=>x[0]===name)?.[1]??null,branch:m?.branch??null,mansionGua:m?wind.rows.find(x=>x.branches.includes(m.branch)).g:null}});
+ok("shared names across nine and eight schemas differ in palace all three",eight.filter(x=>x.prior).length===3&&eight.filter(x=>x.prior).every(x=>x.prior!==x.g));
+ok("seven mansion shelter labels all differ from the god palace in prior branch-to-gua projection",eight.filter(x=>x.mansionGua).length===7&&eight.filter(x=>x.mansionGua).every(x=>x.mansionGua!==x.g));
+const loc=["子","丑","艮","寅","卯","辰","巽","巳","午","未","坤","申","酉","戌","乾","亥"],sixteen=["地主","陽德","和德","呂申","高藂","太陽","大昊","大神","大威","天道","大武","武德","大族","陰主","陰德","大義"].map((name,i)=>({name,loc:loc[i],oldPhase:old.partial[loc[i]]??null}));
+ok("new complete sixteen name/address list does not supply missing Xun phase",sixteen.filter(x=>x.oldPhase===null).map(x=>x.loc).join("")==="巽");
+const year=Array.from({length:36},(_,t)=>({t,base:t%9,qing:t%12,taiyin:mod(-Math.floor(t/3),12),harm:mod(-t,4)})),key=x=>[x.base,x.qing,x.taiyin,x.harm].join(",");
+ok("conditional joint yearly cycle 36 not full cartesian and nine+12 already identifies phase",new Set(year.map(key)).size===36&&new Set(year.map(x=>x.base+","+x.qing)).size===36);
+return{scope:"Kyoto volume5 L7–19, scan pp89–93; p94 next chapter preview. Historical symbolic classifications, no prognostic or military application. GZ767 CD, GZ773 gua, GZ686 partial sixteen phases, GZ772 mansions reused. Names normalizations limited to traditional glyph forms, 天逢 vs 蓬 print variant not silently equated with modern Qimen. Day/night reflection is mathematically equivalent to C after D, no evidence author used composition. General rotations are diagnostic only, relative forward direction not specified here. Nine-year and ten-step with two central visits are separate contracts; extra 12-year Taishui period conditional annual step, common zero phase only hypothetical. No actual year anchors or day/time calendar.",checks,dayNight,stems,fibers,gods,gp,generals,generalP,rotations,max,actual,actualMax,nine,firstNine,eight,sixteen,year,periods:[9,12,36,4],product:9*12*12*4,roleCounts:{home:9,lodge:8,star:7,phase:5},sourceVariants:["京都天逢/天内；印92天逢/天内，天柱子違/印疑子遠；不套現代天蓬天芮","京都九宮太一主水寒/印91水旱","京都黄帝八神圖舍於七星即星宿；辰星為行星名，不按宿表"]};
+}
+const paths=["../原始证据/GZ767_五行大义六合逆行与五合五离德门控实际输出_chatgpt.json","../原始证据/GZ773_五行大义八风五九日与土寄址及天地卦反射实际输出_chatgpt.json","../原始证据/GZ686_太乙十六神缺项五行与十精五态双时钟实际输出_chatgpt.json","../原始证据/GZ772_五行大义七政宿度三账与八土宿季相反证实际输出_chatgpt.json"];
+console.log(JSON.stringify(run(...paths.map(x=>JSON.parse(readFileSync(new URL(x,import.meta.url),'utf8')))),null,2));
