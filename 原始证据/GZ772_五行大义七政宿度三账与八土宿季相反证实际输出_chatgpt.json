@@ -1,0 +1,841 @@
+{
+  "scope": "Kyoto Wuxing Dayi v4 L41–70, NLC pp71–77 and p70 previous read. Source numerals transcribed, not silently corrected. Group totals order east north west south; raw 360 ancient degree sum not modern longitude or actual equatorial circle. Detailed labels are separate roles, 箕 extra wood retained, 柳 winter unassigned, autumn fire; no forced interpolation. Geometric horizon ideal no refraction, solar declinations ±23.7° illustrative, assumes 寅辰 centers and midseason representative solstice, not historical observational latitude. Four-division comparison external historical parameter, not claim Dayi constant rates meant as exact calendar. No actual ephemeris or predictive validity.",
+  "checks": [
+    "native totals and detailed counts kept distinct",
+    "individual star counts differ from headline counts",
+    "twelve branch partition four triples and eight pairs",
+    "all eight aggregate soil mansions are exactly four seasonal branches",
+    "aggregate soil arc totals 120, not 72, unequal quadrant allocations",
+    "detailed seasonal soil labels distinct from aggregate eight",
+    "frozen seven-star scheme maps all 60 day branches and contains four seasonal earth branches",
+    "seven-star earth includes extra four branches beyond mansion earth",
+    "literal constant speed incompatible with four-division 19 years 235 months",
+    "fixed sunrise centers are latitude-specific under ideal geometric horizon",
+    "only summer exact named dusk label across two quotations"
+  ],
+  "rows": [
+    {
+      "i": 0,
+      "name": "角",
+      "stars": 2,
+      "degree": 12,
+      "branch": "辰",
+      "group": "東",
+      "overall": "木",
+      "soil": true,
+      "warm": "木",
+      "autumn": "木",
+      "winter": "木",
+      "extra": null,
+      "start": 0,
+      "end": 12
+    },
+    {
+      "i": 1,
+      "name": "亢",
+      "stars": 4,
+      "degree": 9,
+      "branch": "辰",
+      "group": "東",
+      "overall": "木",
+      "soil": true,
+      "warm": "火",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 12,
+      "end": 21
+    },
+    {
+      "i": 2,
+      "name": "氐",
+      "stars": 4,
+      "degree": 15,
+      "branch": "卯",
+      "group": "東",
+      "overall": "木",
+      "soil": false,
+      "warm": "金",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 21,
+      "end": 36
+    },
+    {
+      "i": 3,
+      "name": "房",
+      "stars": 6,
+      "degree": 5,
+      "branch": "卯",
+      "group": "東",
+      "overall": "木",
+      "soil": false,
+      "warm": "土",
+      "autumn": "土",
+      "winter": "土",
+      "extra": null,
+      "start": 36,
+      "end": 41
+    },
+    {
+      "i": 4,
+      "name": "心",
+      "stars": 3,
+      "degree": 5,
+      "branch": "卯",
+      "group": "東",
+      "overall": "木",
+      "soil": false,
+      "warm": "木",
+      "autumn": "火",
+      "winter": "火",
+      "extra": null,
+      "start": 41,
+      "end": 46
+    },
+    {
+      "i": 5,
+      "name": "尾",
+      "stars": 9,
+      "degree": 18,
+      "branch": "寅",
+      "group": "東",
+      "overall": "木",
+      "soil": false,
+      "warm": "水",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 46,
+      "end": 64
+    },
+    {
+      "i": 6,
+      "name": "箕",
+      "stars": 4,
+      "degree": 11,
+      "branch": "寅",
+      "group": "東",
+      "overall": "木",
+      "soil": false,
+      "warm": "金",
+      "autumn": "土",
+      "winter": "土",
+      "extra": "木",
+      "start": 64,
+      "end": 75
+    },
+    {
+      "i": 7,
+      "name": "斗",
+      "stars": 6,
+      "degree": 26,
+      "branch": "丑",
+      "group": "北",
+      "overall": "水",
+      "soil": true,
+      "warm": "木",
+      "autumn": "木",
+      "winter": "木",
+      "extra": null,
+      "start": 75,
+      "end": 101
+    },
+    {
+      "i": 8,
+      "name": "牛",
+      "stars": 6,
+      "degree": 8,
+      "branch": "丑",
+      "group": "北",
+      "overall": "水",
+      "soil": true,
+      "warm": "木",
+      "autumn": "木",
+      "winter": "木",
+      "extra": null,
+      "start": 101,
+      "end": 109
+    },
+    {
+      "i": 9,
+      "name": "女",
+      "stars": 4,
+      "degree": 12,
+      "branch": "子",
+      "group": "北",
+      "overall": "水",
+      "soil": false,
+      "warm": "水",
+      "autumn": "火",
+      "winter": "火",
+      "extra": null,
+      "start": 109,
+      "end": 121
+    },
+    {
+      "i": 10,
+      "name": "虚",
+      "stars": 2,
+      "degree": 11,
+      "branch": "子",
+      "group": "北",
+      "overall": "水",
+      "soil": false,
+      "warm": "水",
+      "autumn": "金",
+      "winter": "金",
+      "extra": null,
+      "start": 121,
+      "end": 132
+    },
+    {
+      "i": 11,
+      "name": "危",
+      "stars": 3,
+      "degree": 17,
+      "branch": "子",
+      "group": "北",
+      "overall": "水",
+      "soil": false,
+      "warm": "水",
+      "autumn": "火",
+      "winter": "火",
+      "extra": null,
+      "start": 132,
+      "end": 149
+    },
+    {
+      "i": 12,
+      "name": "室",
+      "stars": 2,
+      "degree": 16,
+      "branch": "亥",
+      "group": "北",
+      "overall": "水",
+      "soil": false,
+      "warm": "木",
+      "autumn": "土",
+      "winter": "土",
+      "extra": null,
+      "start": 149,
+      "end": 165
+    },
+    {
+      "i": 13,
+      "name": "壁",
+      "stars": 2,
+      "degree": 9,
+      "branch": "亥",
+      "group": "北",
+      "overall": "水",
+      "soil": false,
+      "warm": "金",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 165,
+      "end": 174
+    },
+    {
+      "i": 14,
+      "name": "奎",
+      "stars": 16,
+      "degree": 16,
+      "branch": "戌",
+      "group": "西",
+      "overall": "金",
+      "soil": true,
+      "warm": "金",
+      "autumn": "火",
+      "winter": "火",
+      "extra": null,
+      "start": 174,
+      "end": 190
+    },
+    {
+      "i": 15,
+      "name": "婁",
+      "stars": 3,
+      "degree": 12,
+      "branch": "戌",
+      "group": "西",
+      "overall": "金",
+      "soil": true,
+      "warm": "水",
+      "autumn": "火",
+      "winter": "火",
+      "extra": null,
+      "start": 190,
+      "end": 202
+    },
+    {
+      "i": 16,
+      "name": "胃",
+      "stars": 3,
+      "degree": 14,
+      "branch": "酉",
+      "group": "西",
+      "overall": "金",
+      "soil": false,
+      "warm": "木",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 202,
+      "end": 216
+    },
+    {
+      "i": 17,
+      "name": "昴",
+      "stars": 7,
+      "degree": 11,
+      "branch": "酉",
+      "group": "西",
+      "overall": "金",
+      "soil": false,
+      "warm": "火",
+      "autumn": "金",
+      "winter": "金",
+      "extra": null,
+      "start": 216,
+      "end": 227
+    },
+    {
+      "i": 18,
+      "name": "畢",
+      "stars": 8,
+      "degree": 10,
+      "branch": "酉",
+      "group": "西",
+      "overall": "金",
+      "soil": false,
+      "warm": "金",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 227,
+      "end": 237
+    },
+    {
+      "i": 19,
+      "name": "觜",
+      "stars": 3,
+      "degree": 2,
+      "branch": "申",
+      "group": "西",
+      "overall": "金",
+      "soil": false,
+      "warm": "火",
+      "autumn": "土",
+      "winter": "土",
+      "extra": null,
+      "start": 237,
+      "end": 239
+    },
+    {
+      "i": 20,
+      "name": "參",
+      "stars": 10,
+      "degree": 9,
+      "branch": "申",
+      "group": "西",
+      "overall": "金",
+      "soil": false,
+      "warm": "火",
+      "autumn": "土",
+      "winter": "土",
+      "extra": null,
+      "start": 239,
+      "end": 248
+    },
+    {
+      "i": 21,
+      "name": "井",
+      "stars": 8,
+      "degree": 33,
+      "branch": "未",
+      "group": "南",
+      "overall": "火",
+      "soil": true,
+      "warm": "火",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 248,
+      "end": 281
+    },
+    {
+      "i": 22,
+      "name": "鬼",
+      "stars": 5,
+      "degree": 4,
+      "branch": "未",
+      "group": "南",
+      "overall": "火",
+      "soil": true,
+      "warm": "水",
+      "autumn": "火",
+      "winter": "火",
+      "extra": null,
+      "start": 281,
+      "end": 285
+    },
+    {
+      "i": 23,
+      "name": "柳",
+      "stars": 8,
+      "degree": 15,
+      "branch": "午",
+      "group": "南",
+      "overall": "火",
+      "soil": false,
+      "warm": "水",
+      "autumn": "火",
+      "winter": null,
+      "extra": null,
+      "start": 285,
+      "end": 300
+    },
+    {
+      "i": 24,
+      "name": "星",
+      "stars": 7,
+      "degree": 7,
+      "branch": "午",
+      "group": "南",
+      "overall": "火",
+      "soil": false,
+      "warm": "火",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 300,
+      "end": 307
+    },
+    {
+      "i": 25,
+      "name": "張",
+      "stars": 6,
+      "degree": 18,
+      "branch": "午",
+      "group": "南",
+      "overall": "火",
+      "soil": false,
+      "warm": "水",
+      "autumn": "水",
+      "winter": "水",
+      "extra": null,
+      "start": 307,
+      "end": 325
+    },
+    {
+      "i": 26,
+      "name": "翼",
+      "stars": 22,
+      "degree": 18,
+      "branch": "巳",
+      "group": "南",
+      "overall": "火",
+      "soil": false,
+      "warm": "木",
+      "autumn": "金",
+      "winter": "金",
+      "extra": null,
+      "start": 325,
+      "end": 343
+    },
+    {
+      "i": 27,
+      "name": "軫",
+      "stars": 4,
+      "degree": 17,
+      "branch": "巳",
+      "group": "南",
+      "overall": "火",
+      "soil": false,
+      "warm": "木",
+      "autumn": "土",
+      "winter": "土",
+      "extra": null,
+      "start": 343,
+      "end": 360
+    }
+  ],
+  "totals": [
+    {
+      "group": "東",
+      "sourceStars": 32,
+      "starSum": 32,
+      "printDegrees": 75,
+      "kyotoDegrees": 75,
+      "degreeSum": 75,
+      "soilDegrees": 21
+    },
+    {
+      "group": "北",
+      "sourceStars": 35,
+      "starSum": 25,
+      "printDegrees": 98,
+      "kyotoDegrees": 98,
+      "degreeSum": 99,
+      "soilDegrees": 34
+    },
+    {
+      "group": "西",
+      "sourceStars": 51,
+      "starSum": 50,
+      "printDegrees": 80,
+      "kyotoDegrees": 80,
+      "degreeSum": 74,
+      "soilDegrees": 28
+    },
+    {
+      "group": "南",
+      "sourceStars": 65,
+      "starSum": 60,
+      "printDegrees": 105,
+      "kyotoDegrees": 112,
+      "degreeSum": 112,
+      "soilDegrees": 37
+    }
+  ],
+  "fibers": [
+    {
+      "branch": "子",
+      "rows": [
+        "女",
+        "虚",
+        "危"
+      ],
+      "soil": [],
+      "degree": 40
+    },
+    {
+      "branch": "丑",
+      "rows": [
+        "斗",
+        "牛"
+      ],
+      "soil": [
+        "斗",
+        "牛"
+      ],
+      "degree": 34
+    },
+    {
+      "branch": "寅",
+      "rows": [
+        "尾",
+        "箕"
+      ],
+      "soil": [],
+      "degree": 29
+    },
+    {
+      "branch": "卯",
+      "rows": [
+        "氐",
+        "房",
+        "心"
+      ],
+      "soil": [],
+      "degree": 25
+    },
+    {
+      "branch": "辰",
+      "rows": [
+        "角",
+        "亢"
+      ],
+      "soil": [
+        "角",
+        "亢"
+      ],
+      "degree": 21
+    },
+    {
+      "branch": "巳",
+      "rows": [
+        "翼",
+        "軫"
+      ],
+      "soil": [],
+      "degree": 35
+    },
+    {
+      "branch": "午",
+      "rows": [
+        "柳",
+        "星",
+        "張"
+      ],
+      "soil": [],
+      "degree": 40
+    },
+    {
+      "branch": "未",
+      "rows": [
+        "井",
+        "鬼"
+      ],
+      "soil": [
+        "井",
+        "鬼"
+      ],
+      "degree": 37
+    },
+    {
+      "branch": "申",
+      "rows": [
+        "觜",
+        "參"
+      ],
+      "soil": [],
+      "degree": 11
+    },
+    {
+      "branch": "酉",
+      "rows": [
+        "胃",
+        "昴",
+        "畢"
+      ],
+      "soil": [],
+      "degree": 35
+    },
+    {
+      "branch": "戌",
+      "rows": [
+        "奎",
+        "婁"
+      ],
+      "soil": [
+        "奎",
+        "婁"
+      ],
+      "degree": 28
+    },
+    {
+      "branch": "亥",
+      "rows": [
+        "室",
+        "壁"
+      ],
+      "soil": [],
+      "degree": 25
+    }
+  ],
+  "seasonTables": [
+    {
+      "field": "warm",
+      "weights": {
+        "木": 116,
+        "火": 71,
+        "土": 5,
+        "金": 61,
+        "水": 107,
+        "未指定": 0
+      },
+      "soil": [
+        "房"
+      ]
+    },
+    {
+      "field": "autumn",
+      "weights": {
+        "木": 46,
+        "火": 81,
+        "土": 60,
+        "金": 40,
+        "水": 133,
+        "未指定": 0
+      },
+      "soil": [
+        "房",
+        "箕",
+        "室",
+        "觜",
+        "參",
+        "軫"
+      ]
+    },
+    {
+      "field": "winter",
+      "weights": {
+        "木": 46,
+        "火": 66,
+        "土": 60,
+        "金": 40,
+        "水": 133,
+        "未指定": 15
+      },
+      "soil": [
+        "房",
+        "箕",
+        "室",
+        "觜",
+        "參",
+        "軫"
+      ]
+    }
+  ],
+  "fold": [
+    {
+      "branch": "子",
+      "star": 1,
+      "element": "水",
+      "mansionSoil": false
+    },
+    {
+      "branch": "丑",
+      "star": 2,
+      "element": "水土",
+      "mansionSoil": true
+    },
+    {
+      "branch": "寅",
+      "star": 3,
+      "element": "木土",
+      "mansionSoil": false
+    },
+    {
+      "branch": "卯",
+      "star": 4,
+      "element": "金木",
+      "mansionSoil": false
+    },
+    {
+      "branch": "辰",
+      "star": 5,
+      "element": "金土",
+      "mansionSoil": true
+    },
+    {
+      "branch": "巳",
+      "star": 6,
+      "element": "火土",
+      "mansionSoil": false
+    },
+    {
+      "branch": "午",
+      "star": 7,
+      "element": "火",
+      "mansionSoil": false
+    },
+    {
+      "branch": "未",
+      "star": 6,
+      "element": "火土",
+      "mansionSoil": true
+    },
+    {
+      "branch": "申",
+      "star": 5,
+      "element": "金土",
+      "mansionSoil": false
+    },
+    {
+      "branch": "酉",
+      "star": 4,
+      "element": "金木",
+      "mansionSoil": false
+    },
+    {
+      "branch": "戌",
+      "star": 3,
+      "element": "木土",
+      "mansionSoil": true
+    },
+    {
+      "branch": "亥",
+      "star": 2,
+      "element": "水土",
+      "mansionSoil": false
+    }
+  ],
+  "moon": {
+    "year": 365.25,
+    "moonRate": 13.25,
+    "sunRate": 1,
+    "synodic": 29.816326530612244,
+    "comparison": 29.530851063829786,
+    "deltaDays": 0.28547546678245794,
+    "cycles19": 232.75,
+    "chapterMonths": 235,
+    "requiredMoonRate": 13.368421052631579
+  },
+  "latitudes": [
+    {
+      "lat": 0,
+      "spring": 90,
+      "summer": 66.30000000000001,
+      "winter": 113.7,
+      "summerDeviation": 6.300000000000011,
+      "winterDeviation": -6.299999999999997
+    },
+    {
+      "lat": 20,
+      "spring": 90,
+      "summer": 64.67553331085473,
+      "winter": 115.32446668914527,
+      "summerDeviation": 4.675533310854732,
+      "winterDeviation": -4.675533310854732
+    },
+    {
+      "lat": 40,
+      "spring": 90,
+      "summer": 58.35157635007206,
+      "winter": 121.64842364992796,
+      "summerDeviation": -1.6484236499279419,
+      "winterDeviation": 1.6484236499279632
+    },
+    {
+      "lat": 55,
+      "spring": 90,
+      "summer": 45.51081960413469,
+      "winter": 134.4891803958653,
+      "summerDeviation": -14.489180395865311,
+      "winterDeviation": 14.489180395865304
+    }
+  ],
+  "eps": 23.7,
+  "exactLat": 36.49627279652402,
+  "anchors": [
+    {
+      "season": "春",
+      "rise": "卯",
+      "set": "酉",
+      "dusk": "昴1",
+      "dawn": "斗12",
+      "other": "鳥"
+    },
+    {
+      "season": "夏",
+      "rise": "寅",
+      "set": "戌",
+      "dusk": "心5",
+      "dawn": "室10",
+      "other": "心"
+    },
+    {
+      "season": "秋",
+      "rise": "卯",
+      "set": "酉",
+      "dusk": "女4",
+      "dawn": "井11",
+      "other": "虚"
+    },
+    {
+      "season": "冬",
+      "rise": "辰",
+      "set": "申",
+      "dusk": "奎1",
+      "dawn": "氐9",
+      "other": "昴"
+    }
+  ],
+  "starTotal": 167,
+  "sumDegrees": 360
+}
