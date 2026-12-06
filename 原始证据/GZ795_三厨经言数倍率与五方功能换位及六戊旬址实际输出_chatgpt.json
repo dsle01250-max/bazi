@@ -1,0 +1,182 @@
+{
+  "scope": "Symbolic counts, not health protocol. Frozen GZ790 reused. Conditional count comparison not historical schedule. Titles not efficacy. Six-Wu independent, not D-to-H proof.",
+  "data": [
+    {
+      "element": "木",
+      "dir": "东",
+      "n": 9,
+      "verse": 90,
+      "gods": 900000,
+      "dao": "长生",
+      "buddhist": "长生",
+      "verseScale": 10,
+      "godsScale": 100000,
+      "godsPerVerse": 10000,
+      "count60": 12
+    },
+    {
+      "element": "火",
+      "dir": "南",
+      "n": 3,
+      "verse": 30,
+      "gods": 300000,
+      "dao": "不饥",
+      "buddhist": "不热",
+      "verseScale": 10,
+      "godsScale": 100000,
+      "godsPerVerse": 10000,
+      "count60": 12
+    },
+    {
+      "element": "土",
+      "dir": "中",
+      "n": 1,
+      "verse": 120,
+      "gods": 120000,
+      "dao": "不热",
+      "buddhist": "不饥",
+      "verseScale": 120,
+      "godsScale": 120000,
+      "godsPerVerse": 1000,
+      "count60": 12
+    },
+    {
+      "element": "金",
+      "dir": "西",
+      "n": 7,
+      "verse": 70,
+      "gods": 700000,
+      "dao": "不寒",
+      "buddhist": "不寒",
+      "verseScale": 10,
+      "godsScale": 100000,
+      "godsPerVerse": 10000,
+      "count60": 12
+    },
+    {
+      "element": "水",
+      "dir": "北",
+      "n": 5,
+      "verse": 50,
+      "gods": 500000,
+      "dao": "不渴",
+      "buddhist": "不渴",
+      "verseScale": 10,
+      "godsScale": 100000,
+      "godsPerVerse": 10000,
+      "count60": 12
+    }
+  ],
+  "totals": {
+    "n": 25,
+    "verse": 360,
+    "gods": 2520000,
+    "uniformScale": 250,
+    "extraCenter": 110,
+    "cardinal": 240,
+    "overlap": 294,
+    "reallocation": 66
+  },
+  "direct": [
+    {
+      "element": "木",
+      "uniform": 72,
+      "verse": 90,
+      "delta": 18
+    },
+    {
+      "element": "火",
+      "uniform": 72,
+      "verse": 30,
+      "delta": -42
+    },
+    {
+      "element": "土",
+      "uniform": 72,
+      "verse": 120,
+      "delta": 48
+    },
+    {
+      "element": "金",
+      "uniform": 72,
+      "verse": 70,
+      "delta": -2
+    },
+    {
+      "element": "水",
+      "uniform": 72,
+      "verse": 50,
+      "delta": -22
+    }
+  ],
+  "variants": [
+    {
+      "center": 120,
+      "total": 360,
+      "mod60": 0,
+      "centralShare": 0.3333333333333333
+    },
+    {
+      "center": 121,
+      "total": 361,
+      "mod60": 1,
+      "centralShare": 0.33518005540166207
+    }
+  ],
+  "wu": [
+    {
+      "x": 0,
+      "start": 0,
+      "day": 4,
+      "branch": 4,
+      "opposite": 10
+    },
+    {
+      "x": 1,
+      "start": 10,
+      "day": 14,
+      "branch": 2,
+      "opposite": 8
+    },
+    {
+      "x": 2,
+      "start": 20,
+      "day": 24,
+      "branch": 0,
+      "opposite": 6
+    },
+    {
+      "x": 3,
+      "start": 30,
+      "day": 34,
+      "branch": 10,
+      "opposite": 4
+    },
+    {
+      "x": 4,
+      "start": 40,
+      "day": 44,
+      "branch": 8,
+      "opposite": 2
+    },
+    {
+      "x": 5,
+      "start": 50,
+      "day": 54,
+      "branch": 6,
+      "opposite": 0
+    }
+  ],
+  "checks": [
+    "frozen sixty each odd value twelve",
+    "common cardinal ratio; central ratio tenfold different",
+    "verse total360, ordinary scale250, center extra110",
+    "gods total2520000, equal scaling gives252 verses not360",
+    "360 repeated sexagenary labels uniform not recitation allocation",
+    "minimal reallocations to verse distribution",
+    "same fixed direction count but south center exchange headings",
+    "Koyasan variant destroys divisibility by60",
+    "six Wu selector is 4 after each Jia and direction branch matches text",
+    "five directional counts not equal 72 and neither four directions equal 60"
+  ]
+}
