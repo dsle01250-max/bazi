@@ -1,0 +1,577 @@
+{
+  "scope": "Hetu generation pair +5 modulo10, not Luo Shu palace element labels. Projection 10->9 by identifying 5 and 10 is conditional; no native 9-day schedule established. Equal slot durations diagnostic. Stem conversion using standard element/parity as test, not historical numeric assignment.",
+  "checks": [
+    "all preserve phase flip parity",
+    "four outer pairs adjacent",
+    "nine modulus negative",
+    "unique translation",
+    "stem index distinction",
+    "ring parity matching",
+    "same totals differing timing",
+    "soil placements"
+  ],
+  "L": [
+    4,
+    9,
+    2,
+    3,
+    5,
+    7,
+    8,
+    1,
+    6
+  ],
+  "ring": [
+    1,
+    8,
+    3,
+    4,
+    9,
+    2,
+    7,
+    6
+  ],
+  "pairs": [
+    {
+      "element": "水",
+      "a": 1,
+      "b": 6,
+      "polA": "阳",
+      "polB": "阴",
+      "posA": 7,
+      "posB": 8,
+      "manhattan": 1
+    },
+    {
+      "element": "火",
+      "a": 2,
+      "b": 7,
+      "polA": "阴",
+      "polB": "阳",
+      "posA": 2,
+      "posB": 5,
+      "manhattan": 1
+    },
+    {
+      "element": "木",
+      "a": 3,
+      "b": 8,
+      "polA": "阳",
+      "polB": "阴",
+      "posA": 3,
+      "posB": 6,
+      "manhattan": 1
+    },
+    {
+      "element": "金",
+      "a": 4,
+      "b": 9,
+      "polA": "阴",
+      "polB": "阳",
+      "posA": 0,
+      "posB": 1,
+      "manhattan": 1
+    },
+    {
+      "element": "土",
+      "a": 5,
+      "b": 10,
+      "polA": "阳",
+      "polB": "阴",
+      "posA": 4,
+      "posB": 4,
+      "manhattan": 0
+    }
+  ],
+  "m9": [
+    {
+      "n": 1,
+      "t": 6,
+      "phase": true,
+      "flip": true
+    },
+    {
+      "n": 2,
+      "t": 7,
+      "phase": true,
+      "flip": true
+    },
+    {
+      "n": 3,
+      "t": 8,
+      "phase": true,
+      "flip": true
+    },
+    {
+      "n": 4,
+      "t": 9,
+      "phase": true,
+      "flip": true
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "phase": false,
+      "flip": false
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "phase": false,
+      "flip": false
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "phase": false,
+      "flip": false
+    },
+    {
+      "n": 8,
+      "t": 4,
+      "phase": false,
+      "flip": false
+    },
+    {
+      "n": 9,
+      "t": 5,
+      "phase": false,
+      "flip": false
+    }
+  ],
+  "shifts": [
+    {
+      "k": 0,
+      "success": 0
+    },
+    {
+      "k": 1,
+      "success": 0
+    },
+    {
+      "k": 2,
+      "success": 0
+    },
+    {
+      "k": 3,
+      "success": 0
+    },
+    {
+      "k": 4,
+      "success": 0
+    },
+    {
+      "k": 5,
+      "success": 10
+    },
+    {
+      "k": 6,
+      "success": 0
+    },
+    {
+      "k": 7,
+      "success": 0
+    },
+    {
+      "k": 8,
+      "success": 0
+    },
+    {
+      "k": 9,
+      "success": 0
+    }
+  ],
+  "stemRows": [
+    {
+      "stem": "甲",
+      "n": 3,
+      "sameElementOpposite": "乙",
+      "stemAdd5": "己"
+    },
+    {
+      "stem": "乙",
+      "n": 8,
+      "sameElementOpposite": "甲",
+      "stemAdd5": "庚"
+    },
+    {
+      "stem": "丙",
+      "n": 7,
+      "sameElementOpposite": "丁",
+      "stemAdd5": "辛"
+    },
+    {
+      "stem": "丁",
+      "n": 2,
+      "sameElementOpposite": "丙",
+      "stemAdd5": "壬"
+    },
+    {
+      "stem": "戊",
+      "n": 5,
+      "sameElementOpposite": "己",
+      "stemAdd5": "癸"
+    },
+    {
+      "stem": "己",
+      "n": 10,
+      "sameElementOpposite": "戊",
+      "stemAdd5": "甲"
+    },
+    {
+      "stem": "庚",
+      "n": 9,
+      "sameElementOpposite": "辛",
+      "stemAdd5": "乙"
+    },
+    {
+      "stem": "辛",
+      "n": 4,
+      "sameElementOpposite": "庚",
+      "stemAdd5": "丙"
+    },
+    {
+      "stem": "壬",
+      "n": 1,
+      "sameElementOpposite": "癸",
+      "stemAdd5": "丁"
+    },
+    {
+      "stem": "癸",
+      "n": 6,
+      "sameElementOpposite": "壬",
+      "stemAdd5": "戊"
+    }
+  ],
+  "edgeSym": [
+    {
+      "k": 0,
+      "kept": 4
+    },
+    {
+      "k": 1,
+      "kept": 0
+    },
+    {
+      "k": 2,
+      "kept": 4
+    },
+    {
+      "k": 3,
+      "kept": 0
+    },
+    {
+      "k": 4,
+      "kept": 4
+    },
+    {
+      "k": 5,
+      "kept": 0
+    },
+    {
+      "k": 6,
+      "kept": 4
+    },
+    {
+      "k": 7,
+      "kept": 0
+    }
+  ],
+  "orders": [
+    {
+      "seq": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "soil": 18,
+      "outer": 72,
+      "soilSlots": [
+        4,
+        9
+      ],
+      "tailOverlap": 9
+    },
+    {
+      "seq": [
+        1,
+        6,
+        2,
+        7,
+        3,
+        8,
+        4,
+        9,
+        5,
+        10
+      ],
+      "soil": 18,
+      "outer": 72,
+      "soilSlots": [
+        8,
+        9
+      ],
+      "tailOverlap": 18
+    },
+    {
+      "seq": [
+        3,
+        8,
+        7,
+        2,
+        9,
+        4,
+        1,
+        6,
+        5,
+        10
+      ],
+      "soil": 18,
+      "outer": 72,
+      "soilSlots": [
+        8,
+        9
+      ],
+      "tailOverlap": 18
+    }
+  ],
+  "allPlacements": [
+    {
+      "a": 0,
+      "b": 1,
+      "overlap": 0
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "overlap": 0
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "overlap": 0
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "overlap": 0
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "overlap": 0
+    },
+    {
+      "a": 0,
+      "b": 6,
+      "overlap": 0
+    },
+    {
+      "a": 0,
+      "b": 7,
+      "overlap": 0
+    },
+    {
+      "a": 0,
+      "b": 8,
+      "overlap": 9
+    },
+    {
+      "a": 0,
+      "b": 9,
+      "overlap": 9
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "overlap": 0
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "overlap": 0
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "overlap": 0
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "overlap": 0
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "overlap": 0
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "overlap": 0
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "overlap": 9
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "overlap": 9
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "overlap": 0
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "overlap": 0
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "overlap": 0
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "overlap": 0
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "overlap": 0
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "overlap": 9
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "overlap": 9
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "overlap": 0
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "overlap": 0
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "overlap": 0
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "overlap": 0
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "overlap": 9
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "overlap": 9
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "overlap": 0
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "overlap": 0
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "overlap": 0
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "overlap": 9
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "overlap": 9
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "overlap": 0
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "overlap": 0
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "overlap": 9
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "overlap": 9
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "overlap": 0
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "overlap": 9
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "overlap": 9
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "overlap": 9
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "overlap": 9
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "overlap": 18
+    }
+  ],
+  "hits": {
+    "0": 28,
+    "9": 16,
+    "18": 1
+  }
+}
