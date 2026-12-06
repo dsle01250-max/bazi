@@ -1,0 +1,20 @@
+import {readFileSync} from 'node:fs';
+function study(old7,old8,old12,core){
+const factory=new Function("old7","old8","offset","cubeMode",core.replace("a1=-710*c*f,aa=1196*c*f,an=-570*c*f","a1=-710*c*f+offset[0]/3600,aa=1196*c*f+offset[1]/3600,an=-570*c*f+offset[2]/3600").replace("a2=-(214+22*s.k)*sin(2*D)/3600,a3=-47*sin(2*H)/3600","a2=-(214+22*s.k)*sin(2*D)/3600+offset[3]/3600,a3=-47*sin(2*H)/3600+offset[4]/3600").replace("Ae=Au+atan(z,x)","Ae=Au+atan(z,x)+offset[5]/3600").replace("cos(V))-M),L1","cos(V))-M)+offset[6]/3600,L1").replace("sin(2*d)/3600,d2","sin(2*d)/3600+offset[7]/3600,d2").replace("sin(d2+ap)/3600,L3","sin(d2+ap)/3600+offset[8]/3600,L3").replace("last=-amp*sin(d2)/3600","last=-amp*sin(d2)/3600+offset[9]/3600").replace("57.5+1.5*cos(2*H)),u","57.5+1.5*cos(2*H))+offset[10]/3600,u").replace("cos(u))-u),lon","cos(u))-u)+offset[11]/3600,lon").replace("T=M+C,d=(1-e*e)","T=cubeMode?Math.round(M):M+C,d=(1-e*e)")+"\nreturn {year,sun,moon,root,linear,label};");
+const names=["一平均月","一平均最高","一平均正交","二平均","三平均","最高实均","初均","二均","三均","末均","正交实均","黄白升度"];
+const zero=Array(12).fill(0),base=factory(old7,old8,zero,false),y=old12.years.find(x=>x.n===90),mid=2383365-y.anchor,guess=mid+163/86400;
+const solve=(off,cube=false)=>{let f=factory(old7,old8,off,cube),F=t=>f.moon(y,t).res,t=f.root(F,guess),day=f.linear(F,t,1);return {sec:(t-mid)*86400,dailySec:(day-mid)*86400,date:f.label(y,day),atMid:F(mid)*3600}};
+const b=solve(zero),d=(base.moon(y,mid+1/86400).res-base.moon(y,mid-1/86400).res)*1800;
+const sens=names.map((name,i)=>{let a=zero.slice();a[i]=1;let p=solve(a);a[i]=-1;let m=solve(a);return {name,plus:p.sec-b.sec,minus:m.sec-b.sec}});
+let range={min:Infinity,max:-Infinity,minMask:0,maxMask:0,count:0};for(let m=0;m<4096;m++){let off=names.map((_,i)=>m&(1<<i)?1:-1),v=solve(off).dailySec;if(v<range.min){range.min=v;range.minMask=m}if(v>range.max){range.max=v;range.maxMask=m}range.count++}
+const cube=solve(zero,true),stems="甲乙丙丁戊己庚辛壬癸",branches="子丑寅卯辰巳午未申酉戌亥",g=j=>stems[(j+49)%10]+branches[(j+49)%12];
+const refs1813=[["己巳",30],["己亥",29],["戊辰",30],["戊戌",29],["丁卯",29],["丙申",29],["乙丑",30],["乙未",29],["甲子",30],["甲午",30],["甲子",30],["甲午",29]];
+const refs1814=[["癸亥",30],["癸巳",30],["癸亥",29],["壬辰",30],["壬戌",29],["辛卯",29],["庚申",29],["己丑",30],["己未",29],["戊子",30],["戊午",30],["戊子",29],["丁巳",30]];
+const match=(ref,start)=>ref.map(([stem,days],j)=>{let i=start+j,m=old12.moons[i],n=old12.moons[i+1];return {i,stem,days,model:g(m.daily.jdn),modelDays:n?n.daily.jdn-m.daily.jdn:null,matchStem:stem===g(m.daily.jdn),matchDays:n?days===n.daily.jdn-m.daily.jdn:null}});
+const a=match(refs1813,3),c=match(refs1814,15);
+const clocks=Object.entries(old12.boundary6).map(([mode,x])=>({mode,stem:g(x.jdn),matches:g(x.jdn)==="戊戌",date:x.date,hms:x.hms}));
+const check=[a.every(x=>x.matchStem&&x.matchDays),c.every(x=>x.matchStem&&x.matchDays!==false),Math.abs(b.sec-163)<1,range.min>0,clocks.filter(x=>!x.matches).length===1,g(2383364)==="丁酉",g(2383365)==="戊戌",d>0,[...a,...c].length===25,[...a,...c].filter(x=>x.matchDays===true).length===24,c.at(-1).matchDays===null,range.count===4096];
+if(!check.every(Boolean))throw Error(JSON.stringify({check,a,c,b,range,d}));
+return {scope:"Visual transcription of Xin Zeng Wan Nian Shu pages printed 8/9 (PDF pages 167/168). Comparison uses frozen GZ812 day dates, not rerun sequence. ±1 arcsecond discrete corner perturbations are hypothetical and not complete historical error bounds. Time candidate rejected only for recorded civil day at this sample, not globally. No historical conjunction hour on this image.",a,c,clocks,base:b,rateArcsecSec:d,requiredLongitudeArcsec:-b.atMid,range,sens,cube,check};
+}
+const p=["实验/GZ811_后编共同子正与嘉庆六朔霜降同日条件复装_chatgpt.mjs","原始证据/GZ807_嘉庆改闰官方史证与定朔中气双边界及首朔根实际输出_chatgpt.json","原始证据/GZ808_后编月离三年根与一平均异读及初均插值顺序实际输出_chatgpt.json","原始证据/GZ812_后编两冬至朔气全链与嘉庆祭祀月序反证实际输出_chatgpt.json"];const all=p.map(p=>readFileSync(new URL('../'+p,import.meta.url),'utf8'));const src=all[0],core=src.slice(src.indexOf("const R="),src.indexOf("let rows=[11,12"));console.log(JSON.stringify(study(...all.slice(1).map(JSON.parse),core),null,2));
