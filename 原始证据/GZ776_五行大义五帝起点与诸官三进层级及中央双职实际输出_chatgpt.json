@@ -1,0 +1,1106 @@
+{
+  "scope": "Wuxing Dayi v5 L22–57; NLC zero-based 105–114. Textual cosmology and institutional analogy, not historical existence of all offices or objective political causation. Attributed Shiji five-name list uses received conventional names as diagnostic, not independent Shiji source collation. Ternary path assignment and balanced monthly allocation are modern conditional constructions, not attested historical tree or calendar. Rank reverse denotes equal prestige index only, not direct historical conversion. GZ613/770/774 frozen. Wing Feng second earth fu not clearly separately named; no invented address.",
+  "checks": [
+    "five transmissions use controller input and generated output",
+    "planet roles agree with frozen GZ770",
+    "three contiguous five-name windows are rotations, source attributed Shiji list is not",
+    "six Zhou offices collapse to five with central double, four assistants omit center",
+    "only Sima has same named phase across all three",
+    "threefold hierarchy 120 excluding sovereign, 121 including",
+    "three complete first-level subtrees have forty nodes each",
+    "equal fivefold 24 or monthly ten cannot be whole depth sets or whole root subtrees",
+    "conditional round-robin mixed-level allocation gives 10 per month but unequal level counts",
+    "rank inversion is involution and exchanges outer three-rank groups",
+    "five organ-office names map to distinct stems but only two intrinsic phases agree",
+    "central numerals and initiation differ"
+  ],
+  "emperors": [
+    {
+      "element": "木",
+      "heaven": "靈威仰",
+      "ritual": "伏羲",
+      "later": "帝嚳",
+      "planet": "歳星",
+      "obey": "金",
+      "give": "火"
+    },
+    {
+      "element": "火",
+      "heaven": "赤熛怒",
+      "ritual": "炎帝",
+      "later": "堯",
+      "planet": "熒惑",
+      "obey": "水",
+      "give": "土"
+    },
+    {
+      "element": "土",
+      "heaven": "含樞紐",
+      "ritual": "黄帝",
+      "later": "舜",
+      "planet": "鎭星",
+      "obey": "木",
+      "give": "金"
+    },
+    {
+      "element": "金",
+      "heaven": "白招拒",
+      "ritual": "少昊",
+      "later": "少昊",
+      "planet": "太白",
+      "obey": "火",
+      "give": "水"
+    },
+    {
+      "element": "水",
+      "heaven": "叶光紀",
+      "ritual": "顓頊",
+      "later": "顓頊",
+      "planet": "辰星",
+      "obey": "土",
+      "give": "木"
+    }
+  ],
+  "order": [
+    "伏羲",
+    "炎帝",
+    "黄帝",
+    "少昊",
+    "顓頊",
+    "帝嚳",
+    "堯",
+    "舜"
+  ],
+  "windows": [
+    {
+      "start": 0,
+      "names": [
+        "伏羲",
+        "炎帝",
+        "黄帝",
+        "少昊",
+        "顓頊"
+      ],
+      "elements": [
+        "木",
+        "火",
+        "土",
+        "金",
+        "水"
+      ],
+      "step": true
+    },
+    {
+      "start": 2,
+      "names": [
+        "黄帝",
+        "少昊",
+        "顓頊",
+        "帝嚳",
+        "堯"
+      ],
+      "elements": [
+        "土",
+        "金",
+        "水",
+        "木",
+        "火"
+      ],
+      "step": true
+    },
+    {
+      "start": 3,
+      "names": [
+        "少昊",
+        "顓頊",
+        "帝嚳",
+        "堯",
+        "舜"
+      ],
+      "elements": [
+        "金",
+        "水",
+        "木",
+        "火",
+        "土"
+      ],
+      "step": true
+    }
+  ],
+  "attributedShiji": [
+    {
+      "name": "黄帝",
+      "element": "土"
+    },
+    {
+      "name": "顓頊",
+      "element": "水"
+    },
+    {
+      "name": "帝嚳",
+      "element": "木"
+    },
+    {
+      "name": "堯",
+      "element": "火"
+    },
+    {
+      "name": "舜",
+      "element": "土"
+    }
+  ],
+  "roles": [
+    {
+      "phase": "木",
+      "zhou": [
+        "宗伯"
+      ],
+      "huainan": "田官",
+      "chunqiu": "司農",
+      "aux": "太傅",
+      "side": "左",
+      "season": "春"
+    },
+    {
+      "phase": "火",
+      "zhou": [
+        "司馬"
+      ],
+      "huainan": "司馬",
+      "chunqiu": "司馬",
+      "aux": "太師",
+      "side": "前",
+      "season": "夏"
+    },
+    {
+      "phase": "土",
+      "zhou": [
+        "冢宰",
+        "司徒"
+      ],
+      "huainan": "都官",
+      "chunqiu": "司空",
+      "aux": null,
+      "side": "中",
+      "season": "無獨立季"
+    },
+    {
+      "phase": "金",
+      "zhou": [
+        "司寇"
+      ],
+      "huainan": "大理",
+      "chunqiu": "司徒",
+      "aux": "太保",
+      "side": "右",
+      "season": "秋"
+    },
+    {
+      "phase": "水",
+      "zhou": [
+        "司空"
+      ],
+      "huainan": "司空",
+      "chunqiu": "司寇",
+      "aux": "太史",
+      "side": "後",
+      "season": "冬"
+    }
+  ],
+  "crossNames": [
+    {
+      "name": "司馬",
+      "zhou": "火",
+      "huainan": "火",
+      "chunqiu": "火"
+    },
+    {
+      "name": "司空",
+      "zhou": "水",
+      "huainan": "水",
+      "chunqiu": "土"
+    },
+    {
+      "name": "司徒",
+      "zhou": "土",
+      "huainan": null,
+      "chunqiu": "金"
+    },
+    {
+      "name": "司寇",
+      "zhou": "金",
+      "huainan": null,
+      "chunqiu": "水"
+    }
+  ],
+  "officers": [
+    {
+      "name": "三公",
+      "n": 3,
+      "role": "道",
+      "depth": 1
+    },
+    {
+      "name": "九卿",
+      "n": 9,
+      "role": "德",
+      "depth": 2
+    },
+    {
+      "name": "大夫",
+      "n": 27,
+      "role": "仁",
+      "depth": 3
+    },
+    {
+      "name": "元士",
+      "n": 81,
+      "role": "義",
+      "depth": 4
+    }
+  ],
+  "nodes": [
+    {
+      "path": "0",
+      "depth": 1,
+      "root": "0"
+    },
+    {
+      "path": "1",
+      "depth": 1,
+      "root": "1"
+    },
+    {
+      "path": "2",
+      "depth": 1,
+      "root": "2"
+    },
+    {
+      "path": "00",
+      "depth": 2,
+      "root": "0"
+    },
+    {
+      "path": "01",
+      "depth": 2,
+      "root": "0"
+    },
+    {
+      "path": "02",
+      "depth": 2,
+      "root": "0"
+    },
+    {
+      "path": "10",
+      "depth": 2,
+      "root": "1"
+    },
+    {
+      "path": "11",
+      "depth": 2,
+      "root": "1"
+    },
+    {
+      "path": "12",
+      "depth": 2,
+      "root": "1"
+    },
+    {
+      "path": "20",
+      "depth": 2,
+      "root": "2"
+    },
+    {
+      "path": "21",
+      "depth": 2,
+      "root": "2"
+    },
+    {
+      "path": "22",
+      "depth": 2,
+      "root": "2"
+    },
+    {
+      "path": "000",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "001",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "002",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "010",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "011",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "012",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "020",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "021",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "022",
+      "depth": 3,
+      "root": "0"
+    },
+    {
+      "path": "100",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "101",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "102",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "110",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "111",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "112",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "120",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "121",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "122",
+      "depth": 3,
+      "root": "1"
+    },
+    {
+      "path": "200",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "201",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "202",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "210",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "211",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "212",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "220",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "221",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "222",
+      "depth": 3,
+      "root": "2"
+    },
+    {
+      "path": "0000",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0001",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0002",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0010",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0011",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0012",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0020",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0021",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0022",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0100",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0101",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0102",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0110",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0111",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0112",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0120",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0121",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0122",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0200",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0201",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0202",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0210",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0211",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0212",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0220",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0221",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "0222",
+      "depth": 4,
+      "root": "0"
+    },
+    {
+      "path": "1000",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1001",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1002",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1010",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1011",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1012",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1020",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1021",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1022",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1100",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1101",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1102",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1110",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1111",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1112",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1120",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1121",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1122",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1200",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1201",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1202",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1210",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1211",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1212",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1220",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1221",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "1222",
+      "depth": 4,
+      "root": "1"
+    },
+    {
+      "path": "2000",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2001",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2002",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2010",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2011",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2012",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2020",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2021",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2022",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2100",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2101",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2102",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2110",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2111",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2112",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2120",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2121",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2122",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2200",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2201",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2202",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2210",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2211",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2212",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2220",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2221",
+      "depth": 4,
+      "root": "2"
+    },
+    {
+      "path": "2222",
+      "depth": 4,
+      "root": "2"
+    }
+  ],
+  "rootCounts": [
+    40,
+    40,
+    40
+  ],
+  "depthSubsets": [
+    0,
+    3,
+    9,
+    12,
+    27,
+    30,
+    36,
+    39,
+    81,
+    84,
+    90,
+    93,
+    108,
+    111,
+    117,
+    120
+  ],
+  "balanced": [
+    {
+      "month": 1,
+      "levels": [
+        1,
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "month": 2,
+      "levels": [
+        1,
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "month": 3,
+      "levels": [
+        1,
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "month": 4,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "month": 5,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "month": 6,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "month": 7,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "month": 8,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "month": 9,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "month": 10,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "month": 11,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "month": 12,
+      "levels": [
+        0,
+        1,
+        2,
+        7
+      ]
+    }
+  ],
+  "rank": [
+    {
+      "mandate": 1,
+      "equivalentGrade": 9,
+      "category": 0,
+      "gradeCategory": 2
+    },
+    {
+      "mandate": 2,
+      "equivalentGrade": 8,
+      "category": 0,
+      "gradeCategory": 2
+    },
+    {
+      "mandate": 3,
+      "equivalentGrade": 7,
+      "category": 0,
+      "gradeCategory": 2
+    },
+    {
+      "mandate": 4,
+      "equivalentGrade": 6,
+      "category": 1,
+      "gradeCategory": 1
+    },
+    {
+      "mandate": 5,
+      "equivalentGrade": 5,
+      "category": 1,
+      "gradeCategory": 1
+    },
+    {
+      "mandate": 6,
+      "equivalentGrade": 4,
+      "category": 1,
+      "gradeCategory": 1
+    },
+    {
+      "mandate": 7,
+      "equivalentGrade": 3,
+      "category": 2,
+      "gradeCategory": 0
+    },
+    {
+      "mandate": 8,
+      "equivalentGrade": 2,
+      "category": 2,
+      "gradeCategory": 0
+    },
+    {
+      "mandate": 9,
+      "equivalentGrade": 1,
+      "category": 2,
+      "gradeCategory": 0
+    }
+  ],
+  "organRows": [
+    {
+      "organ": "肝",
+      "phase": "木",
+      "office": "尉曹",
+      "stem": "辛",
+      "stemPhase": "金",
+      "same": false
+    },
+    {
+      "organ": "心",
+      "phase": "火",
+      "office": "戸曹",
+      "stem": "乙",
+      "stemPhase": "木",
+      "same": false
+    },
+    {
+      "organ": "脾",
+      "phase": "土",
+      "office": "功曹",
+      "stem": "戊",
+      "stemPhase": "土",
+      "same": true
+    },
+    {
+      "organ": "肺",
+      "phase": "金",
+      "office": "金曹",
+      "stem": "庚",
+      "stemPhase": "金",
+      "same": true
+    },
+    {
+      "organ": "腎",
+      "phase": "水",
+      "office": "倉曹",
+      "stem": "甲",
+      "stemPhase": "木",
+      "same": false
+    }
+  ],
+  "centers": {
+    "fiveDirections": "土",
+    "emperorOrigin": "木",
+    "sovereignNumber": 1,
+    "ninePalaceCenter": 5,
+    "emotionCenter": "辰未",
+    "officialDouble": [
+      "冢宰",
+      "司徒"
+    ]
+  }
+}

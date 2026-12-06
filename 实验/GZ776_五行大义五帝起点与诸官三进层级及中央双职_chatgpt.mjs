@@ -1,0 +1,30 @@
+import {readFileSync} from 'node:fs';
+function run(c,o,f){
+const checks=[],ok=(s,v)=>{if(!v)throw Error(s);checks.push(s)},E=[..."木火土金水"],sum=a=>a.reduce((x,y)=>x+y,0),mod=(n,k)=>(n%k+k)%k;
+const emperors=E.map((element,i)=>({element,heaven:["靈威仰","赤熛怒","含樞紐","白招拒","叶光紀"][i],ritual:["伏羲","炎帝","黄帝","少昊","顓頊"][i],later:["帝嚳","堯","舜","少昊","顓頊"][i],planet:["歳星","熒惑","鎭星","太白","辰星"][i],obey:["金","水","木","火","土"][i],give:["火","土","金","水","木"][i]}));
+ok("five transmissions use controller input and generated output",emperors.every((x,i)=>x.obey===E[mod(i-2,5)]&&x.give===E[mod(i+1,5)]));
+ok("planet roles agree with frozen GZ770",emperors.every(x=>o.virt.find(y=>y.element===x.element).planet===x.planet));
+const order=["伏羲","炎帝","黄帝","少昊","顓頊","帝嚳","堯","舜"],index=Object.fromEntries(emperors.flatMap(x=>[[x.ritual,x.element],[x.later,x.element]])),windows=[0,2,3].map(i=>({start:i,names:order.slice(i,i+5),elements:order.slice(i,i+5).map(x=>index[x]),step:order.slice(i,i+5).every((x,j)=>j===0||index[x]===E[mod(E.indexOf(index[order[i+j-1]])+1,5)])})),attributedShiji=["黄帝","顓頊","帝嚳","堯","舜"].map(x=>({name:x,element:index[x]}));
+ok("three contiguous five-name windows are rotations, source attributed Shiji list is not",windows.every(x=>x.step&&new Set(x.elements).size===5)&&new Set(attributedShiji.map(x=>x.element)).size===4);
+const roles=[{phase:"木",zhou:["宗伯"],huainan:"田官",chunqiu:"司農",aux:"太傅",side:"左",season:"春"},{phase:"火",zhou:["司馬"],huainan:"司馬",chunqiu:"司馬",aux:"太師",side:"前",season:"夏"},{phase:"土",zhou:["冢宰","司徒"],huainan:"都官",chunqiu:"司空",aux:null,side:"中",season:"無獨立季"},{phase:"金",zhou:["司寇"],huainan:"大理",chunqiu:"司徒",aux:"太保",side:"右",season:"秋"},{phase:"水",zhou:["司空"],huainan:"司空",chunqiu:"司寇",aux:"太史",side:"後",season:"冬"}];
+ok("six Zhou offices collapse to five with central double, four assistants omit center",roles.flatMap(x=>x.zhou).length===6&&roles.filter(x=>x.zhou.length===2).map(x=>x.phase).join("")==="土"&&roles.filter(x=>x.aux).length===4);
+const crossNames=["司馬","司空","司徒","司寇"].map(name=>({name,zhou:roles.find(x=>x.zhou.includes(name))?.phase??null,huainan:roles.find(x=>x.huainan===name)?.phase??null,chunqiu:roles.find(x=>x.chunqiu===name)?.phase??null}));
+ok("only Sima has same named phase across all three",crossNames.filter(x=>x.zhou===x.huainan&&x.huainan===x.chunqiu).map(x=>x.name).join("")==="司馬");
+const officers=[["三公",3,"道"],["九卿",9,"德"],["大夫",27,"仁"],["元士",81,"義"]].map(([name,n,role],i)=>({name,n,role,depth:i+1,paths:Array.from({length:n},(_,j)=>j.toString(3).padStart(i+1,"0"))}));
+ok("threefold hierarchy 120 excluding sovereign, 121 including",sum(officers.map(x=>x.n))===120&&officers.every(x=>x.n===3**x.depth));
+const nodes=officers.flatMap(x=>x.paths.map(path=>({path,depth:x.depth,root:path[0]}))),rootCounts=["0","1","2"].map(root=>nodes.filter(x=>x.root===root).length);
+ok("three complete first-level subtrees have forty nodes each",rootCounts.every(x=>x===40)&&new Set(nodes.map(x=>x.path)).size===120);
+const depthSubsets=Array.from({length:16},(_,i)=>sum(officers.filter((_,j)=>i>>j&1).map(x=>x.n)));
+ok("equal fivefold 24 or monthly ten cannot be whole depth sets or whole root subtrees",![24,10].some(x=>depthSubsets.includes(x)||[40,80,120].includes(x)));
+const balanced=Array.from({length:12},(_,i)=>({month:i+1,levels:[0,0,0,0]}));let cursor=0;for(let k=0;k<4;k++)for(let j=0;j<officers[k].n;j++)balanced[(cursor++)%12].levels[k]++;
+ok("conditional round-robin mixed-level allocation gives 10 per month but unequal level counts",balanced.every(x=>sum(x.levels)===10)&&officers.every((x,i)=>sum(balanced.map(y=>y.levels[i]))===x.n)&&officers.some(x=>x.n%12!==0));
+const rank=Array.from({length:9},(_,i)=>({mandate:i+1,equivalentGrade:9-i,category:Math.floor(i/3),gradeCategory:Math.floor((8-i)/3)}));
+ok("rank inversion is involution and exchanges outer three-rank groups",rank.every(x=>10-x.equivalentGrade===x.mandate&&x.gradeCategory===2-x.category));
+const stemNames=["倉曹","戸曹","辭曹","賦曹","功曹","田曹","金曹","尉曹","時曹","集曹"],st=[..."甲乙丙丁戊己庚辛壬癸"],organOff=["尉曹","戸曹","功曹","金曹","倉曹"],organRows=o.virt.map((x,i)=>{let n=organOff[i],j=stemNames.indexOf(n);return{organ:x.organ,phase:x.element,office:n,stem:st[j],stemPhase:E[Math.floor(j/2)],same:x.element===E[Math.floor(j/2)]}});
+ok("five organ-office names map to distinct stems but only two intrinsic phases agree",new Set(organRows.map(x=>x.stem)).size===5&&organRows.filter(x=>x.same).map(x=>x.phase).join("")==="土金");
+const centers={fiveDirections:"土",emperorOrigin:"木",sovereignNumber:1,ninePalaceCenter:c.counters.pal[4],emotionCenter:f.rows.find(x=>x.dir==="上兼中央").branches,officialDouble:roles.find(x=>x.phase==="土").zhou};
+ok("central numerals and initiation differ",centers.sovereignNumber===1&&centers.ninePalaceCenter===5&&centers.emperorOrigin!==centers.fiveDirections);
+return{scope:"Wuxing Dayi v5 L22–57; NLC zero-based 105–114. Textual cosmology and institutional analogy, not historical existence of all offices or objective political causation. Attributed Shiji five-name list uses received conventional names as diagnostic, not independent Shiji source collation. Ternary path assignment and balanced monthly allocation are modern conditional constructions, not attested historical tree or calendar. Rank reverse denotes equal prestige index only, not direct historical conversion. GZ613/770/774 frozen. Wing Feng second earth fu not clearly separately named; no invented address.",checks,emperors,order,windows,attributedShiji,roles,crossNames,officers:officers.map(({paths,...x})=>x),nodes,rootCounts,depthSubsets,balanced,rank,organRows,centers};
+}
+const paths=["../原始证据/GZ613_五方九筹与休旺双输出实际结果_chatgpt.json","../原始证据/GZ770_五行大义藏府五六转址与土寄火乡多重角色实际输出_chatgpt.json","../原始证据/GZ774_五行大义五性六情三种压缩与上下土及七十二日反证实际输出_chatgpt.json"];
+console.log(JSON.stringify(run(...paths.map(x=>JSON.parse(readFileSync(new URL(x,import.meta.url),'utf8')))),null,2));
