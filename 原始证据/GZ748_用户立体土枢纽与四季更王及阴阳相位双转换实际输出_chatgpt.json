@@ -1,0 +1,4122 @@
+{
+  "scope": "Conditional computational state model, not literal ancient 3D geometry. Four seasonal successors from textual calendar order. Soil memoryless encodings exhaustive arbitrary two labels; signed target assumes preserved polarity for diagnostic. Geometry chosen Lo Shu xy + parity z. 36+36+9+9 is assumed, not attested. 360 nominal days. Reuse GZ747 pair order and GZ668 budgets.",
+  "checks": [
+    "two soil labels cannot decode four distinct next phases",
+    "context preserved all eight",
+    "plus-five alone cannot change phase",
+    "rigid lift refuted",
+    "independent rotation flip no order 8",
+    "eight closure and eight doubled",
+    "equal annual budgets not equal schedules",
+    "four seasons agree 36 each"
+  ],
+  "source": [
+    {
+      "i": 0,
+      "q": 0,
+      "p": 0,
+      "from": "木",
+      "to": "火",
+      "inNumber": 3,
+      "outNumber": 7
+    },
+    {
+      "i": 1,
+      "q": 0,
+      "p": 1,
+      "from": "木",
+      "to": "火",
+      "inNumber": 8,
+      "outNumber": 2
+    },
+    {
+      "i": 2,
+      "q": 1,
+      "p": 0,
+      "from": "火",
+      "to": "金",
+      "inNumber": 7,
+      "outNumber": 9
+    },
+    {
+      "i": 3,
+      "q": 1,
+      "p": 1,
+      "from": "火",
+      "to": "金",
+      "inNumber": 2,
+      "outNumber": 4
+    },
+    {
+      "i": 4,
+      "q": 2,
+      "p": 0,
+      "from": "金",
+      "to": "水",
+      "inNumber": 9,
+      "outNumber": 1
+    },
+    {
+      "i": 5,
+      "q": 2,
+      "p": 1,
+      "from": "金",
+      "to": "水",
+      "inNumber": 4,
+      "outNumber": 6
+    },
+    {
+      "i": 6,
+      "q": 3,
+      "p": 0,
+      "from": "水",
+      "to": "木",
+      "inNumber": 1,
+      "outNumber": 3
+    },
+    {
+      "i": 7,
+      "q": 3,
+      "p": 1,
+      "from": "水",
+      "to": "木",
+      "inNumber": 6,
+      "outNumber": 8
+    }
+  ],
+  "bestPhase": 4,
+  "bestSigned": 2,
+  "phaseWitness": {
+    "z": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a": 0,
+    "b": 1
+  },
+  "signedWitness": {
+    "z": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a": 0,
+    "b": 2
+  },
+  "recovered": [
+    {
+      "i": 0,
+      "q": 0,
+      "p": 0,
+      "from": "木",
+      "to": "火",
+      "inNumber": 3,
+      "outNumber": 7,
+      "soilNumber": 5,
+      "hiddenSeason": 0,
+      "decoded": 2
+    },
+    {
+      "i": 1,
+      "q": 0,
+      "p": 1,
+      "from": "木",
+      "to": "火",
+      "inNumber": 8,
+      "outNumber": 2,
+      "soilNumber": 10,
+      "hiddenSeason": 0,
+      "decoded": 3
+    },
+    {
+      "i": 2,
+      "q": 1,
+      "p": 0,
+      "from": "火",
+      "to": "金",
+      "inNumber": 7,
+      "outNumber": 9,
+      "soilNumber": 5,
+      "hiddenSeason": 1,
+      "decoded": 4
+    },
+    {
+      "i": 3,
+      "q": 1,
+      "p": 1,
+      "from": "火",
+      "to": "金",
+      "inNumber": 2,
+      "outNumber": 4,
+      "soilNumber": 10,
+      "hiddenSeason": 1,
+      "decoded": 5
+    },
+    {
+      "i": 4,
+      "q": 2,
+      "p": 0,
+      "from": "金",
+      "to": "水",
+      "inNumber": 9,
+      "outNumber": 1,
+      "soilNumber": 5,
+      "hiddenSeason": 2,
+      "decoded": 6
+    },
+    {
+      "i": 5,
+      "q": 2,
+      "p": 1,
+      "from": "金",
+      "to": "水",
+      "inNumber": 4,
+      "outNumber": 6,
+      "soilNumber": 10,
+      "hiddenSeason": 2,
+      "decoded": 7
+    },
+    {
+      "i": 6,
+      "q": 3,
+      "p": 0,
+      "from": "水",
+      "to": "木",
+      "inNumber": 1,
+      "outNumber": 3,
+      "soilNumber": 5,
+      "hiddenSeason": 3,
+      "decoded": 0
+    },
+    {
+      "i": 7,
+      "q": 3,
+      "p": 1,
+      "from": "水",
+      "to": "木",
+      "inNumber": 6,
+      "outNumber": 8,
+      "soilNumber": 10,
+      "hiddenSeason": 3,
+      "decoded": 1
+    }
+  ],
+  "shifts": [
+    {
+      "from": "木",
+      "to": "火",
+      "polarity": "阳",
+      "a": 3,
+      "b": 7,
+      "diff": 4,
+      "via": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "from": "木",
+      "to": "火",
+      "polarity": "阴",
+      "a": 8,
+      "b": 2,
+      "diff": 4,
+      "via": [
+        8,
+        10,
+        2
+      ]
+    },
+    {
+      "from": "火",
+      "to": "金",
+      "polarity": "阳",
+      "a": 7,
+      "b": 9,
+      "diff": 2,
+      "via": [
+        7,
+        5,
+        9
+      ]
+    },
+    {
+      "from": "火",
+      "to": "金",
+      "polarity": "阴",
+      "a": 2,
+      "b": 4,
+      "diff": 2,
+      "via": [
+        2,
+        10,
+        4
+      ]
+    },
+    {
+      "from": "金",
+      "to": "水",
+      "polarity": "阳",
+      "a": 9,
+      "b": 1,
+      "diff": 2,
+      "via": [
+        9,
+        5,
+        1
+      ]
+    },
+    {
+      "from": "金",
+      "to": "水",
+      "polarity": "阴",
+      "a": 4,
+      "b": 6,
+      "diff": 2,
+      "via": [
+        4,
+        10,
+        6
+      ]
+    },
+    {
+      "from": "水",
+      "to": "木",
+      "polarity": "阳",
+      "a": 1,
+      "b": 3,
+      "diff": 2,
+      "via": [
+        1,
+        5,
+        3
+      ]
+    },
+    {
+      "from": "水",
+      "to": "木",
+      "polarity": "阴",
+      "a": 6,
+      "b": 8,
+      "diff": 2,
+      "via": [
+        6,
+        10,
+        8
+      ]
+    }
+  ],
+  "points": [
+    {
+      "n": 1,
+      "xyz": [
+        0,
+        -1,
+        1
+      ]
+    },
+    {
+      "n": 6,
+      "xyz": [
+        1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "n": 2,
+      "xyz": [
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "n": 7,
+      "xyz": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "xyz": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "n": 8,
+      "xyz": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "n": 4,
+      "xyz": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "n": 9,
+      "xyz": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 5,
+      "xyz": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "n": 10,
+      "xyz": [
+        0,
+        0,
+        -1
+      ]
+    }
+  ],
+  "rigidMismatches": [
+    {
+      "a": 1,
+      "b": 2,
+      "Ta": 6,
+      "Tb": 7,
+      "before": 9,
+      "after": 5
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "Ta": 6,
+      "Tb": 8,
+      "before": 2,
+      "after": 4
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "Ta": 6,
+      "Tb": 10,
+      "before": 1,
+      "after": 2
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "Ta": 6,
+      "Tb": 2,
+      "before": 2,
+      "after": 4
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "Ta": 6,
+      "Tb": 3,
+      "before": 5,
+      "after": 9
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "Ta": 6,
+      "Tb": 4,
+      "before": 4,
+      "after": 8
+    },
+    {
+      "a": 1,
+      "b": 10,
+      "Ta": 6,
+      "Tb": 5,
+      "before": 5,
+      "after": 6
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "Ta": 7,
+      "Tb": 9,
+      "before": 4,
+      "after": 2
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "Ta": 7,
+      "Tb": 10,
+      "before": 6,
+      "after": 5
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "Ta": 7,
+      "Tb": 1,
+      "before": 4,
+      "after": 2
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "Ta": 7,
+      "Tb": 3,
+      "before": 8,
+      "after": 4
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "Ta": 7,
+      "Tb": 4,
+      "before": 5,
+      "after": 9
+    },
+    {
+      "a": 2,
+      "b": 10,
+      "Ta": 7,
+      "Tb": 5,
+      "before": 2,
+      "after": 1
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "Ta": 8,
+      "Tb": 9,
+      "before": 5,
+      "after": 9
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "Ta": 8,
+      "Tb": 10,
+      "before": 1,
+      "after": 2
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "Ta": 8,
+      "Tb": 1,
+      "before": 9,
+      "after": 5
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "Ta": 8,
+      "Tb": 2,
+      "before": 4,
+      "after": 8
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "Ta": 8,
+      "Tb": 4,
+      "before": 2,
+      "after": 4
+    },
+    {
+      "a": 3,
+      "b": 10,
+      "Ta": 8,
+      "Tb": 5,
+      "before": 5,
+      "after": 6
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "Ta": 9,
+      "Tb": 10,
+      "before": 6,
+      "after": 5
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "Ta": 9,
+      "Tb": 1,
+      "before": 8,
+      "after": 4
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "Ta": 9,
+      "Tb": 2,
+      "before": 9,
+      "after": 5
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "Ta": 9,
+      "Tb": 3,
+      "before": 4,
+      "after": 2
+    },
+    {
+      "a": 4,
+      "b": 10,
+      "Ta": 9,
+      "Tb": 5,
+      "before": 2,
+      "after": 1
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "Ta": 10,
+      "Tb": 1,
+      "before": 6,
+      "after": 5
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "Ta": 10,
+      "Tb": 2,
+      "before": 1,
+      "after": 2
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "Ta": 10,
+      "Tb": 3,
+      "before": 6,
+      "after": 5
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "Ta": 10,
+      "Tb": 4,
+      "before": 1,
+      "after": 2
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "Ta": 1,
+      "Tb": 2,
+      "before": 5,
+      "after": 9
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "Ta": 1,
+      "Tb": 3,
+      "before": 4,
+      "after": 2
+    },
+    {
+      "a": 6,
+      "b": 10,
+      "Ta": 1,
+      "Tb": 5,
+      "before": 2,
+      "after": 1
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "Ta": 2,
+      "Tb": 4,
+      "before": 2,
+      "after": 4
+    },
+    {
+      "a": 7,
+      "b": 10,
+      "Ta": 2,
+      "Tb": 5,
+      "before": 5,
+      "after": 6
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "Ta": 3,
+      "Tb": 4,
+      "before": 9,
+      "after": 5
+    },
+    {
+      "a": 8,
+      "b": 10,
+      "Ta": 3,
+      "Tb": 5,
+      "before": 2,
+      "after": 1
+    },
+    {
+      "a": 9,
+      "b": 10,
+      "Ta": 4,
+      "Tb": 5,
+      "before": 5,
+      "after": 6
+    }
+  ],
+  "groups": [
+    {
+      "k": 0,
+      "p": 0,
+      "order": 1
+    },
+    {
+      "k": 0,
+      "p": 1,
+      "order": 2
+    },
+    {
+      "k": 1,
+      "p": 0,
+      "order": 4
+    },
+    {
+      "k": 1,
+      "p": 1,
+      "order": 4
+    },
+    {
+      "k": 2,
+      "p": 0,
+      "order": 2
+    },
+    {
+      "k": 2,
+      "p": 1,
+      "order": 2
+    },
+    {
+      "k": 3,
+      "p": 0,
+      "order": 4
+    },
+    {
+      "k": 3,
+      "p": 1,
+      "order": 4
+    }
+  ],
+  "twists": [
+    {
+      "mask": 0,
+      "steps": 4
+    },
+    {
+      "mask": 1,
+      "steps": 8
+    },
+    {
+      "mask": 2,
+      "steps": 8
+    },
+    {
+      "mask": 3,
+      "steps": 4
+    },
+    {
+      "mask": 4,
+      "steps": 8
+    },
+    {
+      "mask": 5,
+      "steps": 4
+    },
+    {
+      "mask": 6,
+      "steps": 4
+    },
+    {
+      "mask": 7,
+      "steps": 8
+    },
+    {
+      "mask": 8,
+      "steps": 8
+    },
+    {
+      "mask": 9,
+      "steps": 4
+    },
+    {
+      "mask": 10,
+      "steps": 4
+    },
+    {
+      "mask": 11,
+      "steps": 8
+    },
+    {
+      "mask": 12,
+      "steps": 4
+    },
+    {
+      "mask": 13,
+      "steps": 8
+    },
+    {
+      "mask": 14,
+      "steps": 8
+    },
+    {
+      "mask": 15,
+      "steps": 4
+    }
+  ],
+  "rows": [
+    {
+      "d": 0,
+      "q": 0,
+      "dayInSeason": 0,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 1,
+      "q": 0,
+      "dayInSeason": 1,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 2,
+      "q": 0,
+      "dayInSeason": 2,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 3,
+      "q": 0,
+      "dayInSeason": 3,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 4,
+      "q": 0,
+      "dayInSeason": 4,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 5,
+      "q": 0,
+      "dayInSeason": 5,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 6,
+      "q": 0,
+      "dayInSeason": 6,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 7,
+      "q": 0,
+      "dayInSeason": 7,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 8,
+      "q": 0,
+      "dayInSeason": 8,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 9,
+      "q": 0,
+      "dayInSeason": 9,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 10,
+      "q": 0,
+      "dayInSeason": 10,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 11,
+      "q": 0,
+      "dayInSeason": 11,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 12,
+      "q": 0,
+      "dayInSeason": 12,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 13,
+      "q": 0,
+      "dayInSeason": 13,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 14,
+      "q": 0,
+      "dayInSeason": 14,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 15,
+      "q": 0,
+      "dayInSeason": 15,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 16,
+      "q": 0,
+      "dayInSeason": 16,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 17,
+      "q": 0,
+      "dayInSeason": 17,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 18,
+      "q": 0,
+      "dayInSeason": 18,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 19,
+      "q": 0,
+      "dayInSeason": 19,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 20,
+      "q": 0,
+      "dayInSeason": 20,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 21,
+      "q": 0,
+      "dayInSeason": 21,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 22,
+      "q": 0,
+      "dayInSeason": 22,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 23,
+      "q": 0,
+      "dayInSeason": 23,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 24,
+      "q": 0,
+      "dayInSeason": 24,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 25,
+      "q": 0,
+      "dayInSeason": 25,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 26,
+      "q": 0,
+      "dayInSeason": 26,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 27,
+      "q": 0,
+      "dayInSeason": 27,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 28,
+      "q": 0,
+      "dayInSeason": 28,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 29,
+      "q": 0,
+      "dayInSeason": 29,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 30,
+      "q": 0,
+      "dayInSeason": 30,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 31,
+      "q": 0,
+      "dayInSeason": 31,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 32,
+      "q": 0,
+      "dayInSeason": 32,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 33,
+      "q": 0,
+      "dayInSeason": 33,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 34,
+      "q": 0,
+      "dayInSeason": 34,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 35,
+      "q": 0,
+      "dayInSeason": 35,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 36,
+      "q": 0,
+      "dayInSeason": 36,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 37,
+      "q": 0,
+      "dayInSeason": 37,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 38,
+      "q": 0,
+      "dayInSeason": 38,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 39,
+      "q": 0,
+      "dayInSeason": 39,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 40,
+      "q": 0,
+      "dayInSeason": 40,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 41,
+      "q": 0,
+      "dayInSeason": 41,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 42,
+      "q": 0,
+      "dayInSeason": 42,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 43,
+      "q": 0,
+      "dayInSeason": 43,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 44,
+      "q": 0,
+      "dayInSeason": 44,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 45,
+      "q": 0,
+      "dayInSeason": 45,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 46,
+      "q": 0,
+      "dayInSeason": 46,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 47,
+      "q": 0,
+      "dayInSeason": 47,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 48,
+      "q": 0,
+      "dayInSeason": 48,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 49,
+      "q": 0,
+      "dayInSeason": 49,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 50,
+      "q": 0,
+      "dayInSeason": 50,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 51,
+      "q": 0,
+      "dayInSeason": 51,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 52,
+      "q": 0,
+      "dayInSeason": 52,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 53,
+      "q": 0,
+      "dayInSeason": 53,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 54,
+      "q": 0,
+      "dayInSeason": 54,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 55,
+      "q": 0,
+      "dayInSeason": 55,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 56,
+      "q": 0,
+      "dayInSeason": 56,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 57,
+      "q": 0,
+      "dayInSeason": 57,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 58,
+      "q": 0,
+      "dayInSeason": 58,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 59,
+      "q": 0,
+      "dayInSeason": 59,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 60,
+      "q": 0,
+      "dayInSeason": 60,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 61,
+      "q": 0,
+      "dayInSeason": 61,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 62,
+      "q": 0,
+      "dayInSeason": 62,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 63,
+      "q": 0,
+      "dayInSeason": 63,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 64,
+      "q": 0,
+      "dayInSeason": 64,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 65,
+      "q": 0,
+      "dayInSeason": 65,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 66,
+      "q": 0,
+      "dayInSeason": 66,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 67,
+      "q": 0,
+      "dayInSeason": 67,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 68,
+      "q": 0,
+      "dayInSeason": 68,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 69,
+      "q": 0,
+      "dayInSeason": 69,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 70,
+      "q": 0,
+      "dayInSeason": 70,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 71,
+      "q": 0,
+      "dayInSeason": 71,
+      "main": "木",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 72,
+      "q": 0,
+      "dayInSeason": 72,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 73,
+      "q": 0,
+      "dayInSeason": 73,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 74,
+      "q": 0,
+      "dayInSeason": 74,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 75,
+      "q": 0,
+      "dayInSeason": 75,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 76,
+      "q": 0,
+      "dayInSeason": 76,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 77,
+      "q": 0,
+      "dayInSeason": 77,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 78,
+      "q": 0,
+      "dayInSeason": 78,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 79,
+      "q": 0,
+      "dayInSeason": 79,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 80,
+      "q": 0,
+      "dayInSeason": 80,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 81,
+      "q": 0,
+      "dayInSeason": 81,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 82,
+      "q": 0,
+      "dayInSeason": 82,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 83,
+      "q": 0,
+      "dayInSeason": 83,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 84,
+      "q": 0,
+      "dayInSeason": 84,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 85,
+      "q": 0,
+      "dayInSeason": 85,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 86,
+      "q": 0,
+      "dayInSeason": 86,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 87,
+      "q": 0,
+      "dayInSeason": 87,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 88,
+      "q": 0,
+      "dayInSeason": 88,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 89,
+      "q": 0,
+      "dayInSeason": 89,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 90,
+      "q": 1,
+      "dayInSeason": 0,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 91,
+      "q": 1,
+      "dayInSeason": 1,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 92,
+      "q": 1,
+      "dayInSeason": 2,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 93,
+      "q": 1,
+      "dayInSeason": 3,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 94,
+      "q": 1,
+      "dayInSeason": 4,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 95,
+      "q": 1,
+      "dayInSeason": 5,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 96,
+      "q": 1,
+      "dayInSeason": 6,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 97,
+      "q": 1,
+      "dayInSeason": 7,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 98,
+      "q": 1,
+      "dayInSeason": 8,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 99,
+      "q": 1,
+      "dayInSeason": 9,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 100,
+      "q": 1,
+      "dayInSeason": 10,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 101,
+      "q": 1,
+      "dayInSeason": 11,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 102,
+      "q": 1,
+      "dayInSeason": 12,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 103,
+      "q": 1,
+      "dayInSeason": 13,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 104,
+      "q": 1,
+      "dayInSeason": 14,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 105,
+      "q": 1,
+      "dayInSeason": 15,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 106,
+      "q": 1,
+      "dayInSeason": 16,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 107,
+      "q": 1,
+      "dayInSeason": 17,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 108,
+      "q": 1,
+      "dayInSeason": 18,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 109,
+      "q": 1,
+      "dayInSeason": 19,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 110,
+      "q": 1,
+      "dayInSeason": 20,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 111,
+      "q": 1,
+      "dayInSeason": 21,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 112,
+      "q": 1,
+      "dayInSeason": 22,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 113,
+      "q": 1,
+      "dayInSeason": 23,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 114,
+      "q": 1,
+      "dayInSeason": 24,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 115,
+      "q": 1,
+      "dayInSeason": 25,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 116,
+      "q": 1,
+      "dayInSeason": 26,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 117,
+      "q": 1,
+      "dayInSeason": 27,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 118,
+      "q": 1,
+      "dayInSeason": 28,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 119,
+      "q": 1,
+      "dayInSeason": 29,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 120,
+      "q": 1,
+      "dayInSeason": 30,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 121,
+      "q": 1,
+      "dayInSeason": 31,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 122,
+      "q": 1,
+      "dayInSeason": 32,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 123,
+      "q": 1,
+      "dayInSeason": 33,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 124,
+      "q": 1,
+      "dayInSeason": 34,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 125,
+      "q": 1,
+      "dayInSeason": 35,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 126,
+      "q": 1,
+      "dayInSeason": 36,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 127,
+      "q": 1,
+      "dayInSeason": 37,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 128,
+      "q": 1,
+      "dayInSeason": 38,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 129,
+      "q": 1,
+      "dayInSeason": 39,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 130,
+      "q": 1,
+      "dayInSeason": 40,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 131,
+      "q": 1,
+      "dayInSeason": 41,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 132,
+      "q": 1,
+      "dayInSeason": 42,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 133,
+      "q": 1,
+      "dayInSeason": 43,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 134,
+      "q": 1,
+      "dayInSeason": 44,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 135,
+      "q": 1,
+      "dayInSeason": 45,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 136,
+      "q": 1,
+      "dayInSeason": 46,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 137,
+      "q": 1,
+      "dayInSeason": 47,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 138,
+      "q": 1,
+      "dayInSeason": 48,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 139,
+      "q": 1,
+      "dayInSeason": 49,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 140,
+      "q": 1,
+      "dayInSeason": 50,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 141,
+      "q": 1,
+      "dayInSeason": 51,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 142,
+      "q": 1,
+      "dayInSeason": 52,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 143,
+      "q": 1,
+      "dayInSeason": 53,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 144,
+      "q": 1,
+      "dayInSeason": 54,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 145,
+      "q": 1,
+      "dayInSeason": 55,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 146,
+      "q": 1,
+      "dayInSeason": 56,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 147,
+      "q": 1,
+      "dayInSeason": 57,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 148,
+      "q": 1,
+      "dayInSeason": 58,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 149,
+      "q": 1,
+      "dayInSeason": 59,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 150,
+      "q": 1,
+      "dayInSeason": 60,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 151,
+      "q": 1,
+      "dayInSeason": 61,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 152,
+      "q": 1,
+      "dayInSeason": 62,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 153,
+      "q": 1,
+      "dayInSeason": 63,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 154,
+      "q": 1,
+      "dayInSeason": 64,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 155,
+      "q": 1,
+      "dayInSeason": 65,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 156,
+      "q": 1,
+      "dayInSeason": 66,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 157,
+      "q": 1,
+      "dayInSeason": 67,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 158,
+      "q": 1,
+      "dayInSeason": 68,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 159,
+      "q": 1,
+      "dayInSeason": 69,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 160,
+      "q": 1,
+      "dayInSeason": 70,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 161,
+      "q": 1,
+      "dayInSeason": 71,
+      "main": "火",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 162,
+      "q": 1,
+      "dayInSeason": 72,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 163,
+      "q": 1,
+      "dayInSeason": 73,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 164,
+      "q": 1,
+      "dayInSeason": 74,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 165,
+      "q": 1,
+      "dayInSeason": 75,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 166,
+      "q": 1,
+      "dayInSeason": 76,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 167,
+      "q": 1,
+      "dayInSeason": 77,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 168,
+      "q": 1,
+      "dayInSeason": 78,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 169,
+      "q": 1,
+      "dayInSeason": 79,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 170,
+      "q": 1,
+      "dayInSeason": 80,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 171,
+      "q": 1,
+      "dayInSeason": 81,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 172,
+      "q": 1,
+      "dayInSeason": 82,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 173,
+      "q": 1,
+      "dayInSeason": 83,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 174,
+      "q": 1,
+      "dayInSeason": 84,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 175,
+      "q": 1,
+      "dayInSeason": 85,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 176,
+      "q": 1,
+      "dayInSeason": 86,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 177,
+      "q": 1,
+      "dayInSeason": 87,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 178,
+      "q": 1,
+      "dayInSeason": 88,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 179,
+      "q": 1,
+      "dayInSeason": 89,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 180,
+      "q": 2,
+      "dayInSeason": 0,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 181,
+      "q": 2,
+      "dayInSeason": 1,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 182,
+      "q": 2,
+      "dayInSeason": 2,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 183,
+      "q": 2,
+      "dayInSeason": 3,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 184,
+      "q": 2,
+      "dayInSeason": 4,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 185,
+      "q": 2,
+      "dayInSeason": 5,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 186,
+      "q": 2,
+      "dayInSeason": 6,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 187,
+      "q": 2,
+      "dayInSeason": 7,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 188,
+      "q": 2,
+      "dayInSeason": 8,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 189,
+      "q": 2,
+      "dayInSeason": 9,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 190,
+      "q": 2,
+      "dayInSeason": 10,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 191,
+      "q": 2,
+      "dayInSeason": 11,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 192,
+      "q": 2,
+      "dayInSeason": 12,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 193,
+      "q": 2,
+      "dayInSeason": 13,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 194,
+      "q": 2,
+      "dayInSeason": 14,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 195,
+      "q": 2,
+      "dayInSeason": 15,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 196,
+      "q": 2,
+      "dayInSeason": 16,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 197,
+      "q": 2,
+      "dayInSeason": 17,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 198,
+      "q": 2,
+      "dayInSeason": 18,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 199,
+      "q": 2,
+      "dayInSeason": 19,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 200,
+      "q": 2,
+      "dayInSeason": 20,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 201,
+      "q": 2,
+      "dayInSeason": 21,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 202,
+      "q": 2,
+      "dayInSeason": 22,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 203,
+      "q": 2,
+      "dayInSeason": 23,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 204,
+      "q": 2,
+      "dayInSeason": 24,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 205,
+      "q": 2,
+      "dayInSeason": 25,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 206,
+      "q": 2,
+      "dayInSeason": 26,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 207,
+      "q": 2,
+      "dayInSeason": 27,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 208,
+      "q": 2,
+      "dayInSeason": 28,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 209,
+      "q": 2,
+      "dayInSeason": 29,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 210,
+      "q": 2,
+      "dayInSeason": 30,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 211,
+      "q": 2,
+      "dayInSeason": 31,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 212,
+      "q": 2,
+      "dayInSeason": 32,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 213,
+      "q": 2,
+      "dayInSeason": 33,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 214,
+      "q": 2,
+      "dayInSeason": 34,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 215,
+      "q": 2,
+      "dayInSeason": 35,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 216,
+      "q": 2,
+      "dayInSeason": 36,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 217,
+      "q": 2,
+      "dayInSeason": 37,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 218,
+      "q": 2,
+      "dayInSeason": 38,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 219,
+      "q": 2,
+      "dayInSeason": 39,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 220,
+      "q": 2,
+      "dayInSeason": 40,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 221,
+      "q": 2,
+      "dayInSeason": 41,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 222,
+      "q": 2,
+      "dayInSeason": 42,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 223,
+      "q": 2,
+      "dayInSeason": 43,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 224,
+      "q": 2,
+      "dayInSeason": 44,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 225,
+      "q": 2,
+      "dayInSeason": 45,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 226,
+      "q": 2,
+      "dayInSeason": 46,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 227,
+      "q": 2,
+      "dayInSeason": 47,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 228,
+      "q": 2,
+      "dayInSeason": 48,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 229,
+      "q": 2,
+      "dayInSeason": 49,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 230,
+      "q": 2,
+      "dayInSeason": 50,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 231,
+      "q": 2,
+      "dayInSeason": 51,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 232,
+      "q": 2,
+      "dayInSeason": 52,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 233,
+      "q": 2,
+      "dayInSeason": 53,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 234,
+      "q": 2,
+      "dayInSeason": 54,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 235,
+      "q": 2,
+      "dayInSeason": 55,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 236,
+      "q": 2,
+      "dayInSeason": 56,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 237,
+      "q": 2,
+      "dayInSeason": 57,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 238,
+      "q": 2,
+      "dayInSeason": 58,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 239,
+      "q": 2,
+      "dayInSeason": 59,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 240,
+      "q": 2,
+      "dayInSeason": 60,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 241,
+      "q": 2,
+      "dayInSeason": 61,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 242,
+      "q": 2,
+      "dayInSeason": 62,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 243,
+      "q": 2,
+      "dayInSeason": 63,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 244,
+      "q": 2,
+      "dayInSeason": 64,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 245,
+      "q": 2,
+      "dayInSeason": 65,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 246,
+      "q": 2,
+      "dayInSeason": 66,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 247,
+      "q": 2,
+      "dayInSeason": 67,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 248,
+      "q": 2,
+      "dayInSeason": 68,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 249,
+      "q": 2,
+      "dayInSeason": 69,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 250,
+      "q": 2,
+      "dayInSeason": 70,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 251,
+      "q": 2,
+      "dayInSeason": 71,
+      "main": "金",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 252,
+      "q": 2,
+      "dayInSeason": 72,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 253,
+      "q": 2,
+      "dayInSeason": 73,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 254,
+      "q": 2,
+      "dayInSeason": 74,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 255,
+      "q": 2,
+      "dayInSeason": 75,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 256,
+      "q": 2,
+      "dayInSeason": 76,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 257,
+      "q": 2,
+      "dayInSeason": 77,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 258,
+      "q": 2,
+      "dayInSeason": 78,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 259,
+      "q": 2,
+      "dayInSeason": 79,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 260,
+      "q": 2,
+      "dayInSeason": 80,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 261,
+      "q": 2,
+      "dayInSeason": 81,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 262,
+      "q": 2,
+      "dayInSeason": 82,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 263,
+      "q": 2,
+      "dayInSeason": 83,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 264,
+      "q": 2,
+      "dayInSeason": 84,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 265,
+      "q": 2,
+      "dayInSeason": 85,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 266,
+      "q": 2,
+      "dayInSeason": 86,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 267,
+      "q": 2,
+      "dayInSeason": 87,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 268,
+      "q": 2,
+      "dayInSeason": 88,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 269,
+      "q": 2,
+      "dayInSeason": 89,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 270,
+      "q": 3,
+      "dayInSeason": 0,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 271,
+      "q": 3,
+      "dayInSeason": 1,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 272,
+      "q": 3,
+      "dayInSeason": 2,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 273,
+      "q": 3,
+      "dayInSeason": 3,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 274,
+      "q": 3,
+      "dayInSeason": 4,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 275,
+      "q": 3,
+      "dayInSeason": 5,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 276,
+      "q": 3,
+      "dayInSeason": 6,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 277,
+      "q": 3,
+      "dayInSeason": 7,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 278,
+      "q": 3,
+      "dayInSeason": 8,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 279,
+      "q": 3,
+      "dayInSeason": 9,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 280,
+      "q": 3,
+      "dayInSeason": 10,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 281,
+      "q": 3,
+      "dayInSeason": 11,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 282,
+      "q": 3,
+      "dayInSeason": 12,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 283,
+      "q": 3,
+      "dayInSeason": 13,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 284,
+      "q": 3,
+      "dayInSeason": 14,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 285,
+      "q": 3,
+      "dayInSeason": 15,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 286,
+      "q": 3,
+      "dayInSeason": 16,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 287,
+      "q": 3,
+      "dayInSeason": 17,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "水"
+    },
+    {
+      "d": 288,
+      "q": 3,
+      "dayInSeason": 18,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 289,
+      "q": 3,
+      "dayInSeason": 19,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 290,
+      "q": 3,
+      "dayInSeason": 20,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 291,
+      "q": 3,
+      "dayInSeason": 21,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 292,
+      "q": 3,
+      "dayInSeason": 22,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 293,
+      "q": 3,
+      "dayInSeason": 23,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 294,
+      "q": 3,
+      "dayInSeason": 24,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 295,
+      "q": 3,
+      "dayInSeason": 25,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 296,
+      "q": 3,
+      "dayInSeason": 26,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 297,
+      "q": 3,
+      "dayInSeason": 27,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 298,
+      "q": 3,
+      "dayInSeason": 28,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 299,
+      "q": 3,
+      "dayInSeason": 29,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 300,
+      "q": 3,
+      "dayInSeason": 30,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 301,
+      "q": 3,
+      "dayInSeason": 31,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 302,
+      "q": 3,
+      "dayInSeason": 32,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 303,
+      "q": 3,
+      "dayInSeason": 33,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 304,
+      "q": 3,
+      "dayInSeason": 34,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 305,
+      "q": 3,
+      "dayInSeason": 35,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阳",
+      "previousRepeated": "火"
+    },
+    {
+      "d": 306,
+      "q": 3,
+      "dayInSeason": 36,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 307,
+      "q": 3,
+      "dayInSeason": 37,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 308,
+      "q": 3,
+      "dayInSeason": 38,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 309,
+      "q": 3,
+      "dayInSeason": 39,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 310,
+      "q": 3,
+      "dayInSeason": 40,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 311,
+      "q": 3,
+      "dayInSeason": 41,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 312,
+      "q": 3,
+      "dayInSeason": 42,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 313,
+      "q": 3,
+      "dayInSeason": 43,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 314,
+      "q": 3,
+      "dayInSeason": 44,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 315,
+      "q": 3,
+      "dayInSeason": 45,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 316,
+      "q": 3,
+      "dayInSeason": 46,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 317,
+      "q": 3,
+      "dayInSeason": 47,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 318,
+      "q": 3,
+      "dayInSeason": 48,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 319,
+      "q": 3,
+      "dayInSeason": 49,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 320,
+      "q": 3,
+      "dayInSeason": 50,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 321,
+      "q": 3,
+      "dayInSeason": 51,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 322,
+      "q": 3,
+      "dayInSeason": 52,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 323,
+      "q": 3,
+      "dayInSeason": 53,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "木"
+    },
+    {
+      "d": 324,
+      "q": 3,
+      "dayInSeason": 54,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 325,
+      "q": 3,
+      "dayInSeason": 55,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 326,
+      "q": 3,
+      "dayInSeason": 56,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 327,
+      "q": 3,
+      "dayInSeason": 57,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 328,
+      "q": 3,
+      "dayInSeason": 58,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 329,
+      "q": 3,
+      "dayInSeason": 59,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 330,
+      "q": 3,
+      "dayInSeason": 60,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 331,
+      "q": 3,
+      "dayInSeason": 61,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 332,
+      "q": 3,
+      "dayInSeason": 62,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 333,
+      "q": 3,
+      "dayInSeason": 63,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 334,
+      "q": 3,
+      "dayInSeason": 64,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 335,
+      "q": 3,
+      "dayInSeason": 65,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 336,
+      "q": 3,
+      "dayInSeason": 66,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 337,
+      "q": 3,
+      "dayInSeason": 67,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 338,
+      "q": 3,
+      "dayInSeason": 68,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 339,
+      "q": 3,
+      "dayInSeason": 69,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 340,
+      "q": 3,
+      "dayInSeason": 70,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 341,
+      "q": 3,
+      "dayInSeason": 71,
+      "main": "水",
+      "stage": "主气",
+      "pol": "阴",
+      "previousRepeated": "金"
+    },
+    {
+      "d": 342,
+      "q": 3,
+      "dayInSeason": 72,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 343,
+      "q": 3,
+      "dayInSeason": 73,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 344,
+      "q": 3,
+      "dayInSeason": 74,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 345,
+      "q": 3,
+      "dayInSeason": 75,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 346,
+      "q": 3,
+      "dayInSeason": 76,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 347,
+      "q": 3,
+      "dayInSeason": 77,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 348,
+      "q": 3,
+      "dayInSeason": 78,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 349,
+      "q": 3,
+      "dayInSeason": 79,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 350,
+      "q": 3,
+      "dayInSeason": 80,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阳",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 351,
+      "q": 3,
+      "dayInSeason": 81,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 352,
+      "q": 3,
+      "dayInSeason": 82,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 353,
+      "q": 3,
+      "dayInSeason": 83,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 354,
+      "q": 3,
+      "dayInSeason": 84,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 355,
+      "q": 3,
+      "dayInSeason": 85,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 356,
+      "q": 3,
+      "dayInSeason": 86,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 357,
+      "q": 3,
+      "dayInSeason": 87,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 358,
+      "q": 3,
+      "dayInSeason": 88,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    },
+    {
+      "d": 359,
+      "q": 3,
+      "dayInSeason": 89,
+      "main": "土",
+      "stage": "寄旺",
+      "pol": "阴",
+      "previousRepeated": "土"
+    }
+  ],
+  "counts": {
+    "木": 72,
+    "火": 72,
+    "金": 72,
+    "水": 72,
+    "土": 72
+  },
+  "agreement": 144,
+  "soilMatch": 72,
+  "perSeason": [
+    {
+      "q": 0,
+      "element": "木",
+      "agree": 36,
+      "states": [
+        "阳木",
+        "阴木",
+        "阳土",
+        "阴土"
+      ],
+      "durations": [
+        36,
+        36,
+        9,
+        9
+      ]
+    },
+    {
+      "q": 1,
+      "element": "火",
+      "agree": 36,
+      "states": [
+        "阳火",
+        "阴火",
+        "阳土",
+        "阴土"
+      ],
+      "durations": [
+        36,
+        36,
+        9,
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "element": "金",
+      "agree": 36,
+      "states": [
+        "阳金",
+        "阴金",
+        "阳土",
+        "阴土"
+      ],
+      "durations": [
+        36,
+        36,
+        9,
+        9
+      ]
+    },
+    {
+      "q": 3,
+      "element": "水",
+      "agree": 36,
+      "states": [
+        "阳水",
+        "阴水",
+        "阳土",
+        "阴土"
+      ],
+      "durations": [
+        36,
+        36,
+        9,
+        9
+      ]
+    }
+  ]
+}
