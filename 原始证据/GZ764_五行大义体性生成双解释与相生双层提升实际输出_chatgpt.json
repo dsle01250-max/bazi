@@ -1,0 +1,441 @@
+{
+  "scope": "Kyoto v1 L7–20/23–30/42–45 and v2 L7–8; source witness 1892 pp4,9–11. Frozen GZ747 numeric pairs, GZ763 residual and main addresses. Local independent perturbation and two lifts are conditional identifiability constructions, not historical equations. Numeric order not physical temporal succession. Month diagnostic assumes equal nominal months only, not actual calendar.",
+  "checks": [
+    "source five functional outputs and frozen numeric pairs",
+    "Chang Cong four directional groups cover twelve branches",
+    "Zheng and Chang baseline identical",
+    "common parameter affects all outputs, local input only one",
+    "production without soil matches seasonal cyclic order, number order does not",
+    "four production edges flip birth-number parity, one does not",
+    "two distinct typed lifts commute with frozen completion involution",
+    "both lifts close after five production steps",
+    "month grouping is not a duration rule"
+  ],
+  "rows": [
+    {
+      "element": "水",
+      "birth": 1,
+      "completion": 6,
+      "body": "寒虚",
+      "function": "润下",
+      "position": "太阴",
+      "birthParity": "阳",
+      "completionParity": "阴",
+      "seasonMonth": [
+        "亥",
+        "子"
+      ],
+      "localEarth": "丑"
+    },
+    {
+      "element": "火",
+      "birth": 2,
+      "completion": 7,
+      "body": "明热",
+      "function": "炎上",
+      "position": "太阳",
+      "birthParity": "阴",
+      "completionParity": "阳",
+      "seasonMonth": [
+        "巳",
+        "午"
+      ],
+      "localEarth": "未"
+    },
+    {
+      "element": "木",
+      "birth": 3,
+      "completion": 8,
+      "body": "温柔",
+      "function": "曲直",
+      "position": "少阳",
+      "birthParity": "阳",
+      "completionParity": "阴",
+      "seasonMonth": [
+        "寅",
+        "卯"
+      ],
+      "localEarth": "辰"
+    },
+    {
+      "element": "金",
+      "birth": 4,
+      "completion": 9,
+      "body": "强冷",
+      "function": "从革",
+      "position": "少阴",
+      "birthParity": "阴",
+      "completionParity": "阳",
+      "seasonMonth": [
+        "申",
+        "酉"
+      ],
+      "localEarth": "戌"
+    },
+    {
+      "element": "土",
+      "birth": 5,
+      "completion": 10,
+      "body": "含散持实",
+      "function": "稼穑",
+      "position": "中",
+      "birthParity": "阳",
+      "completionParity": "阴",
+      "seasonMonth": null,
+      "localEarth": "中"
+    }
+  ],
+  "groups": [
+    {
+      "element": "水",
+      "branches": [
+        "亥",
+        "子",
+        "丑"
+      ],
+      "base": 1,
+      "localSoil": 5,
+      "result": 6
+    },
+    {
+      "element": "木",
+      "branches": [
+        "寅",
+        "卯",
+        "辰"
+      ],
+      "base": 3,
+      "localSoil": 5,
+      "result": 8
+    },
+    {
+      "element": "火",
+      "branches": [
+        "巳",
+        "午",
+        "未"
+      ],
+      "base": 2,
+      "localSoil": 5,
+      "result": 7
+    },
+    {
+      "element": "金",
+      "branches": [
+        "申",
+        "酉",
+        "戌"
+      ],
+      "base": 4,
+      "localSoil": 5,
+      "result": 9
+    }
+  ],
+  "base": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "shocks": [
+    {
+      "earth": "丑",
+      "globalDelta": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "localDelta": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "earth": "未",
+      "globalDelta": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "localDelta": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "earth": "辰",
+      "globalDelta": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "localDelta": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "earth": "戌",
+      "globalDelta": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "localDelta": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "earth": "中",
+      "globalDelta": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "localDelta": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "cycles": {
+    "generation": [
+      "水",
+      "火",
+      "木",
+      "金",
+      "土"
+    ],
+    "production": [
+      "木",
+      "火",
+      "土",
+      "金",
+      "水"
+    ],
+    "season": [
+      "木",
+      "火",
+      "金",
+      "水"
+    ]
+  },
+  "contracted": {
+    "generation": [
+      "水",
+      "火",
+      "木",
+      "金"
+    ],
+    "production": [
+      "木",
+      "火",
+      "金",
+      "水"
+    ],
+    "season": [
+      "木",
+      "火",
+      "金",
+      "水"
+    ]
+  },
+  "generationEdgeOverlap": 1,
+  "productionEdgeOverlap": 4,
+  "production": [
+    {
+      "from": "木",
+      "to": "火",
+      "birthParityFlip": true
+    },
+    {
+      "from": "火",
+      "to": "土",
+      "birthParityFlip": true
+    },
+    {
+      "from": "土",
+      "to": "金",
+      "birthParityFlip": true
+    },
+    {
+      "from": "金",
+      "to": "水",
+      "birthParityFlip": true
+    },
+    {
+      "from": "水",
+      "to": "木",
+      "birthParityFlip": false
+    }
+  ],
+  "lifts": [
+    {
+      "n": 1,
+      "sStage": 3,
+      "sParity": 3,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 2,
+      "sStage": 5,
+      "sParity": 10,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 3,
+      "sStage": 2,
+      "sParity": 7,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 4,
+      "sStage": 1,
+      "sParity": 6,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 5,
+      "sStage": 4,
+      "sParity": 9,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 6,
+      "sStage": 8,
+      "sParity": 8,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 7,
+      "sStage": 10,
+      "sParity": 5,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 8,
+      "sStage": 7,
+      "sParity": 2,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 9,
+      "sStage": 6,
+      "sParity": 1,
+      "commuteStage": true,
+      "commuteParity": true
+    },
+    {
+      "n": 10,
+      "sStage": 9,
+      "sParity": 4,
+      "commuteStage": true,
+      "commuteParity": true
+    }
+  ],
+  "monthDiagnostic": [
+    {
+      "element": "水",
+      "months": [
+        "亥",
+        "子",
+        "丑"
+      ],
+      "wholeMonth": [
+        60,
+        30
+      ],
+      "seasonal": [
+        72,
+        18
+      ],
+      "boundaryShift": 12
+    },
+    {
+      "element": "木",
+      "months": [
+        "寅",
+        "卯",
+        "辰"
+      ],
+      "wholeMonth": [
+        60,
+        30
+      ],
+      "seasonal": [
+        72,
+        18
+      ],
+      "boundaryShift": 12
+    },
+    {
+      "element": "火",
+      "months": [
+        "巳",
+        "午",
+        "未"
+      ],
+      "wholeMonth": [
+        60,
+        30
+      ],
+      "seasonal": [
+        72,
+        18
+      ],
+      "boundaryShift": 12
+    },
+    {
+      "element": "金",
+      "months": [
+        "申",
+        "酉",
+        "戌"
+      ],
+      "wholeMonth": [
+        60,
+        30
+      ],
+      "seasonal": [
+        72,
+        18
+      ],
+      "boundaryShift": 12
+    }
+  ]
+}
