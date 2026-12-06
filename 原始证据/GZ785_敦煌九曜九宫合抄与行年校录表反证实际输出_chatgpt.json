@@ -1,0 +1,757 @@
+{
+  "scope": "P3779 via Liu 2007 corrected paragraphs, not manuscript photo. 108 rows conditional periodic reconstruction; not 108 independently attested cases. Three heavens distinct subsystem; equal residue links age not semantic identity. P3838 from BnF catalogue; remaining seven unknown. 882 printed calendar title only, no gender order.",
+  "checks": [
+    "all three quoted first ages per paragraph match one residue",
+    "all nine clauses match frozen Tang sequence",
+    "printed table 2 mislabeled, missing fire",
+    "12 repeats magnify three affected residue classes",
+    "paragraph layout not chronological",
+    "three heaven paragraphs agree on residue within each",
+    "three known labels leave six factorial unconstrained bijections",
+    "catalogue two surviving age anchors both match"
+  ],
+  "clauses": [
+    {
+      "star": "日",
+      "ages": [
+        5,
+        14,
+        23
+      ],
+      "residue": 5
+    },
+    {
+      "star": "月",
+      "ages": [
+        8,
+        17,
+        26
+      ],
+      "residue": 8
+    },
+    {
+      "star": "木",
+      "ages": [
+        9,
+        18,
+        27
+      ],
+      "residue": 9
+    },
+    {
+      "star": "火",
+      "ages": [
+        6,
+        15,
+        24
+      ],
+      "residue": 6
+    },
+    {
+      "star": "水",
+      "ages": [
+        3,
+        12,
+        21
+      ],
+      "residue": 3
+    },
+    {
+      "star": "金",
+      "ages": [
+        4,
+        13,
+        22
+      ],
+      "residue": 4
+    },
+    {
+      "star": "土",
+      "ages": [
+        2,
+        11,
+        20
+      ],
+      "residue": 2
+    },
+    {
+      "star": "罗睺",
+      "ages": [
+        1,
+        10,
+        19
+      ],
+      "residue": 1
+    },
+    {
+      "star": "计都",
+      "ages": [
+        7,
+        16,
+        25
+      ],
+      "residue": 7
+    }
+  ],
+  "map": [
+    "罗睺",
+    "土",
+    "水",
+    "金",
+    "日",
+    "火",
+    "计都",
+    "月",
+    "木"
+  ],
+  "table": [
+    {
+      "star": "罗睺",
+      "n": 1
+    },
+    {
+      "star": "土",
+      "n": 2
+    },
+    {
+      "star": "水",
+      "n": 3
+    },
+    {
+      "star": "金",
+      "n": 4
+    },
+    {
+      "star": "日",
+      "n": 5
+    },
+    {
+      "star": "月",
+      "n": 7
+    },
+    {
+      "star": "计都",
+      "n": 8
+    },
+    {
+      "star": "木",
+      "n": 9
+    }
+  ],
+  "invalid": [
+    {
+      "star": "月",
+      "n": 7
+    },
+    {
+      "star": "计都",
+      "n": 8
+    }
+  ],
+  "missing": [
+    6
+  ],
+  "counts": {
+    "correct": 72,
+    "wrong": 24,
+    "missing": 12
+  },
+  "coverage": [
+    {
+      "age": 1,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 2,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 3,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 4,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 5,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 6,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 7,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 8,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 9,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 10,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 11,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 12,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 13,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 14,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 15,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 16,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 17,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 18,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 19,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 20,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 21,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 22,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 23,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 24,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 25,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 26,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 27,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 28,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 29,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 30,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 31,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 32,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 33,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 34,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 35,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 36,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 37,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 38,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 39,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 40,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 41,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 42,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 43,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 44,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 45,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 46,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 47,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 48,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 49,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 50,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 51,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 52,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 53,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 54,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 55,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 56,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 57,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 58,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 59,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 60,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 61,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 62,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 63,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 64,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 65,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 66,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 67,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 68,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 69,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 70,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 71,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 72,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 73,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 74,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 75,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 76,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 77,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 78,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 79,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 80,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 81,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 82,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 83,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 84,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 85,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 86,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 87,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 88,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 89,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 90,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 91,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 92,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 93,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 94,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 95,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 96,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 97,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 98,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 99,
+      "paragraph": "木",
+      "summary": "木"
+    },
+    {
+      "age": 100,
+      "paragraph": "罗睺",
+      "summary": "罗睺"
+    },
+    {
+      "age": 101,
+      "paragraph": "土",
+      "summary": "土"
+    },
+    {
+      "age": 102,
+      "paragraph": "水",
+      "summary": "水"
+    },
+    {
+      "age": 103,
+      "paragraph": "金",
+      "summary": "金"
+    },
+    {
+      "age": 104,
+      "paragraph": "日",
+      "summary": "日"
+    },
+    {
+      "age": 105,
+      "paragraph": "火",
+      "summary": null
+    },
+    {
+      "age": 106,
+      "paragraph": "计都",
+      "summary": "月"
+    },
+    {
+      "age": 107,
+      "paragraph": "月",
+      "summary": "计都"
+    },
+    {
+      "age": 108,
+      "paragraph": "木",
+      "summary": "木"
+    }
+  ],
+  "layout": [
+    5,
+    8,
+    9,
+    6,
+    3,
+    4,
+    2,
+    1,
+    7
+  ],
+  "inversions": 25,
+  "heavens": [
+    {
+      "name": "赤虚",
+      "ages": [
+        1,
+        10,
+        19
+      ],
+      "residue": 1,
+      "associatedStar": "罗睺"
+    },
+    {
+      "name": "游盛",
+      "ages": [
+        2,
+        11,
+        20
+      ],
+      "residue": 2,
+      "associatedStar": "土"
+    },
+    {
+      "name": "飞柱",
+      "ages": [
+        3,
+        12,
+        21
+      ],
+      "residue": 3,
+      "associatedStar": "水"
+    }
+  ],
+  "p3838": [
+    {
+      "star": "月",
+      "age": 8
+    },
+    {
+      "star": "木",
+      "age": 9
+    }
+  ],
+  "remainingHeavenBijections": 720,
+  "remainingP3838Bijections": 5040
+}
