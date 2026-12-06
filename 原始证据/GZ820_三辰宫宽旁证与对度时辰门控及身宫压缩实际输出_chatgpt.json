@@ -1,0 +1,110 @@
+{
+  "scope": "Conditional reuse GZ819, independent E1 discrete grids; coarse palace assignment not full historical chart; zero-ecliptic-latitude RA bound with common absolute origin; no inferred historical hour",
+  "palace": {
+    "raw": 365.855,
+    "parallel": 365.25500000000005,
+    "parallelDeclared": 365.205,
+    "parallelDifference": 0.05000000000006821,
+    "anchors": [
+      {
+        "b": "戌",
+        "observed": 179.255,
+        "pred": 180.31380000000001,
+        "residual": -1.0588000000000761
+      },
+      {
+        "b": "酉",
+        "observed": 209.255,
+        "pred": 210.75170000000003,
+        "residual": -1.4966999999999757
+      },
+      {
+        "b": "辰",
+        "observed": 363.255,
+        "pred": 362.94130000000007,
+        "residual": 0.3136999999998693
+      },
+      {
+        "b": "丑",
+        "observed": 89,
+        "pred": 89,
+        "residual": -5.684341886080802e-14
+      },
+      {
+        "b": "丑",
+        "observed": 89,
+        "pred": 89,
+        "residual": -5.684341886080802e-14
+      },
+      {
+        "b": "巳",
+        "observed": 332.755,
+        "pred": 332.50339999999994,
+        "residual": 0.25159999999999627
+      },
+      {
+        "b": "巳",
+        "observed": 332.755,
+        "pred": 332.50339999999994,
+        "residual": 0.25159999999999627
+      }
+    ],
+    "range": 1.810399999999845,
+    "minimax": 0.9051999999999225,
+    "duidu": {
+      "solarPalace": "丑",
+      "targetPalace": "午",
+      "conditionalHourByRise": [
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "distance": 215.755,
+      "sevenPalaceStep": 213.0654,
+      "residual": 2.6895999999999844
+    }
+  },
+  "equatorial": {
+    "eps": 23.5,
+    "halfResidualModern": 32.650887735965284,
+    "maxSingleShift": 2.479625699457007,
+    "maxDoubleShift": 4.959251398914014,
+    "remainingLowerBound": 27.69163633705127
+  },
+  "counts": {
+    "total": 1728,
+    "independentEqualsOpp": 144,
+    "directEqualsOpp": 144,
+    "ziweiOpp": 24,
+    "ziweiTotal": 144,
+    "independentByH": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
