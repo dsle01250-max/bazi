@@ -1,0 +1,91 @@
+{
+  "ex": {
+    "m": 36,
+    "C": 4168.565539937482,
+    "trueArgument": 37.157934872204855,
+    "meanDistance": 0.9862302679039883,
+    "trueDistance": 0.9864283312353885,
+    "meanAsTrue": 923.0464734828903,
+    "trueCubic": 917.2659229195513
+  },
+  "cubeMax": 1014.0965361799991,
+  "cubeGrid": {
+    "count": 36000,
+    "maxDiff": 21.91016955564271,
+    "witness": {
+      "m": 266.5,
+      "C": -6949.121777608855,
+      "trueArgument": 264.56968839510864,
+      "meanDistance": 1.0007468808903288,
+      "trueDistance": 1.0013158257646726,
+      "meanAsTrue": 493.1934022818707,
+      "trueCubic": 476.0898304443573,
+      "tab": 498,
+      "delta": 21.91016955564271
+    },
+    "maxSecondDiff": 5.13160874497212,
+    "maxSecondMeanDiff": 0.47635186662188456
+  },
+  "second": -791.8966848163914,
+  "third": 144.87281036433447,
+  "last": 29.193776292611332,
+  "table": {
+    "inclAdd": 228,
+    "lon": -394,
+    "lat": -14108
+  },
+  "ic": 5.056248108664105,
+  "continuous": {
+    "lon": -393.92860866992123,
+    "lat": -14109.032611817851,
+    "relativeLon": 230.74057538648057
+  },
+  "continuousFull": {
+    "lon": -393.9066362867379,
+    "lat": -14108.640195537899,
+    "relativeLon": 230.74058148992037
+  },
+  "maxProj": 440.01366128700005,
+  "grid": {
+    "count": 363600,
+    "maxLon": 440.0132559079793,
+    "maxLat": 19040,
+    "maxInverseError": 1.1368683772161603e-13,
+    "maxInterpolationLon": 0.3464728495146119,
+    "maxInterpolationLat": 0.02380250805435935,
+    "witness": {
+      "u": 45.1,
+      "inc": 5.288888888888889,
+      "lon": -440.0132559079793,
+      "lat": 13477.23304232482,
+      "relativeLon": 44.97777409558114
+    }
+  },
+  "synthetic": {
+    "rateDegDay": 12,
+    "whiteRoot": -300,
+    "eclipticRoot": 580.0253201925443,
+    "delta": 880.0253201925443,
+    "rootResidual": 0,
+    "analyticBoundAt12DegDay": 880.0273225740001
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
