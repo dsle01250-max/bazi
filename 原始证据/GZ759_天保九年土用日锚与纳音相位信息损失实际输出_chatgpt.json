@@ -1,0 +1,206 @@
+{
+  "scope": "Historical start (Kaga diary anthology electronic text); period report (Handa town history printed p1064, screenshot); negative aliases only conditional broad seasonal envelopes, not verified historical calendar negatives. Gregorian date labels are civil days, not times; JDN integer convention. Windows are deliberately generous illustrative bounds, not reconstructed Kansei calendar.",
+  "checks": [
+    "all transcribed pillars equal JDN and frozen GZ754",
+    "GZ757 grid readout matches GZ754",
+    "published conversion JDN",
+    "historical start not nayin soil",
+    "historical period report has no nayin soil dates",
+    "same full relative coordinates at -60/0/+60",
+    "periodic-label collision under explicitly conditional broad seasonal windows",
+    "zero static coarse Boolean classifiers for conditional aliases"
+  ],
+  "rows": [
+    {
+      "date": "1838-05-21",
+      "lunar": "4/28",
+      "pillar": "己巳",
+      "role": "conditionalOutside",
+      "jdn": 2392516,
+      "d": 5,
+      "n": 9,
+      "element": "木",
+      "target": "丁巳",
+      "grid": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "fine": 3,
+      "relativeDays": -60,
+      "derivedPillar": "己巳",
+      "derivedElement": "木"
+    },
+    {
+      "date": "1838-07-20",
+      "lunar": "5/29",
+      "pillar": "己巳",
+      "role": "historicalStart",
+      "jdn": 2392576,
+      "d": 5,
+      "n": 9,
+      "element": "木",
+      "target": "丁巳",
+      "grid": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "fine": 3,
+      "relativeDays": 0,
+      "derivedPillar": "己巳",
+      "derivedElement": "木"
+    },
+    {
+      "date": "1838-07-23",
+      "lunar": "6/3",
+      "pillar": "壬申",
+      "role": "historicalPeriodReport",
+      "jdn": 2392579,
+      "d": 8,
+      "n": 7,
+      "element": "金",
+      "target": "戊申",
+      "grid": [
+        0,
+        3,
+        1,
+        0
+      ],
+      "fine": 4,
+      "relativeDays": 3,
+      "derivedPillar": "壬申",
+      "derivedElement": "金"
+    },
+    {
+      "date": "1838-07-24",
+      "lunar": "6/4",
+      "pillar": "癸酉",
+      "role": "historicalPeriodReport",
+      "jdn": 2392580,
+      "d": 9,
+      "n": 7,
+      "element": "金",
+      "target": "己酉",
+      "grid": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "fine": 4,
+      "relativeDays": 4,
+      "derivedPillar": "癸酉",
+      "derivedElement": "金"
+    },
+    {
+      "date": "1838-07-25",
+      "lunar": "6/5",
+      "pillar": "甲戌",
+      "role": "historicalPeriodReport",
+      "jdn": 2392581,
+      "d": 10,
+      "n": 3,
+      "element": "火",
+      "target": "丙戌",
+      "grid": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "fine": 1,
+      "relativeDays": 5,
+      "derivedPillar": "甲戌",
+      "derivedElement": "火"
+    },
+    {
+      "date": "1838-07-26",
+      "lunar": "6/6",
+      "pillar": "乙亥",
+      "role": "historicalPeriodReport",
+      "jdn": 2392582,
+      "d": 11,
+      "n": 3,
+      "element": "火",
+      "target": "丁亥",
+      "grid": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "fine": 1,
+      "relativeDays": 6,
+      "derivedPillar": "乙亥",
+      "derivedElement": "火"
+    },
+    {
+      "date": "1838-09-18",
+      "lunar": "7/30",
+      "pillar": "己巳",
+      "role": "conditionalOutside",
+      "jdn": 2392636,
+      "d": 5,
+      "n": 9,
+      "element": "木",
+      "target": "丁巳",
+      "grid": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "fine": 3,
+      "relativeDays": 60,
+      "derivedPillar": "己巳",
+      "derivedElement": "木"
+    }
+  ],
+  "historicalCoarse": [
+    9,
+    7,
+    3
+  ],
+  "historicalNayinSoil": 0,
+  "aliases": [
+    "1838-05-21",
+    "1838-07-20",
+    "1838-09-18"
+  ],
+  "candidateWindows": [
+    [
+      "1838-01-14",
+      "1838-02-10"
+    ],
+    [
+      "1838-04-14",
+      "1838-05-10"
+    ],
+    [
+      "1838-07-14",
+      "1838-08-12"
+    ],
+    [
+      "1838-10-14",
+      "1838-11-12"
+    ]
+  ],
+  "broad": [
+    {
+      "date": "1838-05-21",
+      "inBroadSeasonWindow": false
+    },
+    {
+      "date": "1838-07-20",
+      "inBroadSeasonWindow": true
+    },
+    {
+      "date": "1838-09-18",
+      "inBroadSeasonWindow": false
+    }
+  ],
+  "compatibleCoarseClassifiers": 0
+}
