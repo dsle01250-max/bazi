@@ -1,0 +1,542 @@
+{
+  "scope": "Modern Moshier Swiss Ephemeris 2.10.03, apparent geocentric tropical longitude; UT roots computed in Python, rounded seconds used for downstream comparison. 116.4E illustrative only. LAT equation of time is model output, not Qing actual calendar. 365.2422/24 equal interval is a same-anchor counterfactual, not historical Pingqi reconstruction. Fixed-day/next-five-day rules are explicit conditional alternatives, not identification with all historical intercalation systems. Compare after fixed common winter solstice anchor only.",
+  "checks": [
+    "old endpoints agree within one rounded second",
+    "modern longitude roots monotonic and 15 degrees",
+    "clock labels dates all agree and winter hour differs",
+    "EOT moves coordinates without shifting UT",
+    "each interval mass conserved",
+    "two deficit vectors split previous result within one second",
+    "15-day and mean are distinct and both late",
+    "next head at minor cold waits nearly five days",
+    "adjacent winter term changes always change ju at same yuan in this window",
+    "all comparisons equal nonoverlapping boundary displacement sum"
+  ],
+  "clocks": [
+    {
+      "name": "冬至",
+      "longitude": 270,
+      "jd": 2377390.5481788423,
+      "utSeconds": 4163,
+      "day": 0,
+      "eot": 76.3219807458836,
+      "clocks": [
+        {
+          "name": "UTC+8",
+          "offset": 28800,
+          "t": 32963,
+          "d": 0,
+          "sec": 32963,
+          "h": 5,
+          "dayPillar": "甲子",
+          "hourPillar": "己巳",
+          "yuan": 0
+        },
+        {
+          "name": "116.4E LMT",
+          "offset": 27936,
+          "t": 32099,
+          "d": 0,
+          "sec": 32099,
+          "h": 4,
+          "dayPillar": "甲子",
+          "hourPillar": "戊辰",
+          "yuan": 0
+        },
+        {
+          "name": "116.4E LAT",
+          "offset": 28012,
+          "t": 32175,
+          "d": 0,
+          "sec": 32175,
+          "h": 4,
+          "dayPillar": "甲子",
+          "hourPillar": "戊辰",
+          "yuan": 0
+        }
+      ]
+    },
+    {
+      "name": "小寒",
+      "longitude": 285,
+      "jd": 2377405.2595400997,
+      "utSeconds": 65624,
+      "day": 14,
+      "eot": -351.62342878235904,
+      "clocks": [
+        {
+          "name": "UTC+8",
+          "offset": 28800,
+          "t": 1304024,
+          "d": 15,
+          "sec": 8024,
+          "h": 1,
+          "dayPillar": "己卯",
+          "hourPillar": "乙丑",
+          "yuan": 0
+        },
+        {
+          "name": "116.4E LMT",
+          "offset": 27936,
+          "t": 1303160,
+          "d": 15,
+          "sec": 7160,
+          "h": 1,
+          "dayPillar": "己卯",
+          "hourPillar": "乙丑",
+          "yuan": 0
+        },
+        {
+          "name": "116.4E LAT",
+          "offset": 27584,
+          "t": 1302808,
+          "d": 15,
+          "sec": 6808,
+          "h": 1,
+          "dayPillar": "己卯",
+          "hourPillar": "乙丑",
+          "yuan": 0
+        }
+      ]
+    },
+    {
+      "name": "大寒",
+      "longitude": 300,
+      "jd": 2377419.9899392123,
+      "utSeconds": 42331,
+      "day": 29,
+      "eot": -683.7440238164845,
+      "clocks": [
+        {
+          "name": "UTC+8",
+          "offset": 28800,
+          "t": 2576731,
+          "d": 29,
+          "sec": 71131,
+          "h": 10,
+          "dayPillar": "癸巳",
+          "hourPillar": "壬戌",
+          "yuan": 2
+        },
+        {
+          "name": "116.4E LMT",
+          "offset": 27936,
+          "t": 2575867,
+          "d": 29,
+          "sec": 70267,
+          "h": 10,
+          "dayPillar": "癸巳",
+          "hourPillar": "壬戌",
+          "yuan": 2
+        },
+        {
+          "name": "116.4E LAT",
+          "offset": 27252,
+          "t": 2575183,
+          "d": 29,
+          "sec": 69583,
+          "h": 10,
+          "dayPillar": "癸巳",
+          "hourPillar": "壬戌",
+          "yuan": 2
+        }
+      ]
+    }
+  ],
+  "intervals": [
+    {
+      "s": 32963,
+      "e": 1304024,
+      "len": 1271061,
+      "counts": [
+        407061,
+        432000,
+        432000
+      ],
+      "loss": 24939,
+      "deficit": [
+        24939,
+        0,
+        0
+      ]
+    },
+    {
+      "s": 1304024,
+      "e": 2576731,
+      "len": 1272707,
+      "counts": [
+        423976,
+        432000,
+        416731
+      ],
+      "loss": 23293,
+      "deficit": [
+        8024,
+        0,
+        15269
+      ]
+    }
+  ],
+  "boundModels": [
+    {
+      "id": "定气",
+      "b": [
+        32963,
+        1304024,
+        2576731
+      ],
+      "delays": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "十五日",
+      "b": [
+        32963,
+        1328963,
+        2624963
+      ],
+      "delays": [
+        0,
+        24939,
+        48232
+      ]
+    },
+    {
+      "id": "同冬至锚等长平气",
+      "b": [
+        32963,
+        1347834.9200000002,
+        2662706.8400000003
+      ],
+      "delays": [
+        0,
+        43811,
+        85976
+      ]
+    },
+    {
+      "id": "交节日午夜",
+      "b": [
+        32963,
+        1296000,
+        2505600
+      ],
+      "delays": [
+        0,
+        -8024,
+        -71131
+      ]
+    },
+    {
+      "id": "下一个五日符头",
+      "b": [
+        32963,
+        1728000,
+        2592000
+      ],
+      "delays": [
+        0,
+        423976,
+        15269
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "定气",
+      "termDifference": 0,
+      "juDifference": 0
+    },
+    {
+      "id": "十五日",
+      "termDifference": 73171,
+      "juDifference": 73171
+    },
+    {
+      "id": "同冬至锚等长平气",
+      "termDifference": 129787,
+      "juDifference": 129787
+    },
+    {
+      "id": "交节日午夜",
+      "termDifference": 79155,
+      "juDifference": 79155
+    },
+    {
+      "id": "下一个五日符头",
+      "termDifference": 439245,
+      "juDifference": 439245
+    }
+  ],
+  "slices": [
+    {
+      "s": 32963,
+      "e": 432000,
+      "y": 0,
+      "terms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ju": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "s": 432000,
+      "e": 864000,
+      "y": 1,
+      "terms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ju": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "s": 864000,
+      "e": 1296000,
+      "y": 2,
+      "terms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ju": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "s": 1296000,
+      "e": 1304024,
+      "y": 0,
+      "terms": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "ju": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "s": 1304024,
+      "e": 1328963,
+      "y": 0,
+      "terms": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "ju": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "s": 1328963,
+      "e": 1347834.9200000002,
+      "y": 0,
+      "terms": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "ju": [
+        2,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "s": 1347834.9200000002,
+      "e": 1728000,
+      "y": 0,
+      "terms": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ju": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "s": 1728000,
+      "e": 2160000,
+      "y": 1,
+      "terms": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ju": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "s": 2160000,
+      "e": 2505600,
+      "y": 2,
+      "terms": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ju": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "s": 2505600,
+      "e": 2576731,
+      "y": 2,
+      "terms": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "ju": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ]
+    },
+    {
+      "s": 2576731,
+      "e": 2592000,
+      "y": 2,
+      "terms": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "ju": [
+        6,
+        5,
+        5,
+        6,
+        5
+      ]
+    },
+    {
+      "s": 2592000,
+      "e": 2624963,
+      "y": 0,
+      "terms": [
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "ju": [
+        3,
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "s": 2624963,
+      "e": 2662706.8400000003,
+      "y": 0,
+      "terms": [
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "ju": [
+        3,
+        3,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "s": 2662706.8400000003,
+      "e": 2662707.8400000003,
+      "y": 0,
+      "terms": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "ju": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}
