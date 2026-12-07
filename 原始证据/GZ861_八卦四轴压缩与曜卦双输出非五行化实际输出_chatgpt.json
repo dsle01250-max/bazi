@@ -1,0 +1,265 @@
+{
+  "scope": "White Beryl ff237b–238a Plate8 fig7, prose L2800 fixes row alignment. 8 input trigrams, 4 joint outputs, no calendar or actual wedding samples. Chinese five-element and sometimes-used Tibetan earth fold are separate competing partitions. Iteration is formal diagnostic only, not historical procedure.",
+  "rows": [
+    {
+      "n": "离",
+      "i": 0,
+      "axis": 0,
+      "planet": "火星",
+      "weekday": 2,
+      "weekdayElement": "火",
+      "out": "坎",
+      "chinese": "火",
+      "tibetanFolded": "火",
+      "tibetanSymbol": "火",
+      "outEl": "水",
+      "path": [
+        "离",
+        "坎",
+        "坎",
+        "坎"
+      ]
+    },
+    {
+      "n": "坤",
+      "i": 1,
+      "axis": 1,
+      "planet": "木星",
+      "weekday": 4,
+      "weekdayElement": "风",
+      "out": "兑",
+      "chinese": "土",
+      "tibetanFolded": "土",
+      "tibetanSymbol": "土",
+      "outEl": "金",
+      "path": [
+        "坤",
+        "兑",
+        "震",
+        "震"
+      ]
+    },
+    {
+      "n": "兑",
+      "i": 2,
+      "axis": 2,
+      "planet": "土星",
+      "weekday": 6,
+      "weekdayElement": "土",
+      "out": "震",
+      "chinese": "金",
+      "tibetanFolded": "金",
+      "tibetanSymbol": "金",
+      "outEl": "木",
+      "path": [
+        "兑",
+        "震",
+        "震",
+        "震"
+      ]
+    },
+    {
+      "n": "乾",
+      "i": 3,
+      "axis": 3,
+      "planet": "水星",
+      "weekday": 3,
+      "weekdayElement": "水",
+      "out": "坤",
+      "chinese": "金",
+      "tibetanFolded": "土",
+      "tibetanSymbol": "天",
+      "outEl": "土",
+      "path": [
+        "乾",
+        "坤",
+        "兑",
+        "震"
+      ]
+    },
+    {
+      "n": "坎",
+      "i": 4,
+      "axis": 0,
+      "planet": "火星",
+      "weekday": 2,
+      "weekdayElement": "火",
+      "out": "坎",
+      "chinese": "水",
+      "tibetanFolded": "水",
+      "tibetanSymbol": "水",
+      "outEl": "水",
+      "path": [
+        "坎",
+        "坎",
+        "坎",
+        "坎"
+      ]
+    },
+    {
+      "n": "艮",
+      "i": 5,
+      "axis": 1,
+      "planet": "木星",
+      "weekday": 4,
+      "weekdayElement": "风",
+      "out": "兑",
+      "chinese": "土",
+      "tibetanFolded": "土",
+      "tibetanSymbol": "山",
+      "outEl": "金",
+      "path": [
+        "艮",
+        "兑",
+        "震",
+        "震"
+      ]
+    },
+    {
+      "n": "震",
+      "i": 6,
+      "axis": 2,
+      "planet": "土星",
+      "weekday": 6,
+      "weekdayElement": "土",
+      "out": "震",
+      "chinese": "木",
+      "tibetanFolded": "木",
+      "tibetanSymbol": "木",
+      "outEl": "木",
+      "path": [
+        "震",
+        "震",
+        "震",
+        "震"
+      ]
+    },
+    {
+      "n": "巽",
+      "i": 7,
+      "axis": 3,
+      "planet": "水星",
+      "weekday": 3,
+      "weekdayElement": "水",
+      "out": "坤",
+      "chinese": "木",
+      "tibetanFolded": "土",
+      "tibetanSymbol": "风",
+      "outEl": "土",
+      "path": [
+        "巽",
+        "坤",
+        "兑",
+        "震"
+      ]
+    }
+  ],
+  "counts": {
+    "source": 8,
+    "axes": 4,
+    "planets": 4,
+    "outputs": 4,
+    "joint": 4,
+    "weekdayElements": 4,
+    "outElements": 4
+  },
+  "cn": {
+    "falseMerge": [
+      [
+        "兑",
+        "乾"
+      ],
+      [
+        "震",
+        "巽"
+      ]
+    ],
+    "falseSplit": [
+      [
+        "离",
+        "坎"
+      ],
+      [
+        "兑",
+        "震"
+      ],
+      [
+        "乾",
+        "巽"
+      ]
+    ]
+  },
+  "tb": {
+    "falseMerge": [
+      [
+        "坤",
+        "乾"
+      ],
+      [
+        "坤",
+        "巽"
+      ],
+      [
+        "乾",
+        "艮"
+      ],
+      [
+        "艮",
+        "巽"
+      ]
+    ],
+    "falseSplit": [
+      [
+        "离",
+        "坎"
+      ],
+      [
+        "兑",
+        "震"
+      ]
+    ]
+  },
+  "sy": {
+    "falseMerge": [],
+    "falseSplit": [
+      [
+        "离",
+        "坎"
+      ],
+      [
+        "坤",
+        "艮"
+      ],
+      [
+        "兑",
+        "震"
+      ],
+      [
+        "乾",
+        "巽"
+      ]
+    ]
+  },
+  "hamming": [
+    3,
+    1,
+    1,
+    1
+  ],
+  "fixed": [
+    "坎",
+    "震"
+  ],
+  "checks": {
+    "fourAxes": true,
+    "outputBijection": true,
+    "weekdayElementBijection": true,
+    "notChineseFactor": true,
+    "notFoldedFactor": true,
+    "symbolIsRefinement": true,
+    "notBitComplement": true,
+    "fixed": true,
+    "iterate": true,
+    "notIdempotent": true
+  }
+}
