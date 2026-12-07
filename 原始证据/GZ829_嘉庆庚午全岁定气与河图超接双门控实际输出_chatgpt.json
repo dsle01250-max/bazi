@@ -1,0 +1,2765 @@
+{
+  "scope": "1810 Lichun to 1811 Lichun modern Moshier roots, LMT116.4E, hour centers. Civil day anchor, next-day strict, nonnegative final, ziStart shift for input day only (not full historical day convention). First-day pre-mid and final-gate pre-mid are distinct predicates. No official full-year historical calendar.",
+  "roots": [
+    2382182.908885043,
+    2382197.755150429,
+    2382212.700284881,
+    2382227.764146081,
+    2382242.9568337286,
+    2382258.283838315,
+    2382273.734943196,
+    2382289.3008952397,
+    2382304.9504185547,
+    2382320.6635109507,
+    2382336.3937838105,
+    2382352.1181831197,
+    2382367.787098124,
+    2382383.3832333162,
+    2382398.866908734,
+    2382414.2337533035,
+    2382429.462322693,
+    2382444.5646836986,
+    2382459.5391033757,
+    2382474.4131858973,
+    2382489.200649154,
+    2382503.9402123,
+    2382518.653575943,
+    2382533.38398833,
+    2382548.153245791
+  ],
+  "rows": [
+    {
+      "b": "亥",
+      "month": "寅",
+      "n": 6,
+      "jie": "立春",
+      "mid": "雨水",
+      "jieEvent": {
+        "date": "1810-02-04",
+        "gz": "丙辰",
+        "hours": 17.573241032660007,
+        "jdUT": 2382182.908885043
+      },
+      "midEvent": {
+        "date": "1810-02-19",
+        "gz": "辛未",
+        "hours": 13.883610293269157,
+        "jdUT": 2382197.755150429
+      },
+      "nextEvent": {
+        "date": "1810-03-06",
+        "gz": "丙戌",
+        "hours": 12.566837143152952,
+        "jdUT": 2382212.700284881
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-16",
+            "gz": "戊辰",
+            "hour": "癸亥",
+            "deltaJie": 12.184448290150613,
+            "deltaMid": -2.661817095708102,
+            "deltaNext": -17.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382195.0933333333
+          },
+          "tb": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-18",
+            "gz": "庚午",
+            "hour": "丁亥",
+            "deltaJie": 14.184448290150613,
+            "deltaMid": -0.661817095708102,
+            "deltaNext": -15.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382197.0933333333
+          },
+          "backward": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-06",
+            "gz": "戊午",
+            "hour": "癸亥",
+            "deltaJie": 2.1844482901506126,
+            "deltaMid": -12.661817095708102,
+            "deltaNext": -27.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382185.0933333333
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-16",
+            "gz": "戊辰",
+            "hour": "癸亥",
+            "deltaJie": 12.184448290150613,
+            "deltaMid": -2.661817095708102,
+            "deltaNext": -17.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382195.0933333333
+          },
+          "tb": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-18",
+            "gz": "庚午",
+            "hour": "丁亥",
+            "deltaJie": 14.184448290150613,
+            "deltaMid": -0.661817095708102,
+            "deltaNext": -15.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382197.0933333333
+          },
+          "backward": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-06",
+            "gz": "戊午",
+            "hour": "癸亥",
+            "deltaJie": 2.1844482901506126,
+            "deltaMid": -12.661817095708102,
+            "deltaNext": -27.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382185.0933333333
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 6,
+            "firstBeforeMid": true,
+            "date": "1810-02-16",
+            "gz": "戊辰",
+            "hour": "癸亥",
+            "deltaJie": 12.184448290150613,
+            "deltaMid": -2.661817095708102,
+            "deltaNext": -17.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382195.0933333333
+          },
+          "tb": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 6,
+            "firstBeforeMid": true,
+            "date": "1810-02-18",
+            "gz": "庚午",
+            "hour": "丁亥",
+            "deltaJie": 14.184448290150613,
+            "deltaMid": -0.661817095708102,
+            "deltaNext": -15.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382197.0933333333
+          },
+          "backward": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 6,
+            "firstBeforeMid": true,
+            "date": "1810-02-06",
+            "gz": "戊午",
+            "hour": "癸亥",
+            "deltaJie": 2.1844482901506126,
+            "deltaMid": -12.661817095708102,
+            "deltaNext": -27.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382185.0933333333
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-16",
+            "gz": "戊辰",
+            "hour": "癸亥",
+            "deltaJie": 12.184448290150613,
+            "deltaMid": -2.661817095708102,
+            "deltaNext": -17.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382195.0933333333
+          },
+          "tb": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-18",
+            "gz": "庚午",
+            "hour": "丁亥",
+            "deltaJie": 14.184448290150613,
+            "deltaMid": -0.661817095708102,
+            "deltaNext": -15.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382197.0933333333
+          },
+          "backward": {
+            "first": "1810-02-11",
+            "firstDayGZ": "癸亥",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-02-06",
+            "gz": "戊午",
+            "hour": "癸亥",
+            "deltaJie": 2.1844482901506126,
+            "deltaMid": -12.661817095708102,
+            "deltaNext": -27.606951547786593,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382185.0933333333
+          }
+        }
+      }
+    },
+    {
+      "b": "戌",
+      "month": "卯",
+      "n": 4,
+      "jie": "惊蛰",
+      "mid": "春分",
+      "jieEvent": {
+        "date": "1810-03-06",
+        "gz": "丙戌",
+        "hours": 12.566837143152952,
+        "jdUT": 2382212.700284881
+      },
+      "midEvent": {
+        "date": "1810-03-21",
+        "gz": "辛丑",
+        "hours": 14.099505946040154,
+        "jdUT": 2382227.764146081
+      },
+      "nextEvent": {
+        "date": "1810-04-05",
+        "gz": "丙辰",
+        "hours": 18.724009484052658,
+        "jdUT": 2382242.9568337286
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          },
+          "tb": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          },
+          "backward": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          },
+          "tb": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          },
+          "backward": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-03-18",
+            "firstDayGZ": "戊戌",
+            "firstOffset": 11,
+            "firstBeforeMid": true,
+            "date": "1810-03-21",
+            "gz": "辛丑",
+            "hour": "戊戌",
+            "deltaJie": 15.309715119190514,
+            "deltaMid": 0.24585391907021403,
+            "deltaNext": -14.946833728346974,
+            "wholeHourAfterMid": true,
+            "wholeHourBeforeMid": false,
+            "centerJDUT": 2382228.0100000002
+          },
+          "tb": {
+            "first": "1810-03-18",
+            "firstDayGZ": "戊戌",
+            "firstOffset": 11,
+            "firstBeforeMid": true,
+            "date": "1810-03-21",
+            "gz": "辛丑",
+            "hour": "戊戌",
+            "deltaJie": 15.309715119190514,
+            "deltaMid": 0.24585391907021403,
+            "deltaNext": -14.946833728346974,
+            "wholeHourAfterMid": true,
+            "wholeHourBeforeMid": false,
+            "centerJDUT": 2382228.0100000002
+          },
+          "backward": {
+            "first": "1810-03-18",
+            "firstDayGZ": "戊戌",
+            "firstOffset": 11,
+            "firstBeforeMid": true,
+            "date": "1810-03-21",
+            "gz": "辛丑",
+            "hour": "戊戌",
+            "deltaJie": 15.309715119190514,
+            "deltaMid": 0.24585391907021403,
+            "deltaNext": -14.946833728346974,
+            "wholeHourAfterMid": true,
+            "wholeHourBeforeMid": false,
+            "centerJDUT": 2382228.0100000002
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          },
+          "tb": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          },
+          "backward": {
+            "first": "1810-03-06",
+            "firstDayGZ": "丙戌",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-03-09",
+            "gz": "己丑",
+            "hour": "甲戌",
+            "deltaJie": 3.309715119190514,
+            "deltaMid": -11.754146080929786,
+            "deltaNext": -26.946833728346974,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382216.0100000002
+          }
+        }
+      }
+    },
+    {
+      "b": "酉",
+      "month": "辰",
+      "n": 9,
+      "jie": "清明",
+      "mid": "谷雨",
+      "jieEvent": {
+        "date": "1810-04-05",
+        "gz": "丙辰",
+        "hours": 18.724009484052658,
+        "jdUT": 2382242.9568337286
+      },
+      "midEvent": {
+        "date": "1810-04-21",
+        "gz": "壬申",
+        "hours": 2.5721195563673973,
+        "jdUT": 2382258.283838315
+      },
+      "nextEvent": {
+        "date": "1810-05-06",
+        "gz": "丁亥",
+        "hours": 13.39863670617342,
+        "jdUT": 2382273.734943196
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-18",
+            "gz": "己巳",
+            "hour": "癸酉",
+            "deltaJie": 12.969832938164473,
+            "deltaMid": -2.357171648181975,
+            "deltaNext": -17.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382255.9266666668
+          },
+          "tb": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-14",
+            "gz": "乙丑",
+            "hour": "乙酉",
+            "deltaJie": 8.969832938164473,
+            "deltaMid": -6.357171648181975,
+            "deltaNext": -21.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382251.9266666668
+          },
+          "backward": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-02",
+            "gz": "癸丑",
+            "hour": "辛酉",
+            "deltaJie": -3.0301670618355274,
+            "deltaMid": -18.357171648181975,
+            "deltaNext": -33.80827652942389,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382239.9266666668
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-18",
+            "gz": "己巳",
+            "hour": "癸酉",
+            "deltaJie": 12.969832938164473,
+            "deltaMid": -2.357171648181975,
+            "deltaNext": -17.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382255.9266666668
+          },
+          "tb": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-14",
+            "gz": "乙丑",
+            "hour": "乙酉",
+            "deltaJie": 8.969832938164473,
+            "deltaMid": -6.357171648181975,
+            "deltaNext": -21.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382251.9266666668
+          },
+          "backward": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-14",
+            "gz": "乙丑",
+            "hour": "乙酉",
+            "deltaJie": 8.969832938164473,
+            "deltaMid": -6.357171648181975,
+            "deltaNext": -21.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382251.9266666668
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-04-18",
+            "gz": "己巳",
+            "hour": "癸酉",
+            "deltaJie": 12.969832938164473,
+            "deltaMid": -2.357171648181975,
+            "deltaNext": -17.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382255.9266666668
+          },
+          "tb": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-04-14",
+            "gz": "乙丑",
+            "hour": "乙酉",
+            "deltaJie": 8.969832938164473,
+            "deltaMid": -6.357171648181975,
+            "deltaNext": -21.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382251.9266666668
+          },
+          "backward": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-04-02",
+            "gz": "癸丑",
+            "hour": "辛酉",
+            "deltaJie": -3.0301670618355274,
+            "deltaMid": -18.357171648181975,
+            "deltaNext": -33.80827652942389,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382239.9266666668
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-18",
+            "gz": "己巳",
+            "hour": "癸酉",
+            "deltaJie": 12.969832938164473,
+            "deltaMid": -2.357171648181975,
+            "deltaNext": -17.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382255.9266666668
+          },
+          "tb": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-14",
+            "gz": "乙丑",
+            "hour": "乙酉",
+            "deltaJie": 8.969832938164473,
+            "deltaMid": -6.357171648181975,
+            "deltaNext": -21.808276529423892,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382251.9266666668
+          },
+          "backward": {
+            "first": "1810-04-10",
+            "firstDayGZ": "辛酉",
+            "firstOffset": 5,
+            "firstBeforeMid": true,
+            "date": "1810-04-02",
+            "gz": "癸丑",
+            "hour": "辛酉",
+            "deltaJie": -3.0301670618355274,
+            "deltaMid": -18.357171648181975,
+            "deltaNext": -33.80827652942389,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382239.9266666668
+          }
+        }
+      }
+    },
+    {
+      "b": "申",
+      "month": "巳",
+      "n": 4,
+      "jie": "立夏",
+      "mid": "小满",
+      "jieEvent": {
+        "date": "1810-05-06",
+        "gz": "丁亥",
+        "hours": 13.39863670617342,
+        "jdUT": 2382273.734943196
+      },
+      "midEvent": {
+        "date": "1810-05-22",
+        "gz": "癸卯",
+        "hours": 2.98148575052619,
+        "jdUT": 2382289.3008952397
+      },
+      "nextEvent": {
+        "date": "1810-06-06",
+        "gz": "戊午",
+        "hours": 18.570045311003923,
+        "jdUT": 2382304.9504185547
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          },
+          "tb": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          },
+          "backward": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          },
+          "tb": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          },
+          "backward": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          },
+          "tb": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          },
+          "backward": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          },
+          "tb": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          },
+          "backward": {
+            "first": "1810-05-15",
+            "firstDayGZ": "丙申",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-05-18",
+            "gz": "己亥",
+            "hour": "壬申",
+            "deltaJie": 12.108390137087554,
+            "deltaMid": -3.457561906427145,
+            "deltaNext": -19.10708522144705,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382285.8433333333
+          }
+        }
+      }
+    },
+    {
+      "b": "未",
+      "month": "午",
+      "n": 7,
+      "jie": "芒种",
+      "mid": "夏至",
+      "jieEvent": {
+        "date": "1810-06-06",
+        "gz": "戊午",
+        "hours": 18.570045311003923,
+        "jdUT": 2382304.9504185547
+      },
+      "midEvent": {
+        "date": "1810-06-22",
+        "gz": "甲戌",
+        "hours": 11.684262815862894,
+        "jdUT": 2382320.6635109507
+      },
+      "nextEvent": {
+        "date": "1810-07-08",
+        "gz": "庚寅",
+        "hours": 5.210811451077461,
+        "jdUT": 2382336.3937838105
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          },
+          "tb": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          },
+          "backward": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-01",
+            "gz": "癸丑",
+            "hour": "己未",
+            "deltaJie": -5.190418554469943,
+            "deltaMid": -20.903510950505733,
+            "deltaNext": -36.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382299.7600000002
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          },
+          "tb": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          },
+          "backward": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          },
+          "tb": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          },
+          "backward": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-06-01",
+            "gz": "癸丑",
+            "hour": "己未",
+            "deltaJie": -5.190418554469943,
+            "deltaMid": -20.903510950505733,
+            "deltaNext": -36.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382299.7600000002
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          },
+          "tb": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-13",
+            "gz": "乙丑",
+            "hour": "癸未",
+            "deltaJie": 6.809581445530057,
+            "deltaMid": -8.903510950505733,
+            "deltaNext": -24.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382311.7600000002
+          },
+          "backward": {
+            "first": "1810-06-07",
+            "firstDayGZ": "己未",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-06-01",
+            "gz": "癸丑",
+            "hour": "己未",
+            "deltaJie": -5.190418554469943,
+            "deltaMid": -20.903510950505733,
+            "deltaNext": -36.63378381030634,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382299.7600000002
+          }
+        }
+      }
+    },
+    {
+      "b": "午",
+      "month": "未",
+      "n": 2,
+      "jie": "小暑",
+      "mid": "大暑",
+      "jieEvent": {
+        "date": "1810-07-08",
+        "gz": "庚寅",
+        "hours": 5.210811451077461,
+        "jdUT": 2382336.3937838105
+      },
+      "midEvent": {
+        "date": "1810-07-23",
+        "gz": "乙巳",
+        "hours": 22.59639487043023,
+        "jdUT": 2382352.1181831197
+      },
+      "nextEvent": {
+        "date": "1810-08-08",
+        "gz": "辛酉",
+        "hours": 14.650354977697134,
+        "jdUT": 2382367.787098124
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          },
+          "tb": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          },
+          "backward": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          },
+          "tb": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          },
+          "backward": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 3,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          },
+          "tb": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 3,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          },
+          "backward": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 3,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          },
+          "tb": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          },
+          "backward": {
+            "first": "1810-07-12",
+            "firstDayGZ": "甲午",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-07-13",
+            "gz": "乙未",
+            "hour": "壬午",
+            "deltaJie": 5.282882856205106,
+            "deltaMid": -10.441516452934593,
+            "deltaNext": -26.110431457404047,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382341.6766666668
+          }
+        }
+      }
+    },
+    {
+      "b": "巳",
+      "month": "申",
+      "n": 7,
+      "jie": "立秋",
+      "mid": "处暑",
+      "jieEvent": {
+        "date": "1810-08-08",
+        "gz": "辛酉",
+        "hours": 14.650354977697134,
+        "jdUT": 2382367.787098124
+      },
+      "midEvent": {
+        "date": "1810-08-24",
+        "gz": "丁丑",
+        "hours": 4.957599587738514,
+        "jdUT": 2382383.3832333162
+      },
+      "nextEvent": {
+        "date": "1810-09-08",
+        "gz": "壬辰",
+        "hours": 16.56580961868167,
+        "jdUT": 2382398.866908734
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-22",
+            "gz": "乙亥",
+            "hour": "辛巳",
+            "deltaJie": 13.806235209107399,
+            "deltaMid": -1.7898999829776585,
+            "deltaNext": -17.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382381.5933333333
+          },
+          "tb": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-22",
+            "gz": "乙亥",
+            "hour": "辛巳",
+            "deltaJie": 13.806235209107399,
+            "deltaMid": -1.7898999829776585,
+            "deltaNext": -17.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382381.5933333333
+          },
+          "backward": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-10",
+            "gz": "癸亥",
+            "hour": "丁巳",
+            "deltaJie": 1.806235209107399,
+            "deltaMid": -13.789899982977659,
+            "deltaNext": -29.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382369.5933333333
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-22",
+            "gz": "乙亥",
+            "hour": "辛巳",
+            "deltaJie": 13.806235209107399,
+            "deltaMid": -1.7898999829776585,
+            "deltaNext": -17.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382381.5933333333
+          },
+          "tb": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-22",
+            "gz": "乙亥",
+            "hour": "辛巳",
+            "deltaJie": 13.806235209107399,
+            "deltaMid": -1.7898999829776585,
+            "deltaNext": -17.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382381.5933333333
+          },
+          "backward": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-10",
+            "gz": "癸亥",
+            "hour": "丁巳",
+            "deltaJie": 1.806235209107399,
+            "deltaMid": -13.789899982977659,
+            "deltaNext": -29.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382369.5933333333
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-08-22",
+            "gz": "乙亥",
+            "hour": "辛巳",
+            "deltaJie": 13.806235209107399,
+            "deltaMid": -1.7898999829776585,
+            "deltaNext": -17.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382381.5933333333
+          },
+          "tb": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-08-22",
+            "gz": "乙亥",
+            "hour": "辛巳",
+            "deltaJie": 13.806235209107399,
+            "deltaMid": -1.7898999829776585,
+            "deltaNext": -17.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382381.5933333333
+          },
+          "backward": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1810-08-10",
+            "gz": "癸亥",
+            "hour": "丁巳",
+            "deltaJie": 1.806235209107399,
+            "deltaMid": -13.789899982977659,
+            "deltaNext": -29.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382369.5933333333
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-22",
+            "gz": "乙亥",
+            "hour": "辛巳",
+            "deltaJie": 13.806235209107399,
+            "deltaMid": -1.7898999829776585,
+            "deltaNext": -17.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382381.5933333333
+          },
+          "tb": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-22",
+            "gz": "乙亥",
+            "hour": "辛巳",
+            "deltaJie": 13.806235209107399,
+            "deltaMid": -1.7898999829776585,
+            "deltaNext": -17.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382381.5933333333
+          },
+          "backward": {
+            "first": "1810-08-16",
+            "firstDayGZ": "己巳",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-08-10",
+            "gz": "癸亥",
+            "hour": "丁巳",
+            "deltaJie": 1.806235209107399,
+            "deltaMid": -13.789899982977659,
+            "deltaNext": -29.273575400933623,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382369.5933333333
+          }
+        }
+      }
+    },
+    {
+      "b": "辰",
+      "month": "酉",
+      "n": 3,
+      "jie": "白露",
+      "mid": "秋分",
+      "jieEvent": {
+        "date": "1810-09-08",
+        "gz": "壬辰",
+        "hours": 16.56580961868167,
+        "jdUT": 2382398.866908734
+      },
+      "midEvent": {
+        "date": "1810-09-24",
+        "gz": "戊申",
+        "hours": 1.3700792826712132,
+        "jdUT": 2382414.2337533035
+      },
+      "nextEvent": {
+        "date": "1810-10-09",
+        "gz": "癸亥",
+        "hours": 6.855744626373053,
+        "jdUT": 2382429.462322693
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          },
+          "tb": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          },
+          "backward": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          },
+          "tb": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          },
+          "backward": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-09-20",
+            "firstDayGZ": "甲辰",
+            "firstOffset": 11,
+            "firstBeforeMid": true,
+            "date": "1810-09-22",
+            "gz": "丙午",
+            "hour": "壬辰",
+            "deltaJie": 13.643091266043484,
+            "deltaMid": -1.7237533032894135,
+            "deltaNext": -16.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382412.5100000002
+          },
+          "tb": {
+            "first": "1810-09-20",
+            "firstDayGZ": "甲辰",
+            "firstOffset": 11,
+            "firstBeforeMid": true,
+            "date": "1810-09-22",
+            "gz": "丙午",
+            "hour": "壬辰",
+            "deltaJie": 13.643091266043484,
+            "deltaMid": -1.7237533032894135,
+            "deltaNext": -16.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382412.5100000002
+          },
+          "backward": {
+            "first": "1810-09-20",
+            "firstDayGZ": "甲辰",
+            "firstOffset": 11,
+            "firstBeforeMid": true,
+            "date": "1810-09-22",
+            "gz": "丙午",
+            "hour": "壬辰",
+            "deltaJie": 13.643091266043484,
+            "deltaMid": -1.7237533032894135,
+            "deltaNext": -16.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382412.5100000002
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          },
+          "tb": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          },
+          "backward": {
+            "first": "1810-09-08",
+            "firstDayGZ": "壬辰",
+            "firstOffset": 0,
+            "firstBeforeMid": true,
+            "date": "1810-09-10",
+            "gz": "甲午",
+            "hour": "戊辰",
+            "deltaJie": 1.6430912660434842,
+            "deltaMid": -13.723753303289413,
+            "deltaNext": -28.952322692610323,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382400.5100000002
+          }
+        }
+      }
+    },
+    {
+      "b": "卯",
+      "month": "戌",
+      "n": 8,
+      "jie": "寒露",
+      "mid": "霜降",
+      "jieEvent": {
+        "date": "1810-10-09",
+        "gz": "癸亥",
+        "hours": 6.855744626373053,
+        "jdUT": 2382429.462322693
+      },
+      "midEvent": {
+        "date": "1810-10-24",
+        "gz": "戊寅",
+        "hours": 9.3124087639153,
+        "jdUT": 2382444.5646836986
+      },
+      "nextEvent": {
+        "date": "1810-11-08",
+        "gz": "癸巳",
+        "hours": 8.698481015861034,
+        "jdUT": 2382459.5391033757
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-20",
+            "gz": "甲戌",
+            "hour": "丁卯",
+            "deltaJie": 10.964343973901123,
+            "deltaMid": -4.138017031829804,
+            "deltaNext": -19.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382440.4266666668
+          },
+          "tb": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-18",
+            "gz": "壬申",
+            "hour": "癸卯",
+            "deltaJie": 8.964343973901123,
+            "deltaMid": -6.138017031829804,
+            "deltaNext": -21.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382438.4266666668
+          },
+          "backward": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-06",
+            "gz": "庚申",
+            "hour": "己卯",
+            "deltaJie": -3.035656026098877,
+            "deltaMid": -18.138017031829804,
+            "deltaNext": -33.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382426.4266666668
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-20",
+            "gz": "甲戌",
+            "hour": "丁卯",
+            "deltaJie": 10.964343973901123,
+            "deltaMid": -4.138017031829804,
+            "deltaNext": -19.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382440.4266666668
+          },
+          "tb": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-18",
+            "gz": "壬申",
+            "hour": "癸卯",
+            "deltaJie": 8.964343973901123,
+            "deltaMid": -6.138017031829804,
+            "deltaNext": -21.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382438.4266666668
+          },
+          "backward": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-18",
+            "gz": "壬申",
+            "hour": "癸卯",
+            "deltaJie": 8.964343973901123,
+            "deltaMid": -6.138017031829804,
+            "deltaNext": -21.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382438.4266666668
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 3,
+            "firstBeforeMid": true,
+            "date": "1810-10-20",
+            "gz": "甲戌",
+            "hour": "丁卯",
+            "deltaJie": 10.964343973901123,
+            "deltaMid": -4.138017031829804,
+            "deltaNext": -19.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382440.4266666668
+          },
+          "tb": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 3,
+            "firstBeforeMid": true,
+            "date": "1810-10-18",
+            "gz": "壬申",
+            "hour": "癸卯",
+            "deltaJie": 8.964343973901123,
+            "deltaMid": -6.138017031829804,
+            "deltaNext": -21.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382438.4266666668
+          },
+          "backward": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 3,
+            "firstBeforeMid": true,
+            "date": "1810-10-06",
+            "gz": "庚申",
+            "hour": "己卯",
+            "deltaJie": -3.035656026098877,
+            "deltaMid": -18.138017031829804,
+            "deltaNext": -33.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382426.4266666668
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-20",
+            "gz": "甲戌",
+            "hour": "丁卯",
+            "deltaJie": 10.964343973901123,
+            "deltaMid": -4.138017031829804,
+            "deltaNext": -19.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382440.4266666668
+          },
+          "tb": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-18",
+            "gz": "壬申",
+            "hour": "癸卯",
+            "deltaJie": 8.964343973901123,
+            "deltaMid": -6.138017031829804,
+            "deltaNext": -21.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382438.4266666668
+          },
+          "backward": {
+            "first": "1810-10-13",
+            "firstDayGZ": "丁卯",
+            "firstOffset": 4,
+            "firstBeforeMid": true,
+            "date": "1810-10-06",
+            "gz": "庚申",
+            "hour": "己卯",
+            "deltaJie": -3.035656026098877,
+            "deltaMid": -18.138017031829804,
+            "deltaNext": -33.11243670899421,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382426.4266666668
+          }
+        }
+      }
+    },
+    {
+      "b": "寅",
+      "month": "亥",
+      "n": 3,
+      "jie": "立冬",
+      "mid": "小雪",
+      "jieEvent": {
+        "date": "1810-11-08",
+        "gz": "癸巳",
+        "hours": 8.698481015861034,
+        "jdUT": 2382459.5391033757
+      },
+      "midEvent": {
+        "date": "1810-11-23",
+        "gz": "戊申",
+        "hours": 5.676461532711983,
+        "jdUT": 2382474.4131858973
+      },
+      "nextEvent": {
+        "date": "1810-12-08",
+        "gz": "癸亥",
+        "hours": 0.5755796916782856,
+        "jdUT": 2382489.200649154
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          },
+          "tb": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          },
+          "backward": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          },
+          "tb": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          },
+          "backward": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          },
+          "tb": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          },
+          "backward": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          },
+          "tb": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          },
+          "backward": {
+            "first": "1810-11-17",
+            "firstDayGZ": "壬寅",
+            "firstOffset": 9,
+            "firstBeforeMid": true,
+            "date": "1810-11-19",
+            "gz": "甲辰",
+            "hour": "丙寅",
+            "deltaJie": 10.804229957517236,
+            "deltaMid": -4.06985256401822,
+            "deltaNext": -18.857315820641816,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382470.3433333333
+          }
+        }
+      }
+    },
+    {
+      "b": "丑",
+      "month": "子",
+      "n": 6,
+      "jie": "大雪",
+      "mid": "冬至",
+      "jieEvent": {
+        "date": "1810-12-08",
+        "gz": "癸亥",
+        "hours": 0.5755796916782856,
+        "jdUT": 2382489.200649154
+      },
+      "midEvent": {
+        "date": "1810-12-22",
+        "gz": "丁丑",
+        "hours": 18.32509519904852,
+        "jdUT": 2382503.9402123
+      },
+      "nextEvent": {
+        "date": "1811-01-06",
+        "gz": "壬辰",
+        "hours": 11.44582262635231,
+        "jdUT": 2382518.653575943
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-15",
+            "gz": "庚午",
+            "hour": "丁丑",
+            "deltaJie": 7.059350846335292,
+            "deltaMid": -7.6802122998051345,
+            "deltaNext": -22.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382496.2600000002
+          },
+          "tb": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-17",
+            "gz": "壬申",
+            "hour": "辛丑",
+            "deltaJie": 9.059350846335292,
+            "deltaMid": -5.6802122998051345,
+            "deltaNext": -20.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382498.2600000002
+          },
+          "backward": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-05",
+            "gz": "庚申",
+            "hour": "丁丑",
+            "deltaJie": -2.940649153664708,
+            "deltaMid": -17.680212299805135,
+            "deltaNext": -32.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382486.2600000002
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-15",
+            "gz": "庚午",
+            "hour": "丁丑",
+            "deltaJie": 7.059350846335292,
+            "deltaMid": -7.6802122998051345,
+            "deltaNext": -22.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382496.2600000002
+          },
+          "tb": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-17",
+            "gz": "壬申",
+            "hour": "辛丑",
+            "deltaJie": 9.059350846335292,
+            "deltaMid": -5.6802122998051345,
+            "deltaNext": -20.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382498.2600000002
+          },
+          "backward": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-17",
+            "gz": "壬申",
+            "hour": "辛丑",
+            "deltaJie": 9.059350846335292,
+            "deltaMid": -5.6802122998051345,
+            "deltaNext": -20.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382498.2600000002
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-12-15",
+            "gz": "庚午",
+            "hour": "丁丑",
+            "deltaJie": 7.059350846335292,
+            "deltaMid": -7.6802122998051345,
+            "deltaNext": -22.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382496.2600000002
+          },
+          "tb": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-12-17",
+            "gz": "壬申",
+            "hour": "辛丑",
+            "deltaJie": 9.059350846335292,
+            "deltaMid": -5.6802122998051345,
+            "deltaNext": -20.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382498.2600000002
+          },
+          "backward": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 1,
+            "firstBeforeMid": true,
+            "date": "1810-12-05",
+            "gz": "庚申",
+            "hour": "丁丑",
+            "deltaJie": -2.940649153664708,
+            "deltaMid": -17.680212299805135,
+            "deltaNext": -32.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382486.2600000002
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-15",
+            "gz": "庚午",
+            "hour": "丁丑",
+            "deltaJie": 7.059350846335292,
+            "deltaMid": -7.6802122998051345,
+            "deltaNext": -22.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382496.2600000002
+          },
+          "tb": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-17",
+            "gz": "壬申",
+            "hour": "辛丑",
+            "deltaJie": 9.059350846335292,
+            "deltaMid": -5.6802122998051345,
+            "deltaNext": -20.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382498.2600000002
+          },
+          "backward": {
+            "first": "1810-12-10",
+            "firstDayGZ": "乙丑",
+            "firstOffset": 2,
+            "firstBeforeMid": true,
+            "date": "1810-12-05",
+            "gz": "庚申",
+            "hour": "丁丑",
+            "deltaJie": -2.940649153664708,
+            "deltaMid": -17.680212299805135,
+            "deltaNext": -32.39357594260946,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382486.2600000002
+          }
+        }
+      }
+    },
+    {
+      "b": "子",
+      "month": "丑",
+      "n": 1,
+      "jie": "小寒",
+      "mid": "大寒",
+      "jieEvent": {
+        "date": "1811-01-06",
+        "gz": "壬辰",
+        "hours": 11.44582262635231,
+        "jdUT": 2382518.653575943
+      },
+      "midEvent": {
+        "date": "1811-01-21",
+        "gz": "丁未",
+        "hours": 4.9757199212908745,
+        "jdUT": 2382533.38398833
+      },
+      "nextEvent": {
+        "date": "1811-02-04",
+        "gz": "辛酉",
+        "hours": 23.437898978590965,
+        "jdUT": 2382548.153245791
+      },
+      "models": {
+        "includeCivil": {
+          "xy": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          },
+          "tb": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          },
+          "backward": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          }
+        },
+        "nonnegativeFinal": {
+          "xy": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          },
+          "tb": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          },
+          "backward": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          }
+        },
+        "strictFollowingDay": {
+          "xy": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          },
+          "tb": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          },
+          "backward": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 7,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          }
+        },
+        "ziStart": {
+          "xy": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          },
+          "tb": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          },
+          "backward": {
+            "first": "1811-01-14",
+            "firstDayGZ": "庚子",
+            "firstOffset": 8,
+            "firstBeforeMid": true,
+            "date": "1811-01-14",
+            "gz": "庚子",
+            "hour": "丙子",
+            "deltaJie": 7.523090723901987,
+            "deltaMid": -7.20732166338712,
+            "deltaNext": -21.976579124107957,
+            "wholeHourAfterMid": false,
+            "wholeHourBeforeMid": true,
+            "centerJDUT": 2382526.1766666668
+          }
+        }
+      }
+    }
+  ],
+  "stats": {
+    "includeCivil": {
+      "xy": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": []
+      },
+      "tb": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": []
+      },
+      "backward": {
+        "firstBeforeMid": 12,
+        "beforeJie": 4,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": [
+          "酉",
+          "未",
+          "卯",
+          "丑"
+        ]
+      }
+    },
+    "nonnegativeFinal": {
+      "xy": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": []
+      },
+      "tb": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": []
+      },
+      "backward": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": []
+      }
+    },
+    "strictFollowingDay": {
+      "xy": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 1,
+        "wholeAfterMid": 1,
+        "atOrAfterNext": 0,
+        "late": [
+          "戌"
+        ],
+        "early": []
+      },
+      "tb": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 1,
+        "wholeAfterMid": 1,
+        "atOrAfterNext": 0,
+        "late": [
+          "戌"
+        ],
+        "early": []
+      },
+      "backward": {
+        "firstBeforeMid": 12,
+        "beforeJie": 4,
+        "atOrAfterMid": 1,
+        "wholeAfterMid": 1,
+        "atOrAfterNext": 0,
+        "late": [
+          "戌"
+        ],
+        "early": [
+          "酉",
+          "未",
+          "卯",
+          "丑"
+        ]
+      }
+    },
+    "ziStart": {
+      "xy": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": []
+      },
+      "tb": {
+        "firstBeforeMid": 12,
+        "beforeJie": 0,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": []
+      },
+      "backward": {
+        "firstBeforeMid": 12,
+        "beforeJie": 4,
+        "atOrAfterMid": 0,
+        "wholeAfterMid": 0,
+        "atOrAfterNext": 0,
+        "late": [],
+        "early": [
+          "酉",
+          "未",
+          "卯",
+          "丑"
+        ]
+      }
+    }
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
