@@ -1,0 +1,255 @@
+{
+  "scope": "GZ839 stored dates reused; 829 manuscript number correction from published catalogue, not original folio. Central differences from modern compilation citing Zhang tables, no independent reconstruction. 924 Jan20 to Mar1 narrow conditional search, not lunation calculation. 986 June third-day JDN from academic transcription, not independent physical image. Annual anchor vs daily continuity and official/local lunar-date distinction; no historical hour stems.",
+  "rows": [
+    {
+      "id": "P2797v candidate (previous secondary P2729v)",
+      "local": 2024213,
+      "central": 2024214,
+      "printed": 4,
+      "localGz": "丙午",
+      "centralGz": "丁未",
+      "localWeek": "水",
+      "centralWeek": "木",
+      "annotation": "木",
+      "localCorrection": 1,
+      "centralCorrection": 0,
+      "localMatch": false,
+      "centralMatch": true
+    },
+    {
+      "id": "P2797v candidate (previous secondary P2729v)",
+      "local": 2024273,
+      "central": 2024274,
+      "printed": 4,
+      "localGz": "丙午",
+      "centralGz": "丁未",
+      "localWeek": "日",
+      "centralWeek": "月",
+      "annotation": "木",
+      "localCorrection": 4,
+      "centralCorrection": 3,
+      "localMatch": false,
+      "centralMatch": false
+    },
+    {
+      "id": "P2765 first month",
+      "local": 2025719,
+      "central": 2025720,
+      "printed": 3,
+      "localGz": "壬子",
+      "centralGz": "癸丑",
+      "localWeek": "木",
+      "centralWeek": "金",
+      "annotation": "水",
+      "localCorrection": 6,
+      "centralCorrection": 5,
+      "localMatch": false,
+      "centralMatch": false
+    },
+    {
+      "id": "S2404 first month",
+      "local": 2058588,
+      "central": 2058587,
+      "printed": 1,
+      "localGz": "辛丑",
+      "centralGz": "庚子",
+      "localWeek": "月",
+      "centralWeek": "日",
+      "annotation": "月",
+      "localCorrection": 0,
+      "centralCorrection": 1,
+      "localMatch": true,
+      "centralMatch": false
+    },
+    {
+      "id": "P3403 first month",
+      "local": 2081237,
+      "central": 2081237,
+      "printed": 5,
+      "localGz": "庚午",
+      "centralGz": "庚午",
+      "localWeek": "金",
+      "centralWeek": "金",
+      "annotation": "金",
+      "localCorrection": 0,
+      "centralCorrection": 0,
+      "localMatch": true,
+      "centralMatch": true
+    }
+  ],
+  "cross": {
+    "first": 2081237,
+    "day3June": 2081386,
+    "days": 149,
+    "localSix": 2081384,
+    "centralSix": 2081385,
+    "localSixGz": "丁酉",
+    "centralSixGz": "戊戌",
+    "day3Gz": "己亥",
+    "day3Week": "日",
+    "yearAnchorWeek": "日",
+    "centralWrongDay3": 2081387,
+    "centralWrongWeek": "月",
+    "sumFirstFiveMonths": 147,
+    "monthPatterns": [
+      [
+        30,
+        30,
+        29,
+        29,
+        29
+      ],
+      [
+        30,
+        29,
+        30,
+        29,
+        29
+      ],
+      [
+        29,
+        30,
+        30,
+        29,
+        29
+      ],
+      [
+        30,
+        29,
+        29,
+        30,
+        29
+      ],
+      [
+        29,
+        30,
+        29,
+        30,
+        29
+      ],
+      [
+        29,
+        29,
+        30,
+        30,
+        29
+      ],
+      [
+        30,
+        29,
+        29,
+        29,
+        30
+      ],
+      [
+        29,
+        30,
+        29,
+        29,
+        30
+      ],
+      [
+        29,
+        29,
+        30,
+        29,
+        30
+      ],
+      [
+        29,
+        29,
+        29,
+        30,
+        30
+      ]
+    ]
+  },
+  "d834": {
+    "months": 4,
+    "equal": 2,
+    "early": 2,
+    "late": 0,
+    "known": [
+      {
+        "month": 1,
+        "delta": -1
+      },
+      {
+        "month": 4,
+        "delta": -1
+      }
+    ],
+    "unknownMonthsConditional": [
+      0,
+      0
+    ],
+    "constantShiftFits": false
+  },
+  "offsets": [
+    {
+      "k": 0,
+      "local": [
+        "S2404 first month",
+        "P3403 first month"
+      ],
+      "central": [
+        "P2797v candidate (previous secondary P2729v)",
+        "P3403 first month"
+      ]
+    },
+    {
+      "k": 1,
+      "local": [
+        "P2797v candidate (previous secondary P2729v)"
+      ],
+      "central": [
+        "S2404 first month"
+      ]
+    },
+    {
+      "k": 2,
+      "local": [],
+      "central": []
+    },
+    {
+      "k": 3,
+      "local": [],
+      "central": [
+        "P2797v candidate (previous secondary P2729v)"
+      ]
+    },
+    {
+      "k": 4,
+      "local": [
+        "P2797v candidate (previous secondary P2729v)"
+      ],
+      "central": []
+    },
+    {
+      "k": 5,
+      "local": [],
+      "central": [
+        "P2765 first month"
+      ]
+    },
+    {
+      "k": 6,
+      "local": [
+        "P2765 first month"
+      ],
+      "central": []
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
