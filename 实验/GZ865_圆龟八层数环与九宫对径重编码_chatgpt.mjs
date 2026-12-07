@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+function experiment(old){
+ const raw=[[1,3,8,7,2,9,4,5],[2,4,9,8,3,1,5,6],[3,5,1,9,4,2,6,7],[4,6,2,1,5,3,7,8],[5,7,3,2,6,4,8,9],[6,8,4,3,7,5,9,1],[7,9,5,4,8,6,1,2],[8,1,6,5,9,7,2,3]],w=n=>1+((n-1)%9+9)%9,ns=[1,2,3,4,5,6,7,8,9],ix=[7,6,3,0,1,2,5,8],path=[3,2,5,0,4,1,6,7];
+ const french=[[1,6,8,9,2,4,5,7,3],[3,8,1,2,4,6,7,9,5],[8,4,6,7,9,2,3,5,1],[6,2,4,5,7,9,1,3,8],[9,5,7,8,1,3,4,6,2],[5,1,3,4,6,8,9,2,7],[7,3,5,6,8,1,2,4,9],[2,7,9,1,3,5,6,8,4]];
+ const rows=raw.map((ring,i)=>{const center=ns.find(n=>!ring.includes(n)),ref=ix.map(j=>old.grids.find(g=>g.b===center).grid[j]),opp=ref.map((_,j)=>ref[(j+4)%8]),neg=ref.map(n=>w(2*center-n));return {i:i+1,ring,center,ref,opp,neg,step:path.map(j=>ring[j]),radial:i?ring.filter((n,j)=>n===w(raw[i-1][j]+1)).length:null,rotMatches:ring.filter((n,j)=>n===opp[j]).length,negMatches:ring.filter((n,j)=>n===neg[j]).length,directMatches:ring.filter((n,j)=>n===ref[j]).length}});
+ const transforms=[1,-1].flatMap(e=>Array.from({length:8},(_,k)=>({e,k,hits:rows.reduce((s,r)=>s+r.ring.filter((n,j)=>n===r.ref[(e*j+k+8)%8]).length,0)})));
+ const frenchMatch=french.map(g=>({b:g[4],matches:g.filter((n,j)=>n===old.grids.find(x=>x.b===g[4]).grid[j]).length}));
+ const checks={raw64:raw.flat().length===64,radial56:rows.slice(1).every(r=>r.radial===8),missingCenters:rows.map(r=>r.center).join()==="6,7,8,9,1,2,3,4",path64:rows.every(r=>r.step.every((n,j)=>n===w(r.center+j+1))),rot64:rows.every(r=>r.rotMatches===8),neg64:rows.every(r=>r.negMatches===8),direct0:rows.every(r=>r.directMatches===0),uniqueRigid:transforms.filter(x=>x.hits===64).length===1&&transforms.find(x=>x.hits===64).k===4,french72:frenchMatch.every(x=>x.matches===9),outerCount:60+4===64};
+ if(Object.values(checks).some(x=>!x))throw Error(JSON.stringify(checks));return {scope:"English pp311–313 eight rings, French 1881 translation same work not independent witness. Missing center inferred per ring, not printed ring centers. Equal labels under 180° or centered mod9 sign reversal do not establish historical operation. Outer 60+4 order not available.",raw,rows,transforms,french,frenchMatch,checks};
+}
+console.log(JSON.stringify(experiment(JSON.parse(fs.readFileSync('原始证据/GZ858_九宫三元角色取址与运数跨组门控实际输出_chatgpt.json','utf8'))),null,2));
