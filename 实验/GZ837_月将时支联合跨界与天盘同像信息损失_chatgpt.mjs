@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+function run(a,b){
+const mod=(x,n=12)=>((x%n)+n)%n,B="子丑寅卯辰巳午未申酉戌亥",T=(x,J,h)=>mod(x+J-h),day=h=>h>=3&&h<=8,hour=t=>mod(Math.floor((t*24+1)/2)),hClock=hrs=>mod(Math.floor((hrs+1)/2));
+const states=Array.from({length:12},(_,J)=>Array.from({length:12},(_,h)=>({J,h,k:mod(J-h),plate:Array.from({length:12},(_,x)=>T(x,J,h)),day:day(h)}))).flat();
+const groups=Array.from({length:12},(_,k)=>({k,count:states.filter(s=>s.k===k).length,day:states.filter(s=>s.k===k&&s.day).length}));
+const changes=states.flatMap(s=>[[-1,0],[0,1],[-1,1],[1,1]].map(([dj,dh])=>{const J=mod(s.J+dj),h=mod(s.h+dh);return{J:s.J,h:s.h,dj,dh,dk:mod(dj-dh),different:s.plate.filter((v,i)=>v!==T(i,J,h)).length,dayNightChange:day(h)!==s.day};}));
+const cases=[{J:11,h:1,stemHost:2,branch:8}].map(e=>{const x=T(e.stemHost,e.J,e.h),y=T(e.branch,e.J,e.h);return{...e,upper:[x,T(x,e.J,e.h),y,T(y,e.J,e.h)].map(i=>B[i])};});
+const intervals=(lo,hi,d)=>{const o=[];for(let k=Math.floor(lo*12-.5)-1;k<=Math.ceil(hi*12-.5)+1;k++){const t=(k+.5)/12,l=Math.max(lo,t-d),h=Math.min(hi,t);if(h>l)o.push([l,h]);}return o;};
+const len=q=>q.reduce((s,[l,h])=>s+h-l,0),overlap=(a,b)=>Math.max(0,Math.min(a[1],b[1])-Math.max(a[0],b[0]));
+const local=jd=>jd+.5+116.4/360,roots=a.rows.map(v=>({b:v.b,t:local(v.midEvent.jdUT)})),start=local(a.roots[0]),end=local(a.roots.at(-1));
+const scans=b.rows.map(x=>{const d=x.dtMinutes/1440,lo=start,hi=end-d,H=intervals(lo,hi,d),g=roots.map(v=>{const G=[Math.max(lo,v.t-d),Math.min(hi,v.t)],both=H.reduce((s,h)=>s+overlap(G,h),0);return{b:v.b,hourAtGate:hour(v.t),hoursBoth:24*both,minutesBoth:1440*both,gateTimeLocalHours:24*mod(v.t,1)};}),both=g.reduce((s,v)=>s+v.hoursBoth/24,0),glen=roots.length*d,hlen=len(H),total=hi-lo;return{dtMinutes:x.dtMinutes,totalDays:total,onlyHourDays:hlen-both,onlyGateDays:glen-both,bothDays:both,neitherDays:total-hlen-glen+both,gates:g,changedDays:hlen+glen-both,actual1135:{oldHour:B[hClock(x.at-x.dtMinutes/60)],newHour:B[hClock(x.at)]}};});
+const controls=[[-1,0],[0,1],[-1,1],[1,1]].map(([dj,dh])=>{const x=changes.filter(v=>v.dj===dj&&v.dh===dh);return{dj,dh,dk:x[0].dk,changed:x.filter(v=>v.different>0).length,dayNightChanged:x.filter(v=>v.dayNightChange).length};});
+const checks=[states.length===144,groups.every(x=>x.count===12&&x.day===6),cases[0].upper.join("")==="子戌午辰",controls.slice(0,3).every(x=>x.changed===144),controls[3].changed===0&&controls[3].dayNightChanged===24,scans.every(x=>x.actual1135.oldHour==="酉"&&x.actual1135.newHour==="酉"),scans.every(x=>Math.abs(x.onlyHourDays+x.onlyGateDays+x.bothDays+x.neitherDays-x.totalDays)<1e-7),scans.every(x=>x.bothDays>0&&x.onlyGateDays>0)];
+if(!checks.every(Boolean))throw Error(JSON.stringify({checks,scans,controls}));
+return{scope:"Native plate rotation based on transmitted Liu Ren texts. 1810 frozen modern tropical middle-qi roots are a conditional solar gate model, not historical actual ingress; nominal LMT odd-hour boundaries, forward time shift imported solely as sensitivity from unrelated 1135 experiment. Duration measures not probabilities. Day/night proxy follows received Yuding rule, no full nobleman/triple transmission or historical case adjudication.",groups,cases,controls,scans,changes,checks};}
+const paths=["原始证据/GZ829_嘉庆庚午全岁定气与河图超接双门控实际输出_chatgpt.json","原始证据/GZ836_纪元合朔绝对日月角与宫界误差传播实际输出_chatgpt.json"];
+console.log(JSON.stringify(run(...paths.map(p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8')))),null,2));
