@@ -1,0 +1,299 @@
+{
+  "scope": "Textual symbolic cases; 9 reciprocal address-swap candidates are conditional algebraic candidates, not historical charts or automatic eligibility. Child-rescue exception is fitted to five explicit examples, not predictive validation. Numeric factors in two texts not merged.",
+  "examples": [
+    {
+      "e": "火",
+      "p": "丁亥",
+      "rescue": true,
+      "child": "土",
+      "k": 0,
+      "childK": 6,
+      "d": 1
+    },
+    {
+      "e": "土",
+      "p": "辛巳",
+      "rescue": true,
+      "child": "金",
+      "k": 0,
+      "childK": 3,
+      "d": 1
+    },
+    {
+      "e": "金",
+      "p": "甲寅",
+      "rescue": true,
+      "child": "水",
+      "k": 0,
+      "childK": 9,
+      "d": 1
+    },
+    {
+      "e": "水",
+      "p": "己巳",
+      "rescue": true,
+      "child": "木",
+      "k": 0,
+      "childK": 9,
+      "d": 1
+    },
+    {
+      "e": "木",
+      "p": "丙申",
+      "rescue": false,
+      "child": "火",
+      "k": 0,
+      "childK": 9,
+      "d": 1
+    }
+  ],
+  "fits": {
+    "all": 4,
+    "exceptWood": 5,
+    "childStageCollision": [
+      {
+        "e": "金",
+        "rescue": true
+      },
+      {
+        "e": "水",
+        "rescue": true
+      },
+      {
+        "e": "木",
+        "rescue": false
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "a": "甲子",
+      "b": "乙酉",
+      "e": "金",
+      "f": "水",
+      "before": [
+        10,
+        4
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    {
+      "a": "甲子",
+      "b": "己酉",
+      "e": "金",
+      "f": "土",
+      "before": [
+        10,
+        4
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    {
+      "a": "丁卯",
+      "b": "壬午",
+      "e": "火",
+      "f": "木",
+      "before": [
+        4,
+        10
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    {
+      "a": "庚午",
+      "b": "戊子",
+      "e": "土",
+      "f": "火",
+      "before": [
+        1,
+        1
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    {
+      "a": "己卯",
+      "b": "壬子",
+      "e": "土",
+      "f": "木",
+      "before": [
+        10,
+        4
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    {
+      "a": "戊子",
+      "b": "丙午",
+      "e": "火",
+      "f": "水",
+      "before": [
+        1,
+        1
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    {
+      "a": "甲午",
+      "b": "丁酉",
+      "e": "金",
+      "f": "火",
+      "before": [
+        4,
+        10
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    {
+      "a": "癸卯",
+      "b": "辛酉",
+      "e": "金",
+      "f": "木",
+      "before": [
+        1,
+        1
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    {
+      "a": "壬子",
+      "b": "乙卯",
+      "e": "木",
+      "f": "水",
+      "before": [
+        4,
+        10
+      ],
+      "after": [
+        7,
+        7
+      ]
+    }
+  ],
+  "native": {
+    "a": "癸卯",
+    "b": "辛酉",
+    "e": "金",
+    "f": "木",
+    "before": [
+      1,
+      1
+    ],
+    "after": [
+      7,
+      7
+    ]
+  },
+  "hour": [
+    {
+      "p": "丙寅",
+      "k": 3
+    },
+    {
+      "p": "癸酉",
+      "k": 7
+    },
+    {
+      "p": "丙子",
+      "k": 7
+    },
+    {
+      "p": "辛巳",
+      "k": 3
+    },
+    {
+      "p": "甲申",
+      "k": 3
+    },
+    {
+      "p": "辛卯",
+      "k": 7
+    },
+    {
+      "p": "己亥",
+      "k": 3
+    },
+    {
+      "p": "庚子",
+      "k": 7
+    },
+    {
+      "p": "戊申",
+      "k": 3
+    },
+    {
+      "p": "戊午",
+      "k": 7
+    }
+  ],
+  "nums": [
+    {
+      "n": 1,
+      "decline": 0.6666666666666666,
+      "deadDirect": 0.5,
+      "deadAfterDecline": 0.3333333333333333,
+      "difference": 0.16666666666666666
+    },
+    {
+      "n": 2,
+      "decline": 1.3333333333333333,
+      "deadDirect": 1,
+      "deadAfterDecline": 0.6666666666666666,
+      "difference": 0.3333333333333333
+    },
+    {
+      "n": 3,
+      "decline": 2,
+      "deadDirect": 1.5,
+      "deadAfterDecline": 1,
+      "difference": 0.5
+    },
+    {
+      "n": 4,
+      "decline": 2.6666666666666665,
+      "deadDirect": 2,
+      "deadAfterDecline": 1.3333333333333333,
+      "difference": 0.6666666666666666
+    },
+    {
+      "n": 5,
+      "decline": 3.3333333333333335,
+      "deadDirect": 2.5,
+      "deadAfterDecline": 1.6666666666666667,
+      "difference": 0.8333333333333334
+    }
+  ],
+  "checks": {
+    "oldReuse": true,
+    "child": true,
+    "exception": true,
+    "collision": true,
+    "mutual": true,
+    "hour": true,
+    "weights": true,
+    "noColorResolution": true
+  }
+}
