@@ -1,0 +1,433 @@
+{
+  "scope": "Named element and branch models conditional, no real dates. Wu shared Shi frame is hypothesis, guarding vs offending event types distinct. Day-state table compares same/controller predicates not complete omen algorithm. Month relation classification assumes conventional nominal first month 寅; source examples literal, not corrected. Period totals arithmetic only, not physical periods.",
+  "planet": [
+    {
+      "element": "木",
+      "planet": "岁星",
+      "own": "甲乙",
+      "controller": "金",
+      "controllerStem": "庚辛",
+      "yisi": 12,
+      "kaiyuan": 12,
+      "jingzhou": 120
+    },
+    {
+      "element": "火",
+      "planet": "荧惑",
+      "own": "丙丁",
+      "controller": "水",
+      "controllerStem": "壬癸",
+      "yisi": 40,
+      "kaiyuan": 43,
+      "jingzhou": 80
+    },
+    {
+      "element": "土",
+      "planet": "填星",
+      "own": "戊己",
+      "controller": "木",
+      "controllerStem": "甲乙",
+      "yisi": 28,
+      "kaiyuan": 28,
+      "jingzhou": 60
+    },
+    {
+      "element": "金",
+      "planet": "太白",
+      "own": "庚辛",
+      "controller": "火",
+      "controllerStem": "丙丁",
+      "yisi": 8,
+      "kaiyuan": 8,
+      "jingzhou": 40
+    },
+    {
+      "element": "水",
+      "planet": "辰星",
+      "own": "壬癸",
+      "controller": "土",
+      "controllerStem": "戊己",
+      "yisi": 10,
+      "kaiyuan": 10,
+      "jingzhou": 20
+    }
+  ],
+  "dayStates": [
+    {
+      "planet": "岁星",
+      "dayElement": "木",
+      "kind": "same"
+    },
+    {
+      "planet": "岁星",
+      "dayElement": "火",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "岁星",
+      "dayElement": "土",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "岁星",
+      "dayElement": "金",
+      "kind": "controller"
+    },
+    {
+      "planet": "岁星",
+      "dayElement": "水",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "荧惑",
+      "dayElement": "木",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "荧惑",
+      "dayElement": "火",
+      "kind": "same"
+    },
+    {
+      "planet": "荧惑",
+      "dayElement": "土",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "荧惑",
+      "dayElement": "金",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "荧惑",
+      "dayElement": "水",
+      "kind": "controller"
+    },
+    {
+      "planet": "填星",
+      "dayElement": "木",
+      "kind": "controller"
+    },
+    {
+      "planet": "填星",
+      "dayElement": "火",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "填星",
+      "dayElement": "土",
+      "kind": "same"
+    },
+    {
+      "planet": "填星",
+      "dayElement": "金",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "填星",
+      "dayElement": "水",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "太白",
+      "dayElement": "木",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "太白",
+      "dayElement": "火",
+      "kind": "controller"
+    },
+    {
+      "planet": "太白",
+      "dayElement": "土",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "太白",
+      "dayElement": "金",
+      "kind": "same"
+    },
+    {
+      "planet": "太白",
+      "dayElement": "水",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "辰星",
+      "dayElement": "木",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "辰星",
+      "dayElement": "火",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "辰星",
+      "dayElement": "土",
+      "kind": "controller"
+    },
+    {
+      "planet": "辰星",
+      "dayElement": "金",
+      "kind": "unspecified"
+    },
+    {
+      "planet": "辰星",
+      "dayElement": "水",
+      "kind": "same"
+    }
+  ],
+  "rotation": [
+    {
+      "season": "春",
+      "dir": "东",
+      "relative": "前",
+      "shi": "春",
+      "wu": "夏",
+      "offset": 1
+    },
+    {
+      "season": "春",
+      "dir": "南",
+      "relative": "右",
+      "shi": "夏",
+      "wu": "秋",
+      "offset": 1
+    },
+    {
+      "season": "春",
+      "dir": "西",
+      "relative": "后",
+      "shi": "秋",
+      "wu": "冬",
+      "offset": 1
+    },
+    {
+      "season": "春",
+      "dir": "北",
+      "relative": "左",
+      "shi": "冬",
+      "wu": "春",
+      "offset": 1
+    },
+    {
+      "season": "夏",
+      "dir": "东",
+      "relative": "左",
+      "shi": "冬",
+      "wu": "春",
+      "offset": 1
+    },
+    {
+      "season": "夏",
+      "dir": "南",
+      "relative": "前",
+      "shi": "春",
+      "wu": "夏",
+      "offset": 1
+    },
+    {
+      "season": "夏",
+      "dir": "西",
+      "relative": "右",
+      "shi": "夏",
+      "wu": "秋",
+      "offset": 1
+    },
+    {
+      "season": "夏",
+      "dir": "北",
+      "relative": "后",
+      "shi": "秋",
+      "wu": "冬",
+      "offset": 1
+    },
+    {
+      "season": "秋",
+      "dir": "东",
+      "relative": "后",
+      "shi": "秋",
+      "wu": "冬",
+      "offset": 1
+    },
+    {
+      "season": "秋",
+      "dir": "南",
+      "relative": "左",
+      "shi": "冬",
+      "wu": "春",
+      "offset": 1
+    },
+    {
+      "season": "秋",
+      "dir": "西",
+      "relative": "前",
+      "shi": "春",
+      "wu": "夏",
+      "offset": 1
+    },
+    {
+      "season": "秋",
+      "dir": "北",
+      "relative": "右",
+      "shi": "夏",
+      "wu": "秋",
+      "offset": 1
+    },
+    {
+      "season": "冬",
+      "dir": "东",
+      "relative": "右",
+      "shi": "夏",
+      "wu": "秋",
+      "offset": 1
+    },
+    {
+      "season": "冬",
+      "dir": "南",
+      "relative": "后",
+      "shi": "秋",
+      "wu": "冬",
+      "offset": 1
+    },
+    {
+      "season": "冬",
+      "dir": "西",
+      "relative": "左",
+      "shi": "冬",
+      "wu": "春",
+      "offset": 1
+    },
+    {
+      "season": "冬",
+      "dir": "北",
+      "relative": "前",
+      "shi": "春",
+      "wu": "夏",
+      "offset": 1
+    }
+  ],
+  "shiftTests": [
+    {
+      "k": 0,
+      "matches": 0
+    },
+    {
+      "k": 1,
+      "matches": 16
+    },
+    {
+      "k": 2,
+      "matches": 0
+    },
+    {
+      "k": 3,
+      "matches": 0
+    }
+  ],
+  "examples": [
+    {
+      "m": 2,
+      "to": 9,
+      "source": "岁星吉祥",
+      "fromBranch": "卯",
+      "toBranch": "戌",
+      "opposition": false,
+      "union": true,
+      "punish": false,
+      "offset": 7
+    },
+    {
+      "m": 5,
+      "to": 11,
+      "source": "不吉；刑破之下",
+      "fromBranch": "午",
+      "toBranch": "子",
+      "opposition": true,
+      "union": false,
+      "punish": false,
+      "offset": 6
+    },
+    {
+      "m": 3,
+      "to": 9,
+      "source": "会合月",
+      "fromBranch": "辰",
+      "toBranch": "戌",
+      "opposition": true,
+      "union": false,
+      "punish": false,
+      "offset": 6
+    },
+    {
+      "m": 5,
+      "to": 6,
+      "source": "午与未合",
+      "fromBranch": "午",
+      "toBranch": "未",
+      "opposition": false,
+      "union": true,
+      "punish": false,
+      "offset": 1
+    },
+    {
+      "m": 2,
+      "to": 8,
+      "source": "卯冲酉",
+      "fromBranch": "卯",
+      "toBranch": "酉",
+      "opposition": true,
+      "union": false,
+      "punish": false,
+      "offset": 6
+    },
+    {
+      "m": 2,
+      "to": 11,
+      "source": "卯刑子",
+      "fromBranch": "卯",
+      "toBranch": "子",
+      "opposition": false,
+      "union": false,
+      "punish": true,
+      "offset": 9
+    }
+  ],
+  "stats": {
+    "same": 5,
+    "controller": 5,
+    "unspecified": 15,
+    "periodSame": 4,
+    "totals": [
+      98,
+      101,
+      320
+    ],
+    "seasonShift": [
+      1
+    ],
+    "direct": 0,
+    "opposition": 3,
+    "union": 2,
+    "punish": 1,
+    "universalOpposition": 3
+  },
+  "checks": {
+    "sourceMonth12": true,
+    "fiveCycle": true,
+    "states25": true,
+    "period4": true,
+    "fireVariant": true,
+    "totals": true,
+    "rotation16": true,
+    "direct0": true,
+    "bijective": true,
+    "months6": true,
+    "union2": true,
+    "opposition3": true,
+    "punish1": true,
+    "explicitConflict": true
+  }
+}

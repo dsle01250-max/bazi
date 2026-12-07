@@ -1,0 +1,18 @@
+// GZ874 standalone; frozen GZ873 031b349b0dde5c7e556bc773fa669ee55a666e89
+import {readFileSync} from 'node:fs';
+function experiment(d){
+ const elements=["木","火","土","金","水"],planets=["岁星","荧惑","填星","太白","辰星"],stems=["甲乙","丙丁","戊己","庚辛","壬癸"],a=[12,40,28,8,10],b=[12,43,28,8,10],c=[120,80,60,40,20],mod=(x,n)=>(x%n+n)%n;
+ const planet=elements.map((e,i)=>({element:e,planet:planets[i],own:stems[i],controller:elements[mod(i-2,5)],controllerStem:stems[mod(i-2,5)],yisi:a[i],kaiyuan:b[i],jingzhou:c[i]}));
+ const dayStates=planet.flatMap((p,i)=>elements.map((e,j)=>({planet:p.planet,dayElement:e,kind:i===j?"same":mod(i-2,5)===j?"controller":"unspecified"})));
+ const dirs=["东","南","西","北"],seasons=["春","夏","秋","冬"],rel=["前","右","后","左"],shi=[0,1,2,3],wu=[1,2,3,0];
+ const rotation=seasons.flatMap((s,i)=>dirs.map((dir,j)=>{const q=mod(j-i,4);return {season:s,dir,relative:rel[q],shi:seasons[shi[q]],wu:seasons[wu[q]],offset:mod(wu[q]-shi[q],4)}}));
+ const shiftTests=Array.from({length:4},(_,k)=>({k,matches:rotation.filter(r=>mod(seasons.indexOf(r.wu)-seasons.indexOf(r.shi),4)===k).length}));
+ const monthMap=Object.fromEntries(d.months.map(r=>[r.month,r.branch]));
+ const branchSeq="子丑寅卯辰巳午未申酉戌亥";
+ const examples=[{m:2,to:9,source:"岁星吉祥"},{m:5,to:11,source:"不吉；刑破之下"},{m:3,to:9,source:"会合月"},{m:5,to:6,source:"午与未合"},{m:2,to:8,source:"卯冲酉"},{m:2,to:11,source:"卯刑子"}].map(r=>{let x=branchSeq.indexOf(monthMap[r.m]),y=branchSeq.indexOf(monthMap[r.to]);return {...r,fromBranch:monthMap[r.m],toBranch:monthMap[r.to],opposition:mod(y-x,12)===6,union:mod(x+y,12)===1,punish:["子卯","卯子"].includes(monthMap[r.m]+monthMap[r.to]),offset:mod(r.to-r.m,12)}});
+ const stats={same:dayStates.filter(r=>r.kind==="same").length,controller:dayStates.filter(r=>r.kind==="controller").length,unspecified:dayStates.filter(r=>r.kind==="unspecified").length,periodSame:planet.filter(r=>r.yisi===r.kaiyuan).length,totals:[a,b,c].map(x=>x.reduce((s,v)=>s+v,0)),seasonShift:shiftTests.filter(x=>x.matches===16).map(x=>x.k),direct:shiftTests[0].matches,opposition:examples.filter(x=>x.opposition).length,union:examples.filter(x=>x.union).length,punish:examples.filter(x=>x.punish).length,universalOpposition:examples.filter(x=>x.offset===6).length};
+ const checks={sourceMonth12:Object.keys(monthMap).length===12&&monthMap[1]==="寅",fiveCycle:new Set(planet.map(p=>p.controller)).size===5&&planet.every(p=>p.element!==p.controller),states25:stats.same===5&&stats.controller===5&&stats.unspecified===15,period4:stats.periodSame===4,fireVariant:b[1]-a[1]===3,totals:stats.totals.join(",")==="98,101,320",rotation16:rotation.length===16&&stats.seasonShift.join(",")==="1",direct0:stats.direct===0,bijective:seasons.every(s=>new Set(rotation.filter(r=>r.season===s).map(r=>r.wu)).size===4),months6:examples.length===6,union2:stats.union===2,opposition3:stats.opposition===3,punish1:stats.punish===1,explicitConflict:examples.find(r=>r.source==="会合月").opposition&&!examples.find(r=>r.source==="会合月").union};
+ if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify({stats,checks}));
+ return {scope:"Named element and branch models conditional, no real dates. Wu shared Shi frame is hypothesis, guarding vs offending event types distinct. Day-state table compares same/controller predicates not complete omen algorithm. Month relation classification assumes conventional nominal first month 寅; source examples literal, not corrected. Period totals arithmetic only, not physical periods.",planet,dayStates,rotation,shiftTests,examples,stats,checks}
+}
+console.log(JSON.stringify(experiment(JSON.parse(readFileSync(new URL('../原始证据/GZ873_时宿复合门控与日辰分野角色选择实际输出_chatgpt.json',import.meta.url),'utf8'))),null,2));
