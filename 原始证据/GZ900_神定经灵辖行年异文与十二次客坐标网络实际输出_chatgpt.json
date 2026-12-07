@@ -1,0 +1,176 @@
+{
+  "ages": [
+    {
+      "sex": "M",
+      "age": 1,
+      "read": "丙寅",
+      "rule": "丙寅",
+      "forward": "丙寅",
+      "reverse": "丙寅"
+    },
+    {
+      "sex": "M",
+      "age": 11,
+      "read": "丙子",
+      "rule": "丙子",
+      "forward": "丙子",
+      "reverse": "丙辰"
+    },
+    {
+      "sex": "M",
+      "age": 21,
+      "read": "丙戌",
+      "rule": "丙戌",
+      "forward": "丙戌",
+      "reverse": "丙午"
+    },
+    {
+      "sex": "F",
+      "age": 1,
+      "read": "壬申",
+      "rule": "壬申",
+      "forward": "壬申",
+      "reverse": "壬申"
+    },
+    {
+      "sex": "F",
+      "age": 11,
+      "read": "壬午",
+      "rule": "壬戌",
+      "forward": "壬午",
+      "reverse": "壬戌"
+    }
+  ],
+  "femaleMatches": [
+    51
+  ],
+  "edges": [
+    [
+      "J",
+      "H"
+    ],
+    [
+      "B",
+      "Y"
+    ],
+    [
+      "Y",
+      "B"
+    ],
+    [
+      "B",
+      "D"
+    ],
+    [
+      "S",
+      "H"
+    ],
+    [
+      "J",
+      "D"
+    ],
+    [
+      "J",
+      "Y"
+    ],
+    [
+      "Y",
+      "J"
+    ],
+    [
+      "J",
+      "N"
+    ],
+    [
+      "J",
+      "A"
+    ],
+    [
+      "Y",
+      "N"
+    ],
+    [
+      "Y",
+      "A"
+    ]
+  ],
+  "rankTree": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "global": {
+    "vertices": 8,
+    "edges": 12,
+    "rank": 7,
+    "independentCycles": 5,
+    "relativeStates": 35831808,
+    "absolutePreimagesPerVector": 12
+  },
+  "local": {
+    "domain": 1728,
+    "distinctVectors": 1728,
+    "histogram": {
+      "1": 12,
+      "2": 276,
+      "3": 240,
+      "4": 1200
+    },
+    "collision": {
+      "sameBirthAge": 144,
+      "sameGeneralYear": 144,
+      "both": 12
+    }
+  },
+  "witness": {
+    "input": {
+      "J": 5,
+      "H": 6,
+      "B": 1,
+      "Y": 3,
+      "D": 8,
+      "S": 9,
+      "N": 2,
+      "A": 4
+    },
+    "rotations": [
+      11,
+      10,
+      2,
+      5,
+      3,
+      9,
+      2,
+      10,
+      3,
+      1,
+      1,
+      11
+    ],
+    "relativeRecovered": {
+      "J": 0,
+      "H": 1,
+      "Y": 10,
+      "B": 8,
+      "D": 3,
+      "S": 4,
+      "N": 9,
+      "A": 11
+    }
+  },
+  "tests": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
