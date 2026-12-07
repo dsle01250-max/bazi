@@ -1,0 +1,133 @@
+{
+  "scope": "transmitted transcriptions not original rubbings, modulo60 month-start internal checks only, no historical month reconstruction; directional 甲=寅 is conditional on cited parallel",
+  "complete": [
+    {
+      "name": "非觉大师塔记",
+      "year": 1083,
+      "monthStart": "甲辰",
+      "dayNo": 17,
+      "day": "庚申",
+      "hour": "甲申",
+      "source": "辽代碑志铭记中的纪时法研究 L150; 全辽文卷9检索线索",
+      "derivedDay": "庚申",
+      "dayMatches": true,
+      "dayStemSame": true,
+      "expected": "甲申",
+      "matches": true,
+      "observedStem": 0,
+      "h": 8,
+      "dayStem": 6,
+      "shift": 2,
+      "correctedPrediction": "甲申"
+    },
+    {
+      "name": "金山演教院千人邑记",
+      "year": 1103,
+      "monthStart": "丁未",
+      "dayNo": 15,
+      "day": "辛未",
+      "hour": "乙未",
+      "source": "八琼室金石补正续编识典 L28; 辽代碑志研究 L178",
+      "derivedDay": "辛酉",
+      "dayMatches": false,
+      "dayStemSame": true,
+      "expected": "乙未",
+      "matches": true,
+      "observedStem": 1,
+      "h": 7,
+      "dayStem": 7,
+      "shift": 4,
+      "correctedPrediction": "乙未"
+    },
+    {
+      "name": "灵感寺释迦佛舍利塔碑铭",
+      "year": 1116,
+      "monthStart": "壬戌",
+      "dayNo": 13,
+      "day": "甲戌",
+      "hour": "丙寅",
+      "source": "全辽文卷11 L149（戍作戌规范化）; 塔子沟纪略电子",
+      "derivedDay": "甲戌",
+      "dayMatches": true,
+      "dayStemSame": true,
+      "expected": "丙寅",
+      "matches": true,
+      "observedStem": 2,
+      "h": 2,
+      "dayStem": 0,
+      "shift": 0,
+      "correctedPrediction": "丙寅"
+    }
+  ],
+  "incomplete": [
+    {
+      "name": "夏蕴石棺记",
+      "year": 1051,
+      "day": null,
+      "hourStem": "乙",
+      "independentBranch": null,
+      "source": "全辽文13 L84",
+      "derivedDay": null,
+      "possibleBranches": null,
+      "eligible": false,
+      "conditionalAtYin": null
+    },
+    {
+      "name": "张宁石幢记",
+      "year": 1056,
+      "monthStart": "庚辰",
+      "dayNo": 29,
+      "hourStem": "乙",
+      "independentBranch": null,
+      "source": "全辽文13 L90",
+      "derivedDay": "戊申",
+      "possibleBranches": [
+        "卯"
+      ],
+      "eligible": false,
+      "conditionalAtYin": null
+    },
+    {
+      "name": "大悯忠寺观音菩萨地宫舍利函记",
+      "year": 1094,
+      "monthStart": "辛未",
+      "dayNo": 22,
+      "day": "壬辰",
+      "hourStem": "甲",
+      "independentBranch": null,
+      "source": "光绪顺天府志 L158",
+      "derivedDay": "壬辰",
+      "possibleBranches": [
+        "辰"
+      ],
+      "eligible": false,
+      "conditionalAtYin": "壬"
+    },
+    {
+      "name": "张世卿墓志铭",
+      "year": 1116,
+      "monthStart": "甲子",
+      "dayNo": 10,
+      "day": "癸酉",
+      "hourStem": "甲",
+      "independentBranch": null,
+      "source": "全辽文11 L154",
+      "derivedDay": "癸酉",
+      "possibleBranches": [
+        "寅"
+      ],
+      "eligible": false,
+      "conditionalAtYin": "甲"
+    }
+  ],
+  "checks": {
+    "allPost1059": true,
+    "allThreeMatch": true,
+    "twoDayConsistent": true,
+    "branchErrorNotStemError": true,
+    "pre1059NoTriple": true,
+    "twoSingleJiaDifferent": true,
+    "distinctShifts": true,
+    "oneFixedHourMapNotExcluded": true
+  }
+}
