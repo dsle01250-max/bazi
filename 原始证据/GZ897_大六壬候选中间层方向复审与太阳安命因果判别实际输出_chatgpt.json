@@ -1,0 +1,126 @@
+{
+  "scope": "Frozen GZ594 same historical working example, not independent new charts or actual birth; fixed month proxy synthetic; two collisions synthetic",
+  "rows": [
+    {
+      "J": 5,
+      "label": "授时口径（邢氏）",
+      "shift": 11,
+      "fate": "寅",
+      "star": "木星",
+      "lessons": [
+        "戌壬",
+        "酉戌",
+        "卯辰",
+        "寅卯"
+      ],
+      "trans": [
+        "戌",
+        "酉",
+        "申"
+      ],
+      "gods": [
+        "白虎",
+        "太常",
+        "玄武"
+      ],
+      "className": "知一",
+      "hourCode": {
+        "label": "丙午",
+        "nayin": "水"
+      },
+      "fateCode": {
+        "label": "丙寅",
+        "nayin": "火"
+      },
+      "forward": "寅",
+      "inverse": "辰",
+      "fixedMonthProxy": "寅",
+      "offset": 11,
+      "computedHour": "丙午"
+    },
+    {
+      "J": 4,
+      "label": "大统口径（邢氏转述）",
+      "shift": 10,
+      "fate": "丑",
+      "star": "土星",
+      "lessons": [
+        "酉壬",
+        "未酉",
+        "寅辰",
+        "子寅"
+      ],
+      "trans": [
+        "寅",
+        "子",
+        "戌"
+      ],
+      "gods": [
+        "六合",
+        "青龙",
+        "白虎"
+      ],
+      "className": "元首",
+      "hourCode": {
+        "label": "丙午",
+        "nayin": "水"
+      },
+      "fateCode": {
+        "label": "丁丑",
+        "nayin": "水"
+      },
+      "forward": "丑",
+      "inverse": "巳",
+      "fixedMonthProxy": "寅",
+      "offset": 10,
+      "computedHour": "丙午"
+    }
+  ],
+  "sameMap": [
+    {
+      "J": 5,
+      "h": 6,
+      "d": 8,
+      "offset": 11,
+      "fate": "寅",
+      "hour": "丙午"
+    },
+    {
+      "J": 6,
+      "h": 7,
+      "d": 8,
+      "offset": 11,
+      "fate": "寅",
+      "hour": "丁未"
+    }
+  ],
+  "opposite": [
+    {
+      "J": 5,
+      "h": 6,
+      "d": 8,
+      "offset": 11,
+      "fate": "寅",
+      "hour": "丙午"
+    },
+    {
+      "J": 5,
+      "h": 6,
+      "d": 9,
+      "offset": 11,
+      "fate": "寅",
+      "hour": "戊午"
+    }
+  ],
+  "checks": {
+    "sameDayHour": true,
+    "forwardTwo": true,
+    "inverseFails": true,
+    "fixedProxyFailsSecond": true,
+    "distinctLesson": true,
+    "differentClass": true,
+    "dayHourNotEnough": true,
+    "rotationNotEnough": true,
+    "dayIndependent": true
+  }
+}
