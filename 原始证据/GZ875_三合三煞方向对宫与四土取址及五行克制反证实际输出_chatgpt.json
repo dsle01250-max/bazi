@@ -1,0 +1,338 @@
+{
+  "scope": "Conditional nominal branch and 24-direction addressing; no real almanac, omen validation or historical transmission. Four independent branch layers only a combinatorial control, not chronology.",
+  "rows": [
+    {
+      "element": "木",
+      "sheng": "亥",
+      "wang": "卯",
+      "mu": "未",
+      "jie": "申",
+      "zai": "酉",
+      "sui": "戌",
+      "stems": "庚辛",
+      "byOpp": [
+        "申",
+        "酉",
+        "戌"
+      ],
+      "byMu": [
+        "申",
+        "酉",
+        "戌"
+      ],
+      "bySheng": [
+        "申",
+        "酉",
+        "戌"
+      ],
+      "reverseAroundWang": [
+        "戌",
+        "酉",
+        "申"
+      ],
+      "oppositeElement": "金",
+      "controller": "金",
+      "controlled": "土",
+      "band": [
+        "申",
+        "庚",
+        "酉",
+        "辛",
+        "戌"
+      ],
+      "killMoundOwner": "火",
+      "killSeason": "金"
+    },
+    {
+      "element": "火",
+      "sheng": "寅",
+      "wang": "午",
+      "mu": "戌",
+      "jie": "亥",
+      "zai": "子",
+      "sui": "丑",
+      "stems": "壬癸",
+      "byOpp": [
+        "亥",
+        "子",
+        "丑"
+      ],
+      "byMu": [
+        "亥",
+        "子",
+        "丑"
+      ],
+      "bySheng": [
+        "亥",
+        "子",
+        "丑"
+      ],
+      "reverseAroundWang": [
+        "丑",
+        "子",
+        "亥"
+      ],
+      "oppositeElement": "水",
+      "controller": "水",
+      "controlled": "金",
+      "band": [
+        "亥",
+        "壬",
+        "子",
+        "癸",
+        "丑"
+      ],
+      "killMoundOwner": "金",
+      "killSeason": "水"
+    },
+    {
+      "element": "金",
+      "sheng": "巳",
+      "wang": "酉",
+      "mu": "丑",
+      "jie": "寅",
+      "zai": "卯",
+      "sui": "辰",
+      "stems": "甲乙",
+      "byOpp": [
+        "寅",
+        "卯",
+        "辰"
+      ],
+      "byMu": [
+        "寅",
+        "卯",
+        "辰"
+      ],
+      "bySheng": [
+        "寅",
+        "卯",
+        "辰"
+      ],
+      "reverseAroundWang": [
+        "辰",
+        "卯",
+        "寅"
+      ],
+      "oppositeElement": "木",
+      "controller": "火",
+      "controlled": "木",
+      "band": [
+        "寅",
+        "甲",
+        "卯",
+        "乙",
+        "辰"
+      ],
+      "killMoundOwner": "水",
+      "killSeason": "木"
+    },
+    {
+      "element": "水",
+      "sheng": "申",
+      "wang": "子",
+      "mu": "辰",
+      "jie": "巳",
+      "zai": "午",
+      "sui": "未",
+      "stems": "丙丁",
+      "byOpp": [
+        "巳",
+        "午",
+        "未"
+      ],
+      "byMu": [
+        "巳",
+        "午",
+        "未"
+      ],
+      "bySheng": [
+        "巳",
+        "午",
+        "未"
+      ],
+      "reverseAroundWang": [
+        "未",
+        "午",
+        "巳"
+      ],
+      "oppositeElement": "火",
+      "controller": "土",
+      "controlled": "火",
+      "band": [
+        "巳",
+        "丙",
+        "午",
+        "丁",
+        "未"
+      ],
+      "killMoundOwner": "木",
+      "killSeason": "火"
+    }
+  ],
+  "memberRows": [
+    {
+      "branch": "寅",
+      "trine": "火",
+      "stage": "长生",
+      "kill": "丑",
+      "delta": 11
+    },
+    {
+      "branch": "卯",
+      "trine": "木",
+      "stage": "旺",
+      "kill": "戌",
+      "delta": 7
+    },
+    {
+      "branch": "辰",
+      "trine": "水",
+      "stage": "墓",
+      "kill": "未",
+      "delta": 3
+    },
+    {
+      "branch": "巳",
+      "trine": "金",
+      "stage": "长生",
+      "kill": "辰",
+      "delta": 11
+    },
+    {
+      "branch": "午",
+      "trine": "火",
+      "stage": "旺",
+      "kill": "丑",
+      "delta": 7
+    },
+    {
+      "branch": "未",
+      "trine": "木",
+      "stage": "墓",
+      "kill": "戌",
+      "delta": 3
+    },
+    {
+      "branch": "申",
+      "trine": "水",
+      "stage": "长生",
+      "kill": "未",
+      "delta": 11
+    },
+    {
+      "branch": "酉",
+      "trine": "金",
+      "stage": "旺",
+      "kill": "辰",
+      "delta": 7
+    },
+    {
+      "branch": "戌",
+      "trine": "火",
+      "stage": "墓",
+      "kill": "丑",
+      "delta": 3
+    },
+    {
+      "branch": "亥",
+      "trine": "木",
+      "stage": "长生",
+      "kill": "戌",
+      "delta": 11
+    },
+    {
+      "branch": "子",
+      "trine": "水",
+      "stage": "旺",
+      "kill": "未",
+      "delta": 7
+    },
+    {
+      "branch": "丑",
+      "trine": "金",
+      "stage": "墓",
+      "kill": "辰",
+      "delta": 3
+    }
+  ],
+  "shiftScores": [
+    {
+      "d": 0,
+      "hits": 0
+    },
+    {
+      "d": 1,
+      "hits": 0
+    },
+    {
+      "d": 2,
+      "hits": 0
+    },
+    {
+      "d": 3,
+      "hits": 4
+    },
+    {
+      "d": 4,
+      "hits": 0
+    },
+    {
+      "d": 5,
+      "hits": 0
+    },
+    {
+      "d": 6,
+      "hits": 0
+    },
+    {
+      "d": 7,
+      "hits": 4
+    },
+    {
+      "d": 8,
+      "hits": 0
+    },
+    {
+      "d": 9,
+      "hits": 0
+    },
+    {
+      "d": 10,
+      "hits": 0
+    },
+    {
+      "d": 11,
+      "hits": 4
+    }
+  ],
+  "fourLayerUnionCounts": [
+    0,
+    324,
+    6804,
+    11664,
+    1944
+  ],
+  "omitted": [
+    "巽",
+    "坤",
+    "乾",
+    "艮"
+  ],
+  "checks": [
+    "12 frozen branches",
+    "three addresses per element",
+    "opposition 12/12",
+    "after tomb 12/12",
+    "before birth 12/12",
+    "reverse swaps edge roles",
+    "all kill soil addresses",
+    "kill mound owner next element not self",
+    "direction not five phase controller",
+    "opposition also controlled",
+    "five consecutive directions stems match",
+    "20 covered four corners excluded",
+    "no raw translation 12/12",
+    "four-layer counts"
+  ]
+}
