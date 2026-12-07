@@ -1,0 +1,195 @@
+{
+  "scope": "historical civil date and coarse 酉刻 corroborated by Qing Shilu 224; modern Moshier roots with conditional Beijing mean solar time; hour-center comparison not exact official Shixian ephemeris; teaching example on actual calendar, not independent practice record",
+  "roots": {
+    "version": "2.10.03",
+    "base": 2382182.5,
+    "lichun": 2382182.908885043,
+    "newmoon": 2382182.5981390374,
+    "rain": 2382197.755150429,
+    "longitude": 116.4
+  },
+  "events": {
+    "newmoon": {
+      "jdUT": 2382182.5981390374,
+      "localDay": 0,
+      "date": "1810-02-04",
+      "dayGZ": "丙辰",
+      "localHours": 10.115336894989014,
+      "hourBranch": "巳",
+      "hourGZ": "癸巳"
+    },
+    "lichun": {
+      "jdUT": 2382182.908885043,
+      "localDay": 0,
+      "date": "1810-02-04",
+      "dayGZ": "丙辰",
+      "localHours": 17.573241032660007,
+      "hourBranch": "酉",
+      "hourGZ": "丁酉"
+    },
+    "rain": {
+      "jdUT": 2382197.755150429,
+      "localDay": 15,
+      "date": "1810-02-19",
+      "dayGZ": "辛未",
+      "localHours": 13.883610293269157,
+      "hourBranch": "未",
+      "hourGZ": "乙未"
+    }
+  },
+  "first": {
+    "day": 7,
+    "date": "1810-02-11",
+    "lunarDay": 8,
+    "gz": "癸亥"
+  },
+  "models": [
+    {
+      "name": "Xunyuan",
+      "day": 12,
+      "lunarDay": 13,
+      "date": "1810-02-16",
+      "dayGZ": "戊辰",
+      "hourGZ": "癸亥",
+      "centerJDUT": 2382195.0933333333,
+      "daysAfterLichun": 12.184448290150613,
+      "hoursBeforeRain": 63.88361029699445,
+      "windowBeforeRainHours": [
+        62.88361029699445,
+        64.88361029699445
+      ]
+    },
+    {
+      "name": "Taibai forward lift",
+      "day": 14,
+      "lunarDay": 15,
+      "date": "1810-02-18",
+      "dayGZ": "庚午",
+      "hourGZ": "丁亥",
+      "centerJDUT": 2382197.0933333333,
+      "daysAfterLichun": 14.184448290150613,
+      "hoursBeforeRain": 15.883610296994448,
+      "windowBeforeRainHours": [
+        14.883610296994448,
+        16.883610296994448
+      ]
+    },
+    {
+      "name": "Taibai literal backward",
+      "day": 2,
+      "lunarDay": 3,
+      "date": "1810-02-06",
+      "dayGZ": "戊午",
+      "hourGZ": "癸亥",
+      "centerJDUT": 2382185.0933333333,
+      "daysAfterLichun": 2.1844482901506126,
+      "hoursBeforeRain": 303.88361029699445,
+      "windowBeforeRainHours": [
+        302.88361029699445,
+        304.88361029699445
+      ]
+    }
+  ],
+  "dayList": [
+    {
+      "date": "1810-02-04",
+      "lunarDay": 1,
+      "gz": "丙辰"
+    },
+    {
+      "date": "1810-02-05",
+      "lunarDay": 2,
+      "gz": "丁巳"
+    },
+    {
+      "date": "1810-02-06",
+      "lunarDay": 3,
+      "gz": "戊午"
+    },
+    {
+      "date": "1810-02-07",
+      "lunarDay": 4,
+      "gz": "己未"
+    },
+    {
+      "date": "1810-02-08",
+      "lunarDay": 5,
+      "gz": "庚申"
+    },
+    {
+      "date": "1810-02-09",
+      "lunarDay": 6,
+      "gz": "辛酉"
+    },
+    {
+      "date": "1810-02-10",
+      "lunarDay": 7,
+      "gz": "壬戌"
+    },
+    {
+      "date": "1810-02-11",
+      "lunarDay": 8,
+      "gz": "癸亥"
+    },
+    {
+      "date": "1810-02-12",
+      "lunarDay": 9,
+      "gz": "甲子"
+    },
+    {
+      "date": "1810-02-13",
+      "lunarDay": 10,
+      "gz": "乙丑"
+    },
+    {
+      "date": "1810-02-14",
+      "lunarDay": 11,
+      "gz": "丙寅"
+    },
+    {
+      "date": "1810-02-15",
+      "lunarDay": 12,
+      "gz": "丁卯"
+    },
+    {
+      "date": "1810-02-16",
+      "lunarDay": 13,
+      "gz": "戊辰"
+    },
+    {
+      "date": "1810-02-17",
+      "lunarDay": 14,
+      "gz": "己巳"
+    },
+    {
+      "date": "1810-02-18",
+      "lunarDay": 15,
+      "gz": "庚午"
+    },
+    {
+      "date": "1810-02-19",
+      "lunarDay": 16,
+      "gz": "辛未"
+    }
+  ],
+  "variants": {
+    "xunyuanElectronic": "戌日戌时",
+    "xunyuanPdfExtract": "戌日卯时",
+    "status": "PDF screenshot failed; extraction only, not visual collation",
+    "predicted": "戌日卯时"
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
