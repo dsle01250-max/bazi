@@ -1,0 +1,216 @@
+{
+  "scope": "Conditional consistency test of secondary transcribed sexagenary day and weekday, not physical manuscript reading. Fixed modern continuous Julian JDN convention JDN+49 mod60 and JDN+1 mod7; deliberately broad date windows, not historical lunation reconstruction. P2729v, P2765 annotations may have different scope, transcription, day-boundary or phase. P3403 is positive control. Official 834 Feb13 is calendar-table candidate not independent observation. No hour-stem evidence. No claims about entire traditions.",
+  "cases": [
+    {
+      "id": "P2729v",
+      "date": "829 lunar month 12 day 1",
+      "gz": "丙午",
+      "w": 4,
+      "lo": 2024155,
+      "hi": 2024275,
+      "dates": [
+        {
+          "jdn": 2024213,
+          "julian": [
+            829,
+            12,
+            29
+          ],
+          "weekday": "水",
+          "phaseCorrection": 1,
+          "match": false
+        },
+        {
+          "jdn": 2024273,
+          "julian": [
+            830,
+            2,
+            27
+          ],
+          "weekday": "日",
+          "phaseCorrection": 4,
+          "match": false
+        }
+      ],
+      "matched": 0,
+      "phaseOptions": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "P2765",
+      "date": "834 lunar month 1 day 1",
+      "gz": "壬子",
+      "w": 3,
+      "lo": 2025677,
+      "hi": 2025767,
+      "dates": [
+        {
+          "jdn": 2025719,
+          "julian": [
+            834,
+            2,
+            12
+          ],
+          "weekday": "木",
+          "phaseCorrection": 6,
+          "match": false
+        }
+      ],
+      "matched": 0,
+      "phaseOptions": [
+        6
+      ]
+    },
+    {
+      "id": "P3403",
+      "date": "986 lunar month 1 day 1",
+      "gz": "庚午",
+      "w": 5,
+      "lo": 2081195,
+      "hi": 2081285,
+      "dates": [
+        {
+          "jdn": 2081237,
+          "julian": [
+            986,
+            2,
+            12
+          ],
+          "weekday": "金",
+          "phaseCorrection": 0,
+          "match": true
+        }
+      ],
+      "matched": 1,
+      "phaseOptions": [
+        0
+      ]
+    }
+  ],
+  "pair": [
+    {
+      "a": 2024213,
+      "b": 2025719,
+      "days": 1506,
+      "gzDelta": 6,
+      "weekDelta": 1,
+      "expectedWeekDelta": 6,
+      "consistent": false
+    },
+    {
+      "a": 2024273,
+      "b": 2025719,
+      "days": 1446,
+      "gzDelta": 6,
+      "weekDelta": 4,
+      "expectedWeekDelta": 6,
+      "consistent": false
+    }
+  ],
+  "crt": [
+    6
+  ],
+  "near": [
+    {
+      "jdn": 2025718,
+      "julian": [
+        834,
+        2,
+        11
+      ],
+      "gz": "辛亥",
+      "weekday": "水"
+    },
+    {
+      "jdn": 2025719,
+      "julian": [
+        834,
+        2,
+        12
+      ],
+      "gz": "壬子",
+      "weekday": "木"
+    },
+    {
+      "jdn": 2025720,
+      "julian": [
+        834,
+        2,
+        13
+      ],
+      "gz": "癸丑",
+      "weekday": "金"
+    },
+    {
+      "jdn": 2025721,
+      "julian": [
+        834,
+        2,
+        14
+      ],
+      "gz": "甲寅",
+      "weekday": "土"
+    },
+    {
+      "jdn": 2025722,
+      "julian": [
+        834,
+        2,
+        15
+      ],
+      "gz": "乙卯",
+      "weekday": "日"
+    }
+  ],
+  "shifts": [
+    {
+      "k": 0,
+      "matchedCases": [
+        "P3403"
+      ]
+    },
+    {
+      "k": 1,
+      "matchedCases": [
+        "P2729v"
+      ]
+    },
+    {
+      "k": 2,
+      "matchedCases": []
+    },
+    {
+      "k": 3,
+      "matchedCases": []
+    },
+    {
+      "k": 4,
+      "matchedCases": [
+        "P2729v"
+      ]
+    },
+    {
+      "k": 5,
+      "matchedCases": []
+    },
+    {
+      "k": 6,
+      "matchedCases": [
+        "P2765"
+      ]
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
