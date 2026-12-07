@@ -1,0 +1,659 @@
+{
+  "scope": "BS mixed output according to Kern/Iyer, time priority conditional commentary reading. Chinese regional literal tokens, not equivalence of historical geography. Month comparison holds 寅-first nominal branch only; no epoch alignment. Textual historical omen rules, not scientific prediction.",
+  "gates": [
+    {
+      "time": "Vayu",
+      "star": "Vayu",
+      "result": "Vayu",
+      "newOutput": "Vayu",
+      "kind": "same"
+    },
+    {
+      "time": "Vayu",
+      "star": "Agni",
+      "result": null,
+      "newOutput": "mix:Agni+Vayu",
+      "kind": "mixed"
+    },
+    {
+      "time": "Vayu",
+      "star": "Indra",
+      "result": "Vayu",
+      "newOutput": "Vayu",
+      "kind": "timePriority"
+    },
+    {
+      "time": "Vayu",
+      "star": "Varuna",
+      "result": null,
+      "newOutput": null,
+      "kind": "unknown"
+    },
+    {
+      "time": "Agni",
+      "star": "Vayu",
+      "result": null,
+      "newOutput": "mix:Agni+Vayu",
+      "kind": "mixed"
+    },
+    {
+      "time": "Agni",
+      "star": "Agni",
+      "result": "Agni",
+      "newOutput": "Agni",
+      "kind": "same"
+    },
+    {
+      "time": "Agni",
+      "star": "Indra",
+      "result": null,
+      "newOutput": null,
+      "kind": "unknown"
+    },
+    {
+      "time": "Agni",
+      "star": "Varuna",
+      "result": "Agni",
+      "newOutput": "Agni",
+      "kind": "timePriority"
+    },
+    {
+      "time": "Indra",
+      "star": "Vayu",
+      "result": "Indra",
+      "newOutput": "Indra",
+      "kind": "timePriority"
+    },
+    {
+      "time": "Indra",
+      "star": "Agni",
+      "result": null,
+      "newOutput": null,
+      "kind": "unknown"
+    },
+    {
+      "time": "Indra",
+      "star": "Indra",
+      "result": "Indra",
+      "newOutput": "Indra",
+      "kind": "same"
+    },
+    {
+      "time": "Indra",
+      "star": "Varuna",
+      "result": null,
+      "newOutput": "mix:Indra+Varuna",
+      "kind": "mixed"
+    },
+    {
+      "time": "Varuna",
+      "star": "Vayu",
+      "result": null,
+      "newOutput": null,
+      "kind": "unknown"
+    },
+    {
+      "time": "Varuna",
+      "star": "Agni",
+      "result": "Varuna",
+      "newOutput": "Varuna",
+      "kind": "timePriority"
+    },
+    {
+      "time": "Varuna",
+      "star": "Indra",
+      "result": null,
+      "newOutput": "mix:Indra+Varuna",
+      "kind": "mixed"
+    },
+    {
+      "time": "Varuna",
+      "star": "Varuna",
+      "result": "Varuna",
+      "newOutput": "Varuna",
+      "kind": "same"
+    }
+  ],
+  "table": [
+    {
+      "x": "甲",
+      "kind": "stem",
+      "a": [
+        "齐"
+      ],
+      "b": "齐",
+      "contained": true,
+      "same": true
+    },
+    {
+      "x": "乙",
+      "kind": "stem",
+      "a": [
+        "海外",
+        "东夷"
+      ],
+      "b": "东海",
+      "contained": false,
+      "same": false
+    },
+    {
+      "x": "丙",
+      "kind": "stem",
+      "a": [
+        "楚"
+      ],
+      "b": "楚",
+      "contained": true,
+      "same": true
+    },
+    {
+      "x": "丁",
+      "kind": "stem",
+      "a": [
+        "江淮",
+        "南蛮",
+        "海岱"
+      ],
+      "b": "南蛮",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "戊",
+      "kind": "stem",
+      "a": [
+        "韩",
+        "魏",
+        "中州",
+        "河",
+        "济"
+      ],
+      "b": "魏",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "己",
+      "kind": "stem",
+      "a": [
+        "韩",
+        "魏"
+      ],
+      "b": "韩",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "庚",
+      "kind": "stem",
+      "a": [
+        "秦"
+      ],
+      "b": "秦",
+      "contained": true,
+      "same": true
+    },
+    {
+      "x": "辛",
+      "kind": "stem",
+      "a": [
+        "华山以西",
+        "西夷"
+      ],
+      "b": "西夷",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "壬",
+      "kind": "stem",
+      "a": [
+        "燕",
+        "赵",
+        "魏"
+      ],
+      "b": "燕",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "癸",
+      "kind": "stem",
+      "a": [
+        "常山以北",
+        "北夷",
+        "燕",
+        "赵"
+      ],
+      "b": "北夷",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "子",
+      "kind": "branch",
+      "a": [
+        "周"
+      ],
+      "b": "周",
+      "contained": true,
+      "same": true
+    },
+    {
+      "x": "丑",
+      "kind": "branch",
+      "a": [
+        "翟",
+        "魏",
+        "辽东"
+      ],
+      "b": "翟",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "寅",
+      "kind": "branch",
+      "a": [
+        "楚",
+        "赵"
+      ],
+      "b": "赵",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "卯",
+      "kind": "branch",
+      "a": [
+        "郑"
+      ],
+      "b": "郑",
+      "contained": true,
+      "same": true
+    },
+    {
+      "x": "辰",
+      "kind": "branch",
+      "a": [
+        "晋",
+        "邯郸",
+        "赵"
+      ],
+      "b": "晋",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "巳",
+      "kind": "branch",
+      "a": [
+        "卫"
+      ],
+      "b": "卫",
+      "contained": true,
+      "same": true
+    },
+    {
+      "x": "午",
+      "kind": "branch",
+      "a": [
+        "秦"
+      ],
+      "b": "秦",
+      "contained": true,
+      "same": true
+    },
+    {
+      "x": "未",
+      "kind": "branch",
+      "a": [
+        "中山",
+        "梁",
+        "宋"
+      ],
+      "b": "中山",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "申",
+      "kind": "branch",
+      "a": [
+        "齐",
+        "晋",
+        "魏"
+      ],
+      "b": "齐",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "酉",
+      "kind": "branch",
+      "a": [
+        "鲁"
+      ],
+      "b": "鲁",
+      "contained": true,
+      "same": true
+    },
+    {
+      "x": "戌",
+      "kind": "branch",
+      "a": [
+        "赵",
+        "吴",
+        "越"
+      ],
+      "b": "赵",
+      "contained": true,
+      "same": false
+    },
+    {
+      "x": "亥",
+      "kind": "branch",
+      "a": [
+        "燕",
+        "代"
+      ],
+      "b": "燕",
+      "contained": true,
+      "same": false
+    }
+  ],
+  "months": [
+    {
+      "month": 1,
+      "branch": "寅",
+      "monthSet": [
+        "周"
+      ],
+      "branchSet": [
+        "楚",
+        "赵"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 2,
+      "branch": "卯",
+      "monthSet": [
+        "徐"
+      ],
+      "branchSet": [
+        "郑"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 3,
+      "branch": "辰",
+      "monthSet": [
+        "荆"
+      ],
+      "branchSet": [
+        "晋",
+        "邯郸",
+        "赵"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 4,
+      "branch": "巳",
+      "monthSet": [
+        "郑"
+      ],
+      "branchSet": [
+        "卫"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 5,
+      "branch": "午",
+      "monthSet": [
+        "晋"
+      ],
+      "branchSet": [
+        "秦"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 6,
+      "branch": "未",
+      "monthSet": [
+        "卫"
+      ],
+      "branchSet": [
+        "中山",
+        "梁",
+        "宋"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 7,
+      "branch": "申",
+      "monthSet": [
+        "秦"
+      ],
+      "branchSet": [
+        "齐",
+        "晋",
+        "魏"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 8,
+      "branch": "酉",
+      "monthSet": [
+        "宋"
+      ],
+      "branchSet": [
+        "鲁"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 9,
+      "branch": "戌",
+      "monthSet": [
+        "齐"
+      ],
+      "branchSet": [
+        "赵",
+        "吴",
+        "越"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 10,
+      "branch": "亥",
+      "monthSet": [
+        "鲁"
+      ],
+      "branchSet": [
+        "燕",
+        "代"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 11,
+      "branch": "子",
+      "monthSet": [
+        "吴",
+        "越"
+      ],
+      "branchSet": [
+        "周"
+      ],
+      "intersection": []
+    },
+    {
+      "month": 12,
+      "branch": "丑",
+      "monthSet": [
+        "燕",
+        "赵"
+      ],
+      "branchSet": [
+        "翟",
+        "魏",
+        "辽东"
+      ],
+      "intersection": []
+    }
+  ],
+  "literalExample": [
+    {
+      "role": "年干",
+      "kind": "stem",
+      "x": "丙",
+      "printed": [
+        "楚"
+      ],
+      "full": [
+        "楚"
+      ]
+    },
+    {
+      "role": "年支",
+      "kind": "branch",
+      "x": "辰",
+      "printed": [
+        "晋"
+      ],
+      "full": [
+        "晋",
+        "邯郸",
+        "赵"
+      ]
+    },
+    {
+      "role": "月",
+      "kind": "branch",
+      "x": "申",
+      "printed": [
+        "晋",
+        "魏"
+      ],
+      "full": [
+        "齐",
+        "晋",
+        "魏"
+      ]
+    },
+    {
+      "role": "日干",
+      "kind": "stem",
+      "x": "丁",
+      "printed": [
+        "江淮",
+        "南蛮"
+      ],
+      "full": [
+        "江淮",
+        "南蛮",
+        "海岱"
+      ]
+    },
+    {
+      "role": "日支",
+      "kind": "branch",
+      "x": "卯",
+      "printed": [
+        "郑"
+      ],
+      "full": [
+        "郑"
+      ]
+    },
+    {
+      "role": "时",
+      "kind": "branch",
+      "x": "午",
+      "printed": [
+        "秦"
+      ],
+      "full": [
+        "秦"
+      ]
+    },
+    {
+      "role": "地",
+      "kind": "branch",
+      "x": "未",
+      "printed": [
+        "中山",
+        "梁",
+        "宋"
+      ],
+      "full": [
+        "中山",
+        "梁",
+        "宋"
+      ]
+    }
+  ],
+  "stats": {
+    "gateKinds": {
+      "same": 4,
+      "timePriority": 4,
+      "mixed": 4,
+      "unknown": 4
+    },
+    "known": 12,
+    "sourceSubset": 21,
+    "sourceExact": 8,
+    "examplePrinted": [
+      "楚",
+      "晋",
+      "魏",
+      "江淮",
+      "南蛮",
+      "郑",
+      "秦",
+      "中山",
+      "梁",
+      "宋"
+    ],
+    "exampleFull": [
+      "楚",
+      "晋",
+      "邯郸",
+      "赵",
+      "齐",
+      "魏",
+      "江淮",
+      "南蛮",
+      "海岱",
+      "郑",
+      "秦",
+      "中山",
+      "梁",
+      "宋"
+    ],
+    "monthOverlap": 0,
+    "monthExact": 0
+  },
+  "checks": {
+    "known12": true,
+    "kind4444": true,
+    "old8Preserved": true,
+    "mixedSym": true,
+    "unknown4": true,
+    "all22": true,
+    "subset21": true,
+    "exact8": true,
+    "exampleSubset": true,
+    "example10": true,
+    "example14": true,
+    "monthsNoOverlap": true
+  }
+}
