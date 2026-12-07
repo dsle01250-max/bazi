@@ -1,0 +1,1321 @@
+{
+  "scope": "Cornu Table16 electronic extraction literal vs explicit conditional corrections; not a verified print erratum. Dorje-derived dictionary GZ862 frozen, not independent original. Diagonal split is a competing model, not proved original universal rule.",
+  "raw": [
+    "离坎 乾坤 兑艮 震巽",
+    "离震 坎巽 兑乾 艮坤",
+    "巽离 坤兑 乾坎 艮震",
+    "兑兑 离离 乾乾 艮艮",
+    "坎坤 坎坎 震震 巽巽",
+    "离艮 巽乾 兑坎 震坤",
+    "兑离 坤巽 乾震 艮坎",
+    "离乾 兑震 坤坎 艮巽",
+    "乾坎 离坤 巽兑 震艮"
+  ],
+  "cells": [
+    {
+      "p": "离坎",
+      "key": "坎离",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "p": "乾坤",
+      "key": "乾坤",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "p": "兑艮",
+      "key": "兑艮",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "p": "震巽",
+      "key": "巽震",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "p": "离震",
+      "key": "离震",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "p": "坎巽",
+      "key": "坎巽",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "p": "兑乾",
+      "key": "乾兑",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "p": "艮坤",
+      "key": "坤艮",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "p": "巽离",
+      "key": "巽离",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "p": "坤兑",
+      "key": "兑坤",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "p": "乾坎",
+      "key": "乾坎",
+      "rank": 3,
+      "mask": 5,
+      "match": false
+    },
+    {
+      "p": "艮震",
+      "key": "艮震",
+      "rank": 3,
+      "mask": 5,
+      "match": false
+    },
+    {
+      "p": "兑兑",
+      "key": "兑兑",
+      "rank": 4,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "离离",
+      "key": "离离",
+      "rank": 4,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "乾乾",
+      "key": "乾乾",
+      "rank": 4,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "艮艮",
+      "key": "艮艮",
+      "rank": 4,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "坎坤",
+      "key": "坎坤",
+      "rank": 5,
+      "mask": 2,
+      "match": false
+    },
+    {
+      "p": "坎坎",
+      "key": "坎坎",
+      "rank": 5,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "震震",
+      "key": "震震",
+      "rank": 5,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "巽巽",
+      "key": "巽巽",
+      "rank": 5,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "离艮",
+      "key": "离艮",
+      "rank": 6,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "p": "巽乾",
+      "key": "乾巽",
+      "rank": 6,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "p": "兑坎",
+      "key": "兑坎",
+      "rank": 6,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "p": "震坤",
+      "key": "坤震",
+      "rank": 6,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "p": "兑离",
+      "key": "兑离",
+      "rank": 7,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "p": "坤巽",
+      "key": "坤巽",
+      "rank": 7,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "p": "乾震",
+      "key": "乾震",
+      "rank": 7,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "p": "艮坎",
+      "key": "坎艮",
+      "rank": 7,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "p": "离乾",
+      "key": "乾离",
+      "rank": 8,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "p": "兑震",
+      "key": "兑震",
+      "rank": 8,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "p": "坤坎",
+      "key": "坎坤",
+      "rank": 8,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "p": "艮巽",
+      "key": "巽艮",
+      "rank": 8,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "p": "乾坎",
+      "key": "乾坎",
+      "rank": 9,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "p": "离坤",
+      "key": "坤离",
+      "rank": 9,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "p": "巽兑",
+      "key": "兑巽",
+      "rank": 9,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "p": "震艮",
+      "key": "艮震",
+      "rank": 9,
+      "mask": 5,
+      "match": true
+    }
+  ],
+  "dups": [
+    [
+      "乾坎",
+      [
+        3,
+        9
+      ]
+    ],
+    [
+      "艮震",
+      [
+        3,
+        9
+      ]
+    ],
+    [
+      "坎坤",
+      [
+        5,
+        8
+      ]
+    ]
+  ],
+  "missing": [
+    "坤坤",
+    "坎震",
+    "乾艮"
+  ],
+  "edits": [
+    {
+      "rank": 3,
+      "from": "乾坎",
+      "to": "乾艮"
+    },
+    {
+      "rank": 3,
+      "from": "艮震",
+      "to": "坎震"
+    },
+    {
+      "rank": 5,
+      "from": "坎坤",
+      "to": "坤坤"
+    }
+  ],
+  "corrected": [
+    {
+      "p": "离坎",
+      "key": "坎离",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "p": "乾坤",
+      "key": "乾坤",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "p": "兑艮",
+      "key": "兑艮",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "p": "震巽",
+      "key": "巽震",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "p": "离震",
+      "key": "离震",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "p": "坎巽",
+      "key": "坎巽",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "p": "兑乾",
+      "key": "乾兑",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "p": "艮坤",
+      "key": "坤艮",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "p": "巽离",
+      "key": "巽离",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "p": "坤兑",
+      "key": "兑坤",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "p": "乾艮",
+      "key": "乾艮",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "p": "坎震",
+      "key": "坎震",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "p": "兑兑",
+      "key": "兑兑",
+      "rank": 4,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "离离",
+      "key": "离离",
+      "rank": 4,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "乾乾",
+      "key": "乾乾",
+      "rank": 4,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "艮艮",
+      "key": "艮艮",
+      "rank": 4,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "坤坤",
+      "key": "坤坤",
+      "rank": 5,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "坎坎",
+      "key": "坎坎",
+      "rank": 5,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "震震",
+      "key": "震震",
+      "rank": 5,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "巽巽",
+      "key": "巽巽",
+      "rank": 5,
+      "mask": 0,
+      "match": true
+    },
+    {
+      "p": "离艮",
+      "key": "离艮",
+      "rank": 6,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "p": "巽乾",
+      "key": "乾巽",
+      "rank": 6,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "p": "兑坎",
+      "key": "兑坎",
+      "rank": 6,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "p": "震坤",
+      "key": "坤震",
+      "rank": 6,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "p": "兑离",
+      "key": "兑离",
+      "rank": 7,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "p": "坤巽",
+      "key": "坤巽",
+      "rank": 7,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "p": "乾震",
+      "key": "乾震",
+      "rank": 7,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "p": "艮坎",
+      "key": "坎艮",
+      "rank": 7,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "p": "离乾",
+      "key": "乾离",
+      "rank": 8,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "p": "兑震",
+      "key": "兑震",
+      "rank": 8,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "p": "坤坎",
+      "key": "坎坤",
+      "rank": 8,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "p": "艮巽",
+      "key": "巽艮",
+      "rank": 8,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "p": "乾坎",
+      "key": "乾坎",
+      "rank": 9,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "p": "离坤",
+      "key": "坤离",
+      "rank": 9,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "p": "巽兑",
+      "key": "兑巽",
+      "rank": 9,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "p": "震艮",
+      "key": "艮震",
+      "rank": 9,
+      "mask": 5,
+      "match": true
+    }
+  ],
+  "model": [
+    {
+      "key": "坤坤",
+      "rank": 5
+    },
+    {
+      "key": "坤震",
+      "rank": 6
+    },
+    {
+      "key": "坎坤",
+      "rank": 8
+    },
+    {
+      "key": "兑坤",
+      "rank": 3
+    },
+    {
+      "key": "坤艮",
+      "rank": 2
+    },
+    {
+      "key": "坤离",
+      "rank": 9
+    },
+    {
+      "key": "坤巽",
+      "rank": 7
+    },
+    {
+      "key": "乾坤",
+      "rank": 1
+    },
+    {
+      "key": "震震",
+      "rank": 5
+    },
+    {
+      "key": "坎震",
+      "rank": 3
+    },
+    {
+      "key": "兑震",
+      "rank": 8
+    },
+    {
+      "key": "艮震",
+      "rank": 9
+    },
+    {
+      "key": "离震",
+      "rank": 2
+    },
+    {
+      "key": "巽震",
+      "rank": 1
+    },
+    {
+      "key": "乾震",
+      "rank": 7
+    },
+    {
+      "key": "坎坎",
+      "rank": 5
+    },
+    {
+      "key": "兑坎",
+      "rank": 6
+    },
+    {
+      "key": "坎艮",
+      "rank": 7
+    },
+    {
+      "key": "坎离",
+      "rank": 1
+    },
+    {
+      "key": "坎巽",
+      "rank": 2
+    },
+    {
+      "key": "乾坎",
+      "rank": 9
+    },
+    {
+      "key": "兑兑",
+      "rank": 4
+    },
+    {
+      "key": "兑艮",
+      "rank": 1
+    },
+    {
+      "key": "兑离",
+      "rank": 7
+    },
+    {
+      "key": "兑巽",
+      "rank": 9
+    },
+    {
+      "key": "乾兑",
+      "rank": 2
+    },
+    {
+      "key": "艮艮",
+      "rank": 4
+    },
+    {
+      "key": "离艮",
+      "rank": 6
+    },
+    {
+      "key": "巽艮",
+      "rank": 8
+    },
+    {
+      "key": "乾艮",
+      "rank": 3
+    },
+    {
+      "key": "离离",
+      "rank": 4
+    },
+    {
+      "key": "巽离",
+      "rank": 3
+    },
+    {
+      "key": "乾离",
+      "rank": 8
+    },
+    {
+      "key": "巽巽",
+      "rank": 5
+    },
+    {
+      "key": "乾巽",
+      "rank": 6
+    },
+    {
+      "key": "乾乾",
+      "rank": 4
+    }
+  ],
+  "ordered": [
+    {
+      "a": "坤",
+      "b": "坤",
+      "rank": 5
+    },
+    {
+      "a": "坤",
+      "b": "震",
+      "rank": 6
+    },
+    {
+      "a": "坤",
+      "b": "坎",
+      "rank": 8
+    },
+    {
+      "a": "坤",
+      "b": "兑",
+      "rank": 3
+    },
+    {
+      "a": "坤",
+      "b": "艮",
+      "rank": 2
+    },
+    {
+      "a": "坤",
+      "b": "离",
+      "rank": 9
+    },
+    {
+      "a": "坤",
+      "b": "巽",
+      "rank": 7
+    },
+    {
+      "a": "坤",
+      "b": "乾",
+      "rank": 1
+    },
+    {
+      "a": "震",
+      "b": "坤",
+      "rank": 6
+    },
+    {
+      "a": "震",
+      "b": "震",
+      "rank": 5
+    },
+    {
+      "a": "震",
+      "b": "坎",
+      "rank": 3
+    },
+    {
+      "a": "震",
+      "b": "兑",
+      "rank": 8
+    },
+    {
+      "a": "震",
+      "b": "艮",
+      "rank": 9
+    },
+    {
+      "a": "震",
+      "b": "离",
+      "rank": 2
+    },
+    {
+      "a": "震",
+      "b": "巽",
+      "rank": 1
+    },
+    {
+      "a": "震",
+      "b": "乾",
+      "rank": 7
+    },
+    {
+      "a": "坎",
+      "b": "坤",
+      "rank": 8
+    },
+    {
+      "a": "坎",
+      "b": "震",
+      "rank": 3
+    },
+    {
+      "a": "坎",
+      "b": "坎",
+      "rank": 5
+    },
+    {
+      "a": "坎",
+      "b": "兑",
+      "rank": 6
+    },
+    {
+      "a": "坎",
+      "b": "艮",
+      "rank": 7
+    },
+    {
+      "a": "坎",
+      "b": "离",
+      "rank": 1
+    },
+    {
+      "a": "坎",
+      "b": "巽",
+      "rank": 2
+    },
+    {
+      "a": "坎",
+      "b": "乾",
+      "rank": 9
+    },
+    {
+      "a": "兑",
+      "b": "坤",
+      "rank": 3
+    },
+    {
+      "a": "兑",
+      "b": "震",
+      "rank": 8
+    },
+    {
+      "a": "兑",
+      "b": "坎",
+      "rank": 6
+    },
+    {
+      "a": "兑",
+      "b": "兑",
+      "rank": 4
+    },
+    {
+      "a": "兑",
+      "b": "艮",
+      "rank": 1
+    },
+    {
+      "a": "兑",
+      "b": "离",
+      "rank": 7
+    },
+    {
+      "a": "兑",
+      "b": "巽",
+      "rank": 9
+    },
+    {
+      "a": "兑",
+      "b": "乾",
+      "rank": 2
+    },
+    {
+      "a": "艮",
+      "b": "坤",
+      "rank": 2
+    },
+    {
+      "a": "艮",
+      "b": "震",
+      "rank": 9
+    },
+    {
+      "a": "艮",
+      "b": "坎",
+      "rank": 7
+    },
+    {
+      "a": "艮",
+      "b": "兑",
+      "rank": 1
+    },
+    {
+      "a": "艮",
+      "b": "艮",
+      "rank": 4
+    },
+    {
+      "a": "艮",
+      "b": "离",
+      "rank": 6
+    },
+    {
+      "a": "艮",
+      "b": "巽",
+      "rank": 8
+    },
+    {
+      "a": "艮",
+      "b": "乾",
+      "rank": 3
+    },
+    {
+      "a": "离",
+      "b": "坤",
+      "rank": 9
+    },
+    {
+      "a": "离",
+      "b": "震",
+      "rank": 2
+    },
+    {
+      "a": "离",
+      "b": "坎",
+      "rank": 1
+    },
+    {
+      "a": "离",
+      "b": "兑",
+      "rank": 7
+    },
+    {
+      "a": "离",
+      "b": "艮",
+      "rank": 6
+    },
+    {
+      "a": "离",
+      "b": "离",
+      "rank": 4
+    },
+    {
+      "a": "离",
+      "b": "巽",
+      "rank": 3
+    },
+    {
+      "a": "离",
+      "b": "乾",
+      "rank": 8
+    },
+    {
+      "a": "巽",
+      "b": "坤",
+      "rank": 7
+    },
+    {
+      "a": "巽",
+      "b": "震",
+      "rank": 1
+    },
+    {
+      "a": "巽",
+      "b": "坎",
+      "rank": 2
+    },
+    {
+      "a": "巽",
+      "b": "兑",
+      "rank": 9
+    },
+    {
+      "a": "巽",
+      "b": "艮",
+      "rank": 8
+    },
+    {
+      "a": "巽",
+      "b": "离",
+      "rank": 3
+    },
+    {
+      "a": "巽",
+      "b": "巽",
+      "rank": 5
+    },
+    {
+      "a": "巽",
+      "b": "乾",
+      "rank": 6
+    },
+    {
+      "a": "乾",
+      "b": "坤",
+      "rank": 1
+    },
+    {
+      "a": "乾",
+      "b": "震",
+      "rank": 7
+    },
+    {
+      "a": "乾",
+      "b": "坎",
+      "rank": 9
+    },
+    {
+      "a": "乾",
+      "b": "兑",
+      "rank": 2
+    },
+    {
+      "a": "乾",
+      "b": "艮",
+      "rank": 3
+    },
+    {
+      "a": "乾",
+      "b": "离",
+      "rank": 8
+    },
+    {
+      "a": "乾",
+      "b": "巽",
+      "rank": 6
+    },
+    {
+      "a": "乾",
+      "b": "乾",
+      "rank": 4
+    }
+  ],
+  "rankCount": [
+    8,
+    8,
+    8,
+    4,
+    4,
+    8,
+    8,
+    8,
+    8
+  ],
+  "affine": [
+    {
+      "k": 0,
+      "hits": 4
+    },
+    {
+      "k": 1,
+      "hits": 6
+    },
+    {
+      "k": 2,
+      "hits": 4
+    },
+    {
+      "k": 3,
+      "hits": 2
+    },
+    {
+      "k": 4,
+      "hits": 6
+    },
+    {
+      "k": 5,
+      "hits": 4
+    },
+    {
+      "k": 6,
+      "hits": 6
+    },
+    {
+      "k": 7,
+      "hits": 4
+    },
+    {
+      "k": 8,
+      "hits": 4
+    },
+    {
+      "k": 9,
+      "hits": 2
+    },
+    {
+      "k": 10,
+      "hits": 4
+    },
+    {
+      "k": 11,
+      "hits": 6
+    },
+    {
+      "k": 12,
+      "hits": 2
+    },
+    {
+      "k": 13,
+      "hits": 4
+    },
+    {
+      "k": 14,
+      "hits": 2
+    },
+    {
+      "k": 15,
+      "hits": 4
+    }
+  ],
+  "best": 6,
+  "dict": [
+    {
+      "p": "离坎",
+      "label": "天医",
+      "rank": 1,
+      "model": 1
+    },
+    {
+      "p": "乾坤",
+      "label": "天医",
+      "rank": 1,
+      "model": 1
+    },
+    {
+      "p": "兑艮",
+      "label": "天医",
+      "rank": 1,
+      "model": 1
+    },
+    {
+      "p": "震巽",
+      "label": "天医",
+      "rank": 1,
+      "model": 1
+    },
+    {
+      "p": "离震",
+      "label": "养命",
+      "rank": 2,
+      "model": 2
+    },
+    {
+      "p": "坎巽",
+      "label": "养命",
+      "rank": 2,
+      "model": 2
+    },
+    {
+      "p": "兑乾",
+      "label": "养命",
+      "rank": 2,
+      "model": 2
+    },
+    {
+      "p": "艮坤",
+      "label": "养命",
+      "rank": 2,
+      "model": 2
+    },
+    {
+      "p": "巽离",
+      "label": "增荣",
+      "rank": 3,
+      "model": 3
+    },
+    {
+      "p": "坤兑",
+      "label": "增荣",
+      "rank": 3,
+      "model": 3
+    },
+    {
+      "p": "艮乾",
+      "label": "增荣",
+      "rank": 3,
+      "model": 3
+    },
+    {
+      "p": "坎震",
+      "label": "增荣",
+      "rank": 3,
+      "model": 3
+    },
+    {
+      "p": "兑离",
+      "label": "招福",
+      "rank": 4,
+      "model": 7
+    },
+    {
+      "p": "乾艮",
+      "label": "招福",
+      "rank": 4,
+      "model": 3
+    },
+    {
+      "p": "坤坎",
+      "label": "中福",
+      "rank": 5,
+      "model": 8
+    },
+    {
+      "p": "震巽",
+      "label": "中福",
+      "rank": 5,
+      "model": 1
+    },
+    {
+      "p": "离艮",
+      "label": "损害",
+      "rank": 6,
+      "model": 6
+    },
+    {
+      "p": "巽乾",
+      "label": "损害",
+      "rank": 6,
+      "model": 6
+    },
+    {
+      "p": "兑坎",
+      "label": "损害",
+      "rank": 6,
+      "model": 6
+    },
+    {
+      "p": "震坤",
+      "label": "损害",
+      "rank": 6,
+      "model": 6
+    },
+    {
+      "p": "兑离",
+      "label": "五魔",
+      "rank": 7,
+      "model": 7
+    },
+    {
+      "p": "坤巽",
+      "label": "五魔",
+      "rank": 7,
+      "model": 7
+    },
+    {
+      "p": "乾震",
+      "label": "五魔",
+      "rank": 7,
+      "model": 7
+    },
+    {
+      "p": "艮坎",
+      "label": "五魔",
+      "rank": 7,
+      "model": 7
+    },
+    {
+      "p": "离乾",
+      "label": "截魔",
+      "rank": 8,
+      "model": 8
+    },
+    {
+      "p": "兑震",
+      "label": "截魔",
+      "rank": 8,
+      "model": 8
+    },
+    {
+      "p": "坤坎",
+      "label": "截魔",
+      "rank": 8,
+      "model": 8
+    },
+    {
+      "p": "艮巽",
+      "label": "截魔",
+      "rank": 8,
+      "model": 8
+    },
+    {
+      "p": "乾坎",
+      "label": "损身",
+      "rank": 9,
+      "model": 9
+    },
+    {
+      "p": "离坤",
+      "label": "损身",
+      "rank": 9,
+      "model": 9
+    },
+    {
+      "p": "巽兑",
+      "label": "损身",
+      "rank": 9,
+      "model": 9
+    },
+    {
+      "p": "震艮",
+      "label": "损身",
+      "rank": 9,
+      "model": 9
+    }
+  ],
+  "overlapRaw": 27,
+  "checks": {
+    "reuse63": true,
+    "raw36": true,
+    "threeDuplicates": true,
+    "rawMask33": true,
+    "conditionalCover": true,
+    "conditionalModel": true,
+    "rankSizes": true,
+    "dict28": true,
+    "rawOverlap27": true,
+    "affineFails": true,
+    "diagonalGate": true
+  }
+}
