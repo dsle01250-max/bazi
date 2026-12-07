@@ -1,0 +1,1359 @@
+{
+  "scope": "source-table comparison plus frozen slices; no re-generation of 240 layouts; no historical prediction or operational use",
+  "gates": [
+    {
+      "d": "子",
+      "t": "丙",
+      "h": "乙",
+      "t2": "丙",
+      "sep": 20,
+      "sep2": 20
+    },
+    {
+      "d": "丑",
+      "t": "丙",
+      "h": "乙",
+      "t2": "丙",
+      "sep": 20,
+      "sep2": 20
+    },
+    {
+      "d": "寅",
+      "t": "丙",
+      "h": "庚",
+      "t2": "丙",
+      "sep": 6,
+      "sep2": 6
+    },
+    {
+      "d": "卯",
+      "t": "庚",
+      "h": "丁",
+      "t2": "庚",
+      "sep": 20,
+      "sep2": 20
+    },
+    {
+      "d": "辰",
+      "t": "庚",
+      "h": "丁",
+      "t2": "庚",
+      "sep": 20,
+      "sep2": 20
+    },
+    {
+      "d": "巳",
+      "t": "庚",
+      "h": "壬",
+      "t2": "庚",
+      "sep": 6,
+      "sep2": 6
+    },
+    {
+      "d": "午",
+      "t": "壬",
+      "h": "辛",
+      "t2": "壬",
+      "sep": 20,
+      "sep2": 20
+    },
+    {
+      "d": "未",
+      "t": "壬",
+      "h": "辛",
+      "t2": "壬",
+      "sep": 20,
+      "sep2": 20
+    },
+    {
+      "d": "申",
+      "t": "壬",
+      "h": "甲",
+      "t2": "壬",
+      "sep": 6,
+      "sep2": 6
+    },
+    {
+      "d": "酉",
+      "t": "甲",
+      "h": "巽",
+      "t2": "申",
+      "sep": 4,
+      "sep2": 17
+    },
+    {
+      "d": "戌",
+      "t": "甲",
+      "h": "癸",
+      "t2": "申",
+      "sep": 20,
+      "sep2": 9
+    },
+    {
+      "d": "亥",
+      "t": "甲",
+      "h": "丙",
+      "t2": "申",
+      "sep": 6,
+      "sep2": 19
+    }
+  ],
+  "fixed": [
+    {
+      "address": "子",
+      "i": 0,
+      "diagonal": true,
+      "branch": true,
+      "even": true
+    },
+    {
+      "address": "癸",
+      "i": 1,
+      "diagonal": true,
+      "branch": true,
+      "even": false
+    },
+    {
+      "address": "丑",
+      "i": 2,
+      "diagonal": true,
+      "branch": true,
+      "even": true
+    },
+    {
+      "address": "艮",
+      "i": 3,
+      "diagonal": true,
+      "branch": true,
+      "even": false
+    },
+    {
+      "address": "寅",
+      "i": 4,
+      "diagonal": true,
+      "branch": true,
+      "even": true
+    },
+    {
+      "address": "甲",
+      "i": 5,
+      "diagonal": true,
+      "branch": true,
+      "even": false
+    },
+    {
+      "address": "卯",
+      "i": 6,
+      "diagonal": true,
+      "branch": true,
+      "even": true
+    },
+    {
+      "address": "乙",
+      "i": 7,
+      "diagonal": true,
+      "branch": true,
+      "even": false
+    },
+    {
+      "address": "辰",
+      "i": 8,
+      "diagonal": true,
+      "branch": true,
+      "even": true
+    },
+    {
+      "address": "巽",
+      "i": 9,
+      "diagonal": false,
+      "branch": true,
+      "even": false
+    },
+    {
+      "address": "巳",
+      "i": 10,
+      "diagonal": false,
+      "branch": false,
+      "even": true
+    },
+    {
+      "address": "丙",
+      "i": 11,
+      "diagonal": false,
+      "branch": false,
+      "even": false
+    },
+    {
+      "address": "午",
+      "i": 12,
+      "diagonal": false,
+      "branch": false,
+      "even": true
+    },
+    {
+      "address": "丁",
+      "i": 13,
+      "diagonal": false,
+      "branch": false,
+      "even": false
+    },
+    {
+      "address": "未",
+      "i": 14,
+      "diagonal": false,
+      "branch": false,
+      "even": true
+    },
+    {
+      "address": "坤",
+      "i": 15,
+      "diagonal": false,
+      "branch": false,
+      "even": false
+    },
+    {
+      "address": "申",
+      "i": 16,
+      "diagonal": false,
+      "branch": false,
+      "even": true
+    },
+    {
+      "address": "庚",
+      "i": 17,
+      "diagonal": false,
+      "branch": false,
+      "even": false
+    },
+    {
+      "address": "酉",
+      "i": 18,
+      "diagonal": false,
+      "branch": false,
+      "even": true
+    },
+    {
+      "address": "辛",
+      "i": 19,
+      "diagonal": false,
+      "branch": false,
+      "even": false
+    },
+    {
+      "address": "戌",
+      "i": 20,
+      "diagonal": false,
+      "branch": false,
+      "even": true
+    },
+    {
+      "address": "乾",
+      "i": 21,
+      "diagonal": true,
+      "branch": false,
+      "even": false
+    },
+    {
+      "address": "亥",
+      "i": 22,
+      "diagonal": true,
+      "branch": true,
+      "even": true
+    },
+    {
+      "address": "壬",
+      "i": 23,
+      "diagonal": true,
+      "branch": true,
+      "even": false
+    }
+  ],
+  "stemPairs": [
+    {
+      "stem": "甲",
+      "day": "丑",
+      "night": "未",
+      "distance": 6,
+      "directionChanges": 12,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "丑",
+          "night": "未",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 1,
+          "day": "子",
+          "night": "午",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 2,
+          "day": "亥",
+          "night": "巳",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 3,
+          "day": "戌",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 4,
+          "day": "酉",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 5,
+          "day": "申",
+          "night": "寅",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 6,
+          "day": "未",
+          "night": "丑",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 7,
+          "day": "午",
+          "night": "子",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 8,
+          "day": "巳",
+          "night": "亥",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 9,
+          "day": "辰",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 10,
+          "day": "卯",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 11,
+          "day": "寅",
+          "night": "申",
+          "directionChanged": true,
+          "anchorDistance": 6
+        }
+      ]
+    },
+    {
+      "stem": "乙",
+      "day": "子",
+      "night": "申",
+      "distance": 8,
+      "directionChanges": 8,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "子",
+          "night": "申",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 1,
+          "day": "亥",
+          "night": "未",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 2,
+          "day": "戌",
+          "night": "午",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 3,
+          "day": "酉",
+          "night": "巳",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 4,
+          "day": "申",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 5,
+          "day": "未",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 6,
+          "day": "午",
+          "night": "寅",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 7,
+          "day": "巳",
+          "night": "丑",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 8,
+          "day": "辰",
+          "night": "子",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 9,
+          "day": "卯",
+          "night": "亥",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 10,
+          "day": "寅",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 11,
+          "day": "丑",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 8
+        }
+      ]
+    },
+    {
+      "stem": "丙",
+      "day": "亥",
+      "night": "酉",
+      "distance": 10,
+      "directionChanges": 4,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "亥",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 1,
+          "day": "戌",
+          "night": "申",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 2,
+          "day": "酉",
+          "night": "未",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 3,
+          "day": "申",
+          "night": "午",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 4,
+          "day": "未",
+          "night": "巳",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 5,
+          "day": "午",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 6,
+          "day": "巳",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 7,
+          "day": "辰",
+          "night": "寅",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 8,
+          "day": "卯",
+          "night": "丑",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 9,
+          "day": "寅",
+          "night": "子",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 10,
+          "day": "丑",
+          "night": "亥",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 11,
+          "day": "子",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 10
+        }
+      ]
+    },
+    {
+      "stem": "丁",
+      "day": "亥",
+      "night": "酉",
+      "distance": 10,
+      "directionChanges": 4,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "亥",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 1,
+          "day": "戌",
+          "night": "申",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 2,
+          "day": "酉",
+          "night": "未",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 3,
+          "day": "申",
+          "night": "午",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 4,
+          "day": "未",
+          "night": "巳",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 5,
+          "day": "午",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 6,
+          "day": "巳",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 7,
+          "day": "辰",
+          "night": "寅",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 8,
+          "day": "卯",
+          "night": "丑",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 9,
+          "day": "寅",
+          "night": "子",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 10,
+          "day": "丑",
+          "night": "亥",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 11,
+          "day": "子",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 10
+        }
+      ]
+    },
+    {
+      "stem": "戊",
+      "day": "丑",
+      "night": "未",
+      "distance": 6,
+      "directionChanges": 12,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "丑",
+          "night": "未",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 1,
+          "day": "子",
+          "night": "午",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 2,
+          "day": "亥",
+          "night": "巳",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 3,
+          "day": "戌",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 4,
+          "day": "酉",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 5,
+          "day": "申",
+          "night": "寅",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 6,
+          "day": "未",
+          "night": "丑",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 7,
+          "day": "午",
+          "night": "子",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 8,
+          "day": "巳",
+          "night": "亥",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 9,
+          "day": "辰",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 10,
+          "day": "卯",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 11,
+          "day": "寅",
+          "night": "申",
+          "directionChanged": true,
+          "anchorDistance": 6
+        }
+      ]
+    },
+    {
+      "stem": "己",
+      "day": "子",
+      "night": "申",
+      "distance": 8,
+      "directionChanges": 8,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "子",
+          "night": "申",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 1,
+          "day": "亥",
+          "night": "未",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 2,
+          "day": "戌",
+          "night": "午",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 3,
+          "day": "酉",
+          "night": "巳",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 4,
+          "day": "申",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 5,
+          "day": "未",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 6,
+          "day": "午",
+          "night": "寅",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 7,
+          "day": "巳",
+          "night": "丑",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 8,
+          "day": "辰",
+          "night": "子",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 9,
+          "day": "卯",
+          "night": "亥",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 10,
+          "day": "寅",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 11,
+          "day": "丑",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 8
+        }
+      ]
+    },
+    {
+      "stem": "庚",
+      "day": "丑",
+      "night": "未",
+      "distance": 6,
+      "directionChanges": 12,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "丑",
+          "night": "未",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 1,
+          "day": "子",
+          "night": "午",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 2,
+          "day": "亥",
+          "night": "巳",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 3,
+          "day": "戌",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 4,
+          "day": "酉",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 5,
+          "day": "申",
+          "night": "寅",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 6,
+          "day": "未",
+          "night": "丑",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 7,
+          "day": "午",
+          "night": "子",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 8,
+          "day": "巳",
+          "night": "亥",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 9,
+          "day": "辰",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 10,
+          "day": "卯",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 6
+        },
+        {
+          "k": 11,
+          "day": "寅",
+          "night": "申",
+          "directionChanged": true,
+          "anchorDistance": 6
+        }
+      ]
+    },
+    {
+      "stem": "辛",
+      "day": "午",
+      "night": "寅",
+      "distance": 8,
+      "directionChanges": 8,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "午",
+          "night": "寅",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 1,
+          "day": "巳",
+          "night": "丑",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 2,
+          "day": "辰",
+          "night": "子",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 3,
+          "day": "卯",
+          "night": "亥",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 4,
+          "day": "寅",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 5,
+          "day": "丑",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 6,
+          "day": "子",
+          "night": "申",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 7,
+          "day": "亥",
+          "night": "未",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 8,
+          "day": "戌",
+          "night": "午",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 9,
+          "day": "酉",
+          "night": "巳",
+          "directionChanged": false,
+          "anchorDistance": 8
+        },
+        {
+          "k": 10,
+          "day": "申",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 8
+        },
+        {
+          "k": 11,
+          "day": "未",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 8
+        }
+      ]
+    },
+    {
+      "stem": "壬",
+      "day": "巳",
+      "night": "卯",
+      "distance": 10,
+      "directionChanges": 4,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "巳",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 1,
+          "day": "辰",
+          "night": "寅",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 2,
+          "day": "卯",
+          "night": "丑",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 3,
+          "day": "寅",
+          "night": "子",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 4,
+          "day": "丑",
+          "night": "亥",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 5,
+          "day": "子",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 6,
+          "day": "亥",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 7,
+          "day": "戌",
+          "night": "申",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 8,
+          "day": "酉",
+          "night": "未",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 9,
+          "day": "申",
+          "night": "午",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 10,
+          "day": "未",
+          "night": "巳",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 11,
+          "day": "午",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 10
+        }
+      ]
+    },
+    {
+      "stem": "癸",
+      "day": "巳",
+      "night": "卯",
+      "distance": 10,
+      "directionChanges": 4,
+      "pairs": [
+        {
+          "k": 0,
+          "day": "巳",
+          "night": "卯",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 1,
+          "day": "辰",
+          "night": "寅",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 2,
+          "day": "卯",
+          "night": "丑",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 3,
+          "day": "寅",
+          "night": "子",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 4,
+          "day": "丑",
+          "night": "亥",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 5,
+          "day": "子",
+          "night": "戌",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 6,
+          "day": "亥",
+          "night": "酉",
+          "directionChanged": true,
+          "anchorDistance": 10
+        },
+        {
+          "k": 7,
+          "day": "戌",
+          "night": "申",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 8,
+          "day": "酉",
+          "night": "未",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 9,
+          "day": "申",
+          "night": "午",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 10,
+          "day": "未",
+          "night": "巳",
+          "directionChanged": false,
+          "anchorDistance": 10
+        },
+        {
+          "k": 11,
+          "day": "午",
+          "night": "辰",
+          "directionChanged": true,
+          "anchorDistance": 10
+        }
+      ]
+    }
+  ],
+  "yi": [
+    {
+      "day": "乙丑",
+      "jingyou": "辰戌未",
+      "old": "辰丑戌"
+    },
+    {
+      "day": "乙卯",
+      "jingyou": "辰戌未",
+      "old": "辰卯子"
+    },
+    {
+      "day": "乙巳",
+      "jingyou": "辰戌未",
+      "old": "辰巳申"
+    },
+    {
+      "day": "乙未",
+      "jingyou": "辰戌未",
+      "old": "辰未丑"
+    },
+    {
+      "day": "乙酉",
+      "jingyou": "辰戌未",
+      "old": "辰酉卯"
+    },
+    {
+      "day": "乙亥",
+      "jingyou": "辰戌未",
+      "old": "辰亥巳"
+    }
+  ],
+  "gui": [
+    {
+      "day": "癸丑",
+      "jingyou": "丑戌未",
+      "old": "丑戌未"
+    },
+    {
+      "day": "癸卯",
+      "jingyou": "丑戌未",
+      "old": "丑戌未"
+    },
+    {
+      "day": "癸巳",
+      "jingyou": "丑戌未",
+      "old": "丑戌未"
+    },
+    {
+      "day": "癸未",
+      "jingyou": "丑戌未",
+      "old": "丑戌未"
+    },
+    {
+      "day": "癸酉",
+      "jingyou": "丑戌未",
+      "old": "丑戌未"
+    },
+    {
+      "day": "癸亥",
+      "jingyou": "丑戌未",
+      "old": "丑戌未"
+    }
+  ],
+  "bie": [
+    {
+      "day": "丙辰",
+      "k": 1,
+      "jingyou": "亥午午",
+      "wuLiteral": "亥午亥"
+    },
+    {
+      "day": "丁酉",
+      "k": 10,
+      "jingyou": "丑巳巳",
+      "wuLiteral": "丑巳丑"
+    },
+    {
+      "day": "戊辰",
+      "k": 1,
+      "jingyou": "寅午午",
+      "wuLiteral": "寅午寅"
+    },
+    {
+      "day": "戊午",
+      "k": 1,
+      "jingyou": "寅午午",
+      "wuLiteral": "寅午寅"
+    },
+    {
+      "day": "辛丑",
+      "k": 3,
+      "jingyou": "巳丑丑",
+      "wuLiteral": "巳丑巳"
+    },
+    {
+      "day": "辛丑",
+      "k": 9,
+      "jingyou": "巳未未",
+      "wuLiteral": "巳未巳"
+    },
+    {
+      "day": "辛未",
+      "k": 3,
+      "jingyou": "亥丑丑",
+      "wuLiteral": "亥丑亥"
+    },
+    {
+      "day": "辛未",
+      "k": 9,
+      "jingyou": "亥未未",
+      "wuLiteral": "亥未亥"
+    },
+    {
+      "day": "辛酉",
+      "k": 11,
+      "jingyou": "丑酉酉",
+      "wuLiteral": "丑酉丑"
+    }
+  ],
+  "dragon": {
+    "positive": "亥子丑寅卯辰",
+    "negative": "酉申未午巳辰",
+    "common": "辰",
+    "reference": "戌",
+    "interpretation": "source lists both ending 辰; 魁/戌 not among the 12 listed entries; preserve overlap instead of forcing bijection"
+  },
+  "sum": {
+    "gateT": 4,
+    "gateH": 9,
+    "pairs": 9,
+    "opposite": 0,
+    "variantOpposite": 0,
+    "variantChanged": 3,
+    "fixedEvenMatches": 12,
+    "fixedOddMismatch": [
+      "巽",
+      "乾"
+    ],
+    "dayNightDirections": 76,
+    "dayNightPairs": 120,
+    "yiMatch": 0,
+    "guiMatch": 6,
+    "bieTailDifferent": 9
+  },
+  "checks": [
+    "frozen counts",
+    "moving gates distinct cardinalities",
+    "two electronic witnesses disagree at last group",
+    "not globally antipodal either reading",
+    "half-step boundary only distinguished on two odd addresses",
+    "fixed half circle direction flip count",
+    "day night selector changes direction 76 of 120",
+    "Jingyou confirms Yi exception Gui separate and Bieze tail difference",
+    "Dragon overlapping end and excluded reference"
+  ]
+}
