@@ -1,0 +1,983 @@
+{
+  "scope": "Symbolic animal labels only. Tibetan anchor rules from Tsheng Pa.8r and Table19. Chinese water-earth forward ring is a reconstructed candidate consistent with Wuxing Jingji anchors, not claim every Chinese text uses same ring. Four-role example used for mode stress test, not actual natal chart. No real calendar or personal prognoses.",
+  "stages": [
+    "dbugs-len",
+    "mngal-gnas",
+    "lus-rdzogs",
+    "btsas-pa",
+    "khrus-byed",
+    "gos-gyon",
+    "las-byed",
+    "dar-ba",
+    "gud-pa",
+    "na-ba",
+    "shi-ba",
+    "dur-zhugs"
+  ],
+  "cn": [
+    "受气",
+    "胎",
+    "养",
+    "长生",
+    "沐浴",
+    "冠带",
+    "临官",
+    "帝旺",
+    "衰",
+    "病",
+    "死",
+    "墓"
+  ],
+  "A": [
+    8,
+    11,
+    5,
+    2,
+    5
+  ],
+  "table": [
+    [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      0
+    ],
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      10,
+      11,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  ],
+  "weights": [
+    "OX",
+    "OX",
+    "O",
+    "OO",
+    "O",
+    "OOO",
+    "OO",
+    "OOO",
+    "XX",
+    "X",
+    "XX",
+    "X"
+  ],
+  "rows": [
+    {
+      "element": "木",
+      "branch": "子",
+      "k": 4,
+      "tib": "khrus-byed",
+      "cn": "沐浴",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "木",
+      "branch": "丑",
+      "k": 5,
+      "tib": "gos-gyon",
+      "cn": "冠带",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "木",
+      "branch": "寅",
+      "k": 6,
+      "tib": "las-byed",
+      "cn": "临官",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "木",
+      "branch": "卯",
+      "k": 7,
+      "tib": "dar-ba",
+      "cn": "帝旺",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "木",
+      "branch": "辰",
+      "k": 8,
+      "tib": "gud-pa",
+      "cn": "衰",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "木",
+      "branch": "巳",
+      "k": 9,
+      "tib": "na-ba",
+      "cn": "病",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "木",
+      "branch": "午",
+      "k": 10,
+      "tib": "shi-ba",
+      "cn": "死",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "木",
+      "branch": "未",
+      "k": 11,
+      "tib": "dur-zhugs",
+      "cn": "墓",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "木",
+      "branch": "申",
+      "k": 0,
+      "tib": "dbugs-len",
+      "cn": "受气",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "木",
+      "branch": "酉",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "木",
+      "branch": "戌",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "木",
+      "branch": "亥",
+      "k": 3,
+      "tib": "btsas-pa",
+      "cn": "长生",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "火",
+      "branch": "子",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "火",
+      "branch": "丑",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "火",
+      "branch": "寅",
+      "k": 3,
+      "tib": "btsas-pa",
+      "cn": "长生",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "火",
+      "branch": "卯",
+      "k": 4,
+      "tib": "khrus-byed",
+      "cn": "沐浴",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "火",
+      "branch": "辰",
+      "k": 5,
+      "tib": "gos-gyon",
+      "cn": "冠带",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "火",
+      "branch": "巳",
+      "k": 6,
+      "tib": "las-byed",
+      "cn": "临官",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "火",
+      "branch": "午",
+      "k": 7,
+      "tib": "dar-ba",
+      "cn": "帝旺",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "火",
+      "branch": "未",
+      "k": 8,
+      "tib": "gud-pa",
+      "cn": "衰",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "火",
+      "branch": "申",
+      "k": 9,
+      "tib": "na-ba",
+      "cn": "病",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "火",
+      "branch": "酉",
+      "k": 10,
+      "tib": "shi-ba",
+      "cn": "死",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "火",
+      "branch": "戌",
+      "k": 11,
+      "tib": "dur-zhugs",
+      "cn": "墓",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "火",
+      "branch": "亥",
+      "k": 0,
+      "tib": "dbugs-len",
+      "cn": "受气",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "土",
+      "branch": "子",
+      "k": 7,
+      "tib": "dar-ba",
+      "cn": "帝旺",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "土",
+      "branch": "丑",
+      "k": 8,
+      "tib": "gud-pa",
+      "cn": "衰",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "土",
+      "branch": "寅",
+      "k": 9,
+      "tib": "na-ba",
+      "cn": "病",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "土",
+      "branch": "卯",
+      "k": 10,
+      "tib": "shi-ba",
+      "cn": "死",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "土",
+      "branch": "辰",
+      "k": 11,
+      "tib": "dur-zhugs",
+      "cn": "墓",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "土",
+      "branch": "巳",
+      "k": 0,
+      "tib": "dbugs-len",
+      "cn": "受气",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "土",
+      "branch": "午",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "土",
+      "branch": "未",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "土",
+      "branch": "申",
+      "k": 3,
+      "tib": "btsas-pa",
+      "cn": "长生",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "土",
+      "branch": "酉",
+      "k": 4,
+      "tib": "khrus-byed",
+      "cn": "沐浴",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "土",
+      "branch": "戌",
+      "k": 5,
+      "tib": "gos-gyon",
+      "cn": "冠带",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "土",
+      "branch": "亥",
+      "k": 6,
+      "tib": "las-byed",
+      "cn": "临官",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "金",
+      "branch": "子",
+      "k": 10,
+      "tib": "shi-ba",
+      "cn": "死",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "金",
+      "branch": "丑",
+      "k": 11,
+      "tib": "dur-zhugs",
+      "cn": "墓",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "金",
+      "branch": "寅",
+      "k": 0,
+      "tib": "dbugs-len",
+      "cn": "受气",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "金",
+      "branch": "卯",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "金",
+      "branch": "辰",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "金",
+      "branch": "巳",
+      "k": 3,
+      "tib": "btsas-pa",
+      "cn": "长生",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "金",
+      "branch": "午",
+      "k": 4,
+      "tib": "khrus-byed",
+      "cn": "沐浴",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "金",
+      "branch": "未",
+      "k": 5,
+      "tib": "gos-gyon",
+      "cn": "冠带",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "金",
+      "branch": "申",
+      "k": 6,
+      "tib": "las-byed",
+      "cn": "临官",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "金",
+      "branch": "酉",
+      "k": 7,
+      "tib": "dar-ba",
+      "cn": "帝旺",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "金",
+      "branch": "戌",
+      "k": 8,
+      "tib": "gud-pa",
+      "cn": "衰",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "金",
+      "branch": "亥",
+      "k": 9,
+      "tib": "na-ba",
+      "cn": "病",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "水",
+      "branch": "子",
+      "k": 7,
+      "tib": "dar-ba",
+      "cn": "帝旺",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "水",
+      "branch": "丑",
+      "k": 8,
+      "tib": "gud-pa",
+      "cn": "衰",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "水",
+      "branch": "寅",
+      "k": 9,
+      "tib": "na-ba",
+      "cn": "病",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "水",
+      "branch": "卯",
+      "k": 10,
+      "tib": "shi-ba",
+      "cn": "死",
+      "good": false,
+      "peb": "XX"
+    },
+    {
+      "element": "水",
+      "branch": "辰",
+      "k": 11,
+      "tib": "dur-zhugs",
+      "cn": "墓",
+      "good": false,
+      "peb": "X"
+    },
+    {
+      "element": "水",
+      "branch": "巳",
+      "k": 0,
+      "tib": "dbugs-len",
+      "cn": "受气",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "水",
+      "branch": "午",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "水",
+      "branch": "未",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "水",
+      "branch": "申",
+      "k": 3,
+      "tib": "btsas-pa",
+      "cn": "长生",
+      "good": true,
+      "peb": "OO"
+    },
+    {
+      "element": "水",
+      "branch": "酉",
+      "k": 4,
+      "tib": "khrus-byed",
+      "cn": "沐浴",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "水",
+      "branch": "戌",
+      "k": 5,
+      "tib": "gos-gyon",
+      "cn": "冠带",
+      "good": true,
+      "peb": "OOO"
+    },
+    {
+      "element": "水",
+      "branch": "亥",
+      "k": 6,
+      "tib": "las-byed",
+      "cn": "临官",
+      "good": true,
+      "peb": "OO"
+    }
+  ],
+  "models": {
+    "ancientFour": 48,
+    "waterEarth": 60,
+    "fireEarth": 48,
+    "soilSi": 48,
+    "yinReverse": 0,
+    "soilMainMatch": 0,
+    "soilBurialRelocation": 1
+  },
+  "fixtures": [
+    {
+      "e": "木",
+      "b": "巳",
+      "k": 9,
+      "got": 9,
+      "match": true
+    },
+    {
+      "e": "土",
+      "b": "寅",
+      "k": 9,
+      "got": 9,
+      "match": true
+    },
+    {
+      "e": "土",
+      "b": "申",
+      "k": 3,
+      "got": 3,
+      "match": true
+    },
+    {
+      "e": "火",
+      "b": "午",
+      "k": 7,
+      "got": 7,
+      "match": true
+    },
+    {
+      "e": "土",
+      "b": "寅",
+      "k": 9,
+      "got": 9,
+      "match": true
+    },
+    {
+      "e": "金",
+      "b": "戌",
+      "k": 8,
+      "got": 8,
+      "match": true
+    },
+    {
+      "e": "水",
+      "b": "戌",
+      "k": 5,
+      "got": 5,
+      "match": true
+    },
+    {
+      "e": "金",
+      "b": "寅",
+      "k": 0,
+      "got": 0,
+      "match": true
+    }
+  ],
+  "ex": [
+    {
+      "mode": "生",
+      "e": "土",
+      "b": "申",
+      "p": "庚申",
+      "k": 3,
+      "match": true
+    },
+    {
+      "mode": "生",
+      "e": "水",
+      "b": "申",
+      "p": "戊申",
+      "k": 3,
+      "match": true
+    },
+    {
+      "mode": "生",
+      "e": "火",
+      "b": "寅",
+      "p": "甲寅",
+      "k": 3,
+      "match": true
+    },
+    {
+      "mode": "生",
+      "e": "金",
+      "b": "巳",
+      "p": "乙巳",
+      "k": 3,
+      "match": true
+    },
+    {
+      "mode": "生",
+      "e": "木",
+      "b": "亥",
+      "p": "辛亥",
+      "k": 3,
+      "match": true
+    },
+    {
+      "mode": "死",
+      "e": "水",
+      "b": "卯",
+      "p": "癸卯",
+      "k": 10,
+      "match": true
+    },
+    {
+      "mode": "死",
+      "e": "土",
+      "b": "卯",
+      "p": "丁卯",
+      "k": 10,
+      "match": true
+    },
+    {
+      "mode": "死",
+      "e": "木",
+      "b": "午",
+      "p": "丙午",
+      "k": 10,
+      "match": true
+    },
+    {
+      "mode": "死",
+      "e": "金",
+      "b": "子",
+      "p": "庚子",
+      "k": 10,
+      "match": true
+    },
+    {
+      "mode": "死",
+      "e": "火",
+      "b": "酉",
+      "p": "辛酉",
+      "k": 10,
+      "match": true
+    }
+  ],
+  "modes": {
+    "separate": [
+      {
+        "e": "木",
+        "b": "巳",
+        "k": 9,
+        "good": false,
+        "peb": "X"
+      },
+      {
+        "e": "土",
+        "b": "寅",
+        "k": 9,
+        "good": false,
+        "peb": "X"
+      },
+      {
+        "e": "土",
+        "b": "申",
+        "k": 3,
+        "good": true,
+        "peb": "OO"
+      },
+      {
+        "e": "火",
+        "b": "午",
+        "k": 7,
+        "good": true,
+        "peb": "OOO"
+      }
+    ],
+    "allYear": [
+      {
+        "e": "木",
+        "b": "巳",
+        "k": 9,
+        "good": false,
+        "peb": "X"
+      },
+      {
+        "e": "土",
+        "b": "巳",
+        "k": 0,
+        "good": false,
+        "peb": "OX"
+      },
+      {
+        "e": "土",
+        "b": "巳",
+        "k": 0,
+        "good": false,
+        "peb": "OX"
+      },
+      {
+        "e": "火",
+        "b": "巳",
+        "k": 6,
+        "good": true,
+        "peb": "OO"
+      }
+    ]
+  },
+  "changed": [
+    {
+      "element": "木",
+      "branch": "酉",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "木",
+      "branch": "戌",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "火",
+      "branch": "子",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "火",
+      "branch": "丑",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "土",
+      "branch": "午",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "土",
+      "branch": "未",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "金",
+      "branch": "卯",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "金",
+      "branch": "辰",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    },
+    {
+      "element": "水",
+      "branch": "午",
+      "k": 1,
+      "tib": "mngal-gnas",
+      "cn": "胎",
+      "good": false,
+      "peb": "OX"
+    },
+    {
+      "element": "水",
+      "branch": "未",
+      "k": 2,
+      "tib": "lus-rdzogs",
+      "cn": "养",
+      "good": true,
+      "peb": "O"
+    }
+  ],
+  "oldWeightSensitivity": 4230,
+  "checks": {
+    "table60": true,
+    "birth": true,
+    "fireEarth": true,
+    "siEarth": true,
+    "reverse": true,
+    "soil": true,
+    "fixtures": true,
+    "exceptionAnchors": true,
+    "sixEach": true,
+    "correction": true,
+    "modeDifference": true
+  }
+}
