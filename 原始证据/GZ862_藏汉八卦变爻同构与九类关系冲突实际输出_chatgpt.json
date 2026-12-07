@@ -1,0 +1,1449 @@
+{
+  "scope": "Modern Tibetan eight-direction geomancy table (63 readable cells; one predicted), Qing dayounian GZ328 reused. Dorje glossary-derived Rangjung Yeshe list is separately multi-labelled; no context erasure, no assertion of full historical identity.",
+  "B": {
+    "坤": 0,
+    "震": 1,
+    "坎": 2,
+    "兑": 3,
+    "艮": 4,
+    "离": 5,
+    "巽": 6,
+    "乾": 7
+  },
+  "rows": {
+    "离": "坎震巽离艮兑乾坤",
+    "坤": "乾艮兑坤震巽坎离",
+    "兑": "艮乾坤兑坎离震巽",
+    "乾": "坤兑艮乾巽震离坎",
+    "坎": "离巽震坎兑艮坤乾",
+    "艮": "兑坤乾艮离坎巽震",
+    "震": "巽离坎震坤乾兑艮",
+    "巽": "震坎离巽乾坤艮"
+  },
+  "m": [
+    7,
+    4,
+    3,
+    0,
+    1,
+    6,
+    2,
+    5
+  ],
+  "labels": [
+    "天医",
+    "养命",
+    "增荣",
+    "招福",
+    "损害",
+    "五魔",
+    "截魔",
+    "损身"
+  ],
+  "cells": [
+    {
+      "a": "离",
+      "b": "坎",
+      "rank": 1,
+      "mask": 7,
+      "expectedMask": 7,
+      "match": true
+    },
+    {
+      "a": "离",
+      "b": "震",
+      "rank": 2,
+      "mask": 4,
+      "expectedMask": 4,
+      "match": true
+    },
+    {
+      "a": "离",
+      "b": "巽",
+      "rank": 3,
+      "mask": 3,
+      "expectedMask": 3,
+      "match": true
+    },
+    {
+      "a": "离",
+      "b": "离",
+      "rank": 4,
+      "mask": 0,
+      "expectedMask": 0,
+      "match": true
+    },
+    {
+      "a": "离",
+      "b": "艮",
+      "rank": 5,
+      "mask": 1,
+      "expectedMask": 1,
+      "match": true
+    },
+    {
+      "a": "离",
+      "b": "兑",
+      "rank": 6,
+      "mask": 6,
+      "expectedMask": 6,
+      "match": true
+    },
+    {
+      "a": "离",
+      "b": "乾",
+      "rank": 7,
+      "mask": 2,
+      "expectedMask": 2,
+      "match": true
+    },
+    {
+      "a": "离",
+      "b": "坤",
+      "rank": 8,
+      "mask": 5,
+      "expectedMask": 5,
+      "match": true
+    },
+    {
+      "a": "坤",
+      "b": "乾",
+      "rank": 1,
+      "mask": 7,
+      "expectedMask": 7,
+      "match": true
+    },
+    {
+      "a": "坤",
+      "b": "艮",
+      "rank": 2,
+      "mask": 4,
+      "expectedMask": 4,
+      "match": true
+    },
+    {
+      "a": "坤",
+      "b": "兑",
+      "rank": 3,
+      "mask": 3,
+      "expectedMask": 3,
+      "match": true
+    },
+    {
+      "a": "坤",
+      "b": "坤",
+      "rank": 4,
+      "mask": 0,
+      "expectedMask": 0,
+      "match": true
+    },
+    {
+      "a": "坤",
+      "b": "震",
+      "rank": 5,
+      "mask": 1,
+      "expectedMask": 1,
+      "match": true
+    },
+    {
+      "a": "坤",
+      "b": "巽",
+      "rank": 6,
+      "mask": 6,
+      "expectedMask": 6,
+      "match": true
+    },
+    {
+      "a": "坤",
+      "b": "坎",
+      "rank": 7,
+      "mask": 2,
+      "expectedMask": 2,
+      "match": true
+    },
+    {
+      "a": "坤",
+      "b": "离",
+      "rank": 8,
+      "mask": 5,
+      "expectedMask": 5,
+      "match": true
+    },
+    {
+      "a": "兑",
+      "b": "艮",
+      "rank": 1,
+      "mask": 7,
+      "expectedMask": 7,
+      "match": true
+    },
+    {
+      "a": "兑",
+      "b": "乾",
+      "rank": 2,
+      "mask": 4,
+      "expectedMask": 4,
+      "match": true
+    },
+    {
+      "a": "兑",
+      "b": "坤",
+      "rank": 3,
+      "mask": 3,
+      "expectedMask": 3,
+      "match": true
+    },
+    {
+      "a": "兑",
+      "b": "兑",
+      "rank": 4,
+      "mask": 0,
+      "expectedMask": 0,
+      "match": true
+    },
+    {
+      "a": "兑",
+      "b": "坎",
+      "rank": 5,
+      "mask": 1,
+      "expectedMask": 1,
+      "match": true
+    },
+    {
+      "a": "兑",
+      "b": "离",
+      "rank": 6,
+      "mask": 6,
+      "expectedMask": 6,
+      "match": true
+    },
+    {
+      "a": "兑",
+      "b": "震",
+      "rank": 7,
+      "mask": 2,
+      "expectedMask": 2,
+      "match": true
+    },
+    {
+      "a": "兑",
+      "b": "巽",
+      "rank": 8,
+      "mask": 5,
+      "expectedMask": 5,
+      "match": true
+    },
+    {
+      "a": "乾",
+      "b": "坤",
+      "rank": 1,
+      "mask": 7,
+      "expectedMask": 7,
+      "match": true
+    },
+    {
+      "a": "乾",
+      "b": "兑",
+      "rank": 2,
+      "mask": 4,
+      "expectedMask": 4,
+      "match": true
+    },
+    {
+      "a": "乾",
+      "b": "艮",
+      "rank": 3,
+      "mask": 3,
+      "expectedMask": 3,
+      "match": true
+    },
+    {
+      "a": "乾",
+      "b": "乾",
+      "rank": 4,
+      "mask": 0,
+      "expectedMask": 0,
+      "match": true
+    },
+    {
+      "a": "乾",
+      "b": "巽",
+      "rank": 5,
+      "mask": 1,
+      "expectedMask": 1,
+      "match": true
+    },
+    {
+      "a": "乾",
+      "b": "震",
+      "rank": 6,
+      "mask": 6,
+      "expectedMask": 6,
+      "match": true
+    },
+    {
+      "a": "乾",
+      "b": "离",
+      "rank": 7,
+      "mask": 2,
+      "expectedMask": 2,
+      "match": true
+    },
+    {
+      "a": "乾",
+      "b": "坎",
+      "rank": 8,
+      "mask": 5,
+      "expectedMask": 5,
+      "match": true
+    },
+    {
+      "a": "坎",
+      "b": "离",
+      "rank": 1,
+      "mask": 7,
+      "expectedMask": 7,
+      "match": true
+    },
+    {
+      "a": "坎",
+      "b": "巽",
+      "rank": 2,
+      "mask": 4,
+      "expectedMask": 4,
+      "match": true
+    },
+    {
+      "a": "坎",
+      "b": "震",
+      "rank": 3,
+      "mask": 3,
+      "expectedMask": 3,
+      "match": true
+    },
+    {
+      "a": "坎",
+      "b": "坎",
+      "rank": 4,
+      "mask": 0,
+      "expectedMask": 0,
+      "match": true
+    },
+    {
+      "a": "坎",
+      "b": "兑",
+      "rank": 5,
+      "mask": 1,
+      "expectedMask": 1,
+      "match": true
+    },
+    {
+      "a": "坎",
+      "b": "艮",
+      "rank": 6,
+      "mask": 6,
+      "expectedMask": 6,
+      "match": true
+    },
+    {
+      "a": "坎",
+      "b": "坤",
+      "rank": 7,
+      "mask": 2,
+      "expectedMask": 2,
+      "match": true
+    },
+    {
+      "a": "坎",
+      "b": "乾",
+      "rank": 8,
+      "mask": 5,
+      "expectedMask": 5,
+      "match": true
+    },
+    {
+      "a": "艮",
+      "b": "兑",
+      "rank": 1,
+      "mask": 7,
+      "expectedMask": 7,
+      "match": true
+    },
+    {
+      "a": "艮",
+      "b": "坤",
+      "rank": 2,
+      "mask": 4,
+      "expectedMask": 4,
+      "match": true
+    },
+    {
+      "a": "艮",
+      "b": "乾",
+      "rank": 3,
+      "mask": 3,
+      "expectedMask": 3,
+      "match": true
+    },
+    {
+      "a": "艮",
+      "b": "艮",
+      "rank": 4,
+      "mask": 0,
+      "expectedMask": 0,
+      "match": true
+    },
+    {
+      "a": "艮",
+      "b": "离",
+      "rank": 5,
+      "mask": 1,
+      "expectedMask": 1,
+      "match": true
+    },
+    {
+      "a": "艮",
+      "b": "坎",
+      "rank": 6,
+      "mask": 6,
+      "expectedMask": 6,
+      "match": true
+    },
+    {
+      "a": "艮",
+      "b": "巽",
+      "rank": 7,
+      "mask": 2,
+      "expectedMask": 2,
+      "match": true
+    },
+    {
+      "a": "艮",
+      "b": "震",
+      "rank": 8,
+      "mask": 5,
+      "expectedMask": 5,
+      "match": true
+    },
+    {
+      "a": "震",
+      "b": "巽",
+      "rank": 1,
+      "mask": 7,
+      "expectedMask": 7,
+      "match": true
+    },
+    {
+      "a": "震",
+      "b": "离",
+      "rank": 2,
+      "mask": 4,
+      "expectedMask": 4,
+      "match": true
+    },
+    {
+      "a": "震",
+      "b": "坎",
+      "rank": 3,
+      "mask": 3,
+      "expectedMask": 3,
+      "match": true
+    },
+    {
+      "a": "震",
+      "b": "震",
+      "rank": 4,
+      "mask": 0,
+      "expectedMask": 0,
+      "match": true
+    },
+    {
+      "a": "震",
+      "b": "坤",
+      "rank": 5,
+      "mask": 1,
+      "expectedMask": 1,
+      "match": true
+    },
+    {
+      "a": "震",
+      "b": "乾",
+      "rank": 6,
+      "mask": 6,
+      "expectedMask": 6,
+      "match": true
+    },
+    {
+      "a": "震",
+      "b": "兑",
+      "rank": 7,
+      "mask": 2,
+      "expectedMask": 2,
+      "match": true
+    },
+    {
+      "a": "震",
+      "b": "艮",
+      "rank": 8,
+      "mask": 5,
+      "expectedMask": 5,
+      "match": true
+    },
+    {
+      "a": "巽",
+      "b": "震",
+      "rank": 1,
+      "mask": 7,
+      "expectedMask": 7,
+      "match": true
+    },
+    {
+      "a": "巽",
+      "b": "坎",
+      "rank": 2,
+      "mask": 4,
+      "expectedMask": 4,
+      "match": true
+    },
+    {
+      "a": "巽",
+      "b": "离",
+      "rank": 3,
+      "mask": 3,
+      "expectedMask": 3,
+      "match": true
+    },
+    {
+      "a": "巽",
+      "b": "巽",
+      "rank": 4,
+      "mask": 0,
+      "expectedMask": 0,
+      "match": true
+    },
+    {
+      "a": "巽",
+      "b": "乾",
+      "rank": 5,
+      "mask": 1,
+      "expectedMask": 1,
+      "match": true
+    },
+    {
+      "a": "巽",
+      "b": "坤",
+      "rank": 6,
+      "mask": 6,
+      "expectedMask": 6,
+      "match": true
+    },
+    {
+      "a": "巽",
+      "b": "艮",
+      "rank": 7,
+      "mask": 2,
+      "expectedMask": 2,
+      "match": true
+    }
+  ],
+  "missing": {
+    "a": "巽",
+    "b": "兑",
+    "rank": 8,
+    "mask": 5,
+    "source": "predicted only; end of printed/OCR line is truncated"
+  },
+  "cnGood": [
+    0,
+    3,
+    4,
+    7
+  ],
+  "tbGood": [
+    7,
+    4,
+    3,
+    0
+  ],
+  "east": [
+    "离",
+    "震",
+    "巽",
+    "坎"
+  ],
+  "west": [
+    "乾",
+    "兑",
+    "艮",
+    "坤"
+  ],
+  "pairs": [
+    {
+      "a": "坤",
+      "b": "坤",
+      "mask": 0,
+      "cn": "伏位",
+      "tb": "招福",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "坤",
+      "b": "震",
+      "mask": 1,
+      "cn": "祸害",
+      "tb": "损害",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "坤",
+      "b": "坎",
+      "mask": 2,
+      "cn": "绝命",
+      "tb": "截魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "坤",
+      "b": "兑",
+      "mask": 3,
+      "cn": "天医",
+      "tb": "增荣",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "坤",
+      "b": "艮",
+      "mask": 4,
+      "cn": "生气",
+      "tb": "养命",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "坤",
+      "b": "离",
+      "mask": 5,
+      "cn": "六煞",
+      "tb": "损身",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "坤",
+      "b": "巽",
+      "mask": 6,
+      "cn": "五鬼",
+      "tb": "五魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "坤",
+      "b": "乾",
+      "mask": 7,
+      "cn": "延年",
+      "tb": "天医",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "震",
+      "b": "坤",
+      "mask": 1,
+      "cn": "祸害",
+      "tb": "损害",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "震",
+      "b": "震",
+      "mask": 0,
+      "cn": "伏位",
+      "tb": "招福",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "震",
+      "b": "坎",
+      "mask": 3,
+      "cn": "天医",
+      "tb": "增荣",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "震",
+      "b": "兑",
+      "mask": 2,
+      "cn": "绝命",
+      "tb": "截魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "震",
+      "b": "艮",
+      "mask": 5,
+      "cn": "六煞",
+      "tb": "损身",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "震",
+      "b": "离",
+      "mask": 4,
+      "cn": "生气",
+      "tb": "养命",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "震",
+      "b": "巽",
+      "mask": 7,
+      "cn": "延年",
+      "tb": "天医",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "震",
+      "b": "乾",
+      "mask": 6,
+      "cn": "五鬼",
+      "tb": "五魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "坎",
+      "b": "坤",
+      "mask": 2,
+      "cn": "绝命",
+      "tb": "截魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "坎",
+      "b": "震",
+      "mask": 3,
+      "cn": "天医",
+      "tb": "增荣",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "坎",
+      "b": "坎",
+      "mask": 0,
+      "cn": "伏位",
+      "tb": "招福",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "坎",
+      "b": "兑",
+      "mask": 1,
+      "cn": "祸害",
+      "tb": "损害",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "坎",
+      "b": "艮",
+      "mask": 6,
+      "cn": "五鬼",
+      "tb": "五魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "坎",
+      "b": "离",
+      "mask": 7,
+      "cn": "延年",
+      "tb": "天医",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "坎",
+      "b": "巽",
+      "mask": 4,
+      "cn": "生气",
+      "tb": "养命",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "坎",
+      "b": "乾",
+      "mask": 5,
+      "cn": "六煞",
+      "tb": "损身",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "兑",
+      "b": "坤",
+      "mask": 3,
+      "cn": "天医",
+      "tb": "增荣",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "兑",
+      "b": "震",
+      "mask": 2,
+      "cn": "绝命",
+      "tb": "截魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "兑",
+      "b": "坎",
+      "mask": 1,
+      "cn": "祸害",
+      "tb": "损害",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "兑",
+      "b": "兑",
+      "mask": 0,
+      "cn": "伏位",
+      "tb": "招福",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "兑",
+      "b": "艮",
+      "mask": 7,
+      "cn": "延年",
+      "tb": "天医",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "兑",
+      "b": "离",
+      "mask": 6,
+      "cn": "五鬼",
+      "tb": "五魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "兑",
+      "b": "巽",
+      "mask": 5,
+      "cn": "六煞",
+      "tb": "损身",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "兑",
+      "b": "乾",
+      "mask": 4,
+      "cn": "生气",
+      "tb": "养命",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "艮",
+      "b": "坤",
+      "mask": 4,
+      "cn": "生气",
+      "tb": "养命",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "艮",
+      "b": "震",
+      "mask": 5,
+      "cn": "六煞",
+      "tb": "损身",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "艮",
+      "b": "坎",
+      "mask": 6,
+      "cn": "五鬼",
+      "tb": "五魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "艮",
+      "b": "兑",
+      "mask": 7,
+      "cn": "延年",
+      "tb": "天医",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "艮",
+      "b": "艮",
+      "mask": 0,
+      "cn": "伏位",
+      "tb": "招福",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "艮",
+      "b": "离",
+      "mask": 1,
+      "cn": "祸害",
+      "tb": "损害",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "艮",
+      "b": "巽",
+      "mask": 2,
+      "cn": "绝命",
+      "tb": "截魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "艮",
+      "b": "乾",
+      "mask": 3,
+      "cn": "天医",
+      "tb": "增荣",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "离",
+      "b": "坤",
+      "mask": 5,
+      "cn": "六煞",
+      "tb": "损身",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "离",
+      "b": "震",
+      "mask": 4,
+      "cn": "生气",
+      "tb": "养命",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "离",
+      "b": "坎",
+      "mask": 7,
+      "cn": "延年",
+      "tb": "天医",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "离",
+      "b": "兑",
+      "mask": 6,
+      "cn": "五鬼",
+      "tb": "五魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "离",
+      "b": "艮",
+      "mask": 1,
+      "cn": "祸害",
+      "tb": "损害",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "离",
+      "b": "离",
+      "mask": 0,
+      "cn": "伏位",
+      "tb": "招福",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "离",
+      "b": "巽",
+      "mask": 3,
+      "cn": "天医",
+      "tb": "增荣",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "离",
+      "b": "乾",
+      "mask": 2,
+      "cn": "绝命",
+      "tb": "截魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "巽",
+      "b": "坤",
+      "mask": 6,
+      "cn": "五鬼",
+      "tb": "五魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "巽",
+      "b": "震",
+      "mask": 7,
+      "cn": "延年",
+      "tb": "天医",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "巽",
+      "b": "坎",
+      "mask": 4,
+      "cn": "生气",
+      "tb": "养命",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "巽",
+      "b": "兑",
+      "mask": 5,
+      "cn": "六煞",
+      "tb": "损身",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "巽",
+      "b": "艮",
+      "mask": 2,
+      "cn": "绝命",
+      "tb": "截魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "巽",
+      "b": "离",
+      "mask": 3,
+      "cn": "天医",
+      "tb": "增荣",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "巽",
+      "b": "巽",
+      "mask": 0,
+      "cn": "伏位",
+      "tb": "招福",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "巽",
+      "b": "乾",
+      "mask": 1,
+      "cn": "祸害",
+      "tb": "损害",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "乾",
+      "b": "坤",
+      "mask": 7,
+      "cn": "延年",
+      "tb": "天医",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "乾",
+      "b": "震",
+      "mask": 6,
+      "cn": "五鬼",
+      "tb": "五魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "乾",
+      "b": "坎",
+      "mask": 5,
+      "cn": "六煞",
+      "tb": "损身",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "乾",
+      "b": "兑",
+      "mask": 4,
+      "cn": "生气",
+      "tb": "养命",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "乾",
+      "b": "艮",
+      "mask": 3,
+      "cn": "天医",
+      "tb": "增荣",
+      "cnGood": true,
+      "tbGood": true
+    },
+    {
+      "a": "乾",
+      "b": "离",
+      "mask": 2,
+      "cn": "绝命",
+      "tb": "截魔",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "乾",
+      "b": "巽",
+      "mask": 1,
+      "cn": "祸害",
+      "tb": "损害",
+      "cnGood": false,
+      "tbGood": false
+    },
+    {
+      "a": "乾",
+      "b": "乾",
+      "mask": 0,
+      "cn": "伏位",
+      "tb": "招福",
+      "cnGood": true,
+      "tbGood": true
+    }
+  ],
+  "dict": [
+    {
+      "c": "天医",
+      "p": "离坎",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "c": "天医",
+      "p": "乾坤",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "c": "天医",
+      "p": "兑艮",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "c": "天医",
+      "p": "震巽",
+      "rank": 1,
+      "mask": 7,
+      "match": true
+    },
+    {
+      "c": "养命",
+      "p": "离震",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "c": "养命",
+      "p": "坎巽",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "c": "养命",
+      "p": "兑乾",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "c": "养命",
+      "p": "艮坤",
+      "rank": 2,
+      "mask": 4,
+      "match": true
+    },
+    {
+      "c": "增荣",
+      "p": "巽离",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "c": "增荣",
+      "p": "坤兑",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "c": "增荣",
+      "p": "艮乾",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "c": "增荣",
+      "p": "坎震",
+      "rank": 3,
+      "mask": 3,
+      "match": true
+    },
+    {
+      "c": "招福",
+      "p": "兑离",
+      "rank": 4,
+      "mask": 6,
+      "match": false
+    },
+    {
+      "c": "招福",
+      "p": "乾艮",
+      "rank": 4,
+      "mask": 3,
+      "match": false
+    },
+    {
+      "c": "中福",
+      "p": "坤坎",
+      "rank": 0,
+      "mask": 2,
+      "match": false
+    },
+    {
+      "c": "中福",
+      "p": "震巽",
+      "rank": 0,
+      "mask": 7,
+      "match": false
+    },
+    {
+      "c": "损害",
+      "p": "离艮",
+      "rank": 5,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "c": "损害",
+      "p": "巽乾",
+      "rank": 5,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "c": "损害",
+      "p": "兑坎",
+      "rank": 5,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "c": "损害",
+      "p": "震坤",
+      "rank": 5,
+      "mask": 1,
+      "match": true
+    },
+    {
+      "c": "五魔",
+      "p": "兑离",
+      "rank": 6,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "c": "五魔",
+      "p": "坤巽",
+      "rank": 6,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "c": "五魔",
+      "p": "乾震",
+      "rank": 6,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "c": "五魔",
+      "p": "艮坎",
+      "rank": 6,
+      "mask": 6,
+      "match": true
+    },
+    {
+      "c": "截魔",
+      "p": "离乾",
+      "rank": 7,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "c": "截魔",
+      "p": "兑震",
+      "rank": 7,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "c": "截魔",
+      "p": "坤坎",
+      "rank": 7,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "c": "截魔",
+      "p": "艮巽",
+      "rank": 7,
+      "mask": 2,
+      "match": true
+    },
+    {
+      "c": "损身",
+      "p": "乾坎",
+      "rank": 8,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "c": "损身",
+      "p": "离坤",
+      "rank": 8,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "c": "损身",
+      "p": "巽兑",
+      "rank": 8,
+      "mask": 5,
+      "match": true
+    },
+    {
+      "c": "损身",
+      "p": "震艮",
+      "rank": 8,
+      "mask": 5,
+      "match": true
+    }
+  ],
+  "duplicates": [
+    [
+      "巽震",
+      [
+        "天医",
+        "中福"
+      ]
+    ],
+    [
+      "乾艮",
+      [
+        "增荣",
+        "招福"
+      ]
+    ],
+    [
+      "兑离",
+      [
+        "招福",
+        "五魔"
+      ]
+    ],
+    [
+      "坎坤",
+      [
+        "中福",
+        "截魔"
+      ]
+    ]
+  ],
+  "axes": [
+    {
+      "p": "离坎",
+      "mask": 7,
+      "rank": 1
+    },
+    {
+      "p": "坤艮",
+      "mask": 4,
+      "rank": 2
+    },
+    {
+      "p": "兑震",
+      "mask": 2,
+      "rank": 7
+    },
+    {
+      "p": "乾巽",
+      "mask": 1,
+      "rank": 5
+    }
+  ],
+  "checks": {
+    "reuseOldMasks": true,
+    "readable63": true,
+    "missingOnlyOne": true,
+    "maskBijection": true,
+    "allSign64": true,
+    "kernel": true,
+    "twoGroups": true,
+    "dict32": true,
+    "dictOverlap": true,
+    "dictNotFunction": true,
+    "axesMixed": true
+  }
+}
