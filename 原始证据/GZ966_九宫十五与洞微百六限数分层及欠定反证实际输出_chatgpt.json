@@ -1,0 +1,171 @@
+{
+  "round": "GZ966",
+  "scope": "Numerals and typed units. Ordered positive half-year vectors are deliberately relaxed formal alternatives, not historically admissible limit tables. No prediction, calendar, or source genealogy inferred. Initial assertion of three rises failed; corrected to four.",
+  "rows": [
+    {
+      "name": "命",
+      "years": 15,
+      "halfYears": 30,
+      "otherSource": null,
+      "numeralDeficit": 0
+    },
+    {
+      "name": "相貌",
+      "years": 10,
+      "halfYears": 20,
+      "otherSource": 10,
+      "numeralDeficit": 5
+    },
+    {
+      "name": "福德",
+      "years": 11,
+      "halfYears": 22,
+      "otherSource": 11,
+      "numeralDeficit": 4
+    },
+    {
+      "name": "官禄",
+      "years": 15,
+      "halfYears": 30,
+      "otherSource": 15,
+      "numeralDeficit": 0
+    },
+    {
+      "name": "迁移",
+      "years": 8,
+      "halfYears": 16,
+      "otherSource": 8,
+      "numeralDeficit": 7
+    },
+    {
+      "name": "疾厄",
+      "years": 7,
+      "halfYears": 14,
+      "otherSource": 7,
+      "numeralDeficit": 8
+    },
+    {
+      "name": "妻妾",
+      "years": 11,
+      "halfYears": 22,
+      "otherSource": 11,
+      "numeralDeficit": 4
+    },
+    {
+      "name": "奴仆",
+      "years": 4.5,
+      "halfYears": 9,
+      "otherSource": 4.5,
+      "numeralDeficit": 10.5
+    },
+    {
+      "name": "子孙",
+      "years": 4.5,
+      "halfYears": 9,
+      "otherSource": 4.5,
+      "numeralDeficit": 10.5
+    },
+    {
+      "name": "田宅",
+      "years": 4.5,
+      "halfYears": 9,
+      "otherSource": 4.5,
+      "numeralDeficit": 10.5
+    },
+    {
+      "name": "兄弟",
+      "years": 5,
+      "halfYears": 10,
+      "otherSource": 5,
+      "numeralDeficit": 10
+    },
+    {
+      "name": "财帛",
+      "years": 5,
+      "halfYears": 10,
+      "otherSource": 5,
+      "numeralDeficit": 10
+    }
+  ],
+  "sumHalfYears": 201,
+  "totalYears": 100.5,
+  "max": [
+    "命",
+    "官禄"
+  ],
+  "rise": [
+    {
+      "from": "相貌",
+      "to": "福德",
+      "a": 10,
+      "b": 11
+    },
+    {
+      "from": "福德",
+      "to": "官禄",
+      "a": 11,
+      "b": 15
+    },
+    {
+      "from": "疾厄",
+      "to": "妻妾",
+      "a": 7,
+      "b": 11
+    },
+    {
+      "from": "田宅",
+      "to": "兄弟",
+      "a": 4.5,
+      "b": 5
+    }
+  ],
+  "candidateCounts": {
+    "first15OthersBelow15": "169206159780933",
+    "firstAndOffice15OthersBelow15": "5916227282670"
+  },
+  "witness": [
+    30,
+    21,
+    21,
+    30,
+    16,
+    14,
+    22,
+    9,
+    9,
+    9,
+    10,
+    10
+  ],
+  "symbolic": {
+    "generativeSum": 15,
+    "magicConstant": 15,
+    "dayNumeral": 180,
+    "halfYearNominal": 180,
+    "sexSum": 15,
+    "physiologyNumerals": [
+      16,
+      14
+    ],
+    "limitYears": 100.5,
+    "meanLimitYears": 8.375
+  },
+  "deficitNumeralOnly": 79.5,
+  "assertions": [
+    "sum201half",
+    "100point5",
+    "elevenParallel",
+    "two15",
+    "later15Counterexample",
+    "fude11",
+    "fourRises",
+    "numeralDeficit",
+    "180Nominal",
+    "physiology16and14",
+    "uniformScalingNotVector",
+    "manyFirstOnly",
+    "manyTwoMax",
+    "sameTotalAlternate",
+    "alternateOtherUnder15"
+  ]
+}
