@@ -1,0 +1,683 @@
+{
+  "scope": "Textual outputs: complements inferred only under stem conservation; duplicate stem identity unresolved unless narrative specifies; no historical dates, no actual prediction. Rotation comparison only uniform address shift of stem tokens, not all Liuren structures.",
+  "rows": [
+    {
+      "kind": "swap",
+      "x": [
+        "甲子",
+        "庚午"
+      ],
+      "y": [
+        "庚子",
+        "甲午"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 1,
+      "permutations": [
+        [
+          1,
+          0
+        ]
+      ],
+      "monthBefore": null,
+      "monthAfter": null,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "金",
+        "土"
+      ],
+      "nayinAfter": [
+        "土",
+        "金"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "被克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "克"
+        }
+      ]
+    },
+    {
+      "kind": "swap",
+      "x": [
+        "壬子",
+        "丙午"
+      ],
+      "y": [
+        "丙子",
+        "壬午"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 1,
+      "permutations": [
+        [
+          1,
+          0
+        ]
+      ],
+      "monthBefore": null,
+      "monthAfter": null,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "木",
+        "水"
+      ],
+      "nayinAfter": [
+        "水",
+        "木"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "被克"
+        }
+      ]
+    },
+    {
+      "kind": "complement inferred",
+      "x": [
+        "庚午",
+        "丙子"
+      ],
+      "y": [
+        "丙午",
+        "庚子"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 1,
+      "permutations": [
+        [
+          1,
+          0
+        ]
+      ],
+      "monthBefore": null,
+      "monthAfter": null,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "土",
+        "水"
+      ],
+      "nayinAfter": [
+        "水",
+        "土"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "被克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "克"
+        }
+      ]
+    },
+    {
+      "kind": "complement inferred",
+      "x": [
+        "癸亥",
+        "丁巳"
+      ],
+      "y": [
+        "丁亥",
+        "癸巳"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 1,
+      "permutations": [
+        [
+          1,
+          0
+        ]
+      ],
+      "monthBefore": null,
+      "monthAfter": null,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "水",
+        "土"
+      ],
+      "nayinAfter": [
+        "土",
+        "水"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "被克"
+        }
+      ]
+    },
+    {
+      "kind": "explicit exception",
+      "x": [
+        "丁酉",
+        "癸卯"
+      ],
+      "y": [
+        "丁酉",
+        "癸卯"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 1,
+      "permutations": [
+        [
+          0,
+          1
+        ]
+      ],
+      "monthBefore": null,
+      "monthAfter": null,
+      "hourBefore": true,
+      "hourAfter": true,
+      "nayinBefore": [
+        "火",
+        "金"
+      ],
+      "nayinAfter": [
+        "火",
+        "金"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "被克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "被克"
+        }
+      ]
+    },
+    {
+      "kind": "duplicate ambiguous",
+      "x": [
+        "己巳",
+        "癸酉",
+        "丁卯",
+        "癸卯"
+      ],
+      "y": [
+        "己巳",
+        "丁酉",
+        "癸卯",
+        "癸卯"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 2,
+      "permutations": [
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "monthBefore": true,
+      "monthAfter": false,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "木",
+        "金",
+        "火",
+        "金"
+      ],
+      "nayinAfter": [
+        "木",
+        "火",
+        "金",
+        "金"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 1,
+          "j": 2,
+          "clash": true,
+          "rel": "克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 1,
+          "j": 2,
+          "clash": true,
+          "rel": "被克"
+        },
+        {
+          "i": 1,
+          "j": 3,
+          "clash": true,
+          "rel": "被克"
+        }
+      ]
+    },
+    {
+      "kind": "swap",
+      "x": [
+        "甲午",
+        "甲戌",
+        "戊辰",
+        "壬子"
+      ],
+      "y": [
+        "甲午",
+        "甲戌",
+        "壬辰",
+        "戊子"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 2,
+      "permutations": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "monthBefore": true,
+      "monthAfter": true,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "金",
+        "火",
+        "木",
+        "木"
+      ],
+      "nayinAfter": [
+        "金",
+        "火",
+        "水",
+        "火"
+      ],
+      "nayinMultisetSame": false,
+      "clashControl": [
+        {
+          "i": 1,
+          "j": 2,
+          "clash": true,
+          "rel": "克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 0,
+          "j": 3,
+          "clash": true,
+          "rel": "克"
+        }
+      ]
+    },
+    {
+      "kind": "cycle3",
+      "x": [
+        "丙子",
+        "丙申",
+        "庚辰",
+        "壬午"
+      ],
+      "y": [
+        "壬子",
+        "丙申",
+        "丙辰",
+        "庚午"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 2,
+      "permutations": [
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ]
+      ],
+      "monthBefore": true,
+      "monthAfter": false,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "水",
+        "火",
+        "金",
+        "木"
+      ],
+      "nayinAfter": [
+        "木",
+        "火",
+        "土",
+        "土"
+      ],
+      "nayinMultisetSame": false,
+      "clashControl": [
+        {
+          "i": 0,
+          "j": 3,
+          "clash": true,
+          "rel": "被克"
+        }
+      ],
+      "afterClashControl": []
+    },
+    {
+      "kind": "swap",
+      "x": [
+        "乙亥",
+        "戊子",
+        "壬午",
+        "戊申"
+      ],
+      "y": [
+        "乙亥",
+        "壬子",
+        "戊午",
+        "戊申"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 2,
+      "permutations": [
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "monthBefore": true,
+      "monthAfter": false,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "火",
+        "火",
+        "木",
+        "土"
+      ],
+      "nayinAfter": [
+        "火",
+        "木",
+        "火",
+        "土"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 1,
+          "j": 2,
+          "clash": true,
+          "rel": "克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 1,
+          "j": 2,
+          "clash": true,
+          "rel": "被克"
+        }
+      ]
+    },
+    {
+      "kind": "double swap complement inferred",
+      "x": [
+        "癸亥",
+        "丁巳",
+        "甲子",
+        "庚午"
+      ],
+      "y": [
+        "丁亥",
+        "癸巳",
+        "庚子",
+        "甲午"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 1,
+      "permutations": [
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "monthBefore": true,
+      "monthAfter": false,
+      "hourBefore": true,
+      "hourAfter": false,
+      "nayinBefore": [
+        "水",
+        "土",
+        "金",
+        "土"
+      ],
+      "nayinAfter": [
+        "土",
+        "水",
+        "土",
+        "金"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "克"
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "clash": true,
+          "rel": "被克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "被克"
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "clash": true,
+          "rel": "克"
+        }
+      ]
+    },
+    {
+      "kind": "Tang example cycle3",
+      "x": [
+        "丙午",
+        "庚子",
+        "壬午",
+        "丙午"
+      ],
+      "y": [
+        "丙午",
+        "丙子",
+        "庚午",
+        "壬午"
+      ],
+      "stemConserved": true,
+      "branchFixed": true,
+      "legal": true,
+      "permutationCount": 2,
+      "permutations": [
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "monthBefore": true,
+      "monthAfter": false,
+      "hourBefore": true,
+      "hourAfter": true,
+      "nayinBefore": [
+        "水",
+        "土",
+        "木",
+        "水"
+      ],
+      "nayinAfter": [
+        "水",
+        "水",
+        "土",
+        "木"
+      ],
+      "nayinMultisetSame": true,
+      "clashControl": [
+        {
+          "i": 0,
+          "j": 1,
+          "clash": true,
+          "rel": "克"
+        },
+        {
+          "i": 1,
+          "j": 3,
+          "clash": true,
+          "rel": "被克"
+        }
+      ],
+      "afterClashControl": [
+        {
+          "i": 1,
+          "j": 2,
+          "clash": true,
+          "rel": "克"
+        },
+        {
+          "i": 1,
+          "j": 3,
+          "clash": true,
+          "rel": "被克"
+        }
+      ]
+    }
+  ],
+  "rotationCandidates": [],
+  "checks": {
+    "allStem": true,
+    "allBranch": true,
+    "allLegal": true,
+    "allTriggered": true,
+    "exception": true,
+    "cycleNonClash": true,
+    "cycleNotRotation": true,
+    "duplicateAmbiguity": true,
+    "calendarNotConserved": true,
+    "nayinNotConserved": true,
+    "swapStillTriggered": true,
+    "allNativeFourPairs": true
+  }
+}
