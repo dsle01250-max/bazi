@@ -1,0 +1,1068 @@
+{
+  "scope": "Textual structural operators, not predictive validation; 60 legal single pillars only, no birth chart distribution.",
+  "roleTable": [
+    {
+      "e": "木",
+      "wife": "土",
+      "concubine": "水",
+      "sonMale": "金",
+      "sonFemale": "火",
+      "ordinaryChild": "火",
+      "ordinaryGhost": "金",
+      "observedMaleTable": "金"
+    },
+    {
+      "e": "火",
+      "wife": "金",
+      "concubine": "木",
+      "sonMale": "水",
+      "sonFemale": "土",
+      "ordinaryChild": "土",
+      "ordinaryGhost": "水",
+      "observedMaleTable": "水"
+    },
+    {
+      "e": "土",
+      "wife": "水",
+      "concubine": "火",
+      "sonMale": "木",
+      "sonFemale": "金",
+      "ordinaryChild": "金",
+      "ordinaryGhost": "木",
+      "observedMaleTable": "水"
+    },
+    {
+      "e": "金",
+      "wife": "木",
+      "concubine": "土",
+      "sonMale": "火",
+      "sonFemale": "水",
+      "ordinaryChild": "水",
+      "ordinaryGhost": "火",
+      "observedMaleTable": "火"
+    },
+    {
+      "e": "水",
+      "wife": "火",
+      "concubine": "金",
+      "sonMale": "土",
+      "sonFemale": "木",
+      "ordinaryChild": "木",
+      "ordinaryGhost": "土",
+      "observedMaleTable": "土"
+    }
+  ],
+  "caseP": [
+    "癸亥",
+    "辛酉",
+    "丁丑",
+    "壬寅"
+  ],
+  "views": {
+    "stem": [
+      "水",
+      "金",
+      "火",
+      "水"
+    ],
+    "branch": [
+      "水",
+      "金",
+      "土",
+      "木"
+    ],
+    "nayin": [
+      "水",
+      "木",
+      "水",
+      "金"
+    ]
+  },
+  "tests": [
+    {
+      "type": "stem",
+      "reference": "年",
+      "e": "水",
+      "target": "火",
+      "hits": [
+        2
+      ]
+    },
+    {
+      "type": "stem",
+      "reference": "日",
+      "e": "火",
+      "target": "金",
+      "hits": [
+        1
+      ]
+    },
+    {
+      "type": "branch",
+      "reference": "年",
+      "e": "水",
+      "target": "火",
+      "hits": []
+    },
+    {
+      "type": "branch",
+      "reference": "日",
+      "e": "土",
+      "target": "水",
+      "hits": [
+        0
+      ]
+    },
+    {
+      "type": "nayin",
+      "reference": "年",
+      "e": "水",
+      "target": "火",
+      "hits": []
+    },
+    {
+      "type": "nayin",
+      "reference": "日",
+      "e": "水",
+      "target": "火",
+      "hits": []
+    }
+  ],
+  "triple": [
+    {
+      "pillar": "甲子",
+      "values": [
+        "木",
+        "水",
+        "金"
+      ],
+      "wealth": [
+        "土",
+        "火",
+        "木"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "乙丑",
+      "values": [
+        "木",
+        "土",
+        "金"
+      ],
+      "wealth": [
+        "土",
+        "水",
+        "木"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "丙寅",
+      "values": [
+        "火",
+        "木",
+        "火"
+      ],
+      "wealth": [
+        "金",
+        "土",
+        "金"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "丁卯",
+      "values": [
+        "火",
+        "木",
+        "火"
+      ],
+      "wealth": [
+        "金",
+        "土",
+        "金"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "戊辰",
+      "values": [
+        "土",
+        "土",
+        "木"
+      ],
+      "wealth": [
+        "水",
+        "水",
+        "土"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "己巳",
+      "values": [
+        "土",
+        "火",
+        "木"
+      ],
+      "wealth": [
+        "水",
+        "金",
+        "土"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "庚午",
+      "values": [
+        "金",
+        "火",
+        "土"
+      ],
+      "wealth": [
+        "木",
+        "金",
+        "水"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "辛未",
+      "values": [
+        "金",
+        "土",
+        "土"
+      ],
+      "wealth": [
+        "木",
+        "水",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "壬申",
+      "values": [
+        "水",
+        "金",
+        "金"
+      ],
+      "wealth": [
+        "火",
+        "木",
+        "木"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "癸酉",
+      "values": [
+        "水",
+        "金",
+        "金"
+      ],
+      "wealth": [
+        "火",
+        "木",
+        "木"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "甲戌",
+      "values": [
+        "木",
+        "土",
+        "火"
+      ],
+      "wealth": [
+        "土",
+        "水",
+        "金"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "乙亥",
+      "values": [
+        "木",
+        "水",
+        "火"
+      ],
+      "wealth": [
+        "土",
+        "火",
+        "金"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "丙子",
+      "values": [
+        "火",
+        "水",
+        "水"
+      ],
+      "wealth": [
+        "金",
+        "火",
+        "火"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "丁丑",
+      "values": [
+        "火",
+        "土",
+        "水"
+      ],
+      "wealth": [
+        "金",
+        "水",
+        "火"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "戊寅",
+      "values": [
+        "土",
+        "木",
+        "土"
+      ],
+      "wealth": [
+        "水",
+        "土",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "己卯",
+      "values": [
+        "土",
+        "木",
+        "土"
+      ],
+      "wealth": [
+        "水",
+        "土",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "庚辰",
+      "values": [
+        "金",
+        "土",
+        "金"
+      ],
+      "wealth": [
+        "木",
+        "水",
+        "木"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "辛巳",
+      "values": [
+        "金",
+        "火",
+        "金"
+      ],
+      "wealth": [
+        "木",
+        "金",
+        "木"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "壬午",
+      "values": [
+        "水",
+        "火",
+        "木"
+      ],
+      "wealth": [
+        "火",
+        "金",
+        "土"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "癸未",
+      "values": [
+        "水",
+        "土",
+        "木"
+      ],
+      "wealth": [
+        "火",
+        "水",
+        "土"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "甲申",
+      "values": [
+        "木",
+        "金",
+        "水"
+      ],
+      "wealth": [
+        "土",
+        "木",
+        "火"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "乙酉",
+      "values": [
+        "木",
+        "金",
+        "水"
+      ],
+      "wealth": [
+        "土",
+        "木",
+        "火"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "丙戌",
+      "values": [
+        "火",
+        "土",
+        "土"
+      ],
+      "wealth": [
+        "金",
+        "水",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "丁亥",
+      "values": [
+        "火",
+        "水",
+        "土"
+      ],
+      "wealth": [
+        "金",
+        "火",
+        "水"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "戊子",
+      "values": [
+        "土",
+        "水",
+        "火"
+      ],
+      "wealth": [
+        "水",
+        "火",
+        "金"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "己丑",
+      "values": [
+        "土",
+        "土",
+        "火"
+      ],
+      "wealth": [
+        "水",
+        "水",
+        "金"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "庚寅",
+      "values": [
+        "金",
+        "木",
+        "木"
+      ],
+      "wealth": [
+        "木",
+        "土",
+        "土"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "辛卯",
+      "values": [
+        "金",
+        "木",
+        "木"
+      ],
+      "wealth": [
+        "木",
+        "土",
+        "土"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "壬辰",
+      "values": [
+        "水",
+        "土",
+        "水"
+      ],
+      "wealth": [
+        "火",
+        "水",
+        "火"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "癸巳",
+      "values": [
+        "水",
+        "火",
+        "水"
+      ],
+      "wealth": [
+        "火",
+        "金",
+        "火"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "甲午",
+      "values": [
+        "木",
+        "火",
+        "金"
+      ],
+      "wealth": [
+        "土",
+        "金",
+        "木"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "乙未",
+      "values": [
+        "木",
+        "土",
+        "金"
+      ],
+      "wealth": [
+        "土",
+        "水",
+        "木"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "丙申",
+      "values": [
+        "火",
+        "金",
+        "火"
+      ],
+      "wealth": [
+        "金",
+        "木",
+        "金"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "丁酉",
+      "values": [
+        "火",
+        "金",
+        "火"
+      ],
+      "wealth": [
+        "金",
+        "木",
+        "金"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "戊戌",
+      "values": [
+        "土",
+        "土",
+        "木"
+      ],
+      "wealth": [
+        "水",
+        "水",
+        "土"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "己亥",
+      "values": [
+        "土",
+        "水",
+        "木"
+      ],
+      "wealth": [
+        "水",
+        "火",
+        "土"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "庚子",
+      "values": [
+        "金",
+        "水",
+        "土"
+      ],
+      "wealth": [
+        "木",
+        "火",
+        "水"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "辛丑",
+      "values": [
+        "金",
+        "土",
+        "土"
+      ],
+      "wealth": [
+        "木",
+        "水",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "壬寅",
+      "values": [
+        "水",
+        "木",
+        "金"
+      ],
+      "wealth": [
+        "火",
+        "土",
+        "木"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "癸卯",
+      "values": [
+        "水",
+        "木",
+        "金"
+      ],
+      "wealth": [
+        "火",
+        "土",
+        "木"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "甲辰",
+      "values": [
+        "木",
+        "土",
+        "火"
+      ],
+      "wealth": [
+        "土",
+        "水",
+        "金"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "乙巳",
+      "values": [
+        "木",
+        "火",
+        "火"
+      ],
+      "wealth": [
+        "土",
+        "金",
+        "金"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "丙午",
+      "values": [
+        "火",
+        "火",
+        "水"
+      ],
+      "wealth": [
+        "金",
+        "金",
+        "火"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "丁未",
+      "values": [
+        "火",
+        "土",
+        "水"
+      ],
+      "wealth": [
+        "金",
+        "水",
+        "火"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "戊申",
+      "values": [
+        "土",
+        "金",
+        "土"
+      ],
+      "wealth": [
+        "水",
+        "木",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "己酉",
+      "values": [
+        "土",
+        "金",
+        "土"
+      ],
+      "wealth": [
+        "水",
+        "木",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "庚戌",
+      "values": [
+        "金",
+        "土",
+        "金"
+      ],
+      "wealth": [
+        "木",
+        "水",
+        "木"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "辛亥",
+      "values": [
+        "金",
+        "水",
+        "金"
+      ],
+      "wealth": [
+        "木",
+        "火",
+        "木"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "壬子",
+      "values": [
+        "水",
+        "水",
+        "木"
+      ],
+      "wealth": [
+        "火",
+        "火",
+        "土"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "癸丑",
+      "values": [
+        "水",
+        "土",
+        "木"
+      ],
+      "wealth": [
+        "火",
+        "水",
+        "土"
+      ],
+      "unique": 3
+    },
+    {
+      "pillar": "甲寅",
+      "values": [
+        "木",
+        "木",
+        "水"
+      ],
+      "wealth": [
+        "土",
+        "土",
+        "火"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "乙卯",
+      "values": [
+        "木",
+        "木",
+        "水"
+      ],
+      "wealth": [
+        "土",
+        "土",
+        "火"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "丙辰",
+      "values": [
+        "火",
+        "土",
+        "土"
+      ],
+      "wealth": [
+        "金",
+        "水",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "丁巳",
+      "values": [
+        "火",
+        "火",
+        "土"
+      ],
+      "wealth": [
+        "金",
+        "金",
+        "水"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "戊午",
+      "values": [
+        "土",
+        "火",
+        "火"
+      ],
+      "wealth": [
+        "水",
+        "金",
+        "金"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "己未",
+      "values": [
+        "土",
+        "土",
+        "火"
+      ],
+      "wealth": [
+        "水",
+        "水",
+        "金"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "庚申",
+      "values": [
+        "金",
+        "金",
+        "木"
+      ],
+      "wealth": [
+        "木",
+        "木",
+        "土"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "辛酉",
+      "values": [
+        "金",
+        "金",
+        "木"
+      ],
+      "wealth": [
+        "木",
+        "木",
+        "土"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "壬戌",
+      "values": [
+        "水",
+        "土",
+        "水"
+      ],
+      "wealth": [
+        "火",
+        "水",
+        "火"
+      ],
+      "unique": 2
+    },
+    {
+      "pillar": "癸亥",
+      "values": [
+        "水",
+        "水",
+        "水"
+      ],
+      "wealth": [
+        "火",
+        "火",
+        "火"
+      ],
+      "unique": 1
+    }
+  ],
+  "dist": [
+    {
+      "n": 1,
+      "count": 1
+    },
+    {
+      "n": 2,
+      "count": 37
+    },
+    {
+      "n": 3,
+      "count": 22
+    }
+  ],
+  "sampleChild": [
+    {
+      "pillars": [
+        "癸未",
+        "癸亥",
+        "丙辰",
+        "戊子"
+      ],
+      "textHas": false,
+      "values": [
+        "木",
+        "水",
+        "土",
+        "火"
+      ],
+      "male": "金",
+      "ordinary": "火",
+      "hasMale": false,
+      "hasOrdinary": true
+    },
+    {
+      "pillars": [
+        "癸未",
+        "甲子",
+        "辛卯",
+        "癸巳"
+      ],
+      "textHas": true,
+      "values": [
+        "木",
+        "金",
+        "木",
+        "水"
+      ],
+      "male": "金",
+      "ordinary": "火",
+      "hasMale": true,
+      "hasOrdinary": false
+    },
+    {
+      "pillars": [
+        "庚辰",
+        "壬午",
+        "戊寅",
+        "辛酉"
+      ],
+      "textHas": null,
+      "sourceElements": [
+        "金",
+        "水",
+        "土",
+        "木"
+      ],
+      "values": [
+        "金",
+        "木",
+        "土",
+        "木"
+      ],
+      "male": "火",
+      "ordinary": "水",
+      "hasMale": false,
+      "hasOrdinary": false
+    }
+  ],
+  "assertions": [
+    "wifeComposition",
+    "femaleComposition",
+    "maleNotOrdinary",
+    "tableFour",
+    "soilException",
+    "wifeCaseNayin",
+    "wifeCaseNoFire",
+    "stemCaseDiff",
+    "yearDayConfounded",
+    "all60",
+    "wealthPreservesMultiplicity",
+    "firstTwoChild",
+    "textNayinConflict",
+    "ordinaryNine"
+  ]
+}
