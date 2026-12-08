@@ -1,0 +1,818 @@
+{
+  "scope": "Parity repair and first noble address are modern annotation hypotheses tested against earlier textual examples; no proof of universal native rule. Old 600 edges not regenerated.",
+  "counts": {
+    "贵合": {
+      "n": 14,
+      "direct": 12,
+      "alwaysL": 2,
+      "gated": 14,
+      "illegal": 2
+    },
+    "贵食": {
+      "n": 8,
+      "direct": 4,
+      "alwaysL": 4,
+      "gated": 8,
+      "illegal": 4
+    }
+  },
+  "pairs": [
+    {
+      "s": "甲",
+      "p": "己丑",
+      "expected": [
+        "己丑",
+        "己未"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "甲",
+      "p": "己未",
+      "expected": [
+        "己丑",
+        "己未"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "戊",
+      "p": "癸丑",
+      "expected": [
+        "癸丑",
+        "癸未"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "戊",
+      "p": "癸未",
+      "expected": [
+        "癸丑",
+        "癸未"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "庚",
+      "p": "乙丑",
+      "expected": [
+        "乙丑",
+        "乙未"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "庚",
+      "p": "乙未",
+      "expected": [
+        "乙丑",
+        "乙未"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "乙",
+      "p": "庚子",
+      "expected": [
+        "庚子",
+        "庚申"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "乙",
+      "p": "庚申",
+      "expected": [
+        "庚子",
+        "庚申"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "己",
+      "p": "甲子",
+      "expected": [
+        "甲子",
+        "甲申"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "己",
+      "p": "甲申",
+      "expected": [
+        "甲子",
+        "甲申"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "丙",
+      "p": "辛酉",
+      "expected": [
+        "辛亥",
+        "辛酉"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "丙",
+      "p": "辛亥",
+      "expected": [
+        "辛亥",
+        "辛酉"
+      ],
+      "match": true,
+      "type": "贵合",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "丁",
+      "p": "壬寅",
+      "expected": [
+        "壬亥",
+        "壬酉"
+      ],
+      "match": false,
+      "type": "贵合",
+      "direct": false,
+      "alwaysL": true,
+      "gated": true,
+      "legalDirect": false,
+      "legalObserved": true
+    },
+    {
+      "s": "丁",
+      "p": "壬辰",
+      "expected": [
+        "壬亥",
+        "壬酉"
+      ],
+      "match": false,
+      "type": "贵合",
+      "direct": false,
+      "alwaysL": true,
+      "gated": true,
+      "legalDirect": false,
+      "legalObserved": true
+    },
+    {
+      "s": "甲",
+      "p": "丙寅",
+      "expected": [
+        "丙亥",
+        "丙酉"
+      ],
+      "match": false,
+      "type": "贵食",
+      "direct": false,
+      "alwaysL": true,
+      "gated": true,
+      "legalDirect": false,
+      "legalObserved": true
+    },
+    {
+      "s": "甲",
+      "p": "丙辰",
+      "expected": [
+        "丙亥",
+        "丙酉"
+      ],
+      "match": false,
+      "type": "贵食",
+      "direct": false,
+      "alwaysL": true,
+      "gated": true,
+      "legalDirect": false,
+      "legalObserved": true
+    },
+    {
+      "s": "乙",
+      "p": "丁酉",
+      "expected": [
+        "丁亥",
+        "丁酉"
+      ],
+      "match": true,
+      "type": "贵食",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "乙",
+      "p": "丁亥",
+      "expected": [
+        "丁亥",
+        "丁酉"
+      ],
+      "match": true,
+      "type": "贵食",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "庚",
+      "p": "壬申",
+      "expected": [
+        "壬巳",
+        "壬卯"
+      ],
+      "match": false,
+      "type": "贵食",
+      "direct": false,
+      "alwaysL": true,
+      "gated": true,
+      "legalDirect": false,
+      "legalObserved": true
+    },
+    {
+      "s": "庚",
+      "p": "壬戌",
+      "expected": [
+        "壬巳",
+        "壬卯"
+      ],
+      "match": false,
+      "type": "贵食",
+      "direct": false,
+      "alwaysL": true,
+      "gated": true,
+      "legalDirect": false,
+      "legalObserved": true
+    },
+    {
+      "s": "辛",
+      "p": "癸卯",
+      "expected": [
+        "癸巳",
+        "癸卯"
+      ],
+      "match": true,
+      "type": "贵食",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    },
+    {
+      "s": "辛",
+      "p": "癸巳",
+      "expected": [
+        "癸巳",
+        "癸卯"
+      ],
+      "match": true,
+      "type": "贵食",
+      "direct": true,
+      "alwaysL": false,
+      "gated": true,
+      "legalDirect": true,
+      "legalObserved": true
+    }
+  ],
+  "active": [
+    {
+      "s": "甲",
+      "expected": "寅午",
+      "paths": [
+        {
+          "p": "丁丑",
+          "n": [
+            "亥",
+            "酉"
+          ],
+          "match": false
+        },
+        {
+          "p": "辛未",
+          "n": [
+            "午",
+            "寅"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "辛未",
+        "n": [
+          "午",
+          "寅"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "乙",
+      "expected": "丑未",
+      "paths": [
+        {
+          "p": "戊子",
+          "n": [
+            "丑",
+            "未"
+          ],
+          "match": true
+        },
+        {
+          "p": "甲申",
+          "n": [
+            "丑",
+            "未"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "甲申",
+        "n": [
+          "丑",
+          "未"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "丙",
+      "expected": "酉亥",
+      "paths": [
+        {
+          "p": "己亥",
+          "n": [
+            "子",
+            "申"
+          ],
+          "match": false
+        },
+        {
+          "p": "丁酉",
+          "n": [
+            "亥",
+            "酉"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "丁酉",
+        "n": [
+          "亥",
+          "酉"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "丁",
+      "expected": "申子",
+      "paths": [
+        {
+          "p": "辛亥",
+          "n": [
+            "午",
+            "寅"
+          ],
+          "match": false
+        },
+        {
+          "p": "己酉",
+          "n": [
+            "子",
+            "申"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "己酉",
+        "n": [
+          "子",
+          "申"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "戊",
+      "expected": "申子",
+      "paths": [
+        {
+          "p": "乙丑",
+          "n": [
+            "子",
+            "申"
+          ],
+          "match": true
+        },
+        {
+          "p": "己未",
+          "n": [
+            "子",
+            "申"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "己未",
+        "n": [
+          "子",
+          "申"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "己",
+      "expected": "巳卯",
+      "paths": [
+        {
+          "p": "丙子",
+          "n": [
+            "亥",
+            "酉"
+          ],
+          "match": false
+        },
+        {
+          "p": "壬申",
+          "n": [
+            "巳",
+            "卯"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "壬申",
+        "n": [
+          "巳",
+          "卯"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "庚",
+      "expected": "卯巳",
+      "paths": [
+        {
+          "p": "己丑",
+          "n": [
+            "子",
+            "申"
+          ],
+          "match": false
+        },
+        {
+          "p": "癸未",
+          "n": [
+            "巳",
+            "卯"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "癸未",
+        "n": [
+          "巳",
+          "卯"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "辛",
+      "expected": "丑未",
+      "paths": [
+        {
+          "p": "甲午",
+          "n": [
+            "丑",
+            "未"
+          ],
+          "match": true
+        },
+        {
+          "p": "庚寅",
+          "n": [
+            "丑",
+            "未"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "庚寅",
+        "n": [
+          "丑",
+          "未"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "壬",
+      "expected": "卯巳",
+      "paths": [
+        {
+          "p": "乙巳",
+          "n": [
+            "子",
+            "申"
+          ],
+          "match": false
+        },
+        {
+          "p": "癸卯",
+          "n": [
+            "巳",
+            "卯"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "癸卯",
+        "n": [
+          "巳",
+          "卯"
+        ],
+        "match": true
+      }
+    },
+    {
+      "s": "癸",
+      "expected": "申子",
+      "paths": [
+        {
+          "p": "丁巳",
+          "n": [
+            "亥",
+            "酉"
+          ],
+          "match": false
+        },
+        {
+          "p": "乙卯",
+          "n": [
+            "子",
+            "申"
+          ],
+          "match": true
+        }
+      ],
+      "selected": {
+        "p": "乙卯",
+        "n": [
+          "子",
+          "申"
+        ],
+        "match": true
+      }
+    }
+  ],
+  "starts": [
+    {
+      "b": "子",
+      "d": 1,
+      "n": 7
+    },
+    {
+      "b": "子",
+      "d": -1,
+      "n": 5
+    },
+    {
+      "b": "丑",
+      "d": 1,
+      "n": 8
+    },
+    {
+      "b": "丑",
+      "d": -1,
+      "n": 3
+    },
+    {
+      "b": "寅",
+      "d": 1,
+      "n": 10
+    },
+    {
+      "b": "寅",
+      "d": -1,
+      "n": 3
+    },
+    {
+      "b": "卯",
+      "d": 1,
+      "n": 10
+    },
+    {
+      "b": "卯",
+      "d": -1,
+      "n": 5
+    },
+    {
+      "b": "辰",
+      "d": 1,
+      "n": 8
+    },
+    {
+      "b": "辰",
+      "d": -1,
+      "n": 5
+    },
+    {
+      "b": "巳",
+      "d": 1,
+      "n": 8
+    },
+    {
+      "b": "巳",
+      "d": -1,
+      "n": 3
+    },
+    {
+      "b": "午",
+      "d": 1,
+      "n": 10
+    },
+    {
+      "b": "午",
+      "d": -1,
+      "n": 3
+    },
+    {
+      "b": "未",
+      "d": 1,
+      "n": 10
+    },
+    {
+      "b": "未",
+      "d": -1,
+      "n": 5
+    },
+    {
+      "b": "申",
+      "d": 1,
+      "n": 8
+    },
+    {
+      "b": "申",
+      "d": -1,
+      "n": 6
+    },
+    {
+      "b": "酉",
+      "d": 1,
+      "n": 7
+    },
+    {
+      "b": "酉",
+      "d": -1,
+      "n": 8
+    },
+    {
+      "b": "戌",
+      "d": 1,
+      "n": 5
+    },
+    {
+      "b": "戌",
+      "d": -1,
+      "n": 8
+    },
+    {
+      "b": "亥",
+      "d": 1,
+      "n": 5
+    },
+    {
+      "b": "亥",
+      "d": -1,
+      "n": 6
+    }
+  ],
+  "example": {
+    "pillars": [
+      "戊戌",
+      "甲子",
+      "辛巳",
+      "丙申"
+    ],
+    "year": "戊",
+    "day": "辛",
+    "yearResult": {
+      "pair": [
+        "申",
+        "子"
+      ],
+      "positions": [
+        1,
+        3
+      ]
+    },
+    "dayResult": {
+      "pair": [
+        "丑",
+        "未"
+      ],
+      "positions": []
+    }
+  },
+  "assertions": [
+    "all22",
+    "he14",
+    "shi8",
+    "illegalSix",
+    "anomaliesExactlyIllegal",
+    "allLegal",
+    "direct16",
+    "alwaysSix",
+    "activeTen",
+    "path13",
+    "ambiguous3",
+    "startFour",
+    "exampleYear",
+    "exampleDay"
+  ]
+}
