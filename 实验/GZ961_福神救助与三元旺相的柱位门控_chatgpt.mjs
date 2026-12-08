@@ -1,0 +1,13 @@
+// GZ961 独立条件反证，非生产共享算子
+function experiment(){
+ const checks=[]; const check=(name,value)=>{if(!value)throw Error(name);checks.push(name)};
+ const rows=[{id:"M_bad",states:["I","G","G"],textClass:"清华侍从候选",clause:"月在忌神而日遇贵"},{id:"D_bad",states:["G","I","G"],textClass:"清华侍从候选",clause:"日在忌神而时遇贵"},{id:"H_bad",states:["G","G","I"],textClass:"常调选人",clause:"月日俱在贵而时遇忌"}].map(x=>({...x,counts:{G:x.states.filter(y=>y==="G").length,I:x.states.filter(y=>y==="I").length},terminal:x.states[2]}));
+ const pairs=rows.slice(0,2).map(x=>({a:x.id,b:rows[2].id,sameCounts:JSON.stringify(x.counts)===JSON.stringify(rows[2].counts),differentTextClass:x.textClass!==rows[2].textClass}));
+ const emptyRows=["年","月","日","时","胎"].map(p=>({position:p,count:1,dayHourClear:!["日","时"].includes(p)}));
+ const emptyPairs=emptyRows.flatMap((a,i)=>emptyRows.slice(i+1).map(b=>({a:a.position,b:b.position,sameCount:a.count===b.count,differentGate:a.dayHourClear!==b.dayHourClear}))).filter(x=>x.differentGate);
+ const gates=[];for(const Q of [false,true])for(const W of [false,true])for(const S of [false,true])gates.push({Q,W,S,qualifiedNobleSuppression:Q,rootNonDominance:W&&S});
+ const counts={sameCountDifferentClass:pairs.filter(x=>x.sameCounts&&x.differentTextClass).length,emptyPositionGateCollisions:emptyPairs.length,gatesOnlyNoble:gates.filter(x=>x.qualifiedNobleSuppression&&!x.rootNonDominance).length,gatesOnlyRoot:gates.filter(x=>!x.qualifiedNobleSuppression&&x.rootNonDominance).length,gatesBoth:gates.filter(x=>x.qualifiedNobleSuppression&&x.rootNonDominance).length,gatesNeither:gates.filter(x=>!x.qualifiedNobleSuppression&&!x.rootNonDominance).length};
+ check("three_state_permutations",rows.length===3);check("same_multiset",rows.every(x=>x.counts.G===2&&x.counts.I===1));check("two_unordered_count_counterexamples",counts.sameCountDifferentClass===2);check("terminal_distinguishes_local_examples",rows.slice(0,2).every(x=>x.terminal==="G")&&rows[2].terminal==="I");check("five_single_empty_addresses",emptyRows.length===5);check("day_hour_clear_three",emptyRows.filter(x=>x.dayHourClear).length===3);check("position_gate_collisions_six",emptyPairs.length===6);check("gate_cube_eight",gates.length===8);check("gate_non_equivalence",counts.gatesOnlyNoble===3&&counts.gatesOnlyRoot===1);check("both_gate_one",counts.gatesBoth===1);check("neither_gate_three",counts.gatesNeither===3);check("separate_output_fields",gates.some(x=>x.qualifiedNobleSuppression!==x.rootNonDominance));
+ return {round:"GZ961",scope:"原文条件抽象；非实际历日或命盘；Q为已经满足四时昼夜及当位条件的天乙，W为三元旺相，S为不背克生气；空亡位置仅检验例外门控，不给其他组合强制等级。清华侍从为原文局部条件候选，固定未述辅助条件；不是完整充分规则。",rows,pairs,emptyRows,emptyPairs,gates,counts,assertions:checks};
+}
+console.log(JSON.stringify(experiment(),null,2));

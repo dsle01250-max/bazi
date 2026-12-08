@@ -1,0 +1,210 @@
+{
+  "round": "GZ961",
+  "scope": "原文条件抽象；非实际历日或命盘；Q为已经满足四时昼夜及当位条件的天乙，W为三元旺相，S为不背克生气；空亡位置仅检验例外门控，不给其他组合强制等级。清华侍从为原文局部条件候选，固定未述辅助条件；不是完整充分规则。",
+  "rows": [
+    {
+      "id": "M_bad",
+      "states": [
+        "I",
+        "G",
+        "G"
+      ],
+      "textClass": "清华侍从候选",
+      "clause": "月在忌神而日遇贵",
+      "counts": {
+        "G": 2,
+        "I": 1
+      },
+      "terminal": "G"
+    },
+    {
+      "id": "D_bad",
+      "states": [
+        "G",
+        "I",
+        "G"
+      ],
+      "textClass": "清华侍从候选",
+      "clause": "日在忌神而时遇贵",
+      "counts": {
+        "G": 2,
+        "I": 1
+      },
+      "terminal": "G"
+    },
+    {
+      "id": "H_bad",
+      "states": [
+        "G",
+        "G",
+        "I"
+      ],
+      "textClass": "常调选人",
+      "clause": "月日俱在贵而时遇忌",
+      "counts": {
+        "G": 2,
+        "I": 1
+      },
+      "terminal": "I"
+    }
+  ],
+  "pairs": [
+    {
+      "a": "M_bad",
+      "b": "H_bad",
+      "sameCounts": true,
+      "differentTextClass": true
+    },
+    {
+      "a": "D_bad",
+      "b": "H_bad",
+      "sameCounts": true,
+      "differentTextClass": true
+    }
+  ],
+  "emptyRows": [
+    {
+      "position": "年",
+      "count": 1,
+      "dayHourClear": true
+    },
+    {
+      "position": "月",
+      "count": 1,
+      "dayHourClear": true
+    },
+    {
+      "position": "日",
+      "count": 1,
+      "dayHourClear": false
+    },
+    {
+      "position": "时",
+      "count": 1,
+      "dayHourClear": false
+    },
+    {
+      "position": "胎",
+      "count": 1,
+      "dayHourClear": true
+    }
+  ],
+  "emptyPairs": [
+    {
+      "a": "年",
+      "b": "日",
+      "sameCount": true,
+      "differentGate": true
+    },
+    {
+      "a": "年",
+      "b": "时",
+      "sameCount": true,
+      "differentGate": true
+    },
+    {
+      "a": "月",
+      "b": "日",
+      "sameCount": true,
+      "differentGate": true
+    },
+    {
+      "a": "月",
+      "b": "时",
+      "sameCount": true,
+      "differentGate": true
+    },
+    {
+      "a": "日",
+      "b": "胎",
+      "sameCount": true,
+      "differentGate": true
+    },
+    {
+      "a": "时",
+      "b": "胎",
+      "sameCount": true,
+      "differentGate": true
+    }
+  ],
+  "gates": [
+    {
+      "Q": false,
+      "W": false,
+      "S": false,
+      "qualifiedNobleSuppression": false,
+      "rootNonDominance": false
+    },
+    {
+      "Q": false,
+      "W": false,
+      "S": true,
+      "qualifiedNobleSuppression": false,
+      "rootNonDominance": false
+    },
+    {
+      "Q": false,
+      "W": true,
+      "S": false,
+      "qualifiedNobleSuppression": false,
+      "rootNonDominance": false
+    },
+    {
+      "Q": false,
+      "W": true,
+      "S": true,
+      "qualifiedNobleSuppression": false,
+      "rootNonDominance": true
+    },
+    {
+      "Q": true,
+      "W": false,
+      "S": false,
+      "qualifiedNobleSuppression": true,
+      "rootNonDominance": false
+    },
+    {
+      "Q": true,
+      "W": false,
+      "S": true,
+      "qualifiedNobleSuppression": true,
+      "rootNonDominance": false
+    },
+    {
+      "Q": true,
+      "W": true,
+      "S": false,
+      "qualifiedNobleSuppression": true,
+      "rootNonDominance": false
+    },
+    {
+      "Q": true,
+      "W": true,
+      "S": true,
+      "qualifiedNobleSuppression": true,
+      "rootNonDominance": true
+    }
+  ],
+  "counts": {
+    "sameCountDifferentClass": 2,
+    "emptyPositionGateCollisions": 6,
+    "gatesOnlyNoble": 3,
+    "gatesOnlyRoot": 1,
+    "gatesBoth": 1,
+    "gatesNeither": 3
+  },
+  "assertions": [
+    "three_state_permutations",
+    "same_multiset",
+    "two_unordered_count_counterexamples",
+    "terminal_distinguishes_local_examples",
+    "five_single_empty_addresses",
+    "day_hour_clear_three",
+    "position_gate_collisions_six",
+    "gate_cube_eight",
+    "gate_non_equivalence",
+    "both_gate_one",
+    "neither_gate_three",
+    "separate_output_fields"
+  ]
+}
