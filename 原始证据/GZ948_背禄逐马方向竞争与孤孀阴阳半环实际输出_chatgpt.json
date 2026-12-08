@@ -1,0 +1,454 @@
+{
+  "scope": "Native examples kept distinct from synthetic fixed-target extensions and year-dun output. Month-build addresses conditional; no actual dates or predictions.",
+  "anchor": [
+    {
+      "x": "丑",
+      "label": "向",
+      "d": 11
+    },
+    {
+      "x": "寅",
+      "label": "坐",
+      "d": 0
+    },
+    {
+      "x": "卯",
+      "label": "背",
+      "d": 1
+    },
+    {
+      "x": "申",
+      "label": "破",
+      "d": 6
+    }
+  ],
+  "dirs": [
+    {
+      "name": "王氏反驳旧解释",
+      "y": "甲戌",
+      "x": "巳",
+      "l": "寅",
+      "m": "申",
+      "lm": 6,
+      "lx": 3,
+      "xm": 3,
+      "forwardBetween": true,
+      "localBack": false,
+      "forwardSectorBack": true,
+      "signedSectorBack": true,
+      "penalty": true,
+      "reversePenalty": false,
+      "combine": true,
+      "harm": false
+    },
+    {
+      "name": "王氏明示",
+      "y": "癸亥",
+      "x": "寅",
+      "l": "子",
+      "m": "巳",
+      "lm": 5,
+      "lx": 2,
+      "xm": 3,
+      "forwardBetween": true,
+      "localBack": false,
+      "forwardSectorBack": true,
+      "signedSectorBack": false,
+      "penalty": true,
+      "reversePenalty": false,
+      "combine": false,
+      "harm": true
+    },
+    {
+      "name": "三命指掌五月",
+      "y": "丙寅",
+      "x": "午",
+      "l": "巳",
+      "m": "申",
+      "lm": 3,
+      "lx": 1,
+      "xm": 2,
+      "forwardBetween": true,
+      "localBack": true,
+      "forwardSectorBack": true,
+      "signedSectorBack": true,
+      "penalty": false,
+      "reversePenalty": false,
+      "combine": false,
+      "harm": false
+    },
+    {
+      "name": "三命指掌六月",
+      "y": "丙寅",
+      "x": "未",
+      "l": "巳",
+      "m": "申",
+      "lm": 3,
+      "lx": 2,
+      "xm": 1,
+      "forwardBetween": true,
+      "localBack": false,
+      "forwardSectorBack": true,
+      "signedSectorBack": true,
+      "penalty": false,
+      "reversePenalty": false,
+      "combine": false,
+      "harm": false
+    }
+  ],
+  "declared": [
+    {
+      "p": "甲子",
+      "declared": "阳",
+      "degree": 1,
+      "half": 0,
+      "parity": 0,
+      "halfDegree": 1
+    },
+    {
+      "p": "乙丑",
+      "declared": "阳",
+      "degree": 2,
+      "half": 0,
+      "parity": 1,
+      "halfDegree": 2
+    },
+    {
+      "p": "丙寅",
+      "declared": "阳",
+      "degree": 3,
+      "half": 0,
+      "parity": 0,
+      "halfDegree": 3
+    },
+    {
+      "p": "庚午",
+      "declared": "阴",
+      "degree": 1,
+      "half": 1,
+      "parity": 0,
+      "halfDegree": 1
+    },
+    {
+      "p": "辛未",
+      "declared": "阴",
+      "degree": 2,
+      "half": 1,
+      "parity": 1,
+      "halfDegree": 2
+    },
+    {
+      "p": "壬申",
+      "declared": "阴",
+      "degree": 3,
+      "half": 1,
+      "parity": 0,
+      "halfDegree": 3
+    }
+  ],
+  "seven": [
+    {
+      "x": "甲子",
+      "y": "庚午",
+      "step": 6,
+      "halfFlip": true,
+      "paritySame": true,
+      "degreeEqual": true
+    },
+    {
+      "x": "乙丑",
+      "y": "辛未",
+      "step": 6,
+      "halfFlip": true,
+      "paritySame": true,
+      "degreeEqual": true
+    },
+    {
+      "x": "丙寅",
+      "y": "壬申",
+      "step": 6,
+      "halfFlip": true,
+      "paritySame": true,
+      "degreeEqual": true
+    }
+  ],
+  "native": [
+    {
+      "y": "甲子",
+      "z": "丙寅",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 2,
+      "plus2": true,
+      "clash": false,
+      "nayin": [
+        "金",
+        "火"
+      ],
+      "nayinRelation": "被克",
+      "yearDun": "丙寅",
+      "matchesDun": true
+    },
+    {
+      "y": "庚午",
+      "z": "壬申",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 2,
+      "plus2": true,
+      "clash": false,
+      "nayin": [
+        "土",
+        "金"
+      ],
+      "nayinRelation": "生",
+      "yearDun": "甲申",
+      "matchesDun": false
+    }
+  ],
+  "fixedTarget": [
+    {
+      "y": "甲子",
+      "z": "丙寅",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 2,
+      "plus2": true,
+      "clash": false,
+      "nayin": [
+        "金",
+        "火"
+      ],
+      "nayinRelation": "被克"
+    },
+    {
+      "y": "庚午",
+      "z": "壬申",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 2,
+      "plus2": true,
+      "clash": false,
+      "nayin": [
+        "土",
+        "金"
+      ],
+      "nayinRelation": "生"
+    },
+    {
+      "y": "甲申",
+      "z": "丙寅",
+      "branchHalfSame": false,
+      "paritySame": true,
+      "step": 42,
+      "plus2": false,
+      "clash": true,
+      "nayin": [
+        "水",
+        "火"
+      ],
+      "nayinRelation": "克"
+    },
+    {
+      "y": "庚寅",
+      "z": "壬申",
+      "branchHalfSame": false,
+      "paritySame": true,
+      "step": 42,
+      "plus2": false,
+      "clash": true,
+      "nayin": [
+        "木",
+        "金"
+      ],
+      "nayinRelation": "被克"
+    },
+    {
+      "y": "甲辰",
+      "z": "丙寅",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 22,
+      "plus2": false,
+      "clash": false,
+      "nayin": [
+        "火",
+        "火"
+      ],
+      "nayinRelation": "同"
+    },
+    {
+      "y": "庚戌",
+      "z": "壬申",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 22,
+      "plus2": false,
+      "clash": false,
+      "nayin": [
+        "金",
+        "金"
+      ],
+      "nayinRelation": "同"
+    }
+  ],
+  "yearDun": [
+    {
+      "y": "甲子",
+      "z": "丙寅",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 2,
+      "plus2": true,
+      "clash": false,
+      "nayin": [
+        "金",
+        "火"
+      ],
+      "nayinRelation": "被克"
+    },
+    {
+      "y": "庚午",
+      "z": "甲申",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 14,
+      "plus2": false,
+      "clash": false,
+      "nayin": [
+        "土",
+        "水"
+      ],
+      "nayinRelation": "克"
+    },
+    {
+      "y": "甲申",
+      "z": "丙寅",
+      "branchHalfSame": false,
+      "paritySame": true,
+      "step": 42,
+      "plus2": false,
+      "clash": true,
+      "nayin": [
+        "水",
+        "火"
+      ],
+      "nayinRelation": "克"
+    },
+    {
+      "y": "庚寅",
+      "z": "甲申",
+      "branchHalfSame": false,
+      "paritySame": true,
+      "step": 54,
+      "plus2": false,
+      "clash": true,
+      "nayin": [
+        "木",
+        "水"
+      ],
+      "nayinRelation": "被生"
+    },
+    {
+      "y": "甲辰",
+      "z": "丙寅",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 22,
+      "plus2": false,
+      "clash": false,
+      "nayin": [
+        "火",
+        "火"
+      ],
+      "nayinRelation": "同"
+    },
+    {
+      "y": "庚戌",
+      "z": "甲申",
+      "branchHalfSame": true,
+      "paritySame": true,
+      "step": 34,
+      "plus2": false,
+      "clash": false,
+      "nayin": [
+        "金",
+        "水"
+      ],
+      "nayinRelation": "生"
+    }
+  ],
+  "fstats": {
+    "branchHalfSame": [
+      "甲子",
+      "庚午",
+      "甲辰",
+      "庚戌"
+    ],
+    "paritySame": [
+      "甲子",
+      "庚午",
+      "甲申",
+      "庚寅",
+      "甲辰",
+      "庚戌"
+    ],
+    "plus2": [
+      "甲子",
+      "庚午"
+    ],
+    "clash": [
+      "甲申",
+      "庚寅"
+    ]
+  },
+  "dstats": {
+    "branchHalfSame": [
+      "甲子",
+      "庚午",
+      "甲辰",
+      "庚戌"
+    ],
+    "paritySame": [
+      "甲子",
+      "庚午",
+      "甲申",
+      "庚寅",
+      "甲辰",
+      "庚戌"
+    ],
+    "plus2": [
+      "甲子"
+    ],
+    "clash": [
+      "甲申",
+      "庚寅"
+    ]
+  },
+  "override": {
+    "wang": "甲申 丁丑 己亥 丙寅",
+    "year": "甲申",
+    "hour": "丙寅",
+    "clash": true,
+    "sourceOther": "三命提要同乡遇本命破反不利"
+  },
+  "checks": {
+    "nativeLocal": true,
+    "allForwardBetween": true,
+    "localNotEnough": true,
+    "stemSignedCounter": true,
+    "wangPunish": true,
+    "oldAlsoPunish": true,
+    "oldCombineWangHarm": true,
+    "mayJuneNotPunish": true,
+    "sixExplicit": true,
+    "parityFails": true,
+    "sevenFlip": true,
+    "fixedTargetSizes": true,
+    "yearDunSizes": true,
+    "nativeDunMismatch": true,
+    "twoPositiveBoth": true,
+    "nayinNotUniform": true,
+    "overrideClash": true
+  }
+}
