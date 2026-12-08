@@ -1,0 +1,547 @@
+{
+  "scope": "Native examples and conventional hidden-stem membership comparator, not active duration or full historical charts. Wang first 巳 retained as ambiguous, direct 己 conditional from preceding explicit sentence. Unlisted examples not negatives.",
+  "wang": {
+    "host": "甲",
+    "direct": "己",
+    "oldProxy": {
+      "missing": "己",
+      "retained": "甲",
+      "proxy": "未",
+      "lu": "午",
+      "luMatch": false,
+      "hidden": [
+        "丑",
+        "午",
+        "未"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": false,
+      "legalProxyCarriers": [
+        "乙未",
+        "丁未",
+        "己未",
+        "辛未",
+        "癸未"
+      ]
+    },
+    "newProxy": "午",
+    "branchCombine": "亥",
+    "liTrine": [
+      "寅",
+      "午",
+      "戌"
+    ],
+    "hiddenAll": [
+      "丑",
+      "午",
+      "未"
+    ],
+    "overlap": [
+      "午"
+    ],
+    "branchOnlyWang": [
+      "亥"
+    ],
+    "branchOnlyLi": [
+      "寅",
+      "戌"
+    ]
+  },
+  "tan": [
+    {
+      "missing": "亥",
+      "proxy": "壬",
+      "expected": "亥",
+      "contains": true
+    },
+    {
+      "missing": "己",
+      "proxy": "午",
+      "expected": "午",
+      "contains": true
+    },
+    {
+      "missing": "寅",
+      "proxy": "甲",
+      "expected": "寅",
+      "contains": true
+    }
+  ],
+  "trines": [
+    {
+      "el": "木",
+      "z": "亥卯未",
+      "es": [
+        [
+          "水",
+          "木"
+        ],
+        [
+          "木"
+        ],
+        [
+          "土",
+          "火",
+          "木"
+        ]
+      ],
+      "ts": [
+        [
+          "甲"
+        ],
+        [
+          "乙"
+        ],
+        [
+          "乙"
+        ]
+      ],
+      "commonElements": [
+        "木"
+      ],
+      "commonStems": [],
+      "allHave": true
+    },
+    {
+      "el": "火",
+      "z": "寅午戌",
+      "es": [
+        [
+          "木",
+          "火",
+          "土"
+        ],
+        [
+          "火",
+          "土"
+        ],
+        [
+          "土",
+          "金",
+          "火"
+        ]
+      ],
+      "ts": [
+        [
+          "丙"
+        ],
+        [
+          "丁"
+        ],
+        [
+          "丁"
+        ]
+      ],
+      "commonElements": [
+        "火",
+        "土"
+      ],
+      "commonStems": [],
+      "allHave": true
+    },
+    {
+      "el": "金",
+      "z": "巳酉丑",
+      "es": [
+        [
+          "火",
+          "土",
+          "金"
+        ],
+        [
+          "金"
+        ],
+        [
+          "土",
+          "水",
+          "金"
+        ]
+      ],
+      "ts": [
+        [
+          "庚"
+        ],
+        [
+          "辛"
+        ],
+        [
+          "辛"
+        ]
+      ],
+      "commonElements": [
+        "金"
+      ],
+      "commonStems": [],
+      "allHave": true
+    },
+    {
+      "el": "水",
+      "z": "申子辰",
+      "es": [
+        [
+          "金",
+          "水",
+          "土"
+        ],
+        [
+          "水"
+        ],
+        [
+          "土",
+          "木",
+          "水"
+        ]
+      ],
+      "ts": [
+        [
+          "壬"
+        ],
+        [
+          "癸"
+        ],
+        [
+          "癸"
+        ]
+      ],
+      "commonElements": [
+        "水"
+      ],
+      "commonStems": [],
+      "allHave": true
+    }
+  ],
+  "native": [
+    {
+      "host": "甲",
+      "base": "木",
+      "officer": "金",
+      "z": "巳酉丑",
+      "groupElement": "金",
+      "groupRole": "被克",
+      "oldBranches": "巳酉丑",
+      "groupMatch": true,
+      "officerLocal": [
+        [
+          "庚"
+        ],
+        [
+          "辛"
+        ],
+        [
+          "辛"
+        ]
+      ],
+      "commonElements": [
+        "金"
+      ]
+    },
+    {
+      "host": "丙",
+      "base": "火",
+      "officer": "水",
+      "z": "申子辰",
+      "groupElement": "水",
+      "groupRole": "被克",
+      "oldBranches": "申子辰",
+      "groupMatch": true,
+      "officerLocal": [
+        [
+          "壬"
+        ],
+        [
+          "癸"
+        ],
+        [
+          "癸"
+        ]
+      ],
+      "commonElements": [
+        "水"
+      ]
+    },
+    {
+      "host": "戊",
+      "base": "土",
+      "officer": "木",
+      "z": "亥卯未",
+      "groupElement": "木",
+      "groupRole": "被克",
+      "oldBranches": "亥卯未",
+      "groupMatch": true,
+      "officerLocal": [
+        [
+          "甲"
+        ],
+        [
+          "乙"
+        ],
+        [
+          "乙"
+        ]
+      ],
+      "commonElements": [
+        "木"
+      ]
+    },
+    {
+      "host": "庚",
+      "base": "金",
+      "officer": "火",
+      "z": "寅午戌",
+      "groupElement": "火",
+      "groupRole": "被克",
+      "oldBranches": "寅午戌",
+      "groupMatch": true,
+      "officerLocal": [
+        [
+          "丙"
+        ],
+        [
+          "丁"
+        ],
+        [
+          "丁"
+        ]
+      ],
+      "commonElements": [
+        "火",
+        "土"
+      ]
+    },
+    {
+      "host": "壬",
+      "base": "水",
+      "officer": "土",
+      "z": "寅午戌",
+      "groupElement": "火",
+      "groupRole": "克",
+      "oldBranches": "辰戌丑未",
+      "groupMatch": false,
+      "officerLocal": [
+        [
+          "戊"
+        ],
+        [
+          "己"
+        ],
+        [
+          "戊"
+        ]
+      ],
+      "commonElements": [
+        "火",
+        "土"
+      ]
+    }
+  ],
+  "dark": [
+    {
+      "p": "庚寅",
+      "officerElement": "火",
+      "elementBirth": "寅",
+      "hidden": [
+        "丙"
+      ],
+      "proper": [],
+      "same": [
+        "丙"
+      ],
+      "selfPhase": "绝"
+    },
+    {
+      "p": "乙巳",
+      "officerElement": "金",
+      "elementBirth": "巳",
+      "hidden": [
+        "庚"
+      ],
+      "proper": [
+        "庚"
+      ],
+      "same": [],
+      "selfPhase": "浴"
+    },
+    {
+      "p": "丙申",
+      "officerElement": "水",
+      "elementBirth": "申",
+      "hidden": [
+        "壬"
+      ],
+      "proper": [],
+      "same": [
+        "壬"
+      ],
+      "selfPhase": "病"
+    },
+    {
+      "p": "己亥",
+      "officerElement": "木",
+      "elementBirth": "亥",
+      "hidden": [
+        "甲"
+      ],
+      "proper": [
+        "甲"
+      ],
+      "same": [],
+      "selfPhase": "胎"
+    }
+  ],
+  "charts": [
+    {
+      "name": "闻渊",
+      "p": [
+        "庚子",
+        "甲申",
+        "庚寅",
+        "丙戌"
+      ],
+      "proper": [],
+      "same": [
+        "丙戌"
+      ],
+      "hiddenDay": {
+        "p": "庚寅",
+        "officerElement": "火",
+        "elementBirth": "寅",
+        "hidden": [
+          "丙"
+        ],
+        "proper": [],
+        "same": [
+          "丙"
+        ],
+        "selfPhase": "绝"
+      },
+      "monthLegal": true,
+      "hourLegal": true
+    },
+    {
+      "name": "潘潢",
+      "p": [
+        "丙辰",
+        "丙申",
+        "丙申",
+        "壬辰"
+      ],
+      "proper": [],
+      "same": [
+        "壬辰"
+      ],
+      "hiddenDay": {
+        "p": "丙申",
+        "officerElement": "水",
+        "elementBirth": "申",
+        "hidden": [
+          "壬"
+        ],
+        "proper": [],
+        "same": [
+          "壬"
+        ],
+        "selfPhase": "病"
+      },
+      "monthLegal": true,
+      "hourLegal": true
+    },
+    {
+      "name": "都宪",
+      "p": [
+        "辛巳",
+        "辛丑",
+        "己亥",
+        "丙寅"
+      ],
+      "proper": [],
+      "same": [],
+      "hiddenDay": {
+        "p": "己亥",
+        "officerElement": "木",
+        "elementBirth": "亥",
+        "hidden": [
+          "甲"
+        ],
+        "proper": [
+          "甲"
+        ],
+        "same": [],
+        "selfPhase": "胎"
+      },
+      "monthLegal": true,
+      "hourLegal": true
+    },
+    {
+      "name": "副使",
+      "p": [
+        "丁亥",
+        "壬寅",
+        "己亥",
+        "乙亥"
+      ],
+      "proper": [],
+      "same": [
+        "乙亥"
+      ],
+      "hiddenDay": {
+        "p": "己亥",
+        "officerElement": "木",
+        "elementBirth": "亥",
+        "hidden": [
+          "甲"
+        ],
+        "proper": [
+          "甲"
+        ],
+        "same": [],
+        "selfPhase": "胎"
+      },
+      "monthLegal": true,
+      "hourLegal": true
+    },
+    {
+      "name": "知县",
+      "p": [
+        "甲子",
+        "丁卯",
+        "乙巳",
+        "丙子"
+      ],
+      "proper": [],
+      "same": [],
+      "hiddenDay": {
+        "p": "乙巳",
+        "officerElement": "金",
+        "elementBirth": "巳",
+        "hidden": [
+          "庚"
+        ],
+        "proper": [
+          "庚"
+        ],
+        "same": [],
+        "selfPhase": "浴"
+      },
+      "monthLegal": true,
+      "hourLegal": true
+    }
+  ],
+  "checks": {
+    "wangProxy": true,
+    "wangDifferent": true,
+    "tanThree": true,
+    "liGeng": true,
+    "trine12": true,
+    "noCommonStem": true,
+    "fireSoil": true,
+    "group4": true,
+    "renWealth": true,
+    "darkBirth4": true,
+    "darkProper2": true,
+    "darkSelfNotAllJue": true,
+    "chartsNoProper": true,
+    "chartsVisibleSevenKill": true,
+    "chartsLegal": true
+  }
+}
