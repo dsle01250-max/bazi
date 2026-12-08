@@ -1,0 +1,234 @@
+{
+  "scope": "Three source examples from the same manuscript; conditional day anchor and gate; no independent manuscript or historical date. The two alternative error explanations are mathematically indistinguishable here.",
+  "rows": [
+    {
+      "id": "p70–71 元首",
+      "month": 1,
+      "day": "丙申",
+      "hour": "午",
+      "first": "卯",
+      "under": "戌",
+      "dayAnchor": "亥",
+      "nightAnchor": "酉",
+      "observed": [
+        [
+          "卯",
+          "太常",
+          "父母"
+        ],
+        [
+          "申",
+          "六合",
+          "妻財"
+        ],
+        [
+          "丑",
+          "太陰",
+          "子孫"
+        ]
+      ],
+      "r": 5,
+      "monthGeneral": "亥",
+      "trs": [
+        "卯",
+        "申",
+        "丑"
+      ],
+      "rings": [
+        {
+          "a": "亥",
+          "d": -1
+        }
+      ],
+      "ground": "午",
+      "dir": -1,
+      "skyDir": 1,
+      "groundHits": 3,
+      "skyHits": 0,
+      "kinHits": 3,
+      "wrongFrameFirst": "六合",
+      "middleGeneral": "六合"
+    },
+    {
+      "id": "p71–72 重審",
+      "month": 3,
+      "day": "甲辰",
+      "hour": "午",
+      "first": "申",
+      "under": "巳",
+      "dayAnchor": "丑",
+      "nightAnchor": "未",
+      "observed": [
+        [
+          "申",
+          "青龍",
+          "官鬼"
+        ],
+        [
+          "亥",
+          "朱雀",
+          "父母"
+        ],
+        [
+          "寅",
+          "天后",
+          "兄弟"
+        ]
+      ],
+      "r": 3,
+      "monthGeneral": "酉",
+      "trs": [
+        "申",
+        "亥",
+        "寅"
+      ],
+      "rings": [
+        {
+          "a": "丑",
+          "d": -1
+        }
+      ],
+      "ground": "戌",
+      "dir": -1,
+      "skyDir": 1,
+      "groundHits": 3,
+      "skyHits": 0,
+      "kinHits": 3,
+      "wrongFrameFirst": "朱雀",
+      "middleGeneral": "朱雀"
+    },
+    {
+      "id": "p72–73 知一",
+      "month": 7,
+      "day": "甲戌",
+      "hour": "辰",
+      "first": "辰",
+      "under": "卯",
+      "dayAnchor": "丑",
+      "nightAnchor": "未",
+      "observed": [
+        [
+          "辰",
+          "六合",
+          "妻財"
+        ],
+        [
+          "巳",
+          "勾陳",
+          "子孫"
+        ],
+        [
+          "午",
+          "青龍",
+          "子孫"
+        ]
+      ],
+      "r": 1,
+      "monthGeneral": "巳",
+      "trs": [
+        "辰",
+        "巳",
+        "午"
+      ],
+      "rings": [
+        {
+          "a": "丑",
+          "d": 1
+        }
+      ],
+      "ground": "子",
+      "dir": 1,
+      "skyDir": 1,
+      "groundHits": 3,
+      "skyHits": 3,
+      "kinHits": 3,
+      "wrongFrameFirst": "勾陳",
+      "middleGeneral": "勾陳"
+    }
+  ],
+  "sums": {
+    "ground": 9,
+    "sky": 3,
+    "kin": 9,
+    "middleAsFirst": 0,
+    "wrongFrameAsFirst": 0
+  },
+  "fitGates": [
+    "子",
+    "亥"
+  ],
+  "skyGates": [],
+  "heldout": {
+    "observed": {
+      "month": 1,
+      "stem": "甲",
+      "dayBranch": "子",
+      "hour": "辰",
+      "first": "寅",
+      "firstUnder": "未",
+      "last": "辰",
+      "firstGeneral": "勾陳",
+      "lastGeneral": "玄武",
+      "kin": "外孙"
+    },
+    "variants": [
+      {
+        "time": "旦",
+        "a": "丑",
+        "ground": "午",
+        "d": -1,
+        "first": "天后",
+        "middle": "勾陳",
+        "last": "玄武",
+        "wrongFrameFirst": "勾陳"
+      },
+      {
+        "time": "暮",
+        "a": "未",
+        "ground": "子",
+        "d": 1,
+        "first": "白虎",
+        "middle": "朱雀",
+        "last": "玄武",
+        "wrongFrameFirst": "朱雀"
+      }
+    ],
+    "heldoutGates": [
+      {
+        "start": "子",
+        "d": -1,
+        "first": "天后",
+        "last": "玄武"
+      },
+      {
+        "start": "亥",
+        "d": -1,
+        "first": "天后",
+        "last": "玄武"
+      }
+    ],
+    "standard": "兄弟",
+    "lowerMixed": "外孙"
+  },
+  "assertions": [
+    "threeCases",
+    "transmissions",
+    "uniqueRing",
+    "dayAnchor",
+    "groundNine",
+    "skyThree",
+    "groundGateCandidates",
+    "skyGateImpossible",
+    "heldoutStable",
+    "dayFirstNotOriginal",
+    "dayLastOriginal",
+    "nightLastOriginal",
+    "nightFirstNotOriginal",
+    "normalKinNine",
+    "distinctKinModes",
+    "middleEqualsOriginal",
+    "wrongFrameEqualsOriginal",
+    "wrongFrameAndMiddleEquivalent",
+    "notGlobalRepair"
+  ]
+}
