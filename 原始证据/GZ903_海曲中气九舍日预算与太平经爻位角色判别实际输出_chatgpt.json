@@ -1,0 +1,331 @@
+{
+  "scope": "Cheng table 6 reconstructed data; no independent absolute ephemeris, missing slips retained; Taiping explicit named roles only",
+  "records": [
+    {
+      "month": 1,
+      "date": 11,
+      "sexagenary": "甲午",
+      "state": "庭",
+      "duration": 30,
+      "slip": null,
+      "offset": 0,
+      "expected": "甲午"
+    },
+    {
+      "month": 2,
+      "date": 11,
+      "sexagenary": "甲子",
+      "state": "門",
+      "duration": 30,
+      "slip": 29,
+      "offset": 30,
+      "expected": "甲子"
+    },
+    {
+      "month": 3,
+      "date": 12,
+      "sexagenary": "甲午",
+      "state": "巷",
+      "duration": 31,
+      "slip": 6,
+      "offset": 60,
+      "expected": "甲午"
+    },
+    {
+      "month": 4,
+      "date": 13,
+      "sexagenary": "乙丑",
+      "state": "術",
+      "duration": 30,
+      "slip": null,
+      "offset": 91,
+      "expected": "乙丑"
+    },
+    {
+      "month": 5,
+      "date": 14,
+      "sexagenary": "乙未",
+      "state": "郭門",
+      "duration": 1,
+      "slip": 21,
+      "offset": 121,
+      "expected": "乙未"
+    },
+    {
+      "month": 5,
+      "date": 15,
+      "sexagenary": "丙申",
+      "state": "野",
+      "duration": 30,
+      "slip": null,
+      "offset": 122,
+      "expected": "丙申"
+    },
+    {
+      "month": 6,
+      "date": 15,
+      "sexagenary": "丙寅",
+      "state": "術",
+      "duration": 31,
+      "slip": 25,
+      "offset": 152,
+      "expected": "丙寅"
+    },
+    {
+      "month": 7,
+      "date": 17,
+      "sexagenary": "丁酉",
+      "state": "巷",
+      "duration": 30,
+      "slip": null,
+      "offset": 183,
+      "expected": "丁酉"
+    },
+    {
+      "month": 8,
+      "date": 17,
+      "sexagenary": "丁卯",
+      "state": "門",
+      "duration": 30,
+      "slip": null,
+      "offset": 213,
+      "expected": "丁卯"
+    },
+    {
+      "month": 9,
+      "date": 18,
+      "sexagenary": "丁酉",
+      "state": "庭",
+      "duration": 30,
+      "slip": 16,
+      "offset": 243,
+      "expected": "丁酉"
+    },
+    {
+      "month": 10,
+      "date": 18,
+      "sexagenary": "丁卯",
+      "state": "堂",
+      "duration": 31,
+      "slip": 32,
+      "offset": 273,
+      "expected": "丁卯"
+    },
+    {
+      "month": 11,
+      "date": 20,
+      "sexagenary": "戊戌",
+      "state": "戶",
+      "duration": 1,
+      "slip": 35,
+      "offset": 304,
+      "expected": "戊戌"
+    },
+    {
+      "month": 11,
+      "date": 21,
+      "sexagenary": "己亥",
+      "state": "室",
+      "duration": 30,
+      "slip": 28,
+      "offset": 305,
+      "expected": "己亥"
+    },
+    {
+      "month": 12,
+      "date": 21,
+      "sexagenary": "己巳",
+      "state": "堂",
+      "duration": 30,
+      "slip": null,
+      "offset": 335,
+      "expected": "己巳"
+    }
+  ],
+  "day": 365,
+  "lengths": [
+    30,
+    29,
+    30,
+    29,
+    30,
+    29,
+    30,
+    29,
+    30,
+    29,
+    30,
+    30
+  ],
+  "lunarYear": 355,
+  "hist": {
+    "庭": 60,
+    "門": 60,
+    "巷": 61,
+    "術": 61,
+    "郭門": 1,
+    "野": 30,
+    "堂": 61,
+    "戶": 1,
+    "室": 30
+  },
+  "qi": [
+    0,
+    30,
+    61,
+    91,
+    121,
+    152,
+    182,
+    213,
+    243,
+    274,
+    304,
+    334
+  ],
+  "shifts": [
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    1,
+    1
+  ],
+  "fits": [
+    {
+      "year": 360,
+      "lower": 4,
+      "upper": 1,
+      "feasible": false
+    },
+    {
+      "year": 364,
+      "lower": 1,
+      "upper": 0.6666666666666679,
+      "feasible": false
+    },
+    {
+      "year": 365,
+      "lower": 0.25,
+      "upper": 0.3333333333333286,
+      "feasible": true
+    },
+    {
+      "year": 365.25,
+      "lower": 0.125,
+      "upper": 0.1875,
+      "feasible": true
+    },
+    {
+      "year": 366,
+      "lower": 0,
+      "upper": -0.5,
+      "feasible": false
+    }
+  ],
+  "tp": [
+    {
+      "role": "德",
+      "b": 0,
+      "read": 0,
+      "expected": 0
+    },
+    {
+      "role": "德",
+      "b": 1,
+      "read": 1,
+      "expected": 1
+    },
+    {
+      "role": "德",
+      "b": 2,
+      "read": 2,
+      "expected": 2
+    },
+    {
+      "role": "德",
+      "b": 3,
+      "read": 3,
+      "expected": 3
+    },
+    {
+      "role": "德",
+      "b": 4,
+      "read": 4,
+      "expected": 4
+    },
+    {
+      "role": "德",
+      "b": 5,
+      "read": 6,
+      "expected": 5
+    },
+    {
+      "role": "刑",
+      "b": 6,
+      "read": 0,
+      "expected": 0
+    },
+    {
+      "role": "刑",
+      "b": 7,
+      "read": 1,
+      "expected": 1
+    },
+    {
+      "role": "刑",
+      "b": 8,
+      "read": 2,
+      "expected": 2
+    },
+    {
+      "role": "刑",
+      "b": 10,
+      "read": 4,
+      "expected": 4
+    },
+    {
+      "role": "刑",
+      "b": 11,
+      "read": 6,
+      "expected": 5
+    },
+    {
+      "role": "刑",
+      "b": 0,
+      "read": 6,
+      "expected": 6
+    },
+    {
+      "role": "刑",
+      "b": 5,
+      "read": 0,
+      "expected": 1
+    },
+    {
+      "role": "德",
+      "b": 9,
+      "read": 3,
+      "expected": 3
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
