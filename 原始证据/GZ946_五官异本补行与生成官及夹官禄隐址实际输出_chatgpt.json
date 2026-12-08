@@ -1,0 +1,225 @@
+{
+  "scope": "Text tables and two clip examples; generated phase formula uses forward element lifecycle, not yin-stem lifecycle; token count not number of actual activated objects; no implied conjunction or disjunction in 聚官; full trine trigger unresolved; no historical chart dates.",
+  "rows": [
+    {
+      "host": "甲乙",
+      "h": "木",
+      "o": "金",
+      "stems": "庚辛",
+      "branches": "巳酉丑",
+      "tokenCount": 5,
+      "gen": [
+        "辛巳",
+        "庚申",
+        "辛酉"
+      ],
+      "calc": [
+        "辛巳",
+        "庚申",
+        "辛酉"
+      ],
+      "meet": "辛丑",
+      "meetStem": "金",
+      "grave": "丑",
+      "off": "金",
+      "generatedInGroup": [
+        "巳",
+        "酉"
+      ],
+      "explicitBranchCount": 3,
+      "unionRole": "庚辛巳酉丑"
+    },
+    {
+      "host": "丙丁",
+      "h": "火",
+      "o": "水",
+      "stems": "壬癸",
+      "branches": "申子辰",
+      "tokenCount": 5,
+      "gen": [
+        "壬申",
+        "癸亥",
+        "壬子"
+      ],
+      "calc": [
+        "壬申",
+        "癸亥",
+        "壬子"
+      ],
+      "meet": "壬辰",
+      "meetStem": "水",
+      "grave": "辰",
+      "off": "水",
+      "generatedInGroup": [
+        "申",
+        "子"
+      ],
+      "explicitBranchCount": 3,
+      "unionRole": "壬癸申子辰"
+    },
+    {
+      "host": "戊己",
+      "h": "土",
+      "o": "木",
+      "stems": "甲乙",
+      "branches": "亥卯未",
+      "tokenCount": 5,
+      "gen": [
+        "乙亥",
+        "甲寅",
+        "乙卯"
+      ],
+      "calc": [
+        "乙亥",
+        "甲寅",
+        "乙卯"
+      ],
+      "meet": "乙未",
+      "meetStem": "木",
+      "grave": "未",
+      "off": "木",
+      "generatedInGroup": [
+        "亥",
+        "卯"
+      ],
+      "explicitBranchCount": 3,
+      "unionRole": "甲乙亥卯未"
+    },
+    {
+      "host": "庚辛",
+      "h": "金",
+      "o": "火",
+      "stems": "丙丁",
+      "branches": "寅午戌",
+      "tokenCount": 5,
+      "gen": [
+        "丙寅",
+        "丁巳",
+        "丙午"
+      ],
+      "calc": [
+        "丙寅",
+        "丁巳",
+        "丙午"
+      ],
+      "meet": "丙戌",
+      "meetStem": "火",
+      "grave": "戌",
+      "off": "火",
+      "generatedInGroup": [
+        "寅",
+        "午"
+      ],
+      "explicitBranchCount": 3,
+      "unionRole": "丙丁寅午戌"
+    },
+    {
+      "host": "壬癸",
+      "h": "水",
+      "o": "土",
+      "stems": "戊己",
+      "branches": "辰戌丑未",
+      "tokenCount": 6,
+      "gen": [
+        "戊申",
+        "己亥",
+        "戊子"
+      ],
+      "calc": [
+        "戊申",
+        "己亥",
+        "戊子"
+      ],
+      "meet": "戊辰",
+      "meetStem": "土",
+      "grave": "辰",
+      "off": "土",
+      "generatedInGroup": [],
+      "explicitBranchCount": 4,
+      "unionRole": "戊己辰戌丑未"
+    }
+  ],
+  "clips": [
+    {
+      "host": "甲",
+      "off": "辛",
+      "center": "癸酉",
+      "left": "壬申",
+      "right": "甲戌",
+      "indices": [
+        8,
+        9,
+        10
+      ],
+      "month": [
+        "壬申",
+        "癸酉",
+        "甲戌"
+      ],
+      "directStem": false,
+      "luBranch": "酉",
+      "xun": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "host": "乙",
+      "off": "庚",
+      "center": "甲申",
+      "left": "癸未",
+      "right": "乙酉",
+      "indices": [
+        19,
+        20,
+        21
+      ],
+      "month": [
+        "癸未",
+        "甲申",
+        "乙酉"
+      ],
+      "directStem": false,
+      "luBranch": "申",
+      "xun": [
+        1,
+        2,
+        2
+      ]
+    }
+  ],
+  "dark": {
+    "example": [
+      "乙亥",
+      "庚辰",
+      "辛卯",
+      "庚寅"
+    ],
+    "guest": [
+      "金",
+      "金",
+      "金"
+    ],
+    "branchHits": [
+      "寅"
+    ],
+    "explicitFire": [],
+    "fullTrine": false,
+    "singleBranchEvidence": true,
+    "note": "又暗官 example, not direct witness for full-trine requirement of 暗官"
+  },
+  "checks": {
+    "fiveStemRoles": true,
+    "tokenCount": true,
+    "generated15": true,
+    "generatedEarthWater": true,
+    "grave5": true,
+    "trineDistinct": true,
+    "clipMid": true,
+    "clipMonth": true,
+    "clipHidden": true,
+    "clipCrossXun": true,
+    "darkSingle": true
+  }
+}
