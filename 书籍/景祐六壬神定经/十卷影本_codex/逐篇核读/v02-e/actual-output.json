@@ -1,0 +1,157 @@
+{
+  "scope": "Only explicit month/day vetoes, one Xuannu example, two preserved customer lists and one native alignment.",
+  "gates": {
+    "domain_cells": 1440,
+    "blocked_cells": {
+      "ms": 288,
+      "print": 216,
+      "typed": 207
+    },
+    "differences": {
+      "ms_vs_print": {
+        "n": 72,
+        "first_examples": [
+          [
+            1,
+            "壬",
+            "丑"
+          ],
+          [
+            1,
+            "壬",
+            "辰"
+          ],
+          [
+            1,
+            "壬",
+            "戌"
+          ],
+          [
+            1,
+            "癸",
+            "丑"
+          ],
+          [
+            1,
+            "癸",
+            "辰"
+          ]
+        ]
+      },
+      "print_vs_typed": {
+        "n": 9,
+        "first_examples": [
+          [
+            1,
+            "丁",
+            "子"
+          ],
+          [
+            3,
+            "丁",
+            "子"
+          ],
+          [
+            4,
+            "丁",
+            "子"
+          ],
+          [
+            5,
+            "丁",
+            "子"
+          ],
+          [
+            7,
+            "丁",
+            "子"
+          ]
+        ]
+      }
+    }
+  },
+  "xuan_nu": {
+    "signed_steps": [
+      -3,
+      5
+    ],
+    "sequence": [
+      "神后",
+      "從魁",
+      "功曹",
+      "登明",
+      "天罡",
+      "大吉",
+      "勝光",
+      "太衝",
+      "傳送",
+      "太乙",
+      "河魁",
+      "小吉"
+    ],
+    "unprinted_rows_checked": 9,
+    "constant_step_distinct": 4
+  },
+  "ling_xia": {
+    "summary": {
+      "ms": {
+        "entries": 10,
+        "distinct": 9,
+        "repeat": [
+          [
+            [
+              "月將",
+              "太歲"
+            ],
+            2
+          ]
+        ]
+      },
+      "print": {
+        "entries": 12,
+        "distinct": 12,
+        "repeat": []
+      }
+    },
+    "print_pairs_not_attested_in_ms": [
+      [
+        "太歲",
+        "本命"
+      ],
+      [
+        "月將",
+        "行年"
+      ],
+      [
+        "月建",
+        "太歲"
+      ]
+    ]
+  },
+  "native_alignment": {
+    "board": {
+      "子": "辰",
+      "丑": "巳",
+      "寅": "午",
+      "卯": "未",
+      "辰": "申",
+      "巳": "酉",
+      "午": "戌",
+      "未": "亥",
+      "申": "子",
+      "酉": "丑",
+      "戌": "寅",
+      "亥": "卯"
+    },
+    "expected_sky_pair": [
+      "丑",
+      "酉"
+    ],
+    "observed_ground": "酉",
+    "reverse_direction_ground": "巳",
+    "fixed_event_hours_that_would_coincide": [
+      "未"
+    ],
+    "original_event_hour": null
+  }
+}

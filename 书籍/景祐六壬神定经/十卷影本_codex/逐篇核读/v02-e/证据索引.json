@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "batch": "SJ-V02-E",
+  "date": "2026-12-08",
+  "signed_by": "Codex",
+  "base_commit": "d97bedbe9589698f74ae8bfe649c75eff2232f17",
+  "observed_upstream_commit": "a9d69cabd31696976d842ecb12fdcd491933d9f6",
+  "read_scope": {"start":"ms-29fc7660:p059:L 釋避忌第三十二","end":"ms-29fc7660:p062:R before 釋行年第三十五","chapters_read":3,"pdf_pages_touched_in_continuous_span":4,"continuous_chapters_cumulative":34,"distinct_pdf_text_pages_in_continuous_span_cumulative":57,"pdf_pages_exhaustively_collated":0,"other_windows":["卷七 p223–224 釋遷官片段"],"next":"ms-29fc7660:p062:R 釋行年第三十五；對讀 p257:L–258:R"},
+  "sections": [
+    {"id":"SJ-V02-32","title":"釋避忌","manuscript":"p059:L–p060:R","print":"p038–039","typed":"p012:l023–027","references":["啟明式例"],"roles":["太歲月建避約","月組到時支映射","日干組到時支映射","不可占事門控"]},
+    {"id":"SJ-V02-33","title":"釋次客","manuscript":"p060:R–p061:R","print":"p039","typed":"p012:l028–034","references":["玄女","靈轄經"],"roles":["依客序交替換用將","先後取法由陰陽將切換","上、下兩個對齊基準","命、年支址下游"]},
+    {"id":"SJ-V02-34","title":"釋次等〔排印次籌〕","manuscript":"p061:L–p062:R","print":"p039","typed":"p012:l035–038","references":["靈轄經"],"roles":["次籌輪換","另一法取四個上神訪問入口","每入口三事","缺日／月將異文"]}
+  ],
+  "references": {
+    "earlier_derivation":"研究整理/GZ900_神定经灵辖行年异文与十二次客坐标网络_chatgpt.md",
+    "earlier_asset":"书籍/景祐六壬神定经/十卷影本_codex/anchors.json",
+    "typed_parallel_online":"https://ctext.org/wiki.pl?chapter=3096771&if=gb",
+    "typed_parallel_locator":"下卷電子目錄約141–145；指向十二客見證，非另獲足本"
+  },
+  "variants": [
+    {"id":"SJ-V02-E01","where":"ms p060:R / print p038 / typed p012","manuscript":"丙丁日忌子時；壬癸日辰戌丑未時","print":"丙丁日忌子時；壬癸日忌未時","typed":"丙日忌子時；壬癸日忌未時","note":"影壬癸行未重寫忌，按日忌欄及章末不可占事作條件覆讀；不補原字"},
+    {"id":"SJ-V02-E02","where":"ms p060–061 / print p039","manuscript":"完整十二人將名","print":"三人後作餘皆倣此例","note":"十二人是玄女例，不補靈轄表客序"},
+    {"id":"SJ-V02-E03","where":"ms p061:R / print p039","manuscript":"靈轄表第十即太歲加行年；第二、第七同月將加太歲","print":"第二月建加太歲；第十月將加行年、第十一太歲加本命、第十二太歲加行年","note":"表形不混用；不裁相異由刪節、補列或別傳造成"},
+    {"id":"SJ-V02-E04","where":"ms p061:L–p062:R / print p039","manuscript":"次等；以月上神，月旁有小字將；則十二等次客備焉","print":"次籌；以日上神；則十二籌次客備焉","note":"四組上神不補齊為固定十二客重對齊，第三入口並非已定"}
+  ],
+  "ring":"子丑寅卯辰巳午未申酉戌亥",
+  "gates": {
+    "month_hours":["卯","子","酉","午","卯","子","酉","午","卯","子","酉","午"],
+    "ms_day_hours":[["甲乙","酉"],["丙丁","子"],["戊己","卯"],["庚辛","午"],["壬癸","辰戌丑未"]],
+    "print_day_hours":[["甲乙","酉"],["丙丁","子"],["戊己","卯"],["庚辛","午"],["壬癸","未"]],
+    "typed_day_hours":[["甲乙","酉"],["丙","子"],["戊己","卯"],["庚辛","午"],["壬癸","未"]],
+    "unmodeled":["避太歲","避月建"]
+  },
+  "xuan_nu": {
+    "location":"p060:L–p061:R, 假令十二月占事",
+    "branch_to_name":["神后","大吉","功曹","太衝","天罡","太乙","勝光","小吉","傳送","從魁","河魁","登明"],
+    "names_in_order":["神后","從魁","功曹","登明","天罡","大吉","勝光","太衝","傳送","太乙","河魁","小吉"],
+    "printed_prefix":["神后","從魁","功曹"],
+    "scope":"從印本前三人固定起點和兩步；影本餘九人用來核算，不據此外推陰將十二人"
+  },
+  "ling_xia_edges": {
+    "ms":[["月將","正時"],["月將","太歲"],["太歲","月建"],["月建","日干"],["歲干","正時"],["月將","日干"],["月將","太歲"],["太歲","月將"],["月將","本命"],["太歲","行年"]],
+    "print":[["月將","正時"],["月建","太歲"],["太歲","月建"],["月建","日干"],["歲干","正時"],["月將","日干"],["月將","太歲"],["太歲","月將"],["月將","本命"],["月將","行年"],["太歲","本命"],["太歲","行年"]]
+  },
+  "numeric_example": {
+    "id":"V07-54-DING-WEI","source":"ms-29fc7660:p224:R","quoted":"以登明加丁年未上，丑至酉",
+    "align_upper":"亥","align_lower":"未","read_sky":"丑","expected_ground":"酉",
+    "event_hour":null,"note":"既無原事件時支，也無下一式盤全部輸入；只核兩個天地盤對應。保留丁年未上的地址用語，不假定所有日歲干原生寄宮。 p224:L 正月辛亥日寅時另例不借入。",
+    "crop":"witness-p224-anchor.jpg","crop_spec":{"dpi":230,"box_px":[1730,55,845,1550]},
+    "pdf_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6",
+    "crop_sha256":"dbce739812be51c2e324c2caa8a3e64857d5af176335944b662050daad1db45b"
+  }
+}
