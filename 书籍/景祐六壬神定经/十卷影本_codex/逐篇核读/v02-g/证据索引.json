@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "batch": "SJ-V02-G",
+  "date": "2026-12-08",
+  "signed_by": "Codex",
+  "base_commit": "def20e770dcce7e82a16d20714ea64e2df58aedb",
+  "observed_upstream_commit": "2c7fa72415c33409e9545575ae558cb0c915757c",
+  "read_scope": {"start":"ms-29fc7660:p064:R 釋神變第三十七","end":"ms-29fc7660:p067:L 卷二末","chapters_read":3,"pdf_pages_touched_in_continuous_span":4,"continuous_chapters_cumulative":39,"distinct_pdf_text_pages_in_continuous_span_cumulative":62,"pdf_pages_exhaustively_collated":0,"volumes_read_through":[1,2],"other_windows":["p068:L 卷三目錄定位，不計正文精讀"],"next":"p070:L 卷三〈元首卦第四十〉連讀至 p073:R〈知一卦〉末，複用已核摘窗"},
+  "sections": [
+    {"id":"SJ-V02-37","title":"釋神變","manuscript":"p064:R–L","print":"p040–041","typed":"p013:l018–022","citations":["靈轄經","一說"],"roles":["有序五行加臨","同類標與題類","五條入克另列","水加條版本異讀"]},
+    {"id":"SJ-V02-38","title":"釋常例","manuscript":"p064:L–p065:L","print":"p041","typed":"p013:l023–029","citations":["靈轄經"],"roles":["上下克題類","內外來源與角色","伏返吟遠近","四課總數與主客","前後遲速"]},
+    {"id":"SJ-V02-39","title":"釋卦略","manuscript":"p065:L–p067:L","print":"p041–042","typed":"p013:l030–p014:l009","citations":["黃帝","集靈經","金匱經"],"roles":["旺生休謝作將來已至已去","歲月日時多種時間尺度","魁離日數成乘積","年上神配天將方向","內外戰"]
+    }
+  ],
+  "references": {
+    "five_phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "numbers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-h/证据索引.json",
+    "registered_officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "ctext":"https://ctext.org/wiki.pl?chapter=3096771&if=gb",
+    "ctext_scope":"下卷釋神變水加水；電子對讀，不計作獨立譜系"
+  },
+  "variants": [
+    {"id":"SJ-V02-G01","where":"ms p064:R / print p040","ms":"水神加水","print":"水神加木","typed":"水神加水","decision":"同類與相生不同；下文爭財物類不變。不能默改紙本"},
+    {"id":"SJ-V02-G02","where":"ms p065:R / print p041","ms":"神克日為用，或將克神皆禍從外來；日克神，神克將皆禍從內起","print":"辰克日為用，或時克辰皆禍從外來；日克辰，辰克將皆禍從內起","decision":"神、辰、將、時不混作同參數；不能跨版本拼句查盤"},
+    {"id":"SJ-V02-G03","where":"ms p065:L / print p041","ms":"天乙臨六門；前主事在天乙後主事遲","print":"天乙臨二門；前主事速，後主事遲","decision":"不替影本補速字，不從門數猜哪幾門，也不改排盤前後"},
+    {"id":"SJ-V02-G04","where":"ms p066:R / print p041","ms":"太乙為朱雀加年則將來年四月丙丁日","print":"太乙為朱雀加年則本年四月丙丁日","decision":"原句時間錨異；無年月刻分齊備算例，不轉現代曆日"},
+    {"id":"SJ-V02-G05","where":"ms p067:R–L / print p042","ms":"將得所勝禍從外來；假令傳送臨年，將得青龍，木將畏金神故曰禍從內起","print":"年上功曹配太陰為外來；另起所畏條，傳送臨午配青龍為內出","decision":"影本勝句下接畏例，不借印本補缺；內外戰定義兩本相容"}
+  ],
+  "shenbian": {
+    "first_five_ms":[["木","木"],["火","火"],["土","土"],["金","金"],["水","水"]],
+    "first_five_print":[["木","木"],["火","火"],["土","土"],["金","金"],["水","木"]],
+    "first_five_topics":["文書木器至縣官","口舌田宅至官司","爭田園家宅移動","遷移分財異居","爭財帛類"],
+    "other_saying":[["金","木"],["土","水"],["木","土"],["水","火"],["火","金"]],
+    "scope":"ordered element words; even if the relation can be checked, this passage does not uniquely label every carrier"
+  },
+  "battle_checks": [
+    {"id":"V02-39-ms-and-print","sky":"申","officer":"青龍","expected":"內戰","where":"p067:R / print p042；落在年／午之異不帶進元素方向判定"},
+    {"id":"V02-39-print-only","sky":"寅","officer":"太陰","expected":"外戰","where":"print p042；影本無對應完整例，不補"}
+  ],
+  "same_sky_control":{"sky":"申","attested":["V03-41","V03-44"],"synthetic_officer":"朱雀"},
+  "time_product":{"locus":"p067:R","upper":"戌","lower":"未","factor_labels":["河魁","未"],"expected_product":40,"scope":"書內四十日內，非已知具體日期"},
+  "witnesses":[
+    {"file":"witness-ms-p064-water.jpg","dpi":238,"box_px":[1320,1050,460,920],"sha256":"b5a17855a3c127b2f18aebe3c0296bedf2227b57adb0470c43d584282a45f232","source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"},
+    {"file":"witness-print-p040-water.jpg","dpi":240,"box_px":[190,1185,165,710],"sha256":"c09a3bf04b0c25facbb015e6c0373998d7e3b68ccdf1a5c771a8148b94248488","source_sha256":"ddded0855ae1099120863f9dd19b1afeb6500f7ce172903a9cc14f3397cf875a"}
+  ]
+}
