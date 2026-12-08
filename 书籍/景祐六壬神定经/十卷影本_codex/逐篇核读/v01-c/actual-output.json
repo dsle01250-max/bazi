@@ -1,0 +1,280 @@
+{
+  "scope": "three textual teaching charts, no absolute calendar dates or outcomes",
+  "charts": [
+    {
+      "id": "SJ-V01-10-E1",
+      "general": "亥",
+      "stem_seat": "寅",
+      "board": [
+        [
+          "子",
+          "酉"
+        ],
+        [
+          "丑",
+          "戌"
+        ],
+        [
+          "寅",
+          "亥"
+        ],
+        [
+          "卯",
+          "子"
+        ],
+        [
+          "辰",
+          "丑"
+        ],
+        [
+          "巳",
+          "寅"
+        ],
+        [
+          "午",
+          "卯"
+        ],
+        [
+          "未",
+          "辰"
+        ],
+        [
+          "申",
+          "巳"
+        ],
+        [
+          "酉",
+          "午"
+        ],
+        [
+          "戌",
+          "未"
+        ],
+        [
+          "亥",
+          "申"
+        ]
+      ],
+      "lessons": [
+        "亥甲",
+        "申亥",
+        "酉子",
+        "午酉"
+      ],
+      "gate": "upper_over_lower",
+      "initial": "午",
+      "support": "酉",
+      "transmissions": [
+        "午",
+        "卯",
+        "子"
+      ],
+      "reproduced_source_fields": [
+        "initial",
+        "support",
+        "gate"
+      ]
+    },
+    {
+      "id": "SJ-V03-40-E1",
+      "general": "亥",
+      "stem_seat": "巳",
+      "board": [
+        [
+          "子",
+          "巳"
+        ],
+        [
+          "丑",
+          "午"
+        ],
+        [
+          "寅",
+          "未"
+        ],
+        [
+          "卯",
+          "申"
+        ],
+        [
+          "辰",
+          "酉"
+        ],
+        [
+          "巳",
+          "戌"
+        ],
+        [
+          "午",
+          "亥"
+        ],
+        [
+          "未",
+          "子"
+        ],
+        [
+          "申",
+          "丑"
+        ],
+        [
+          "酉",
+          "寅"
+        ],
+        [
+          "戌",
+          "卯"
+        ],
+        [
+          "亥",
+          "辰"
+        ]
+      ],
+      "lessons": [
+        "戌丙",
+        "卯戌",
+        "丑申",
+        "午丑"
+      ],
+      "gate": "upper_over_lower",
+      "initial": "卯",
+      "support": "戌",
+      "transmissions": [
+        "卯",
+        "申",
+        "丑"
+      ],
+      "stem_seat_inferred_from_printed_first_lesson": "巳",
+      "reproduced_source_fields": [
+        "initial",
+        "support",
+        "gate",
+        "lessons",
+        "transmissions"
+      ]
+    },
+    {
+      "id": "SJ-V03-41-E1",
+      "general": "酉",
+      "stem_seat": "寅",
+      "board": [
+        [
+          "子",
+          "卯"
+        ],
+        [
+          "丑",
+          "辰"
+        ],
+        [
+          "寅",
+          "巳"
+        ],
+        [
+          "卯",
+          "午"
+        ],
+        [
+          "辰",
+          "未"
+        ],
+        [
+          "巳",
+          "申"
+        ],
+        [
+          "午",
+          "酉"
+        ],
+        [
+          "未",
+          "戌"
+        ],
+        [
+          "申",
+          "亥"
+        ],
+        [
+          "酉",
+          "子"
+        ],
+        [
+          "戌",
+          "丑"
+        ],
+        [
+          "亥",
+          "寅"
+        ]
+      ],
+      "lessons": [
+        "巳甲",
+        "申巳",
+        "未辰",
+        "戌未"
+      ],
+      "gate": "lower_over_upper",
+      "initial": "申",
+      "support": "巳",
+      "transmissions": [
+        "申",
+        "亥",
+        "寅"
+      ],
+      "stem_seat_inferred_from_printed_first_lesson": "寅",
+      "reproduced_source_fields": [
+        "initial",
+        "support",
+        "gate",
+        "lessons",
+        "transmissions"
+      ]
+    }
+  ],
+  "target_text_topics_after_selection": {
+    "same_initial_for_both": "午",
+    "phase": "火",
+    "labels": {
+      "人性": "禮",
+      "病位文本標籤": "心"
+    },
+    "input_pitch": null
+  },
+  "negative_controls_target": [
+    {
+      "control": "negate_board_offset",
+      "derived_gate": "lower_over_upper",
+      "derived_initial": "申",
+      "lessons": [
+        "巳甲",
+        "申巳",
+        "卯子",
+        "午卯"
+      ],
+      "reproduces": false
+    },
+    {
+      "control": "day_branch_in_place_of_stem_seat",
+      "derived_gate": "outside_scope",
+      "derived_initial": null,
+      "lessons": [
+        "酉甲",
+        "午酉",
+        "酉子",
+        "午酉"
+      ],
+      "reproduces": false
+    },
+    {
+      "control": "replace_hai_general_with_zi",
+      "derived_gate": "outside_scope",
+      "derived_initial": null,
+      "lessons": [
+        "子甲",
+        "戌子",
+        "戌子",
+        "申戌"
+      ],
+      "reproduces": false
+    }
+  ]
+}

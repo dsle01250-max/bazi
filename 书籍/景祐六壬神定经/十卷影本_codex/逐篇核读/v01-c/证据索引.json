@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "batch": "SJ-V01-C",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "313583902b1e3a7a63f0d1b269dd6ffb96d3edb9",
+  "read_scope": {
+    "first":"ms-29fc7660:p016:R 釋五音第九",
+    "last":"ms-29fc7660:p021:R before 釋六情第十一",
+    "pdf_pages_touched":6,
+    "chapters_read":2,
+    "continuous_chapters_cumulative":10,
+    "distinct_pdf_pages_in_continuous_span_cumulative":17,
+    "pdf_pages_exhaustively_collated":0,
+    "other_selected_windows":["p038","p040","p042:R","p056","p070-p072","p292-p296 selected"],
+    "next":"ms-29fc7660:p021:R 釋六情第十一"
+  },
+  "sections":[
+    {"id":"SJ-V01-09","title":"釋五音","range":["p016:R","p018:L"],"roles":["五音与五行五常五事对应","声调与政治象义","乐器旁注"],"citations":["傳","蔡邕","班固","律曆志","樂志"]},
+    {"id":"SJ-V01-10","title":"釋五性","range":["p019:R","p021:R"],"roles":["五行选五常或脏","已发用状态按所问题类输出"],"citations":["傳","詩緯","黃帝","素問","孔子"]},
+    {"id":"SJ-V03-40","title":"元首卦教学例","range":["p070:L","p071:R"],"roles":["上克下","四课明列","三传明列"],"citations":["金匱經"]},
+    {"id":"SJ-V03-41","title":"重審卦教学例","range":["p071:R","p072:R"],"roles":["下克上","四课明列","三传明列","反推甲取址"],"citations":["金匱經"]}
+  ],
+  "variants":[
+    {"id":"SJ-V01-C01","ms":"p018:R 商為金…五事為言","print":"p017 同為言","typed":"p003:l037 五事为青","status":"文字附件原页见青，不是TXT误识；排盘复算不涉及该字"},
+    {"id":"SJ-V01-C02","ms":"p016:L 五音下有器物声类小字；p020:L至p021:R另有味注","print":"p016-p018 未见这组成列小注","typed":"p003-p004 未收这组小注","status":"小注另存，不认书手时代；木味咸不改为酸"},
+    {"id":"SJ-V01-C03","ms":"p020:R-L 此智而近信；土此信而近仁；先土后金","print":"p018 水此信而近智；土此智而近仁；先金后土","typed":"p004:l014-l018 同排印主要次序及两处互易","status":"五常正配不改；互近段非同一表，不强补"},
+    {"id":"SJ-V01-C04","ms":"p056:R 轉月胎以加正時；同影本p315:R 以月將加正時","print":"p037 轉月將以加正時","typed":"p011:l040 转月将以加正时","status":"补正V01-A该摘窗的底本字；三例复装用独立月将表与原例检查，不解释胎为另一参数"}
+  ],
+  "experiment_inputs":{
+    "branch_cycle":"子丑寅卯辰巳午未申酉戌亥",
+    "element_by_branch":{"子":"水","丑":"土","寅":"木","卯":"木","辰":"土","巳":"火","午":"火","未":"土","申":"金","酉":"金","戌":"土","亥":"水"},
+    "element_by_stem":{"甲":"木","丙":"火"},
+    "overcomes":{"木":"土","火":"金","土":"水","金":"木","水":"火"},
+    "month_general":{"正":"亥","三":"酉"},
+    "stem_address_candidate":{"甲":"寅","丙":"巳"},
+    "topic_output_for_fire":{"人性":"禮","病位文本標籤":"心"},
+    "cases":[
+      {"id":"SJ-V01-10-E1","role":"target","month":"正","stem":"甲","day_branch":"子","hour":"寅","expected_initial":"午","expected_support":"酉","expected_gate":"upper_over_lower","source":"ms-29fc7660:p021:R"},
+      {"id":"SJ-V03-40-E1","role":"separate_text_case","month":"正","stem":"丙","day_branch":"申","hour":"午","expected_initial":"卯","expected_support":"戌","expected_gate":"upper_over_lower","expected_lessons":["戌丙","卯戌","丑申","午丑"],"expected_transmissions":["卯","申","丑"],"source":"ms-29fc7660:p070:L-p071:R"},
+      {"id":"SJ-V03-41-E1","role":"separate_text_case","month":"三","stem":"甲","day_branch":"辰","hour":"午","expected_initial":"申","expected_support":"巳","expected_gate":"lower_over_upper","expected_lessons":["巳甲","申巳","未辰","戌未"],"expected_transmissions":["申","亥","寅"],"source":"ms-29fc7660:p071:L-p072:R"}
+    ]
+  }
+}
