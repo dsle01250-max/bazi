@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "batch": "SJ-V02-F",
+  "date": "2026-12-08",
+  "signed_by": "Codex",
+  "base_commit": "ce0d4f4cff9586ead057168317d787a9a9a0102d",
+  "observed_upstream_commit": "932fb1bdcc7b2f27c28954223e1b22061b3dca08",
+  "read_scope": {"start":"ms-29fc7660:p062:R 釋行年第三十五","end":"ms-29fc7660:p064:R before 釋神變第三十七","chapters_read":2,"pdf_pages_touched_in_continuous_span":3,"continuous_chapters_cumulative":36,"distinct_pdf_text_pages_in_continuous_span_cumulative":59,"pdf_pages_exhaustively_collated":0,"other_windows":["p257:R–p258:L 卷八第八十八篇及前篇末句"],"next":"p064:R 釋神變第三十七，再接釋常例"},
+  "sections": [
+    {"id":"SJ-V02-35","title":"釋行年","manuscript":"p062:R","print":"p039；另核NLC511 p039","typed":"p012:l039–p013:l002","citations":["靈轄經"],"roles":["一歲起點","男女方向分流","一歲一辰","輸出複合干支"]},
+    {"id":"SJ-V02-36","title":"釋將傳","manuscript":"p062:L–p064:R","print":"p040","typed":"p013:l003–017","citations":["玄女","集神經","神樞經","金匱經","集靈經"],"roles":["三傳相生相克","天將題類","順序異向語義","行年上神作另外的救助條件"]},
+    {"id":"SJ-V08-88","title":"占懷孕是男女","manuscript":"p257:R–258:L","print":null,"typed":null,"citations":["連珠經","金匱經"],"roles":["二歲起點異讀","壬子及癸丑的陰陽分支","明記本命寅與行年子","讀兩個地盤地址","天將起錨反例"],"scope":"卷二以外的定向核讀，不計入連續進度。古書判語不是實測或現代適用規則。"}
+  ],
+  "references": {
+    "previous_age":"书籍/景祐六壬神定经/十卷影本_codex/age-case-run.json",
+    "previous_noble":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "previous_analysis":["GZ899","GZ900","SJ-V02-E"],
+    "nlc_online":"https://upload.wikimedia.org/wikipedia/commons/3/39/NLC511-023031404036960-39139_%E6%99%AF%E7%A5%90%E5%85%AD%E7%8E%8B%E7%A5%9E%E5%AE%9A%E7%B6%93%E5%8F%8A%E5%85%B6%E4%BB%96%E4%B8%80%E7%A8%AE.pdf#page=39"
+  },
+  "variants": [
+    {"id":"SJ-V02-F01","where":"ms p062:R / nlc1939 p039 / NLC511 p039","readback":"女一歲壬申、十一歲壬午，明示逆行；所核原頁無女子二十一歲壬辰","status":"另查在線摘要誤添壬辰，不用摘要升格為第四項原例"},
+    {"id":"SJ-V02-F02","where":"ms p257:L","readback":"女命二歲起壬申逆行；二十一歲當在壬子；其後另說若在癸丑","status":"壬子是主例，癸丑是條件分支，非兩個版本的互換字或另一條獨立年齡觀測"},
+    {"id":"SJ-V02-F03","where":"ms p063:L / nlc1939 p040","readback":"集靈經引句：人〔年/言字形待覆〕上見水神，用起金臨火；印本人年上值可辨","status":"只判另取年上神作救助，不視為改變初傳或全局判定"},
+    {"id":"SJ-V02-F04","where":"ms p258:R","readback":"行年在子；自丑用天逆行；天空加未落寅，太常巳；後綴牽及天罡的句讀未裁","status":"天將取錨為可判別例；不把未穩字句硬補成太常明示落子"}
+  ],
+  "age_loci": {
+    "female_start":"壬申",
+    "printed_lower_volume":{"origin_age":1,"direction_word":"逆","age_11":"壬午"},
+    "ms_volume_eight":{"origin_age":2,"direction_word":"逆","age_21_primary":"壬子","conditional_alternate":"癸丑"},
+    "scope":"強制合為一條一歲壬申、每歲固定步長的軌跡方可測跨篇矛盾；不預設兩篇實際用同一軌。"
+  },
+  "native_board": {
+    "location":"p258:R","month":11,"general":"丑","day":"乙卯","hour":"申",
+    "natal_address":"寅","annual_address":"子","noble_from_text":"丑","direction":-1,
+    "expected_pairs":[["未","天空"],["巳","太常"]],"explicit_natal_upper":"未","explicit_annual_upper":null,
+    "chronological_age":null,"note":"本命、行年由原例直接給支址，沒有出生歲干和實年齡，不能反推從哪一歲起算。"
+  },
+  "witnesses": [
+    {"page":"p257:L","crop":"witness-p257-age.jpg","box_px":[520,65,720,1600],"dpi":210,"sha256":"8ed6c2fd17118bc37aa53986100ee21c52987beb15f4034be5188ac0ded1b51c"},
+    {"page":"p258:R","crop":"witness-p258-board.jpg","box_px":[1640,10,620,1590],"dpi":200,"sha256":"e7edb02a915f7382d04e0775f608b9205883a48ead1de3de94aae96b27589af6"}
+  ]
+}

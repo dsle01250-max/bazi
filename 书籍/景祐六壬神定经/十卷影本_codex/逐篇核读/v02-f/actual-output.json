@@ -1,0 +1,112 @@
+{
+  "scope": "Book-internal age arithmetic and address classification. No prediction of sex, no dated physical chart.",
+  "joined_female_stride_test": {
+    "age_11_matching_strides_mod60": [
+      1,
+      7,
+      13,
+      19,
+      25,
+      31,
+      37,
+      43,
+      49,
+      55
+    ],
+    "age_21_forced_by_age_11_under_joined_fixed_stride": [
+      "壬辰"
+    ],
+    "strides_fitting_both_main_examples": [],
+    "volume_2_reverse_age_11": "壬戌",
+    "volume_8_reverse_age_21_from_stated_age_two": "癸丑",
+    "volume_8_reverse_age_21_from_age_one": "壬子"
+  },
+  "branch_projection": {
+    "preimages_per_branch": {
+      "子": 5,
+      "丑": 5,
+      "寅": 5,
+      "卯": 5,
+      "辰": 5,
+      "巳": 5,
+      "午": 5,
+      "未": 5,
+      "申": 5,
+      "酉": 5,
+      "戌": 5,
+      "亥": 5
+    },
+    "parity_changes_when_switching_from_stem_to_branch": 0,
+    "example_addresses": {
+      "子": [
+        "甲子",
+        "丙子",
+        "戊子",
+        "庚子",
+        "壬子"
+      ],
+      "丑": [
+        "乙丑",
+        "丁丑",
+        "己丑",
+        "辛丑",
+        "癸丑"
+      ]
+    }
+  },
+  "natal_annual_in_one_plate": {
+    "general_on_event_hour": "丑",
+    "natal": {
+      "address": "寅",
+      "upper": "未",
+      "upper_text_attested": true
+    },
+    "annual": {
+      "address": "子",
+      "upper": "巳",
+      "upper_text_attested": false
+    },
+    "matching_sky_origin_and_direction": [
+      [
+        "丑",
+        -1
+      ]
+    ],
+    "noble_earth_address": "申",
+    "generic_anchor_controls": [
+      {
+        "sky_origin": "子",
+        "direction": -1,
+        "officers": [
+          "青龍",
+          "白虎"
+        ]
+      },
+      {
+        "sky_origin": "子",
+        "direction": 1,
+        "officers": [
+          "白虎",
+          "青龍"
+        ]
+      },
+      {
+        "sky_origin": "申",
+        "direction": -1,
+        "officers": [
+          "螣蛇",
+          "六合"
+        ]
+      },
+      {
+        "sky_origin": "申",
+        "direction": 1,
+        "officers": [
+          "天后",
+          "玄武"
+        ]
+      }
+    ],
+    "actual_age": null
+  }
+}

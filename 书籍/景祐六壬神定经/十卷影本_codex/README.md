@@ -30,7 +30,8 @@
 - **SJ-V02-C**：[校录](逐篇核读/v02-c/影本校录.md)｜[精读与校勘](逐篇核读/v02-c/精读与校勘.md)｜[双锚、天官与算例索引](逐篇核读/v02-c/证据索引.json)｜[实跑](逐篇核读/v02-c/actual-output.json)。卷二第二十八、二十九篇已读；地盘定向候选五例十三配对相合，寅时例只容旦贵，但仍不能钉刻分界。
 - **SJ-V02-D**：[校录和影像窗](逐篇核读/v02-d/影本校录.md)｜[精读与校勘](逐篇核读/v02-d/精读与校勘.md)｜[证据索引](逐篇核读/v02-d/证据索引.json)｜[实跑](逐篇核读/v02-d/actual-output.json)。读毕〈釋造式〉〈釋用式〉；〈知一卦〉「天罡加卯」覆核纠正前批摘误，甲/申保留功能对照。
 - **SJ-V02-E**：[摘校和影像窗](逐篇核读/v02-e/影本校录.md)｜[精读](逐篇核读/v02-e/精读与校勘.md)｜[证据索引](逐篇核读/v02-e/证据索引.json)｜[实跑](逐篇核读/v02-e/actual-output.json)。读毕〈釋避忌〉〈釋次客〉〈釋次等〉；实核玄女十二人序、灵辖十/十二序及卷七亥加未、丑覆酉。
-- 下批从影本 p062:R〈釋行年第三十五〉开始，和卷八行年例对读。见 [SJ-V02-E 凭证](../../../凭证/神定经避忌次客与次筹接续_20261208_codex.md)。
+- **SJ-V02-F**：[摘校和影像窗](逐篇核读/v02-f/影本校录.md)｜[精读](逐篇核读/v02-f/精读与校勘.md)｜[证据索引](逐篇核读/v02-f/证据索引.json)｜[实跑](逐篇核读/v02-f/actual-output.json)。读毕〈釋行年〉〈釋將傳〉；固定步长不能接合女性两主例，卷八盘上可分本命、行年地址与天乙另锚。
+- 下批从影本 p064:R〈釋神變第三十七〉接〈釋常例〉。见 [SJ-V02-F 凭证](../../../凭证/神定经行年将传与卷八支址接续_20261208_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -52,6 +53,7 @@ python -X utf8 实验/神定经日出没均刻与昼夜旁注_codex.py "$book/�
 python -X utf8 实验/神定经天乙双锚与十二天官布列_codex.py "$book/逐篇核读/v02-c/证据索引.json"
 python -X utf8 实验/神定经知一比用遮蔽异文_codex.py "$book/逐篇核读/v02-d/证据索引.json"
 python -X utf8 实验/神定经次客次筹与重对齐实例_codex.py "$book/逐篇核读/v02-e/证据索引.json"
+python -X utf8 实验/神定经行年等距反例与卷八支址_codex.py "$book/逐篇核读/v02-f/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 
