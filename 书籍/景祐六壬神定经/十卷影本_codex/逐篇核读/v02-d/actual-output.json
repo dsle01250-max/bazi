@@ -1,0 +1,121 @@
+{
+  "scope": "One native Zhiyi example with prior controls; no inferred date; no text updated from arithmetic.",
+  "previous_controls_passed": [
+    "SJ-V01-10-E1",
+    "SJ-V03-40-E1",
+    "SJ-V03-41-E1"
+  ],
+  "identity_relations_after_whole_view_turn": true,
+  "prose_checks": [
+    {
+      "quoted": "辰卯",
+      "actual": "辰卯"
+    },
+    {
+      "quoted": "亥戌",
+      "actual": "亥戌"
+    }
+  ],
+  "prior_miscopied_relations": [
+    {
+      "quoted": "辰寅",
+      "actual": "卯寅"
+    },
+    {
+      "quoted": "亥戌",
+      "actual": "亥戌"
+    }
+  ],
+  "typed_as_day_stem": {
+    "lessons": [
+      "卯甲",
+      "辰卯",
+      "亥戌",
+      "子亥"
+    ],
+    "actual_stem_address": "寅",
+    "lower_over_upper": [
+      "辰",
+      "亥"
+    ],
+    "upper_over_lower": [],
+    "parity_compatible": [
+      "辰"
+    ],
+    "selected": "辰",
+    "transmissions": [
+      "辰",
+      "巳",
+      "午"
+    ]
+  },
+  "literal_shen_as_element_label_only_not_a_coherent_board": {
+    "lessons": [
+      "卯申",
+      "辰卯",
+      "亥戌",
+      "子亥"
+    ],
+    "actual_stem_address": null,
+    "lower_over_upper": [
+      "卯",
+      "辰",
+      "亥"
+    ],
+    "upper_over_lower": [],
+    "parity_compatible": [
+      "辰"
+    ],
+    "selected": "辰",
+    "transmissions": [
+      "辰",
+      "巳",
+      "午"
+    ]
+  },
+  "put_stem_at_shen": {
+    "lessons": [
+      "酉甲",
+      "戌酉",
+      "亥戌",
+      "子亥"
+    ],
+    "actual_stem_address": "申",
+    "lower_over_upper": [
+      "亥"
+    ],
+    "upper_over_lower": [
+      "酉"
+    ],
+    "parity_compatible": [],
+    "selected": "亥",
+    "transmissions": [
+      "亥",
+      "子",
+      "丑"
+    ]
+  },
+  "incorrect_turn_rekeys_only_hour": {
+    "lessons": [
+      "酉甲",
+      "辰酉",
+      "巳戌",
+      "子巳"
+    ],
+    "actual_stem_address": "寅",
+    "lower_over_upper": [],
+    "upper_over_lower": [
+      "酉",
+      "子"
+    ],
+    "parity_compatible": [
+      "子"
+    ],
+    "selected": "子",
+    "transmissions": [
+      "子",
+      "未",
+      "寅"
+    ]
+  }
+}

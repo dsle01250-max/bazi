@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "batch": "SJ-V02-D",
+  "date": "2026-12-08",
+  "signed_by": "Codex",
+  "base_commit": "c4d77cd37fa63d1c757c6b86034f4cce94de5aa1",
+  "observed_upstream_commit": "b80cf0e1ede8f68730ce90404defe156866ad0c0",
+  "read_scope": {"start":"ms-29fc7660:p054:L 釋造式第三十","end":"ms-29fc7660:p059:L before 釋避忌","chapters_read":2,"pdf_pages_touched_in_continuous_span":6,"continuous_chapters_cumulative":31,"distinct_pdf_text_pages_in_continuous_span_cumulative":54,"pdf_pages_exhaustively_collated":0,"other_windows":["p071:R–p073:R chapter 40/41/42 written lessons and oral text","p075:R–L chapter 44 used as an optional glyph parallel, not a new full replay"],"next":"p059:L 釋避忌第三十二；順讀釋次客第三十三"},
+  "sections": [
+    {"id":"SJ-V02-30","title":"釋造式","manuscript":"p054:L–p056:R","print":"p036–037","typed":"p011:l028–038","citations":["玄女式鏡","雷公殺律"],"roles":["天盤可轉刻位","地盤固定門與干支","製作材料與器制規格","刻式日時與加臨佩用分層"]},
+    {"id":"SJ-V02-31","title":"釋用式","manuscript":"p056:R–p059:L","print":"p037–038","typed":"p011:l039–p012:l022","citations":["金匱經"],"roles":["朝暮朝向","執地盤、轉月標加正時","日干與日支的兩個首址","上下克與陰陽比","遙克、昴星、別責","伏吟、返吟、八專與傳尾例外"]}
+  ],
+  "references": {
+    "mechanics":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "unchanged_clock_review":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/精读与校勘.md",
+    "nineteen_thirty_nine_catalog":"https://commons.wikimedia.org/wiki/File:NLC416-06jh007400-1926_%E6%99%AF%E7%A5%90%E5%85%AD%E5%A3%AC%E7%A5%9E%E5%AE%9A%E7%B6%93_%E7%AC%AC1%E5%8D%B7.pdf",
+    "crop_source_pdf_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+  },
+  "variants": [
+    {"id":"SJ-V02-D01","where":"ms p055:R–L vs print p036–037","manuscript":"地列十二支十干五行；三十六；天門地戶人門鬼路四隅","print":"地列十二辰八干五行三十六禽天門地戶人門鬼路四隅","status":"刻面異文；皆不足以列全干寄址表"},
+    {"id":"SJ-V02-D02","where":"ms p055:L vs print p037","manuscript":"天子、王公侯伯、卿大夫、次局；卿天廣三寸象三星","print":"卿大夫後尚有士庶人式；卿天廣三寸象三才","status":"四比五種紙上規格；不斷先後或實物通用性"},
+    {"id":"SJ-V02-D03","where":"ms p056:R vs print p037","manuscript":"轉月胎以加正時；日上神本…〔位所小字〕得之神","print":"轉月將以加正時；日上本位所得之神","status":"前者用同書明言月將旁證，不憑近字另造一個月胎參數"},
+    {"id":"SJ-V02-D04","where":"ms p059:R vs print p038","manuscript":"若相克先沖後刑為三傳如無刑用沖","print":"返吟兩個無克例後即入八專，未見此句","status":"留作返吟有克對照，未用於知一例，也不判通用優先序"},
+    {"id":"SJ-V02-D05","where":"ms p072:L","previous":"天罡加寅","readback":"天罡加卯，後又天罡臨卯","status":"改正SJ-V02-C的摘錄，不改歷史工件；卯為文字覆核，不由數值擬合"},
+    {"id":"SJ-V02-D06","where":"ms p073:R","manuscript":"第一課卯〔甲/申待別本〕","status":"引原貌同時列兩功能讀法；與近鄰首課草寫比對，未取得能定字的第二見證"}
+  ],
+  "windows": [
+    {"where":"ms p072:L","crop":"witness-p072-prose.jpg","render":{"dpi":285,"box_px":[690,1800,530,680]},"sha256":"62fb3d5b24477c43256fb381dd6e83ee3ce43afed82e2227f971b398db45b6e3"},
+    {"where":"ms p073:R","crop":"witness-p073-lesson.jpg","render":{"dpi":285,"box_px":[2330,100,260,920]},"sha256":"99f56cf21a2e6c9a2b60de665b050aae5d4af8c6e2c7c7267fe6d901a8e2bbf3"}
+  ],
+  "case": {
+    "id":"V03-42","where":"ms p072:L–p073:R","month":7,"general":"巳","hour":"辰","stem":"甲","day_branch":"戌",
+    "prose_readings":[["辰","卯"],["亥","戌"]],
+    "previous_prose_readings":[["辰","寅"],["亥","戌"]],
+    "written_lessons":["卯甲","辰卯","亥戌","子亥"],
+    "literal_shen_lessons":["卯申","辰卯","亥戌","子亥"],
+    "expected_lower_over_upper":["辰","亥"],"expected_transmissions":["辰","巳","午"]
+  }
+}
