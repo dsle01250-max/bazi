@@ -1,0 +1,351 @@
+{
+  "scope": "Native ten-stem food and food-combine-seal tables; transformation is a label projection not actual activation; frozen Nayin; no historical charts or empirical predictions",
+  "food": [
+    {
+      "s": "甲",
+      "food": "丙",
+      "partner": "辛",
+      "expected": "丙辛",
+      "pair": "丙辛",
+      "baseFood": "我生",
+      "basePartner": "克我"
+    },
+    {
+      "s": "乙",
+      "food": "丁",
+      "partner": "壬",
+      "expected": "丁壬",
+      "pair": "丁壬",
+      "baseFood": "我生",
+      "basePartner": "生我"
+    },
+    {
+      "s": "丙",
+      "food": "戊",
+      "partner": "癸",
+      "expected": "戊癸",
+      "pair": "戊癸",
+      "baseFood": "我生",
+      "basePartner": "克我"
+    },
+    {
+      "s": "丁",
+      "food": "己",
+      "partner": "甲",
+      "expected": "己甲",
+      "pair": "己甲",
+      "baseFood": "我生",
+      "basePartner": "生我"
+    },
+    {
+      "s": "戊",
+      "food": "庚",
+      "partner": "乙",
+      "expected": "庚乙",
+      "pair": "庚乙",
+      "baseFood": "我生",
+      "basePartner": "克我"
+    },
+    {
+      "s": "己",
+      "food": "辛",
+      "partner": "丙",
+      "expected": "辛丙",
+      "pair": "辛丙",
+      "baseFood": "我生",
+      "basePartner": "生我"
+    },
+    {
+      "s": "庚",
+      "food": "壬",
+      "partner": "丁",
+      "expected": "壬丁",
+      "pair": "壬丁",
+      "baseFood": "我生",
+      "basePartner": "克我"
+    },
+    {
+      "s": "辛",
+      "food": "癸",
+      "partner": "戊",
+      "expected": "癸戊",
+      "pair": "癸戊",
+      "baseFood": "我生",
+      "basePartner": "生我"
+    },
+    {
+      "s": "壬",
+      "food": "甲",
+      "partner": "己",
+      "expected": "甲己",
+      "pair": "甲己",
+      "baseFood": "我生",
+      "basePartner": "克我"
+    },
+    {
+      "s": "癸",
+      "food": "乙",
+      "partner": "庚",
+      "expected": "乙庚",
+      "pair": "乙庚",
+      "baseFood": "我生",
+      "basePartner": "生我"
+    }
+  ],
+  "byDelta": [
+    {
+      "d": 0,
+      "base": [
+        "同"
+      ],
+      "transformed": [
+        "同"
+      ]
+    },
+    {
+      "d": 1,
+      "base": [
+        "同",
+        "我生"
+      ],
+      "transformed": [
+        "我生"
+      ]
+    },
+    {
+      "d": 2,
+      "base": [
+        "我生"
+      ],
+      "transformed": [
+        "我克"
+      ]
+    },
+    {
+      "d": 3,
+      "base": [
+        "我生",
+        "我克"
+      ],
+      "transformed": [
+        "克我"
+      ]
+    },
+    {
+      "d": 4,
+      "base": [
+        "我克"
+      ],
+      "transformed": [
+        "生我"
+      ]
+    },
+    {
+      "d": 5,
+      "base": [
+        "我克",
+        "克我"
+      ],
+      "transformed": [
+        "同"
+      ]
+    },
+    {
+      "d": 6,
+      "base": [
+        "克我"
+      ],
+      "transformed": [
+        "我生"
+      ]
+    },
+    {
+      "d": 7,
+      "base": [
+        "克我",
+        "生我"
+      ],
+      "transformed": [
+        "我克"
+      ]
+    },
+    {
+      "d": 8,
+      "base": [
+        "生我"
+      ],
+      "transformed": [
+        "克我"
+      ]
+    },
+    {
+      "d": 9,
+      "base": [
+        "生我",
+        "同"
+      ],
+      "transformed": [
+        "生我"
+      ]
+    }
+  ],
+  "joint": {
+    "同/同": {
+      "n": 10,
+      "offsets": [
+        0
+      ]
+    },
+    "同/我生": {
+      "n": 5,
+      "offsets": [
+        1
+      ]
+    },
+    "我生/我克": {
+      "n": 10,
+      "offsets": [
+        2
+      ]
+    },
+    "我生/克我": {
+      "n": 5,
+      "offsets": [
+        3
+      ]
+    },
+    "我克/生我": {
+      "n": 10,
+      "offsets": [
+        4
+      ]
+    },
+    "我克/同": {
+      "n": 5,
+      "offsets": [
+        5
+      ]
+    },
+    "克我/我生": {
+      "n": 10,
+      "offsets": [
+        6
+      ]
+    },
+    "克我/我克": {
+      "n": 5,
+      "offsets": [
+        7
+      ]
+    },
+    "生我/克我": {
+      "n": 10,
+      "offsets": [
+        8
+      ]
+    },
+    "生我/生我": {
+      "n": 5,
+      "offsets": [
+        9
+      ]
+    },
+    "同/生我": {
+      "n": 5,
+      "offsets": [
+        9
+      ]
+    },
+    "我生/我生": {
+      "n": 5,
+      "offsets": [
+        1
+      ]
+    },
+    "我克/克我": {
+      "n": 5,
+      "offsets": [
+        3
+      ]
+    },
+    "克我/同": {
+      "n": 5,
+      "offsets": [
+        5
+      ]
+    },
+    "生我/我克": {
+      "n": 5,
+      "offsets": [
+        7
+      ]
+    }
+  },
+  "fixed": [
+    {
+      "p": "丙寅",
+      "nayin": "火",
+      "relation": "克我",
+      "text": "长生/禄马学堂"
+    },
+    {
+      "p": "丙子",
+      "nayin": "水",
+      "relation": "我生",
+      "text": "福星"
+    },
+    {
+      "p": "丙戌",
+      "nayin": "土",
+      "relation": "生我",
+      "text": "身衰空亡"
+    },
+    {
+      "p": "丙申",
+      "nayin": "火",
+      "relation": "克我",
+      "text": "克身破禄"
+    },
+    {
+      "p": "丙午",
+      "nayin": "水",
+      "relation": "我生",
+      "text": "自刑破命"
+    },
+    {
+      "p": "丙辰",
+      "nayin": "土",
+      "relation": "生我",
+      "text": "正印"
+    }
+  ],
+  "examples": [
+    {
+      "a": "甲子",
+      "b": "丙寅",
+      "d": 2,
+      "base": "我生",
+      "transformed": "我克",
+      "nayin": "克我"
+    },
+    {
+      "a": "庚戌",
+      "b": "戊申",
+      "d": 8,
+      "base": "生我",
+      "transformed": "克我",
+      "nayin": "生我"
+    }
+  ],
+  "checks": {
+    "food10": true,
+    "foodPair10": true,
+    "quotient20": true,
+    "quotientExact": true,
+    "inversion": true,
+    "fixedSix": true,
+    "overrides": true,
+    "parityUnique": true,
+    "jointCount": true
+  }
+}

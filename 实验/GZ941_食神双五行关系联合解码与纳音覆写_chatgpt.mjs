@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+const old=JSON.parse(readFileSync(new URL('../原始证据/GZ614_五方配筹与纳音实际输出_chatgpt.json',import.meta.url),'utf8'));
+function solve(old){
+ const G="甲乙丙丁戊己庚辛壬癸",E="木火土金水",m=(x,n)=>(x%n+n)%n,B=s=>Math.floor(s/2),C=s=>m(s+2,5),rel=["同","我生","我克","克我","生我"],I=Object.fromEntries(old.sex.map(x=>[x.pillar,x])),N=p=>E.indexOf(I[p].element),R=Array.from({length:10},(_,s)=>Array.from({length:10},(_,t)=>({s:G[s],t:G[t],d:m(t-s,10),base:rel[m(B(t)-B(s),5)],transformed:rel[m(C(t)-C(s),5)],sameParity:s%2===t%2}))).flat();
+ const foodPairs=["丙辛","丁壬","戊癸","己甲","庚乙","辛丙","壬丁","癸戊","甲己","乙庚"],food=Array.from({length:10},(_,s)=>({s:G[s],food:G[m(s+2,10)],partner:G[m(s+7,10)],expected:foodPairs[s],pair:[G[m(s+2,10)],G[m(s+7,10)]].join(""),baseFood:rel[m(B(m(s+2,10))-B(s),5)],basePartner:rel[m(B(m(s+7,10))-B(s),5)]}));
+ const byDelta=Array.from({length:10},(_,d)=>({d,base:[...new Set(R.filter(x=>x.d===d).map(x=>x.base))],transformed:[...new Set(R.filter(x=>x.d===d).map(x=>x.transformed))]})),groups={};for(let x of R){let k=x.base+"/"+x.transformed;(groups[k]??=[]).push(x.d)}const joint=Object.fromEntries(Object.entries(groups).map(([k,v])=>[k,{n:v.length,offsets:[...new Set(v)]}]));
+ const fixed=old.sex.filter(x=>x.i%10===2).map(x=>({p:x.pillar,nayin:x.element,relation:rel[m(N(x.pillar)-N("甲子"),5)],text:({"丙子":"福星","丙寅":"长生/禄马学堂","丙辰":"正印","丙午":"自刑破命","丙申":"克身破禄","丙戌":"身衰空亡"})[x.pillar]}));
+ const examples=[["甲子","丙寅"],["庚戌","戊申"]].map(([a,b])=>({a,b,d:m(I[b].i-I[a].i,10),base:rel[m(B(I[b].i%10)-B(I[a].i%10),5)],transformed:rel[m(C(I[b].i%10)-C(I[a].i%10),5)],nayin:rel[m(N(b)-N(a),5)]}));
+ const checks={food10:R.filter(x=>x.d===2).every(x=>x.base==="我生"&&x.transformed==="我克"),foodPair10:food.every(x=>x.pair===x.expected),quotient20:R.filter(x=>x.transformed==="我克").length===20,quotientExact:R.every(x=>(x.transformed==="我克")===[2,7].includes(x.d)),inversion:R.filter(x=>x.d===8).every(x=>x.base==="生我"&&x.transformed==="克我"),fixedSix:fixed.length===6,overrides:examples[0].nayin==="克我"&&examples[1].nayin==="生我",parityUnique:Object.values(joint).every(x=>x.offsets.length===1),jointCount:Object.keys(joint).length===15};
+ if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify({checks,joint}));return {scope:"Native ten-stem food and food-combine-seal tables; transformation is a label projection not actual activation; frozen Nayin; no historical charts or empirical predictions",food,byDelta,joint,fixed,examples,checks};
+}
+console.log(JSON.stringify(solve(old),null,2));
