@@ -1,0 +1,239 @@
+{
+  "scope": "Formal symbolic addresses, not actual birth records or probability. Received-phase offsets birth minus 2 and minus 3 are rival proxies, not asserted native equivalence. Parent birth addresses use water-earth Shen shared forward anchors. F fixed month proxy and C transforms reused; source does not identify F or C for this rule.",
+  "counts": {
+    "father.combine.stem": 72,
+    "father.adjacent.stem": 144,
+    "father.same.stem": 72,
+    "father.adjacent.bothEither": 2,
+    "father.adjacent.motherFather": 2,
+    "father.combine.bothEither": 2,
+    "father.combine.fatherMother": 2,
+    "father.same.bothEither": 0,
+    "father.same.sameAddress": 0,
+    "father.same.fatherMother": 0,
+    "father.same.motherFather": 0,
+    "father.combine.sameAddress": 0,
+    "father.combine.motherFather": 0,
+    "father.adjacent.sameAddress": 0,
+    "father.adjacent.fatherMother": 0,
+    "dayHourSame": 12,
+    "dayCombinedHour": 12,
+    "hourCombinedDay": 12,
+    "CdayEqualsDay": 0,
+    "ChourEqualsHour": 0,
+    "CdayEqualsBoth": 0,
+    "ChourEqualsBoth": 0
+  },
+  "examples": {
+    "father.combine.stem": [
+      "甲子",
+      "己巳",
+      "庚申"
+    ],
+    "father.adjacent.stem": [
+      "甲子",
+      "癸酉",
+      "甲子"
+    ],
+    "father.same.stem": [
+      "甲子",
+      "甲戌",
+      "乙丑"
+    ],
+    "father.adjacent.bothEither": [
+      "壬申",
+      "辛亥",
+      "壬寅"
+    ],
+    "father.adjacent.motherFather": [
+      "壬申",
+      "辛亥",
+      "壬寅"
+    ],
+    "father.combine.bothEither": [
+      "辛亥",
+      "丙申",
+      "丁亥"
+    ],
+    "father.combine.fatherMother": [
+      "辛亥",
+      "丙申",
+      "丁亥"
+    ],
+    "dayHourSame": [
+      "甲子",
+      "甲子"
+    ],
+    "dayCombinedHour": [
+      "戊寅",
+      "癸亥"
+    ],
+    "hourCombinedDay": [
+      "戊寅",
+      "癸亥"
+    ]
+  },
+  "maternal": {
+    "F.any": {
+      "eligible": 518400,
+      "day": 8640,
+      "hour": 8640,
+      "either": 17136,
+      "both": 144
+    },
+    "F.motherMinus3": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 720,
+      "either": 1426,
+      "both": 14
+    },
+    "F.ownMinus3": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 720,
+      "either": 1428,
+      "both": 12
+    },
+    "CD.any": {
+      "eligible": 518400,
+      "day": 0,
+      "hour": 8640,
+      "either": 8640,
+      "both": 0
+    },
+    "CH.any": {
+      "eligible": 518400,
+      "day": 8640,
+      "hour": 0,
+      "either": 8640,
+      "both": 0
+    },
+    "CH.motherMinus2": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 0,
+      "either": 720,
+      "both": 0
+    },
+    "CH.ownMinus2": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 0,
+      "either": 720,
+      "both": 0
+    },
+    "CH.motherMinus3": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 0,
+      "either": 720,
+      "both": 0
+    },
+    "CH.ownMinus3": {
+      "eligible": 43200,
+      "day": 0,
+      "hour": 0,
+      "either": 0,
+      "both": 0
+    },
+    "CH.yearMinus2": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 0,
+      "either": 720,
+      "both": 0
+    },
+    "CH.yearMinus3": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 0,
+      "either": 720,
+      "both": 0
+    },
+    "CD.motherMinus2": {
+      "eligible": 43200,
+      "day": 0,
+      "hour": 720,
+      "either": 720,
+      "both": 0
+    },
+    "CD.ownMinus2": {
+      "eligible": 43200,
+      "day": 0,
+      "hour": 0,
+      "either": 0,
+      "both": 0
+    },
+    "CD.motherMinus3": {
+      "eligible": 43200,
+      "day": 0,
+      "hour": 720,
+      "either": 720,
+      "both": 0
+    },
+    "CD.ownMinus3": {
+      "eligible": 43200,
+      "day": 0,
+      "hour": 720,
+      "either": 720,
+      "both": 0
+    },
+    "CD.yearMinus2": {
+      "eligible": 43200,
+      "day": 0,
+      "hour": 720,
+      "either": 720,
+      "both": 0
+    },
+    "CD.yearMinus3": {
+      "eligible": 43200,
+      "day": 0,
+      "hour": 720,
+      "either": 720,
+      "both": 0
+    },
+    "F.motherMinus2": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 720,
+      "either": 1430,
+      "both": 10
+    },
+    "F.ownMinus2": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 720,
+      "either": 1440,
+      "both": 0
+    },
+    "F.yearMinus3": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 720,
+      "either": 1428,
+      "both": 12
+    },
+    "F.yearMinus2": {
+      "eligible": 43200,
+      "day": 720,
+      "hour": 720,
+      "either": 1428,
+      "both": 12
+    }
+  },
+  "assertions": [
+    "oldCfixedFree",
+    "oldCReciprocal",
+    "twoParentStemDisjoint",
+    "CcannotEqualSelf",
+    "CcrossSymmetry",
+    "FbothReachable",
+    "CDbothImpossible",
+    "CHbothImpossible",
+    "maternalCounts",
+    "formalSpace",
+    "parentGateSeparates",
+    "phaseOffsetsDiffer"
+  ]
+}
