@@ -13,7 +13,12 @@
 - [源文件哈希与元数据](manifest.json)。原附件不提交，机器上的校验副本在 `C:\Users\lida\Documents\ChatGPT\命理研究\external-assets\bazi\shendingjing-20261208`。在别的设备按哈希指定自己的 `--asset-root`，Git 的文件不能替代 PDF。`ms-29fc7660:p257:L` 指影本PDF第257页左半，`ty-1b12eda0:p013:l001` 指文字版PDF第13页提取文本首行。`box_1000` 为渲染图左上原点、宽高千分位；原书题记没有核到的叶码在 [页表](page-map.jsonl) 留 `null`。
 - [十卷卷帙、精选篇目、引书、算法、图表、原例、异文与粗对照](anchors.json) 是可追加的人工索引；`body` 和 `toc` 是扫描页闭区间，可以同页左右分栏。上篇、下篇编号彼此独立，不把 146 占当成已核146个自然人实占或全部算例。原图可从 PDF 加区域定位；另附 [卷九局部式图](witness-S08.png)、[卷八关键字样](witness-S09.png)，都只是衍生切块。
 - [文字版分篇坐标](typed-sections.json)及 `typed-pages/`、`typed-sections/`、`typed-volumes/` 分开。页是 PDF 直接提取；分篇按识别出的标题派生、不能代替原页，`parallel-vXX` 是影本分卷对照标签，不是文字版自称的卷序。`manuscript-ocr.jsonl` 是独立 OCR：每页有引擎读出的列及千分位，竖排图表、小注、卷名和干支均可能误读。**OCR可用于找页，不可作原文、版本或“未出现”的证据。** `search-normalized.jsonl` 只供检索，去空白并作小表字形归并；人工释读和异文另放 `anchors.json`/原始证据，不反写上述层。
-- [词汇索引](term-index.json)和 [阅读进度](progress.json)。目前完成结构巡检、全文提取/全卷OCR导航和少量重点原文；**十卷未逐篇精读，逐页全文校勘仍为零**，也未做全书算法、人名/引书或算例穷尽。空 OCR 命中不作负证。
+- [词汇索引](term-index.json)和 [导入时进度基线](progress.json)。**十卷未逐篇精读，整页全文校勘仍为零**，也未完成全书算法、人名/引书或算例索引。空 OCR 命中不作负证。
+
+## 逐篇核读进度
+
+- **SJ-V01-A**：[影本校录](逐篇核读/v01-a/影本校录.md)｜[精读与三见证校勘](逐篇核读/v01-a/精读与校勘.md)｜[机器证据、异文和进度](逐篇核读/v01-a/证据索引.json)｜[实跑](逐篇核读/v01-a/actual-output.json)。卷一前六篇读毕；卷二只取局部〈造式〉〈用式〉验证取址，不计精读。1939 排印参校件与两份用户源件同目录外存；其哈希和公开来源见本批机器证据。
+- 下批从影本 p013:L〈釋五行第七〉开始。接续见 [SJ-V01-A 凭证](../../../凭证/神定经卷一前六篇接续_20261208_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -22,6 +27,7 @@ $book = '书籍/景祐六壬神定经/十卷影本_codex'
 python -X utf8 工具/shendingjing_intake_codex.py check $book
 python -X utf8 工具/shendingjing_intake_codex.py search $book '逐歲推進' --field functions
 python -X utf8 工具/shendingjing_intake_codex.py search $book '靈轄經'
+python -X utf8 实验/神定经刚柔取址与脱申负控_codex.py "$book/逐篇核读/v01-a/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 

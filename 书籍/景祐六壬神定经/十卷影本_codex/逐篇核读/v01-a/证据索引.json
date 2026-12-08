@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "batch": "SJ-V01-A",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "ebbb32ce033df71add471ee5117a24aa60cccae0",
+  "read_scope": {
+    "witness": "ms-29fc7660",
+    "first": "p005:L",
+    "last": "p013:L before 釋五行第七",
+    "pdf_pages_touched": 9,
+    "chapters_read": 6,
+    "pdf_pages_exhaustively_collated": 0,
+    "other_selected_windows": ["p054:L", "p055:R", "p055:L", "p056:R", "p056:L", "p057:R", "p057:L", "p058:R", "p058:L"],
+    "next": "ms-29fc7660:p013:L 釋五行第七"
+  },
+  "comparison_witness": {
+    "id": "nlc1939-ddded085",
+    "filename": "comparison-nlc1939.pdf",
+    "sha256": "ddded0855ae1099120863f9dd19b1afeb6500f7ce172903a9cc14f3397cf875a",
+    "pdf_pages": 42,
+    "uri": "https://commons.wikimedia.org/wiki/File:NLC416-06jh007400-1926_%E6%99%AF%E7%A5%90%E5%85%AD%E5%A3%AC%E7%A5%9E%E5%AE%9A%E7%B6%93_%E7%AC%AC1%E5%8D%B7.pdf",
+    "role": "published comparison, not an independently established ancestor of the user text PDF"
+  },
+  "sections": [
+    {"id":"SJ-V01-01","title":"釋天","range":["p005:L","p006:R"],"roles":["模型正当化","天盘为可动框架"],"citations":["乾鑿度","釋名","物理論","桓譚新論","虞喜","尚書考靈曜","禮記","易"]},
+    {"id":"SJ-V01-02","title":"釋地","range":["p006:R","p007:R"],"roles":["静止坐标系","十二辰接口"],"citations":["周易"],"claims_to_recheck":["p006:L 框外标字及受扰字形"]},
+    {"id":"SJ-V01-03","title":"釋四時","range":["p007:R","p008:R"],"roles":["季节定向","中央配土"],"citations":["淮南子","班固","顏師古"]},
+    {"id":"SJ-V01-04","title":"釋日","range":["p008:R","p010:L"],"roles":["十干名称释义","季节生产序列"],"citations":["春秋元命包","鄭司農","班固"]},
+    {"id":"SJ-V01-05","title":"釋辰","range":["p011:R","p013:R"],"roles":["干支分类","开关输入"],"citations":["易","班固","樂志"]},
+    {"id":"SJ-V01-06","title":"釋陰陽","range":["p013:R","p013:L"],"roles":["刑德的政治解释","竞争异文保留"],"citations":["董仲舒"]}
+  ],
+  "variants": [
+    {"id":"SJ-V01-A01","question":"春夏秋冬之外，中央土是否显式定位","ms":"p008:R 四季屬土主中央","typed":"p001 直接起中央者","print":"p012 直接起中央者","status":"差异可见，无分日参数"},
+    {"id":"SJ-V01-A02","question":"己条缺字","ms":"p010:R 成紀接班固曰","typed":"p002:l004-l005 有五个方框","print":"p013 有五个方框","status":"不可从影本补出五字"},
+    {"id":"SJ-V01-A03","question":"刚辰的申与柔辰的巳","ms":"p011:R 子寅辰午申戌 / 丑卯巳未酉亥","typed":"p002:l015-l017 缺申，巳列作已","print":"p014 有申、巳","status":"三见证直接图校"},
+    {"id":"SJ-V01-A04","question":"独成岁功有无否定","ms":"p013:R 陽旁書陰；p013:L 亦能","typed":"p002:l032-l036 陰入、亦不能，且有刑主殺德主生","print":"p015 陰入、亦不能，且有刑主殺德主生","status":"影本保留，不据汉书反改"},
+    {"id":"SJ-V01-A05","question":"造式地盘干数","ms":"p055:R 十二支十干，p055:L 三十六后无禽","typed":"p011:l034 十二辰八干三十六禽","print":"p036 十二辰八干三十六禽","status":"器物规范有异，未确定戊己位置"},
+    {"id":"SJ-V01-A06","question":"别责柔日样本是否闭合","ms":"p057:L 两个各二、两个各一，合六","typed":"p012:l009-l010 两个各二、两个各二、辛酉又一","print":"p037-p038 同文字版","status":"影本合数只是内部证据，非单独定祖本"}
+  ],
+  "operators": [
+    {"id":"SJ-OP-ANG-INITIAL","section":"SJ-V01-05","time":"already supplied sexagenary day, month general and hour branch","spatial_frame":"ground-to-sky map modulo 12","precondition":"no inner overcoming, no remote overcoming, and the Mao-star branch actually applies; priority not implemented","input_context":"existing board; do not calculate month general or regenerate the board from day class","operation":"fixed earthly You forward on firm stem day; fixed heavenly You inverse on yielding stem day","output":"initial address plus its layer (sky spirit versus earthly branch)","evidence":["ms-29fc7660:p011:R","ms-29fc7660:p056:R","ms-29fc7660:p057:R","nlc1939-ddded085:p037","ty-1b12eda0:p012:l005-l008"],"historical_case_count":0}
+  ],
+  "experiment_inputs": {
+    "stem_cycle":"甲乙丙丁戊己庚辛壬癸",
+    "branch_cycle":"子丑寅卯辰巳午未申酉戌亥",
+    "manuscript_firm_stems":"甲丙戊庚壬",
+    "manuscript_yielding_stems":"乙丁己辛癸",
+    "manuscript_firm_branches":"子寅辰午申戌",
+    "manuscript_yielding_branches":"丑卯巳未酉亥",
+    "typed_firm_branches":"子寅辰午戌",
+    "typed_yielding_branches":"丑卯已未酉亥",
+    "anchor":"酉",
+    "manuscript_yielding_bieze":[["辛未",2],["辛丑",2],["丁酉",1],["辛酉",1]],
+    "print_yielding_bieze":[["辛未",2],["辛丑",2],["丁酉",2],["辛酉",2],["辛酉",1]],
+    "stated_yielding_bieze_total":6
+  }
+}
