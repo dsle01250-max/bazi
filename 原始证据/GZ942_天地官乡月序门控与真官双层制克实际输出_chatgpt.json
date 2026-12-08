@@ -1,0 +1,1152 @@
+{
+  "scope": "conditional native-table and typed-address tests, formal year-month combinations not dates, true phase label not activation; first ten selector is table fit",
+  "rows": [
+    {
+      "s": "甲",
+      "observed": "午未",
+      "stemRule": "午未",
+      "firstTen": "午未",
+      "earth": "申酉"
+    },
+    {
+      "s": "乙",
+      "observed": "辰巳",
+      "stemRule": "辰巳",
+      "firstTen": "辰巳",
+      "earth": "申酉"
+    },
+    {
+      "s": "丙",
+      "observed": "辰巳",
+      "stemRule": "辰巳",
+      "firstTen": "辰巳",
+      "earth": "亥子"
+    },
+    {
+      "s": "丁",
+      "observed": "寅卯",
+      "stemRule": "寅卯子丑",
+      "firstTen": "寅卯",
+      "earth": "亥子"
+    },
+    {
+      "s": "戊",
+      "observed": "寅卯",
+      "stemRule": "寅卯子丑",
+      "firstTen": "寅卯",
+      "earth": "寅卯"
+    },
+    {
+      "s": "己",
+      "observed": "戌亥",
+      "stemRule": "戌亥",
+      "firstTen": "戌亥",
+      "earth": "寅卯"
+    },
+    {
+      "s": "庚",
+      "observed": "戌亥",
+      "stemRule": "戌亥",
+      "firstTen": "戌亥",
+      "earth": "巳午"
+    },
+    {
+      "s": "辛",
+      "observed": "申酉",
+      "stemRule": "申酉",
+      "firstTen": "申酉",
+      "earth": "巳午"
+    },
+    {
+      "s": "壬",
+      "observed": "申酉",
+      "stemRule": "申酉",
+      "firstTen": "申酉",
+      "earth": "辰未戌丑"
+    },
+    {
+      "s": "癸",
+      "observed": "午未",
+      "stemRule": "午未",
+      "firstTen": "午未",
+      "earth": "辰未戌丑"
+    }
+  ],
+  "counts": {
+    "n": 720,
+    "heaven": 120,
+    "literal": 144,
+    "earth": 144,
+    "true3": 12,
+    "true1": 12,
+    "heavenLiteral": 120,
+    "heavenEarth": 18,
+    "true3Heaven": 5,
+    "true3Earth": 2
+  },
+  "ghosts": [
+    {
+      "p": "己酉",
+      "q": "丁壬",
+      "nayin": "土",
+      "base": "土",
+      "hostTrue": "土",
+      "guestTrue": "木",
+      "trueClashesN": true,
+      "trueClashesB": true,
+      "trueClashesC": true
+    },
+    {
+      "p": "己卯",
+      "q": "丁壬",
+      "nayin": "土",
+      "base": "土",
+      "hostTrue": "土",
+      "guestTrue": "木",
+      "trueClashesN": true,
+      "trueClashesB": true,
+      "trueClashesC": true
+    },
+    {
+      "p": "壬子",
+      "q": "乙庚",
+      "nayin": "木",
+      "base": "水",
+      "hostTrue": "木",
+      "guestTrue": "金",
+      "trueClashesN": true,
+      "trueClashesB": false,
+      "trueClashesC": true
+    },
+    {
+      "p": "壬午",
+      "q": "乙庚",
+      "nayin": "木",
+      "base": "水",
+      "hostTrue": "木",
+      "guestTrue": "金",
+      "trueClashesN": true,
+      "trueClashesB": false,
+      "trueClashesC": true
+    }
+  ],
+  "double": [
+    {
+      "p": "甲寅",
+      "q": "己亥",
+      "nayin": [
+        "水",
+        "木"
+      ],
+      "true": [
+        "土",
+        "土"
+      ],
+      "partner": true,
+      "branchPair": true,
+      "dir": [
+        true,
+        true
+      ]
+    },
+    {
+      "p": "庚寅",
+      "q": "乙亥",
+      "nayin": [
+        "木",
+        "火"
+      ],
+      "true": [
+        "金",
+        "金"
+      ],
+      "partner": true,
+      "branchPair": true,
+      "dir": [
+        true,
+        true
+      ]
+    }
+  ],
+  "triple": [
+    {
+      "p": "甲子",
+      "officers": [
+        "金",
+        "土",
+        "火"
+      ],
+      "vault": [
+        "丑",
+        "辰",
+        "戌"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "乙丑",
+      "officers": [
+        "金",
+        "木",
+        "火"
+      ],
+      "vault": [
+        "丑",
+        "未",
+        "戌"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "丙寅",
+      "officers": [
+        "水",
+        "金",
+        "水"
+      ],
+      "vault": [
+        "辰",
+        "丑",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "丁卯",
+      "officers": [
+        "水",
+        "金",
+        "水"
+      ],
+      "vault": [
+        "辰",
+        "丑",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "戊辰",
+      "officers": [
+        "木",
+        "木",
+        "金"
+      ],
+      "vault": [
+        "未",
+        "未",
+        "丑"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "己巳",
+      "officers": [
+        "木",
+        "水",
+        "金"
+      ],
+      "vault": [
+        "未",
+        "辰",
+        "丑"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "庚午",
+      "officers": [
+        "火",
+        "水",
+        "木"
+      ],
+      "vault": [
+        "戌",
+        "辰",
+        "未"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "辛未",
+      "officers": [
+        "火",
+        "木",
+        "木"
+      ],
+      "vault": [
+        "戌",
+        "未",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "壬申",
+      "officers": [
+        "土",
+        "火",
+        "火"
+      ],
+      "vault": [
+        "辰",
+        "戌",
+        "戌"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "癸酉",
+      "officers": [
+        "土",
+        "火",
+        "火"
+      ],
+      "vault": [
+        "辰",
+        "戌",
+        "戌"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "甲戌",
+      "officers": [
+        "金",
+        "木",
+        "水"
+      ],
+      "vault": [
+        "丑",
+        "未",
+        "辰"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "乙亥",
+      "officers": [
+        "金",
+        "土",
+        "水"
+      ],
+      "vault": [
+        "丑",
+        "辰",
+        "辰"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "丙子",
+      "officers": [
+        "水",
+        "土",
+        "土"
+      ],
+      "vault": [
+        "辰",
+        "辰",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 1
+    },
+    {
+      "p": "丁丑",
+      "officers": [
+        "水",
+        "木",
+        "土"
+      ],
+      "vault": [
+        "辰",
+        "未",
+        "辰"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "戊寅",
+      "officers": [
+        "木",
+        "金",
+        "木"
+      ],
+      "vault": [
+        "未",
+        "丑",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "己卯",
+      "officers": [
+        "木",
+        "金",
+        "木"
+      ],
+      "vault": [
+        "未",
+        "丑",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "庚辰",
+      "officers": [
+        "火",
+        "木",
+        "火"
+      ],
+      "vault": [
+        "戌",
+        "未",
+        "戌"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "辛巳",
+      "officers": [
+        "火",
+        "水",
+        "火"
+      ],
+      "vault": [
+        "戌",
+        "辰",
+        "戌"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "壬午",
+      "officers": [
+        "土",
+        "水",
+        "金"
+      ],
+      "vault": [
+        "辰",
+        "辰",
+        "丑"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "癸未",
+      "officers": [
+        "土",
+        "木",
+        "金"
+      ],
+      "vault": [
+        "辰",
+        "未",
+        "丑"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "甲申",
+      "officers": [
+        "金",
+        "火",
+        "土"
+      ],
+      "vault": [
+        "丑",
+        "戌",
+        "辰"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "乙酉",
+      "officers": [
+        "金",
+        "火",
+        "土"
+      ],
+      "vault": [
+        "丑",
+        "戌",
+        "辰"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "丙戌",
+      "officers": [
+        "水",
+        "木",
+        "木"
+      ],
+      "vault": [
+        "辰",
+        "未",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "丁亥",
+      "officers": [
+        "水",
+        "土",
+        "木"
+      ],
+      "vault": [
+        "辰",
+        "辰",
+        "未"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "戊子",
+      "officers": [
+        "木",
+        "土",
+        "水"
+      ],
+      "vault": [
+        "未",
+        "辰",
+        "辰"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "己丑",
+      "officers": [
+        "木",
+        "木",
+        "水"
+      ],
+      "vault": [
+        "未",
+        "未",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "庚寅",
+      "officers": [
+        "火",
+        "金",
+        "金"
+      ],
+      "vault": [
+        "戌",
+        "丑",
+        "丑"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "辛卯",
+      "officers": [
+        "火",
+        "金",
+        "金"
+      ],
+      "vault": [
+        "戌",
+        "丑",
+        "丑"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "壬辰",
+      "officers": [
+        "土",
+        "木",
+        "土"
+      ],
+      "vault": [
+        "辰",
+        "未",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "癸巳",
+      "officers": [
+        "土",
+        "水",
+        "土"
+      ],
+      "vault": [
+        "辰",
+        "辰",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 1
+    },
+    {
+      "p": "甲午",
+      "officers": [
+        "金",
+        "水",
+        "火"
+      ],
+      "vault": [
+        "丑",
+        "辰",
+        "戌"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "乙未",
+      "officers": [
+        "金",
+        "木",
+        "火"
+      ],
+      "vault": [
+        "丑",
+        "未",
+        "戌"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "丙申",
+      "officers": [
+        "水",
+        "火",
+        "水"
+      ],
+      "vault": [
+        "辰",
+        "戌",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "丁酉",
+      "officers": [
+        "水",
+        "火",
+        "水"
+      ],
+      "vault": [
+        "辰",
+        "戌",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "戊戌",
+      "officers": [
+        "木",
+        "木",
+        "金"
+      ],
+      "vault": [
+        "未",
+        "未",
+        "丑"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "己亥",
+      "officers": [
+        "木",
+        "土",
+        "金"
+      ],
+      "vault": [
+        "未",
+        "辰",
+        "丑"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "庚子",
+      "officers": [
+        "火",
+        "土",
+        "木"
+      ],
+      "vault": [
+        "戌",
+        "辰",
+        "未"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "辛丑",
+      "officers": [
+        "火",
+        "木",
+        "木"
+      ],
+      "vault": [
+        "戌",
+        "未",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "壬寅",
+      "officers": [
+        "土",
+        "金",
+        "火"
+      ],
+      "vault": [
+        "辰",
+        "丑",
+        "戌"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "癸卯",
+      "officers": [
+        "土",
+        "金",
+        "火"
+      ],
+      "vault": [
+        "辰",
+        "丑",
+        "戌"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "甲辰",
+      "officers": [
+        "金",
+        "木",
+        "水"
+      ],
+      "vault": [
+        "丑",
+        "未",
+        "辰"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "乙巳",
+      "officers": [
+        "金",
+        "水",
+        "水"
+      ],
+      "vault": [
+        "丑",
+        "辰",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "丙午",
+      "officers": [
+        "水",
+        "水",
+        "土"
+      ],
+      "vault": [
+        "辰",
+        "辰",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 1
+    },
+    {
+      "p": "丁未",
+      "officers": [
+        "水",
+        "木",
+        "土"
+      ],
+      "vault": [
+        "辰",
+        "未",
+        "辰"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "戊申",
+      "officers": [
+        "木",
+        "火",
+        "木"
+      ],
+      "vault": [
+        "未",
+        "戌",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "己酉",
+      "officers": [
+        "木",
+        "火",
+        "木"
+      ],
+      "vault": [
+        "未",
+        "戌",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "庚戌",
+      "officers": [
+        "火",
+        "木",
+        "火"
+      ],
+      "vault": [
+        "戌",
+        "未",
+        "戌"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "辛亥",
+      "officers": [
+        "火",
+        "土",
+        "火"
+      ],
+      "vault": [
+        "戌",
+        "辰",
+        "戌"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "壬子",
+      "officers": [
+        "土",
+        "土",
+        "金"
+      ],
+      "vault": [
+        "辰",
+        "辰",
+        "丑"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "癸丑",
+      "officers": [
+        "土",
+        "木",
+        "金"
+      ],
+      "vault": [
+        "辰",
+        "未",
+        "丑"
+      ],
+      "distinct": 3,
+      "vaultDistinct": 3
+    },
+    {
+      "p": "甲寅",
+      "officers": [
+        "金",
+        "金",
+        "土"
+      ],
+      "vault": [
+        "丑",
+        "丑",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "乙卯",
+      "officers": [
+        "金",
+        "金",
+        "土"
+      ],
+      "vault": [
+        "丑",
+        "丑",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "丙辰",
+      "officers": [
+        "水",
+        "木",
+        "木"
+      ],
+      "vault": [
+        "辰",
+        "未",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "丁巳",
+      "officers": [
+        "水",
+        "水",
+        "木"
+      ],
+      "vault": [
+        "辰",
+        "辰",
+        "未"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "戊午",
+      "officers": [
+        "木",
+        "水",
+        "水"
+      ],
+      "vault": [
+        "未",
+        "辰",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "己未",
+      "officers": [
+        "木",
+        "木",
+        "水"
+      ],
+      "vault": [
+        "未",
+        "未",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "庚申",
+      "officers": [
+        "火",
+        "火",
+        "金"
+      ],
+      "vault": [
+        "戌",
+        "戌",
+        "丑"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "辛酉",
+      "officers": [
+        "火",
+        "火",
+        "金"
+      ],
+      "vault": [
+        "戌",
+        "戌",
+        "丑"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "壬戌",
+      "officers": [
+        "土",
+        "木",
+        "土"
+      ],
+      "vault": [
+        "辰",
+        "未",
+        "辰"
+      ],
+      "distinct": 2,
+      "vaultDistinct": 2
+    },
+    {
+      "p": "癸亥",
+      "officers": [
+        "土",
+        "土",
+        "土"
+      ],
+      "vault": [
+        "辰",
+        "辰",
+        "辰"
+      ],
+      "distinct": 1,
+      "vaultDistinct": 1
+    }
+  ],
+  "distribution": [
+    {
+      "n": 1,
+      "officer": 1,
+      "vault": 4
+    },
+    {
+      "n": 2,
+      "officer": 37,
+      "vault": 40
+    },
+    {
+      "n": 3,
+      "officer": 22,
+      "vault": 16
+    }
+  ],
+  "true3": [
+    [
+      "乙丑",
+      "庚辰"
+    ],
+    [
+      "庚午",
+      "乙酉"
+    ],
+    [
+      "丙子",
+      "辛卯"
+    ],
+    [
+      "辛巳",
+      "丙申"
+    ],
+    [
+      "丙戌",
+      "辛丑"
+    ],
+    [
+      "丁亥",
+      "壬寅"
+    ],
+    [
+      "壬辰",
+      "丁未"
+    ],
+    [
+      "丁酉",
+      "壬子"
+    ],
+    [
+      "癸卯",
+      "戊午"
+    ],
+    [
+      "戊申",
+      "癸亥"
+    ],
+    [
+      "甲寅",
+      "己巳"
+    ],
+    [
+      "己未",
+      "甲戌"
+    ]
+  ],
+  "checks": {
+    "firstTen": true,
+    "literalExtra": true,
+    "earth144": true,
+    "three12": true,
+    "heavenEarth18": true,
+    "ghostTrue4": true,
+    "ghostBase2": true,
+    "double4": true,
+    "tripleCase": true,
+    "vaultLoss": true
+  }
+}
