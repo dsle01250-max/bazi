@@ -1,0 +1,1077 @@
+{
+  "scope": "Native manuscript reading and later textual comparison; stem lodging, nominal month-general and partial four-lesson selector conditional; no resolution of involved-harm or actual dates. External 灵觉经 phrase is search snippet only.",
+  "listed": [
+    "甲戌",
+    "甲辰",
+    "乙未",
+    "癸巳",
+    "己亥",
+    "丁酉",
+    "壬午",
+    "戊子",
+    "丙申",
+    "辛卯"
+  ],
+  "days": [
+    "乙丑",
+    "甲戌",
+    "壬午",
+    "戊子",
+    "庚寅",
+    "辛卯",
+    "癸巳",
+    "乙未",
+    "丙申",
+    "丁酉",
+    "己亥",
+    "甲辰"
+  ],
+  "counts": {
+    "unique": 13,
+    "unresolved": 5,
+    "excluded": 4,
+    "noDirectControl": 1
+  },
+  "rows": [
+    {
+      "day": "乙丑",
+      "listed": false,
+      "r": 9,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "丑"
+      ],
+      "lessons": [
+        {
+          "lower": "乙",
+          "upper": "丑",
+          "kind": "下克上"
+        },
+        {
+          "lower": "丑",
+          "upper": "戌",
+          "kind": "无克"
+        },
+        {
+          "lower": "丑",
+          "upper": "戌",
+          "kind": "无克"
+        },
+        {
+          "lower": "戌",
+          "upper": "未",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "丑"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "乙丑",
+      "listed": false,
+      "r": 3,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "辰"
+      ],
+      "lessons": [
+        {
+          "lower": "乙",
+          "upper": "未",
+          "kind": "下克上"
+        },
+        {
+          "lower": "未",
+          "upper": "戌",
+          "kind": "无克"
+        },
+        {
+          "lower": "丑",
+          "upper": "辰",
+          "kind": "无克"
+        },
+        {
+          "lower": "辰",
+          "upper": "未",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "未"
+      ],
+      "status": "excluded"
+    },
+    {
+      "day": "甲戌",
+      "listed": true,
+      "r": 8,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "戌"
+      ],
+      "lessons": [
+        {
+          "lower": "甲",
+          "upper": "戌",
+          "kind": "下克上"
+        },
+        {
+          "lower": "戌",
+          "upper": "午",
+          "kind": "无克"
+        },
+        {
+          "lower": "戌",
+          "upper": "午",
+          "kind": "无克"
+        },
+        {
+          "lower": "午",
+          "upper": "寅",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "戌"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "甲戌",
+      "listed": true,
+      "r": 4,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "寅"
+      ],
+      "lessons": [
+        {
+          "lower": "甲",
+          "upper": "午",
+          "kind": "无克"
+        },
+        {
+          "lower": "午",
+          "upper": "戌",
+          "kind": "无克"
+        },
+        {
+          "lower": "戌",
+          "upper": "寅",
+          "kind": "上克下"
+        },
+        {
+          "lower": "寅",
+          "upper": "午",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "寅"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "壬午",
+      "listed": true,
+      "r": 7,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "午"
+      ],
+      "lessons": [
+        {
+          "lower": "壬",
+          "upper": "午",
+          "kind": "下克上"
+        },
+        {
+          "lower": "午",
+          "upper": "丑",
+          "kind": "无克"
+        },
+        {
+          "lower": "午",
+          "upper": "丑",
+          "kind": "无克"
+        },
+        {
+          "lower": "丑",
+          "upper": "申",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "午"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "壬午",
+      "listed": true,
+      "r": 5,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "亥"
+      ],
+      "lessons": [
+        {
+          "lower": "壬",
+          "upper": "辰",
+          "kind": "上克下"
+        },
+        {
+          "lower": "辰",
+          "upper": "酉",
+          "kind": "无克"
+        },
+        {
+          "lower": "午",
+          "upper": "亥",
+          "kind": "上克下"
+        },
+        {
+          "lower": "亥",
+          "upper": "辰",
+          "kind": "上克下"
+        }
+      ],
+      "candidates": [
+        "辰"
+      ],
+      "status": "excluded"
+    },
+    {
+      "day": "戊子",
+      "listed": true,
+      "r": 7,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "子"
+      ],
+      "lessons": [
+        {
+          "lower": "戊",
+          "upper": "子",
+          "kind": "下克上"
+        },
+        {
+          "lower": "子",
+          "upper": "未",
+          "kind": "上克下"
+        },
+        {
+          "lower": "子",
+          "upper": "未",
+          "kind": "上克下"
+        },
+        {
+          "lower": "未",
+          "upper": "寅",
+          "kind": "上克下"
+        }
+      ],
+      "candidates": [
+        "子"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "戊子",
+      "listed": true,
+      "r": 5,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "巳"
+      ],
+      "lessons": [
+        {
+          "lower": "戊",
+          "upper": "戌",
+          "kind": "无克"
+        },
+        {
+          "lower": "戌",
+          "upper": "卯",
+          "kind": "上克下"
+        },
+        {
+          "lower": "子",
+          "upper": "巳",
+          "kind": "下克上"
+        },
+        {
+          "lower": "巳",
+          "upper": "戌",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "巳"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "庚寅",
+      "listed": false,
+      "r": 6,
+      "branchOverStem": true,
+      "stemOverBranch": true,
+      "expected": [
+        "寅",
+        "申"
+      ],
+      "lessons": [
+        {
+          "lower": "庚",
+          "upper": "寅",
+          "kind": "下克上"
+        },
+        {
+          "lower": "寅",
+          "upper": "申",
+          "kind": "上克下"
+        },
+        {
+          "lower": "寅",
+          "upper": "申",
+          "kind": "上克下"
+        },
+        {
+          "lower": "申",
+          "upper": "寅",
+          "kind": "下克上"
+        }
+      ],
+      "candidates": [
+        "寅"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "辛卯",
+      "listed": true,
+      "r": 5,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "卯"
+      ],
+      "lessons": [
+        {
+          "lower": "辛",
+          "upper": "卯",
+          "kind": "下克上"
+        },
+        {
+          "lower": "卯",
+          "upper": "申",
+          "kind": "上克下"
+        },
+        {
+          "lower": "卯",
+          "upper": "申",
+          "kind": "上克下"
+        },
+        {
+          "lower": "申",
+          "upper": "丑",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "卯"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "辛卯",
+      "listed": true,
+      "r": 7,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "戌"
+      ],
+      "lessons": [
+        {
+          "lower": "辛",
+          "upper": "巳",
+          "kind": "上克下"
+        },
+        {
+          "lower": "巳",
+          "upper": "子",
+          "kind": "上克下"
+        },
+        {
+          "lower": "卯",
+          "upper": "戌",
+          "kind": "下克上"
+        },
+        {
+          "lower": "戌",
+          "upper": "巳",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "戌"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "癸巳",
+      "listed": true,
+      "r": 4,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "巳"
+      ],
+      "lessons": [
+        {
+          "lower": "癸",
+          "upper": "巳",
+          "kind": "下克上"
+        },
+        {
+          "lower": "巳",
+          "upper": "酉",
+          "kind": "下克上"
+        },
+        {
+          "lower": "巳",
+          "upper": "酉",
+          "kind": "下克上"
+        },
+        {
+          "lower": "酉",
+          "upper": "丑",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "巳",
+        "酉"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "day": "癸巳",
+      "listed": true,
+      "r": 8,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "丑"
+      ],
+      "lessons": [
+        {
+          "lower": "癸",
+          "upper": "酉",
+          "kind": "无克"
+        },
+        {
+          "lower": "酉",
+          "upper": "巳",
+          "kind": "上克下"
+        },
+        {
+          "lower": "巳",
+          "upper": "丑",
+          "kind": "无克"
+        },
+        {
+          "lower": "丑",
+          "upper": "酉",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "巳"
+      ],
+      "status": "excluded"
+    },
+    {
+      "day": "乙未",
+      "listed": true,
+      "r": 3,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "未"
+      ],
+      "lessons": [
+        {
+          "lower": "乙",
+          "upper": "未",
+          "kind": "下克上"
+        },
+        {
+          "lower": "未",
+          "upper": "戌",
+          "kind": "无克"
+        },
+        {
+          "lower": "未",
+          "upper": "戌",
+          "kind": "无克"
+        },
+        {
+          "lower": "戌",
+          "upper": "丑",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "未"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "乙未",
+      "listed": true,
+      "r": 9,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "辰"
+      ],
+      "lessons": [
+        {
+          "lower": "乙",
+          "upper": "丑",
+          "kind": "下克上"
+        },
+        {
+          "lower": "丑",
+          "upper": "戌",
+          "kind": "无克"
+        },
+        {
+          "lower": "未",
+          "upper": "辰",
+          "kind": "无克"
+        },
+        {
+          "lower": "辰",
+          "upper": "丑",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "丑"
+      ],
+      "status": "excluded"
+    },
+    {
+      "day": "丙申",
+      "listed": true,
+      "r": 3,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "申"
+      ],
+      "lessons": [
+        {
+          "lower": "丙",
+          "upper": "申",
+          "kind": "下克上"
+        },
+        {
+          "lower": "申",
+          "upper": "亥",
+          "kind": "无克"
+        },
+        {
+          "lower": "申",
+          "upper": "亥",
+          "kind": "无克"
+        },
+        {
+          "lower": "亥",
+          "upper": "寅",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "申"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "丙申",
+      "listed": true,
+      "r": 9,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "巳"
+      ],
+      "lessons": [
+        {
+          "lower": "丙",
+          "upper": "寅",
+          "kind": "无克"
+        },
+        {
+          "lower": "寅",
+          "upper": "亥",
+          "kind": "无克"
+        },
+        {
+          "lower": "申",
+          "upper": "巳",
+          "kind": "上克下"
+        },
+        {
+          "lower": "巳",
+          "upper": "寅",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "巳"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "丁酉",
+      "listed": true,
+      "r": 2,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "酉"
+      ],
+      "lessons": [
+        {
+          "lower": "丁",
+          "upper": "酉",
+          "kind": "下克上"
+        },
+        {
+          "lower": "酉",
+          "upper": "亥",
+          "kind": "无克"
+        },
+        {
+          "lower": "酉",
+          "upper": "亥",
+          "kind": "无克"
+        },
+        {
+          "lower": "亥",
+          "upper": "丑",
+          "kind": "上克下"
+        }
+      ],
+      "candidates": [
+        "酉"
+      ],
+      "status": "unique"
+    },
+    {
+      "day": "丁酉",
+      "listed": true,
+      "r": 10,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "未"
+      ],
+      "lessons": [
+        {
+          "lower": "丁",
+          "upper": "巳",
+          "kind": "无克"
+        },
+        {
+          "lower": "巳",
+          "upper": "卯",
+          "kind": "无克"
+        },
+        {
+          "lower": "酉",
+          "upper": "未",
+          "kind": "无克"
+        },
+        {
+          "lower": "未",
+          "upper": "巳",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [],
+      "status": "noDirectControl"
+    },
+    {
+      "day": "己亥",
+      "listed": true,
+      "r": 4,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "亥"
+      ],
+      "lessons": [
+        {
+          "lower": "己",
+          "upper": "亥",
+          "kind": "下克上"
+        },
+        {
+          "lower": "亥",
+          "upper": "卯",
+          "kind": "无克"
+        },
+        {
+          "lower": "亥",
+          "upper": "卯",
+          "kind": "无克"
+        },
+        {
+          "lower": "卯",
+          "upper": "未",
+          "kind": "下克上"
+        }
+      ],
+      "candidates": [
+        "亥",
+        "未"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "day": "己亥",
+      "listed": true,
+      "r": 8,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "未"
+      ],
+      "lessons": [
+        {
+          "lower": "己",
+          "upper": "卯",
+          "kind": "上克下"
+        },
+        {
+          "lower": "卯",
+          "upper": "亥",
+          "kind": "无克"
+        },
+        {
+          "lower": "亥",
+          "upper": "未",
+          "kind": "上克下"
+        },
+        {
+          "lower": "未",
+          "upper": "卯",
+          "kind": "上克下"
+        }
+      ],
+      "candidates": [
+        "卯",
+        "未"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "day": "甲辰",
+      "listed": true,
+      "r": 2,
+      "branchOverStem": true,
+      "stemOverBranch": false,
+      "expected": [
+        "辰"
+      ],
+      "lessons": [
+        {
+          "lower": "甲",
+          "upper": "辰",
+          "kind": "下克上"
+        },
+        {
+          "lower": "辰",
+          "upper": "午",
+          "kind": "无克"
+        },
+        {
+          "lower": "辰",
+          "upper": "午",
+          "kind": "无克"
+        },
+        {
+          "lower": "午",
+          "upper": "申",
+          "kind": "下克上"
+        }
+      ],
+      "candidates": [
+        "辰",
+        "申"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "day": "甲辰",
+      "listed": true,
+      "r": 10,
+      "branchOverStem": false,
+      "stemOverBranch": true,
+      "expected": [
+        "寅"
+      ],
+      "lessons": [
+        {
+          "lower": "甲",
+          "upper": "子",
+          "kind": "无克"
+        },
+        {
+          "lower": "子",
+          "upper": "戌",
+          "kind": "上克下"
+        },
+        {
+          "lower": "辰",
+          "upper": "寅",
+          "kind": "上克下"
+        },
+        {
+          "lower": "寅",
+          "upper": "子",
+          "kind": "无克"
+        }
+      ],
+      "candidates": [
+        "戌",
+        "寅"
+      ],
+      "status": "unresolved"
+    }
+  ],
+  "laterExamples": [
+    {
+      "day": "甲戌",
+      "monthGeneral": "亥",
+      "hour": "卯",
+      "expected": "戌",
+      "r": 8,
+      "row": {
+        "day": "甲戌",
+        "listed": true,
+        "r": 8,
+        "branchOverStem": true,
+        "stemOverBranch": false,
+        "expected": [
+          "戌"
+        ],
+        "lessons": [
+          {
+            "lower": "甲",
+            "upper": "戌",
+            "kind": "下克上"
+          },
+          {
+            "lower": "戌",
+            "upper": "午",
+            "kind": "无克"
+          },
+          {
+            "lower": "戌",
+            "upper": "午",
+            "kind": "无克"
+          },
+          {
+            "lower": "午",
+            "upper": "寅",
+            "kind": "无克"
+          }
+        ],
+        "candidates": [
+          "戌"
+        ],
+        "status": "unique"
+      },
+      "transmissions": [
+        "戌",
+        "午",
+        "寅"
+      ]
+    },
+    {
+      "day": "丙申",
+      "monthGeneral": "丑",
+      "hour": "辰",
+      "expected": "巳",
+      "r": 9,
+      "row": {
+        "day": "丙申",
+        "listed": true,
+        "r": 9,
+        "branchOverStem": false,
+        "stemOverBranch": true,
+        "expected": [
+          "巳"
+        ],
+        "lessons": [
+          {
+            "lower": "丙",
+            "upper": "寅",
+            "kind": "无克"
+          },
+          {
+            "lower": "寅",
+            "upper": "亥",
+            "kind": "无克"
+          },
+          {
+            "lower": "申",
+            "upper": "巳",
+            "kind": "上克下"
+          },
+          {
+            "lower": "巳",
+            "upper": "寅",
+            "kind": "无克"
+          }
+        ],
+        "candidates": [
+          "巳"
+        ],
+        "status": "unique"
+      },
+      "transmissions": [
+        "巳",
+        "寅",
+        "亥"
+      ]
+    },
+    {
+      "day": "乙丑",
+      "monthGeneral": "亥",
+      "hour": "寅",
+      "expected": "丑",
+      "r": 9,
+      "row": {
+        "day": "乙丑",
+        "listed": false,
+        "r": 9,
+        "branchOverStem": true,
+        "stemOverBranch": false,
+        "expected": [
+          "丑"
+        ],
+        "lessons": [
+          {
+            "lower": "乙",
+            "upper": "丑",
+            "kind": "下克上"
+          },
+          {
+            "lower": "丑",
+            "upper": "戌",
+            "kind": "无克"
+          },
+          {
+            "lower": "丑",
+            "upper": "戌",
+            "kind": "无克"
+          },
+          {
+            "lower": "戌",
+            "upper": "未",
+            "kind": "无克"
+          }
+        ],
+        "candidates": [
+          "丑"
+        ],
+        "status": "unique"
+      },
+      "transmissions": [
+        "丑",
+        "戌",
+        "未"
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "manuscript month/hour only",
+      "hour": "辰",
+      "monthGeneral": "寅",
+      "r": 10,
+      "aboveJia": "子",
+      "aboveXu": "申"
+    },
+    {
+      "id": "parallel search snippet",
+      "hour": "午",
+      "monthGeneral": "寅",
+      "r": 8,
+      "aboveJia": "戌",
+      "aboveXu": "午"
+    },
+    {
+      "id": "Daquan explicit",
+      "hour": "卯",
+      "monthGeneral": "亥",
+      "r": 8,
+      "aboveJia": "戌",
+      "aboveXu": "午"
+    }
+  ],
+  "role": [
+    {
+      "b": "亥",
+      "objectRole": "父母",
+      "ordinary": "父母"
+    },
+    {
+      "b": "寅",
+      "objectRole": "兄弟",
+      "ordinary": "兄弟"
+    },
+    {
+      "b": "卯",
+      "objectRole": "兄弟",
+      "ordinary": "兄弟"
+    },
+    {
+      "b": "未",
+      "objectRole": "外生",
+      "ordinary": "妻财"
+    }
+  ],
+  "assertions": [
+    "allListed",
+    "twelveDays",
+    "missing",
+    "positions23",
+    "unique13",
+    "laterThree",
+    "yiChouExtra",
+    "parallelSameR",
+    "originalNotXu",
+    "originalNotWei",
+    "oneRoleDifference",
+    "oldMixed"
+  ]
+}
