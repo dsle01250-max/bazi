@@ -33,7 +33,8 @@
 - **SJ-V02-F**：[摘校和影像窗](逐篇核读/v02-f/影本校录.md)｜[精读](逐篇核读/v02-f/精读与校勘.md)｜[证据索引](逐篇核读/v02-f/证据索引.json)｜[实跑](逐篇核读/v02-f/actual-output.json)。读毕〈釋行年〉〈釋將傳〉；固定步长不能接合女性两主例，卷八盘上可分本命、行年地址与天乙另锚。
 - **SJ-V02-G**：[校录和影像](逐篇核读/v02-g/影本校录.md)｜[精读](逐篇核读/v02-g/精读与校勘.md)｜[证据索引](逐篇核读/v02-g/证据索引.json)｜[实跑](逐篇核读/v02-g/actual-output.json)。卷二收卷；神变水加水/木保留两读，内外战依据已有神将配对，四十日内非定日。
 - **SJ-V03-A**：[校录和影像](逐篇核读/v03-a/影本校录.md)｜[精读](逐篇核读/v03-a/精读与校勘.md)｜[证据索引](逐篇核读/v03-a/证据索引.json)｜[实跑](逐篇核读/v03-a/actual-output.json)。读毕卷三第40–43篇；见机并列与六亲分层明确，深度边界未裁。
-- 下批从影本 p074:L〈蒿矢卦〉接〈虎視〉〈任信〉。见 [SJ-V03-A 凭证](../../../凭证/神定经卷三四卦取用与六亲接续_20261209_codex.md)。
+- **SJ-V03-B**：[校录和影像](逐篇核读/v03-b/影本校录.md)｜[精读](逐篇核读/v03-b/精读与校勘.md)｜[证据索引](逐篇核读/v03-b/证据索引.json)｜[实跑](逐篇核读/v03-b/actual-output.json)。读毕卷三第44–46篇；蒿矢的比较优先级、虎视另取中末传、乙酉伏吟中末与冻结表分歧。
+- 下批从影本 p079:R〈無依卦〉入手。见 [SJ-V03-B 凭证](../../../凭证/神定经卷三遥克昴星与伏吟接续_20261209_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -58,6 +59,7 @@ python -X utf8 实验/神定经次客次筹与重对齐实例_codex.py "$book/�
 python -X utf8 实验/神定经行年等距反例与卷八支址_codex.py "$book/逐篇核读/v02-f/证据索引.json"
 python -X utf8 实验/神定经神变异读与神将内外战_codex.py "$book/逐篇核读/v02-g/证据索引.json"
 python -X utf8 实验/神定经卷三四卦取用与六亲分层_codex.py "$book/逐篇核读/v03-a/证据索引.json"
+python -X utf8 实验/神定经卷三遥克昴星与伏吟分路_codex.py "$book/逐篇核读/v03-b/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 
