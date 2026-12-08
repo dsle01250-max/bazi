@@ -1,0 +1,4513 @@
+{
+  "scope": "Formal day-hour pairs under current five-rat rule, not calendar dates or observed charts; strict reciprocal is candidate interpretation; later inverse wording is equivalent to forward rather than independent reverse; year-pillar clip enumeration uses existing L/M tables not full natal chart; old 720 year x palace not rerun.",
+  "counts": {
+    "n": 720,
+    "forward": 72,
+    "reverse": 72,
+    "both": 3,
+    "either": 141,
+    "disagree": 138,
+    "neither": 579
+  },
+  "both": [
+    {
+      "d": "甲子",
+      "h": "甲子",
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "d": "甲申",
+      "h": "甲子",
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "d": "甲辰",
+      "h": "甲子",
+      "forward": true,
+      "reverse": true
+    }
+  ],
+  "forwardOnlyWitness": {
+    "d": "甲子",
+    "h": "甲戌",
+    "forward": true,
+    "reverse": false
+  },
+  "reverseOnlyWitness": {
+    "d": "甲子",
+    "h": "戊辰",
+    "forward": false,
+    "reverse": true
+  },
+  "inverse": {
+    "甲": [
+      "子",
+      "辰",
+      "申"
+    ],
+    "壬": [
+      "丑",
+      "巳",
+      "酉"
+    ],
+    "庚": [
+      "寅",
+      "午",
+      "戌"
+    ],
+    "丙": [
+      "卯",
+      "未",
+      "亥"
+    ]
+  },
+  "clip": [
+    {
+      "y": "乙亥",
+      "l": "卯",
+      "m": "巳",
+      "delta": 2,
+      "mid": "辰"
+    },
+    {
+      "y": "辛巳",
+      "l": "酉",
+      "m": "亥",
+      "delta": 2,
+      "mid": "戌"
+    },
+    {
+      "y": "乙未",
+      "l": "卯",
+      "m": "巳",
+      "delta": 2,
+      "mid": "辰"
+    },
+    {
+      "y": "辛丑",
+      "l": "酉",
+      "m": "亥",
+      "delta": 2,
+      "mid": "戌"
+    },
+    {
+      "y": "乙卯",
+      "l": "卯",
+      "m": "巳",
+      "delta": 2,
+      "mid": "辰"
+    },
+    {
+      "y": "辛酉",
+      "l": "酉",
+      "m": "亥",
+      "delta": 2,
+      "mid": "戌"
+    }
+  ],
+  "reverseClip": [],
+  "coincide": [
+    {
+      "y": "甲子",
+      "l": "寅",
+      "m": "寅",
+      "delta": 0
+    },
+    {
+      "y": "庚午",
+      "l": "申",
+      "m": "申",
+      "delta": 0
+    },
+    {
+      "y": "甲申",
+      "l": "寅",
+      "m": "寅",
+      "delta": 0
+    },
+    {
+      "y": "庚寅",
+      "l": "申",
+      "m": "申",
+      "delta": 0
+    },
+    {
+      "y": "甲辰",
+      "l": "寅",
+      "m": "寅",
+      "delta": 0
+    },
+    {
+      "y": "庚戌",
+      "l": "申",
+      "m": "申",
+      "delta": 0
+    }
+  ],
+  "clash": [
+    {
+      "y": "甲申",
+      "l": "寅",
+      "m": "寅",
+      "delta": 0
+    },
+    {
+      "y": "庚寅",
+      "l": "申",
+      "m": "申",
+      "delta": 0
+    }
+  ],
+  "jade": {
+    "p": [
+      "乙亥",
+      "丁亥",
+      "戊辰",
+      "癸亥"
+    ],
+    "mid": "辰",
+    "day": "辰",
+    "hour": "亥",
+    "monthLegal": true,
+    "hourLegal": true
+  },
+  "checks": {
+    "oldDun": true,
+    "oldHorse": true,
+    "oneWay72": true,
+    "strict3": true,
+    "bothExamples": true,
+    "union141": true,
+    "inverseThree": true,
+    "clipSix": true,
+    "reverseZero": true,
+    "coincideSix": true,
+    "clashTwo": true,
+    "jadeDay": true,
+    "oldClipDifferent": true
+  },
+  "legal": [
+    {
+      "d": "甲子",
+      "h": "甲子",
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "d": "甲子",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲子",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲子",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲子",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲子",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲子",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲子",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲子",
+      "h": "壬申",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲子",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲子",
+      "h": "甲戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "甲子",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "壬午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙丑",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "庚寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙寅",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "乙未",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙寅",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙寅",
+      "h": "己亥",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丁卯",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "丙午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "己酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁卯",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "甲寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊辰",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "甲子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "壬申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己巳",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚午",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "庚辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "壬午",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚午",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚午",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚午",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "乙未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "丙申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛未",
+      "h": "己亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬申",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "甲辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬申",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "己酉",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬申",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬申",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "壬子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "壬戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸酉",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "甲子",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲戌",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲戌",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "庚午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "壬申",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲戌",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲戌",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "丙子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "壬午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "丙戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙亥",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙子",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "甲午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "乙未",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙子",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙子",
+      "h": "己亥",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丁丑",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "壬寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "己酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁丑",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "庚申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊寅",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "甲子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "丙寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "壬申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己卯",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚辰",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "壬午",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚辰",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "甲申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚辰",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚辰",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "壬辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "乙未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛巳",
+      "h": "己亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "庚子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬午",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬午",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "己酉",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬午",
+      "h": "庚戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬午",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "丙辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸未",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "甲子",
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "d": "甲申",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲申",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "壬申",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲申",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "甲戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "甲申",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "壬午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙酉",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "庚寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙戌",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "乙未",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙戌",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙戌",
+      "h": "己亥",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丁亥",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "丙午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "己酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁亥",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "甲寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊子",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "甲子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "壬申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己丑",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚寅",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "庚辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "壬午",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚寅",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚寅",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚寅",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "乙未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "丙申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛卯",
+      "h": "己亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬辰",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "甲辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬辰",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "己酉",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬辰",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬辰",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "壬子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "壬戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸巳",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "甲子",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲午",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲午",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "庚午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "壬申",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲午",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲午",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "丙子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "壬午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "丙戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙未",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙申",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "甲午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "乙未",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙申",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙申",
+      "h": "己亥",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丁酉",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "壬寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "己酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁酉",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "庚申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊戌",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "甲子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "丙寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "壬申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己亥",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚子",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "壬午",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚子",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "甲申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚子",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚子",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "壬辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "乙未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛丑",
+      "h": "己亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "庚子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬寅",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬寅",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "己酉",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬寅",
+      "h": "庚戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬寅",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "丙辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸卯",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "甲子",
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "d": "甲辰",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲辰",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "壬申",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲辰",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "甲戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "甲辰",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "壬午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙巳",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "庚寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙午",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "乙未",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙午",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙午",
+      "h": "己亥",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丁未",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "丙午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "己酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁未",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "甲寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊申",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "甲子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "壬申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己酉",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚戌",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "庚辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "壬午",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚戌",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚戌",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚戌",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "乙未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "丙申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛亥",
+      "h": "己亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬子",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "甲辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬子",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "己酉",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬子",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬子",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "壬子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "壬戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸丑",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "甲子",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲寅",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "丙寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲寅",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "庚午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "壬申",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "甲寅",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "甲寅",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "丙子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "壬午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "甲申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "丙戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "乙卯",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙辰",
+      "h": "壬辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "甲午",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "乙未",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丙辰",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丙辰",
+      "h": "己亥",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "丁巳",
+      "h": "庚子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "壬寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "己酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "庚戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "丁巳",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "丙辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "庚申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "戊午",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "甲子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "乙丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "丙寅",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "丁卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "戊辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "己巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "庚午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "辛未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "壬申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "癸酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "甲戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "己未",
+      "h": "乙亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "丙子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "丁丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "戊寅",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚申",
+      "h": "己卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "庚辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "辛巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "壬午",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚申",
+      "h": "癸未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "甲申",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "乙酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "庚申",
+      "h": "丙戌",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "庚申",
+      "h": "丁亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "戊子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "己丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "庚寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "辛卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "壬辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "癸巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "甲午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "乙未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "丙申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "丁酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "戊戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "辛酉",
+      "h": "己亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "庚子",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "辛丑",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬戌",
+      "h": "壬寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "癸卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "甲辰",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "乙巳",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬戌",
+      "h": "丙午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "丁未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "戊申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "己酉",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "d": "壬戌",
+      "h": "庚戌",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "壬戌",
+      "h": "辛亥",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "壬子",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "癸丑",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "甲寅",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "乙卯",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "丙辰",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "丁巳",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "戊午",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "己未",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "庚申",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "辛酉",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "壬戌",
+      "forward": false,
+      "reverse": false
+    },
+    {
+      "d": "癸亥",
+      "h": "癸亥",
+      "forward": false,
+      "reverse": false
+    }
+  ]
+}
