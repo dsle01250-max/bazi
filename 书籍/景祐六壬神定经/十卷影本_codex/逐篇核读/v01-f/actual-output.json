@@ -1,0 +1,114 @@
+{
+  "scope": "One didactic example. Branch association and unquoted lessons are conditional; no generic harm predictor.",
+  "month_general": "亥",
+  "offsets": {
+    "month_general_on_hour": 4,
+    "original_zi_on_shen": 4,
+    "if_shen_on_literal_mao": 5
+  },
+  "from_source_stem_de": "庚",
+  "candidate_seats": {
+    "read_mao_as_seat": {
+      "seat": "卯",
+      "lessons": [
+        "未乙",
+        "亥未",
+        "丑酉",
+        "巳丑"
+      ],
+      "gate": "outside_scope",
+      "initial": null
+    },
+    "later_ji_gong": {
+      "seat": "辰",
+      "lessons": [
+        "申乙",
+        "子申",
+        "丑酉",
+        "巳丑"
+      ],
+      "gate": "upper_over_lower",
+      "initial": "申"
+    },
+    "replace_with_de_stem_seat": {
+      "seat": "申",
+      "lessons": [
+        "子乙",
+        "辰子",
+        "丑酉",
+        "巳丑"
+      ],
+      "gate": "upper_over_lower",
+      "initial": "辰"
+    }
+  },
+  "all_seats_matching_source_initial_and_gate": [
+    "辰"
+  ],
+  "earth_under_actual_initial": "辰",
+  "officer_candidate_overlays": {
+    "day": {
+      "-1": {
+        "noble_earth": "申",
+        "fourth_earth": "辰",
+        "sky_at_fourth": "申"
+      },
+      "1": {
+        "noble_earth": "申",
+        "fourth_earth": "子",
+        "sky_at_fourth": "辰"
+      }
+    },
+    "night_control": {
+      "-1": {
+        "noble_earth": "辰",
+        "fourth_earth": "子",
+        "sky_at_fourth": "辰"
+      },
+      "1": {
+        "noble_earth": "辰",
+        "fourth_earth": "申",
+        "sky_at_fourth": "子"
+      }
+    }
+  },
+  "if_replace_stem_and_seat_before_use": {
+    "seat": "申",
+    "lessons": [
+      "子庚",
+      "辰子",
+      "丑酉",
+      "巳丑"
+    ],
+    "gate": "upper_over_lower",
+    "initial": "辰"
+  },
+  "if_replace_stem_label_before_use": {
+    "seat": "辰",
+    "lessons": [
+      "申庚",
+      "子申",
+      "丑酉",
+      "巳丑"
+    ],
+    "gate": "outside_scope",
+    "initial": null
+  },
+  "branch_de_of_lunar_month_build_candidate": "未",
+  "branch_de_of_day": "寅",
+  "branch_de_of_hour": "子",
+  "branch_de_of_mao_if_used_as_key": "申",
+  "year_de": null,
+  "branch_de_matching_standard_liuhe_keys": [
+    "辰",
+    "戌"
+  ],
+  "with_de_in_text": {
+    "use": "申",
+    "conflict_retained": true,
+    "injury": "none in the textual judgment"
+  },
+  "without_de_counterfactual": {
+    "injury": "not specified by the passage"
+  }
+}

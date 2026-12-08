@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "batch": "SJ-V01-F",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "41e6d22b87dcee5dacd5476164e21c35098d2652",
+  "observed_upstream_commit": "50f41c252b8aea1fc664ce2b85cca750be1a086d",
+  "read_scope": {
+    "first": "ms-29fc7660:p028:R 釋德第十五",
+    "last": "ms-29fc7660:p028:L 他準此例",
+    "pdf_pages_touched": 1,
+    "chapters_read": 1,
+    "continuous_chapters_cumulative": 15,
+    "distinct_pdf_pages_in_continuous_span_cumulative": 24,
+    "pdf_pages_exhaustively_collated": 0,
+    "other_selected_windows": ["p029:R next chapter heading", "p050:R-L", "p051:L", "p052:R", "p054:R"],
+    "next": "ms-29fc7660:p029:R 釋刑第十六"
+  },
+  "sections": [
+    {"id": "SJ-V01-15", "title": "釋德", "range": ["p028:R", "p028:L"], "roles": ["阳干自守, 阴干取配", "岁月日时支德同表", "发用后另判得救"], "citations": ["傳"]},
+    {"id": "SJ-V01-15-E1", "title": "正月乙酉日未時占鬥爭", "range": ["p028:L", "p028:L"], "roles": ["月将加时", "取日干上神立课发用", "天乙旦键与前四勾陈", "保留发用, 德改伤害判断"]},
+    {"id": "SJ-V02-28-29-DE", "title": "天乙及天官定向摘窗", "pages": ["p050:R-L", "p051:L", "p052:R", "p054:R"], "roles": ["乙己旦暮异锚", "六合家乙卯, 勾陈家戊辰, 白虎家庚申", "家位与现场所乘不混用"]}
+  ],
+  "variants": [
+    {"id": "SJ-V01-F01", "ms": "p028:L 傳送加卯乙；申剋卯；前四勾陳加卯乙", "print": "p022 傳送加乙；申克乙；前四勾陳加乙", "typed": "p006:l001-l002 均仅作乙", "status": "影本卯字非一次笔误。输出上神与层级可复，异文成因未定"},
+    {"id": "SJ-V01-F02", "ms": "p028:R-L 干合為用；依十二合之意（侧书）", "print": "p022 未排这两处小注", "typed": "p005:l036-l040 未收", "status": "保留解释层；不能拿常用六合表覆盖正文支德表"},
+    {"id": "SJ-V01-F03", "ms": "p028:L 鬥爭；他準此例", "print": "p022 鬥爭；他準此例占", "typed": "p006:l001-l002 战争；他准此例占", "status": "以占斗争教学例登记，不额外断为具名战事"},
+    {"id": "SJ-V01-F04", "ms": "p050:R-L 丙丁旦治登明（旁书亥）", "typed": "p010:l035 旦治征明", "status": "另组异文，不参与乙日复算"}
+  ],
+  "comparisons": {
+    "wuxing_dayi": "https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html",
+    "longshou": "https://www.shidianguji.com/zh/book/CADAL02094304/chapter/1lazwpwczn8y7",
+    "tan_yuan": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf#page=33"
+  },
+  "experiment_inputs": {
+    "case": {"month": "正", "stem": "乙", "day_branch": "酉", "hour": "未",
+             "initial": "申", "gate": "upper_over_lower", "day_noble_rides": "子",
+             "night_noble_rides": "申", "noble_earth_anchor": "申",
+             "gouchen_count": 4, "stem_virtue": "庚"},
+    "source_stem_de_order": "甲庚丙壬戊甲庚丙壬戊",
+    "source_branch_de_order": "巳午未申酉戌亥子丑寅卯辰",
+    "stem_cycle": "甲乙丙丁戊己庚辛壬癸",
+    "six_combination_pairs": ["子丑", "寅亥", "卯戌", "辰酉", "巳申", "午未"],
+    "stem_earth_candidates": {"read_mao_as_seat": "卯", "later_ji_gong": "辰", "replace_with_de_stem_seat": "申"},
+    "de_read_as": {"stated_stem": "庚", "branch_association_candidate": "申"}
+  }
+}
