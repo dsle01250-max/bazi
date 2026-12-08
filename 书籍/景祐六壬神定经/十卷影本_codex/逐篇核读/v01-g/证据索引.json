@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "batch": "SJ-V01-G",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "da244a1687677de25410def187abbf2c66c9181d",
+  "observed_upstream_commit": "50f41c252b8aea1fc664ce2b85cca750be1a086d",
+  "read_scope": {
+    "first": "ms-29fc7660:p029:R 釋刑第十六",
+    "last": "ms-29fc7660:p033:R before 釋殺第十九",
+    "pdf_pages_touched": 5,
+    "chapters_read": 3,
+    "continuous_chapters_cumulative": 18,
+    "distinct_pdf_pages_in_continuous_span_cumulative": 29,
+    "pdf_pages_exhaustively_collated": 0,
+    "other_selected_windows": ["p113:L-p115:R 刑德卦", "p116:R 龍戰例定向覆核"],
+    "next": "ms-29fc7660:p033:R 釋殺第十九"
+  },
+  "sections": [
+    {"id": "SJ-V01-16", "title": "釋刑", "range": ["p029:R", "p031:L"], "roles": ["衰谢处所", "日干至克支", "地支有向刑"], "citations": ["傳", "翼奉傳"]},
+    {"id": "SJ-V01-17", "title": "釋害", "range": ["p031:L", "p032:L"], "roles": ["六害标签", "按该对本意决", "方向及生旺不是同一字段"], "citations": ["傳"]},
+    {"id": "SJ-V01-18", "title": "釋鬼", "range": ["p032:L", "p033:R"], "roles": ["干鬼表", "支鬼表", "克入兼同奇偶的条件复装"], "citations": ["傳"]},
+    {"id": "SJ-V04-71-E1", "title": "刑德卦正月丙寅日卯時", "range": ["p113:L", "p115:R"], "roles": ["德主日、刑主辰", "盘上阴阳分层", "按所问对象读取阳刑或阳德"], "citations": ["曾門經"]}
+  ],
+  "variants": [
+    {"id": "SJ-V01-G01", "ms": "p030:R 未戌丑為冠帶；p031:R 未土恃長生", "print": "p023 以未為長生，丑為冠帶", "typed": "p006:l015 同排印", "status": "影本本篇内也有张力；不补写全套长生"},
+    {"id": "SJ-V01-G02", "ms": "p032:R 害巳，害旁小書寅；午以旺火；卯以旺木，此以長凌少", "print": "p024 寅巳；午以王火；卯以王木，此以少凌長", "typed": "p006:l032-l034 午以壬火；卯以壬木；少凌長", "status": "六对可核，方向解释不强统一"},
+    {"id": "SJ-V01-G03", "ms": "p032:L 五行之積氣", "print": "p024 五行之精氣", "typed": "p006:l037 精气", "status": "两张鬼表不随定义字变化"},
+    {"id": "SJ-V01-G04", "ms": "p114:L 午刑卯；午酉辰亥自刑", "print": "1939参校件此轮未得此卷对页", "typed": "14页文字件无此卷", "status": "一页内午有两条、子无明列出边；不用作全书支刑函数"},
+    {"id": "SJ-V01-G05", "ms": "p030:L 壬刑在戌、癸刑在未", "print": "p023同影本；另NLC511:p023图面亦同", "status": "NLC511网页转录的未、丑是假异文；两印面同排版不计独立传统"}
+  ],
+  "external_witness": {
+    "id": "nlc511-baf69934",
+    "sha256": "baf6993431a56e36150b173a60b4e804c23c681fa6703ca52f2175ff1224754d",
+    "size_bytes": 2994024,
+    "pdf_page_count": 75,
+    "external_storage_name": "comparison-nlc511.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/NLC511-023031404036960-39139_%E6%99%AF%E7%A5%90%E5%85%AD%E7%8E%8B%E7%A5%9E%E5%AE%9A%E7%B6%93%E5%8F%8A%E5%85%B6%E4%BB%96%E4%B8%80%E7%A8%AE.pdf",
+    "verified_image_pages": [23, 24],
+    "independent_lineage_confirmed": false
+  },
+  "comparisons": {
+    "wuxing_dayi": "https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html",
+    "gz610": "reuse the directed X/Z baseline concept, not rerun 60 fuyin charts",
+    "gz902": "separate these object-specific p114 rules from seven lodges/lines"
+  },
+  "experiment_inputs": {
+    "stems": "甲乙丙丁戊己庚辛壬癸",
+    "stem_elements": ["木", "木", "火", "火", "土", "土", "金", "金", "水", "水"],
+    "stem_xing": "申酉子亥寅卯午巳戌未",
+    "stem_gui": "申酉子亥寅卯午巳戌未",
+    "branch_gui": "辰卯申酉寅亥子卯午巳寅未",
+    "harm_pairs": ["酉戌", "申亥", "子未", "寅巳", "丑午", "卯辰"],
+    "branch_xing_v01_explicit_directed": ["寅巳", "巳申", "申寅", "未丑", "丑戌", "戌未", "辰辰", "午午", "酉酉", "亥亥"],
+    "branch_xing_v01_unordered": "卯子",
+    "branch_xing_v04_written_edges": ["寅巳", "戌未", "巳申", "丑戌", "申寅", "卯子", "午卯", "未丑", "午午", "酉酉", "辰辰", "亥亥"],
+    "case": {"month": "正", "day_stem": "丙", "day_branch": "寅", "hour": "卯",
+             "negative_xing_ground": "寅", "positive_xing_sky": "寅", "positive_de_sky": "巳",
+             "search_for_fugitive_at": "午", "search_for_maid_at": "酉"},
+    "phase_dominance_examples": [
+      {"day": "辛巳", "xing": "金", "de": "火", "stated_dominates": "de"},
+      {"day": "壬戌", "xing": "土", "de": "木", "stated_dominates": "xing"}
+    ]
+  }
+}

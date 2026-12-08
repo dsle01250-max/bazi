@@ -1,0 +1,162 @@
+{
+  "scope": "Local textual replay; role selection and unresolved contradictions remain source-bound.",
+  "stem_xing_equals_stem_gui": true,
+  "incoming_same_parity_candidates_stem": {
+    "甲": [
+      "申"
+    ],
+    "乙": [
+      "酉"
+    ],
+    "丙": [
+      "子"
+    ],
+    "丁": [
+      "亥"
+    ],
+    "戊": [
+      "寅"
+    ],
+    "己": [
+      "卯"
+    ],
+    "庚": [
+      "午"
+    ],
+    "辛": [
+      "巳"
+    ],
+    "壬": [
+      "辰",
+      "戌"
+    ],
+    "癸": [
+      "丑",
+      "未"
+    ]
+  },
+  "incoming_same_parity_candidates_branch_gui": {
+    "子": [
+      "辰",
+      "戌"
+    ],
+    "丑": [
+      "卯"
+    ],
+    "寅": [
+      "申"
+    ],
+    "卯": [
+      "酉"
+    ],
+    "辰": [
+      "寅"
+    ],
+    "巳": [
+      "亥"
+    ],
+    "午": [
+      "子"
+    ],
+    "未": [
+      "卯"
+    ],
+    "申": [
+      "午"
+    ],
+    "酉": [
+      "巳"
+    ],
+    "戌": [
+      "寅"
+    ],
+    "亥": [
+      "丑",
+      "未"
+    ]
+  },
+  "stem_xing_vs_branch_gui_yang_water": {
+    "壬": "戌",
+    "子": "辰"
+  },
+  "harm_keys_matching_combination_then_opposition": [
+    "子",
+    "丑",
+    "寅",
+    "卯",
+    "辰",
+    "巳",
+    "午",
+    "未",
+    "申",
+    "酉",
+    "戌",
+    "亥"
+  ],
+  "branch_xing_p031_with_mutual_pair_supplemented": [
+    "丑戌",
+    "亥亥",
+    "午午",
+    "卯子",
+    "子卯",
+    "寅巳",
+    "巳申",
+    "戌未",
+    "未丑",
+    "申寅",
+    "辰辰",
+    "酉酉"
+  ],
+  "branch_xing_p114_missing": [
+    "子卯"
+  ],
+  "branch_xing_p114_added": [
+    "午卯"
+  ],
+  "branch_xing_p114_non_functional_keys": {
+    "子": [],
+    "午": [
+      "午",
+      "卯"
+    ]
+  },
+  "case_input": {
+    "month": "正",
+    "day_stem": "丙",
+    "day_branch": "寅",
+    "hour": "卯",
+    "negative_xing_ground": "寅",
+    "positive_xing_sky": "寅",
+    "positive_de_sky": "巳",
+    "search_for_fugitive_at": "午",
+    "search_for_maid_at": "酉"
+  },
+  "source_replay": {
+    "positive_xing_earth": "午",
+    "positive_de_earth": "酉",
+    "if_replace_positive_xing_with_stem_xing": "辰",
+    "if_use_negative_xing_ground_directly": "寅"
+  },
+  "reverse_rotation_control": {
+    "positive_xing_earth": "戌",
+    "positive_de_earth": "丑",
+    "if_replace_positive_xing_with_stem_xing": "申",
+    "if_use_negative_xing_ground_directly": "寅"
+  },
+  "dominance_comparison": [
+    {
+      "day": "辛巳",
+      "xing": "金",
+      "de": "火",
+      "stated_dominates": "de",
+      "plain_element_clash_predicts": "de"
+    },
+    {
+      "day": "壬戌",
+      "xing": "土",
+      "de": "木",
+      "stated_dominates": "xing",
+      "plain_element_clash_predicts": "de"
+    }
+  ]
+}
