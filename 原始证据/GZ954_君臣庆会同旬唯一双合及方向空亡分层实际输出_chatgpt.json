@@ -1,0 +1,777 @@
+{
+  "scope": "Classification from GZ619 frozen edges; abstract cycle offsets not chronological elapsed days. Upper/lower position and day/night roles not inferred. Five-rat check conditional, not original calendar.",
+  "counts": {
+    "edges": 60,
+    "same": 12,
+    "cross": 48,
+    "sameDelta": {
+      "5": 6,
+      "-5": 6
+    },
+    "crossDelta": {
+      "5": 4,
+      "15": 10,
+      "25": 10,
+      "-25": 10,
+      "-15": 10,
+      "-5": 4
+    },
+    "crossVoid": 8,
+    "sameVoid": 0,
+    "sameDayHour": 2,
+    "crossDayHour": 10
+  },
+  "same": [
+    {
+      "a": "戊辰",
+      "b": "癸酉",
+      "i": 4,
+      "j": 9,
+      "xun": [
+        0,
+        0
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "甲戌",
+      "b": "己卯",
+      "i": 10,
+      "j": 15,
+      "xun": [
+        1,
+        1
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "丙戌",
+      "b": "辛卯",
+      "i": 22,
+      "j": 27,
+      "xun": [
+        2,
+        2
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "戊戌",
+      "b": "癸卯",
+      "i": 34,
+      "j": 39,
+      "xun": [
+        3,
+        3
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "甲辰",
+      "b": "己酉",
+      "i": 40,
+      "j": 45,
+      "xun": [
+        4,
+        4
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "丙辰",
+      "b": "辛酉",
+      "i": 52,
+      "j": 57,
+      "xun": [
+        5,
+        5
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    }
+  ],
+  "sameDayHour": [
+    {
+      "a": "己卯",
+      "b": "甲戌",
+      "i": 15,
+      "j": 10,
+      "xun": [
+        1,
+        1
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "丙戌",
+      "b": "辛卯",
+      "i": 22,
+      "j": 27,
+      "xun": [
+        2,
+        2
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    }
+  ],
+  "crossVoid": [
+    {
+      "a": "丙寅",
+      "b": "辛亥",
+      "i": 2,
+      "j": 47,
+      "xun": [
+        0,
+        4
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 45,
+      "short": -15,
+      "hostYang": true,
+      "partnerVoid": true,
+      "reverseVoid": true,
+      "hourLegal": false
+    },
+    {
+      "a": "丁卯",
+      "b": "壬戌",
+      "i": 3,
+      "j": 58,
+      "xun": [
+        0,
+        5
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": true,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "庚辰",
+      "b": "乙酉",
+      "i": 16,
+      "j": 21,
+      "xun": [
+        1,
+        2
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": true,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "辛巳",
+      "b": "丙申",
+      "i": 17,
+      "j": 32,
+      "xun": [
+        1,
+        3
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 15,
+      "short": 15,
+      "hostYang": false,
+      "partnerVoid": true,
+      "reverseVoid": true,
+      "hourLegal": true
+    },
+    {
+      "a": "丙申",
+      "b": "辛巳",
+      "i": 32,
+      "j": 17,
+      "xun": [
+        3,
+        1
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 45,
+      "short": -15,
+      "hostYang": true,
+      "partnerVoid": true,
+      "reverseVoid": true,
+      "hourLegal": false
+    },
+    {
+      "a": "丁酉",
+      "b": "壬辰",
+      "i": 33,
+      "j": 28,
+      "xun": [
+        3,
+        2
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": true,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "庚戌",
+      "b": "乙卯",
+      "i": 46,
+      "j": 51,
+      "xun": [
+        4,
+        5
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": true,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "辛亥",
+      "b": "丙寅",
+      "i": 47,
+      "j": 2,
+      "xun": [
+        4,
+        0
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 15,
+      "short": 15,
+      "hostYang": false,
+      "partnerVoid": true,
+      "reverseVoid": true,
+      "hourLegal": false
+    }
+  ],
+  "variants": [
+    {
+      "a": "己卯",
+      "b": "甲戌",
+      "i": 15,
+      "j": 10,
+      "xun": [
+        1,
+        1
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "辛卯",
+      "b": "丙戌",
+      "i": 27,
+      "j": 22,
+      "xun": [
+        2,
+        2
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "辛卯",
+      "b": "丙申",
+      "i": 27,
+      "j": 32,
+      "xun": [
+        2,
+        3
+      ],
+      "same": false,
+      "stem": true,
+      "branch": false,
+      "joint": false,
+      "delta": 5,
+      "short": 5,
+      "hostYang": false,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "戊戌",
+      "b": "癸卯",
+      "i": 34,
+      "j": 39,
+      "xun": [
+        3,
+        3
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "庚午",
+      "b": "己未",
+      "i": 6,
+      "j": 55,
+      "xun": [
+        0,
+        5
+      ],
+      "same": false,
+      "stem": false,
+      "branch": true,
+      "joint": false,
+      "delta": 49,
+      "short": -11,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "庚午",
+      "b": "乙未",
+      "i": 6,
+      "j": 31,
+      "xun": [
+        0,
+        3
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 25,
+      "short": 25,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "甲子",
+      "b": "己丑",
+      "i": 0,
+      "j": 25,
+      "xun": [
+        0,
+        2
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 25,
+      "short": 25,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "甲午",
+      "b": "己未",
+      "i": 30,
+      "j": 55,
+      "xun": [
+        3,
+        5
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 25,
+      "short": 25,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "甲子",
+      "b": "己未",
+      "i": 0,
+      "j": 55,
+      "xun": [
+        0,
+        5
+      ],
+      "same": false,
+      "stem": true,
+      "branch": false,
+      "joint": false,
+      "delta": 55,
+      "short": -5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": true,
+      "hourLegal": false
+    },
+    {
+      "a": "戊午",
+      "b": "癸未",
+      "i": 54,
+      "j": 19,
+      "xun": [
+        5,
+        1
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 25,
+      "short": 25,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "壬午",
+      "b": "乙未",
+      "i": 18,
+      "j": 31,
+      "xun": [
+        1,
+        3
+      ],
+      "same": false,
+      "stem": false,
+      "branch": true,
+      "joint": false,
+      "delta": 13,
+      "short": 13,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "丙子",
+      "b": "辛丑",
+      "i": 12,
+      "j": 37,
+      "xun": [
+        1,
+        3
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 25,
+      "short": 25,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    }
+  ],
+  "directed": [
+    {
+      "a": "甲辰",
+      "b": "己酉",
+      "i": 40,
+      "j": 45,
+      "xun": [
+        4,
+        4
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "己酉",
+      "b": "甲辰",
+      "i": 45,
+      "j": 40,
+      "xun": [
+        4,
+        4
+      ],
+      "same": true,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": false
+    },
+    {
+      "a": "乙酉",
+      "b": "庚辰",
+      "i": 21,
+      "j": 16,
+      "xun": [
+        2,
+        1
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": false,
+      "reverseVoid": true,
+      "hourLegal": true
+    },
+    {
+      "a": "庚辰",
+      "b": "乙酉",
+      "i": 16,
+      "j": 21,
+      "xun": [
+        1,
+        2
+      ],
+      "same": false,
+      "stem": true,
+      "branch": true,
+      "joint": true,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": true,
+      "reverseVoid": false,
+      "hourLegal": true
+    }
+  ],
+  "chapter": [
+    {
+      "a": "丁未",
+      "b": "壬寅",
+      "i": 43,
+      "j": 38,
+      "xun": [
+        4,
+        3
+      ],
+      "same": false,
+      "stem": true,
+      "branch": false,
+      "joint": false,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": true,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "甲子",
+      "b": "己巳",
+      "i": 0,
+      "j": 5,
+      "xun": [
+        0,
+        0
+      ],
+      "same": true,
+      "stem": true,
+      "branch": false,
+      "joint": false,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "己巳",
+      "b": "甲子",
+      "i": 5,
+      "j": 0,
+      "xun": [
+        0,
+        0
+      ],
+      "same": true,
+      "stem": true,
+      "branch": false,
+      "joint": false,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "戊午",
+      "b": "癸亥",
+      "i": 54,
+      "j": 59,
+      "xun": [
+        5,
+        5
+      ],
+      "same": true,
+      "stem": true,
+      "branch": false,
+      "joint": false,
+      "delta": 5,
+      "short": 5,
+      "hostYang": true,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    },
+    {
+      "a": "癸亥",
+      "b": "戊午",
+      "i": 59,
+      "j": 54,
+      "xun": [
+        5,
+        5
+      ],
+      "same": true,
+      "stem": true,
+      "branch": false,
+      "joint": false,
+      "delta": 55,
+      "short": -5,
+      "hostYang": false,
+      "partnerVoid": false,
+      "reverseVoid": false,
+      "hourLegal": true
+    }
+  ],
+  "assertions": 19
+}
