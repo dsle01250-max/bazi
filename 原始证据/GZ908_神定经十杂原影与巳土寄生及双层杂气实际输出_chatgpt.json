@@ -1,0 +1,272 @@
+{
+  "native": [
+    [
+      "寅",
+      "火",
+      "生"
+    ],
+    [
+      "辰",
+      "水",
+      "死"
+    ],
+    [
+      "辰",
+      "土",
+      "死"
+    ],
+    [
+      "巳",
+      "金",
+      "生"
+    ],
+    [
+      "巳",
+      "土",
+      "寄生"
+    ],
+    [
+      "未",
+      "木",
+      "死"
+    ],
+    [
+      "申",
+      "水",
+      "生"
+    ],
+    [
+      "戌",
+      "火",
+      "死"
+    ],
+    [
+      "亥",
+      "木",
+      "生"
+    ],
+    [
+      "丑",
+      "金",
+      "死"
+    ]
+  ],
+  "later": [
+    [
+      "亥",
+      "木",
+      "生"
+    ],
+    [
+      "未",
+      "木",
+      "墓"
+    ],
+    [
+      "寅",
+      "火",
+      "生"
+    ],
+    [
+      "戌",
+      "火",
+      "墓"
+    ],
+    [
+      "申",
+      "土",
+      "生"
+    ],
+    [
+      "辰",
+      "土",
+      "墓"
+    ],
+    [
+      "巳",
+      "金",
+      "生"
+    ],
+    [
+      "丑",
+      "金",
+      "墓"
+    ],
+    [
+      "申",
+      "水",
+      "生"
+    ],
+    [
+      "辰",
+      "水",
+      "墓"
+    ]
+  ],
+  "match": [
+    "寅火",
+    "辰水",
+    "辰土",
+    "巳金",
+    "未木",
+    "申水",
+    "戌火",
+    "亥木",
+    "丑金"
+  ],
+  "onlyNative": [
+    "巳土"
+  ],
+  "onlyLater": [
+    "申土"
+  ],
+  "offsets": [
+    {
+      "e": "木",
+      "birth": "亥",
+      "death": "未",
+      "step": 8
+    },
+    {
+      "e": "火",
+      "birth": "寅",
+      "death": "戌",
+      "step": 8
+    },
+    {
+      "e": "土",
+      "birth": "巳",
+      "death": "辰",
+      "step": 11
+    },
+    {
+      "e": "金",
+      "birth": "巳",
+      "death": "丑",
+      "step": 8
+    },
+    {
+      "e": "水",
+      "birth": "申",
+      "death": "辰",
+      "step": 8
+    }
+  ],
+  "affine": [],
+  "stemMixed": [
+    {
+      "e": "木",
+      "carrier": "乙",
+      "partner": "庚",
+      "observed": "金",
+      "control": "金",
+      "child": "火"
+    },
+    {
+      "e": "火",
+      "carrier": "丁",
+      "partner": "壬",
+      "observed": "水",
+      "control": "水",
+      "child": "土"
+    },
+    {
+      "e": "土",
+      "carrier": "己",
+      "partner": "甲",
+      "observed": "木",
+      "control": "木",
+      "child": "金"
+    },
+    {
+      "e": "金",
+      "carrier": "辛",
+      "partner": "丙",
+      "observed": "火",
+      "control": "火",
+      "child": "水"
+    },
+    {
+      "e": "水",
+      "carrier": "癸",
+      "partner": "戊",
+      "observed": "土",
+      "control": "土",
+      "child": "木"
+    }
+  ],
+  "branchMixed": [
+    {
+      "b": "寅",
+      "e": "木",
+      "x": "火",
+      "child": "火",
+      "control": "金",
+      "nextSeason": "火"
+    },
+    {
+      "b": "巳",
+      "e": "火",
+      "x": "金",
+      "child": "土",
+      "control": "水",
+      "nextSeason": "金"
+    },
+    {
+      "b": "申",
+      "e": "金",
+      "x": "水",
+      "child": "水",
+      "control": "火",
+      "nextSeason": "水"
+    },
+    {
+      "b": "亥",
+      "e": "水",
+      "x": "木",
+      "child": "木",
+      "control": "土",
+      "nextSeason": "木"
+    }
+  ],
+  "q": {
+    "season": 90,
+    "soilEach": 18,
+    "soilYear": 72,
+    "otherEach": 72,
+    "otherYear": 288,
+    "total": 360,
+    "conditionalEqualMonthRemainder": 12
+  },
+  "projection": {
+    "target": 28,
+    "baseNative": 21,
+    "withRemainder": 25,
+    "missing": [
+      "寅土",
+      "午土",
+      "申土"
+    ],
+    "unionLater": 26,
+    "unionMissing": [
+      "寅土",
+      "午土"
+    ]
+  },
+  "assertions": [
+    "numberedTen",
+    "positionNine",
+    "soleChange",
+    "soilStep11",
+    "otherStep8",
+    "noCommonAffine",
+    "stemControlFive",
+    "stemNotChild",
+    "branchChildThree",
+    "branchFireSkipsSoil",
+    "noOverlapCarrierRules",
+    "quarter72",
+    "projection25",
+    "union26"
+  ]
+}
