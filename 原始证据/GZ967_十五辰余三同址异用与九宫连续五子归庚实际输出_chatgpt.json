@@ -1,0 +1,2107 @@
+{
+  "round": "GZ967",
+  "scope": "冻结干支序号条件模型；阴错阳差及进交退伏为历史文本标签，不作占验。连续九宫不假设真实历元；60重置为竞争假设。五子+8仅恢复原文所列30柱，不把其余30柱默补。",
+  "blocks": [
+    {
+      "k": 0,
+      "start": "甲子",
+      "normal": [
+        "甲子",
+        "乙丑",
+        "丙寅",
+        "丁卯",
+        "戊辰",
+        "己巳",
+        "庚午",
+        "辛未",
+        "壬申",
+        "癸酉",
+        "甲戌",
+        "乙亥"
+      ],
+      "tail": [
+        {
+          "pillar": "丙子",
+          "branch": "子",
+          "sameBranchFirst": "甲子",
+          "yinYang": "阳差",
+          "progressRole": "交"
+        },
+        {
+          "pillar": "丁丑",
+          "branch": "丑",
+          "sameBranchFirst": "乙丑",
+          "yinYang": "阳差",
+          "progressRole": "退"
+        },
+        {
+          "pillar": "戊寅",
+          "branch": "寅",
+          "sameBranchFirst": "丙寅",
+          "yinYang": "阳差",
+          "progressRole": "伏"
+        }
+      ]
+    },
+    {
+      "k": 1,
+      "start": "己卯",
+      "normal": [
+        "己卯",
+        "庚辰",
+        "辛巳",
+        "壬午",
+        "癸未",
+        "甲申",
+        "乙酉",
+        "丙戌",
+        "丁亥",
+        "戊子",
+        "己丑",
+        "庚寅"
+      ],
+      "tail": [
+        {
+          "pillar": "辛卯",
+          "branch": "卯",
+          "sameBranchFirst": "己卯",
+          "yinYang": "阴错",
+          "progressRole": "交"
+        },
+        {
+          "pillar": "壬辰",
+          "branch": "辰",
+          "sameBranchFirst": "庚辰",
+          "yinYang": "阴错",
+          "progressRole": "退"
+        },
+        {
+          "pillar": "癸巳",
+          "branch": "巳",
+          "sameBranchFirst": "辛巳",
+          "yinYang": "阴错",
+          "progressRole": "伏"
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "start": "甲午",
+      "normal": [
+        "甲午",
+        "乙未",
+        "丙申",
+        "丁酉",
+        "戊戌",
+        "己亥",
+        "庚子",
+        "辛丑",
+        "壬寅",
+        "癸卯",
+        "甲辰",
+        "乙巳"
+      ],
+      "tail": [
+        {
+          "pillar": "丙午",
+          "branch": "午",
+          "sameBranchFirst": "甲午",
+          "yinYang": "阳差",
+          "progressRole": "交"
+        },
+        {
+          "pillar": "丁未",
+          "branch": "未",
+          "sameBranchFirst": "乙未",
+          "yinYang": "阳差",
+          "progressRole": "退"
+        },
+        {
+          "pillar": "戊申",
+          "branch": "申",
+          "sameBranchFirst": "丙申",
+          "yinYang": "阳差",
+          "progressRole": "伏"
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "start": "己酉",
+      "normal": [
+        "己酉",
+        "庚戌",
+        "辛亥",
+        "壬子",
+        "癸丑",
+        "甲寅",
+        "乙卯",
+        "丙辰",
+        "丁巳",
+        "戊午",
+        "己未",
+        "庚申"
+      ],
+      "tail": [
+        {
+          "pillar": "辛酉",
+          "branch": "酉",
+          "sameBranchFirst": "己酉",
+          "yinYang": "阴错",
+          "progressRole": "交"
+        },
+        {
+          "pillar": "壬戌",
+          "branch": "戌",
+          "sameBranchFirst": "庚戌",
+          "yinYang": "阴错",
+          "progressRole": "退"
+        },
+        {
+          "pillar": "癸亥",
+          "branch": "亥",
+          "sameBranchFirst": "辛亥",
+          "yinYang": "阴错",
+          "progressRole": "伏"
+        }
+      ]
+    }
+  ],
+  "residual": [
+    {
+      "pillar": "丙子",
+      "branch": "子",
+      "sameBranchFirst": "甲子",
+      "yinYang": "阳差",
+      "progressRole": "交"
+    },
+    {
+      "pillar": "丁丑",
+      "branch": "丑",
+      "sameBranchFirst": "乙丑",
+      "yinYang": "阳差",
+      "progressRole": "退"
+    },
+    {
+      "pillar": "戊寅",
+      "branch": "寅",
+      "sameBranchFirst": "丙寅",
+      "yinYang": "阳差",
+      "progressRole": "伏"
+    },
+    {
+      "pillar": "辛卯",
+      "branch": "卯",
+      "sameBranchFirst": "己卯",
+      "yinYang": "阴错",
+      "progressRole": "交"
+    },
+    {
+      "pillar": "壬辰",
+      "branch": "辰",
+      "sameBranchFirst": "庚辰",
+      "yinYang": "阴错",
+      "progressRole": "退"
+    },
+    {
+      "pillar": "癸巳",
+      "branch": "巳",
+      "sameBranchFirst": "辛巳",
+      "yinYang": "阴错",
+      "progressRole": "伏"
+    },
+    {
+      "pillar": "丙午",
+      "branch": "午",
+      "sameBranchFirst": "甲午",
+      "yinYang": "阳差",
+      "progressRole": "交"
+    },
+    {
+      "pillar": "丁未",
+      "branch": "未",
+      "sameBranchFirst": "乙未",
+      "yinYang": "阳差",
+      "progressRole": "退"
+    },
+    {
+      "pillar": "戊申",
+      "branch": "申",
+      "sameBranchFirst": "丙申",
+      "yinYang": "阳差",
+      "progressRole": "伏"
+    },
+    {
+      "pillar": "辛酉",
+      "branch": "酉",
+      "sameBranchFirst": "己酉",
+      "yinYang": "阴错",
+      "progressRole": "交"
+    },
+    {
+      "pillar": "壬戌",
+      "branch": "戌",
+      "sameBranchFirst": "庚戌",
+      "yinYang": "阴错",
+      "progressRole": "退"
+    },
+    {
+      "pillar": "癸亥",
+      "branch": "亥",
+      "sameBranchFirst": "辛亥",
+      "yinYang": "阴错",
+      "progressRole": "伏"
+    }
+  ],
+  "roles": [
+    {
+      "pillar": "丙子",
+      "nayin": "水",
+      "role": "交"
+    },
+    {
+      "pillar": "丁丑",
+      "nayin": "水",
+      "role": "退"
+    },
+    {
+      "pillar": "戊寅",
+      "nayin": "土",
+      "role": "伏"
+    },
+    {
+      "pillar": "辛卯",
+      "nayin": "木",
+      "role": "交"
+    },
+    {
+      "pillar": "壬辰",
+      "nayin": "水",
+      "role": "退"
+    },
+    {
+      "pillar": "癸巳",
+      "nayin": "水",
+      "role": "伏"
+    },
+    {
+      "pillar": "丙午",
+      "nayin": "水",
+      "role": "交"
+    },
+    {
+      "pillar": "丁未",
+      "nayin": "水",
+      "role": "退"
+    },
+    {
+      "pillar": "戊申",
+      "nayin": "土",
+      "role": "伏"
+    },
+    {
+      "pillar": "辛酉",
+      "nayin": "木",
+      "role": "交"
+    },
+    {
+      "pillar": "壬戌",
+      "nayin": "水",
+      "role": "退"
+    },
+    {
+      "pillar": "癸亥",
+      "nayin": "水",
+      "role": "伏"
+    }
+  ],
+  "phases": [
+    {
+      "k": 0,
+      "center": 7,
+      "overlap": [
+        13,
+        58
+      ],
+      "resetOverlap": [
+        13,
+        58
+      ]
+    },
+    {
+      "k": 1,
+      "center": 6,
+      "overlap": [
+        103
+      ],
+      "resetOverlap": [
+        73,
+        118
+      ]
+    },
+    {
+      "k": 2,
+      "center": 7,
+      "overlap": [
+        148
+      ],
+      "resetOverlap": [
+        133,
+        178
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "n": 0,
+      "pillar": "甲子",
+      "block": 0,
+      "offset": 0,
+      "residual": false,
+      "continuous": 1,
+      "reset": 1
+    },
+    {
+      "n": 1,
+      "pillar": "乙丑",
+      "block": 0,
+      "offset": 1,
+      "residual": false,
+      "continuous": 2,
+      "reset": 2
+    },
+    {
+      "n": 2,
+      "pillar": "丙寅",
+      "block": 0,
+      "offset": 2,
+      "residual": false,
+      "continuous": 3,
+      "reset": 3
+    },
+    {
+      "n": 3,
+      "pillar": "丁卯",
+      "block": 0,
+      "offset": 3,
+      "residual": false,
+      "continuous": 4,
+      "reset": 4
+    },
+    {
+      "n": 4,
+      "pillar": "戊辰",
+      "block": 0,
+      "offset": 4,
+      "residual": false,
+      "continuous": 5,
+      "reset": 5
+    },
+    {
+      "n": 5,
+      "pillar": "己巳",
+      "block": 0,
+      "offset": 5,
+      "residual": false,
+      "continuous": 6,
+      "reset": 6
+    },
+    {
+      "n": 6,
+      "pillar": "庚午",
+      "block": 0,
+      "offset": 6,
+      "residual": false,
+      "continuous": 7,
+      "reset": 7
+    },
+    {
+      "n": 7,
+      "pillar": "辛未",
+      "block": 0,
+      "offset": 7,
+      "residual": false,
+      "continuous": 8,
+      "reset": 8
+    },
+    {
+      "n": 8,
+      "pillar": "壬申",
+      "block": 0,
+      "offset": 8,
+      "residual": false,
+      "continuous": 9,
+      "reset": 9
+    },
+    {
+      "n": 9,
+      "pillar": "癸酉",
+      "block": 0,
+      "offset": 9,
+      "residual": false,
+      "continuous": 1,
+      "reset": 1
+    },
+    {
+      "n": 10,
+      "pillar": "甲戌",
+      "block": 0,
+      "offset": 10,
+      "residual": false,
+      "continuous": 2,
+      "reset": 2
+    },
+    {
+      "n": 11,
+      "pillar": "乙亥",
+      "block": 0,
+      "offset": 11,
+      "residual": false,
+      "continuous": 3,
+      "reset": 3
+    },
+    {
+      "n": 12,
+      "pillar": "丙子",
+      "block": 0,
+      "offset": 12,
+      "residual": true,
+      "continuous": 4,
+      "reset": 4
+    },
+    {
+      "n": 13,
+      "pillar": "丁丑",
+      "block": 0,
+      "offset": 13,
+      "residual": true,
+      "continuous": 5,
+      "reset": 5
+    },
+    {
+      "n": 14,
+      "pillar": "戊寅",
+      "block": 0,
+      "offset": 14,
+      "residual": true,
+      "continuous": 6,
+      "reset": 6
+    },
+    {
+      "n": 15,
+      "pillar": "己卯",
+      "block": 1,
+      "offset": 0,
+      "residual": false,
+      "continuous": 7,
+      "reset": 7
+    },
+    {
+      "n": 16,
+      "pillar": "庚辰",
+      "block": 1,
+      "offset": 1,
+      "residual": false,
+      "continuous": 8,
+      "reset": 8
+    },
+    {
+      "n": 17,
+      "pillar": "辛巳",
+      "block": 1,
+      "offset": 2,
+      "residual": false,
+      "continuous": 9,
+      "reset": 9
+    },
+    {
+      "n": 18,
+      "pillar": "壬午",
+      "block": 1,
+      "offset": 3,
+      "residual": false,
+      "continuous": 1,
+      "reset": 1
+    },
+    {
+      "n": 19,
+      "pillar": "癸未",
+      "block": 1,
+      "offset": 4,
+      "residual": false,
+      "continuous": 2,
+      "reset": 2
+    },
+    {
+      "n": 20,
+      "pillar": "甲申",
+      "block": 1,
+      "offset": 5,
+      "residual": false,
+      "continuous": 3,
+      "reset": 3
+    },
+    {
+      "n": 21,
+      "pillar": "乙酉",
+      "block": 1,
+      "offset": 6,
+      "residual": false,
+      "continuous": 4,
+      "reset": 4
+    },
+    {
+      "n": 22,
+      "pillar": "丙戌",
+      "block": 1,
+      "offset": 7,
+      "residual": false,
+      "continuous": 5,
+      "reset": 5
+    },
+    {
+      "n": 23,
+      "pillar": "丁亥",
+      "block": 1,
+      "offset": 8,
+      "residual": false,
+      "continuous": 6,
+      "reset": 6
+    },
+    {
+      "n": 24,
+      "pillar": "戊子",
+      "block": 1,
+      "offset": 9,
+      "residual": false,
+      "continuous": 7,
+      "reset": 7
+    },
+    {
+      "n": 25,
+      "pillar": "己丑",
+      "block": 1,
+      "offset": 10,
+      "residual": false,
+      "continuous": 8,
+      "reset": 8
+    },
+    {
+      "n": 26,
+      "pillar": "庚寅",
+      "block": 1,
+      "offset": 11,
+      "residual": false,
+      "continuous": 9,
+      "reset": 9
+    },
+    {
+      "n": 27,
+      "pillar": "辛卯",
+      "block": 1,
+      "offset": 12,
+      "residual": true,
+      "continuous": 1,
+      "reset": 1
+    },
+    {
+      "n": 28,
+      "pillar": "壬辰",
+      "block": 1,
+      "offset": 13,
+      "residual": true,
+      "continuous": 2,
+      "reset": 2
+    },
+    {
+      "n": 29,
+      "pillar": "癸巳",
+      "block": 1,
+      "offset": 14,
+      "residual": true,
+      "continuous": 3,
+      "reset": 3
+    },
+    {
+      "n": 30,
+      "pillar": "甲午",
+      "block": 2,
+      "offset": 0,
+      "residual": false,
+      "continuous": 4,
+      "reset": 4
+    },
+    {
+      "n": 31,
+      "pillar": "乙未",
+      "block": 2,
+      "offset": 1,
+      "residual": false,
+      "continuous": 5,
+      "reset": 5
+    },
+    {
+      "n": 32,
+      "pillar": "丙申",
+      "block": 2,
+      "offset": 2,
+      "residual": false,
+      "continuous": 6,
+      "reset": 6
+    },
+    {
+      "n": 33,
+      "pillar": "丁酉",
+      "block": 2,
+      "offset": 3,
+      "residual": false,
+      "continuous": 7,
+      "reset": 7
+    },
+    {
+      "n": 34,
+      "pillar": "戊戌",
+      "block": 2,
+      "offset": 4,
+      "residual": false,
+      "continuous": 8,
+      "reset": 8
+    },
+    {
+      "n": 35,
+      "pillar": "己亥",
+      "block": 2,
+      "offset": 5,
+      "residual": false,
+      "continuous": 9,
+      "reset": 9
+    },
+    {
+      "n": 36,
+      "pillar": "庚子",
+      "block": 2,
+      "offset": 6,
+      "residual": false,
+      "continuous": 1,
+      "reset": 1
+    },
+    {
+      "n": 37,
+      "pillar": "辛丑",
+      "block": 2,
+      "offset": 7,
+      "residual": false,
+      "continuous": 2,
+      "reset": 2
+    },
+    {
+      "n": 38,
+      "pillar": "壬寅",
+      "block": 2,
+      "offset": 8,
+      "residual": false,
+      "continuous": 3,
+      "reset": 3
+    },
+    {
+      "n": 39,
+      "pillar": "癸卯",
+      "block": 2,
+      "offset": 9,
+      "residual": false,
+      "continuous": 4,
+      "reset": 4
+    },
+    {
+      "n": 40,
+      "pillar": "甲辰",
+      "block": 2,
+      "offset": 10,
+      "residual": false,
+      "continuous": 5,
+      "reset": 5
+    },
+    {
+      "n": 41,
+      "pillar": "乙巳",
+      "block": 2,
+      "offset": 11,
+      "residual": false,
+      "continuous": 6,
+      "reset": 6
+    },
+    {
+      "n": 42,
+      "pillar": "丙午",
+      "block": 2,
+      "offset": 12,
+      "residual": true,
+      "continuous": 7,
+      "reset": 7
+    },
+    {
+      "n": 43,
+      "pillar": "丁未",
+      "block": 2,
+      "offset": 13,
+      "residual": true,
+      "continuous": 8,
+      "reset": 8
+    },
+    {
+      "n": 44,
+      "pillar": "戊申",
+      "block": 2,
+      "offset": 14,
+      "residual": true,
+      "continuous": 9,
+      "reset": 9
+    },
+    {
+      "n": 45,
+      "pillar": "己酉",
+      "block": 3,
+      "offset": 0,
+      "residual": false,
+      "continuous": 1,
+      "reset": 1
+    },
+    {
+      "n": 46,
+      "pillar": "庚戌",
+      "block": 3,
+      "offset": 1,
+      "residual": false,
+      "continuous": 2,
+      "reset": 2
+    },
+    {
+      "n": 47,
+      "pillar": "辛亥",
+      "block": 3,
+      "offset": 2,
+      "residual": false,
+      "continuous": 3,
+      "reset": 3
+    },
+    {
+      "n": 48,
+      "pillar": "壬子",
+      "block": 3,
+      "offset": 3,
+      "residual": false,
+      "continuous": 4,
+      "reset": 4
+    },
+    {
+      "n": 49,
+      "pillar": "癸丑",
+      "block": 3,
+      "offset": 4,
+      "residual": false,
+      "continuous": 5,
+      "reset": 5
+    },
+    {
+      "n": 50,
+      "pillar": "甲寅",
+      "block": 3,
+      "offset": 5,
+      "residual": false,
+      "continuous": 6,
+      "reset": 6
+    },
+    {
+      "n": 51,
+      "pillar": "乙卯",
+      "block": 3,
+      "offset": 6,
+      "residual": false,
+      "continuous": 7,
+      "reset": 7
+    },
+    {
+      "n": 52,
+      "pillar": "丙辰",
+      "block": 3,
+      "offset": 7,
+      "residual": false,
+      "continuous": 8,
+      "reset": 8
+    },
+    {
+      "n": 53,
+      "pillar": "丁巳",
+      "block": 3,
+      "offset": 8,
+      "residual": false,
+      "continuous": 9,
+      "reset": 9
+    },
+    {
+      "n": 54,
+      "pillar": "戊午",
+      "block": 3,
+      "offset": 9,
+      "residual": false,
+      "continuous": 1,
+      "reset": 1
+    },
+    {
+      "n": 55,
+      "pillar": "己未",
+      "block": 3,
+      "offset": 10,
+      "residual": false,
+      "continuous": 2,
+      "reset": 2
+    },
+    {
+      "n": 56,
+      "pillar": "庚申",
+      "block": 3,
+      "offset": 11,
+      "residual": false,
+      "continuous": 3,
+      "reset": 3
+    },
+    {
+      "n": 57,
+      "pillar": "辛酉",
+      "block": 3,
+      "offset": 12,
+      "residual": true,
+      "continuous": 4,
+      "reset": 4
+    },
+    {
+      "n": 58,
+      "pillar": "壬戌",
+      "block": 3,
+      "offset": 13,
+      "residual": true,
+      "continuous": 5,
+      "reset": 5
+    },
+    {
+      "n": 59,
+      "pillar": "癸亥",
+      "block": 3,
+      "offset": 14,
+      "residual": true,
+      "continuous": 6,
+      "reset": 6
+    },
+    {
+      "n": 60,
+      "pillar": "甲子",
+      "block": 0,
+      "offset": 0,
+      "residual": false,
+      "continuous": 7,
+      "reset": 1
+    },
+    {
+      "n": 61,
+      "pillar": "乙丑",
+      "block": 0,
+      "offset": 1,
+      "residual": false,
+      "continuous": 8,
+      "reset": 2
+    },
+    {
+      "n": 62,
+      "pillar": "丙寅",
+      "block": 0,
+      "offset": 2,
+      "residual": false,
+      "continuous": 9,
+      "reset": 3
+    },
+    {
+      "n": 63,
+      "pillar": "丁卯",
+      "block": 0,
+      "offset": 3,
+      "residual": false,
+      "continuous": 1,
+      "reset": 4
+    },
+    {
+      "n": 64,
+      "pillar": "戊辰",
+      "block": 0,
+      "offset": 4,
+      "residual": false,
+      "continuous": 2,
+      "reset": 5
+    },
+    {
+      "n": 65,
+      "pillar": "己巳",
+      "block": 0,
+      "offset": 5,
+      "residual": false,
+      "continuous": 3,
+      "reset": 6
+    },
+    {
+      "n": 66,
+      "pillar": "庚午",
+      "block": 0,
+      "offset": 6,
+      "residual": false,
+      "continuous": 4,
+      "reset": 7
+    },
+    {
+      "n": 67,
+      "pillar": "辛未",
+      "block": 0,
+      "offset": 7,
+      "residual": false,
+      "continuous": 5,
+      "reset": 8
+    },
+    {
+      "n": 68,
+      "pillar": "壬申",
+      "block": 0,
+      "offset": 8,
+      "residual": false,
+      "continuous": 6,
+      "reset": 9
+    },
+    {
+      "n": 69,
+      "pillar": "癸酉",
+      "block": 0,
+      "offset": 9,
+      "residual": false,
+      "continuous": 7,
+      "reset": 1
+    },
+    {
+      "n": 70,
+      "pillar": "甲戌",
+      "block": 0,
+      "offset": 10,
+      "residual": false,
+      "continuous": 8,
+      "reset": 2
+    },
+    {
+      "n": 71,
+      "pillar": "乙亥",
+      "block": 0,
+      "offset": 11,
+      "residual": false,
+      "continuous": 9,
+      "reset": 3
+    },
+    {
+      "n": 72,
+      "pillar": "丙子",
+      "block": 0,
+      "offset": 12,
+      "residual": true,
+      "continuous": 1,
+      "reset": 4
+    },
+    {
+      "n": 73,
+      "pillar": "丁丑",
+      "block": 0,
+      "offset": 13,
+      "residual": true,
+      "continuous": 2,
+      "reset": 5
+    },
+    {
+      "n": 74,
+      "pillar": "戊寅",
+      "block": 0,
+      "offset": 14,
+      "residual": true,
+      "continuous": 3,
+      "reset": 6
+    },
+    {
+      "n": 75,
+      "pillar": "己卯",
+      "block": 1,
+      "offset": 0,
+      "residual": false,
+      "continuous": 4,
+      "reset": 7
+    },
+    {
+      "n": 76,
+      "pillar": "庚辰",
+      "block": 1,
+      "offset": 1,
+      "residual": false,
+      "continuous": 5,
+      "reset": 8
+    },
+    {
+      "n": 77,
+      "pillar": "辛巳",
+      "block": 1,
+      "offset": 2,
+      "residual": false,
+      "continuous": 6,
+      "reset": 9
+    },
+    {
+      "n": 78,
+      "pillar": "壬午",
+      "block": 1,
+      "offset": 3,
+      "residual": false,
+      "continuous": 7,
+      "reset": 1
+    },
+    {
+      "n": 79,
+      "pillar": "癸未",
+      "block": 1,
+      "offset": 4,
+      "residual": false,
+      "continuous": 8,
+      "reset": 2
+    },
+    {
+      "n": 80,
+      "pillar": "甲申",
+      "block": 1,
+      "offset": 5,
+      "residual": false,
+      "continuous": 9,
+      "reset": 3
+    },
+    {
+      "n": 81,
+      "pillar": "乙酉",
+      "block": 1,
+      "offset": 6,
+      "residual": false,
+      "continuous": 1,
+      "reset": 4
+    },
+    {
+      "n": 82,
+      "pillar": "丙戌",
+      "block": 1,
+      "offset": 7,
+      "residual": false,
+      "continuous": 2,
+      "reset": 5
+    },
+    {
+      "n": 83,
+      "pillar": "丁亥",
+      "block": 1,
+      "offset": 8,
+      "residual": false,
+      "continuous": 3,
+      "reset": 6
+    },
+    {
+      "n": 84,
+      "pillar": "戊子",
+      "block": 1,
+      "offset": 9,
+      "residual": false,
+      "continuous": 4,
+      "reset": 7
+    },
+    {
+      "n": 85,
+      "pillar": "己丑",
+      "block": 1,
+      "offset": 10,
+      "residual": false,
+      "continuous": 5,
+      "reset": 8
+    },
+    {
+      "n": 86,
+      "pillar": "庚寅",
+      "block": 1,
+      "offset": 11,
+      "residual": false,
+      "continuous": 6,
+      "reset": 9
+    },
+    {
+      "n": 87,
+      "pillar": "辛卯",
+      "block": 1,
+      "offset": 12,
+      "residual": true,
+      "continuous": 7,
+      "reset": 1
+    },
+    {
+      "n": 88,
+      "pillar": "壬辰",
+      "block": 1,
+      "offset": 13,
+      "residual": true,
+      "continuous": 8,
+      "reset": 2
+    },
+    {
+      "n": 89,
+      "pillar": "癸巳",
+      "block": 1,
+      "offset": 14,
+      "residual": true,
+      "continuous": 9,
+      "reset": 3
+    },
+    {
+      "n": 90,
+      "pillar": "甲午",
+      "block": 2,
+      "offset": 0,
+      "residual": false,
+      "continuous": 1,
+      "reset": 4
+    },
+    {
+      "n": 91,
+      "pillar": "乙未",
+      "block": 2,
+      "offset": 1,
+      "residual": false,
+      "continuous": 2,
+      "reset": 5
+    },
+    {
+      "n": 92,
+      "pillar": "丙申",
+      "block": 2,
+      "offset": 2,
+      "residual": false,
+      "continuous": 3,
+      "reset": 6
+    },
+    {
+      "n": 93,
+      "pillar": "丁酉",
+      "block": 2,
+      "offset": 3,
+      "residual": false,
+      "continuous": 4,
+      "reset": 7
+    },
+    {
+      "n": 94,
+      "pillar": "戊戌",
+      "block": 2,
+      "offset": 4,
+      "residual": false,
+      "continuous": 5,
+      "reset": 8
+    },
+    {
+      "n": 95,
+      "pillar": "己亥",
+      "block": 2,
+      "offset": 5,
+      "residual": false,
+      "continuous": 6,
+      "reset": 9
+    },
+    {
+      "n": 96,
+      "pillar": "庚子",
+      "block": 2,
+      "offset": 6,
+      "residual": false,
+      "continuous": 7,
+      "reset": 1
+    },
+    {
+      "n": 97,
+      "pillar": "辛丑",
+      "block": 2,
+      "offset": 7,
+      "residual": false,
+      "continuous": 8,
+      "reset": 2
+    },
+    {
+      "n": 98,
+      "pillar": "壬寅",
+      "block": 2,
+      "offset": 8,
+      "residual": false,
+      "continuous": 9,
+      "reset": 3
+    },
+    {
+      "n": 99,
+      "pillar": "癸卯",
+      "block": 2,
+      "offset": 9,
+      "residual": false,
+      "continuous": 1,
+      "reset": 4
+    },
+    {
+      "n": 100,
+      "pillar": "甲辰",
+      "block": 2,
+      "offset": 10,
+      "residual": false,
+      "continuous": 2,
+      "reset": 5
+    },
+    {
+      "n": 101,
+      "pillar": "乙巳",
+      "block": 2,
+      "offset": 11,
+      "residual": false,
+      "continuous": 3,
+      "reset": 6
+    },
+    {
+      "n": 102,
+      "pillar": "丙午",
+      "block": 2,
+      "offset": 12,
+      "residual": true,
+      "continuous": 4,
+      "reset": 7
+    },
+    {
+      "n": 103,
+      "pillar": "丁未",
+      "block": 2,
+      "offset": 13,
+      "residual": true,
+      "continuous": 5,
+      "reset": 8
+    },
+    {
+      "n": 104,
+      "pillar": "戊申",
+      "block": 2,
+      "offset": 14,
+      "residual": true,
+      "continuous": 6,
+      "reset": 9
+    },
+    {
+      "n": 105,
+      "pillar": "己酉",
+      "block": 3,
+      "offset": 0,
+      "residual": false,
+      "continuous": 7,
+      "reset": 1
+    },
+    {
+      "n": 106,
+      "pillar": "庚戌",
+      "block": 3,
+      "offset": 1,
+      "residual": false,
+      "continuous": 8,
+      "reset": 2
+    },
+    {
+      "n": 107,
+      "pillar": "辛亥",
+      "block": 3,
+      "offset": 2,
+      "residual": false,
+      "continuous": 9,
+      "reset": 3
+    },
+    {
+      "n": 108,
+      "pillar": "壬子",
+      "block": 3,
+      "offset": 3,
+      "residual": false,
+      "continuous": 1,
+      "reset": 4
+    },
+    {
+      "n": 109,
+      "pillar": "癸丑",
+      "block": 3,
+      "offset": 4,
+      "residual": false,
+      "continuous": 2,
+      "reset": 5
+    },
+    {
+      "n": 110,
+      "pillar": "甲寅",
+      "block": 3,
+      "offset": 5,
+      "residual": false,
+      "continuous": 3,
+      "reset": 6
+    },
+    {
+      "n": 111,
+      "pillar": "乙卯",
+      "block": 3,
+      "offset": 6,
+      "residual": false,
+      "continuous": 4,
+      "reset": 7
+    },
+    {
+      "n": 112,
+      "pillar": "丙辰",
+      "block": 3,
+      "offset": 7,
+      "residual": false,
+      "continuous": 5,
+      "reset": 8
+    },
+    {
+      "n": 113,
+      "pillar": "丁巳",
+      "block": 3,
+      "offset": 8,
+      "residual": false,
+      "continuous": 6,
+      "reset": 9
+    },
+    {
+      "n": 114,
+      "pillar": "戊午",
+      "block": 3,
+      "offset": 9,
+      "residual": false,
+      "continuous": 7,
+      "reset": 1
+    },
+    {
+      "n": 115,
+      "pillar": "己未",
+      "block": 3,
+      "offset": 10,
+      "residual": false,
+      "continuous": 8,
+      "reset": 2
+    },
+    {
+      "n": 116,
+      "pillar": "庚申",
+      "block": 3,
+      "offset": 11,
+      "residual": false,
+      "continuous": 9,
+      "reset": 3
+    },
+    {
+      "n": 117,
+      "pillar": "辛酉",
+      "block": 3,
+      "offset": 12,
+      "residual": true,
+      "continuous": 1,
+      "reset": 4
+    },
+    {
+      "n": 118,
+      "pillar": "壬戌",
+      "block": 3,
+      "offset": 13,
+      "residual": true,
+      "continuous": 2,
+      "reset": 5
+    },
+    {
+      "n": 119,
+      "pillar": "癸亥",
+      "block": 3,
+      "offset": 14,
+      "residual": true,
+      "continuous": 3,
+      "reset": 6
+    },
+    {
+      "n": 120,
+      "pillar": "甲子",
+      "block": 0,
+      "offset": 0,
+      "residual": false,
+      "continuous": 4,
+      "reset": 1
+    },
+    {
+      "n": 121,
+      "pillar": "乙丑",
+      "block": 0,
+      "offset": 1,
+      "residual": false,
+      "continuous": 5,
+      "reset": 2
+    },
+    {
+      "n": 122,
+      "pillar": "丙寅",
+      "block": 0,
+      "offset": 2,
+      "residual": false,
+      "continuous": 6,
+      "reset": 3
+    },
+    {
+      "n": 123,
+      "pillar": "丁卯",
+      "block": 0,
+      "offset": 3,
+      "residual": false,
+      "continuous": 7,
+      "reset": 4
+    },
+    {
+      "n": 124,
+      "pillar": "戊辰",
+      "block": 0,
+      "offset": 4,
+      "residual": false,
+      "continuous": 8,
+      "reset": 5
+    },
+    {
+      "n": 125,
+      "pillar": "己巳",
+      "block": 0,
+      "offset": 5,
+      "residual": false,
+      "continuous": 9,
+      "reset": 6
+    },
+    {
+      "n": 126,
+      "pillar": "庚午",
+      "block": 0,
+      "offset": 6,
+      "residual": false,
+      "continuous": 1,
+      "reset": 7
+    },
+    {
+      "n": 127,
+      "pillar": "辛未",
+      "block": 0,
+      "offset": 7,
+      "residual": false,
+      "continuous": 2,
+      "reset": 8
+    },
+    {
+      "n": 128,
+      "pillar": "壬申",
+      "block": 0,
+      "offset": 8,
+      "residual": false,
+      "continuous": 3,
+      "reset": 9
+    },
+    {
+      "n": 129,
+      "pillar": "癸酉",
+      "block": 0,
+      "offset": 9,
+      "residual": false,
+      "continuous": 4,
+      "reset": 1
+    },
+    {
+      "n": 130,
+      "pillar": "甲戌",
+      "block": 0,
+      "offset": 10,
+      "residual": false,
+      "continuous": 5,
+      "reset": 2
+    },
+    {
+      "n": 131,
+      "pillar": "乙亥",
+      "block": 0,
+      "offset": 11,
+      "residual": false,
+      "continuous": 6,
+      "reset": 3
+    },
+    {
+      "n": 132,
+      "pillar": "丙子",
+      "block": 0,
+      "offset": 12,
+      "residual": true,
+      "continuous": 7,
+      "reset": 4
+    },
+    {
+      "n": 133,
+      "pillar": "丁丑",
+      "block": 0,
+      "offset": 13,
+      "residual": true,
+      "continuous": 8,
+      "reset": 5
+    },
+    {
+      "n": 134,
+      "pillar": "戊寅",
+      "block": 0,
+      "offset": 14,
+      "residual": true,
+      "continuous": 9,
+      "reset": 6
+    },
+    {
+      "n": 135,
+      "pillar": "己卯",
+      "block": 1,
+      "offset": 0,
+      "residual": false,
+      "continuous": 1,
+      "reset": 7
+    },
+    {
+      "n": 136,
+      "pillar": "庚辰",
+      "block": 1,
+      "offset": 1,
+      "residual": false,
+      "continuous": 2,
+      "reset": 8
+    },
+    {
+      "n": 137,
+      "pillar": "辛巳",
+      "block": 1,
+      "offset": 2,
+      "residual": false,
+      "continuous": 3,
+      "reset": 9
+    },
+    {
+      "n": 138,
+      "pillar": "壬午",
+      "block": 1,
+      "offset": 3,
+      "residual": false,
+      "continuous": 4,
+      "reset": 1
+    },
+    {
+      "n": 139,
+      "pillar": "癸未",
+      "block": 1,
+      "offset": 4,
+      "residual": false,
+      "continuous": 5,
+      "reset": 2
+    },
+    {
+      "n": 140,
+      "pillar": "甲申",
+      "block": 1,
+      "offset": 5,
+      "residual": false,
+      "continuous": 6,
+      "reset": 3
+    },
+    {
+      "n": 141,
+      "pillar": "乙酉",
+      "block": 1,
+      "offset": 6,
+      "residual": false,
+      "continuous": 7,
+      "reset": 4
+    },
+    {
+      "n": 142,
+      "pillar": "丙戌",
+      "block": 1,
+      "offset": 7,
+      "residual": false,
+      "continuous": 8,
+      "reset": 5
+    },
+    {
+      "n": 143,
+      "pillar": "丁亥",
+      "block": 1,
+      "offset": 8,
+      "residual": false,
+      "continuous": 9,
+      "reset": 6
+    },
+    {
+      "n": 144,
+      "pillar": "戊子",
+      "block": 1,
+      "offset": 9,
+      "residual": false,
+      "continuous": 1,
+      "reset": 7
+    },
+    {
+      "n": 145,
+      "pillar": "己丑",
+      "block": 1,
+      "offset": 10,
+      "residual": false,
+      "continuous": 2,
+      "reset": 8
+    },
+    {
+      "n": 146,
+      "pillar": "庚寅",
+      "block": 1,
+      "offset": 11,
+      "residual": false,
+      "continuous": 3,
+      "reset": 9
+    },
+    {
+      "n": 147,
+      "pillar": "辛卯",
+      "block": 1,
+      "offset": 12,
+      "residual": true,
+      "continuous": 4,
+      "reset": 1
+    },
+    {
+      "n": 148,
+      "pillar": "壬辰",
+      "block": 1,
+      "offset": 13,
+      "residual": true,
+      "continuous": 5,
+      "reset": 2
+    },
+    {
+      "n": 149,
+      "pillar": "癸巳",
+      "block": 1,
+      "offset": 14,
+      "residual": true,
+      "continuous": 6,
+      "reset": 3
+    },
+    {
+      "n": 150,
+      "pillar": "甲午",
+      "block": 2,
+      "offset": 0,
+      "residual": false,
+      "continuous": 7,
+      "reset": 4
+    },
+    {
+      "n": 151,
+      "pillar": "乙未",
+      "block": 2,
+      "offset": 1,
+      "residual": false,
+      "continuous": 8,
+      "reset": 5
+    },
+    {
+      "n": 152,
+      "pillar": "丙申",
+      "block": 2,
+      "offset": 2,
+      "residual": false,
+      "continuous": 9,
+      "reset": 6
+    },
+    {
+      "n": 153,
+      "pillar": "丁酉",
+      "block": 2,
+      "offset": 3,
+      "residual": false,
+      "continuous": 1,
+      "reset": 7
+    },
+    {
+      "n": 154,
+      "pillar": "戊戌",
+      "block": 2,
+      "offset": 4,
+      "residual": false,
+      "continuous": 2,
+      "reset": 8
+    },
+    {
+      "n": 155,
+      "pillar": "己亥",
+      "block": 2,
+      "offset": 5,
+      "residual": false,
+      "continuous": 3,
+      "reset": 9
+    },
+    {
+      "n": 156,
+      "pillar": "庚子",
+      "block": 2,
+      "offset": 6,
+      "residual": false,
+      "continuous": 4,
+      "reset": 1
+    },
+    {
+      "n": 157,
+      "pillar": "辛丑",
+      "block": 2,
+      "offset": 7,
+      "residual": false,
+      "continuous": 5,
+      "reset": 2
+    },
+    {
+      "n": 158,
+      "pillar": "壬寅",
+      "block": 2,
+      "offset": 8,
+      "residual": false,
+      "continuous": 6,
+      "reset": 3
+    },
+    {
+      "n": 159,
+      "pillar": "癸卯",
+      "block": 2,
+      "offset": 9,
+      "residual": false,
+      "continuous": 7,
+      "reset": 4
+    },
+    {
+      "n": 160,
+      "pillar": "甲辰",
+      "block": 2,
+      "offset": 10,
+      "residual": false,
+      "continuous": 8,
+      "reset": 5
+    },
+    {
+      "n": 161,
+      "pillar": "乙巳",
+      "block": 2,
+      "offset": 11,
+      "residual": false,
+      "continuous": 9,
+      "reset": 6
+    },
+    {
+      "n": 162,
+      "pillar": "丙午",
+      "block": 2,
+      "offset": 12,
+      "residual": true,
+      "continuous": 1,
+      "reset": 7
+    },
+    {
+      "n": 163,
+      "pillar": "丁未",
+      "block": 2,
+      "offset": 13,
+      "residual": true,
+      "continuous": 2,
+      "reset": 8
+    },
+    {
+      "n": 164,
+      "pillar": "戊申",
+      "block": 2,
+      "offset": 14,
+      "residual": true,
+      "continuous": 3,
+      "reset": 9
+    },
+    {
+      "n": 165,
+      "pillar": "己酉",
+      "block": 3,
+      "offset": 0,
+      "residual": false,
+      "continuous": 4,
+      "reset": 1
+    },
+    {
+      "n": 166,
+      "pillar": "庚戌",
+      "block": 3,
+      "offset": 1,
+      "residual": false,
+      "continuous": 5,
+      "reset": 2
+    },
+    {
+      "n": 167,
+      "pillar": "辛亥",
+      "block": 3,
+      "offset": 2,
+      "residual": false,
+      "continuous": 6,
+      "reset": 3
+    },
+    {
+      "n": 168,
+      "pillar": "壬子",
+      "block": 3,
+      "offset": 3,
+      "residual": false,
+      "continuous": 7,
+      "reset": 4
+    },
+    {
+      "n": 169,
+      "pillar": "癸丑",
+      "block": 3,
+      "offset": 4,
+      "residual": false,
+      "continuous": 8,
+      "reset": 5
+    },
+    {
+      "n": 170,
+      "pillar": "甲寅",
+      "block": 3,
+      "offset": 5,
+      "residual": false,
+      "continuous": 9,
+      "reset": 6
+    },
+    {
+      "n": 171,
+      "pillar": "乙卯",
+      "block": 3,
+      "offset": 6,
+      "residual": false,
+      "continuous": 1,
+      "reset": 7
+    },
+    {
+      "n": 172,
+      "pillar": "丙辰",
+      "block": 3,
+      "offset": 7,
+      "residual": false,
+      "continuous": 2,
+      "reset": 8
+    },
+    {
+      "n": 173,
+      "pillar": "丁巳",
+      "block": 3,
+      "offset": 8,
+      "residual": false,
+      "continuous": 3,
+      "reset": 9
+    },
+    {
+      "n": 174,
+      "pillar": "戊午",
+      "block": 3,
+      "offset": 9,
+      "residual": false,
+      "continuous": 4,
+      "reset": 1
+    },
+    {
+      "n": 175,
+      "pillar": "己未",
+      "block": 3,
+      "offset": 10,
+      "residual": false,
+      "continuous": 5,
+      "reset": 2
+    },
+    {
+      "n": 176,
+      "pillar": "庚申",
+      "block": 3,
+      "offset": 11,
+      "residual": false,
+      "continuous": 6,
+      "reset": 3
+    },
+    {
+      "n": 177,
+      "pillar": "辛酉",
+      "block": 3,
+      "offset": 12,
+      "residual": true,
+      "continuous": 7,
+      "reset": 4
+    },
+    {
+      "n": 178,
+      "pillar": "壬戌",
+      "block": 3,
+      "offset": 13,
+      "residual": true,
+      "continuous": 8,
+      "reset": 5
+    },
+    {
+      "n": 179,
+      "pillar": "癸亥",
+      "block": 3,
+      "offset": 14,
+      "residual": true,
+      "continuous": 9,
+      "reset": 6
+    }
+  ],
+  "five": [
+    {
+      "element": "金",
+      "root": "甲子",
+      "weight": 7,
+      "oldWeight": 7,
+      "oldElement": "金",
+      "chain": [
+        [
+          "甲子",
+          "乙丑"
+        ],
+        [
+          "壬申",
+          "癸酉"
+        ],
+        [
+          "庚辰",
+          "辛巳"
+        ]
+      ]
+    },
+    {
+      "element": "火",
+      "root": "戊子",
+      "weight": 3,
+      "oldWeight": 3,
+      "oldElement": "火",
+      "chain": [
+        [
+          "戊子",
+          "己丑"
+        ],
+        [
+          "丙申",
+          "丁酉"
+        ],
+        [
+          "甲辰",
+          "乙巳"
+        ]
+      ]
+    },
+    {
+      "element": "木",
+      "root": "壬子",
+      "weight": 9,
+      "oldWeight": 9,
+      "oldElement": "木",
+      "chain": [
+        [
+          "壬子",
+          "癸丑"
+        ],
+        [
+          "庚申",
+          "辛酉"
+        ],
+        [
+          "戊辰",
+          "己巳"
+        ]
+      ]
+    },
+    {
+      "element": "水",
+      "root": "丙子",
+      "weight": 5,
+      "oldWeight": 5,
+      "oldElement": "水",
+      "chain": [
+        [
+          "丙子",
+          "丁丑"
+        ],
+        [
+          "甲申",
+          "乙酉"
+        ],
+        [
+          "壬辰",
+          "癸巳"
+        ]
+      ]
+    },
+    {
+      "element": "土",
+      "root": "庚子",
+      "weight": 1,
+      "oldWeight": 1,
+      "oldElement": "土",
+      "chain": [
+        [
+          "庚子",
+          "辛丑"
+        ],
+        [
+          "戊申",
+          "己酉"
+        ],
+        [
+          "丙辰",
+          "丁巳"
+        ]
+      ]
+    }
+  ],
+  "chainCoverage": 30,
+  "assertions": [
+    "frozen60",
+    "fourStarts",
+    "eachNormal12",
+    "literalTails",
+    "repeatFirstThree",
+    "allTwelveBranches",
+    "sixSix",
+    "eachProgressFour",
+    "distinctNineAnchors",
+    "centerOriginalExamples",
+    "continuousCenter20",
+    "resetCenter21",
+    "joint180",
+    "residueCenterFour",
+    "resetOverlapSix",
+    "fiveRoots",
+    "weights",
+    "frozenFiveMatch",
+    "halfCoverage",
+    "allChainMatch",
+    "oppositeFiveOrder"
+  ]
+}
