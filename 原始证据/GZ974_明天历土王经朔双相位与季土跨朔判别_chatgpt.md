@@ -1,0 +1,8 @@
+# GZ974 明天历土王经朔双相位与季土跨朔判别
+2026-12-09｜DIRECT_RESEARCH_EXECUTED / REUSE / CONDITIONAL_E1_E2 / LUNAR_PHASE_GATE. 前驱6f00924c6de24fe90abc47cf4c0b2c7c0bff27d2 CI48121864383 success；固定树15342未截断，定向路径查重。实读GZ354 fd1b937033ff5a5e2a0c5018463435a5adb75038、GZ355 f6ef98194f1daf7804a9bbed900fd57a053b0e9c、GZ622 166559b5cbcca9779f90ea461a27764bb90de6fc、GZ694 0e70f06674c08285660207a6bdb9b0aca738155a、GZ660 73da2f28134578c40b2ce6fc0d998a096d65034f；GZ660已完成三统土王中朔日界，GZ694纪元已完成季土民日竞争；复用GZ354冻结输出a2e33454568c29be813699622159b32fc122682e，新增明天历朔相周期与跨朔阈值，不重算旧强弱率、三统或纪元。
+## 原证
+《宋史》卷074 https://zh.wikisource.org/zh-hans/宋史/卷074 turn318704view0 L222–265 治平元年积711760、元法39000、岁周14244500、朔实1151693、月闰及经朔；L280–307 候策、卦策、土王策，四立和中气减土策，发敛去经朔与卦候去经朔；L330定气另术，故本轮平气条件计算不冒实际颁历。四库电子 turn999269search2 及卷71 turn999269search9 有同类接口，非独立观测。
+## 实算
+10 V8实际断言。120*日法为日刻度，岁=120Y、朔=120M、季步=30Y、土窗=6Y，冬至后9Y刻起算（归一27日）。源积711760锚，四季冬春夏秋，1064为源具名年、冬至为年前冬至。土窗Y/20非固定18日。跨朔判定r+6Y>=120M，含末界交朔，不等半开窗内朔。季步与朔刻gcd给周期，按等差剩余类直接计数；年步与民日相位周期、合周期分别计算。60年240季精确朔序、朔相、民日月地址、日序与固定18日对照。初次断言用60年寻找重复太阳相位失败（周期78年，未覆盖）；修正为240季逐个与78年后配对，太阳日内相位相同而跨朔结果可不同。民日floor，同日后朔归新月为研究约定，不给农历月名或闰号。输出 {"dayTicks":"4680000","moonTicks":"138203160","spanTicks":"85467000","seasonGcd":"120","seasonPeriod":"1151693","yearPeriod":"1151693","solarPhasePeriod":"78","jointPeriod":"89832054","fullSeasonCross":"712225","fullSeasonNoCross":"439468","cross":149,"civilCross":149,"samePattern":232,"fixedDiff":3,"changedStart":4,"changedEnd":4,"distinctLunarDays":30,"changedPair":130}。原文发敛去经朔是转换接口，不表明季土起自农历固定日期。
+## 限制
+平气经朔非定朔、实际历书或真实历日；独立Node CLI、全仓全文、新原影未执行，E3–E5不升，正式引擎/runs及main/master冻结。
