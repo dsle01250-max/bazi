@@ -1,0 +1,248 @@
+{
+  "scope": "Only adjacent two-pillar and outer noble address condition; enumeration not native exhaustive chart or probability. No actual day/night, birth dates, horse gate or prediction. True phase from GZ207 conditional label.",
+  "first": {
+    "a": "丙子",
+    "b": "辛丑",
+    "left": "亥",
+    "right": "寅",
+    "adjacent": true,
+    "dayNight": [
+      "day/night"
+    ],
+    "yinYang": [
+      "yin/yang"
+    ],
+    "joint": true,
+    "stemHe": true,
+    "branchHe": true,
+    "yearMonth": true,
+    "dayHour": false
+  },
+  "second": {
+    "a": "壬午",
+    "b": "乙未",
+    "left": "巳",
+    "right": "申",
+    "adjacent": true,
+    "dayNight": [
+      "day/night"
+    ],
+    "yinYang": [
+      "yin/yang"
+    ],
+    "joint": false,
+    "stemHe": false,
+    "branchHe": true,
+    "yearMonth": false,
+    "dayHour": false
+  },
+  "alt": {
+    "a": "壬午",
+    "b": "丁未",
+    "left": "巳",
+    "right": "申",
+    "adjacent": true,
+    "dayNight": [],
+    "yinYang": [],
+    "joint": true,
+    "stemHe": true,
+    "branchHe": true,
+    "yearMonth": true,
+    "dayHour": true
+  },
+  "half": {
+    "a": "丙午",
+    "b": "辛未",
+    "left": "巳",
+    "right": "申",
+    "adjacent": true,
+    "dayNight": [],
+    "yinYang": [],
+    "joint": true,
+    "stemHe": true,
+    "branchHe": true,
+    "yearMonth": false,
+    "dayHour": false
+  },
+  "off": [
+    {
+      "host": "丙子",
+      "guest": "甲子",
+      "hostNayin": "水",
+      "guestTrue": "土",
+      "guestOrdinary": "木",
+      "guestNayin": "金",
+      "trueOfficer": true,
+      "ordinaryOfficer": false,
+      "nayinOfficer": false
+    },
+    {
+      "host": "丙子",
+      "guest": "辛丑",
+      "hostNayin": "水",
+      "guestTrue": "水",
+      "guestOrdinary": "金",
+      "guestNayin": "土",
+      "trueOfficer": false,
+      "ordinaryOfficer": false,
+      "nayinOfficer": true
+    },
+    {
+      "host": "壬午",
+      "guest": "乙未",
+      "hostNayin": "木",
+      "guestTrue": "金",
+      "guestOrdinary": "木",
+      "guestNayin": "金",
+      "trueOfficer": true,
+      "ordinaryOfficer": false,
+      "nayinOfficer": true
+    },
+    {
+      "host": "壬午",
+      "guest": "丁未",
+      "hostNayin": "木",
+      "guestTrue": "木",
+      "guestOrdinary": "火",
+      "guestNayin": "水",
+      "trueOfficer": false,
+      "ordinaryOfficer": false,
+      "nayinOfficer": false
+    }
+  ],
+  "translations": [
+    {
+      "a": "丙",
+      "b": "壬",
+      "day": 6,
+      "night": 6
+    },
+    {
+      "a": "辛",
+      "b": "乙",
+      "day": 6,
+      "night": 6
+    }
+  ],
+  "counts": {
+    "adjacent": 300,
+    "clipped": 12,
+    "shared": 0,
+    "mixed": 12,
+    "joint": 1,
+    "nonjoint": 11
+  },
+  "joint": [
+    {
+      "a": "丙子",
+      "b": "辛丑",
+      "left": "亥",
+      "right": "寅",
+      "adjacent": true,
+      "dayNight": [
+        "day/night"
+      ],
+      "yinYang": [
+        "yin/yang"
+      ],
+      "joint": true,
+      "stemHe": true,
+      "branchHe": true,
+      "yearMonth": true,
+      "dayHour": false
+    }
+  ],
+  "nonjointExamples": [
+    {
+      "a": "乙丑",
+      "b": "壬寅",
+      "left": "子",
+      "right": "卯",
+      "adjacent": true,
+      "dayNight": [
+        "day/night"
+      ],
+      "yinYang": [
+        "yin/yang"
+      ],
+      "joint": false,
+      "stemHe": false,
+      "branchHe": false,
+      "yearMonth": false,
+      "dayHour": false
+    },
+    {
+      "a": "辛未",
+      "b": "丙申",
+      "left": "午",
+      "right": "酉",
+      "adjacent": true,
+      "dayNight": [
+        "day/night"
+      ],
+      "yinYang": [
+        "yin/yang"
+      ],
+      "joint": false,
+      "stemHe": true,
+      "branchHe": false,
+      "yearMonth": true,
+      "dayHour": true
+    },
+    {
+      "a": "壬午",
+      "b": "乙未",
+      "left": "巳",
+      "right": "申",
+      "adjacent": true,
+      "dayNight": [
+        "day/night"
+      ],
+      "yinYang": [
+        "yin/yang"
+      ],
+      "joint": false,
+      "stemHe": false,
+      "branchHe": true,
+      "yearMonth": false,
+      "dayHour": false
+    },
+    {
+      "a": "壬午",
+      "b": "己未",
+      "left": "巳",
+      "right": "申",
+      "adjacent": true,
+      "dayNight": [
+        "day/night"
+      ],
+      "yinYang": [
+        "yin/yin"
+      ],
+      "joint": false,
+      "stemHe": false,
+      "branchHe": true,
+      "yearMonth": false,
+      "dayHour": false
+    },
+    {
+      "a": "乙酉",
+      "b": "丙戌",
+      "left": "申",
+      "right": "亥",
+      "adjacent": true,
+      "dayNight": [
+        "night/day"
+      ],
+      "yinYang": [
+        "yang/yin"
+      ],
+      "joint": false,
+      "stemHe": false,
+      "branchHe": false,
+      "yearMonth": true,
+      "dayHour": true
+    }
+  ],
+  "assertions": 17
+}
