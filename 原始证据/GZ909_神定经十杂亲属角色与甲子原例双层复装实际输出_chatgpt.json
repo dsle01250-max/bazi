@@ -1,0 +1,593 @@
+{
+  "kin": [
+    [
+      "木",
+      "亥",
+      "甲",
+      [
+        "辰"
+      ],
+      "未"
+    ],
+    [
+      "火",
+      "寅",
+      "丙",
+      [
+        "未"
+      ],
+      "戌"
+    ],
+    [
+      "土",
+      "巳",
+      "戊",
+      [
+        "未",
+        "戌",
+        "丑"
+      ],
+      "辰"
+    ],
+    [
+      "金",
+      "巳",
+      "庚",
+      [
+        "戌"
+      ],
+      "丑"
+    ],
+    [
+      "水",
+      "申",
+      "壬",
+      [
+        "丑"
+      ],
+      "辰"
+    ]
+  ],
+  "K": [
+    [
+      "亥",
+      "木",
+      "父母"
+    ],
+    [
+      "甲",
+      "木",
+      "兄弟"
+    ],
+    [
+      "辰",
+      "木",
+      "姊妹"
+    ],
+    [
+      "未",
+      "木",
+      "外孙"
+    ],
+    [
+      "寅",
+      "火",
+      "父母"
+    ],
+    [
+      "丙",
+      "火",
+      "兄弟"
+    ],
+    [
+      "未",
+      "火",
+      "姊妹"
+    ],
+    [
+      "戌",
+      "火",
+      "外孙"
+    ],
+    [
+      "巳",
+      "土",
+      "父母"
+    ],
+    [
+      "戊",
+      "土",
+      "兄弟"
+    ],
+    [
+      "未",
+      "土",
+      "姊妹"
+    ],
+    [
+      "戌",
+      "土",
+      "姊妹"
+    ],
+    [
+      "丑",
+      "土",
+      "姊妹"
+    ],
+    [
+      "辰",
+      "土",
+      "外孙"
+    ],
+    [
+      "巳",
+      "金",
+      "父母"
+    ],
+    [
+      "庚",
+      "金",
+      "兄弟"
+    ],
+    [
+      "戌",
+      "金",
+      "姊妹"
+    ],
+    [
+      "丑",
+      "金",
+      "外孙"
+    ],
+    [
+      "申",
+      "水",
+      "父母"
+    ],
+    [
+      "壬",
+      "水",
+      "兄弟"
+    ],
+    [
+      "丑",
+      "水",
+      "姊妹"
+    ],
+    [
+      "辰",
+      "水",
+      "外孙"
+    ]
+  ],
+  "overlaps": [
+    {
+      "b": "丑",
+      "roles": [
+        [
+          "土",
+          "姊妹"
+        ],
+        [
+          "金",
+          "外孙"
+        ],
+        [
+          "水",
+          "姊妹"
+        ]
+      ]
+    },
+    {
+      "b": "辰",
+      "roles": [
+        [
+          "木",
+          "姊妹"
+        ],
+        [
+          "土",
+          "外孙"
+        ],
+        [
+          "水",
+          "外孙"
+        ]
+      ]
+    },
+    {
+      "b": "巳",
+      "roles": [
+        [
+          "土",
+          "父母"
+        ],
+        [
+          "金",
+          "父母"
+        ]
+      ]
+    },
+    {
+      "b": "未",
+      "roles": [
+        [
+          "木",
+          "外孙"
+        ],
+        [
+          "火",
+          "姊妹"
+        ],
+        [
+          "土",
+          "姊妹"
+        ]
+      ]
+    },
+    {
+      "b": "戌",
+      "roles": [
+        [
+          "火",
+          "外孙"
+        ],
+        [
+          "土",
+          "姊妹"
+        ],
+        [
+          "金",
+          "姊妹"
+        ]
+      ]
+    }
+  ],
+  "mapped": [
+    [
+      "寅",
+      "火",
+      "父母"
+    ],
+    [
+      "辰",
+      "水",
+      "外孙"
+    ],
+    [
+      "辰",
+      "土",
+      "外孙"
+    ],
+    [
+      "巳",
+      "金",
+      "父母"
+    ],
+    [
+      "巳",
+      "土",
+      "父母"
+    ],
+    [
+      "未",
+      "木",
+      "外孙"
+    ],
+    [
+      "申",
+      "水",
+      "父母"
+    ],
+    [
+      "戌",
+      "火",
+      "外孙"
+    ],
+    [
+      "亥",
+      "木",
+      "父母"
+    ],
+    [
+      "丑",
+      "金",
+      "外孙"
+    ]
+  ],
+  "offset": [
+    {
+      "e": "木",
+      "parents": "亥",
+      "sisterSteps": [
+        5
+      ],
+      "outerStep": 8
+    },
+    {
+      "e": "火",
+      "parents": "寅",
+      "sisterSteps": [
+        5
+      ],
+      "outerStep": 8
+    },
+    {
+      "e": "土",
+      "parents": "巳",
+      "sisterSteps": [
+        2,
+        5,
+        8
+      ],
+      "outerStep": 11
+    },
+    {
+      "e": "金",
+      "parents": "巳",
+      "sisterSteps": [
+        5
+      ],
+      "outerStep": 8
+    },
+    {
+      "e": "水",
+      "parents": "申",
+      "sisterSteps": [
+        5
+      ],
+      "outerStep": 8
+    }
+  ],
+  "comparison": {
+    "stemAgrees": 5,
+    "branchAgrees": 3,
+    "directionalAgrees": 4,
+    "dayiStem": [
+      "金",
+      "水",
+      "木",
+      "火",
+      "土"
+    ],
+    "dayiBranch": [
+      "火",
+      "土",
+      "水",
+      "木"
+    ],
+    "dayiDirectional": [
+      "火",
+      "金",
+      "水",
+      "木"
+    ]
+  },
+  "example": {
+    "observed": {
+      "month": 1,
+      "stem": "甲",
+      "dayBranch": "子",
+      "hour": "辰",
+      "first": "寅",
+      "firstUnder": "未",
+      "last": "辰",
+      "firstGeneral": "勾陳",
+      "lastGeneral": "玄武",
+      "kin": "外孙"
+    },
+    "r": 7,
+    "impliedMonthGeneral": "亥",
+    "lessons": [
+      {
+        "lower": "甲",
+        "upper": "酉",
+        "relation": "上克下",
+        "sameParity": false
+      },
+      {
+        "lower": "酉",
+        "upper": "辰",
+        "relation": "无克",
+        "sameParity": true
+      },
+      {
+        "lower": "子",
+        "upper": "未",
+        "relation": "上克下",
+        "sameParity": false
+      },
+      {
+        "lower": "未",
+        "upper": "寅",
+        "relation": "上克下",
+        "sameParity": true
+      }
+    ],
+    "candidates": [
+      {
+        "lower": "未",
+        "upper": "寅",
+        "relation": "上克下",
+        "sameParity": true
+      }
+    ],
+    "transmissions": [
+      "寅",
+      "酉",
+      "辰"
+    ],
+    "lowerRole": "外孙",
+    "upperRole": null,
+    "lastRole": "姊妹"
+  },
+  "generals": {
+    "ring": [
+      {
+        "anchor": "子",
+        "dir": 1,
+        "first": "辰",
+        "last": "酉"
+      },
+      {
+        "anchor": "子",
+        "dir": -1,
+        "first": "申",
+        "last": "卯"
+      },
+      {
+        "anchor": "丑",
+        "dir": 1,
+        "first": "巳",
+        "last": "戌"
+      },
+      {
+        "anchor": "丑",
+        "dir": -1,
+        "first": "酉",
+        "last": "辰"
+      },
+      {
+        "anchor": "寅",
+        "dir": 1,
+        "first": "午",
+        "last": "亥"
+      },
+      {
+        "anchor": "寅",
+        "dir": -1,
+        "first": "戌",
+        "last": "巳"
+      },
+      {
+        "anchor": "卯",
+        "dir": 1,
+        "first": "未",
+        "last": "子"
+      },
+      {
+        "anchor": "卯",
+        "dir": -1,
+        "first": "亥",
+        "last": "午"
+      },
+      {
+        "anchor": "辰",
+        "dir": 1,
+        "first": "申",
+        "last": "丑"
+      },
+      {
+        "anchor": "辰",
+        "dir": -1,
+        "first": "子",
+        "last": "未"
+      },
+      {
+        "anchor": "巳",
+        "dir": 1,
+        "first": "酉",
+        "last": "寅"
+      },
+      {
+        "anchor": "巳",
+        "dir": -1,
+        "first": "丑",
+        "last": "申"
+      },
+      {
+        "anchor": "午",
+        "dir": 1,
+        "first": "戌",
+        "last": "卯"
+      },
+      {
+        "anchor": "午",
+        "dir": -1,
+        "first": "寅",
+        "last": "酉"
+      },
+      {
+        "anchor": "未",
+        "dir": 1,
+        "first": "亥",
+        "last": "辰"
+      },
+      {
+        "anchor": "未",
+        "dir": -1,
+        "first": "卯",
+        "last": "戌"
+      },
+      {
+        "anchor": "申",
+        "dir": 1,
+        "first": "子",
+        "last": "巳"
+      },
+      {
+        "anchor": "申",
+        "dir": -1,
+        "first": "辰",
+        "last": "亥"
+      },
+      {
+        "anchor": "酉",
+        "dir": 1,
+        "first": "丑",
+        "last": "午"
+      },
+      {
+        "anchor": "酉",
+        "dir": -1,
+        "first": "巳",
+        "last": "子"
+      },
+      {
+        "anchor": "戌",
+        "dir": 1,
+        "first": "寅",
+        "last": "未"
+      },
+      {
+        "anchor": "戌",
+        "dir": -1,
+        "first": "午",
+        "last": "丑"
+      },
+      {
+        "anchor": "亥",
+        "dir": 1,
+        "first": "卯",
+        "last": "申"
+      },
+      {
+        "anchor": "亥",
+        "dir": -1,
+        "first": "未",
+        "last": "寅"
+      }
+    ],
+    "joint": [],
+    "firstNative": [],
+    "scope": "one ordinary fixed anchor/direction ring; possible variant or textual error unresolved"
+  },
+  "assertions": [
+    "kin22",
+    "branch17",
+    "nativeRoles10",
+    "ordinaryOffsets",
+    "soilException",
+    "stemFive",
+    "dayiBranchThree",
+    "dayiDirectionalFour",
+    "rotationSeven",
+    "monthGeneralHai",
+    "threeUpperControl",
+    "oneParity",
+    "transmission",
+    "kinLowerOnly",
+    "noGeneralRing",
+    "noNativeFirst"
+  ]
+}
