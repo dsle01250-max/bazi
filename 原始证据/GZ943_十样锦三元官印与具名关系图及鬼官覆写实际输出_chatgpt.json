@@ -1,0 +1,393 @@
+{
+  "scope": "typed role arrows host->guest, not causal arrows; named text cases not independently dated; unlisted edges not negatives; adjacent order Y M D H F convention only; true phase labels not activation",
+  "triples": [
+    {
+      "native": "甲己辛",
+      "calc": "甲己辛",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "乙戊庚",
+      "calc": "乙戊庚",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "丙辛癸",
+      "calc": "丙辛癸",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "丁庚壬",
+      "calc": "丁庚壬",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "戊癸乙",
+      "calc": "戊癸乙",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "己壬甲",
+      "calc": "己壬甲",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "庚乙丁",
+      "calc": "庚乙丁",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "辛甲丙",
+      "calc": "辛甲丙",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "壬丁己",
+      "calc": "壬丁己",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    },
+    {
+      "native": "癸丙戊",
+      "calc": "癸丙戊",
+      "aToB": 2,
+      "aToC": "官",
+      "cToB": "印",
+      "aBParity": true,
+      "cBParity": true
+    }
+  ],
+  "charts": [
+    {
+      "name": "吕吉甫",
+      "P": [
+        "壬申",
+        "己酉",
+        "丁巳",
+        "庚子"
+      ],
+      "roles": [
+        "Y",
+        "M",
+        "D",
+        "H"
+      ],
+      "explicit": [
+        [
+          "Y",
+          "M",
+          "官"
+        ],
+        [
+          "H",
+          "D",
+          "官"
+        ],
+        [
+          "Y",
+          "H",
+          "印"
+        ],
+        [
+          "M",
+          "D",
+          "印"
+        ]
+      ],
+      "edges": [
+        [
+          "Y",
+          "M",
+          "官"
+        ],
+        [
+          "Y",
+          "H",
+          "印"
+        ],
+        [
+          "M",
+          "D",
+          "印"
+        ],
+        [
+          "D",
+          "Y",
+          "官"
+        ],
+        [
+          "H",
+          "M",
+          "印"
+        ],
+        [
+          "H",
+          "D",
+          "官"
+        ]
+      ],
+      "extra": [
+        [
+          "D",
+          "Y",
+          "官"
+        ],
+        [
+          "H",
+          "M",
+          "印"
+        ]
+      ],
+      "hits": 4,
+      "adj": 3,
+      "yearCentered": 2,
+      "cycles": [
+        "DMY",
+        "DHY"
+      ],
+      "explicitCyclic": false,
+      "candidateCyclic": true,
+      "monthLegal": true,
+      "hourLegal": true,
+      "fetus": null
+    },
+    {
+      "name": "章子厚",
+      "P": [
+        "乙亥",
+        "戊子",
+        "丁未",
+        "壬寅",
+        "己卯"
+      ],
+      "roles": [
+        "Y",
+        "M",
+        "D",
+        "H",
+        "F"
+      ],
+      "explicit": [
+        [
+          "M",
+          "Y",
+          "官"
+        ],
+        [
+          "H",
+          "F",
+          "官"
+        ],
+        [
+          "D",
+          "H",
+          "官"
+        ],
+        [
+          "Y",
+          "H",
+          "印"
+        ],
+        [
+          "M",
+          "D",
+          "印"
+        ]
+      ],
+      "edges": [
+        [
+          "Y",
+          "H",
+          "印"
+        ],
+        [
+          "M",
+          "Y",
+          "官"
+        ],
+        [
+          "M",
+          "D",
+          "印"
+        ],
+        [
+          "D",
+          "Y",
+          "印"
+        ],
+        [
+          "D",
+          "H",
+          "官"
+        ],
+        [
+          "H",
+          "M",
+          "鬼"
+        ],
+        [
+          "H",
+          "F",
+          "官"
+        ],
+        [
+          "F",
+          "Y",
+          "鬼"
+        ],
+        [
+          "F",
+          "D",
+          "印"
+        ]
+      ],
+      "extra": [
+        [
+          "D",
+          "Y",
+          "印"
+        ],
+        [
+          "F",
+          "D",
+          "印"
+        ]
+      ],
+      "hits": 5,
+      "adj": 4,
+      "yearCentered": 1,
+      "cycles": [
+        "DFH"
+      ],
+      "explicitCyclic": false,
+      "candidateCyclic": true,
+      "monthLegal": true,
+      "hourLegal": true,
+      "fetus": "己卯"
+    }
+  ],
+  "ghostPairs": [
+    {
+      "a": "丁亥",
+      "b": "丁巳",
+      "nayin": [
+        "土",
+        "土"
+      ],
+      "stage": [
+        0,
+        6
+      ],
+      "trine": [
+        3,
+        1
+      ],
+      "true": [
+        "木",
+        "木"
+      ]
+    },
+    {
+      "a": "丁卯",
+      "b": "丁酉",
+      "nayin": [
+        "火",
+        "火"
+      ],
+      "stage": [
+        4,
+        10
+      ],
+      "trine": [
+        3,
+        1
+      ],
+      "true": [
+        "木",
+        "木"
+      ]
+    },
+    {
+      "a": "丁未",
+      "b": "丁丑",
+      "nayin": [
+        "水",
+        "水"
+      ],
+      "stage": [
+        8,
+        2
+      ],
+      "trine": [
+        3,
+        1
+      ],
+      "true": [
+        "木",
+        "木"
+      ]
+    }
+  ],
+  "rescue": [
+    {
+      "p": "乙酉",
+      "branch": "酉",
+      "true": "金",
+      "nayin": "水"
+    },
+    {
+      "p": "乙亥",
+      "branch": "亥",
+      "true": "金",
+      "nayin": "火"
+    }
+  ],
+  "checks": {
+    "triples10": true,
+    "typedTriples": true,
+    "explicit9": true,
+    "adjacent7": true,
+    "yearOnly3": true,
+    "extra4": true,
+    "cyclesNotExplicit": true,
+    "calendar": true,
+    "matchedGhostPairs": true,
+    "threeStagePairs": true,
+    "rescueSameTrue": true
+  }
+}
