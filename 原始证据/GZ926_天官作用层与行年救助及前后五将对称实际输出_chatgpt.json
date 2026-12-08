@@ -3142,12 +3142,13 @@
       "u": "丑",
       "ground": "申",
       "kin": "子孫",
+      "generalE": "金",
       "skyE": "土",
       "groundE": "金",
       "monthE": "木",
-      "skyRel": "克",
-      "groundRel": "生",
-      "monthRel": "受生"
+      "skyRel": "生",
+      "groundRel": "同",
+      "monthRel": "受克"
     },
     {
       "id": "p71–72 重審",
@@ -3155,12 +3156,13 @@
       "u": "申",
       "ground": "巳",
       "kin": "官鬼",
+      "generalE": "木",
       "skyE": "金",
       "groundE": "火",
       "monthE": "土",
-      "skyRel": "生",
-      "groundRel": "受克",
-      "monthRel": "克"
+      "skyRel": "克",
+      "groundRel": "受生",
+      "monthRel": "受克"
     },
     {
       "id": "p71–72 重審",
@@ -3210,12 +3212,13 @@
       "u": "巳",
       "ground": "辰",
       "kin": "子孫",
+      "generalE": "土",
       "skyE": "火",
       "groundE": "土",
       "monthE": "金",
-      "skyRel": "受克",
-      "groundRel": "克",
-      "monthRel": "生"
+      "skyRel": "生",
+      "groundRel": "同",
+      "monthRel": "受生"
     },
     {
       "id": "p72–73 知一",
@@ -3223,12 +3226,13 @@
       "u": "午",
       "ground": "巳",
       "kin": "子孫",
+      "generalE": "木",
       "skyE": "火",
       "groundE": "火",
       "monthE": "金",
-      "skyRel": "受克",
-      "groundRel": "受克",
-      "monthRel": "生"
+      "skyRel": "受生",
+      "groundRel": "受生",
+      "monthRel": "克"
     }
   ],
   "assertions": [
@@ -3248,6 +3252,12 @@
     "swapMirror5",
     "state60",
     "oldObservations",
-    "frameDifference"
-  ]
+    "frameDifference",
+    "allGeneralNamesResolved"
+  ],
+  "referenceDiagnostic": {
+    "skyGroundDifferent": 8,
+    "skyMonthDifferent": 8,
+    "groundMonthDifferent": 8
+  }
 }

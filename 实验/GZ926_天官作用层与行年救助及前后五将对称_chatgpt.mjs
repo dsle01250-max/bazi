@@ -15,7 +15,9 @@ function run(old,home,ring){
  const mirrored=(b)=>f.map((g,i)=>({front:g,back:b[i],frontE:en.get(g),backE:en.get(b[i]),matched:opp[en.get(g)]===en.get(b[i])}));
  const prior=mirrored(back),swapped=mirrored([back[0],back[2],back[1],back[3],back[4]]);
  const stateNames=["旺","相","死","囚","休"],states=home.rows.flatMap(x=>stateNames.map(s=>({general:x.g,state:s})));
- const obs=ring.rows.flatMap(x=>x.observed.map(([u,g,kin])=>{let sky=B.indexOf(u),ground=mod(sky-x.r,12),generalE=en.get(g),monthE=core[mod(x.month+1,12)];return {id:x.id,g,u,ground:B[ground],kin,generalE,skyE:core[sky],groundE:core[ground],monthE,skyRel:rel(core[sky],generalE),groundRel:rel(core[ground],generalE),monthRel:rel(monthE,generalE)};}));
+ const norm=g=>g.replaceAll("陰","阴").replaceAll("龍","龙").replaceAll("陳","陈").replaceAll("螣","腾").replaceAll("騰","腾");
+ const normalizedElements=new Map(home.rows.map(x=>[norm(x.g),x.stem]));
+ const obs=ring.rows.flatMap(x=>x.observed.map(([u,g,kin])=>{let sky=B.indexOf(u),ground=mod(sky-x.r,12),generalE=normalizedElements.get(norm(g)),monthE=core[mod(x.month+1,12)];return {id:x.id,g,u,ground:B[ground],kin,generalE,skyE:core[sky],groundE:core[ground],monthE,skyRel:rel(core[sky],generalE),groundRel:rel(core[ground],generalE),monthRel:rel(monthE,generalE)};}));
  const t={all:allTr.length,bothGenerate:allTr.filter(x=>x.bothGenerate).length,endControls:allTr.filter(x=>x.endControls).length,intersection:allTr.filter(x=>x.bothGenerate&&x.endControls).length};
  let assertions=[];const check=(k,v)=>{if(!v)throw Error(k);assertions.push(k);};
  check("fiveMatchingTriangles",saved.filter(x=>x.signature.join()===rescue.signature.join()).length===5);
@@ -27,7 +29,8 @@ function run(old,home,ring){
  check("rescueNoAddressCollision",eligible.every(x=>x.yearGround!==x.initialGround));
  check("transmission144",t.all===144);check("twoGenerationNoEndControl",t.intersection===0);check("endControlReachable",t.endControls>0);
  check("mirror3",prior.filter(x=>x.matched).length===3);check("swapMirror5",swapped.every(x=>x.matched));check("state60",states.length===60);
- check("oldObservations",obs.length===9);check("frameDifference",obs.some(x=>x.skyRel!==x.groundRel));
- return {scope:"Formal ordinary translation P(b)=b+r; initial use and year address unconstrained. Not full four lessons, initial selection, calendar, year-age, or empirical outcomes. Element triangles compare directed signatures only. Mirror is Shen Kuo edition note candidate, not historical reform.",saved,rescue,alternatives,translations,space:{all,threat,threatRescued,counts,eligible},transmissions:t,allTr,mirror:{prior,swapped},stateAddressCount:states.length,obs,assertions};
+ check("oldObservations",obs.length===9);check("frameDifference",obs.some(x=>x.skyRel!==x.groundRel));check("allGeneralNamesResolved",obs.every(x=>typeof x.generalE==="string"&&E.includes(x.generalE)));
+ const referenceDiagnostic={skyGroundDifferent:obs.filter(x=>x.skyRel!==x.groundRel).length,skyMonthDifferent:obs.filter(x=>x.skyRel!==x.monthRel).length,groundMonthDifferent:obs.filter(x=>x.groundRel!==x.monthRel).length};
+ return {scope:"Formal ordinary translation P(b)=b+r; initial use and year address unconstrained. Not full four lessons, initial selection, calendar, year-age, or empirical outcomes. Element triangles compare directed signatures only. Mirror is Shen Kuo edition note candidate, not historical reform.",saved,rescue,alternatives,translations,space:{all,threat,threatRescued,counts,eligible},transmissions:t,allTr,mirror:{prior,swapped},stateAddressCount:states.length,obs,assertions,referenceDiagnostic};
 }
 console.log(JSON.stringify(run(...process.argv.slice(2).map(p=>JSON.parse(fs.readFileSync(p,'utf8')))),null,2));
