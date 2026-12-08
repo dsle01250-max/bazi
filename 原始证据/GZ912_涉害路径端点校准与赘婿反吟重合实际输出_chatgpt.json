@@ -1,0 +1,484 @@
+{
+  "scope": "Later source boundary calibration; conditional comparison to earlier candidate set, not universal early 涉害 rule or historical prediction.",
+  "validation": [
+    {
+      "u": "午",
+      "g": "申",
+      "k": "上克下",
+      "v": 2,
+      "exclusive": 2,
+      "inclusive": 4
+    },
+    {
+      "u": "戌",
+      "g": "子",
+      "k": "上克下",
+      "v": 1,
+      "exclusive": 1,
+      "inclusive": 2
+    },
+    {
+      "u": "丑",
+      "g": "卯",
+      "k": "下克上",
+      "v": 1,
+      "exclusive": 1,
+      "inclusive": 2
+    },
+    {
+      "u": "亥",
+      "g": "丑",
+      "k": "下克上",
+      "v": 5,
+      "exclusive": 5,
+      "inclusive": 6
+    },
+    {
+      "u": "戌",
+      "g": "寅",
+      "k": "下克上",
+      "v": 2,
+      "exclusive": 2,
+      "inclusive": 4
+    },
+    {
+      "u": "子",
+      "g": "辰",
+      "k": "下克上",
+      "v": 4,
+      "exclusive": 4,
+      "inclusive": 5
+    }
+  ],
+  "res": [
+    {
+      "day": "癸巳",
+      "r": 4,
+      "expected": [
+        "巳"
+      ],
+      "kind": "下克上",
+      "scores": [
+        {
+          "u": "巳",
+          "ground": "丑",
+          "season": 0,
+          "path": [
+            "寅",
+            "卯",
+            "辰"
+          ],
+          "hits": [],
+          "depth": 0,
+          "branchDepth": 0
+        },
+        {
+          "u": "酉",
+          "ground": "巳",
+          "season": 2,
+          "path": [
+            "午",
+            "未",
+            "申"
+          ],
+          "hits": [
+            {
+              "name": "午",
+              "e": "火",
+              "kind": "支"
+            },
+            {
+              "name": "丁",
+              "e": "火",
+              "kind": "干"
+            }
+          ],
+          "depth": 2,
+          "branchDepth": 1
+        }
+      ],
+      "depth": [
+        "酉"
+      ],
+      "branch": [
+        "酉"
+      ],
+      "season": [
+        "酉"
+      ],
+      "depthSeason": [
+        "酉"
+      ],
+      "seasonDepth": [
+        "酉"
+      ]
+    },
+    {
+      "day": "己亥",
+      "r": 4,
+      "expected": [
+        "亥"
+      ],
+      "kind": "下克上",
+      "scores": [
+        {
+          "u": "亥",
+          "ground": "未",
+          "season": 0,
+          "path": [
+            "申",
+            "酉",
+            "戌"
+          ],
+          "hits": [
+            {
+              "name": "戌",
+              "e": "土",
+              "kind": "支"
+            }
+          ],
+          "depth": 1,
+          "branchDepth": 1
+        },
+        {
+          "u": "未",
+          "ground": "卯",
+          "season": 1,
+          "path": [
+            "辰",
+            "巳",
+            "午"
+          ],
+          "hits": [
+            {
+              "name": "乙",
+              "e": "木",
+              "kind": "干"
+            }
+          ],
+          "depth": 1,
+          "branchDepth": 0
+        }
+      ],
+      "depth": [
+        "亥",
+        "未"
+      ],
+      "branch": [
+        "亥"
+      ],
+      "season": [
+        "未"
+      ],
+      "depthSeason": [
+        "未"
+      ],
+      "seasonDepth": [
+        "未"
+      ]
+    },
+    {
+      "day": "己亥",
+      "r": 8,
+      "expected": [
+        "未"
+      ],
+      "kind": "上克下",
+      "scores": [
+        {
+          "u": "卯",
+          "ground": "未",
+          "season": 0,
+          "path": [
+            "申",
+            "酉",
+            "戌",
+            "亥",
+            "子",
+            "丑",
+            "寅"
+          ],
+          "hits": [
+            {
+              "name": "戌",
+              "e": "土",
+              "kind": "支"
+            },
+            {
+              "name": "丑",
+              "e": "土",
+              "kind": "支"
+            }
+          ],
+          "depth": 2,
+          "branchDepth": 2
+        },
+        {
+          "u": "未",
+          "ground": "亥",
+          "season": 2,
+          "path": [
+            "子",
+            "丑",
+            "寅",
+            "卯",
+            "辰",
+            "巳",
+            "午"
+          ],
+          "hits": [
+            {
+              "name": "子",
+              "e": "水",
+              "kind": "支"
+            },
+            {
+              "name": "癸",
+              "e": "水",
+              "kind": "干"
+            }
+          ],
+          "depth": 2,
+          "branchDepth": 1
+        }
+      ],
+      "depth": [
+        "卯",
+        "未"
+      ],
+      "branch": [
+        "卯"
+      ],
+      "season": [
+        "未"
+      ],
+      "depthSeason": [
+        "未"
+      ],
+      "seasonDepth": [
+        "未"
+      ]
+    },
+    {
+      "day": "甲辰",
+      "r": 2,
+      "expected": [
+        "辰"
+      ],
+      "kind": "下克上",
+      "scores": [
+        {
+          "u": "辰",
+          "ground": "寅",
+          "season": 2,
+          "path": [
+            "卯"
+          ],
+          "hits": [
+            {
+              "name": "卯",
+              "e": "木",
+              "kind": "支"
+            }
+          ],
+          "depth": 1,
+          "branchDepth": 1
+        },
+        {
+          "u": "申",
+          "ground": "午",
+          "season": 1,
+          "path": [
+            "未"
+          ],
+          "hits": [
+            {
+              "name": "丁",
+              "e": "火",
+              "kind": "干"
+            }
+          ],
+          "depth": 1,
+          "branchDepth": 0
+        }
+      ],
+      "depth": [
+        "辰",
+        "申"
+      ],
+      "branch": [
+        "辰"
+      ],
+      "season": [
+        "辰"
+      ],
+      "depthSeason": [
+        "辰"
+      ],
+      "seasonDepth": [
+        "辰"
+      ]
+    },
+    {
+      "day": "甲辰",
+      "r": 10,
+      "expected": [
+        "寅"
+      ],
+      "kind": "上克下",
+      "scores": [
+        {
+          "u": "戌",
+          "ground": "子",
+          "season": 1,
+          "path": [
+            "丑",
+            "寅",
+            "卯",
+            "辰",
+            "巳",
+            "午",
+            "未",
+            "申",
+            "酉"
+          ],
+          "hits": [
+            {
+              "name": "癸",
+              "e": "水",
+              "kind": "干"
+            }
+          ],
+          "depth": 1,
+          "branchDepth": 0
+        },
+        {
+          "u": "寅",
+          "ground": "辰",
+          "season": 0,
+          "path": [
+            "巳",
+            "午",
+            "未",
+            "申",
+            "酉",
+            "戌",
+            "亥",
+            "子",
+            "丑"
+          ],
+          "hits": [
+            {
+              "name": "戊",
+              "e": "土",
+              "kind": "干"
+            },
+            {
+              "name": "未",
+              "e": "土",
+              "kind": "支"
+            },
+            {
+              "name": "己",
+              "e": "土",
+              "kind": "干"
+            },
+            {
+              "name": "戌",
+              "e": "土",
+              "kind": "支"
+            },
+            {
+              "name": "丑",
+              "e": "土",
+              "kind": "支"
+            }
+          ],
+          "depth": 5,
+          "branchDepth": 3
+        }
+      ],
+      "depth": [
+        "寅"
+      ],
+      "branch": [
+        "寅"
+      ],
+      "season": [
+        "戌"
+      ],
+      "depthSeason": [
+        "寅"
+      ],
+      "seasonDepth": [
+        "戌"
+      ]
+    }
+  ],
+  "special": {
+    "day": "庚寅",
+    "listed": false,
+    "r": 6,
+    "branchOverStem": true,
+    "stemOverBranch": true,
+    "expected": [
+      "寅",
+      "申"
+    ],
+    "lessons": [
+      {
+        "lower": "庚",
+        "upper": "寅",
+        "kind": "下克上"
+      },
+      {
+        "lower": "寅",
+        "upper": "申",
+        "kind": "上克下"
+      },
+      {
+        "lower": "寅",
+        "upper": "申",
+        "kind": "上克下"
+      },
+      {
+        "lower": "申",
+        "upper": "寅",
+        "kind": "下克上"
+      }
+    ],
+    "candidates": [
+      "寅"
+    ],
+    "status": "unique"
+  },
+  "specialCycle": [
+    "寅",
+    "申",
+    "寅"
+  ],
+  "remote": [],
+  "metrics": {
+    "exclusive": 6,
+    "inclusive": 0,
+    "depthOnly": 1,
+    "branchOnly": 3,
+    "seasonOnly": 2,
+    "depthSeason": 3,
+    "seasonDepth": 2
+  },
+  "assertions": [
+    "exclusiveSix",
+    "inclusiveZero",
+    "fiveUnresolved",
+    "depthSeasonThree",
+    "seasonDepthTwo",
+    "branchOnlyThree",
+    "guiSiExcluded",
+    "jiHaiForwardExcluded",
+    "jiaChenParallel",
+    "gengYinBoth",
+    "periodTwo",
+    "dingYouNoRemote"
+  ]
+}
