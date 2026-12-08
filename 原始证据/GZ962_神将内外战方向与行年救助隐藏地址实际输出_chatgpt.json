@@ -1,0 +1,435 @@
+{
+  "round": "GZ962",
+  "scope": "原文角色关系及旧形式盘投影；未重枚举1728/144，不保证合法四课或人年独立可达；无水仅否定该特定救助接口，不代表无任何救助。25元素对不是25实际盘。",
+  "cases": [
+    {
+      "source": "功曹乘太阴",
+      "sky": "木",
+      "general": "金",
+      "text": "外战",
+      "sorted": "木金",
+      "out": "外战"
+    },
+    {
+      "source": "传送乘青龙",
+      "sky": "金",
+      "general": "木",
+      "text": "内战",
+      "sorted": "木金",
+      "out": "内战"
+    }
+  ],
+  "directed": [
+    {
+      "sky": "木",
+      "general": "木",
+      "type": "非克战"
+    },
+    {
+      "sky": "木",
+      "general": "火",
+      "type": "非克战"
+    },
+    {
+      "sky": "木",
+      "general": "土",
+      "type": "内战"
+    },
+    {
+      "sky": "木",
+      "general": "金",
+      "type": "外战"
+    },
+    {
+      "sky": "木",
+      "general": "水",
+      "type": "非克战"
+    },
+    {
+      "sky": "火",
+      "general": "木",
+      "type": "非克战"
+    },
+    {
+      "sky": "火",
+      "general": "火",
+      "type": "非克战"
+    },
+    {
+      "sky": "火",
+      "general": "土",
+      "type": "非克战"
+    },
+    {
+      "sky": "火",
+      "general": "金",
+      "type": "内战"
+    },
+    {
+      "sky": "火",
+      "general": "水",
+      "type": "外战"
+    },
+    {
+      "sky": "土",
+      "general": "木",
+      "type": "外战"
+    },
+    {
+      "sky": "土",
+      "general": "火",
+      "type": "非克战"
+    },
+    {
+      "sky": "土",
+      "general": "土",
+      "type": "非克战"
+    },
+    {
+      "sky": "土",
+      "general": "金",
+      "type": "非克战"
+    },
+    {
+      "sky": "土",
+      "general": "水",
+      "type": "内战"
+    },
+    {
+      "sky": "金",
+      "general": "木",
+      "type": "内战"
+    },
+    {
+      "sky": "金",
+      "general": "火",
+      "type": "外战"
+    },
+    {
+      "sky": "金",
+      "general": "土",
+      "type": "非克战"
+    },
+    {
+      "sky": "金",
+      "general": "金",
+      "type": "非克战"
+    },
+    {
+      "sky": "金",
+      "general": "水",
+      "type": "非克战"
+    },
+    {
+      "sky": "水",
+      "general": "木",
+      "type": "非克战"
+    },
+    {
+      "sky": "水",
+      "general": "火",
+      "type": "内战"
+    },
+    {
+      "sky": "水",
+      "general": "土",
+      "type": "外战"
+    },
+    {
+      "sky": "水",
+      "general": "金",
+      "type": "非克战"
+    },
+    {
+      "sky": "水",
+      "general": "水",
+      "type": "非克战"
+    }
+  ],
+  "pairs": [
+    {
+      "a": {
+        "sky": "木",
+        "general": "土",
+        "type": "内战"
+      },
+      "b": {
+        "sky": "土",
+        "general": "木",
+        "type": "外战"
+      }
+    },
+    {
+      "a": {
+        "sky": "火",
+        "general": "金",
+        "type": "内战"
+      },
+      "b": {
+        "sky": "金",
+        "general": "火",
+        "type": "外战"
+      }
+    },
+    {
+      "a": {
+        "sky": "土",
+        "general": "水",
+        "type": "内战"
+      },
+      "b": {
+        "sky": "水",
+        "general": "土",
+        "type": "外战"
+      }
+    },
+    {
+      "a": {
+        "sky": "金",
+        "general": "木",
+        "type": "内战"
+      },
+      "b": {
+        "sky": "木",
+        "general": "金",
+        "type": "外战"
+      }
+    },
+    {
+      "a": {
+        "sky": "水",
+        "general": "火",
+        "type": "内战"
+      },
+      "b": {
+        "sky": "火",
+        "general": "水",
+        "type": "外战"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "r": 2,
+      "initialSky": "申",
+      "initialGround": "午"
+    },
+    {
+      "r": 3,
+      "initialSky": "申",
+      "initialGround": "巳"
+    },
+    {
+      "r": 3,
+      "initialSky": "酉",
+      "initialGround": "午"
+    },
+    {
+      "r": 4,
+      "initialSky": "酉",
+      "initialGround": "巳"
+    }
+  ],
+  "controls": [
+    {
+      "context": {
+        "r": 2,
+        "initialSky": "申",
+        "initialGround": "午",
+        "transmissions": [
+          "申",
+          "戌",
+          "子"
+        ]
+      },
+      "positive": {
+        "yearGround": "酉",
+        "yearSky": "亥",
+        "water": true
+      },
+      "formalControl": {
+        "yearGround": "午",
+        "yearSky": "申",
+        "water": false
+      },
+      "initialThreat": true
+    },
+    {
+      "context": {
+        "r": 2,
+        "initialSky": "申",
+        "initialGround": "午",
+        "transmissions": [
+          "申",
+          "戌",
+          "子"
+        ]
+      },
+      "positive": {
+        "yearGround": "戌",
+        "yearSky": "子",
+        "water": true
+      },
+      "formalControl": {
+        "yearGround": "午",
+        "yearSky": "申",
+        "water": false
+      },
+      "initialThreat": true
+    },
+    {
+      "context": {
+        "r": 3,
+        "initialSky": "申",
+        "initialGround": "巳",
+        "transmissions": [
+          "申",
+          "亥",
+          "寅"
+        ]
+      },
+      "positive": {
+        "yearGround": "申",
+        "yearSky": "亥",
+        "water": true
+      },
+      "formalControl": {
+        "yearGround": "巳",
+        "yearSky": "申",
+        "water": false
+      },
+      "initialThreat": true
+    },
+    {
+      "context": {
+        "r": 3,
+        "initialSky": "申",
+        "initialGround": "巳",
+        "transmissions": [
+          "申",
+          "亥",
+          "寅"
+        ]
+      },
+      "positive": {
+        "yearGround": "酉",
+        "yearSky": "子",
+        "water": true
+      },
+      "formalControl": {
+        "yearGround": "巳",
+        "yearSky": "申",
+        "water": false
+      },
+      "initialThreat": true
+    },
+    {
+      "context": {
+        "r": 3,
+        "initialSky": "酉",
+        "initialGround": "午",
+        "transmissions": [
+          "酉",
+          "子",
+          "卯"
+        ]
+      },
+      "positive": {
+        "yearGround": "申",
+        "yearSky": "亥",
+        "water": true
+      },
+      "formalControl": {
+        "yearGround": "午",
+        "yearSky": "酉",
+        "water": false
+      },
+      "initialThreat": true
+    },
+    {
+      "context": {
+        "r": 3,
+        "initialSky": "酉",
+        "initialGround": "午",
+        "transmissions": [
+          "酉",
+          "子",
+          "卯"
+        ]
+      },
+      "positive": {
+        "yearGround": "酉",
+        "yearSky": "子",
+        "water": true
+      },
+      "formalControl": {
+        "yearGround": "午",
+        "yearSky": "酉",
+        "water": false
+      },
+      "initialThreat": true
+    },
+    {
+      "context": {
+        "r": 4,
+        "initialSky": "酉",
+        "initialGround": "巳",
+        "transmissions": [
+          "酉",
+          "丑",
+          "巳"
+        ]
+      },
+      "positive": {
+        "yearGround": "未",
+        "yearSky": "亥",
+        "water": true
+      },
+      "formalControl": {
+        "yearGround": "巳",
+        "yearSky": "酉",
+        "water": false
+      },
+      "initialThreat": true
+    },
+    {
+      "context": {
+        "r": 4,
+        "initialSky": "酉",
+        "initialGround": "巳",
+        "transmissions": [
+          "酉",
+          "丑",
+          "巳"
+        ]
+      },
+      "positive": {
+        "yearGround": "申",
+        "yearSky": "子",
+        "water": true
+      },
+      "formalControl": {
+        "yearGround": "巳",
+        "yearSky": "酉",
+        "water": false
+      },
+      "initialThreat": true
+    }
+  ],
+  "assertions": [
+    "explicit_roles_match",
+    "same_unordered_elements",
+    "opposite_war",
+    "twentyfive_abstract_pairs",
+    "five_inner",
+    "five_reverse_outer",
+    "frozen_positive_eight",
+    "four_distinct_contexts",
+    "fixed_context_threat",
+    "positive_water",
+    "control_metal_no_water",
+    "transmission_frozen_exists",
+    "same_fixed_projection_different_gate",
+    "year_address_different"
+  ]
+}
