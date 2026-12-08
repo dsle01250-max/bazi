@@ -1,0 +1,782 @@
+{
+  "scope": "Named transmission/officer pairs only. No four-lesson selection or historical astronomical assignment.",
+  "direction_half": "亥子丑寅卯辰",
+  "main_count": 5,
+  "main_pair_count": 13,
+  "earth_matches": 5,
+  "sky_only_rejected": [
+    "V01-15",
+    "V03-40",
+    "V03-41",
+    "V03-43"
+  ],
+  "examples": [
+    {
+      "id": "V01-15",
+      "page": "p028:L",
+      "day": "乙酉",
+      "hour": "未",
+      "offset": 4,
+      "expected": [
+        [
+          "申",
+          "勾陳"
+        ]
+      ],
+      "candidates": [
+        {
+          "light": "day",
+          "noble_sky": "子",
+          "noble_earth": "申",
+          "step": 1,
+          "labels": [
+            "太常"
+          ],
+          "matches": false
+        },
+        {
+          "light": "day",
+          "noble_sky": "子",
+          "noble_earth": "申",
+          "step": -1,
+          "labels": [
+            "勾陳"
+          ],
+          "matches": true
+        },
+        {
+          "light": "night",
+          "noble_sky": "申",
+          "noble_earth": "辰",
+          "step": 1,
+          "labels": [
+            "天乙"
+          ],
+          "matches": false
+        },
+        {
+          "light": "night",
+          "noble_sky": "申",
+          "noble_earth": "辰",
+          "step": -1,
+          "labels": [
+            "天乙"
+          ],
+          "matches": false
+        }
+      ],
+      "free_matches": [
+        {
+          "light": "day",
+          "noble_sky": "子",
+          "noble_earth": "申",
+          "step": -1,
+          "labels": [
+            "勾陳"
+          ],
+          "matches": true
+        }
+      ],
+      "earth_half_matches": [
+        {
+          "light": "day",
+          "noble_sky": "子",
+          "noble_earth": "申",
+          "step": -1,
+          "labels": [
+            "勾陳"
+          ],
+          "matches": true
+        }
+      ],
+      "sky_half_matches": [],
+      "transmitted_sky_home_earth": [
+        [
+          "申",
+          "辰",
+          "辰"
+        ]
+      ]
+    },
+    {
+      "id": "V03-40",
+      "page": "p070:L–p071:R",
+      "day": "丙申",
+      "hour": "午",
+      "offset": 5,
+      "expected": [
+        [
+          "卯",
+          "太常"
+        ],
+        [
+          "申",
+          "六合"
+        ],
+        [
+          "丑",
+          "太陰"
+        ]
+      ],
+      "candidates": [
+        {
+          "light": "day",
+          "noble_sky": "亥",
+          "noble_earth": "午",
+          "step": 1,
+          "labels": [
+            "勾陳",
+            "玄武",
+            "朱雀"
+          ],
+          "matches": false
+        },
+        {
+          "light": "day",
+          "noble_sky": "亥",
+          "noble_earth": "午",
+          "step": -1,
+          "labels": [
+            "太常",
+            "六合",
+            "太陰"
+          ],
+          "matches": true
+        },
+        {
+          "light": "night",
+          "noble_sky": "酉",
+          "noble_earth": "辰",
+          "step": 1,
+          "labels": [
+            "天空",
+            "天后",
+            "勾陳"
+          ],
+          "matches": false
+        },
+        {
+          "light": "night",
+          "noble_sky": "酉",
+          "noble_earth": "辰",
+          "step": -1,
+          "labels": [
+            "天空",
+            "螣蛇",
+            "太常"
+          ],
+          "matches": false
+        }
+      ],
+      "free_matches": [
+        {
+          "light": "day",
+          "noble_sky": "亥",
+          "noble_earth": "午",
+          "step": -1,
+          "labels": [
+            "太常",
+            "六合",
+            "太陰"
+          ],
+          "matches": true
+        }
+      ],
+      "earth_half_matches": [
+        {
+          "light": "day",
+          "noble_sky": "亥",
+          "noble_earth": "午",
+          "step": -1,
+          "labels": [
+            "太常",
+            "六合",
+            "太陰"
+          ],
+          "matches": true
+        }
+      ],
+      "sky_half_matches": [],
+      "transmitted_sky_home_earth": [
+        [
+          "卯",
+          "未",
+          "戌"
+        ],
+        [
+          "申",
+          "卯",
+          "卯"
+        ],
+        [
+          "丑",
+          "酉",
+          "申"
+        ]
+      ]
+    },
+    {
+      "id": "V03-41",
+      "page": "p071:L–p072:R",
+      "day": "甲辰",
+      "hour": "午",
+      "offset": 3,
+      "expected": [
+        [
+          "申",
+          "青龍"
+        ],
+        [
+          "亥",
+          "朱雀"
+        ],
+        [
+          "寅",
+          "天后"
+        ]
+      ],
+      "candidates": [
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "戌",
+          "step": 1,
+          "labels": [
+            "白虎",
+            "太陰",
+            "螣蛇"
+          ],
+          "matches": false
+        },
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "戌",
+          "step": -1,
+          "labels": [
+            "青龍",
+            "朱雀",
+            "天后"
+          ],
+          "matches": true
+        },
+        {
+          "light": "night",
+          "noble_sky": "未",
+          "noble_earth": "辰",
+          "step": 1,
+          "labels": [
+            "螣蛇",
+            "勾陳",
+            "白虎"
+          ],
+          "matches": false
+        },
+        {
+          "light": "night",
+          "noble_sky": "未",
+          "noble_earth": "辰",
+          "step": -1,
+          "labels": [
+            "天后",
+            "太常",
+            "青龍"
+          ],
+          "matches": false
+        }
+      ],
+      "free_matches": [
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "戌",
+          "step": -1,
+          "labels": [
+            "青龍",
+            "朱雀",
+            "天后"
+          ],
+          "matches": true
+        }
+      ],
+      "earth_half_matches": [
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "戌",
+          "step": -1,
+          "labels": [
+            "青龍",
+            "朱雀",
+            "天后"
+          ],
+          "matches": true
+        }
+      ],
+      "sky_half_matches": [],
+      "transmitted_sky_home_earth": [
+        [
+          "申",
+          "寅",
+          "巳"
+        ],
+        [
+          "亥",
+          "午",
+          "申"
+        ],
+        [
+          "寅",
+          "子",
+          "亥"
+        ]
+      ]
+    },
+    {
+      "id": "V03-43",
+      "page": "p073:L–p074:R",
+      "day": "辛酉",
+      "hour": "卯",
+      "offset": 5,
+      "expected": [
+        [
+          "未",
+          "螣蛇"
+        ],
+        [
+          "子",
+          "天空"
+        ],
+        [
+          "巳",
+          "天后"
+        ]
+      ],
+      "candidates": [
+        {
+          "light": "day",
+          "noble_sky": "午",
+          "noble_earth": "丑",
+          "step": 1,
+          "labels": [
+            "螣蛇",
+            "天空",
+            "天后"
+          ],
+          "matches": true
+        },
+        {
+          "light": "day",
+          "noble_sky": "午",
+          "noble_earth": "丑",
+          "step": -1,
+          "labels": [
+            "天后",
+            "天空",
+            "螣蛇"
+          ],
+          "matches": false
+        },
+        {
+          "light": "night",
+          "noble_sky": "寅",
+          "noble_earth": "酉",
+          "step": 1,
+          "labels": [
+            "青龍",
+            "太陰",
+            "六合"
+          ],
+          "matches": false
+        },
+        {
+          "light": "night",
+          "noble_sky": "寅",
+          "noble_earth": "酉",
+          "step": -1,
+          "labels": [
+            "白虎",
+            "朱雀",
+            "玄武"
+          ],
+          "matches": false
+        }
+      ],
+      "free_matches": [
+        {
+          "light": "day",
+          "noble_sky": "午",
+          "noble_earth": "丑",
+          "step": 1,
+          "labels": [
+            "螣蛇",
+            "天空",
+            "天后"
+          ],
+          "matches": true
+        }
+      ],
+      "earth_half_matches": [
+        {
+          "light": "day",
+          "noble_sky": "午",
+          "noble_earth": "丑",
+          "step": 1,
+          "labels": [
+            "螣蛇",
+            "天空",
+            "天后"
+          ],
+          "matches": true
+        }
+      ],
+      "sky_half_matches": [],
+      "transmitted_sky_home_earth": [
+        [
+          "未",
+          "巳",
+          "寅"
+        ],
+        [
+          "子",
+          "戌",
+          "未"
+        ],
+        [
+          "巳",
+          "子",
+          "子"
+        ]
+      ]
+    },
+    {
+      "id": "V03-44",
+      "page": "p075:R–L",
+      "day": "甲戌",
+      "hour": "寅",
+      "offset": 9,
+      "expected": [
+        [
+          "申",
+          "白虎"
+        ],
+        [
+          "巳",
+          "勾陳"
+        ],
+        [
+          "寅",
+          "螣蛇"
+        ]
+      ],
+      "candidates": [
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "辰",
+          "step": 1,
+          "labels": [
+            "白虎",
+            "勾陳",
+            "螣蛇"
+          ],
+          "matches": true
+        },
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "辰",
+          "step": -1,
+          "labels": [
+            "青龍",
+            "太常",
+            "天后"
+          ],
+          "matches": false
+        },
+        {
+          "light": "night",
+          "noble_sky": "未",
+          "noble_earth": "戌",
+          "step": 1,
+          "labels": [
+            "螣蛇",
+            "太陰",
+            "白虎"
+          ],
+          "matches": false
+        },
+        {
+          "light": "night",
+          "noble_sky": "未",
+          "noble_earth": "戌",
+          "step": -1,
+          "labels": [
+            "天后",
+            "朱雀",
+            "青龍"
+          ],
+          "matches": false
+        }
+      ],
+      "free_matches": [
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "辰",
+          "step": 1,
+          "labels": [
+            "白虎",
+            "勾陳",
+            "螣蛇"
+          ],
+          "matches": true
+        }
+      ],
+      "earth_half_matches": [
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "辰",
+          "step": 1,
+          "labels": [
+            "白虎",
+            "勾陳",
+            "螣蛇"
+          ],
+          "matches": true
+        }
+      ],
+      "sky_half_matches": [
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "辰",
+          "step": 1,
+          "labels": [
+            "白虎",
+            "勾陳",
+            "螣蛇"
+          ],
+          "matches": true
+        }
+      ],
+      "transmitted_sky_home_earth": [
+        [
+          "申",
+          "申",
+          "亥"
+        ],
+        [
+          "巳",
+          "辰",
+          "申"
+        ],
+        [
+          "寅",
+          "巳",
+          "巳"
+        ]
+      ]
+    }
+  ],
+  "separate_reading_not_counted": {
+    "id": "V03-42",
+    "page": "p072:L–p073:R",
+    "day": "甲戌",
+    "hour": "辰",
+    "offset": 1,
+    "expected": [
+      [
+        "辰",
+        "六合"
+      ],
+      [
+        "巳",
+        "勾陳"
+      ],
+      [
+        "午",
+        "青龍"
+      ]
+    ],
+    "candidates": [
+      {
+        "light": "day",
+        "noble_sky": "丑",
+        "noble_earth": "子",
+        "step": 1,
+        "labels": [
+          "六合",
+          "勾陳",
+          "青龍"
+        ],
+        "matches": true
+      },
+      {
+        "light": "day",
+        "noble_sky": "丑",
+        "noble_earth": "子",
+        "step": -1,
+        "labels": [
+          "玄武",
+          "太常",
+          "白虎"
+        ],
+        "matches": false
+      },
+      {
+        "light": "night",
+        "noble_sky": "未",
+        "noble_earth": "午",
+        "step": 1,
+        "labels": [
+          "玄武",
+          "太陰",
+          "天后"
+        ],
+        "matches": false
+      },
+      {
+        "light": "night",
+        "noble_sky": "未",
+        "noble_earth": "午",
+        "step": -1,
+        "labels": [
+          "六合",
+          "朱雀",
+          "螣蛇"
+        ],
+        "matches": false
+      }
+    ],
+    "free_matches": [
+      {
+        "light": "day",
+        "noble_sky": "丑",
+        "noble_earth": "子",
+        "step": 1,
+        "labels": [
+          "六合",
+          "勾陳",
+          "青龍"
+        ],
+        "matches": true
+      }
+    ],
+    "earth_half_matches": [
+      {
+        "light": "day",
+        "noble_sky": "丑",
+        "noble_earth": "子",
+        "step": 1,
+        "labels": [
+          "六合",
+          "勾陳",
+          "青龍"
+        ],
+        "matches": true
+      }
+    ],
+    "sky_half_matches": [
+      {
+        "light": "day",
+        "noble_sky": "丑",
+        "noble_earth": "子",
+        "step": 1,
+        "labels": [
+          "六合",
+          "勾陳",
+          "青龍"
+        ],
+        "matches": true
+      }
+    ],
+    "transmitted_sky_home_earth": [
+      [
+        "辰",
+        "卯",
+        "卯"
+      ],
+      [
+        "巳",
+        "辰",
+        "辰"
+      ],
+      [
+        "午",
+        "寅",
+        "巳"
+      ]
+    ],
+    "raw_pair_offsets": [
+      [
+        "辰",
+        "寅",
+        2
+      ],
+      [
+        "亥",
+        "戌",
+        1
+      ],
+      [
+        "卯",
+        "申",
+        7
+      ],
+      [
+        "辰",
+        "卯",
+        1
+      ],
+      [
+        "亥",
+        "戌",
+        1
+      ],
+      [
+        "子",
+        "亥",
+        1
+      ]
+    ]
+  },
+  "conditional_v03_44_clock": {
+    "yin_half_open": [
+      1000,
+      1500
+    ],
+    "sample_term_projections": [
+      {
+        "term": "立春",
+        "sunrise": 1712,
+        "dawn": 1562,
+        "yin_overlap_with_day_by_dawn": 0,
+        "yin_overlap_with_day_by_sunrise": 0
+      },
+      {
+        "term": "雨水",
+        "sunrise": 1650,
+        "dawn": 1500,
+        "yin_overlap_with_day_by_dawn": 0,
+        "yin_overlap_with_day_by_sunrise": 0
+      },
+      {
+        "term": "惊蛰",
+        "sunrise": 1577,
+        "dawn": 1427,
+        "yin_overlap_with_day_by_dawn": 73,
+        "yin_overlap_with_day_by_sunrise": 0
+      },
+      {
+        "term": "春分",
+        "sunrise": 1500,
+        "dawn": 1350,
+        "yin_overlap_with_day_by_dawn": 150,
+        "yin_overlap_with_day_by_sunrise": 0
+      }
+    ],
+    "assumptions": "V02-B equal hour 500 and zheng-to-next-zheng window. No term/date assigned to the example."
+  }
+}

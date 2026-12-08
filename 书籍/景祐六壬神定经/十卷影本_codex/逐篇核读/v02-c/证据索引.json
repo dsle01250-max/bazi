@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "batch": "SJ-V02-C",
+  "date": "2026-12-08",
+  "signed_by": "Codex",
+  "base_commit": "a9f5d0c5c2bd8516bc4ce3d1db0ecc31b25d8ed8",
+  "observed_upstream_commit": "2ad790a089ff15ac1ecb7f46008308d011de9203",
+  "read_scope": {
+    "start": "ms-29fc7660:p050:R 釋天乙第二十八",
+    "end": "ms-29fc7660:p054:L 釋造式第三十之前",
+    "chapters_read": 2,
+    "pdf_pages_touched_in_continuous_span": 5,
+    "continuous_chapters_cumulative": 29,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative": 49,
+    "pdf_pages_exhaustively_collated": 0,
+    "other_windows": ["p028:L reused from SJ-V01-F", "p070:L–p075:L 卷三取将例窗"],
+    "next": "p054:L 釋造式第三十，接釋用式第三十一"
+  },
+  "sections": [
+    {"id":"SJ-V02-28","title":"釋天乙","manuscript":"p050:R–L","print":"p034","typed":"p010:l032–036","roles":["日干+旦暮选择天盘贵神","背天门向地户的定向语句","天乙星象来源的自述"],"named_citations":["司馬遷《天官書》"]},
+    {"id":"SJ-V02-29","title":"釋天官","manuscript":"p050:L–p054:L","print":"p035–036","typed":"p010:l037–p011:l027","roles":["以中前后枚举天官","官职和固定家位","天官角色及旺相休囚死条件化判断"]}
+  ],
+  "references": {
+    "previous_clock": "书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-b/证据索引.json",
+    "previous_direction_controls": ["GZ474", "GZ885", "GZ886"],
+    "wu_jing_electronic": "https://www.chinese-classics.org/read/masters/wu-jing-zong-yao/045/0001",
+    "wu_jing_electronic_position": "六壬占法〈求天乙十二將〉 L48–53，星隱為晝、星出為夜；平行材料 PNG 原页本轮未核"
+  },
+  "variants": [
+    {"id":"SJ-V02-C01","where":"ms p050:R / print p034","manuscript":"紫微宮門外右星南","print":"紫微宮門右星南","note":"星象说明有无「外」；均非运算的即时天球坐标"},
+    {"id":"SJ-V02-C02","where":"ms p051:R / print p035 / typed p010","manuscript":"前二朱雀，天乙羽林將軍","print":"羽林將軍","typed":"羽林軍","note":"官名不参与布列距离，原字保留"},
+    {"id":"SJ-V02-C04","where":"ms p072:L–p073:R","manuscript":"散文天罡加寅；明列第一課卯申、二課辰卯、三課亥戌、四課子亥；三传辰六合、巳勾陳、午青龍","note":"正文、课列并非单一匀转全合。隔离于主检验，只重放已明写的三传所配天官，不据模型改字"},
+    {"id":"SJ-V02-C05","where":"ms p054:R / print p036","manuscript":"直司","print":"司直","note":"天空官名有两读，前后位次及本家不受影响"}
+  ],
+  "grouped_noble_anchors": [
+    ["甲戊庚","大吉","丑","小吉","未"],["乙己","神后","子","傳送","申"],
+    ["丙丁","登明","亥","從魁","酉"],["壬癸","太乙","巳","太衝","卯"],["辛","勝光","午","功曹","寅"]
+  ],
+  "officers": [
+    {"offset":0,"name":"天乙","home":"己丑","element":"土","page":"p050:L","office":"帝王之象"},
+    {"offset":1,"name":"螣蛇","home":"丁巳","element":"火","page":"p051:R","office":"奉車都尉"},
+    {"offset":2,"name":"朱雀","home":"丙午","element":"火","page":"p051:R–L","office":"羽林將軍"},
+    {"offset":3,"name":"六合","home":"乙卯","element":"木","page":"p051:L","office":"光祿大夫"},
+    {"offset":4,"name":"勾陳","home":"戊辰","element":"土","page":"p052:R","office":"大將軍"},
+    {"offset":5,"name":"青龍","home":"甲寅","element":"木","page":"p052:R–L","office":"丞相"},
+    {"offset":-1,"name":"天后","home":"壬子","element":"水","page":"p052:L","office":"後宮…女〔中間字覆核〕"},
+    {"offset":-2,"name":"太陰","home":"辛酉","element":"金","page":"p053:R","office":"御史中丞"},
+    {"offset":-3,"name":"玄武","home":"癸亥","element":"水","page":"p053:R–L","office":"後將軍"},
+    {"offset":-4,"name":"太常","home":"己未","element":"土","page":"p053:L–p054:R","office":"太常卿"},
+    {"offset":-5,"name":"白虎","home":"庚申","element":"金","page":"p054:R","office":"廷尉"},
+    {"offset":-6,"name":"天空","home":"戊戌","element":"土","page":"p054:R–L","office":"直司〔印作司直〕"}
+  ],
+  "examples": [
+    {"id":"V01-15","page":"p028:L","day":"乙酉","month":1,"general":"亥","hour":"未","anchor_read":["子","申"],"transmission_labels":[["申","勾陳"]],"note":"V01-F 已复装四课；不计为新全盘。"},
+    {"id":"V03-40","page":"p070:L–p071:R","day":"丙申","month":1,"general":"亥","hour":"午","transmission_labels":[["卯","太常"],["申","六合"],["丑","太陰"]]},
+    {"id":"V03-41","page":"p071:L–p072:R","day":"甲辰","month":3,"general":"酉","hour":"午","transmission_labels":[["申","青龍"],["亥","朱雀"],["寅","天后"]]},
+    {"id":"V03-43","page":"p073:L–p074:R","day":"辛酉","month":4,"general":"申","hour":"卯","transmission_labels":[["未","螣蛇"],["子","天空"],["巳","天后"]],"note":"仅标卯时；不是具刻分的昏晓边界例。"},
+    {"id":"V03-44","page":"p075:R–L","day":"甲戌","month":1,"general":"亥","hour":"寅","transmission_labels":[["申","白虎"],["巳","勾陳"],["寅","螣蛇"]],"note":"只写正月、甲戌、寅时；不据此反拟日期、地点或刻分。"}
+  ],
+  "separate_reading": {"id":"V03-42","page":"p072:L–p073:R","day":"甲戌","month":7,"general":"巳","hour":"辰",
+    "transmission_labels":[["辰","六合"],["巳","勾陳"],["午","青龍"]],
+    "raw_pairs":[["辰","寅"],["亥","戌"],["卯","申"],["辰","卯"],["亥","戌"],["子","亥"]]}
+}
