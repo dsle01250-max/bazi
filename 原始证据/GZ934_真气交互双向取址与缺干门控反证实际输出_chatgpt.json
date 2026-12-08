@@ -1,0 +1,843 @@
+{
+  "scope": "Two textual four-pillar examples, five frozen source pairs, no re-enumeration of 3600; legal stem constraints only, not historical dates; absent gate borrowed from missing-stem rules; edges are directed symbolic reads not predictions.",
+  "pairCases": [
+    {
+      "a": "辛亥",
+      "b": "丁巳",
+      "left": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      },
+      "right": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      }
+    },
+    {
+      "a": "丁巳",
+      "b": "癸亥",
+      "left": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      },
+      "right": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      }
+    },
+    {
+      "a": "戊午",
+      "b": "壬子",
+      "left": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      },
+      "right": {
+        "lu": true,
+        "proxy": false,
+        "member": true,
+        "direct": false
+      }
+    },
+    {
+      "a": "丙申",
+      "b": "乙酉",
+      "left": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      },
+      "right": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      }
+    },
+    {
+      "a": "庚寅",
+      "b": "己卯",
+      "left": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      },
+      "right": {
+        "lu": true,
+        "proxy": true,
+        "member": true,
+        "direct": false
+      }
+    }
+  ],
+  "counts": {
+    "lu": 5,
+    "proxy": 4,
+    "member": 5,
+    "direct": 0
+  },
+  "examples": [
+    {
+      "ps": [
+        "戊戌",
+        "癸亥",
+        "丁巳",
+        "辛亥"
+      ],
+      "legal": true,
+      "lu": {
+        "edges": [
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "癸",
+            "partner": "戊",
+            "element": "火"
+          },
+          {
+            "i": 2,
+            "j": 1,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "stem": "辛",
+            "partner": "丙",
+            "element": "水"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "癸",
+            "partner": "戊",
+            "element": "火"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          }
+        ],
+        "nodes": [
+          1,
+          2,
+          3
+        ],
+        "labels": [
+          "火",
+          "木",
+          "水"
+        ],
+        "isolated": [
+          0
+        ],
+        "typePairs": [
+          "丁巳 / 癸亥",
+          "丁巳 / 辛亥"
+        ]
+      },
+      "proxy": {
+        "edges": [
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "癸",
+            "partner": "戊",
+            "element": "火"
+          },
+          {
+            "i": 2,
+            "j": 1,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "stem": "辛",
+            "partner": "丙",
+            "element": "水"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "癸",
+            "partner": "戊",
+            "element": "火"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          }
+        ],
+        "nodes": [
+          1,
+          2,
+          3
+        ],
+        "labels": [
+          "火",
+          "木",
+          "水"
+        ],
+        "isolated": [
+          0
+        ],
+        "typePairs": [
+          "丁巳 / 癸亥",
+          "丁巳 / 辛亥"
+        ]
+      },
+      "member": {
+        "edges": [
+          {
+            "i": 1,
+            "j": 0,
+            "stem": "癸",
+            "partner": "戊",
+            "element": "火"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "癸",
+            "partner": "戊",
+            "element": "火"
+          },
+          {
+            "i": 2,
+            "j": 1,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "stem": "辛",
+            "partner": "丙",
+            "element": "水"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "癸",
+            "partner": "戊",
+            "element": "火"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          }
+        ],
+        "nodes": [
+          1,
+          2,
+          3
+        ],
+        "labels": [
+          "火",
+          "木",
+          "水"
+        ],
+        "isolated": [
+          0
+        ],
+        "typePairs": [
+          "丁巳 / 癸亥",
+          "丁巳 / 辛亥"
+        ]
+      },
+      "strictMissing": {
+        "edges": [
+          {
+            "i": 2,
+            "j": 1,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "stem": "辛",
+            "partner": "丙",
+            "element": "水"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "丁",
+            "partner": "壬",
+            "element": "木"
+          }
+        ],
+        "nodes": [
+          2,
+          3
+        ],
+        "labels": [
+          "木",
+          "水"
+        ],
+        "isolated": [
+          0,
+          1
+        ],
+        "typePairs": [
+          "丁巳 / 辛亥"
+        ]
+      },
+      "direct": {
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "戊",
+            "partner": "癸",
+            "element": "火"
+          },
+          {
+            "i": 1,
+            "j": 0,
+            "stem": "癸",
+            "partner": "戊",
+            "element": "火"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "戊",
+            "partner": "癸",
+            "element": "火"
+          }
+        ],
+        "nodes": [
+          0,
+          1
+        ],
+        "labels": [
+          "火"
+        ],
+        "isolated": [
+          2,
+          3
+        ],
+        "typePairs": [
+          "戊戌 / 癸亥"
+        ]
+      }
+    },
+    {
+      "ps": [
+        "庚寅",
+        "己卯",
+        "庚寅",
+        "己卯"
+      ],
+      "legal": true,
+      "lu": {
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 1,
+            "j": 0,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 2,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 3,
+            "j": 0,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "labels": [
+          "金",
+          "土"
+        ],
+        "isolated": [],
+        "typePairs": [
+          "己卯 / 庚寅"
+        ]
+      },
+      "proxy": {
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 1,
+            "j": 0,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 2,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 3,
+            "j": 0,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "labels": [
+          "金",
+          "土"
+        ],
+        "isolated": [],
+        "typePairs": [
+          "己卯 / 庚寅"
+        ]
+      },
+      "member": {
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 1,
+            "j": 0,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 2,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 3,
+            "j": 0,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "labels": [
+          "金",
+          "土"
+        ],
+        "isolated": [],
+        "typePairs": [
+          "己卯 / 庚寅"
+        ]
+      },
+      "strictMissing": {
+        "edges": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 1,
+            "j": 0,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 2,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 3,
+            "j": 0,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          }
+        ],
+        "mutual": [
+          {
+            "i": 0,
+            "j": 1,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "stem": "己",
+            "partner": "甲",
+            "element": "土"
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "stem": "庚",
+            "partner": "乙",
+            "element": "金"
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "labels": [
+          "金",
+          "土"
+        ],
+        "isolated": [],
+        "typePairs": [
+          "己卯 / 庚寅"
+        ]
+      },
+      "direct": {
+        "edges": [],
+        "mutual": [],
+        "nodes": [],
+        "labels": [],
+        "isolated": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "typePairs": []
+      }
+    }
+  ],
+  "checks": {
+    "reuse": true,
+    "lu5": true,
+    "proxy4": true,
+    "member5": true,
+    "direct0": true,
+    "first": true,
+    "second": true,
+    "scope": true,
+    "legal": true
+  }
+}
