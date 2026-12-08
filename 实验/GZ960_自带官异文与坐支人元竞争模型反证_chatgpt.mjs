@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+function study(old,proxy,t,stage,n){
+const G="甲乙丙丁戊己庚辛壬癸",E="木火土金水",m=(x,k)=>(x%k+k)%k,k=(a,b)=>m(E.indexOf(b)-E.indexOf(a),5)===2,T=new Map(t.self.map(x=>[x.s,x])),N=new Map(n.rows.map(x=>[x.pillar,x.nayin])),S=new Map(stage.rows.filter(x=>x.yes).map(x=>[x.p,x.s]));
+const row=x=>{const p=x.p,h=T.get(p[0]),H=proxy.rows.filter(y=>y.hidden.includes(p[1])).map(y=>y.missing),filter=f=>H.filter(y=>f(T.get(y),y));return {...x,nayin:N.get(p),selfStage:S.get(p)||null,hidden:H,ordinaryControl:filter(y=>k(y.ordinary,h.ordinary)),ordinaryOfficer:filter((y,s)=>k(y.ordinary,h.ordinary)&&G.indexOf(s)%2!==G.indexOf(p[0])%2),trueToTrue:filter(y=>k(y.hua,h.hua)),trueToNayin:filter(y=>k(y.hua,N.get(p))),hiddenPartner:H.includes(h.c)}};
+const selected=old.projection.filter(x=>x.a!==x.b||["壬申","癸酉"].includes(x.p)).map(row);
+const sword=["壬申","癸酉"].map(p=>selected.find(x=>x.p===p)),overlap=stage.actual.map(([s,list])=>({s,rows:list.split(" ").map(p=>old.projection.find(x=>x.p===p))})).map(x=>({...x,counts:{A:x.rows.filter(y=>y.a).length,B:x.rows.filter(y=>y.b).length,both:x.rows.filter(y=>y.a&&y.b).length}}));
+const checks=[selected.length===16,sword[0].selfStage==="临官"&&sword[1].selfStage==="旺",sword[0].ordinaryControl.join("")==="戊"&&sword[1].ordinaryControl.length===0,sword.every(x=>x.ordinaryOfficer.length===0),sword[0].trueToTrue.includes("庚")&&sword[1].trueToTrue.includes("辛"),sword[0].trueToNayin.includes("戊")&&sword[1].trueToNayin.length===0,sword.every(x=>!x.hiddenPartner),overlap.find(x=>x.s==="旺").counts.both===1,overlap.find(x=>x.s==="旺").counts.A===1,overlap.find(x=>x.s==="旺").counts.B===1,overlap.find(x=>x.s==="临官").rows.some(x=>x.p==="庚寅"&&x.a&&!x.b),overlap.find(x=>x.s==="死").rows.some(x=>x.p==="甲子"&&!x.a&&x.b)];
+if(checks.some(x=>!x))throw Error(JSON.stringify({checks,sword,overlap}));
+return {scope:"Reuse GZ959 14 discriminators, GZ636 named stage data, GZ933 static hidden members; no universal activation, no historical independent self-officer labels. Unlisted stage null not absence of stage.",selected,sword,overlap,assertions:checks.length};
+}
+const [old,proxy,t,stage,n]=["原始证据/GZ959_羊刃主客取址与成器纳音自带官竞争解释实际输出_chatgpt.json","原始证据/GZ933_五合缺干支代与真五行多角色实际输出_chatgpt.json","实验/GZ207_真五行交互实际输出_chatgpt.json","原始证据/GZ636_五行精纪正反五行状态实际输出_chatgpt.json","原始证据/GZ619_胎月日时六合与991历日实际输出_chatgpt.json"].map(p=>JSON.parse(readFileSync(p,'utf8')));
+console.log(JSON.stringify(study(old,proxy,t,stage,n),null,2));
