@@ -1,0 +1,2596 @@
+{
+  "round": "GZ970",
+  "scope": "Frozen GZ754 memberships, GZ743 actual sorted base-block addresses; conditional lifts of fifth index, not native sound lengths or dated calendar. Final edges mathematically closed.",
+  "checks": [
+    "two native yin-yang partitions cross 4/2/2/4",
+    "no rotation or reflection identifies the two partitions",
+    "track-parity-season gives 12 unique branch addresses",
+    "track-half-parity alone gives eight addresses",
+    "track constant and direction determined by stage middle flip",
+    "both spouses move +1 season phase on each interleaved edge",
+    "male-only moves -1 season phase",
+    "GZ757 matrix coordinates from stage and group",
+    "both conditional fifth-index lifts are bijective",
+    "two lifts preserve ideal 12-branch quotient",
+    "spouse and birth lifts differ at spouse only",
+    "actual Jingfang sorted base blocks match 53/60 under each lift",
+    "seven mismatches are final generation indices 53..59",
+    "two lifts differ for at least one address"
+  ],
+  "summary": {
+    "cross": [
+      [
+        4,
+        2
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "dihedralMax": 8,
+    "fullAddressKeys": 12,
+    "partialAddressKeys": 8,
+    "sameLift": 12,
+    "actualMatches": {
+      "plus": 53,
+      "minus": 53
+    },
+    "unwrappedPerRole": {
+      "plus": 24,
+      "minus": -12
+    },
+    "unwrappedPerTrack": {
+      "plus": 120,
+      "minus": -60
+    },
+    "seamDiff": [
+      {
+        "g": 53,
+        "name": "色育",
+        "ideal": 11,
+        "actual": 0
+      },
+      {
+        "g": 54,
+        "name": "謙待",
+        "ideal": 6,
+        "actual": 7
+      },
+      {
+        "g": 55,
+        "name": "未知",
+        "ideal": 1,
+        "actual": 2
+      },
+      {
+        "g": 56,
+        "name": "白呂",
+        "ideal": 8,
+        "actual": 9
+      },
+      {
+        "g": 57,
+        "name": "南授",
+        "ideal": 3,
+        "actual": 4
+      },
+      {
+        "g": 58,
+        "name": "分烏",
+        "ideal": 10,
+        "actual": 11
+      },
+      {
+        "g": 59,
+        "name": "南事",
+        "ideal": 5,
+        "actual": 6
+      }
+    ]
+  },
+  "branchRows": [
+    {
+      "b": 0,
+      "branch": "子",
+      "track": 0,
+      "half": 0,
+      "parity": 0,
+      "season": "仲"
+    },
+    {
+      "b": 1,
+      "branch": "丑",
+      "track": 0,
+      "half": 0,
+      "parity": 1,
+      "season": "季"
+    },
+    {
+      "b": 2,
+      "branch": "寅",
+      "track": 1,
+      "half": 0,
+      "parity": 0,
+      "season": "孟"
+    },
+    {
+      "b": 3,
+      "branch": "卯",
+      "track": 1,
+      "half": 0,
+      "parity": 1,
+      "season": "仲"
+    },
+    {
+      "b": 4,
+      "branch": "辰",
+      "track": 0,
+      "half": 0,
+      "parity": 0,
+      "season": "季"
+    },
+    {
+      "b": 5,
+      "branch": "巳",
+      "track": 0,
+      "half": 0,
+      "parity": 1,
+      "season": "孟"
+    },
+    {
+      "b": 6,
+      "branch": "午",
+      "track": 1,
+      "half": 1,
+      "parity": 0,
+      "season": "仲"
+    },
+    {
+      "b": 7,
+      "branch": "未",
+      "track": 1,
+      "half": 1,
+      "parity": 1,
+      "season": "季"
+    },
+    {
+      "b": 8,
+      "branch": "申",
+      "track": 0,
+      "half": 1,
+      "parity": 0,
+      "season": "孟"
+    },
+    {
+      "b": 9,
+      "branch": "酉",
+      "track": 0,
+      "half": 1,
+      "parity": 1,
+      "season": "仲"
+    },
+    {
+      "b": 10,
+      "branch": "戌",
+      "track": 1,
+      "half": 1,
+      "parity": 0,
+      "season": "季"
+    },
+    {
+      "b": 11,
+      "branch": "亥",
+      "track": 1,
+      "half": 1,
+      "parity": 1,
+      "season": "孟"
+    }
+  ],
+  "dihedral": [
+    {
+      "dir": 1,
+      "shift": 0,
+      "same": 8
+    },
+    {
+      "dir": 1,
+      "shift": 1,
+      "same": 6
+    },
+    {
+      "dir": 1,
+      "shift": 2,
+      "same": 4
+    },
+    {
+      "dir": 1,
+      "shift": 3,
+      "same": 6
+    },
+    {
+      "dir": 1,
+      "shift": 4,
+      "same": 8
+    },
+    {
+      "dir": 1,
+      "shift": 5,
+      "same": 6
+    },
+    {
+      "dir": 1,
+      "shift": 6,
+      "same": 4
+    },
+    {
+      "dir": 1,
+      "shift": 7,
+      "same": 6
+    },
+    {
+      "dir": 1,
+      "shift": 8,
+      "same": 8
+    },
+    {
+      "dir": 1,
+      "shift": 9,
+      "same": 6
+    },
+    {
+      "dir": 1,
+      "shift": 10,
+      "same": 4
+    },
+    {
+      "dir": 1,
+      "shift": 11,
+      "same": 6
+    },
+    {
+      "dir": -1,
+      "shift": 0,
+      "same": 6
+    },
+    {
+      "dir": -1,
+      "shift": 1,
+      "same": 8
+    },
+    {
+      "dir": -1,
+      "shift": 2,
+      "same": 6
+    },
+    {
+      "dir": -1,
+      "shift": 3,
+      "same": 4
+    },
+    {
+      "dir": -1,
+      "shift": 4,
+      "same": 6
+    },
+    {
+      "dir": -1,
+      "shift": 5,
+      "same": 8
+    },
+    {
+      "dir": -1,
+      "shift": 6,
+      "same": 6
+    },
+    {
+      "dir": -1,
+      "shift": 7,
+      "same": 4
+    },
+    {
+      "dir": -1,
+      "shift": 8,
+      "same": 6
+    },
+    {
+      "dir": -1,
+      "shift": 9,
+      "same": 8
+    },
+    {
+      "dir": -1,
+      "shift": 10,
+      "same": 6
+    },
+    {
+      "dir": -1,
+      "shift": 11,
+      "same": 4
+    }
+  ],
+  "rows": [
+    {
+      "t": 0,
+      "j": 0,
+      "stage": 0,
+      "p": 0,
+      "k": 0,
+      "d": 0,
+      "b": 0,
+      "name": "甲子",
+      "element": "金",
+      "season": "仲",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 3,
+      "plus": {
+        "g": 0,
+        "pipe": "黃鐘",
+        "m": 0,
+        "same": true
+      },
+      "minus": {
+        "g": 0,
+        "pipe": "黃鐘",
+        "m": 0,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 0,
+      "stage": 0,
+      "p": 1,
+      "k": 0,
+      "d": 1,
+      "b": 1,
+      "name": "乙丑",
+      "element": "金",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 3,
+      "plus": {
+        "g": 7,
+        "pipe": "大呂",
+        "m": 1,
+        "same": true
+      },
+      "minus": {
+        "g": 55,
+        "pipe": "未知",
+        "m": 2,
+        "same": false
+      }
+    },
+    {
+      "t": 0,
+      "j": 0,
+      "stage": 1,
+      "p": 0,
+      "k": 1,
+      "d": 8,
+      "b": 8,
+      "name": "壬申",
+      "element": "金",
+      "season": "孟",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 3,
+      "plus": {
+        "g": 8,
+        "pipe": "夷則",
+        "m": 8,
+        "same": true
+      },
+      "minus": {
+        "g": 56,
+        "pipe": "白呂",
+        "m": 9,
+        "same": false
+      }
+    },
+    {
+      "t": 0,
+      "j": 0,
+      "stage": 1,
+      "p": 1,
+      "k": 1,
+      "d": 9,
+      "b": 9,
+      "name": "癸酉",
+      "element": "金",
+      "season": "仲",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 3,
+      "plus": {
+        "g": 15,
+        "pipe": "結躬",
+        "m": 9,
+        "same": true
+      },
+      "minus": {
+        "g": 51,
+        "pipe": "夷汗",
+        "m": 9,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 0,
+      "stage": 2,
+      "p": 0,
+      "k": 2,
+      "d": 16,
+      "b": 4,
+      "name": "庚辰",
+      "element": "金",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 3,
+      "plus": {
+        "g": 16,
+        "pipe": "變虞",
+        "m": 4,
+        "same": true
+      },
+      "minus": {
+        "g": 52,
+        "pipe": "依行",
+        "m": 4,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 0,
+      "stage": 2,
+      "p": 1,
+      "k": 2,
+      "d": 17,
+      "b": 5,
+      "name": "辛巳",
+      "element": "金",
+      "season": "孟",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 3,
+      "plus": {
+        "g": 23,
+        "pipe": "南中",
+        "m": 5,
+        "same": true
+      },
+      "minus": {
+        "g": 47,
+        "pipe": "物應",
+        "m": 5,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 1,
+      "stage": 0,
+      "p": 0,
+      "k": 3,
+      "d": 24,
+      "b": 0,
+      "name": "戊子",
+      "element": "火",
+      "season": "仲",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 0,
+      "plus": {
+        "g": 24,
+        "pipe": "丙盛",
+        "m": 0,
+        "same": true
+      },
+      "minus": {
+        "g": 48,
+        "pipe": "質末",
+        "m": 0,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 1,
+      "stage": 0,
+      "p": 1,
+      "k": 3,
+      "d": 25,
+      "b": 1,
+      "name": "己丑",
+      "element": "火",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 0,
+      "plus": {
+        "g": 31,
+        "pipe": "凌陰",
+        "m": 1,
+        "same": true
+      },
+      "minus": {
+        "g": 43,
+        "pipe": "少出",
+        "m": 1,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 1,
+      "stage": 1,
+      "p": 0,
+      "k": 4,
+      "d": 32,
+      "b": 8,
+      "name": "丙申",
+      "element": "火",
+      "season": "孟",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 0,
+      "plus": {
+        "g": 32,
+        "pipe": "去南",
+        "m": 8,
+        "same": true
+      },
+      "minus": {
+        "g": 44,
+        "pipe": "分積",
+        "m": 8,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 1,
+      "stage": 1,
+      "p": 1,
+      "k": 4,
+      "d": 33,
+      "b": 9,
+      "name": "丁酉",
+      "element": "火",
+      "season": "仲",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 0,
+      "plus": {
+        "g": 39,
+        "pipe": "未卯",
+        "m": 9,
+        "same": true
+      },
+      "minus": {
+        "g": 39,
+        "pipe": "未卯",
+        "m": 9,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 1,
+      "stage": 2,
+      "p": 0,
+      "k": 5,
+      "d": 40,
+      "b": 4,
+      "name": "甲辰",
+      "element": "火",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 0,
+      "plus": {
+        "g": 40,
+        "pipe": "形始",
+        "m": 4,
+        "same": true
+      },
+      "minus": {
+        "g": 40,
+        "pipe": "形始",
+        "m": 4,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 1,
+      "stage": 2,
+      "p": 1,
+      "k": 5,
+      "d": 41,
+      "b": 5,
+      "name": "乙巳",
+      "element": "火",
+      "season": "孟",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 0,
+      "plus": {
+        "g": 47,
+        "pipe": "物應",
+        "m": 5,
+        "same": true
+      },
+      "minus": {
+        "g": 35,
+        "pipe": "內負",
+        "m": 5,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 2,
+      "stage": 0,
+      "p": 0,
+      "k": 6,
+      "d": 48,
+      "b": 0,
+      "name": "壬子",
+      "element": "木",
+      "season": "仲",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 2,
+      "plus": {
+        "g": 48,
+        "pipe": "質末",
+        "m": 0,
+        "same": true
+      },
+      "minus": {
+        "g": 36,
+        "pipe": "分動",
+        "m": 0,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 2,
+      "stage": 0,
+      "p": 1,
+      "k": 6,
+      "d": 49,
+      "b": 1,
+      "name": "癸丑",
+      "element": "木",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 2,
+      "plus": {
+        "g": 55,
+        "pipe": "未知",
+        "m": 2,
+        "same": false
+      },
+      "minus": {
+        "g": 31,
+        "pipe": "凌陰",
+        "m": 1,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 2,
+      "stage": 1,
+      "p": 0,
+      "k": 7,
+      "d": 56,
+      "b": 8,
+      "name": "庚申",
+      "element": "木",
+      "season": "孟",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 2,
+      "plus": {
+        "g": 56,
+        "pipe": "白呂",
+        "m": 9,
+        "same": false
+      },
+      "minus": {
+        "g": 32,
+        "pipe": "去南",
+        "m": 8,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 2,
+      "stage": 1,
+      "p": 1,
+      "k": 7,
+      "d": 57,
+      "b": 9,
+      "name": "辛酉",
+      "element": "木",
+      "season": "仲",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 2,
+      "plus": {
+        "g": 3,
+        "pipe": "南呂",
+        "m": 9,
+        "same": true
+      },
+      "minus": {
+        "g": 27,
+        "pipe": "歸期",
+        "m": 9,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 2,
+      "stage": 2,
+      "p": 0,
+      "k": 8,
+      "d": 4,
+      "b": 4,
+      "name": "戊辰",
+      "element": "木",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 2,
+      "plus": {
+        "g": 4,
+        "pipe": "姑洗",
+        "m": 4,
+        "same": true
+      },
+      "minus": {
+        "g": 28,
+        "pipe": "路時",
+        "m": 4,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 2,
+      "stage": 2,
+      "p": 1,
+      "k": 8,
+      "d": 5,
+      "b": 5,
+      "name": "己巳",
+      "element": "木",
+      "season": "孟",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 2,
+      "plus": {
+        "g": 11,
+        "pipe": "中呂",
+        "m": 5,
+        "same": true
+      },
+      "minus": {
+        "g": 23,
+        "pipe": "南中",
+        "m": 5,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 3,
+      "stage": 0,
+      "p": 0,
+      "k": 9,
+      "d": 12,
+      "b": 0,
+      "name": "丙子",
+      "element": "水",
+      "season": "仲",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 4,
+      "plus": {
+        "g": 12,
+        "pipe": "執始",
+        "m": 0,
+        "same": true
+      },
+      "minus": {
+        "g": 24,
+        "pipe": "丙盛",
+        "m": 0,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 3,
+      "stage": 0,
+      "p": 1,
+      "k": 9,
+      "d": 13,
+      "b": 1,
+      "name": "丁丑",
+      "element": "水",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 4,
+      "plus": {
+        "g": 19,
+        "pipe": "分否",
+        "m": 1,
+        "same": true
+      },
+      "minus": {
+        "g": 19,
+        "pipe": "分否",
+        "m": 1,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 3,
+      "stage": 1,
+      "p": 0,
+      "k": 10,
+      "d": 20,
+      "b": 8,
+      "name": "甲申",
+      "element": "水",
+      "season": "孟",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 4,
+      "plus": {
+        "g": 20,
+        "pipe": "解形",
+        "m": 8,
+        "same": true
+      },
+      "minus": {
+        "g": 20,
+        "pipe": "解形",
+        "m": 8,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 3,
+      "stage": 1,
+      "p": 1,
+      "k": 10,
+      "d": 21,
+      "b": 9,
+      "name": "乙酉",
+      "element": "水",
+      "season": "仲",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 4,
+      "plus": {
+        "g": 27,
+        "pipe": "歸期",
+        "m": 9,
+        "same": true
+      },
+      "minus": {
+        "g": 15,
+        "pipe": "結躬",
+        "m": 9,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 3,
+      "stage": 2,
+      "p": 0,
+      "k": 11,
+      "d": 28,
+      "b": 4,
+      "name": "壬辰",
+      "element": "水",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 4,
+      "plus": {
+        "g": 28,
+        "pipe": "路時",
+        "m": 4,
+        "same": true
+      },
+      "minus": {
+        "g": 16,
+        "pipe": "變虞",
+        "m": 4,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 3,
+      "stage": 2,
+      "p": 1,
+      "k": 11,
+      "d": 29,
+      "b": 5,
+      "name": "癸巳",
+      "element": "水",
+      "season": "孟",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 4,
+      "plus": {
+        "g": 35,
+        "pipe": "內負",
+        "m": 5,
+        "same": true
+      },
+      "minus": {
+        "g": 11,
+        "pipe": "中呂",
+        "m": 5,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 4,
+      "stage": 0,
+      "p": 0,
+      "k": 12,
+      "d": 36,
+      "b": 0,
+      "name": "庚子",
+      "element": "土",
+      "season": "仲",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 1,
+      "plus": {
+        "g": 36,
+        "pipe": "分動",
+        "m": 0,
+        "same": true
+      },
+      "minus": {
+        "g": 12,
+        "pipe": "執始",
+        "m": 0,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 4,
+      "stage": 0,
+      "p": 1,
+      "k": 12,
+      "d": 37,
+      "b": 1,
+      "name": "辛丑",
+      "element": "土",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 2,
+      "row": 1,
+      "plus": {
+        "g": 43,
+        "pipe": "少出",
+        "m": 1,
+        "same": true
+      },
+      "minus": {
+        "g": 7,
+        "pipe": "大呂",
+        "m": 1,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 4,
+      "stage": 1,
+      "p": 0,
+      "k": 13,
+      "d": 44,
+      "b": 8,
+      "name": "戊申",
+      "element": "土",
+      "season": "孟",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 1,
+      "plus": {
+        "g": 44,
+        "pipe": "分積",
+        "m": 8,
+        "same": true
+      },
+      "minus": {
+        "g": 8,
+        "pipe": "夷則",
+        "m": 8,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 4,
+      "stage": 1,
+      "p": 1,
+      "k": 13,
+      "d": 45,
+      "b": 9,
+      "name": "己酉",
+      "element": "土",
+      "season": "仲",
+      "track": 0,
+      "half": 1,
+      "col": 1,
+      "row": 1,
+      "plus": {
+        "g": 51,
+        "pipe": "夷汗",
+        "m": 9,
+        "same": true
+      },
+      "minus": {
+        "g": 3,
+        "pipe": "南呂",
+        "m": 9,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 4,
+      "stage": 2,
+      "p": 0,
+      "k": 14,
+      "d": 52,
+      "b": 4,
+      "name": "丙辰",
+      "element": "土",
+      "season": "季",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 1,
+      "plus": {
+        "g": 52,
+        "pipe": "依行",
+        "m": 4,
+        "same": true
+      },
+      "minus": {
+        "g": 4,
+        "pipe": "姑洗",
+        "m": 4,
+        "same": true
+      }
+    },
+    {
+      "t": 0,
+      "j": 4,
+      "stage": 2,
+      "p": 1,
+      "k": 14,
+      "d": 53,
+      "b": 5,
+      "name": "丁巳",
+      "element": "土",
+      "season": "孟",
+      "track": 0,
+      "half": 0,
+      "col": 0,
+      "row": 1,
+      "plus": {
+        "g": 59,
+        "pipe": "南事",
+        "m": 6,
+        "same": false
+      },
+      "minus": {
+        "g": 59,
+        "pipe": "南事",
+        "m": 6,
+        "same": false
+      }
+    },
+    {
+      "t": 1,
+      "j": 0,
+      "stage": 0,
+      "p": 0,
+      "k": 0,
+      "d": 30,
+      "b": 6,
+      "name": "甲午",
+      "element": "金",
+      "season": "仲",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 3,
+      "plus": {
+        "g": 6,
+        "pipe": "蕤賓",
+        "m": 6,
+        "same": true
+      },
+      "minus": {
+        "g": 6,
+        "pipe": "蕤賓",
+        "m": 6,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 0,
+      "stage": 0,
+      "p": 1,
+      "k": 0,
+      "d": 31,
+      "b": 7,
+      "name": "乙未",
+      "element": "金",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 3,
+      "plus": {
+        "g": 13,
+        "pipe": "去滅",
+        "m": 7,
+        "same": true
+      },
+      "minus": {
+        "g": 1,
+        "pipe": "林鐘",
+        "m": 7,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 0,
+      "stage": 1,
+      "p": 0,
+      "k": 1,
+      "d": 38,
+      "b": 2,
+      "name": "壬寅",
+      "element": "金",
+      "season": "孟",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 3,
+      "plus": {
+        "g": 14,
+        "pipe": "時息",
+        "m": 2,
+        "same": true
+      },
+      "minus": {
+        "g": 2,
+        "pipe": "太蔟",
+        "m": 2,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 0,
+      "stage": 1,
+      "p": 1,
+      "k": 1,
+      "d": 39,
+      "b": 3,
+      "name": "癸卯",
+      "element": "金",
+      "season": "仲",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 3,
+      "plus": {
+        "g": 21,
+        "pipe": "開時",
+        "m": 3,
+        "same": true
+      },
+      "minus": {
+        "g": 57,
+        "pipe": "南授",
+        "m": 4,
+        "same": false
+      }
+    },
+    {
+      "t": 1,
+      "j": 0,
+      "stage": 2,
+      "p": 0,
+      "k": 2,
+      "d": 46,
+      "b": 10,
+      "name": "庚戌",
+      "element": "金",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 3,
+      "plus": {
+        "g": 22,
+        "pipe": "閉掩",
+        "m": 10,
+        "same": true
+      },
+      "minus": {
+        "g": 58,
+        "pipe": "分烏",
+        "m": 11,
+        "same": false
+      }
+    },
+    {
+      "t": 1,
+      "j": 0,
+      "stage": 2,
+      "p": 1,
+      "k": 2,
+      "d": 47,
+      "b": 11,
+      "name": "辛亥",
+      "element": "金",
+      "season": "孟",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 3,
+      "plus": {
+        "g": 29,
+        "pipe": "未育",
+        "m": 11,
+        "same": true
+      },
+      "minus": {
+        "g": 53,
+        "pipe": "色育",
+        "m": 0,
+        "same": false
+      }
+    },
+    {
+      "t": 1,
+      "j": 1,
+      "stage": 0,
+      "p": 0,
+      "k": 3,
+      "d": 54,
+      "b": 6,
+      "name": "戊午",
+      "element": "火",
+      "season": "仲",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 0,
+      "plus": {
+        "g": 30,
+        "pipe": "離宮",
+        "m": 6,
+        "same": true
+      },
+      "minus": {
+        "g": 54,
+        "pipe": "謙待",
+        "m": 7,
+        "same": false
+      }
+    },
+    {
+      "t": 1,
+      "j": 1,
+      "stage": 0,
+      "p": 1,
+      "k": 3,
+      "d": 55,
+      "b": 7,
+      "name": "己未",
+      "element": "火",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 0,
+      "plus": {
+        "g": 37,
+        "pipe": "歸嘉",
+        "m": 7,
+        "same": true
+      },
+      "minus": {
+        "g": 49,
+        "pipe": "否與",
+        "m": 7,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 1,
+      "stage": 1,
+      "p": 0,
+      "k": 4,
+      "d": 2,
+      "b": 2,
+      "name": "丙寅",
+      "element": "火",
+      "season": "孟",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 0,
+      "plus": {
+        "g": 38,
+        "pipe": "隨期",
+        "m": 2,
+        "same": true
+      },
+      "minus": {
+        "g": 50,
+        "pipe": "形晉",
+        "m": 2,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 1,
+      "stage": 1,
+      "p": 1,
+      "k": 4,
+      "d": 3,
+      "b": 3,
+      "name": "丁卯",
+      "element": "火",
+      "season": "仲",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 0,
+      "plus": {
+        "g": 45,
+        "pipe": "爭南",
+        "m": 3,
+        "same": true
+      },
+      "minus": {
+        "g": 45,
+        "pipe": "爭南",
+        "m": 3,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 1,
+      "stage": 2,
+      "p": 0,
+      "k": 5,
+      "d": 10,
+      "b": 10,
+      "name": "甲戌",
+      "element": "火",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 0,
+      "plus": {
+        "g": 46,
+        "pipe": "期保",
+        "m": 10,
+        "same": true
+      },
+      "minus": {
+        "g": 46,
+        "pipe": "期保",
+        "m": 10,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 1,
+      "stage": 2,
+      "p": 1,
+      "k": 5,
+      "d": 11,
+      "b": 11,
+      "name": "乙亥",
+      "element": "火",
+      "season": "孟",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 0,
+      "plus": {
+        "g": 53,
+        "pipe": "色育",
+        "m": 0,
+        "same": false
+      },
+      "minus": {
+        "g": 41,
+        "pipe": "遲時",
+        "m": 11,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 2,
+      "stage": 0,
+      "p": 0,
+      "k": 6,
+      "d": 18,
+      "b": 6,
+      "name": "壬午",
+      "element": "木",
+      "season": "仲",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 2,
+      "plus": {
+        "g": 54,
+        "pipe": "謙待",
+        "m": 7,
+        "same": false
+      },
+      "minus": {
+        "g": 42,
+        "pipe": "制時",
+        "m": 6,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 2,
+      "stage": 0,
+      "p": 1,
+      "k": 6,
+      "d": 19,
+      "b": 7,
+      "name": "癸未",
+      "element": "木",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 2,
+      "plus": {
+        "g": 1,
+        "pipe": "林鐘",
+        "m": 7,
+        "same": true
+      },
+      "minus": {
+        "g": 37,
+        "pipe": "歸嘉",
+        "m": 7,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 2,
+      "stage": 1,
+      "p": 0,
+      "k": 7,
+      "d": 26,
+      "b": 2,
+      "name": "庚寅",
+      "element": "木",
+      "season": "孟",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 2,
+      "plus": {
+        "g": 2,
+        "pipe": "太蔟",
+        "m": 2,
+        "same": true
+      },
+      "minus": {
+        "g": 38,
+        "pipe": "隨期",
+        "m": 2,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 2,
+      "stage": 1,
+      "p": 1,
+      "k": 7,
+      "d": 27,
+      "b": 3,
+      "name": "辛卯",
+      "element": "木",
+      "season": "仲",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 2,
+      "plus": {
+        "g": 9,
+        "pipe": "夾鐘",
+        "m": 3,
+        "same": true
+      },
+      "minus": {
+        "g": 33,
+        "pipe": "族嘉",
+        "m": 3,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 2,
+      "stage": 2,
+      "p": 0,
+      "k": 8,
+      "d": 34,
+      "b": 10,
+      "name": "戊戌",
+      "element": "木",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 2,
+      "plus": {
+        "g": 10,
+        "pipe": "無射",
+        "m": 10,
+        "same": true
+      },
+      "minus": {
+        "g": 34,
+        "pipe": "鄰齊",
+        "m": 10,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 2,
+      "stage": 2,
+      "p": 1,
+      "k": 8,
+      "d": 35,
+      "b": 11,
+      "name": "己亥",
+      "element": "木",
+      "season": "孟",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 2,
+      "plus": {
+        "g": 17,
+        "pipe": "遲內",
+        "m": 11,
+        "same": true
+      },
+      "minus": {
+        "g": 29,
+        "pipe": "未育",
+        "m": 11,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 3,
+      "stage": 0,
+      "p": 0,
+      "k": 9,
+      "d": 42,
+      "b": 6,
+      "name": "丙午",
+      "element": "水",
+      "season": "仲",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 4,
+      "plus": {
+        "g": 18,
+        "pipe": "盛變",
+        "m": 6,
+        "same": true
+      },
+      "minus": {
+        "g": 30,
+        "pipe": "離宮",
+        "m": 6,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 3,
+      "stage": 0,
+      "p": 1,
+      "k": 9,
+      "d": 43,
+      "b": 7,
+      "name": "丁未",
+      "element": "水",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 4,
+      "plus": {
+        "g": 25,
+        "pipe": "安度",
+        "m": 7,
+        "same": true
+      },
+      "minus": {
+        "g": 25,
+        "pipe": "安度",
+        "m": 7,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 3,
+      "stage": 1,
+      "p": 0,
+      "k": 10,
+      "d": 50,
+      "b": 2,
+      "name": "甲寅",
+      "element": "水",
+      "season": "孟",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 4,
+      "plus": {
+        "g": 26,
+        "pipe": "屈齊",
+        "m": 2,
+        "same": true
+      },
+      "minus": {
+        "g": 26,
+        "pipe": "屈齊",
+        "m": 2,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 3,
+      "stage": 1,
+      "p": 1,
+      "k": 10,
+      "d": 51,
+      "b": 3,
+      "name": "乙卯",
+      "element": "水",
+      "season": "仲",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 4,
+      "plus": {
+        "g": 33,
+        "pipe": "族嘉",
+        "m": 3,
+        "same": true
+      },
+      "minus": {
+        "g": 21,
+        "pipe": "開時",
+        "m": 3,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 3,
+      "stage": 2,
+      "p": 0,
+      "k": 11,
+      "d": 58,
+      "b": 10,
+      "name": "壬戌",
+      "element": "水",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 4,
+      "plus": {
+        "g": 34,
+        "pipe": "鄰齊",
+        "m": 10,
+        "same": true
+      },
+      "minus": {
+        "g": 22,
+        "pipe": "閉掩",
+        "m": 10,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 3,
+      "stage": 2,
+      "p": 1,
+      "k": 11,
+      "d": 59,
+      "b": 11,
+      "name": "癸亥",
+      "element": "水",
+      "season": "孟",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 4,
+      "plus": {
+        "g": 41,
+        "pipe": "遲時",
+        "m": 11,
+        "same": true
+      },
+      "minus": {
+        "g": 17,
+        "pipe": "遲內",
+        "m": 11,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 4,
+      "stage": 0,
+      "p": 0,
+      "k": 12,
+      "d": 6,
+      "b": 6,
+      "name": "庚午",
+      "element": "土",
+      "season": "仲",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 1,
+      "plus": {
+        "g": 42,
+        "pipe": "制時",
+        "m": 6,
+        "same": true
+      },
+      "minus": {
+        "g": 18,
+        "pipe": "盛變",
+        "m": 6,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 4,
+      "stage": 0,
+      "p": 1,
+      "k": 12,
+      "d": 7,
+      "b": 7,
+      "name": "辛未",
+      "element": "土",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 2,
+      "row": 1,
+      "plus": {
+        "g": 49,
+        "pipe": "否與",
+        "m": 7,
+        "same": true
+      },
+      "minus": {
+        "g": 13,
+        "pipe": "去滅",
+        "m": 7,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 4,
+      "stage": 1,
+      "p": 0,
+      "k": 13,
+      "d": 14,
+      "b": 2,
+      "name": "戊寅",
+      "element": "土",
+      "season": "孟",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 1,
+      "plus": {
+        "g": 50,
+        "pipe": "形晉",
+        "m": 2,
+        "same": true
+      },
+      "minus": {
+        "g": 14,
+        "pipe": "時息",
+        "m": 2,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 4,
+      "stage": 1,
+      "p": 1,
+      "k": 13,
+      "d": 15,
+      "b": 3,
+      "name": "己卯",
+      "element": "土",
+      "season": "仲",
+      "track": 1,
+      "half": 0,
+      "col": 1,
+      "row": 1,
+      "plus": {
+        "g": 57,
+        "pipe": "南授",
+        "m": 4,
+        "same": false
+      },
+      "minus": {
+        "g": 9,
+        "pipe": "夾鐘",
+        "m": 3,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 4,
+      "stage": 2,
+      "p": 0,
+      "k": 14,
+      "d": 22,
+      "b": 10,
+      "name": "丙戌",
+      "element": "土",
+      "season": "季",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 1,
+      "plus": {
+        "g": 58,
+        "pipe": "分烏",
+        "m": 11,
+        "same": false
+      },
+      "minus": {
+        "g": 10,
+        "pipe": "無射",
+        "m": 10,
+        "same": true
+      }
+    },
+    {
+      "t": 1,
+      "j": 4,
+      "stage": 2,
+      "p": 1,
+      "k": 14,
+      "d": 23,
+      "b": 11,
+      "name": "丁亥",
+      "element": "土",
+      "season": "孟",
+      "track": 1,
+      "half": 1,
+      "col": 0,
+      "row": 1,
+      "plus": {
+        "g": 5,
+        "pipe": "應鐘",
+        "m": 11,
+        "same": true
+      },
+      "minus": {
+        "g": 5,
+        "pipe": "應鐘",
+        "m": 11,
+        "same": true
+      }
+    }
+  ],
+  "nextSteps": [
+    {
+      "t": 0,
+      "from": "甲子",
+      "to": "乙丑",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "乙丑",
+      "to": "壬申",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "壬申",
+      "to": "癸酉",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "癸酉",
+      "to": "庚辰",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "庚辰",
+      "to": "辛巳",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "辛巳",
+      "to": "戊子",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "戊子",
+      "to": "己丑",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "己丑",
+      "to": "丙申",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "丙申",
+      "to": "丁酉",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "丁酉",
+      "to": "甲辰",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "甲辰",
+      "to": "乙巳",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "乙巳",
+      "to": "壬子",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "壬子",
+      "to": "癸丑",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "癸丑",
+      "to": "庚申",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "庚申",
+      "to": "辛酉",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "辛酉",
+      "to": "戊辰",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "戊辰",
+      "to": "己巳",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "己巳",
+      "to": "丙子",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "丙子",
+      "to": "丁丑",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "丁丑",
+      "to": "甲申",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "甲申",
+      "to": "乙酉",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "乙酉",
+      "to": "壬辰",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "壬辰",
+      "to": "癸巳",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "癸巳",
+      "to": "庚子",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "庚子",
+      "to": "辛丑",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "辛丑",
+      "to": "戊申",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "戊申",
+      "to": "己酉",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "己酉",
+      "to": "丙辰",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "丙辰",
+      "to": "丁巳",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 0,
+      "from": "丁巳",
+      "to": "甲子",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": true
+    },
+    {
+      "t": 1,
+      "from": "甲午",
+      "to": "乙未",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "乙未",
+      "to": "壬寅",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "壬寅",
+      "to": "癸卯",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "癸卯",
+      "to": "庚戌",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "庚戌",
+      "to": "辛亥",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "辛亥",
+      "to": "戊午",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "戊午",
+      "to": "己未",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "己未",
+      "to": "丙寅",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "丙寅",
+      "to": "丁卯",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "丁卯",
+      "to": "甲戌",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "甲戌",
+      "to": "乙亥",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "乙亥",
+      "to": "壬午",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "壬午",
+      "to": "癸未",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "癸未",
+      "to": "庚寅",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "庚寅",
+      "to": "辛卯",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "辛卯",
+      "to": "戊戌",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "戊戌",
+      "to": "己亥",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "己亥",
+      "to": "丙午",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "丙午",
+      "to": "丁未",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "丁未",
+      "to": "甲寅",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "甲寅",
+      "to": "乙卯",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "乙卯",
+      "to": "壬戌",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "壬戌",
+      "to": "癸亥",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "癸亥",
+      "to": "庚午",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "庚午",
+      "to": "辛未",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "辛未",
+      "to": "戊寅",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "戊寅",
+      "to": "己卯",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "己卯",
+      "to": "丙戌",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "丙戌",
+      "to": "丁亥",
+      "kind": "marriage",
+      "seasonStep": 1,
+      "plusStep": 7,
+      "minusStep": 55,
+      "closure": false
+    },
+    {
+      "t": 1,
+      "from": "丁亥",
+      "to": "甲午",
+      "kind": "birth",
+      "seasonStep": 1,
+      "plusStep": 1,
+      "minusStep": 1,
+      "closure": true
+    }
+  ]
+}
