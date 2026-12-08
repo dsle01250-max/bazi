@@ -1,0 +1,13 @@
+import {readFileSync} from 'node:fs';
+function run(frozen){
+ const s="甲乙丙丁戊己庚辛壬癸",b="子丑寅卯辰巳午未申酉戌亥",e="木火土金水",mod=(n,m)=>(n%m+m)%m,si=p=>s.indexOf(p[0]),bi=p=>b.indexOf(p[1]),B=p=>e[Math.floor(si(p)/2)],T=p=>e[(si(p)+2)%5],N=p=>frozen.sex.find(x=>x.pillar===p)?.element,rel=(a,c)=>["同","生","克","被克","被生"][mod(e.indexOf(c)-e.indexOf(a),5)];
+ const inputs=[["反鬼作官","丁未 甲辰 癸丑 癸亥"],["伏凶","丁巳 癸丑 壬辰 辛亥"],["发用一","辛酉 丙申 乙未 己卯"],["发用杂神","辛酉 甲午 癸亥 壬午"],["发用损神","丁巳 戊申 乙卯 己卯"],["去癸","丁巳 癸丑 己卯"]];
+ const rows=inputs.map(([name,raw])=>{const p=raw.split(" "),layers={base:p.map(B),trueLabel:p.map(T),nayin:p.map(N)};const adjacent=Object.fromEntries(Object.entries(layers).map(([k,v])=>[k,v.slice(1).map((x,i)=>rel(x,v[i]))]));const month=mod(si(p[0])*2+2+mod(bi(p[1])-2,12),10)===si(p[1]);const hour=p.length===4?mod(si(p[2])*2+bi(p[3]),10)===si(p[3]):null;return {name,p,layers,adjacent,month,hour}});
+ const [a,c,d,f,g,h]=rows;const ghosts=[2,3].map(i=>({i,base:rel(a.layers.base[i],a.layers.base[0]),trueLabel:rel(a.layers.trueLabel[i],a.layers.trueLabel[0]),sameYin:si(a.p[i])%2===si(a.p[0])%2,directMonth:rel(a.layers.base[i],a.layers.base[1])}));
+ const hidden={yearBranch:"巳",hiddenStem:"戊",monthStem:"癸",combine:mod(s.indexOf("戊")-s.indexOf("癸"),10)===5,output:T("癸"),unconvertedRole:rel(B("癸"),B("丁")),dayRemoves:rel(B("己"),B("癸")),prefix:h.p.join(" "),sourceOutcomes:["去癸为妙（论发用）","去癸损用（伏凶格）"]};
+ const checks={allNayin:rows.every(r=>r.layers.nayin.every(Boolean)),ghostBase:ghosts.every(x=>x.base==="克"&&x.sameYin),ghostNotTrue:ghosts.every(x=>x.trueLabel==="被生"),bothDirectFeed:ghosts.every(x=>x.directMonth==="生"),baseChain:a.adjacent.base.join()==="生,生,同",nayinStopsAtMonth:a.adjacent.nayin.join()==="被克,生,生",trueChainDiff:a.adjacent.trueLabel.join()==="被克,生,同",wealth:a.layers.nayin[0]==="水"&&rel(a.layers.nayin[0],a.layers.nayin[1])==="克",hiddenFire:hidden.combine&&hidden.output==="火"&&hidden.dayRemoves==="克",fuXiong:c.adjacent.base.join()==="克,同,生",helpNotAlwaysGeneration:d.adjacent.base[2]==="被克"&&d.adjacent.trueLabel[2]==="生",lossNoGeneration:g.adjacent.base[1]==="克"&&g.adjacent.trueLabel[1]==="被克"&&g.adjacent.nayin[1]==="被克",allMonth:rows.every(r=>r.month),hourMismatch:f.hour===false&&[a,c,d,g].every(r=>r.hour)};
+ if(Object.values(checks).some(x=>!x))throw Error(JSON.stringify({rows,ghosts,hidden,checks}));
+ return {scope:"Adjacent arrows guest->preceding position, role arrows distinct; source help not assumed equal generation; true labels not actual activation; partial prefix ambiguity not identical complete inputs; no historical dates.",rows,ghosts,hidden,checks};
+}
+const frozen=JSON.parse(readFileSync(new URL("../原始证据/GZ614_五方配筹与纳音实际输出_chatgpt.json",import.meta.url),'utf8'));
+console.log(JSON.stringify(run(frozen),null,2));

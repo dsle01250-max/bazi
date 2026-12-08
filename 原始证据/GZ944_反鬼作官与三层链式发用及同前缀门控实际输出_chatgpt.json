@@ -1,0 +1,332 @@
+{
+  "scope": "Adjacent arrows guest->preceding position, role arrows distinct; source help not assumed equal generation; true labels not actual activation; partial prefix ambiguity not identical complete inputs; no historical dates.",
+  "rows": [
+    {
+      "name": "反鬼作官",
+      "p": [
+        "丁未",
+        "甲辰",
+        "癸丑",
+        "癸亥"
+      ],
+      "layers": {
+        "base": [
+          "火",
+          "木",
+          "水",
+          "水"
+        ],
+        "trueLabel": [
+          "木",
+          "土",
+          "火",
+          "火"
+        ],
+        "nayin": [
+          "水",
+          "火",
+          "木",
+          "水"
+        ]
+      },
+      "adjacent": {
+        "base": [
+          "生",
+          "生",
+          "同"
+        ],
+        "trueLabel": [
+          "被克",
+          "生",
+          "同"
+        ],
+        "nayin": [
+          "被克",
+          "生",
+          "生"
+        ]
+      },
+      "month": true,
+      "hour": true
+    },
+    {
+      "name": "伏凶",
+      "p": [
+        "丁巳",
+        "癸丑",
+        "壬辰",
+        "辛亥"
+      ],
+      "layers": {
+        "base": [
+          "火",
+          "水",
+          "水",
+          "金"
+        ],
+        "trueLabel": [
+          "木",
+          "火",
+          "木",
+          "水"
+        ],
+        "nayin": [
+          "土",
+          "木",
+          "水",
+          "金"
+        ]
+      },
+      "adjacent": {
+        "base": [
+          "克",
+          "同",
+          "生"
+        ],
+        "trueLabel": [
+          "被生",
+          "生",
+          "生"
+        ],
+        "nayin": [
+          "克",
+          "生",
+          "生"
+        ]
+      },
+      "month": true,
+      "hour": true
+    },
+    {
+      "name": "发用一",
+      "p": [
+        "辛酉",
+        "丙申",
+        "乙未",
+        "己卯"
+      ],
+      "layers": {
+        "base": [
+          "金",
+          "火",
+          "木",
+          "土"
+        ],
+        "trueLabel": [
+          "水",
+          "水",
+          "金",
+          "土"
+        ],
+        "nayin": [
+          "木",
+          "火",
+          "金",
+          "土"
+        ]
+      },
+      "adjacent": {
+        "base": [
+          "克",
+          "生",
+          "被克"
+        ],
+        "trueLabel": [
+          "同",
+          "生",
+          "生"
+        ],
+        "nayin": [
+          "被生",
+          "被克",
+          "生"
+        ]
+      },
+      "month": true,
+      "hour": true
+    },
+    {
+      "name": "发用杂神",
+      "p": [
+        "辛酉",
+        "甲午",
+        "癸亥",
+        "壬午"
+      ],
+      "layers": {
+        "base": [
+          "金",
+          "木",
+          "水",
+          "水"
+        ],
+        "trueLabel": [
+          "水",
+          "土",
+          "火",
+          "木"
+        ],
+        "nayin": [
+          "木",
+          "金",
+          "水",
+          "木"
+        ]
+      },
+      "adjacent": {
+        "base": [
+          "被克",
+          "生",
+          "同"
+        ],
+        "trueLabel": [
+          "克",
+          "生",
+          "生"
+        ],
+        "nayin": [
+          "克",
+          "被生",
+          "被生"
+        ]
+      },
+      "month": true,
+      "hour": false
+    },
+    {
+      "name": "发用损神",
+      "p": [
+        "丁巳",
+        "戊申",
+        "乙卯",
+        "己卯"
+      ],
+      "layers": {
+        "base": [
+          "火",
+          "土",
+          "木",
+          "土"
+        ],
+        "trueLabel": [
+          "木",
+          "火",
+          "金",
+          "土"
+        ],
+        "nayin": [
+          "土",
+          "土",
+          "水",
+          "土"
+        ]
+      },
+      "adjacent": {
+        "base": [
+          "被生",
+          "克",
+          "被克"
+        ],
+        "trueLabel": [
+          "被生",
+          "被克",
+          "生"
+        ],
+        "nayin": [
+          "同",
+          "被克",
+          "克"
+        ]
+      },
+      "month": true,
+      "hour": true
+    },
+    {
+      "name": "去癸",
+      "p": [
+        "丁巳",
+        "癸丑",
+        "己卯"
+      ],
+      "layers": {
+        "base": [
+          "火",
+          "水",
+          "土"
+        ],
+        "trueLabel": [
+          "木",
+          "火",
+          "土"
+        ],
+        "nayin": [
+          "土",
+          "木",
+          "土"
+        ]
+      },
+      "adjacent": {
+        "base": [
+          "克",
+          "克"
+        ],
+        "trueLabel": [
+          "被生",
+          "被生"
+        ],
+        "nayin": [
+          "克",
+          "被克"
+        ]
+      },
+      "month": true,
+      "hour": null
+    }
+  ],
+  "ghosts": [
+    {
+      "i": 2,
+      "base": "克",
+      "trueLabel": "被生",
+      "sameYin": true,
+      "directMonth": "生"
+    },
+    {
+      "i": 3,
+      "base": "克",
+      "trueLabel": "被生",
+      "sameYin": true,
+      "directMonth": "生"
+    }
+  ],
+  "hidden": {
+    "yearBranch": "巳",
+    "hiddenStem": "戊",
+    "monthStem": "癸",
+    "combine": true,
+    "output": "火",
+    "unconvertedRole": "克",
+    "dayRemoves": "克",
+    "prefix": "丁巳 癸丑 己卯",
+    "sourceOutcomes": [
+      "去癸为妙（论发用）",
+      "去癸损用（伏凶格）"
+    ]
+  },
+  "checks": {
+    "allNayin": true,
+    "ghostBase": true,
+    "ghostNotTrue": true,
+    "bothDirectFeed": true,
+    "baseChain": true,
+    "nayinStopsAtMonth": true,
+    "trueChainDiff": true,
+    "wealth": true,
+    "hiddenFire": true,
+    "fuXiong": true,
+    "helpNotAlwaysGeneration": true,
+    "lossNoGeneration": true,
+    "allMonth": true,
+    "hourMismatch": true
+  }
+}
