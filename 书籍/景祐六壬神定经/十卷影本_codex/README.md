@@ -19,6 +19,7 @@
 
 ```powershell
 $book = '书籍/景祐六壬神定经/十卷影本_codex'
+python -X utf8 工具/shendingjing_intake_codex.py check $book
 python -X utf8 工具/shendingjing_intake_codex.py search $book '逐歲推進' --field functions
 python -X utf8 工具/shendingjing_intake_codex.py search $book '靈轄經'
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
