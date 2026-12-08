@@ -1,0 +1,4604 @@
+{
+  "round": "GZ981",
+  "scope": "Mean-qi model anchored at GZ354/GZ975. Windows end at next physical conjunction or civil month start; not actual almanac, not a definition of qi amount. 'first' small-first per half is P233 candidate; no assignment of initial/central/final qi.",
+  "checks": [
+    "reuse frozen principal addresses",
+    "half principal exact",
+    "120 term events each",
+    "both textual label candidates have positive windows",
+    "window ranges overlap",
+    "same hour and midpoint",
+    "eight big two small",
+    "overlap conserves time but equal bins lose historic labels",
+    "different first boundary",
+    "leap flag preserved"
+  ],
+  "modes": [
+    {
+      "mode": "exact",
+      "stats": [
+        {
+          "term": "立春",
+          "n": 60,
+          "hit": 31,
+          "normal": 31,
+          "leap": 0,
+          "min": 0.09911538461538462,
+          "max": 14.195346153846154,
+          "mean": 7.231457816377173,
+          "shortest": {
+            "year": 1074,
+            "term": "立春",
+            "q": "8803395",
+            "label": {
+              "name": 12,
+              "leap": false,
+              "k": 121
+            },
+            "hit": true,
+            "window": 0.09911538461538462,
+            "exactTick": "1216657145467500",
+            "endTick": "1216657145931360",
+            "birthDay": "259969475",
+            "atConjunctionCivilDay": false
+          },
+          "longest": {
+            "year": 1108,
+            "term": "立春",
+            "q": "8803816",
+            "label": {
+              "name": 12,
+              "leap": false,
+              "k": 529
+            },
+            "hit": true,
+            "window": 14.195346153846154,
+            "exactTick": "1216715263027500",
+            "endTick": "1216715329461720",
+            "birthDay": "259981893",
+            "atConjunctionCivilDay": false
+          }
+        },
+        {
+          "term": "清明",
+          "n": 60,
+          "hit": 28,
+          "normal": 28,
+          "leap": 0,
+          "min": 1.385311965811966,
+          "max": 13.962260683760684,
+          "mean": 7.673786324786326,
+          "shortest": {
+            "year": 1071,
+            "term": "清明",
+            "q": "8803360",
+            "label": {
+              "name": 2,
+              "leap": false,
+              "k": 87
+            },
+            "hit": true,
+            "window": 1.385311965811966,
+            "exactTick": "1216652302337500",
+            "endTick": "1216652308820760",
+            "birthDay": "259968440",
+            "atConjunctionCivilDay": false
+          },
+          "longest": {
+            "year": 1116,
+            "term": "清明",
+            "q": "8803917",
+            "label": {
+              "name": 2,
+              "leap": false,
+              "k": 627
+            },
+            "hit": true,
+            "window": 13.962260683760684,
+            "exactTick": "1216729222637500",
+            "endTick": "1216729287980880",
+            "birthDay": "259984876",
+            "atConjunctionCivilDay": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "year": 1064,
+          "term": "立春",
+          "q": "8803272",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 2
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216640052067500",
+          "endTick": "1216640146942680",
+          "birthDay": "259965823",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1064,
+          "term": "清明",
+          "q": "8803274",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 4
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216640336957500",
+          "endTick": "1216640423349000",
+          "birthDay": "259965883",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1065,
+          "term": "立春",
+          "q": "8803284",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 13
+          },
+          "hit": true,
+          "window": 9.395961538461538,
+          "exactTick": "1216641761407500",
+          "endTick": "1216641805380600",
+          "birthDay": "259966188",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1065,
+          "term": "清明",
+          "q": "8803286",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 15
+          },
+          "hit": true,
+          "window": 7.583209401709402,
+          "exactTick": "1216642046297500",
+          "endTick": "1216642081786920",
+          "birthDay": "259966249",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1066,
+          "term": "立春",
+          "q": "8803297",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 26
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216643470747500",
+          "endTick": "1216643602021680",
+          "birthDay": "259966553",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1066,
+          "term": "清明",
+          "q": "8803299",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 28
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216643755637500",
+          "endTick": "1216643878428000",
+          "birthDay": "259966614",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1067,
+          "term": "立春",
+          "q": "8803309",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 38
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216645180087500",
+          "endTick": "1216645260459600",
+          "birthDay": "259966918",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1067,
+          "term": "清明",
+          "q": "8803311",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 40
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216645464977500",
+          "endTick": "1216645536865920",
+          "birthDay": "259966979",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1068,
+          "term": "立春",
+          "q": "8803321",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 49
+          },
+          "hit": true,
+          "window": 6.297012820512821,
+          "exactTick": "1216646889427500",
+          "endTick": "1216646918897520",
+          "birthDay": "259967284",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1068,
+          "term": "清明",
+          "q": "8803323",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 51
+          },
+          "hit": true,
+          "window": 4.4842606837606835,
+          "exactTick": "1216647174317500",
+          "endTick": "1216647195303840",
+          "birthDay": "259967344",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1069,
+          "term": "立春",
+          "q": "8803334",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 62
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216648598767500",
+          "endTick": "1216648715538600",
+          "birthDay": "259967649",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1069,
+          "term": "清明",
+          "q": "8803336",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 64
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216648883657500",
+          "endTick": "1216648991944920",
+          "birthDay": "259967710",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1070,
+          "term": "立春",
+          "q": "8803346",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 73
+          },
+          "hit": true,
+          "window": 14.074576923076924,
+          "exactTick": "1216650308107500",
+          "endTick": "1216650373976520",
+          "birthDay": "259968014",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1070,
+          "term": "清明",
+          "q": "8803348",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 75
+          },
+          "hit": true,
+          "window": 12.261824786324786,
+          "exactTick": "1216650592997500",
+          "endTick": "1216650650382840",
+          "birthDay": "259968075",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1071,
+          "term": "立春",
+          "q": "8803358",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 85
+          },
+          "hit": true,
+          "window": 3.1980641025641026,
+          "exactTick": "1216652017447500",
+          "endTick": "1216652032414440",
+          "birthDay": "259968379",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1071,
+          "term": "清明",
+          "q": "8803360",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 87
+          },
+          "hit": true,
+          "window": 1.385311965811966,
+          "exactTick": "1216652302337500",
+          "endTick": "1216652308820760",
+          "birthDay": "259968440",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1072,
+          "term": "立春",
+          "q": "8803371",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 98
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216653726787500",
+          "endTick": "1216653829055520",
+          "birthDay": "259968745",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1072,
+          "term": "清明",
+          "q": "8803373",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 100
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216654011677500",
+          "endTick": "1216654105461840",
+          "birthDay": "259968805",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1073,
+          "term": "立春",
+          "q": "8803383",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 109
+          },
+          "hit": true,
+          "window": 10.975628205128205,
+          "exactTick": "1216655436127500",
+          "endTick": "1216655487493440",
+          "birthDay": "259969110",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1073,
+          "term": "清明",
+          "q": "8803385",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 111
+          },
+          "hit": true,
+          "window": 9.162876068376068,
+          "exactTick": "1216655721017500",
+          "endTick": "1216655763899760",
+          "birthDay": "259969171",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1074,
+          "term": "立春",
+          "q": "8803395",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 121
+          },
+          "hit": true,
+          "window": 0.09911538461538462,
+          "exactTick": "1216657145467500",
+          "endTick": "1216657145931360",
+          "birthDay": "259969475",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1074,
+          "term": "清明",
+          "q": "8803398",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 124
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216657430357500",
+          "endTick": "1216657560540840",
+          "birthDay": "259969536",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1075,
+          "term": "立春",
+          "q": "8803408",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 134
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216658854807500",
+          "endTick": "1216658942572440",
+          "birthDay": "259969840",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1075,
+          "term": "清明",
+          "q": "8803410",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 136
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216659139697500",
+          "endTick": "1216659218978760",
+          "birthDay": "259969901",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1076,
+          "term": "立春",
+          "q": "8803420",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 145
+          },
+          "hit": true,
+          "window": 7.876679487179487,
+          "exactTick": "1216660564147500",
+          "endTick": "1216660601010360",
+          "birthDay": "259970206",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1076,
+          "term": "清明",
+          "q": "8803422",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 147
+          },
+          "hit": true,
+          "window": 6.063927350427351,
+          "exactTick": "1216660849037500",
+          "endTick": "1216660877416680",
+          "birthDay": "259970266",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1077,
+          "term": "立春",
+          "q": "8803433",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 158
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216662273487500",
+          "endTick": "1216662397651440",
+          "birthDay": "259970571",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1077,
+          "term": "清明",
+          "q": "8803435",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 160
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216662558377500",
+          "endTick": "1216662674057760",
+          "birthDay": "259970632",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1078,
+          "term": "立春",
+          "q": "8803445",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 170
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216663982827500",
+          "endTick": "1216664056089360",
+          "birthDay": "259970936",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1078,
+          "term": "清明",
+          "q": "8803447",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 171
+          },
+          "hit": true,
+          "window": 13.841491452991454,
+          "exactTick": "1216664267717500",
+          "endTick": "1216664332495680",
+          "birthDay": "259970997",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1079,
+          "term": "立春",
+          "q": "8803457",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 181
+          },
+          "hit": true,
+          "window": 4.777730769230769,
+          "exactTick": "1216665692167500",
+          "endTick": "1216665714527280",
+          "birthDay": "259971301",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1079,
+          "term": "清明",
+          "q": "8803459",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 183
+          },
+          "hit": true,
+          "window": 2.9649786324786325,
+          "exactTick": "1216665977057500",
+          "endTick": "1216665990933600",
+          "birthDay": "259971362",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1080,
+          "term": "立春",
+          "q": "8803470",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 194
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216667401507500",
+          "endTick": "1216667511168360",
+          "birthDay": "259971666",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1080,
+          "term": "清明",
+          "q": "8803472",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 196
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216667686397500",
+          "endTick": "1216667787574680",
+          "birthDay": "259971727",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1081,
+          "term": "立春",
+          "q": "8803482",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 205
+          },
+          "hit": true,
+          "window": 12.555294871794871,
+          "exactTick": "1216669110847500",
+          "endTick": "1216669169606280",
+          "birthDay": "259972032",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1081,
+          "term": "清明",
+          "q": "8803484",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 207
+          },
+          "hit": true,
+          "window": 10.742542735042734,
+          "exactTick": "1216669395737500",
+          "endTick": "1216669446012600",
+          "birthDay": "259972093",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1082,
+          "term": "立春",
+          "q": "8803494",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 217
+          },
+          "hit": true,
+          "window": 1.6787820512820513,
+          "exactTick": "1216670820187500",
+          "endTick": "1216670828044200",
+          "birthDay": "259972397",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1082,
+          "term": "清明",
+          "q": "8803497",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 220
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216671105077500",
+          "endTick": "1216671242653680",
+          "birthDay": "259972458",
+          "atConjunctionCivilDay": true
+        },
+        {
+          "year": 1083,
+          "term": "立春",
+          "q": "8803507",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 230
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216672529527500",
+          "endTick": "1216672624685280",
+          "birthDay": "259972762",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1083,
+          "term": "清明",
+          "q": "8803509",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 232
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216672814417500",
+          "endTick": "1216672901091600",
+          "birthDay": "259972823",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1084,
+          "term": "立春",
+          "q": "8803519",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 241
+          },
+          "hit": true,
+          "window": 9.456346153846154,
+          "exactTick": "1216674238867500",
+          "endTick": "1216674283123200",
+          "birthDay": "259973127",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1084,
+          "term": "清明",
+          "q": "8803521",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 243
+          },
+          "hit": true,
+          "window": 7.643594017094017,
+          "exactTick": "1216674523757500",
+          "endTick": "1216674559529520",
+          "birthDay": "259973188",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1085,
+          "term": "立春",
+          "q": "8803532",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 254
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216675948207500",
+          "endTick": "1216676079764280",
+          "birthDay": "259973493",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1085,
+          "term": "清明",
+          "q": "8803534",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 256
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216676233097500",
+          "endTick": "1216676356170600",
+          "birthDay": "259973554",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1086,
+          "term": "立春",
+          "q": "8803544",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 266
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216677657547500",
+          "endTick": "1216677738202200",
+          "birthDay": "259973858",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1086,
+          "term": "清明",
+          "q": "8803546",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 268
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216677942437500",
+          "endTick": "1216678014608520",
+          "birthDay": "259973919",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1087,
+          "term": "立春",
+          "q": "8803556",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 277
+          },
+          "hit": true,
+          "window": 6.357397435897436,
+          "exactTick": "1216679366887500",
+          "endTick": "1216679396640120",
+          "birthDay": "259974223",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1087,
+          "term": "清明",
+          "q": "8803558",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 279
+          },
+          "hit": true,
+          "window": 4.544645299145299,
+          "exactTick": "1216679651777500",
+          "endTick": "1216679673046440",
+          "birthDay": "259974284",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1088,
+          "term": "立春",
+          "q": "8803569",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 290
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216681076227500",
+          "endTick": "1216681193281200",
+          "birthDay": "259974588",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1088,
+          "term": "清明",
+          "q": "8803571",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 292
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216681361117500",
+          "endTick": "1216681469687520",
+          "birthDay": "259974649",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1089,
+          "term": "立春",
+          "q": "8803581",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 301
+          },
+          "hit": true,
+          "window": 14.134961538461539,
+          "exactTick": "1216682785567500",
+          "endTick": "1216682851719120",
+          "birthDay": "259974954",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1089,
+          "term": "清明",
+          "q": "8803583",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 303
+          },
+          "hit": true,
+          "window": 12.3222094017094,
+          "exactTick": "1216683070457500",
+          "endTick": "1216683128125440",
+          "birthDay": "259975015",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1090,
+          "term": "立春",
+          "q": "8803593",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 313
+          },
+          "hit": true,
+          "window": 3.258448717948718,
+          "exactTick": "1216684494907500",
+          "endTick": "1216684510157040",
+          "birthDay": "259975319",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1090,
+          "term": "清明",
+          "q": "8803595",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 315
+          },
+          "hit": true,
+          "window": 1.4456965811965812,
+          "exactTick": "1216684779797500",
+          "endTick": "1216684786563360",
+          "birthDay": "259975380",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1091,
+          "term": "立春",
+          "q": "8803606",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 326
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216686204247500",
+          "endTick": "1216686306798120",
+          "birthDay": "259975684",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1091,
+          "term": "清明",
+          "q": "8803608",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 328
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216686489137500",
+          "endTick": "1216686583204440",
+          "birthDay": "259975745",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1092,
+          "term": "立春",
+          "q": "8803618",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 337
+          },
+          "hit": true,
+          "window": 11.03601282051282,
+          "exactTick": "1216687913587500",
+          "endTick": "1216687965236040",
+          "birthDay": "259976049",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1092,
+          "term": "清明",
+          "q": "8803620",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 339
+          },
+          "hit": true,
+          "window": 9.223260683760683,
+          "exactTick": "1216688198477500",
+          "endTick": "1216688241642360",
+          "birthDay": "259976110",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1093,
+          "term": "立春",
+          "q": "8803630",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 349
+          },
+          "hit": true,
+          "window": 0.1595,
+          "exactTick": "1216689622927500",
+          "endTick": "1216689623673960",
+          "birthDay": "259976415",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1093,
+          "term": "清明",
+          "q": "8803633",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 352
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216689907817500",
+          "endTick": "1216690038283440",
+          "birthDay": "259976476",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1094,
+          "term": "立春",
+          "q": "8803643",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 362
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216691332267500",
+          "endTick": "1216691420315040",
+          "birthDay": "259976780",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1094,
+          "term": "清明",
+          "q": "8803645",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 364
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216691617157500",
+          "endTick": "1216691696721360",
+          "birthDay": "259976841",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1095,
+          "term": "立春",
+          "q": "8803655",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 373
+          },
+          "hit": true,
+          "window": 7.937064102564102,
+          "exactTick": "1216693041607500",
+          "endTick": "1216693078752960",
+          "birthDay": "259977145",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1095,
+          "term": "清明",
+          "q": "8803657",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 375
+          },
+          "hit": true,
+          "window": 6.124311965811966,
+          "exactTick": "1216693326497500",
+          "endTick": "1216693355159280",
+          "birthDay": "259977206",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1096,
+          "term": "立春",
+          "q": "8803668",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 386
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216694750947500",
+          "endTick": "1216694875394040",
+          "birthDay": "259977510",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1096,
+          "term": "清明",
+          "q": "8803670",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 388
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216695035837500",
+          "endTick": "1216695151800360",
+          "birthDay": "259977571",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1097,
+          "term": "立春",
+          "q": "8803680",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 398
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216696460287500",
+          "endTick": "1216696533831960",
+          "birthDay": "259977876",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1097,
+          "term": "清明",
+          "q": "8803682",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 399
+          },
+          "hit": true,
+          "window": 13.901876068376069,
+          "exactTick": "1216696745177500",
+          "endTick": "1216696810238280",
+          "birthDay": "259977937",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1098,
+          "term": "立春",
+          "q": "8803692",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 409
+          },
+          "hit": true,
+          "window": 4.838115384615385,
+          "exactTick": "1216698169627500",
+          "endTick": "1216698192269880",
+          "birthDay": "259978241",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1098,
+          "term": "清明",
+          "q": "8803694",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 411
+          },
+          "hit": true,
+          "window": 3.0253632478632477,
+          "exactTick": "1216698454517500",
+          "endTick": "1216698468676200",
+          "birthDay": "259978302",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1099,
+          "term": "立春",
+          "q": "8803705",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 422
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216699878967500",
+          "endTick": "1216699988910960",
+          "birthDay": "259978606",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1099,
+          "term": "清明",
+          "q": "8803707",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 424
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216700163857500",
+          "endTick": "1216700265317280",
+          "birthDay": "259978667",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1100,
+          "term": "立春",
+          "q": "8803717",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 433
+          },
+          "hit": true,
+          "window": 12.615679487179488,
+          "exactTick": "1216701588307500",
+          "endTick": "1216701647348880",
+          "birthDay": "259978971",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1100,
+          "term": "清明",
+          "q": "8803719",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 435
+          },
+          "hit": true,
+          "window": 10.80292735042735,
+          "exactTick": "1216701873197500",
+          "endTick": "1216701923755200",
+          "birthDay": "259979032",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1101,
+          "term": "立春",
+          "q": "8803729",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 445
+          },
+          "hit": true,
+          "window": 1.7391666666666667,
+          "exactTick": "1216703297647500",
+          "endTick": "1216703305786800",
+          "birthDay": "259979337",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1101,
+          "term": "清明",
+          "q": "8803732",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 448
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216703582537500",
+          "endTick": "1216703720396280",
+          "birthDay": "259979397",
+          "atConjunctionCivilDay": true
+        },
+        {
+          "year": 1102,
+          "term": "立春",
+          "q": "8803742",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 458
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216705006987500",
+          "endTick": "1216705102427880",
+          "birthDay": "259979702",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1102,
+          "term": "清明",
+          "q": "8803744",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 460
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216705291877500",
+          "endTick": "1216705378834200",
+          "birthDay": "259979763",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1103,
+          "term": "立春",
+          "q": "8803754",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 469
+          },
+          "hit": true,
+          "window": 9.516730769230769,
+          "exactTick": "1216706716327500",
+          "endTick": "1216706760865800",
+          "birthDay": "259980067",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1103,
+          "term": "清明",
+          "q": "8803756",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 471
+          },
+          "hit": true,
+          "window": 7.703978632478632,
+          "exactTick": "1216707001217500",
+          "endTick": "1216707037272120",
+          "birthDay": "259980128",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1104,
+          "term": "立春",
+          "q": "8803767",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 482
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216708425667500",
+          "endTick": "1216708557506880",
+          "birthDay": "259980432",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1104,
+          "term": "清明",
+          "q": "8803769",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 484
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216708710557500",
+          "endTick": "1216708833913200",
+          "birthDay": "259980493",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1105,
+          "term": "立春",
+          "q": "8803779",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 494
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216710135007500",
+          "endTick": "1216710215944800",
+          "birthDay": "259980798",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1105,
+          "term": "清明",
+          "q": "8803781",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 496
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216710419897500",
+          "endTick": "1216710492351120",
+          "birthDay": "259980858",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1106,
+          "term": "立春",
+          "q": "8803791",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 505
+          },
+          "hit": true,
+          "window": 6.417782051282051,
+          "exactTick": "1216711844347500",
+          "endTick": "1216711874382720",
+          "birthDay": "259981163",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1106,
+          "term": "清明",
+          "q": "8803793",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 507
+          },
+          "hit": true,
+          "window": 4.605029914529915,
+          "exactTick": "1216712129237500",
+          "endTick": "1216712150789040",
+          "birthDay": "259981224",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1107,
+          "term": "立春",
+          "q": "8803804",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 518
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216713553687500",
+          "endTick": "1216713671023800",
+          "birthDay": "259981528",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1107,
+          "term": "清明",
+          "q": "8803806",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 520
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216713838577500",
+          "endTick": "1216713947430120",
+          "birthDay": "259981589",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1108,
+          "term": "立春",
+          "q": "8803816",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 529
+          },
+          "hit": true,
+          "window": 14.195346153846154,
+          "exactTick": "1216715263027500",
+          "endTick": "1216715329461720",
+          "birthDay": "259981893",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1108,
+          "term": "清明",
+          "q": "8803818",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 531
+          },
+          "hit": true,
+          "window": 12.382594017094018,
+          "exactTick": "1216715547917500",
+          "endTick": "1216715605868040",
+          "birthDay": "259981954",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1109,
+          "term": "立春",
+          "q": "8803828",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 541
+          },
+          "hit": true,
+          "window": 3.3188333333333335,
+          "exactTick": "1216716972367500",
+          "endTick": "1216716987899640",
+          "birthDay": "259982259",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1109,
+          "term": "清明",
+          "q": "8803830",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 543
+          },
+          "hit": true,
+          "window": 1.5060811965811967,
+          "exactTick": "1216717257257500",
+          "endTick": "1216717264305960",
+          "birthDay": "259982319",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1110,
+          "term": "立春",
+          "q": "8803841",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 554
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216718681707500",
+          "endTick": "1216718784540720",
+          "birthDay": "259982624",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1110,
+          "term": "清明",
+          "q": "8803843",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 556
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216718966597500",
+          "endTick": "1216719060947040",
+          "birthDay": "259982685",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1111,
+          "term": "立春",
+          "q": "8803853",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 565
+          },
+          "hit": true,
+          "window": 11.096397435897435,
+          "exactTick": "1216720391047500",
+          "endTick": "1216720442978640",
+          "birthDay": "259982989",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1111,
+          "term": "清明",
+          "q": "8803855",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 567
+          },
+          "hit": true,
+          "window": 9.283645299145299,
+          "exactTick": "1216720675937500",
+          "endTick": "1216720719384960",
+          "birthDay": "259983050",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1112,
+          "term": "立春",
+          "q": "8803865",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 577
+          },
+          "hit": true,
+          "window": 0.21988461538461537,
+          "exactTick": "1216722100387500",
+          "endTick": "1216722101416560",
+          "birthDay": "259983354",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1112,
+          "term": "清明",
+          "q": "8803868",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 580
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216722385277500",
+          "endTick": "1216722516026040",
+          "birthDay": "259983415",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1113,
+          "term": "立春",
+          "q": "8803878",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 590
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216723809727500",
+          "endTick": "1216723898057640",
+          "birthDay": "259983720",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1113,
+          "term": "清明",
+          "q": "8803880",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 592
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216724094617500",
+          "endTick": "1216724174463960",
+          "birthDay": "259983780",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1114,
+          "term": "立春",
+          "q": "8803890",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 601
+          },
+          "hit": true,
+          "window": 7.997448717948718,
+          "exactTick": "1216725519067500",
+          "endTick": "1216725556495560",
+          "birthDay": "259984085",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1114,
+          "term": "清明",
+          "q": "8803892",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 603
+          },
+          "hit": true,
+          "window": 6.184696581196581,
+          "exactTick": "1216725803957500",
+          "endTick": "1216725832901880",
+          "birthDay": "259984146",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1115,
+          "term": "立春",
+          "q": "8803903",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 614
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216727228407500",
+          "endTick": "1216727353136640",
+          "birthDay": "259984450",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1115,
+          "term": "清明",
+          "q": "8803905",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 616
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216727513297500",
+          "endTick": "1216727629542960",
+          "birthDay": "259984511",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1116,
+          "term": "立春",
+          "q": "8803915",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 626
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216728937747500",
+          "endTick": "1216729011574560",
+          "birthDay": "259984815",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1116,
+          "term": "清明",
+          "q": "8803917",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 627
+          },
+          "hit": true,
+          "window": 13.962260683760684,
+          "exactTick": "1216729222637500",
+          "endTick": "1216729287980880",
+          "birthDay": "259984876",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1117,
+          "term": "立春",
+          "q": "8803927",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 637
+          },
+          "hit": true,
+          "window": 4.8985,
+          "exactTick": "1216730647087500",
+          "endTick": "1216730670012480",
+          "birthDay": "259985181",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1117,
+          "term": "清明",
+          "q": "8803929",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 639
+          },
+          "hit": true,
+          "window": 3.0857478632478634,
+          "exactTick": "1216730931977500",
+          "endTick": "1216730946418800",
+          "birthDay": "259985241",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1118,
+          "term": "立春",
+          "q": "8803940",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 650
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216732356427500",
+          "endTick": "1216732466653560",
+          "birthDay": "259985546",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1118,
+          "term": "清明",
+          "q": "8803942",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 652
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216732641317500",
+          "endTick": "1216732743059880",
+          "birthDay": "259985607",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1119,
+          "term": "立春",
+          "q": "8803952",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 661
+          },
+          "hit": true,
+          "window": 12.676064102564103,
+          "exactTick": "1216734065767500",
+          "endTick": "1216734125091480",
+          "birthDay": "259985911",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1119,
+          "term": "清明",
+          "q": "8803954",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 663
+          },
+          "hit": true,
+          "window": 10.863311965811965,
+          "exactTick": "1216734350657500",
+          "endTick": "1216734401497800",
+          "birthDay": "259985972",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1120,
+          "term": "立春",
+          "q": "8803964",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 673
+          },
+          "hit": true,
+          "window": 1.799551282051282,
+          "exactTick": "1216735775107500",
+          "endTick": "1216735783529400",
+          "birthDay": "259986276",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1120,
+          "term": "清明",
+          "q": "8803967",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 676
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216736059997500",
+          "endTick": "1216736198138880",
+          "birthDay": "259986337",
+          "atConjunctionCivilDay": true
+        },
+        {
+          "year": 1121,
+          "term": "立春",
+          "q": "8803977",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 686
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216737484447500",
+          "endTick": "1216737580170480",
+          "birthDay": "259986641",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1121,
+          "term": "清明",
+          "q": "8803979",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 688
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216737769337500",
+          "endTick": "1216737856576800",
+          "birthDay": "259986702",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1122,
+          "term": "立春",
+          "q": "8803989",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 697
+          },
+          "hit": true,
+          "window": 9.577115384615384,
+          "exactTick": "1216739193787500",
+          "endTick": "1216739238608400",
+          "birthDay": "259987007",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1122,
+          "term": "清明",
+          "q": "8803991",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 699
+          },
+          "hit": true,
+          "window": 7.764363247863248,
+          "exactTick": "1216739478677500",
+          "endTick": "1216739515014720",
+          "birthDay": "259987068",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1123,
+          "term": "立春",
+          "q": "8804002",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 710
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216740903127500",
+          "endTick": "1216741035249480",
+          "birthDay": "259987372",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1123,
+          "term": "清明",
+          "q": "8804004",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 712
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216741188017500",
+          "endTick": "1216741311655800",
+          "birthDay": "259987433",
+          "atConjunctionCivilDay": false
+        }
+      ]
+    },
+    {
+      "mode": "civil",
+      "stats": [
+        {
+          "term": "立春",
+          "n": 60,
+          "hit": 30,
+          "normal": 29,
+          "leap": 1,
+          "min": 0.21634615384615385,
+          "max": 14.870192307692308,
+          "mean": 7.480021367521369,
+          "shortest": {
+            "year": 1112,
+            "term": "立春",
+            "q": "8803865",
+            "label": {
+              "name": 12,
+              "leap": false,
+              "k": 577
+            },
+            "hit": true,
+            "window": 0.21634615384615385,
+            "exactTick": "1216722100387500",
+            "endTick": "1216722101400000",
+            "birthDay": "259983354",
+            "atConjunctionCivilDay": false
+          },
+          "longest": {
+            "year": 1097,
+            "term": "立春",
+            "q": "8803680",
+            "label": {
+              "name": 12,
+              "leap": true,
+              "k": 397
+            },
+            "hit": true,
+            "window": 14.870192307692308,
+            "exactTick": "1216696460287500",
+            "endTick": "1216696529880000",
+            "birthDay": "259977876",
+            "atConjunctionCivilDay": false
+          }
+        },
+        {
+          "term": "清明",
+          "n": 60,
+          "hit": 30,
+          "normal": 28,
+          "leap": 2,
+          "min": 0.7013888888888888,
+          "max": 15.047542735042734,
+          "mean": 7.683012820512819,
+          "shortest": {
+            "year": 1090,
+            "term": "清明",
+            "q": "8803595",
+            "label": {
+              "name": 2,
+              "leap": false,
+              "k": 315
+            },
+            "hit": true,
+            "window": 0.7013888888888888,
+            "exactTick": "1216684779797500",
+            "endTick": "1216684783080000",
+            "birthDay": "259975380",
+            "atConjunctionCivilDay": false
+          },
+          "longest": {
+            "year": 1105,
+            "term": "清明",
+            "q": "8803781",
+            "label": {
+              "name": 2,
+              "leap": true,
+              "k": 495
+            },
+            "hit": true,
+            "window": 15.047542735042734,
+            "exactTick": "1216710419897500",
+            "endTick": "1216710490320000",
+            "birthDay": "259980858",
+            "atConjunctionCivilDay": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "year": 1064,
+          "term": "立春",
+          "q": "8803272",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 2
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216640052067500",
+          "endTick": "1216640145240000",
+          "birthDay": "259965823",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1064,
+          "term": "清明",
+          "q": "8803274",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 4
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216640336957500",
+          "endTick": "1216640421360000",
+          "birthDay": "259965883",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1065,
+          "term": "立春",
+          "q": "8803284",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 13
+          },
+          "hit": true,
+          "window": 8.665064102564102,
+          "exactTick": "1216641761407500",
+          "endTick": "1216641801960000",
+          "birthDay": "259966188",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1065,
+          "term": "清明",
+          "q": "8803286",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 15
+          },
+          "hit": true,
+          "window": 6.791132478632479,
+          "exactTick": "1216642046297500",
+          "endTick": "1216642078080000",
+          "birthDay": "259966249",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1066,
+          "term": "立春",
+          "q": "8803297",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 26
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216643470747500",
+          "endTick": "1216643599080000",
+          "birthDay": "259966553",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1066,
+          "term": "清明",
+          "q": "8803299",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 28
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216643755637500",
+          "endTick": "1216643875200000",
+          "birthDay": "259966614",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1067,
+          "term": "立春",
+          "q": "8803309",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 38
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216645180087500",
+          "endTick": "1216645255800000",
+          "birthDay": "259966918",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1067,
+          "term": "清明",
+          "q": "8803311",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 40
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216645464977500",
+          "endTick": "1216645536600000",
+          "birthDay": "259966979",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1068,
+          "term": "立春",
+          "q": "8803321",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 49
+          },
+          "hit": true,
+          "window": 5.934294871794871,
+          "exactTick": "1216646889427500",
+          "endTick": "1216646917200000",
+          "birthDay": "259967284",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1068,
+          "term": "清明",
+          "q": "8803323",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 51
+          },
+          "hit": true,
+          "window": 4.060363247863248,
+          "exactTick": "1216647174317500",
+          "endTick": "1216647193320000",
+          "birthDay": "259967344",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1069,
+          "term": "立春",
+          "q": "8803334",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 62
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216648598767500",
+          "endTick": "1216648714320000",
+          "birthDay": "259967649",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1069,
+          "term": "清明",
+          "q": "8803336",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 64
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216648883657500",
+          "endTick": "1216648990440000",
+          "birthDay": "259967710",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1070,
+          "term": "立春",
+          "q": "8803346",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 73
+          },
+          "hit": true,
+          "window": 13.447115384615385,
+          "exactTick": "1216650308107500",
+          "endTick": "1216650371040000",
+          "birthDay": "259968014",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1070,
+          "term": "清明",
+          "q": "8803348",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 75
+          },
+          "hit": true,
+          "window": 11.573183760683762,
+          "exactTick": "1216650592997500",
+          "endTick": "1216650647160000",
+          "birthDay": "259968075",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1071,
+          "term": "立春",
+          "q": "8803358",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 85
+          },
+          "hit": true,
+          "window": 2.203525641025641,
+          "exactTick": "1216652017447500",
+          "endTick": "1216652027760000",
+          "birthDay": "259968379",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1071,
+          "term": "清明",
+          "q": "8803360",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 87
+          },
+          "hit": true,
+          "window": 1.329594017094017,
+          "exactTick": "1216652302337500",
+          "endTick": "1216652308560000",
+          "birthDay": "259968440",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1072,
+          "term": "立春",
+          "q": "8803371",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 98
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216653726787500",
+          "endTick": "1216653824880000",
+          "birthDay": "259968745",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1072,
+          "term": "清明",
+          "q": "8803373",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 100
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216654011677500",
+          "endTick": "1216654101000000",
+          "birthDay": "259968805",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1073,
+          "term": "立春",
+          "q": "8803383",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 109
+          },
+          "hit": true,
+          "window": 10.716346153846153,
+          "exactTick": "1216655436127500",
+          "endTick": "1216655486280000",
+          "birthDay": "259969110",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1073,
+          "term": "清明",
+          "q": "8803385",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 111
+          },
+          "hit": true,
+          "window": 8.84241452991453,
+          "exactTick": "1216655721017500",
+          "endTick": "1216655762400000",
+          "birthDay": "259969171",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1074,
+          "term": "立春",
+          "q": "8803396",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 122
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216657145467500",
+          "endTick": "1216657283400000",
+          "birthDay": "259969475",
+          "atConjunctionCivilDay": true
+        },
+        {
+          "year": 1074,
+          "term": "清明",
+          "q": "8803398",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 124
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216657430357500",
+          "endTick": "1216657559520000",
+          "birthDay": "259969536",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1075,
+          "term": "立春",
+          "q": "8803408",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 134
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216658854807500",
+          "endTick": "1216658940120000",
+          "birthDay": "259969840",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1075,
+          "term": "清明",
+          "q": "8803410",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 136
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216659139697500",
+          "endTick": "1216659216240000",
+          "birthDay": "259969901",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1076,
+          "term": "立春",
+          "q": "8803420",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 145
+          },
+          "hit": true,
+          "window": 6.985576923076923,
+          "exactTick": "1216660564147500",
+          "endTick": "1216660596840000",
+          "birthDay": "259970206",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1076,
+          "term": "清明",
+          "q": "8803422",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 147
+          },
+          "hit": true,
+          "window": 5.111645299145299,
+          "exactTick": "1216660849037500",
+          "endTick": "1216660872960000",
+          "birthDay": "259970266",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1077,
+          "term": "立春",
+          "q": "8803433",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 158
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216662273487500",
+          "endTick": "1216662393960000",
+          "birthDay": "259970571",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1077,
+          "term": "清明",
+          "q": "8803435",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 160
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216662558377500",
+          "endTick": "1216662670080000",
+          "birthDay": "259970632",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1078,
+          "term": "立春",
+          "q": "8803445",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 170
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216663982827500",
+          "endTick": "1216664055360000",
+          "birthDay": "259970936",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1078,
+          "term": "清明",
+          "q": "8803447",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 171
+          },
+          "hit": true,
+          "window": 13.624465811965813,
+          "exactTick": "1216664267717500",
+          "endTick": "1216664331480000",
+          "birthDay": "259970997",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1079,
+          "term": "立春",
+          "q": "8803457",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 181
+          },
+          "hit": true,
+          "window": 4.2548076923076925,
+          "exactTick": "1216665692167500",
+          "endTick": "1216665712080000",
+          "birthDay": "259971301",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1079,
+          "term": "清明",
+          "q": "8803459",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 183
+          },
+          "hit": true,
+          "window": 2.3808760683760686,
+          "exactTick": "1216665977057500",
+          "endTick": "1216665988200000",
+          "birthDay": "259971362",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1080,
+          "term": "立春",
+          "q": "8803470",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 194
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216667401507500",
+          "endTick": "1216667509200000",
+          "birthDay": "259971666",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1080,
+          "term": "清明",
+          "q": "8803472",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 196
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216667686397500",
+          "endTick": "1216667785320000",
+          "birthDay": "259971727",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1081,
+          "term": "立春",
+          "q": "8803482",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 205
+          },
+          "hit": true,
+          "window": 11.767628205128204,
+          "exactTick": "1216669110847500",
+          "endTick": "1216669165920000",
+          "birthDay": "259972032",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1081,
+          "term": "清明",
+          "q": "8803484",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 207
+          },
+          "hit": true,
+          "window": 9.893696581196581,
+          "exactTick": "1216669395737500",
+          "endTick": "1216669442040000",
+          "birthDay": "259972093",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1082,
+          "term": "立春",
+          "q": "8803494",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 217
+          },
+          "hit": true,
+          "window": 1.5240384615384615,
+          "exactTick": "1216670820187500",
+          "endTick": "1216670827320000",
+          "birthDay": "259972397",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1082,
+          "term": "清明",
+          "q": "8803497",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 220
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216671105077500",
+          "endTick": "1216671239160000",
+          "birthDay": "259972458",
+          "atConjunctionCivilDay": true
+        },
+        {
+          "year": 1083,
+          "term": "立春",
+          "q": "8803507",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 230
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216672529527500",
+          "endTick": "1216672624440000",
+          "birthDay": "259972762",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1083,
+          "term": "清明",
+          "q": "8803509",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 232
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216672814417500",
+          "endTick": "1216672900560000",
+          "birthDay": "259972823",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1084,
+          "term": "立春",
+          "q": "8803519",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 241
+          },
+          "hit": true,
+          "window": 9.036858974358974,
+          "exactTick": "1216674238867500",
+          "endTick": "1216674281160000",
+          "birthDay": "259973127",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1084,
+          "term": "清明",
+          "q": "8803521",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 243
+          },
+          "hit": true,
+          "window": 7.16292735042735,
+          "exactTick": "1216674523757500",
+          "endTick": "1216674557280000",
+          "birthDay": "259973188",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1085,
+          "term": "立春",
+          "q": "8803532",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 254
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216675948207500",
+          "endTick": "1216676078280000",
+          "birthDay": "259973493",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1085,
+          "term": "清明",
+          "q": "8803534",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 256
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216676233097500",
+          "endTick": "1216676354400000",
+          "birthDay": "259973554",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1086,
+          "term": "立春",
+          "q": "8803544",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 266
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216677657547500",
+          "endTick": "1216677735000000",
+          "birthDay": "259973858",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1086,
+          "term": "清明",
+          "q": "8803546",
+          "label": {
+            "name": 2,
+            "leap": true,
+            "k": 267
+          },
+          "hit": true,
+          "window": 14.675747863247864,
+          "exactTick": "1216677942437500",
+          "endTick": "1216678011120000",
+          "birthDay": "259973919",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1087,
+          "term": "立春",
+          "q": "8803556",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 277
+          },
+          "hit": true,
+          "window": 6.306089743589744,
+          "exactTick": "1216679366887500",
+          "endTick": "1216679396400000",
+          "birthDay": "259974223",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1087,
+          "term": "清明",
+          "q": "8803558",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 279
+          },
+          "hit": true,
+          "window": 4.432158119658119,
+          "exactTick": "1216679651777500",
+          "endTick": "1216679672520000",
+          "birthDay": "259974284",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1088,
+          "term": "立春",
+          "q": "8803569",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 290
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216681076227500",
+          "endTick": "1216681188840000",
+          "birthDay": "259974588",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1088,
+          "term": "清明",
+          "q": "8803571",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 292
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216681361117500",
+          "endTick": "1216681469640000",
+          "birthDay": "259974649",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1089,
+          "term": "立春",
+          "q": "8803581",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 301
+          },
+          "hit": true,
+          "window": 13.818910256410257,
+          "exactTick": "1216682785567500",
+          "endTick": "1216682850240000",
+          "birthDay": "259974954",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1089,
+          "term": "清明",
+          "q": "8803583",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 303
+          },
+          "hit": true,
+          "window": 11.944978632478632,
+          "exactTick": "1216683070457500",
+          "endTick": "1216683126360000",
+          "birthDay": "259975015",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1090,
+          "term": "立春",
+          "q": "8803593",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 313
+          },
+          "hit": true,
+          "window": 2.5753205128205128,
+          "exactTick": "1216684494907500",
+          "endTick": "1216684506960000",
+          "birthDay": "259975319",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1090,
+          "term": "清明",
+          "q": "8803595",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 315
+          },
+          "hit": true,
+          "window": 0.7013888888888888,
+          "exactTick": "1216684779797500",
+          "endTick": "1216684783080000",
+          "birthDay": "259975380",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1091,
+          "term": "立春",
+          "q": "8803606",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 326
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216686204247500",
+          "endTick": "1216686304080000",
+          "birthDay": "259975684",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1091,
+          "term": "清明",
+          "q": "8803608",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 328
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216686489137500",
+          "endTick": "1216686580200000",
+          "birthDay": "259975745",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1092,
+          "term": "立春",
+          "q": "8803618",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 337
+          },
+          "hit": true,
+          "window": 10.088141025641026,
+          "exactTick": "1216687913587500",
+          "endTick": "1216687960800000",
+          "birthDay": "259976049",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1092,
+          "term": "清明",
+          "q": "8803620",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 339
+          },
+          "hit": true,
+          "window": 9.214209401709402,
+          "exactTick": "1216688198477500",
+          "endTick": "1216688241600000",
+          "birthDay": "259976110",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1093,
+          "term": "立春",
+          "q": "8803631",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 350
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216689622927500",
+          "endTick": "1216689757920000",
+          "birthDay": "259976415",
+          "atConjunctionCivilDay": true
+        },
+        {
+          "year": 1093,
+          "term": "清明",
+          "q": "8803633",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 352
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216689907817500",
+          "endTick": "1216690034040000",
+          "birthDay": "259976476",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1094,
+          "term": "立春",
+          "q": "8803643",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 362
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216691332267500",
+          "endTick": "1216691419320000",
+          "birthDay": "259976780",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1094,
+          "term": "清明",
+          "q": "8803645",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 364
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216691617157500",
+          "endTick": "1216691695440000",
+          "birthDay": "259976841",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1095,
+          "term": "立春",
+          "q": "8803655",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 373
+          },
+          "hit": true,
+          "window": 7.357371794871795,
+          "exactTick": "1216693041607500",
+          "endTick": "1216693076040000",
+          "birthDay": "259977145",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1095,
+          "term": "清明",
+          "q": "8803657",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 375
+          },
+          "hit": true,
+          "window": 5.483440170940171,
+          "exactTick": "1216693326497500",
+          "endTick": "1216693352160000",
+          "birthDay": "259977206",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1096,
+          "term": "立春",
+          "q": "8803668",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 386
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216694750947500",
+          "endTick": "1216694873160000",
+          "birthDay": "259977510",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1096,
+          "term": "清明",
+          "q": "8803670",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 388
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216695035837500",
+          "endTick": "1216695149280000",
+          "birthDay": "259977571",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1097,
+          "term": "立春",
+          "q": "8803680",
+          "label": {
+            "name": 12,
+            "leap": true,
+            "k": 397
+          },
+          "hit": true,
+          "window": 14.870192307692308,
+          "exactTick": "1216696460287500",
+          "endTick": "1216696529880000",
+          "birthDay": "259977876",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1097,
+          "term": "清明",
+          "q": "8803682",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 399
+          },
+          "hit": true,
+          "window": 12.996260683760683,
+          "exactTick": "1216696745177500",
+          "endTick": "1216696806000000",
+          "birthDay": "259977937",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1098,
+          "term": "立春",
+          "q": "8803692",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 409
+          },
+          "hit": true,
+          "window": 4.626602564102564,
+          "exactTick": "1216698169627500",
+          "endTick": "1216698191280000",
+          "birthDay": "259978241",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1098,
+          "term": "清明",
+          "q": "8803694",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 411
+          },
+          "hit": true,
+          "window": 2.7526709401709404,
+          "exactTick": "1216698454517500",
+          "endTick": "1216698467400000",
+          "birthDay": "259978302",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1099,
+          "term": "立春",
+          "q": "8803705",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 422
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216699878967500",
+          "endTick": "1216699988400000",
+          "birthDay": "259978606",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1099,
+          "term": "清明",
+          "q": "8803707",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 424
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216700163857500",
+          "endTick": "1216700264520000",
+          "birthDay": "259978667",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1100,
+          "term": "立春",
+          "q": "8803717",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 433
+          },
+          "hit": true,
+          "window": 12.139423076923077,
+          "exactTick": "1216701588307500",
+          "endTick": "1216701645120000",
+          "birthDay": "259978971",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1100,
+          "term": "清明",
+          "q": "8803719",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 435
+          },
+          "hit": true,
+          "window": 10.265491452991453,
+          "exactTick": "1216701873197500",
+          "endTick": "1216701921240000",
+          "birthDay": "259979032",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1101,
+          "term": "立春",
+          "q": "8803729",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 445
+          },
+          "hit": true,
+          "window": 0.8958333333333334,
+          "exactTick": "1216703297647500",
+          "endTick": "1216703301840000",
+          "birthDay": "259979337",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1101,
+          "term": "清明",
+          "q": "8803732",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 448
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216703582537500",
+          "endTick": "1216703718360000",
+          "birthDay": "259979397",
+          "atConjunctionCivilDay": true
+        },
+        {
+          "year": 1102,
+          "term": "立春",
+          "q": "8803742",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 458
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216705006987500",
+          "endTick": "1216705098960000",
+          "birthDay": "259979702",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1102,
+          "term": "清明",
+          "q": "8803744",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 460
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216705291877500",
+          "endTick": "1216705375080000",
+          "birthDay": "259979763",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1103,
+          "term": "立春",
+          "q": "8803754",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 469
+          },
+          "hit": true,
+          "window": 9.408653846153847,
+          "exactTick": "1216706716327500",
+          "endTick": "1216706760360000",
+          "birthDay": "259980067",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1103,
+          "term": "清明",
+          "q": "8803756",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 471
+          },
+          "hit": true,
+          "window": 7.534722222222222,
+          "exactTick": "1216707001217500",
+          "endTick": "1216707036480000",
+          "birthDay": "259980128",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1104,
+          "term": "立春",
+          "q": "8803767",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 482
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216708425667500",
+          "endTick": "1216708557480000",
+          "birthDay": "259980432",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1104,
+          "term": "清明",
+          "q": "8803769",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 484
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216708710557500",
+          "endTick": "1216708833600000",
+          "birthDay": "259980493",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1105,
+          "term": "立春",
+          "q": "8803779",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 494
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216710135007500",
+          "endTick": "1216710214200000",
+          "birthDay": "259980798",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1105,
+          "term": "清明",
+          "q": "8803781",
+          "label": {
+            "name": 2,
+            "leap": true,
+            "k": 495
+          },
+          "hit": true,
+          "window": 15.047542735042734,
+          "exactTick": "1216710419897500",
+          "endTick": "1216710490320000",
+          "birthDay": "259980858",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1106,
+          "term": "立春",
+          "q": "8803791",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 505
+          },
+          "hit": true,
+          "window": 5.677884615384615,
+          "exactTick": "1216711844347500",
+          "endTick": "1216711870920000",
+          "birthDay": "259981163",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1106,
+          "term": "清明",
+          "q": "8803793",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 507
+          },
+          "hit": true,
+          "window": 3.8039529914529915,
+          "exactTick": "1216712129237500",
+          "endTick": "1216712147040000",
+          "birthDay": "259981224",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1107,
+          "term": "立春",
+          "q": "8803804",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 518
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216713553687500",
+          "endTick": "1216713668040000",
+          "birthDay": "259981528",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1107,
+          "term": "清明",
+          "q": "8803806",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 520
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216713838577500",
+          "endTick": "1216713944160000",
+          "birthDay": "259981589",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1108,
+          "term": "立春",
+          "q": "8803816",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 529
+          },
+          "hit": true,
+          "window": 14.190705128205128,
+          "exactTick": "1216715263027500",
+          "endTick": "1216715329440000",
+          "birthDay": "259981893",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1108,
+          "term": "清明",
+          "q": "8803818",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 531
+          },
+          "hit": true,
+          "window": 12.316773504273504,
+          "exactTick": "1216715547917500",
+          "endTick": "1216715605560000",
+          "birthDay": "259981954",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1109,
+          "term": "立春",
+          "q": "8803828",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 541
+          },
+          "hit": true,
+          "window": 2.9471153846153846,
+          "exactTick": "1216716972367500",
+          "endTick": "1216716986160000",
+          "birthDay": "259982259",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1109,
+          "term": "清明",
+          "q": "8803830",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 543
+          },
+          "hit": true,
+          "window": 1.0731837606837606,
+          "exactTick": "1216717257257500",
+          "endTick": "1216717262280000",
+          "birthDay": "259982319",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1110,
+          "term": "立春",
+          "q": "8803841",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 554
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216718681707500",
+          "endTick": "1216718783280000",
+          "birthDay": "259982624",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1110,
+          "term": "清明",
+          "q": "8803843",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 556
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216718966597500",
+          "endTick": "1216719059400000",
+          "birthDay": "259982685",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1111,
+          "term": "立春",
+          "q": "8803853",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 565
+          },
+          "hit": true,
+          "window": 10.459935897435898,
+          "exactTick": "1216720391047500",
+          "endTick": "1216720440000000",
+          "birthDay": "259982989",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1111,
+          "term": "清明",
+          "q": "8803855",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 567
+          },
+          "hit": true,
+          "window": 8.586004273504274,
+          "exactTick": "1216720675937500",
+          "endTick": "1216720716120000",
+          "birthDay": "259983050",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1112,
+          "term": "立春",
+          "q": "8803865",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 577
+          },
+          "hit": true,
+          "window": 0.21634615384615385,
+          "exactTick": "1216722100387500",
+          "endTick": "1216722101400000",
+          "birthDay": "259983354",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1112,
+          "term": "清明",
+          "q": "8803868",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 580
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216722385277500",
+          "endTick": "1216722513240000",
+          "birthDay": "259983415",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1113,
+          "term": "立春",
+          "q": "8803878",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 590
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216723809727500",
+          "endTick": "1216723893840000",
+          "birthDay": "259983720",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1113,
+          "term": "清明",
+          "q": "8803880",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 592
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216724094617500",
+          "endTick": "1216724169960000",
+          "birthDay": "259983780",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1114,
+          "term": "立春",
+          "q": "8803890",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 601
+          },
+          "hit": true,
+          "window": 7.729166666666667,
+          "exactTick": "1216725519067500",
+          "endTick": "1216725555240000",
+          "birthDay": "259984085",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1114,
+          "term": "清明",
+          "q": "8803892",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 603
+          },
+          "hit": true,
+          "window": 5.855235042735043,
+          "exactTick": "1216725803957500",
+          "endTick": "1216725831360000",
+          "birthDay": "259984146",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1115,
+          "term": "立春",
+          "q": "8803903",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 614
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216727228407500",
+          "endTick": "1216727352360000",
+          "birthDay": "259984450",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1115,
+          "term": "清明",
+          "q": "8803905",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 616
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216727513297500",
+          "endTick": "1216727628480000",
+          "birthDay": "259984511",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1116,
+          "term": "立春",
+          "q": "8803915",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 626
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216728937747500",
+          "endTick": "1216729009080000",
+          "birthDay": "259984815",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1116,
+          "term": "清明",
+          "q": "8803917",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 627
+          },
+          "hit": true,
+          "window": 13.368055555555555,
+          "exactTick": "1216729222637500",
+          "endTick": "1216729285200000",
+          "birthDay": "259984876",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1117,
+          "term": "立春",
+          "q": "8803927",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 637
+          },
+          "hit": true,
+          "window": 3.9983974358974357,
+          "exactTick": "1216730647087500",
+          "endTick": "1216730665800000",
+          "birthDay": "259985181",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1117,
+          "term": "清明",
+          "q": "8803929",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 639
+          },
+          "hit": true,
+          "window": 2.1244658119658117,
+          "exactTick": "1216730931977500",
+          "endTick": "1216730941920000",
+          "birthDay": "259985241",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1118,
+          "term": "立春",
+          "q": "8803940",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 650
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216732356427500",
+          "endTick": "1216732462920000",
+          "birthDay": "259985546",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1118,
+          "term": "清明",
+          "q": "8803942",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 652
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216732641317500",
+          "endTick": "1216732739040000",
+          "birthDay": "259985607",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1119,
+          "term": "立春",
+          "q": "8803952",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 661
+          },
+          "hit": true,
+          "window": 12.511217948717949,
+          "exactTick": "1216734065767500",
+          "endTick": "1216734124320000",
+          "birthDay": "259985911",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1119,
+          "term": "清明",
+          "q": "8803954",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 663
+          },
+          "hit": true,
+          "window": 10.637286324786325,
+          "exactTick": "1216734350657500",
+          "endTick": "1216734400440000",
+          "birthDay": "259985972",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1120,
+          "term": "立春",
+          "q": "8803964",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 673
+          },
+          "hit": true,
+          "window": 1.267628205128205,
+          "exactTick": "1216735775107500",
+          "endTick": "1216735781040000",
+          "birthDay": "259986276",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1120,
+          "term": "清明",
+          "q": "8803967",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 676
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216736059997500",
+          "endTick": "1216736197560000",
+          "birthDay": "259986337",
+          "atConjunctionCivilDay": true
+        },
+        {
+          "year": 1121,
+          "term": "立春",
+          "q": "8803977",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 686
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216737484447500",
+          "endTick": "1216737578160000",
+          "birthDay": "259986641",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1121,
+          "term": "清明",
+          "q": "8803979",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 688
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216737769337500",
+          "endTick": "1216737854280000",
+          "birthDay": "259986702",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1122,
+          "term": "立春",
+          "q": "8803989",
+          "label": {
+            "name": 12,
+            "leap": false,
+            "k": 697
+          },
+          "hit": true,
+          "window": 8.780448717948717,
+          "exactTick": "1216739193787500",
+          "endTick": "1216739234880000",
+          "birthDay": "259987007",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1122,
+          "term": "清明",
+          "q": "8803991",
+          "label": {
+            "name": 2,
+            "leap": false,
+            "k": 699
+          },
+          "hit": true,
+          "window": 6.906517094017094,
+          "exactTick": "1216739478677500",
+          "endTick": "1216739511000000",
+          "birthDay": "259987068",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1123,
+          "term": "立春",
+          "q": "8804002",
+          "label": {
+            "name": 1,
+            "leap": false,
+            "k": 710
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216740903127500",
+          "endTick": "1216741032000000",
+          "birthDay": "259987372",
+          "atConjunctionCivilDay": false
+        },
+        {
+          "year": 1123,
+          "term": "清明",
+          "q": "8804004",
+          "label": {
+            "name": 3,
+            "leap": false,
+            "k": 712
+          },
+          "hit": false,
+          "window": 0,
+          "exactTick": "1216741188017500",
+          "endTick": "1216741308120000",
+          "birthDay": "259987433",
+          "atConjunctionCivilDay": false
+        }
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "term": "立春",
+      "year": 1074,
+      "exact": {
+        "year": 1074,
+        "term": "立春",
+        "q": "8803395",
+        "label": {
+          "name": 12,
+          "leap": false,
+          "k": 121
+        },
+        "hit": true,
+        "window": 0.09911538461538462,
+        "exactTick": "1216657145467500",
+        "endTick": "1216657145931360",
+        "birthDay": "259969475",
+        "atConjunctionCivilDay": false
+      },
+      "civil": {
+        "year": 1074,
+        "term": "立春",
+        "q": "8803396",
+        "label": {
+          "name": 1,
+          "leap": false,
+          "k": 122
+        },
+        "hit": false,
+        "window": 0,
+        "exactTick": "1216657145467500",
+        "endTick": "1216657283400000",
+        "birthDay": "259969475",
+        "atConjunctionCivilDay": true
+      }
+    },
+    {
+      "term": "清明",
+      "year": 1086,
+      "exact": {
+        "year": 1086,
+        "term": "清明",
+        "q": "8803546",
+        "label": {
+          "name": 3,
+          "leap": false,
+          "k": 268
+        },
+        "hit": false,
+        "window": 0,
+        "exactTick": "1216677942437500",
+        "endTick": "1216678014608520",
+        "birthDay": "259973919",
+        "atConjunctionCivilDay": false
+      },
+      "civil": {
+        "year": 1086,
+        "term": "清明",
+        "q": "8803546",
+        "label": {
+          "name": 2,
+          "leap": true,
+          "k": 267
+        },
+        "hit": true,
+        "window": 14.675747863247864,
+        "exactTick": "1216677942437500",
+        "endTick": "1216678011120000",
+        "birthDay": "259973919",
+        "atConjunctionCivilDay": false
+      }
+    },
+    {
+      "term": "立春",
+      "year": 1093,
+      "exact": {
+        "year": 1093,
+        "term": "立春",
+        "q": "8803630",
+        "label": {
+          "name": 12,
+          "leap": false,
+          "k": 349
+        },
+        "hit": true,
+        "window": 0.1595,
+        "exactTick": "1216689622927500",
+        "endTick": "1216689623673960",
+        "birthDay": "259976415",
+        "atConjunctionCivilDay": false
+      },
+      "civil": {
+        "year": 1093,
+        "term": "立春",
+        "q": "8803631",
+        "label": {
+          "name": 1,
+          "leap": false,
+          "k": 350
+        },
+        "hit": false,
+        "window": 0,
+        "exactTick": "1216689622927500",
+        "endTick": "1216689757920000",
+        "birthDay": "259976415",
+        "atConjunctionCivilDay": true
+      }
+    },
+    {
+      "term": "立春",
+      "year": 1097,
+      "exact": {
+        "year": 1097,
+        "term": "立春",
+        "q": "8803680",
+        "label": {
+          "name": 1,
+          "leap": false,
+          "k": 398
+        },
+        "hit": false,
+        "window": 0,
+        "exactTick": "1216696460287500",
+        "endTick": "1216696533831960",
+        "birthDay": "259977876",
+        "atConjunctionCivilDay": false
+      },
+      "civil": {
+        "year": 1097,
+        "term": "立春",
+        "q": "8803680",
+        "label": {
+          "name": 12,
+          "leap": true,
+          "k": 397
+        },
+        "hit": true,
+        "window": 14.870192307692308,
+        "exactTick": "1216696460287500",
+        "endTick": "1216696529880000",
+        "birthDay": "259977876",
+        "atConjunctionCivilDay": false
+      }
+    },
+    {
+      "term": "清明",
+      "year": 1105,
+      "exact": {
+        "year": 1105,
+        "term": "清明",
+        "q": "8803781",
+        "label": {
+          "name": 3,
+          "leap": false,
+          "k": 496
+        },
+        "hit": false,
+        "window": 0,
+        "exactTick": "1216710419897500",
+        "endTick": "1216710492351120",
+        "birthDay": "259980858",
+        "atConjunctionCivilDay": false
+      },
+      "civil": {
+        "year": 1105,
+        "term": "清明",
+        "q": "8803781",
+        "label": {
+          "name": 2,
+          "leap": true,
+          "k": 495
+        },
+        "hit": true,
+        "window": 15.047542735042734,
+        "exactTick": "1216710419897500",
+        "endTick": "1216710490320000",
+        "birthDay": "259980858",
+        "atConjunctionCivilDay": false
+      }
+    }
+  ],
+  "B": {
+    "last": [
+      {
+        "i": 0,
+        "half": 0,
+        "start": 0,
+        "end": 864,
+        "small": false
+      },
+      {
+        "i": 1,
+        "half": 0,
+        "start": 864,
+        "end": 1728,
+        "small": false
+      },
+      {
+        "i": 2,
+        "half": 0,
+        "start": 1728,
+        "end": 2592,
+        "small": false
+      },
+      {
+        "i": 3,
+        "half": 0,
+        "start": 2592,
+        "end": 3456,
+        "small": false
+      },
+      {
+        "i": 4,
+        "half": 0,
+        "start": 3456,
+        "end": 3600,
+        "small": true
+      },
+      {
+        "i": 5,
+        "half": 1,
+        "start": 3600,
+        "end": 4464,
+        "small": false
+      },
+      {
+        "i": 6,
+        "half": 1,
+        "start": 4464,
+        "end": 5328,
+        "small": false
+      },
+      {
+        "i": 7,
+        "half": 1,
+        "start": 5328,
+        "end": 6192,
+        "small": false
+      },
+      {
+        "i": 8,
+        "half": 1,
+        "start": 6192,
+        "end": 7056,
+        "small": false
+      },
+      {
+        "i": 9,
+        "half": 1,
+        "start": 7056,
+        "end": 7200,
+        "small": true
+      }
+    ],
+    "first": [
+      {
+        "i": 0,
+        "half": 0,
+        "start": 0,
+        "end": 144,
+        "small": true
+      },
+      {
+        "i": 1,
+        "half": 0,
+        "start": 144,
+        "end": 1008,
+        "small": false
+      },
+      {
+        "i": 2,
+        "half": 0,
+        "start": 1008,
+        "end": 1872,
+        "small": false
+      },
+      {
+        "i": 3,
+        "half": 0,
+        "start": 1872,
+        "end": 2736,
+        "small": false
+      },
+      {
+        "i": 4,
+        "half": 0,
+        "start": 2736,
+        "end": 3600,
+        "small": false
+      },
+      {
+        "i": 5,
+        "half": 1,
+        "start": 3600,
+        "end": 3744,
+        "small": true
+      },
+      {
+        "i": 6,
+        "half": 1,
+        "start": 3744,
+        "end": 4608,
+        "small": false
+      },
+      {
+        "i": 7,
+        "half": 1,
+        "start": 4608,
+        "end": 5472,
+        "small": false
+      },
+      {
+        "i": 8,
+        "half": 1,
+        "start": 5472,
+        "end": 6336,
+        "small": false
+      },
+      {
+        "i": 9,
+        "half": 1,
+        "start": 6336,
+        "end": 7200,
+        "small": false
+      }
+    ],
+    "equal": [
+      {
+        "i": 0,
+        "half": 0,
+        "start": 0,
+        "end": 900,
+        "small": false
+      },
+      {
+        "i": 1,
+        "half": 0,
+        "start": 900,
+        "end": 1800,
+        "small": false
+      },
+      {
+        "i": 2,
+        "half": 0,
+        "start": 1800,
+        "end": 2700,
+        "small": false
+      },
+      {
+        "i": 3,
+        "half": 0,
+        "start": 2700,
+        "end": 3600,
+        "small": false
+      },
+      {
+        "i": 4,
+        "half": 1,
+        "start": 3600,
+        "end": 4500,
+        "small": false
+      },
+      {
+        "i": 5,
+        "half": 1,
+        "start": 4500,
+        "end": 5400,
+        "small": false
+      },
+      {
+        "i": 6,
+        "half": 1,
+        "start": 5400,
+        "end": 6300,
+        "small": false
+      },
+      {
+        "i": 7,
+        "half": 1,
+        "start": 6300,
+        "end": 7200,
+        "small": false
+      }
+    ]
+  },
+  "overlaps": [
+    {
+      "mode": "last",
+      "edges": 16,
+      "splitHistoric": 6,
+      "splitEqual": 8,
+      "overlaps": [
+        {
+          "historic": 0,
+          "modern": 0,
+          "seconds": 864
+        },
+        {
+          "historic": 1,
+          "modern": 0,
+          "seconds": 36
+        },
+        {
+          "historic": 1,
+          "modern": 1,
+          "seconds": 828
+        },
+        {
+          "historic": 2,
+          "modern": 1,
+          "seconds": 72
+        },
+        {
+          "historic": 2,
+          "modern": 2,
+          "seconds": 792
+        },
+        {
+          "historic": 3,
+          "modern": 2,
+          "seconds": 108
+        },
+        {
+          "historic": 3,
+          "modern": 3,
+          "seconds": 756
+        },
+        {
+          "historic": 4,
+          "modern": 3,
+          "seconds": 144
+        },
+        {
+          "historic": 5,
+          "modern": 4,
+          "seconds": 864
+        },
+        {
+          "historic": 6,
+          "modern": 4,
+          "seconds": 36
+        },
+        {
+          "historic": 6,
+          "modern": 5,
+          "seconds": 828
+        },
+        {
+          "historic": 7,
+          "modern": 5,
+          "seconds": 72
+        },
+        {
+          "historic": 7,
+          "modern": 6,
+          "seconds": 792
+        },
+        {
+          "historic": 8,
+          "modern": 6,
+          "seconds": 108
+        },
+        {
+          "historic": 8,
+          "modern": 7,
+          "seconds": 756
+        },
+        {
+          "historic": 9,
+          "modern": 7,
+          "seconds": 144
+        }
+      ]
+    },
+    {
+      "mode": "first",
+      "edges": 16,
+      "splitHistoric": 6,
+      "splitEqual": 8,
+      "overlaps": [
+        {
+          "historic": 0,
+          "modern": 0,
+          "seconds": 144
+        },
+        {
+          "historic": 1,
+          "modern": 0,
+          "seconds": 756
+        },
+        {
+          "historic": 1,
+          "modern": 1,
+          "seconds": 108
+        },
+        {
+          "historic": 2,
+          "modern": 1,
+          "seconds": 792
+        },
+        {
+          "historic": 2,
+          "modern": 2,
+          "seconds": 72
+        },
+        {
+          "historic": 3,
+          "modern": 2,
+          "seconds": 828
+        },
+        {
+          "historic": 3,
+          "modern": 3,
+          "seconds": 36
+        },
+        {
+          "historic": 4,
+          "modern": 3,
+          "seconds": 864
+        },
+        {
+          "historic": 5,
+          "modern": 4,
+          "seconds": 144
+        },
+        {
+          "historic": 6,
+          "modern": 4,
+          "seconds": 756
+        },
+        {
+          "historic": 6,
+          "modern": 5,
+          "seconds": 108
+        },
+        {
+          "historic": 7,
+          "modern": 5,
+          "seconds": 792
+        },
+        {
+          "historic": 7,
+          "modern": 6,
+          "seconds": 72
+        },
+        {
+          "historic": 8,
+          "modern": 6,
+          "seconds": 828
+        },
+        {
+          "historic": 8,
+          "modern": 7,
+          "seconds": 36
+        },
+        {
+          "historic": 9,
+          "modern": 7,
+          "seconds": 864
+        }
+      ]
+    }
+  ]
+}
