@@ -1,0 +1,294 @@
+{
+  "scope": "conditional formal columns, not actual historical dates; F=M-9, five tiger/five rat; same element condition from later Sanming self-wang examples, not proven necessary; broad set is sensitivity only; later named examples for gongmou not gongduo",
+  "base": 86400,
+  "counts": {
+    "strict": {
+      "self_all": {
+        "n": 110,
+        "parityDiff": 61,
+        "elementDiff": 88,
+        "hours": {
+          "丙寅": 10,
+          "癸酉": 10,
+          "丙子": 15,
+          "辛巳": 15,
+          "甲申": 15,
+          "庚子": 20,
+          "戊申": 20,
+          "戊午": 5
+        }
+      },
+      "self_same": {
+        "n": 22,
+        "parityDiff": 22,
+        "elementDiff": 0,
+        "hours": {
+          "丙子": 3,
+          "甲申": 3,
+          "丙寅": 2,
+          "戊午": 1,
+          "癸酉": 2,
+          "辛巳": 3,
+          "庚子": 4,
+          "戊申": 4
+        }
+      },
+      "year_all": {
+        "n": 0,
+        "parityDiff": 0,
+        "elementDiff": 0,
+        "hours": {}
+      },
+      "year_same": {
+        "n": 0,
+        "parityDiff": 0,
+        "elementDiff": 0,
+        "hours": {}
+      },
+      "hour_all": {
+        "n": 0,
+        "parityDiff": 0,
+        "elementDiff": 0,
+        "hours": {}
+      },
+      "hour_same": {
+        "n": 0,
+        "parityDiff": 0,
+        "elementDiff": 0,
+        "hours": {}
+      }
+    },
+    "broad": {
+      "self_all": {
+        "n": 1176,
+        "parityDiff": 602,
+        "elementDiff": 942,
+        "hours": {
+          "丙寅": 168,
+          "癸酉": 168,
+          "丙子": 112,
+          "辛巳": 112,
+          "甲申": 112,
+          "辛卯": 56,
+          "己亥": 56,
+          "庚子": 168,
+          "戊申": 168,
+          "戊午": 56
+        }
+      },
+      "self_same": {
+        "n": 234,
+        "parityDiff": 180,
+        "elementDiff": 0,
+        "hours": {
+          "癸酉": 30,
+          "辛巳": 20,
+          "丙寅": 36,
+          "戊午": 12,
+          "辛卯": 12,
+          "己亥": 12,
+          "庚子": 36,
+          "戊申": 36,
+          "丙子": 20,
+          "甲申": 20
+        }
+      },
+      "year_all": {
+        "n": 800,
+        "parityDiff": 408,
+        "elementDiff": 640,
+        "hours": {
+          "丙寅": 80,
+          "癸酉": 80,
+          "丙子": 80,
+          "辛巳": 80,
+          "甲申": 80,
+          "辛卯": 80,
+          "己亥": 80,
+          "庚子": 80,
+          "戊申": 80,
+          "戊午": 80
+        }
+      },
+      "year_same": {
+        "n": 160,
+        "parityDiff": 120,
+        "elementDiff": 0,
+        "hours": {
+          "癸酉": 16,
+          "辛巳": 16,
+          "丙寅": 16,
+          "戊午": 16,
+          "辛卯": 16,
+          "己亥": 16,
+          "庚子": 16,
+          "戊申": 16,
+          "丙子": 16,
+          "甲申": 16
+        }
+      },
+      "hour_all": {
+        "n": 800,
+        "parityDiff": 600,
+        "elementDiff": 640,
+        "hours": {
+          "辛卯": 80,
+          "己亥": 80,
+          "癸酉": 80,
+          "辛巳": 80,
+          "丙子": 80,
+          "甲申": 80,
+          "庚子": 80,
+          "戊申": 80,
+          "丙寅": 80,
+          "戊午": 80
+        }
+      },
+      "hour_same": {
+        "n": 160,
+        "parityDiff": 120,
+        "elementDiff": 0,
+        "hours": {
+          "癸酉": 16,
+          "辛巳": 16,
+          "丙寅": 16,
+          "戊午": 16,
+          "辛卯": 16,
+          "己亥": 16,
+          "庚子": 16,
+          "戊申": 16,
+          "丙子": 16,
+          "甲申": 16
+        }
+      }
+    }
+  },
+  "examples": {
+    "strict": {
+      "self_all": [
+        "壬午",
+        "壬寅",
+        "甲子",
+        "丙寅",
+        "癸巳"
+      ],
+      "self_same": [
+        "癸巳",
+        "甲子",
+        "乙亥",
+        "丙子",
+        "乙卯"
+      ]
+    },
+    "broad": {
+      "self_all": [
+        "甲子",
+        "己巳",
+        "甲子",
+        "丙寅",
+        "庚申"
+      ],
+      "self_same": [
+        "甲子",
+        "己巳",
+        "甲子",
+        "癸酉",
+        "庚申"
+      ],
+      "hour_all": [
+        "甲子",
+        "己巳",
+        "丙子",
+        "辛卯",
+        "庚申"
+      ],
+      "year_all": [
+        "甲子",
+        "乙亥",
+        "甲子",
+        "丙寅",
+        "丙寅"
+      ],
+      "year_same": [
+        "甲子",
+        "乙亥",
+        "甲子",
+        "癸酉",
+        "丙寅"
+      ],
+      "hour_same": [
+        "甲子",
+        "乙亥",
+        "甲子",
+        "癸酉",
+        "丙寅"
+      ]
+    }
+  },
+  "allowableStages": [
+    {
+      "delta": -9,
+      "strict": [],
+      "broad": [
+        6
+      ]
+    },
+    {
+      "delta": -10,
+      "strict": [
+        7
+      ],
+      "broad": [
+        7
+      ]
+    }
+  ],
+  "laterExamples": [
+    {
+      "ps": [
+        "丁酉",
+        "癸卯",
+        "癸卯",
+        "辛酉"
+      ],
+      "monthLegal": true,
+      "hourLegal": true,
+      "yearNayin": "火",
+      "dayNayin": "金",
+      "hourNayin": "木",
+      "dayHourCross": [
+        4,
+        4
+      ]
+    },
+    {
+      "ps": [
+        "庚子",
+        "己卯",
+        "癸卯",
+        "辛酉"
+      ],
+      "monthLegal": true,
+      "hourLegal": true,
+      "yearNayin": "土",
+      "dayNayin": "金",
+      "hourNayin": "木",
+      "dayHourCross": [
+        4,
+        4
+      ]
+    }
+  ],
+  "checks": {
+    "base86400": true,
+    "strictSelf110": true,
+    "strictSame22": true,
+    "strictUnifiedZero": true,
+    "parity22": true,
+    "broadSelf1176": true,
+    "broadUnified800": true,
+    "monthFetusProof": true,
+    "broadSame160": true,
+    "laterPair": true
+  }
+}
