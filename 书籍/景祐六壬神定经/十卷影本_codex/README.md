@@ -26,7 +26,8 @@
 - **SJ-V01-G**：[校录](逐篇核读/v01-g/影本校录.md)｜[精读与校勘](逐篇核读/v01-g/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-g/证据索引.json)｜[实跑](逐篇核读/v01-g/actual-output.json)。卷一第十六至十八篇已读；卷四同盘阳刑、阳德分址。NLC511 外存及哈希见索引。
 - **SJ-V01-H**：[校录](逐篇核读/v01-h/影本校录.md)｜[精读与校勘](逐篇核读/v01-h/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-h/证据索引.json)｜[实跑](逐篇核读/v01-h/actual-output.json)。卷一第十九、二十篇已读，卷一20篇收尾；卷十金神加行年给明确下游，支数可区分金神标而不能唯一确定年月杀。
 - **SJ-V02-A**：[校录](逐篇核读/v02-a/影本校录.md)｜[精读与校勘](逐篇核读/v02-a/精读与校勘.md)｜[二十四气读数、异文与进度](逐篇核读/v02-a/证据索引.json)｜[实跑](逐篇核读/v02-a/actual-output.json)。卷二第二十一至二十五篇读毕。小雪危/尾改变取将，分开两见证，并复出同月不同日按斗宿过界换将。
-- 下批从影本 p044:L〈釋日出沒第二十六〉开始。接续见 [SJ-V02-A 凭证](../../../凭证/神定经月将曆度与日度换界接续_20261208_codex.md)。
+- **SJ-V02-B**：[校录](逐篇核读/v02-b/影本校录.md)｜[精读与校勘](逐篇核读/v02-b/精读与校勘.md)｜[出入时与中星、影本旁注](逐篇核读/v02-b/证据索引.json)｜[实跑](逐篇核读/v02-b/actual-output.json)。卷二第二十六、二十七篇已读；清楚整例支持每时 500 分，但两种均时尺度都不能解释整表；晓、日出两候选界可改变天乙落址。
+- 下批从影本 p050:R〈釋天乙第二十八〉开始，兼读〈釋天官〉。接续见 [SJ-V02-B 凭证](../../../凭证/神定经出没昏晓与天乙界接续_20261208_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -44,6 +45,7 @@ python -X utf8 实验/神定经德神后置与卯乙取址_codex.py "$book/逐�
 python -X utf8 实验/神定经刑害鬼与刑德分址_codex.py "$book/逐篇核读/v01-g/证据索引.json"
 python -X utf8 实验/神定经杀数与金神加行年_codex.py "$book/逐篇核读/v01-h/证据索引.json"
 python -X utf8 实验/神定经月将换界与小雪异文_codex.py "$book/逐篇核读/v02-a/证据索引.json"
+python -X utf8 实验/神定经日出没均刻与昼夜旁注_codex.py "$book/逐篇核读/v02-b/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 

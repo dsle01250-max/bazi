@@ -1,0 +1,1006 @@
+{
+  "scope": "Image read-back and conditional clock arithmetic. No astronomical reconstruction and no universal boundary or calendar date inferred.",
+  "partition_of_6000": {
+    "500": 0,
+    "504": 48
+  },
+  "main_slot_comparison_rows": 22,
+  "slot_comparison": {
+    "500": {
+      "exact_terms": [
+        "冬至",
+        "春分",
+        "芒种",
+        "大暑",
+        "秋分"
+      ],
+      "closer_terms": [
+        "冬至",
+        "大寒",
+        "立春",
+        "雨水",
+        "春分",
+        "清明",
+        "谷雨",
+        "立夏",
+        "芒种",
+        "夏至",
+        "小暑",
+        "大暑",
+        "立秋",
+        "处暑",
+        "白露",
+        "秋分",
+        "寒露",
+        "霜降",
+        "小雪",
+        "大雪"
+      ],
+      "median_absolute_error": 4.0
+    },
+    "504": {
+      "exact_terms": [],
+      "closer_terms": [
+        "小寒",
+        "小满"
+      ],
+      "median_absolute_error": 27.5
+    }
+  },
+  "day_notes_equal_to_frozen_song_day": [
+    "冬至",
+    "大寒",
+    "立春",
+    "雨水",
+    "春分",
+    "清明",
+    "谷雨",
+    "小满",
+    "芒种",
+    "夏至",
+    "小暑",
+    "大暑",
+    "处暑",
+    "秋分",
+    "小雪"
+  ],
+  "complete_paired_notes": 20,
+  "paired_notes_summing_to_6000": [
+    "雨水",
+    "春分",
+    "清明",
+    "谷雨",
+    "立夏",
+    "小满",
+    "芒种",
+    "夏至",
+    "大暑",
+    "立秋",
+    "处暑",
+    "秋分",
+    "小雪"
+  ],
+  "changed_middle_star_rows": [
+    "立春",
+    "小满"
+  ],
+  "illustrative_boundary_probe": {
+    "dawn": 1650,
+    "sunrise": 1800,
+    "test_parts": 1700,
+    "switch_at_rise": {
+      "sky_anchor": "申",
+      "earth_address": "酉"
+    },
+    "switch_at_earlier_dawn": {
+      "sky_anchor": "子",
+      "earth_address": "丑"
+    }
+  },
+  "rows": [
+    {
+      "term": "冬至",
+      "rise": [
+        "卯",
+        5,
+        0
+      ],
+      "set": [
+        "申",
+        3,
+        20
+      ],
+      "day_note_parts": 2400,
+      "night_note_parts": null,
+      "note_sum_residual_vs_6000": null,
+      "sunrise_to_sunset_parts": {
+        "500": 2400,
+        "504": 2420
+      },
+      "errors_vs_day_note": {
+        "500": 0,
+        "504": 20
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2400,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "角0",
+        "壁4"
+      ],
+      "previous_stars": [
+        "角0",
+        "壁4"
+      ]
+    },
+    {
+      "term": "小寒",
+      "rise": [
+        "卯",
+        4,
+        50
+      ],
+      "set": [
+        "申",
+        3,
+        30
+      ],
+      "day_note_parts": 2489,
+      "night_note_parts": null,
+      "note_sum_residual_vs_6000": null,
+      "sunrise_to_sunset_parts": {
+        "500": 2420,
+        "504": 2440
+      },
+      "errors_vs_day_note": {
+        "500": -69,
+        "504": -49
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2419,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "亢2",
+        "奎6"
+      ],
+      "previous_stars": [
+        "亢2",
+        "奎6"
+      ]
+    },
+    {
+      "term": "大寒",
+      "rise": [
+        "卯",
+        4,
+        20
+      ],
+      "set": [
+        "申",
+        4,
+        0
+      ],
+      "day_note_parts": 2479,
+      "night_note_parts": 3481,
+      "note_sum_residual_vs_6000": -40,
+      "sunrise_to_sunset_parts": {
+        "500": 2480,
+        "504": 2500
+      },
+      "errors_vs_day_note": {
+        "500": 1,
+        "504": 21
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2479,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "氐7",
+        "婁8"
+      ],
+      "previous_stars": [
+        "氐7",
+        "婁8"
+      ]
+    },
+    {
+      "term": "立春",
+      "rise": [
+        "卯",
+        3,
+        32
+      ],
+      "set": [
+        "申",
+        4,
+        48
+      ],
+      "day_note_parts": 2574,
+      "night_note_parts": null,
+      "note_sum_residual_vs_6000": null,
+      "sunrise_to_sunset_parts": {
+        "500": 2576,
+        "504": 2596
+      },
+      "errors_vs_day_note": {
+        "500": 2,
+        "504": 22
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2574,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "房4",
+        "昴4"
+      ],
+      "previous_stars": [
+        "房4",
+        "昴0"
+      ]
+    },
+    {
+      "term": "雨水",
+      "rise": [
+        "卯",
+        2,
+        30
+      ],
+      "set": [
+        "申",
+        5,
+        50
+      ],
+      "day_note_parts": 2698,
+      "night_note_parts": 3302,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 2700,
+        "504": 2720
+      },
+      "errors_vs_day_note": {
+        "500": 2,
+        "504": 22
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2698,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "尾5",
+        "畢8"
+      ],
+      "previous_stars": [
+        "尾5",
+        "畢8"
+      ]
+    },
+    {
+      "term": "惊蛰",
+      "rise": [
+        "卯",
+        1,
+        17
+      ],
+      "set": [
+        "申",
+        10,
+        2
+      ],
+      "day_note_parts": 2484,
+      "night_note_parts": 3126,
+      "note_sum_residual_vs_6000": -390,
+      "sunrise_to_sunset_parts": {
+        "500": 3025,
+        "504": 3045
+      },
+      "errors_vs_day_note": {
+        "500": 541,
+        "504": 561
+      },
+      "included_in_slot_comparison": false,
+      "offsets_inside_both_slots": false,
+      "previous_clock_fields_changed": [
+        "set"
+      ],
+      "previous_song_day_parts": 2844,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "尾16",
+        "參9"
+      ],
+      "previous_stars": [
+        "尾16",
+        "參9"
+      ]
+    },
+    {
+      "term": "春分",
+      "rise": [
+        "卯",
+        0,
+        0
+      ],
+      "set": [
+        "酉",
+        0,
+        0
+      ],
+      "day_note_parts": 3000,
+      "night_note_parts": 3000,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3000,
+        "504": 3024
+      },
+      "errors_vs_day_note": {
+        "500": 0,
+        "504": 24
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 3000,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "箕9",
+        "井19"
+      ],
+      "previous_stars": [
+        "箕9",
+        "井19"
+      ]
+    },
+    {
+      "term": "清明",
+      "rise": [
+        "寅",
+        7,
+        3
+      ],
+      "set": [
+        "酉",
+        1,
+        17
+      ],
+      "day_note_parts": 3155,
+      "night_note_parts": 2845,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3154,
+        "504": 3182
+      },
+      "errors_vs_day_note": {
+        "500": -1,
+        "504": 27
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 3155,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "斗8",
+        "柳3"
+      ],
+      "previous_stars": [
+        "斗8",
+        "柳3"
+      ]
+    },
+    {
+      "term": "谷雨",
+      "rise": [
+        "寅",
+        5,
+        50
+      ],
+      "set": [
+        "酉",
+        2,
+        30
+      ],
+      "day_note_parts": 3303,
+      "night_note_parts": 2697,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3300,
+        "504": 3328
+      },
+      "errors_vs_day_note": {
+        "500": -3,
+        "504": 25
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 3303,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "斗19",
+        "張1"
+      ],
+      "previous_stars": [
+        "斗19",
+        "張1"
+      ]
+    },
+    {
+      "term": "立夏",
+      "rise": [
+        "寅",
+        4,
+        48
+      ],
+      "set": [
+        "酉",
+        3,
+        22
+      ],
+      "day_note_parts": 3305,
+      "night_note_parts": 2695,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3414,
+        "504": 3442
+      },
+      "errors_vs_day_note": {
+        "500": 109,
+        "504": 137
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [
+        "rise",
+        "set"
+      ],
+      "previous_song_day_parts": 3425,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "牛4",
+        "翼3"
+      ],
+      "previous_stars": [
+        "牛4",
+        "翼3"
+      ]
+    },
+    {
+      "term": "小满",
+      "rise": [
+        "寅",
+        4,
+        48
+      ],
+      "set": [
+        "酉",
+        4,
+        22
+      ],
+      "day_note_parts": 3520,
+      "night_note_parts": 2480,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3474,
+        "504": 3502
+      },
+      "errors_vs_day_note": {
+        "500": -46,
+        "504": -18
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [
+        "set"
+      ],
+      "previous_song_day_parts": 3520,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "女5",
+        "軫2"
+      ],
+      "previous_stars": [
+        "女9",
+        "軫2"
+      ]
+    },
+    {
+      "term": "芒种",
+      "rise": [
+        "寅",
+        3,
+        30
+      ],
+      "set": [
+        "酉",
+        4,
+        50
+      ],
+      "day_note_parts": 3580,
+      "night_note_parts": 2420,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3580,
+        "504": 3608
+      },
+      "errors_vs_day_note": {
+        "500": 0,
+        "504": 28
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 3580,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "危0",
+        "角2"
+      ],
+      "previous_stars": [
+        "危0",
+        "角2"
+      ]
+    },
+    {
+      "term": "夏至",
+      "rise": [
+        "寅",
+        2,
+        30
+      ],
+      "set": [
+        "酉",
+        5,
+        0
+      ],
+      "day_note_parts": 3600,
+      "night_note_parts": 2400,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3650,
+        "504": 3678
+      },
+      "errors_vs_day_note": {
+        "500": 50,
+        "504": 78
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [
+        "rise"
+      ],
+      "previous_song_day_parts": 3600,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "危14",
+        "亢6"
+      ],
+      "previous_stars": [
+        "危14",
+        "亢6"
+      ]
+    },
+    {
+      "term": "小暑",
+      "rise": [
+        "寅",
+        2,
+        31
+      ],
+      "set": [
+        "酉",
+        4,
+        50
+      ],
+      "day_note_parts": 3580,
+      "night_note_parts": 2480,
+      "note_sum_residual_vs_6000": 60,
+      "sunrise_to_sunset_parts": {
+        "500": 3639,
+        "504": 3667
+      },
+      "errors_vs_day_note": {
+        "500": 59,
+        "504": 87
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [
+        "rise"
+      ],
+      "previous_song_day_parts": 3580,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "室13",
+        "氐11"
+      ],
+      "previous_stars": [
+        "室13",
+        "氐11"
+      ]
+    },
+    {
+      "term": "大暑",
+      "rise": [
+        "寅",
+        4,
+        0
+      ],
+      "set": [
+        "酉",
+        4,
+        20
+      ],
+      "day_note_parts": 3520,
+      "night_note_parts": 2480,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3520,
+        "504": 3548
+      },
+      "errors_vs_day_note": {
+        "500": 0,
+        "504": 28
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 3520,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "奎5",
+        "尾0"
+      ],
+      "previous_stars": [
+        "奎5",
+        "尾0"
+      ]
+    },
+    {
+      "term": "立秋",
+      "rise": [
+        "寅",
+        4,
+        48
+      ],
+      "set": [
+        "酉",
+        3,
+        33
+      ],
+      "day_note_parts": 3305,
+      "night_note_parts": 2695,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3425,
+        "504": 3453
+      },
+      "errors_vs_day_note": {
+        "500": 120,
+        "504": 148
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 3425,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "婁7",
+        "尾12"
+      ],
+      "previous_stars": [
+        "婁7",
+        "尾12"
+      ]
+    },
+    {
+      "term": "处暑",
+      "rise": [
+        "寅",
+        5,
+        57
+      ],
+      "set": [
+        "酉",
+        2,
+        35
+      ],
+      "day_note_parts": 3303,
+      "night_note_parts": 2697,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3298,
+        "504": 3326
+      },
+      "errors_vs_day_note": {
+        "500": -5,
+        "504": 23
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [
+        "rise",
+        "set"
+      ],
+      "previous_song_day_parts": 3303,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "昴0",
+        "箕6"
+      ],
+      "previous_stars": [
+        "昴0",
+        "箕6"
+      ]
+    },
+    {
+      "term": "白露",
+      "rise": [
+        "寅",
+        7,
+        3
+      ],
+      "set": [
+        "酉",
+        7,
+        17
+      ],
+      "day_note_parts": 3215,
+      "night_note_parts": 2665,
+      "note_sum_residual_vs_6000": -120,
+      "sunrise_to_sunset_parts": {
+        "500": 3514,
+        "504": 3542
+      },
+      "errors_vs_day_note": {
+        "500": 299,
+        "504": 327
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 3155,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "畢9",
+        "斗5"
+      ],
+      "previous_stars": [
+        "畢9",
+        "斗5"
+      ]
+    },
+    {
+      "term": "秋分",
+      "rise": [
+        "卯",
+        0,
+        0
+      ],
+      "set": [
+        "酉",
+        0,
+        0
+      ],
+      "day_note_parts": 3000,
+      "night_note_parts": 3000,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 3000,
+        "504": 3024
+      },
+      "errors_vs_day_note": {
+        "500": 0,
+        "504": 24
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 3000,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "井1",
+        "斗16"
+      ],
+      "previous_stars": [
+        "井1",
+        "斗16"
+      ]
+    },
+    {
+      "term": "寒露",
+      "rise": [
+        "卯",
+        1,
+        17
+      ],
+      "set": [
+        "酉",
+        7,
+        3
+      ],
+      "day_note_parts": 2878,
+      "night_note_parts": 3156,
+      "note_sum_residual_vs_6000": 34,
+      "sunrise_to_sunset_parts": {
+        "500": 3346,
+        "504": 3370
+      },
+      "errors_vs_day_note": {
+        "500": 468,
+        "504": 492
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2844,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "井21",
+        "牛0"
+      ],
+      "previous_stars": [
+        "井21",
+        "牛0"
+      ]
+    },
+    {
+      "term": "霜降",
+      "rise": [
+        "卯",
+        2,
+        13
+      ],
+      "set": [
+        "申",
+        5,
+        50
+      ],
+      "day_note_parts": 2695,
+      "night_note_parts": 3302,
+      "note_sum_residual_vs_6000": -3,
+      "sunrise_to_sunset_parts": {
+        "500": 2717,
+        "504": 2737
+      },
+      "errors_vs_day_note": {
+        "500": 22,
+        "504": 42
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [
+        "rise"
+      ],
+      "previous_song_day_parts": 2698,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "柳5",
+        "女3"
+      ],
+      "previous_stars": [
+        "柳5",
+        "女3"
+      ]
+    },
+    {
+      "term": "立冬",
+      "rise": [
+        "卯",
+        3,
+        22
+      ],
+      "set": [
+        "申",
+        4,
+        48
+      ],
+      "day_note_parts": 2874,
+      "night_note_parts": null,
+      "note_sum_residual_vs_6000": null,
+      "sunrise_to_sunset_parts": {
+        "500": 2586,
+        "504": 2606
+      },
+      "errors_vs_day_note": {
+        "500": -288,
+        "504": -268
+      },
+      "included_in_slot_comparison": false,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2574,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "張2",
+        "虛3"
+      ],
+      "previous_stars": [
+        "張2",
+        "虛3"
+      ]
+    },
+    {
+      "term": "小雪",
+      "rise": [
+        "卯",
+        4,
+        20
+      ],
+      "set": [
+        "申",
+        4,
+        0
+      ],
+      "day_note_parts": 2479,
+      "night_note_parts": 3521,
+      "note_sum_residual_vs_6000": 0,
+      "sunrise_to_sunset_parts": {
+        "500": 2480,
+        "504": 2500
+      },
+      "errors_vs_day_note": {
+        "500": 1,
+        "504": 21
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2479,
+      "note_matches_previous_song_day": true,
+      "ms_stars": [
+        "翼2",
+        "危5"
+      ],
+      "previous_stars": [
+        "翼2",
+        "危5"
+      ]
+    },
+    {
+      "term": "大雪",
+      "rise": [
+        "卯",
+        4,
+        50
+      ],
+      "set": [
+        "申",
+        3,
+        30
+      ],
+      "day_note_parts": 2410,
+      "night_note_parts": 3101,
+      "note_sum_residual_vs_6000": -489,
+      "sunrise_to_sunset_parts": {
+        "500": 2420,
+        "504": 2440
+      },
+      "errors_vs_day_note": {
+        "500": 10,
+        "504": 30
+      },
+      "included_in_slot_comparison": true,
+      "offsets_inside_both_slots": true,
+      "previous_clock_fields_changed": [],
+      "previous_song_day_parts": 2419,
+      "note_matches_previous_song_day": false,
+      "ms_stars": [
+        "軫1",
+        "室1"
+      ],
+      "previous_stars": [
+        "軫1",
+        "室1"
+      ]
+    }
+  ]
+}
