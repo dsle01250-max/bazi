@@ -1,0 +1,495 @@
+{
+  "scope": "GZ935 frozen rows reused; new day-hour compatibility and corner selector, branch-level month proxy only; synthetic coordinate stress, not historical day/hour conversion",
+  "allCount": 120,
+  "legalCount": 24,
+  "membership": {
+    "normal": 16,
+    "forward": 8,
+    "backward": 8
+  },
+  "sets": {
+    "normal": [
+      "丙寅辛卯",
+      "丙辰辛卯",
+      "乙卯庚辰",
+      "乙巳庚辰",
+      "壬午丁未",
+      "壬申丁未",
+      "己丑甲子",
+      "己亥甲子",
+      "己亥甲戌",
+      "己酉甲戌",
+      "庚戌乙酉",
+      "庚申乙酉",
+      "戊子癸丑",
+      "戊寅癸丑",
+      "癸巳戊午",
+      "癸未戊午"
+    ],
+    "forward": [
+      "丁丑壬寅",
+      "丙寅辛卯",
+      "己亥甲子",
+      "庚申乙酉",
+      "戊戌癸亥",
+      "甲辰己巳",
+      "癸巳戊午",
+      "辛未丙申"
+    ],
+    "backward": [
+      "丁卯壬寅",
+      "乙巳庚辰",
+      "壬申丁未",
+      "己亥甲戌",
+      "戊子癸亥",
+      "戊寅癸丑",
+      "甲午己巳",
+      "辛酉丙申"
+    ]
+  },
+  "observed": {
+    "normal": [
+      "丙寅辛卯",
+      "丙辰辛卯",
+      "乙卯庚辰",
+      "乙巳庚辰",
+      "壬午丁未",
+      "壬申丁未",
+      "己丑甲子",
+      "己亥甲子",
+      "己亥甲戌",
+      "己酉甲戌",
+      "庚戌乙酉",
+      "庚申乙酉",
+      "戊子癸丑",
+      "戊寅癸丑",
+      "癸巳戊午",
+      "癸未戊午"
+    ],
+    "forward": [
+      "丁丑壬寅",
+      "丙寅辛卯",
+      "己亥甲子",
+      "庚申乙酉",
+      "戊戌癸亥",
+      "甲辰己巳",
+      "癸巳戊午",
+      "辛未丙申"
+    ],
+    "backward": [
+      "丁卯壬寅",
+      "乙巳庚辰",
+      "壬申丁未",
+      "己亥甲戌",
+      "戊子癸亥",
+      "戊寅癸丑",
+      "甲午己巳",
+      "辛酉丙申"
+    ]
+  },
+  "perHour": [
+    {
+      "branch": "子",
+      "stem": "甲",
+      "stage": 0,
+      "pairs": [
+        "己丑甲子",
+        "己亥甲子"
+      ]
+    },
+    {
+      "branch": "丑",
+      "stem": "癸",
+      "stage": 1,
+      "pairs": [
+        "戊寅癸丑",
+        "戊子癸丑"
+      ]
+    },
+    {
+      "branch": "寅",
+      "stem": "壬",
+      "stage": 2,
+      "pairs": [
+        "丁卯壬寅",
+        "丁丑壬寅"
+      ]
+    },
+    {
+      "branch": "卯",
+      "stem": "辛",
+      "stage": 0,
+      "pairs": [
+        "丙寅辛卯",
+        "丙辰辛卯"
+      ]
+    },
+    {
+      "branch": "辰",
+      "stem": "庚",
+      "stage": 1,
+      "pairs": [
+        "乙巳庚辰",
+        "乙卯庚辰"
+      ]
+    },
+    {
+      "branch": "巳",
+      "stem": "己",
+      "stage": 2,
+      "pairs": [
+        "甲午己巳",
+        "甲辰己巳"
+      ]
+    },
+    {
+      "branch": "午",
+      "stem": "戊",
+      "stage": 0,
+      "pairs": [
+        "癸未戊午",
+        "癸巳戊午"
+      ]
+    },
+    {
+      "branch": "未",
+      "stem": "丁",
+      "stage": 1,
+      "pairs": [
+        "壬申丁未",
+        "壬午丁未"
+      ]
+    },
+    {
+      "branch": "申",
+      "stem": "丙",
+      "stage": 2,
+      "pairs": [
+        "辛未丙申",
+        "辛酉丙申"
+      ]
+    },
+    {
+      "branch": "酉",
+      "stem": "乙",
+      "stage": 0,
+      "pairs": [
+        "庚戌乙酉",
+        "庚申乙酉"
+      ]
+    },
+    {
+      "branch": "戌",
+      "stem": "甲",
+      "stage": 1,
+      "pairs": [
+        "己亥甲戌",
+        "己酉甲戌"
+      ]
+    },
+    {
+      "branch": "亥",
+      "stem": "癸",
+      "stage": 2,
+      "pairs": [
+        "戊子癸亥",
+        "戊戌癸亥"
+      ]
+    }
+  ],
+  "legal": [
+    {
+      "x": 2,
+      "y": 27,
+      "q": 25,
+      "p": "丙寅辛卯",
+      "d": 2,
+      "h": 3,
+      "valid": true
+    },
+    {
+      "x": 3,
+      "y": 38,
+      "q": 35,
+      "p": "丁卯壬寅",
+      "d": 3,
+      "h": 2,
+      "valid": true
+    },
+    {
+      "x": 7,
+      "y": 32,
+      "q": 25,
+      "p": "辛未丙申",
+      "d": 7,
+      "h": 8,
+      "valid": true
+    },
+    {
+      "x": 8,
+      "y": 43,
+      "q": 35,
+      "p": "壬申丁未",
+      "d": 8,
+      "h": 7,
+      "valid": true
+    },
+    {
+      "x": 13,
+      "y": 38,
+      "q": 25,
+      "p": "丁丑壬寅",
+      "d": 1,
+      "h": 2,
+      "valid": true
+    },
+    {
+      "x": 14,
+      "y": 49,
+      "q": 35,
+      "p": "戊寅癸丑",
+      "d": 2,
+      "h": 1,
+      "valid": true
+    },
+    {
+      "x": 18,
+      "y": 43,
+      "q": 25,
+      "p": "壬午丁未",
+      "d": 6,
+      "h": 7,
+      "valid": true
+    },
+    {
+      "x": 19,
+      "y": 54,
+      "q": 35,
+      "p": "癸未戊午",
+      "d": 7,
+      "h": 6,
+      "valid": true
+    },
+    {
+      "x": 24,
+      "y": 49,
+      "q": 25,
+      "p": "戊子癸丑",
+      "d": 0,
+      "h": 1,
+      "valid": true
+    },
+    {
+      "x": 24,
+      "y": 59,
+      "q": 35,
+      "p": "戊子癸亥",
+      "d": 0,
+      "h": 11,
+      "valid": true
+    },
+    {
+      "x": 25,
+      "y": 0,
+      "q": 35,
+      "p": "己丑甲子",
+      "d": 1,
+      "h": 0,
+      "valid": true
+    },
+    {
+      "x": 29,
+      "y": 54,
+      "q": 25,
+      "p": "癸巳戊午",
+      "d": 5,
+      "h": 6,
+      "valid": true
+    },
+    {
+      "x": 30,
+      "y": 5,
+      "q": 35,
+      "p": "甲午己巳",
+      "d": 6,
+      "h": 5,
+      "valid": true
+    },
+    {
+      "x": 34,
+      "y": 59,
+      "q": 25,
+      "p": "戊戌癸亥",
+      "d": 10,
+      "h": 11,
+      "valid": true
+    },
+    {
+      "x": 35,
+      "y": 0,
+      "q": 25,
+      "p": "己亥甲子",
+      "d": 11,
+      "h": 0,
+      "valid": true
+    },
+    {
+      "x": 35,
+      "y": 10,
+      "q": 35,
+      "p": "己亥甲戌",
+      "d": 11,
+      "h": 10,
+      "valid": true
+    },
+    {
+      "x": 40,
+      "y": 5,
+      "q": 25,
+      "p": "甲辰己巳",
+      "d": 4,
+      "h": 5,
+      "valid": true
+    },
+    {
+      "x": 41,
+      "y": 16,
+      "q": 35,
+      "p": "乙巳庚辰",
+      "d": 5,
+      "h": 4,
+      "valid": true
+    },
+    {
+      "x": 45,
+      "y": 10,
+      "q": 25,
+      "p": "己酉甲戌",
+      "d": 9,
+      "h": 10,
+      "valid": true
+    },
+    {
+      "x": 46,
+      "y": 21,
+      "q": 35,
+      "p": "庚戌乙酉",
+      "d": 10,
+      "h": 9,
+      "valid": true
+    },
+    {
+      "x": 51,
+      "y": 16,
+      "q": 25,
+      "p": "乙卯庚辰",
+      "d": 3,
+      "h": 4,
+      "valid": true
+    },
+    {
+      "x": 52,
+      "y": 27,
+      "q": 35,
+      "p": "丙辰辛卯",
+      "d": 4,
+      "h": 3,
+      "valid": true
+    },
+    {
+      "x": 56,
+      "y": 21,
+      "q": 25,
+      "p": "庚申乙酉",
+      "d": 8,
+      "h": 9,
+      "valid": true
+    },
+    {
+      "x": 57,
+      "y": 32,
+      "q": 35,
+      "p": "辛酉丙申",
+      "d": 9,
+      "h": 8,
+      "valid": true
+    }
+  ],
+  "months": {
+    "normal": {
+      "all": 192,
+      "branchProxyPass": 68
+    },
+    "forward": {
+      "all": 96,
+      "branchProxyPass": 34
+    },
+    "backward": {
+      "all": 96,
+      "branchProxyPass": 34
+    }
+  },
+  "examples": [
+    {
+      "pillars": [
+        "丁巳",
+        "癸丑",
+        "戊戌",
+        "癸亥"
+      ],
+      "branch": "丑",
+      "strictMonthProxy": false,
+      "allowedMonthBranches": "寅午戌巳",
+      "pair": "戊戌癸亥"
+    },
+    {
+      "pillars": [
+        "丙子",
+        "戊戌",
+        "辛酉",
+        "丙申"
+      ],
+      "branch": "戌",
+      "strictMonthProxy": false,
+      "allowedMonthBranches": "申子辰亥",
+      "pair": "辛酉丙申"
+    }
+  ],
+  "reflections": [
+    {
+      "c": 1,
+      "phaseMap": [
+        1,
+        0,
+        2
+      ],
+      "normalTargetMembershipPreserved": 24,
+      "cornerEdgeMembershipPreserved": 24,
+      "cornerPositiveBefore": 16,
+      "cornerPositiveBoth": 16
+    },
+    {
+      "c": 2,
+      "phaseMap": [
+        2,
+        1,
+        0
+      ],
+      "normalTargetMembershipPreserved": 8,
+      "cornerEdgeMembershipPreserved": 8,
+      "cornerPositiveBefore": 16,
+      "cornerPositiveBoth": 8
+    }
+  ],
+  "checks": {
+    "legal24": true,
+    "directions12": true,
+    "uniqueTargetStem": true,
+    "allThreeExact": true,
+    "union24": true,
+    "coverage": true,
+    "noStrictMonthForExamples": true,
+    "r1Preserves": true,
+    "r2NotPreserves": true
+  }
+}
