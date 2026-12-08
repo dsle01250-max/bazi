@@ -1,0 +1,950 @@
+{
+  "scope": "D read from frozen GZ766; H from GZ933 conventional hidden membership, not temporal. ±5 is a candidate extrapolation, not exhaustive native chart selection. Day-hour from later rule; no historical dates.",
+  "counts": {
+    "forward": 60,
+    "back": 60,
+    "sameXun": 60,
+    "crossXun": 60,
+    "ordinaryHe": 20,
+    "dayHour": 24,
+    "sameXunDayHour": 12,
+    "forwardNativeStemDe": 30,
+    "hiddenBranches": 7,
+    "strictProxyBranches": 3,
+    "controlsDay": 12
+  },
+  "branch": [
+    {
+      "a": "子",
+      "b": "巳",
+      "direct": false,
+      "hidden": [
+        "癸戊"
+      ],
+      "proxy": [
+        "癸戊"
+      ]
+    },
+    {
+      "a": "丑",
+      "b": "午",
+      "direct": false,
+      "hidden": [],
+      "proxy": []
+    },
+    {
+      "a": "寅",
+      "b": "未",
+      "direct": false,
+      "hidden": [
+        "甲己"
+      ],
+      "proxy": [
+        "甲己"
+      ]
+    },
+    {
+      "a": "卯",
+      "b": "申",
+      "direct": false,
+      "hidden": [
+        "乙庚"
+      ],
+      "proxy": [
+        "乙庚"
+      ]
+    },
+    {
+      "a": "辰",
+      "b": "酉",
+      "direct": true,
+      "hidden": [],
+      "proxy": []
+    },
+    {
+      "a": "巳",
+      "b": "戌",
+      "direct": false,
+      "hidden": [
+        "丙辛"
+      ],
+      "proxy": []
+    },
+    {
+      "a": "午",
+      "b": "亥",
+      "direct": false,
+      "hidden": [
+        "丁壬",
+        "己甲"
+      ],
+      "proxy": []
+    },
+    {
+      "a": "未",
+      "b": "子",
+      "direct": false,
+      "hidden": [],
+      "proxy": []
+    },
+    {
+      "a": "申",
+      "b": "丑",
+      "direct": false,
+      "hidden": [
+        "戊癸"
+      ],
+      "proxy": []
+    },
+    {
+      "a": "酉",
+      "b": "寅",
+      "direct": false,
+      "hidden": [
+        "辛丙"
+      ],
+      "proxy": []
+    },
+    {
+      "a": "戌",
+      "b": "卯",
+      "direct": true,
+      "hidden": [],
+      "proxy": []
+    },
+    {
+      "a": "亥",
+      "b": "辰",
+      "direct": false,
+      "hidden": [],
+      "proxy": []
+    }
+  ],
+  "native": [
+    {
+      "a": "甲子",
+      "b": "己巳",
+      "i": 0,
+      "j": 5,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "癸戊"
+      ],
+      "strictProxyPairs": [
+        "癸戊"
+      ],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "己巳",
+      "b": "甲子",
+      "i": 5,
+      "j": 0,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "戊癸"
+      ],
+      "strictProxyPairs": [
+        "戊癸"
+      ],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "戊午",
+      "b": "癸亥",
+      "i": 54,
+      "j": 59,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "丁壬",
+        "己甲"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "癸亥",
+      "b": "戊午",
+      "i": 59,
+      "j": 54,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "甲己",
+        "壬丁"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "丁未",
+      "b": "壬寅",
+      "i": 43,
+      "j": 38,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "己甲"
+      ],
+      "strictProxyPairs": [
+        "己甲"
+      ],
+      "nativeStemDe": true,
+      "controlsDay": true
+    }
+  ],
+  "dayHour": [
+    {
+      "a": "甲子",
+      "b": "己巳",
+      "i": 0,
+      "j": 5,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "癸戊"
+      ],
+      "strictProxyPairs": [
+        "癸戊"
+      ],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "己巳",
+      "b": "甲戌",
+      "i": 5,
+      "j": 10,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "丙辛"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "乙亥",
+      "b": "庚辰",
+      "i": 11,
+      "j": 16,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "庚辰",
+      "b": "乙酉",
+      "i": 16,
+      "j": 21,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": true,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "丙戌",
+      "b": "辛卯",
+      "i": 22,
+      "j": 27,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": true,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "辛卯",
+      "b": "丙申",
+      "i": 27,
+      "j": 32,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "乙庚"
+      ],
+      "strictProxyPairs": [
+        "乙庚"
+      ],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "丁酉",
+      "b": "壬寅",
+      "i": 33,
+      "j": 38,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "辛丙"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "壬寅",
+      "b": "丁未",
+      "i": 38,
+      "j": 43,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "甲己"
+      ],
+      "strictProxyPairs": [
+        "甲己"
+      ],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "戊申",
+      "b": "癸丑",
+      "i": 44,
+      "j": 49,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "戊癸"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "癸丑",
+      "b": "戊午",
+      "i": 49,
+      "j": 54,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "戊午",
+      "b": "癸亥",
+      "i": 54,
+      "j": 59,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "丁壬",
+        "己甲"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "己未",
+      "b": "甲子",
+      "i": 55,
+      "j": 0,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "戊辰",
+      "b": "癸亥",
+      "i": 4,
+      "j": 59,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "己巳",
+      "b": "甲子",
+      "i": 5,
+      "j": 0,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "戊癸"
+      ],
+      "strictProxyPairs": [
+        "戊癸"
+      ],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "甲戌",
+      "b": "己巳",
+      "i": 10,
+      "j": 5,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "辛丙"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "己卯",
+      "b": "甲戌",
+      "i": 15,
+      "j": 10,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": true,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "乙酉",
+      "b": "庚辰",
+      "i": 21,
+      "j": 16,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": true,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "庚寅",
+      "b": "乙酉",
+      "i": 26,
+      "j": 21,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "丙辛"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "丙申",
+      "b": "辛卯",
+      "i": 32,
+      "j": 27,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "庚乙"
+      ],
+      "strictProxyPairs": [
+        "庚乙"
+      ],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "辛丑",
+      "b": "丙申",
+      "i": 37,
+      "j": 32,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "癸戊"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "丁未",
+      "b": "壬寅",
+      "i": 43,
+      "j": 38,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "己甲"
+      ],
+      "strictProxyPairs": [
+        "己甲"
+      ],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "壬子",
+      "b": "丁未",
+      "i": 48,
+      "j": 43,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "戊午",
+      "b": "癸丑",
+      "i": 54,
+      "j": 49,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": false,
+      "controlsDay": false
+    },
+    {
+      "a": "癸亥",
+      "b": "戊午",
+      "i": 59,
+      "j": 54,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "甲己",
+        "壬丁"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    }
+  ],
+  "controlsDay": [
+    {
+      "a": "己巳",
+      "b": "甲戌",
+      "i": 5,
+      "j": 10,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "丙辛"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "乙亥",
+      "b": "庚辰",
+      "i": 11,
+      "j": 16,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "辛卯",
+      "b": "丙申",
+      "i": 27,
+      "j": 32,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "乙庚"
+      ],
+      "strictProxyPairs": [
+        "乙庚"
+      ],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "丁酉",
+      "b": "壬寅",
+      "i": 33,
+      "j": 38,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "辛丙"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "癸丑",
+      "b": "戊午",
+      "i": 49,
+      "j": 54,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "己未",
+      "b": "甲子",
+      "i": 55,
+      "j": 0,
+      "offset": 5,
+      "branchForward": true,
+      "branchBackward": false,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "己巳",
+      "b": "甲子",
+      "i": 5,
+      "j": 0,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "戊癸"
+      ],
+      "strictProxyPairs": [
+        "戊癸"
+      ],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "己卯",
+      "b": "甲戌",
+      "i": 15,
+      "j": 10,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": true,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "乙酉",
+      "b": "庚辰",
+      "i": 21,
+      "j": 16,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": true,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "辛丑",
+      "b": "丙申",
+      "i": 37,
+      "j": 32,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "癸戊"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "丁未",
+      "b": "壬寅",
+      "i": 43,
+      "j": 38,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": false,
+      "dayHour": true,
+      "hiddenPairs": [
+        "己甲"
+      ],
+      "strictProxyPairs": [
+        "己甲"
+      ],
+      "nativeStemDe": true,
+      "controlsDay": true
+    },
+    {
+      "a": "癸亥",
+      "b": "戊午",
+      "i": 59,
+      "j": 54,
+      "offset": 55,
+      "branchForward": false,
+      "branchBackward": true,
+      "stemHe": true,
+      "branchHe": false,
+      "sameXun": true,
+      "dayHour": true,
+      "hiddenPairs": [
+        "甲己",
+        "壬丁"
+      ],
+      "strictProxyPairs": [],
+      "nativeStemDe": true,
+      "controlsDay": true
+    }
+  ],
+  "negativeHidden": [
+    {
+      "a": "丑",
+      "b": "午",
+      "direct": false,
+      "hidden": [],
+      "proxy": []
+    },
+    {
+      "a": "辰",
+      "b": "酉",
+      "direct": true,
+      "hidden": [],
+      "proxy": []
+    },
+    {
+      "a": "未",
+      "b": "子",
+      "direct": false,
+      "hidden": [],
+      "proxy": []
+    },
+    {
+      "a": "戌",
+      "b": "卯",
+      "direct": true,
+      "hidden": [],
+      "proxy": []
+    },
+    {
+      "a": "亥",
+      "b": "辰",
+      "direct": false,
+      "hidden": [],
+      "proxy": []
+    }
+  ],
+  "offAddressHidden": [
+    "甲己",
+    "丙辛",
+    "戊癸"
+  ],
+  "assertions": 18
+}
