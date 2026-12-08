@@ -1,0 +1,256 @@
+{
+  "round": "GZ980",
+  "scope": "Boolean diagnostic of textual channel scope, not complete qualification; star excludes hour self and n=4 alternative includes self in channel mask only. Guest graph edges are coordinate subtractions, not causal flow; paths undirected for reconstructibility, not transmission. No replay of guest space.",
+  "checks": [
+    "reuse frozen graph rank and edges",
+    "reuse frozen four axes",
+    "channel count independent formula",
+    "mixed versus shared channel loss",
+    "month-hour relation coincides or reverses on star",
+    "duplicate and opposite retain different directed count",
+    "hour isolated in induced guest graph",
+    "all hour routes require external axis",
+    "hour to month shortest paths length three edges",
+    "induced rank two versus star rank three",
+    "same nodes reversed directions"
+  ],
+  "counts": [
+    {
+      "n": 3,
+      "all": 512,
+      "mixed": 343,
+      "uniform": 169,
+      "difference": 174,
+      "examples": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "all": 4096,
+      "mixed": 2401,
+      "uniform": 721,
+      "difference": 1680,
+      "examples": [
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "h": "collect",
+      "b": "collect",
+      "edges": [
+        [
+          "Y",
+          "H"
+        ],
+        [
+          "B",
+          "H"
+        ],
+        [
+          "D",
+          "H"
+        ]
+      ],
+      "month": [
+        "H",
+        "B"
+      ],
+      "duplicate": false,
+      "opposite": true,
+      "unionEdges": 4
+    },
+    {
+      "h": "collect",
+      "b": "emit",
+      "edges": [
+        [
+          "Y",
+          "H"
+        ],
+        [
+          "B",
+          "H"
+        ],
+        [
+          "D",
+          "H"
+        ]
+      ],
+      "month": [
+        "B",
+        "H"
+      ],
+      "duplicate": true,
+      "opposite": false,
+      "unionEdges": 3
+    },
+    {
+      "h": "emit",
+      "b": "collect",
+      "edges": [
+        [
+          "H",
+          "Y"
+        ],
+        [
+          "H",
+          "B"
+        ],
+        [
+          "H",
+          "D"
+        ]
+      ],
+      "month": [
+        "H",
+        "B"
+      ],
+      "duplicate": true,
+      "opposite": false,
+      "unionEdges": 3
+    },
+    {
+      "h": "emit",
+      "b": "emit",
+      "edges": [
+        [
+          "H",
+          "Y"
+        ],
+        [
+          "H",
+          "B"
+        ],
+        [
+          "H",
+          "D"
+        ]
+      ],
+      "month": [
+        "B",
+        "H"
+      ],
+      "duplicate": false,
+      "opposite": true,
+      "unionEdges": 4
+    }
+  ],
+  "induced": [
+    [
+      "B",
+      "Y"
+    ],
+    [
+      "Y",
+      "B"
+    ],
+    [
+      "B",
+      "D"
+    ]
+  ],
+  "degrees": {
+    "Y": {
+      "inducedIn": 1,
+      "inducedOut": 1,
+      "collectIn": 0,
+      "collectOut": 1
+    },
+    "B": {
+      "inducedIn": 1,
+      "inducedOut": 2,
+      "collectIn": 0,
+      "collectOut": 1
+    },
+    "D": {
+      "inducedIn": 1,
+      "inducedOut": 0,
+      "collectIn": 0,
+      "collectOut": 1
+    },
+    "H": {
+      "inducedIn": 0,
+      "inducedOut": 0,
+      "collectIn": 3,
+      "collectOut": 0
+    }
+  },
+  "path": [
+    {
+      "target": "Y",
+      "full": [
+        [
+          "H",
+          "J",
+          "Y"
+        ]
+      ],
+      "four": []
+    },
+    {
+      "target": "B",
+      "full": [
+        [
+          "H",
+          "J",
+          "Y",
+          "B"
+        ],
+        [
+          "H",
+          "J",
+          "D",
+          "B"
+        ]
+      ],
+      "four": []
+    },
+    {
+      "target": "D",
+      "full": [
+        [
+          "H",
+          "J",
+          "D"
+        ]
+      ],
+      "four": []
+    }
+  ],
+  "rank": 2,
+  "starRank": 3
+}
