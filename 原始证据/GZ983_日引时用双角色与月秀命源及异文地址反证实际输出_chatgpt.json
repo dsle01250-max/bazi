@@ -1,0 +1,610 @@
+{
+  "round": "GZ983",
+  "scope": "Text clauses not validated predictions; modern hour-stem compatibility only, not full birth-date reconstruction. 4 Boolean states do not assign unmentioned outcomes. 戊/戌 candidate host sets assume year stem/branch only, not edition verdict.",
+  "checks": [
+    "reuse GZ961 positional counterexamples",
+    "reuse GZ262 time distinction no new durations",
+    "reuse GZ944 help not equivalent to generate",
+    "four role states with two singleton",
+    "same count different temporal constraints",
+    "same day-hour across months different source labels",
+    "same month-day-hour different host in Shidian reading",
+    "12 transcribed entries satisfy modern hour-stem rule",
+    "conditional five hours on same day in Shidian reading",
+    "戊 versus 戌 typed candidate sets differ",
+    "stem reading overlaps negative 辰 branch candidate"
+  ],
+  "gates": [
+    {
+      "I": 0,
+      "U": 0,
+      "count": 0,
+      "midConstraint": null,
+      "lateConstraint": null,
+      "bothQualified": null
+    },
+    {
+      "I": 0,
+      "U": 1,
+      "count": 1,
+      "midConstraint": "中年奔驰",
+      "lateConstraint": null,
+      "bothQualified": null
+    },
+    {
+      "I": 1,
+      "U": 0,
+      "count": 1,
+      "midConstraint": null,
+      "lateConstraint": "晚年不佳",
+      "bothQualified": null
+    },
+    {
+      "I": 1,
+      "U": 1,
+      "count": 2,
+      "midConstraint": null,
+      "lateConstraint": null,
+      "bothQualified": "引用得地仍需其他条件"
+    }
+  ],
+  "cases": [
+    {
+      "m": 7,
+      "d": "辛巳",
+      "h": "癸巳",
+      "tag": "近贵无权",
+      "source": "卷十二L3745",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "水"
+      ],
+      "pair": "辛巳癸巳"
+    },
+    {
+      "m": 8,
+      "d": "辛巳",
+      "h": "癸巳",
+      "tag": "从金得贵",
+      "source": "卷十二L3752",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "水"
+      ],
+      "pair": "辛巳癸巳"
+    },
+    {
+      "m": 9,
+      "d": "辛巳",
+      "h": "癸巳",
+      "tag": "金长生奇福",
+      "source": "卷十二L3761",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "水"
+      ],
+      "pair": "辛巳癸巳"
+    },
+    {
+      "m": 11,
+      "d": "辛巳",
+      "h": "丙申",
+      "host": "戌",
+      "tag": "显达",
+      "source": "识典L275–277",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "火"
+      ],
+      "pair": "辛巳丙申"
+    },
+    {
+      "m": 11,
+      "d": "辛巳",
+      "h": "丙申",
+      "host": "辰",
+      "tag": "遇而不遇",
+      "source": "识典L275–277",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "火"
+      ],
+      "pair": "辛巳丙申"
+    },
+    {
+      "m": 12,
+      "d": "庚申",
+      "h": "丁丑",
+      "tag": "全美",
+      "source": "识典L265",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "火"
+      ],
+      "pair": "庚申丁丑"
+    },
+    {
+      "m": 12,
+      "d": "庚申",
+      "h": "辛巳",
+      "tag": "全美",
+      "source": "识典L265",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "金"
+      ],
+      "pair": "庚申辛巳"
+    },
+    {
+      "m": 12,
+      "d": "庚申",
+      "h": "甲申",
+      "tag": "全美",
+      "source": "识典L265",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "木"
+      ],
+      "pair": "庚申甲申"
+    },
+    {
+      "m": 12,
+      "d": "庚申",
+      "h": "丙戌",
+      "tag": "遇而不遇",
+      "source": "识典L265",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "火"
+      ],
+      "pair": "庚申丙戌"
+    },
+    {
+      "m": 12,
+      "d": "庚申",
+      "h": "丙子",
+      "tag": "遇而不遇",
+      "source": "识典L265",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "火"
+      ],
+      "pair": "庚申丙子"
+    },
+    {
+      "m": 6,
+      "d": "庚寅",
+      "h": "甲申",
+      "tag": "不能大成",
+      "source": "维基L3738",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "木"
+      ],
+      "pair": "庚寅甲申"
+    },
+    {
+      "m": 10,
+      "d": "庚寅",
+      "h": "甲申",
+      "tag": "失主客",
+      "source": "维基L3770",
+      "hourLegal": true,
+      "base": [
+        "金",
+        "木"
+      ],
+      "pair": "庚寅甲申"
+    }
+  ],
+  "host": {
+    "stem": 6,
+    "xu": 5,
+    "both": [
+      "戊戌"
+    ],
+    "xor": [
+      "戊辰",
+      "甲戌",
+      "戊寅",
+      "丙戌",
+      "戊子",
+      "戊申",
+      "庚戌",
+      "戊午",
+      "壬戌"
+    ],
+    "stemChen": [
+      "戊辰"
+    ]
+  },
+  "hostRows": [
+    {
+      "p": "甲子",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "乙丑",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丙寅",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丁卯",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "戊辰",
+      "stem": true,
+      "xu": false,
+      "chen": true
+    },
+    {
+      "p": "己巳",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "庚午",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "辛未",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "壬申",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "癸酉",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "甲戌",
+      "stem": false,
+      "xu": true,
+      "chen": false
+    },
+    {
+      "p": "乙亥",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丙子",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丁丑",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "戊寅",
+      "stem": true,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "己卯",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "庚辰",
+      "stem": false,
+      "xu": false,
+      "chen": true
+    },
+    {
+      "p": "辛巳",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "壬午",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "癸未",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "甲申",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "乙酉",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丙戌",
+      "stem": false,
+      "xu": true,
+      "chen": false
+    },
+    {
+      "p": "丁亥",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "戊子",
+      "stem": true,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "己丑",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "庚寅",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "辛卯",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "壬辰",
+      "stem": false,
+      "xu": false,
+      "chen": true
+    },
+    {
+      "p": "癸巳",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "甲午",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "乙未",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丙申",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丁酉",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "戊戌",
+      "stem": true,
+      "xu": true,
+      "chen": false
+    },
+    {
+      "p": "己亥",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "庚子",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "辛丑",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "壬寅",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "癸卯",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "甲辰",
+      "stem": false,
+      "xu": false,
+      "chen": true
+    },
+    {
+      "p": "乙巳",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丙午",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丁未",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "戊申",
+      "stem": true,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "己酉",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "庚戌",
+      "stem": false,
+      "xu": true,
+      "chen": false
+    },
+    {
+      "p": "辛亥",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "壬子",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "癸丑",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "甲寅",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "乙卯",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "丙辰",
+      "stem": false,
+      "xu": false,
+      "chen": true
+    },
+    {
+      "p": "丁巳",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "戊午",
+      "stem": true,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "己未",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "庚申",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "辛酉",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    },
+    {
+      "p": "壬戌",
+      "stem": false,
+      "xu": true,
+      "chen": false
+    },
+    {
+      "p": "癸亥",
+      "stem": false,
+      "xu": false,
+      "chen": false
+    }
+  ],
+  "old": {
+    "position": {
+      "sameCountDifferentClass": 2,
+      "emptyPositionGateCollisions": 6,
+      "gatesOnlyNoble": 3,
+      "gatesOnlyRoot": 1,
+      "gatesBoth": 1,
+      "gatesNeither": 3
+    },
+    "time75": {
+      "L": 75,
+      "agree_third_years": 225,
+      "total_third_years": 225
+    },
+    "help": true
+  }
+}
