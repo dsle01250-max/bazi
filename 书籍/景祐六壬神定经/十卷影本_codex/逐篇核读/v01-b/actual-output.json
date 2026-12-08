@@ -1,0 +1,117 @@
+{
+  "scope": "source example subroutine and comparison tables; not a full chart",
+  "dayi_position_by_same_affinal_pair": [
+    {
+      "shending_direction": "東",
+      "pair": "乙庚",
+      "dayi_direction": "西",
+      "shending_color": "綠",
+      "dayi_color_by_pair": "縹",
+      "dayi_color_by_direction": "綠"
+    },
+    {
+      "shending_direction": "南",
+      "pair": "丁壬",
+      "dayi_direction": "北",
+      "shending_color": "紅",
+      "dayi_color_by_pair": "紫",
+      "dayi_color_by_direction": "紅"
+    },
+    {
+      "shending_direction": "西",
+      "pair": "辛丙",
+      "dayi_direction": "南",
+      "shending_color": "縹",
+      "dayi_color_by_pair": "紅",
+      "dayi_color_by_direction": "縹"
+    },
+    {
+      "shending_direction": "北",
+      "pair": "癸戊",
+      "dayi_direction": "中",
+      "shending_color": "紫",
+      "dayi_color_by_pair": "驪黃",
+      "dayi_color_by_direction": "紫"
+    },
+    {
+      "shending_direction": "中",
+      "pair": "己甲",
+      "dayi_direction": "東",
+      "shending_color": "紺",
+      "dayi_color_by_pair": "綠",
+      "dayi_color_by_direction": "驪黃"
+    }
+  ],
+  "same_affinal_pair_count": 5,
+  "same_pair_at_same_direction": 0,
+  "same_color_by_pair": 0,
+  "same_color_by_direction": 4,
+  "stem_table_differences_provisional_ji": [
+    {
+      "stem": "己",
+      "nlc_v01": "絳",
+      "lingxia_v10": "栗"
+    },
+    {
+      "stem": "辛",
+      "nlc_v01": "栗",
+      "lingxia_v10": "縹"
+    }
+  ],
+  "native_examples_and_computed_autumn": [
+    {
+      "season": "春",
+      "state_from_comparison": "旺",
+      "role": "self",
+      "colored_phase": "木",
+      "derived_color": "青",
+      "text_color": "青",
+      "matches": true
+    },
+    {
+      "season": "夏",
+      "state_from_comparison": "休",
+      "role": "mother",
+      "colored_phase": "水",
+      "derived_color": "黑",
+      "text_color": "黑",
+      "matches": true
+    },
+    {
+      "season": "季夏",
+      "state_from_comparison": "囚",
+      "role": "ghost",
+      "colored_phase": "金",
+      "derived_color": "白",
+      "text_color": "白",
+      "matches": true
+    },
+    {
+      "season": "秋",
+      "state_from_comparison": "死",
+      "role": "wife",
+      "colored_phase": "土",
+      "derived_color": "黃",
+      "text_color": null,
+      "matches": null
+    },
+    {
+      "season": "冬",
+      "state_from_comparison": "相",
+      "role": "child",
+      "colored_phase": "火",
+      "derived_color": "赤",
+      "text_color": "黃",
+      "matches": false
+    }
+  ],
+  "computed_autumn_used_in_fit": false,
+  "state_gate_native_matches": [
+    "春",
+    "夏",
+    "季夏"
+  ],
+  "fixed_color_negative_control_native_matches": [
+    "春"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "batch": "SJ-V01-B",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "99eaf97d604e43251d2ee71d8d0b918fe0130fc0",
+  "read_scope": {
+    "first": "ms-29fc7660:p013:L 釋五行第七",
+    "last": "ms-29fc7660:p016:R before 釋五音第九",
+    "pdf_pages_touched": 4,
+    "chapters_read": 2,
+    "continuous_chapters_cumulative": 8,
+    "distinct_pdf_pages_in_continuous_span_cumulative": 12,
+    "pdf_pages_exhaustively_collated": 0,
+    "other_selected_windows": ["p196-p199", "p252:R-L", "p277:L", "p315:R-L"],
+    "next": "ms-29fc7660:p016:R 釋五音第九"
+  },
+  "sections": [
+    {"id":"SJ-V01-07","title":"釋五行","range":["p013:L","p015:R"],"roles":["一至五生数","元素与五方","名义及物候"],"citations":["白虎通","許慎"]},
+    {"id":"SJ-V01-08","title":"釋五色","range":["p015:R","p016:R"],"roles":["方位正色","所畏与婚配","季旺召妹","方位间色"],"citations":["傳","蔡邕","釋例"]},
+    {"id":"SJ-V10-142-COLOR","title":"占射覆（颜色部分）","range":["p315:R","p315:L"],"roles":["用神旺衰作颜色门控","直接按十干配色","不同引书算法分开"],"citations":["史蘇五行傳","靈轄經","玉門經"]}
+  ],
+  "variants": [
+    {"id":"SJ-V01-B01","ms":"p013:L 白虎通起首金木水火土；p014:R-L 生数分列水火木金土","print":"p015 两处均水火木金土","typed":"p002:l038-p003:l008 同排印的排列","status":"影本的引书枚举与生数次序不同；不当作同一有序相生链"},
+    {"id":"SJ-V01-B02","ms":"p015:R-p016:R 方位五间色，未见五条十干色小注；末紺，一作緋","print":"p016 五间色相同，末紺后附戊黃己絳","typed":"p003:l009-l020 行括注，戊黄、己绛","status":"区分正文方位色与校注干色，不判定祖本"},
+    {"id":"SJ-V01-B03","ms":"p315:L 靈轄經己色栗（近形待核），辛色縹","print":"p016 卷一小注己絳、辛栗；二卷本无卷十同段","typed":"p003:l016,l020 卷一括注辛栗、己绛","status":"这是卷一小注与卷十另一引书的异表，不是同段逐字异文"},
+    {"id":"SJ-V01-B04","ms":"p315:R 冬木其色黃","comparison":"《五行大义》卷二五行体休王冬木相；按p315相从子色得赤","status":"条件反例未解；不校改底本、不把冬木预设成死"}
+  ],
+  "comparison_sources": {
+    "baihutong": "https://zh.wikisource.org/zh/%E7%99%BD%E8%99%8E%E9%80%9A/%E5%8D%B703#%E4%BA%94%E8%A1%8C",
+    "dayi_state": "https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html",
+    "dayi_color": "https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_03_g.html",
+    "dayi_local": "书籍/五行大义/ch003.txt:735,1485",
+    "jingji": "https://www.shidianguji.com/zh/book/NGJ892411999013122114408/chapter/1lmyja0dmtyyb",
+    "jingji_local": "书籍/五行精纪/ch010.txt:319,321",
+    "ming_comparison": "https://wk.100ke.info/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD"
+  },
+  "experiment_inputs": {
+    "four_readings_are": "source examples without date/time; June corresponds to seasonal summer for this comparison only",
+    "phase_colors":{"木":"青","火":"赤","土":"黃","金":"白","水":"黑"},
+    "generates":{"木":"火","火":"土","土":"金","金":"水","水":"木"},
+    "overcomes":{"木":"土","火":"金","土":"水","金":"木","水":"火"},
+    "relation_by_state":{"旺":"self","相":"child","死":"wife","囚":"ghost","休":"mother"},
+    "comparison_wood_states":{"春":"旺","夏":"休","季夏":"囚","秋":"死","冬":"相"},
+    "native_wood_examples":{"春":"青","冬":"黃","季夏":"白","夏":"黑"},
+    "shendingjing_wife_pairs_by_direction":{
+      "東":["乙庚","綠"],"南":["丁壬","紅"],"西":["辛丙","縹"],"北":["癸戊","紫"],"中":["己甲","紺"]
+    },
+    "dayi_wife_pairs_by_direction":{
+      "東":["己甲","綠"],"南":["辛丙","紅"],"西":["乙庚","縹"],"北":["丁壬","紫"],"中":["癸戊","驪黃"]
+    },
+    "nlc_v01_stem_gloss":{"甲":"青","乙":"碧","丙":"赤","丁":"紫","戊":"黃","己":"絳","庚":"白","辛":"栗","壬":"黑","癸":"綠"},
+    "lingxia_v10_stem_colors_provisional_ji_glyph":{"甲":"青","乙":"碧","丙":"赤","丁":"紫","戊":"黃","己":"栗","庚":"白","辛":"縹","壬":"黑","癸":"綠"}
+  }
+}

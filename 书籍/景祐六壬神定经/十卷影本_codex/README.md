@@ -18,7 +18,8 @@
 ## 逐篇核读进度
 
 - **SJ-V01-A**：[影本校录](逐篇核读/v01-a/影本校录.md)｜[精读与三见证校勘](逐篇核读/v01-a/精读与校勘.md)｜[机器证据、异文和进度](逐篇核读/v01-a/证据索引.json)｜[实跑](逐篇核读/v01-a/actual-output.json)。卷一前六篇读毕；卷二只取局部〈造式〉〈用式〉验证取址，不计精读。1939 排印参校件与两份用户源件同目录外存；其哈希和公开来源见本批机器证据。
-- 下批从影本 p013:L〈釋五行第七〉开始。接续见 [SJ-V01-A 凭证](../../../凭证/神定经卷一前六篇接续_20261208_codex.md)。
+- **SJ-V01-B**：[校录](逐篇核读/v01-b/影本校录.md)｜[精读与校勘](逐篇核读/v01-b/精读与校勘.md)｜[机器证据、异文和进度](逐篇核读/v01-b/证据索引.json)｜[实跑](逐篇核读/v01-b/actual-output.json)。卷一第七、八篇已读；卷十 p315 射覆用神旺衰取色，另见直接配干色与冬木反例。后卷均为位点核查，不计逐卷精读。
+- 下批从影本 p016:R〈釋五音第九〉开始。接续见 [SJ-V01-B 凭证](../../../凭证/神定经五行五色与卷十射覆接续_20261208_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -28,6 +29,7 @@ python -X utf8 工具/shendingjing_intake_codex.py check $book
 python -X utf8 工具/shendingjing_intake_codex.py search $book '逐歲推進' --field functions
 python -X utf8 工具/shendingjing_intake_codex.py search $book '靈轄經'
 python -X utf8 实验/神定经刚柔取址与脱申负控_codex.py "$book/逐篇核读/v01-a/证据索引.json"
+python -X utf8 实验/神定经五色与旺衰取色_codex.py "$book/逐篇核读/v01-b/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 
