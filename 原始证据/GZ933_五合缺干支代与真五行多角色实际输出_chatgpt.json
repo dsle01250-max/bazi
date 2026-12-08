@@ -1,0 +1,307 @@
+{
+  "scope": "Normalized five-pair candidate; 乙 clause 会/无 uncertain and 壬 contrary; no historical resolution. Conventional hidden-stem membership as comparator only, main stem first, no duration. Single legal pillar constraint not required in source. Missing-stem proxy not guaranteed actual transformation.",
+  "rows": [
+    {
+      "missing": "甲",
+      "retained": "己",
+      "proxy": "寅",
+      "lu": "寅",
+      "luMatch": true,
+      "hidden": [
+        "寅",
+        "亥"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": false,
+      "legalProxyCarriers": [
+        "甲寅",
+        "丙寅",
+        "戊寅",
+        "庚寅",
+        "壬寅"
+      ]
+    },
+    {
+      "missing": "乙",
+      "retained": "庚",
+      "proxy": "卯",
+      "lu": "卯",
+      "luMatch": true,
+      "hidden": [
+        "卯",
+        "辰",
+        "未"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": false,
+      "legalProxyCarriers": [
+        "乙卯",
+        "丁卯",
+        "己卯",
+        "辛卯",
+        "癸卯"
+      ]
+    },
+    {
+      "missing": "丙",
+      "retained": "辛",
+      "proxy": "巳",
+      "lu": "巳",
+      "luMatch": true,
+      "hidden": [
+        "寅",
+        "巳"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": true,
+      "legalProxyCarriers": [
+        "乙巳",
+        "丁巳",
+        "己巳",
+        "辛巳",
+        "癸巳"
+      ]
+    },
+    {
+      "missing": "丁",
+      "retained": "壬",
+      "proxy": "未",
+      "lu": "午",
+      "luMatch": false,
+      "hidden": [
+        "午",
+        "未",
+        "戌"
+      ],
+      "hiddenMatch": true,
+      "principal": false,
+      "onePillar": false,
+      "legalProxyCarriers": [
+        "乙未",
+        "丁未",
+        "己未",
+        "辛未",
+        "癸未"
+      ]
+    },
+    {
+      "missing": "戊",
+      "retained": "癸",
+      "proxy": "巳",
+      "lu": "巳",
+      "luMatch": true,
+      "hidden": [
+        "寅",
+        "辰",
+        "巳",
+        "申",
+        "戌"
+      ],
+      "hiddenMatch": true,
+      "principal": false,
+      "onePillar": true,
+      "legalProxyCarriers": [
+        "乙巳",
+        "丁巳",
+        "己巳",
+        "辛巳",
+        "癸巳"
+      ]
+    },
+    {
+      "missing": "己",
+      "retained": "甲",
+      "proxy": "未",
+      "lu": "午",
+      "luMatch": false,
+      "hidden": [
+        "丑",
+        "午",
+        "未"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": false,
+      "legalProxyCarriers": [
+        "乙未",
+        "丁未",
+        "己未",
+        "辛未",
+        "癸未"
+      ]
+    },
+    {
+      "missing": "庚",
+      "retained": "乙",
+      "proxy": "申",
+      "lu": "申",
+      "luMatch": true,
+      "hidden": [
+        "巳",
+        "申"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": false,
+      "legalProxyCarriers": [
+        "甲申",
+        "丙申",
+        "戊申",
+        "庚申",
+        "壬申"
+      ]
+    },
+    {
+      "missing": "辛",
+      "retained": "丙",
+      "proxy": "酉",
+      "lu": "酉",
+      "luMatch": true,
+      "hidden": [
+        "丑",
+        "酉",
+        "戌"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": false,
+      "legalProxyCarriers": [
+        "乙酉",
+        "丁酉",
+        "己酉",
+        "辛酉",
+        "癸酉"
+      ]
+    },
+    {
+      "missing": "壬",
+      "retained": "丁",
+      "proxy": "亥",
+      "lu": "亥",
+      "luMatch": true,
+      "hidden": [
+        "申",
+        "亥"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": true,
+      "legalProxyCarriers": [
+        "乙亥",
+        "丁亥",
+        "己亥",
+        "辛亥",
+        "癸亥"
+      ]
+    },
+    {
+      "missing": "癸",
+      "retained": "戊",
+      "proxy": "子",
+      "lu": "子",
+      "luMatch": true,
+      "hidden": [
+        "子",
+        "丑",
+        "辰"
+      ],
+      "hiddenMatch": true,
+      "principal": true,
+      "onePillar": true,
+      "legalProxyCarriers": [
+        "甲子",
+        "丙子",
+        "戊子",
+        "庚子",
+        "壬子"
+      ]
+    }
+  ],
+  "counts": {
+    "lu": 8,
+    "principal": 8,
+    "hidden": 10,
+    "onePillar": 4,
+    "choices": 19440,
+    "distinctBranches": 8
+  },
+  "inverse": {
+    "子": [
+      "癸"
+    ],
+    "寅": [
+      "甲"
+    ],
+    "卯": [
+      "乙"
+    ],
+    "巳": [
+      "丙",
+      "戊"
+    ],
+    "未": [
+      "丁",
+      "己"
+    ],
+    "申": [
+      "庚"
+    ],
+    "酉": [
+      "辛"
+    ],
+    "亥": [
+      "壬"
+    ]
+  },
+  "scopes": [
+    {
+      "host": "甲",
+      "trueHost": "土",
+      "truePair": "火",
+      "relation": "生主"
+    },
+    {
+      "host": "丁",
+      "trueHost": "木",
+      "truePair": "火",
+      "relation": "主生"
+    },
+    {
+      "host": "庚",
+      "trueHost": "金",
+      "truePair": "火",
+      "relation": "克主",
+      "mediated": "火→土→金"
+    }
+  ],
+  "cases": [
+    {
+      "retained": "丙",
+      "missing": "辛",
+      "branch": "酉",
+      "yiCandidate": true,
+      "renLiteral": false
+    },
+    {
+      "retained": "丙",
+      "missing": "辛",
+      "branch": "巳",
+      "yiCandidate": false,
+      "renLiteral": true
+    }
+  ],
+  "checks": {
+    "ten": true,
+    "hidden10": true,
+    "lu8": true,
+    "principal8": true,
+    "single4": true,
+    "collision8": true,
+    "choices19440": true,
+    "contexts3": true,
+    "renConflict": true
+  }
+}
