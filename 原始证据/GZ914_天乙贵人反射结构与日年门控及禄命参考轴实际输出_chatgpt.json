@@ -1,0 +1,396 @@
+{
+  "scope": "Textual anchor relations; later Tongxuan rules reused from GZ21. Conditional 24h equinox illustration, not actual calendar. Historical transmission unproven.",
+  "rows": [
+    {
+      "s": "甲",
+      "day": "丑",
+      "night": "未",
+      "yang": "未",
+      "yin": "丑",
+      "sameOrder": false,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 6
+    },
+    {
+      "s": "乙",
+      "day": "子",
+      "night": "申",
+      "yang": "申",
+      "yin": "子",
+      "sameOrder": false,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 8
+    },
+    {
+      "s": "丙",
+      "day": "亥",
+      "night": "酉",
+      "yang": "酉",
+      "yin": "亥",
+      "sameOrder": false,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 10
+    },
+    {
+      "s": "丁",
+      "day": "亥",
+      "night": "酉",
+      "yang": "亥",
+      "yin": "酉",
+      "sameOrder": true,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 10
+    },
+    {
+      "s": "戊",
+      "day": "丑",
+      "night": "未",
+      "yang": "丑",
+      "yin": "未",
+      "sameOrder": true,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 6
+    },
+    {
+      "s": "己",
+      "day": "子",
+      "night": "申",
+      "yang": "子",
+      "yin": "申",
+      "sameOrder": true,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 8
+    },
+    {
+      "s": "庚",
+      "day": "丑",
+      "night": "未",
+      "yang": "丑",
+      "yin": "未",
+      "sameOrder": true,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 6
+    },
+    {
+      "s": "辛",
+      "day": "午",
+      "night": "寅",
+      "yang": "寅",
+      "yin": "午",
+      "sameOrder": false,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 8
+    },
+    {
+      "s": "壬",
+      "day": "巳",
+      "night": "卯",
+      "yang": "卯",
+      "yin": "巳",
+      "sameOrder": false,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 10
+    },
+    {
+      "s": "癸",
+      "day": "巳",
+      "night": "卯",
+      "yang": "巳",
+      "yin": "卯",
+      "sameOrder": true,
+      "samePair": true,
+      "reflect": 8,
+      "offset": 10
+    }
+  ],
+  "maps": [
+    [
+      11,
+      8
+    ]
+  ],
+  "same": [
+    "丁",
+    "戊",
+    "己",
+    "庚",
+    "癸"
+  ],
+  "inverse": [
+    "甲",
+    "乙",
+    "丙",
+    "辛",
+    "壬"
+  ],
+  "fixed": [
+    "辰",
+    "戌"
+  ],
+  "excluded": [
+    "辰",
+    "戌"
+  ],
+  "offsets": [
+    6,
+    8,
+    10
+  ],
+  "seasonal": [
+    {
+      "s": "甲",
+      "upper": "未",
+      "lower": "丑",
+      "upperIsYang": true,
+      "upperIsNight": true
+    },
+    {
+      "s": "戊",
+      "upper": "未",
+      "lower": "丑",
+      "upperIsYang": false,
+      "upperIsNight": true
+    },
+    {
+      "s": "庚",
+      "upper": "未",
+      "lower": "丑",
+      "upperIsYang": false,
+      "upperIsNight": true
+    }
+  ],
+  "time": [
+    {
+      "h": 0,
+      "ziwu": true,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 1,
+      "ziwu": true,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 2,
+      "ziwu": true,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 3,
+      "ziwu": true,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 4,
+      "ziwu": true,
+      "sun": false,
+      "yinshen": true
+    },
+    {
+      "h": 5,
+      "ziwu": true,
+      "sun": false,
+      "yinshen": true
+    },
+    {
+      "h": 6,
+      "ziwu": true,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 7,
+      "ziwu": true,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 8,
+      "ziwu": true,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 9,
+      "ziwu": true,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 10,
+      "ziwu": true,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 11,
+      "ziwu": true,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 12,
+      "ziwu": false,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 13,
+      "ziwu": false,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 14,
+      "ziwu": false,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 15,
+      "ziwu": false,
+      "sun": true,
+      "yinshen": true
+    },
+    {
+      "h": 16,
+      "ziwu": false,
+      "sun": true,
+      "yinshen": false
+    },
+    {
+      "h": 17,
+      "ziwu": false,
+      "sun": true,
+      "yinshen": false
+    },
+    {
+      "h": 18,
+      "ziwu": false,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 19,
+      "ziwu": false,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 20,
+      "ziwu": false,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 21,
+      "ziwu": false,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 22,
+      "ziwu": false,
+      "sun": false,
+      "yinshen": false
+    },
+    {
+      "h": 23,
+      "ziwu": false,
+      "sun": false,
+      "yinshen": false
+    }
+  ],
+  "mismatch": {
+    "ziwuSun": 12,
+    "yinshenSun": 4
+  },
+  "cases": [
+    {
+      "id": "天元变化书",
+      "pillars": [
+        "丁卯",
+        "丙午",
+        "乙巳",
+        "丁亥",
+        "丁酉"
+      ],
+      "targets": [
+        "亥",
+        "酉"
+      ],
+      "positions": [
+        3,
+        4
+      ],
+      "yearPair": [
+        "亥",
+        "酉"
+      ],
+      "dayPair": [
+        "子",
+        "申"
+      ],
+      "yearMatches": true,
+      "dayMatches": false,
+      "observedPositionMatches": [
+        "亥",
+        "酉"
+      ]
+    },
+    {
+      "id": "福星扶贵人",
+      "pillars": [
+        "壬子",
+        "癸卯",
+        "庚戌",
+        "庚辰"
+      ],
+      "targets": [
+        "卯",
+        "巳"
+      ],
+      "positions": null,
+      "yearPair": [
+        "巳",
+        "卯"
+      ],
+      "dayPair": [
+        "丑",
+        "未"
+      ],
+      "yearMatches": true,
+      "dayMatches": false,
+      "observedPositionMatches": null
+    }
+  ],
+  "assertions": [
+    "pairTen",
+    "orderedFive",
+    "inverseFive",
+    "reflectionAll",
+    "reflectionInvolution",
+    "fixedExclusion",
+    "uniqueAffine",
+    "noUniformShift",
+    "halfYearOnlyOneYang",
+    "halfYearAllNight",
+    "ziwuEquinox12",
+    "yinshenEquinox4",
+    "yearDiscriminator",
+    "dingPositions"
+  ]
+}
