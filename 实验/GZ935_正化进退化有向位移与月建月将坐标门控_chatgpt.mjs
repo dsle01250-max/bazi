@@ -1,0 +1,15 @@
+function experiment(){
+ const G=[..."甲乙丙丁戊己庚辛壬癸"],B=[..."子丑寅卯辰巳午未申酉戌亥"],mod=(x,n)=>(x%n+n)%n,i=p=>Array.from({length:60},(_,k)=>k).find(k=>G[k%10]+B[k%12]===p);
+ const src={normal:"丙寅辛卯 丙辰辛卯 庚申乙酉 庚戌乙酉 己亥甲子 己丑甲子 癸巳戊午 癸未戊午 戊子癸丑 戊寅癸丑 己酉甲戌 己亥甲戌 乙巳庚辰 乙卯庚辰 壬午丁未 壬申丁未",forward:"甲辰己巳 丙寅辛卯 戊戌癸亥 庚申乙酉 丁丑壬寅 癸巳戊午 己亥甲子 辛未丙申",backward:"甲午己巳 乙巳庚辰 丁卯壬寅 戊子癸亥 壬申丁未 辛酉丙申 己亥甲戌 戊寅癸丑"};
+ const rows=Object.fromEntries(Object.entries(src).map(([k,s])=>[k,s.split(" ").map(p=>{const a=p.slice(0,2),b=p.slice(2),x=i(a),y=i(b);return {p,a,b,x,y,g:mod(y-x,10),d:mod(y-x,12),q:mod(y-x,60)}})]));
+ const counts=Object.fromEntries(Object.entries(rows).map(([k,a])=>[k,{n:a.length,plus:a.filter(x=>x.q===25).length,minus:a.filter(x=>x.q===35).length}]));
+ const overlaps={forward:rows.normal.filter(x=>rows.forward.some(y=>y.p===x.p)).map(x=>x.p),backward:rows.normal.filter(x=>rows.backward.some(y=>y.p===x.p)).map(x=>x.p)};
+ const groups=Array.from({length:8},(_,k)=>rows.normal.slice(2*k,2*k+2)).map(a=>({target:a[0].b,source:a.map(x=>x.a),same:a[0].b===a[1].b,opposite:a[0].d!==a[1].d}));
+ const examples=[["丁巳","癸丑","戊戌","癸亥"],["丙子","戊戌","辛酉","丙申"]].map(ps=>{const [y,m,d,h]=ps.map(i);return {ps,delta:mod(h-d,60),monthStemOK:m%10===mod(2*(y%5)+2+mod(m%12-2,12),10),hourStemOK:h%10===mod(2*(d%5)+h%12,10)}});
+ const phases=Array.from({length:24},(_,k)=>{const b=mod(2+Math.floor(k/2),12),c=2-k%2,j=mod(c-b,12);return {k,b:B[b],j:B[j],c}});
+ const coords=[1,2].map(c=>{const R=x=>mod(c-x,12),C=x=>mod(1-x,12);const pair=Object.values(rows).flat().map(x=>({p:x.p,d:x.d,after:mod(R(x.y%12)-R(x.x%12),12)}));return {c,tri:[0,1,2,3].map(r=>mod(c-r,4)),directionFlip:pair.filter(x=>x.after===mod(-x.d,12)).length,total:pair.length,opposition:Array.from({length:12},(_,x)=>R(x+6)===mod(R(x)+6,12)).filter(Boolean).length,conjugateLiuhe:mod(2*c-1,12),sameLiuhe:Array.from({length:12},(_,x)=>R(C(x))===C(R(x))).filter(Boolean).length,unchangedStemLegal:Array.from({length:60},(_,x)=>x%2===R(x%12)%2).filter(Boolean).length};});
+ const mixed=[1,2].flatMap(c=>[1,2].map(e=>({from:c,to:e,plus:mod(e-c-1,12),minus:mod(e-c+1,12)})));
+ const checks={allStemPair:Object.values(rows).flat().every(x=>x.g===5),normal16:counts.normal.n===16&&counts.normal.plus===8&&counts.normal.minus===8,plus8:counts.forward.plus===8,minus8:counts.backward.minus===8,normalPairs:groups.every(x=>x.same&&x.opposite),examples:examples[0].delta===25&&examples[1].delta===35&&examples.every(x=>x.monthStemOK&&x.hourStemOK),reflection:coords.every(x=>x.directionFlip===32&&x.opposition===12),parity:coords[0].unchangedStemLegal===0&&coords[1].unchangedStemLegal===60,liuhe:coords[0].sameLiuhe===12&&coords[1].sameLiuhe===0,phases:phases.length===24&&new Set(phases.map(x=>x.b+x.j)).size===24};
+ if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify({checks,counts,examples}));return {scope:"Transcribed listed pairs only; directed pair order and fixed-frame reflection. No historical date or actual month-general assignment to natal day/hour. Standard jie/zhongqi candidate only.",rows,counts,overlaps,groups,examples,phases,coords,mixed,checks};
+}
+console.log(JSON.stringify(experiment(),null,2));
