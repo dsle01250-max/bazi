@@ -1,0 +1,230 @@
+{
+  "source": "ms-29fc7660:p270:L",
+  "calculated_by": "Codex",
+  "input": {
+    "id": "S08",
+    "locus": "ms-29fc7660:p270:L",
+    "anchor_text": "假令十一月丑將丙辰日巳時占宅／丙爲人丙祿在巳／辰爲宅子會辰爲水",
+    "month_general": "丑",
+    "hour": "巳",
+    "day_stem": "丙",
+    "day_branch": "辰",
+    "expected_house_upper": "子",
+    "pairs_ground_sky": [
+      "申辰",
+      "未卯",
+      "午寅",
+      "巳丑",
+      "辰子",
+      "卯亥",
+      "寅戌",
+      "丑酉",
+      "子申",
+      "亥未"
+    ]
+  },
+  "comparison": {
+    "general_on_hour": {
+      "offset": 8,
+      "house": "子",
+      "matches": 10,
+      "rows": [
+        {
+          "ground": "子",
+          "predicted_sky": "申",
+          "read_from_image": "申"
+        },
+        {
+          "ground": "丑",
+          "predicted_sky": "酉",
+          "read_from_image": "酉"
+        },
+        {
+          "ground": "寅",
+          "predicted_sky": "戌",
+          "read_from_image": "戌"
+        },
+        {
+          "ground": "卯",
+          "predicted_sky": "亥",
+          "read_from_image": "亥"
+        },
+        {
+          "ground": "辰",
+          "predicted_sky": "子",
+          "read_from_image": "子"
+        },
+        {
+          "ground": "巳",
+          "predicted_sky": "丑",
+          "read_from_image": "丑"
+        },
+        {
+          "ground": "午",
+          "predicted_sky": "寅",
+          "read_from_image": "寅"
+        },
+        {
+          "ground": "未",
+          "predicted_sky": "卯",
+          "read_from_image": "卯"
+        },
+        {
+          "ground": "申",
+          "predicted_sky": "辰",
+          "read_from_image": "辰"
+        },
+        {
+          "ground": "酉",
+          "predicted_sky": "巳",
+          "read_from_image": null
+        },
+        {
+          "ground": "戌",
+          "predicted_sky": "午",
+          "read_from_image": null
+        },
+        {
+          "ground": "亥",
+          "predicted_sky": "未",
+          "read_from_image": "未"
+        }
+      ]
+    },
+    "reversed_alignment": {
+      "offset": 4,
+      "house": "申",
+      "matches": 0,
+      "rows": [
+        {
+          "ground": "子",
+          "predicted_sky": "辰",
+          "read_from_image": "申"
+        },
+        {
+          "ground": "丑",
+          "predicted_sky": "巳",
+          "read_from_image": "酉"
+        },
+        {
+          "ground": "寅",
+          "predicted_sky": "午",
+          "read_from_image": "戌"
+        },
+        {
+          "ground": "卯",
+          "predicted_sky": "未",
+          "read_from_image": "亥"
+        },
+        {
+          "ground": "辰",
+          "predicted_sky": "申",
+          "read_from_image": "子"
+        },
+        {
+          "ground": "巳",
+          "predicted_sky": "酉",
+          "read_from_image": "丑"
+        },
+        {
+          "ground": "午",
+          "predicted_sky": "戌",
+          "read_from_image": "寅"
+        },
+        {
+          "ground": "未",
+          "predicted_sky": "亥",
+          "read_from_image": "卯"
+        },
+        {
+          "ground": "申",
+          "predicted_sky": "子",
+          "read_from_image": "辰"
+        },
+        {
+          "ground": "酉",
+          "predicted_sky": "丑",
+          "read_from_image": null
+        },
+        {
+          "ground": "戌",
+          "predicted_sky": "寅",
+          "read_from_image": null
+        },
+        {
+          "ground": "亥",
+          "predicted_sky": "卯",
+          "read_from_image": "未"
+        }
+      ]
+    },
+    "no_rotation": {
+      "offset": 0,
+      "house": "辰",
+      "matches": 0,
+      "rows": [
+        {
+          "ground": "子",
+          "predicted_sky": "子",
+          "read_from_image": "申"
+        },
+        {
+          "ground": "丑",
+          "predicted_sky": "丑",
+          "read_from_image": "酉"
+        },
+        {
+          "ground": "寅",
+          "predicted_sky": "寅",
+          "read_from_image": "戌"
+        },
+        {
+          "ground": "卯",
+          "predicted_sky": "卯",
+          "read_from_image": "亥"
+        },
+        {
+          "ground": "辰",
+          "predicted_sky": "辰",
+          "read_from_image": "子"
+        },
+        {
+          "ground": "巳",
+          "predicted_sky": "巳",
+          "read_from_image": "丑"
+        },
+        {
+          "ground": "午",
+          "predicted_sky": "午",
+          "read_from_image": "寅"
+        },
+        {
+          "ground": "未",
+          "predicted_sky": "未",
+          "read_from_image": "卯"
+        },
+        {
+          "ground": "申",
+          "predicted_sky": "申",
+          "read_from_image": "辰"
+        },
+        {
+          "ground": "酉",
+          "predicted_sky": "酉",
+          "read_from_image": null
+        },
+        {
+          "ground": "戌",
+          "predicted_sky": "戌",
+          "read_from_image": null
+        },
+        {
+          "ground": "亥",
+          "predicted_sky": "亥",
+          "read_from_image": "未"
+        }
+      ]
+    }
+  },
+  "limits": "Explicit anchors, no fit. Compartments in one figure are linked, not ten independent cases. Does not verify the twelve guest table or infer which method any other chapter uses."
+}

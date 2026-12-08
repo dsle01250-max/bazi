@@ -1,0 +1,74 @@
+{
+  "case": {
+    "locus": "ms-29fc7660:p257:L",
+    "female_start_sign": "壬申",
+    "written_female_start_age": 2,
+    "female_example": [
+      21,
+      "壬子"
+    ],
+    "male_start": [
+      1,
+      "丙寅"
+    ],
+    "male_examples": [
+      [
+        61,
+        "丙寅"
+      ],
+      [
+        62,
+        "丁卯"
+      ],
+      [
+        65,
+        "庚午"
+      ]
+    ]
+  },
+  "calculated_by": "Codex",
+  "female": [
+    {
+      "age_origin": 1,
+      "direction": -1,
+      "steps": -20,
+      "predicted": "壬子"
+    },
+    {
+      "age_origin": 1,
+      "direction": 1,
+      "steps": 20,
+      "predicted": "壬辰"
+    },
+    {
+      "age_origin": 2,
+      "direction": -1,
+      "steps": -19,
+      "predicted": "癸丑"
+    },
+    {
+      "age_origin": 2,
+      "direction": 1,
+      "steps": 19,
+      "predicted": "辛卯"
+    }
+  ],
+  "male": [
+    {
+      "age": 61,
+      "expected": "丙寅",
+      "predicted": "丙寅"
+    },
+    {
+      "age": 62,
+      "expected": "丁卯",
+      "predicted": "丁卯"
+    },
+    {
+      "age": 65,
+      "expected": "庚午",
+      "predicted": "庚午"
+    }
+  ],
+  "scope": "New passage of the same manuscript, not an independent witness; no silent correction of 二 or 壬午."
+}
