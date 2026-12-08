@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "batch": "SJ-V02-A",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "ec04b704604f7f63d7f3131e25addfdd2c09dca9",
+  "observed_upstream_commit": "68aaa2a5b9dd1299d4c726541f63d6d177b0303b",
+  "read_scope": {
+    "first": "ms-29fc7660:p037:L 釋相生第二十一",
+    "last": "ms-29fc7660:p044:L before 釋日出沒第二十六",
+    "pdf_pages_touched": 8,
+    "chapters_read": 5,
+    "continuous_chapters_cumulative": 25,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative": 39,
+    "pdf_pages_exhaustively_collated": 0,
+    "other_selected_windows": ["p036:L TOC 釋曆度", "p056:R 用式 reused"],
+    "next": "ms-29fc7660:p044:L 釋日出沒第二十六"
+  },
+  "sections": [
+    {"id": "SJ-V02-21", "title": "釋相生", "range": ["p037:L", "p037:L"], "roles": ["五行有向生"], "citations": ["金匱經"]},
+    {"id": "SJ-V02-22", "title": "釋相剋", "range": ["p038:R", "p038:R"], "roles": ["五行有向克"], "citations": ["金匱經"]},
+    {"id": "SJ-V02-23", "title": "釋月將", "range": ["p038:R", "p040:L"], "roles": ["月建对名义十二将", "动天静地", "上下与气态分别取事"], "citations": ["金匱經"]},
+    {"id": "SJ-V02-24", "title": "釋曆度", "range": ["p040:L", "p041:L"], "roles": ["宿度区间转月将", "古历入次度范围"], "citations": ["三統曆", "費直說周易", "蔡邕月令章句", "陳卓"]},
+    {"id": "SJ-V02-25", "title": "釋日度", "range": ["p042:R", "p044:L"], "roles": ["崇天历二十四气日宿", "例示同月跨界换将"], "citations": ["崇天曆"]}
+  ],
+  "variants": [
+    {"id": "SJ-V02-A01", "ms": "p036:L及p040:L 曆度；p038:L 登明、河魁", "print": "p028 璧度；p027 徵明、天魁", "typed": "p008:l011 璧度；p007:l033-l034 徵明、天魁", "status": "章节名、术语名差别不改变两表内的指定支址"},
+    {"id": "SJ-V02-A02", "ms": "p044:R 小雪危一度四十八分；大雪箕初三十分", "print": "p031 小雪尾一度四十八分；大雪箕初三十分", "typed": "p009图面及l012-l014 小雪尾、额外大雪尾、再大雪箕", "status": "危/尾是实质宿位异读；额外大雪在文字附件PDF已实有，不是本地提取重复"},
+    {"id": "SJ-V02-A03", "ms": "p043:R 立夏昴一度五十二分；p043:L 大暑柳五度四十八分", "print": "p030 立夏昴二度五十二分；大暑柳五度四十分", "typed": "p008:l040、p009:l004 同排印", "status": "数值异文不改变此模型下这两行所取的将"},
+    {"id": "SJ-V02-A04", "ms": "p042:L 冬至旁一作四分、大寒旁一作九分；p043:L 处暑、白露旁一作三分、寒露旁一作五分；小暑井旁见房", "print": "p029-p031 这些主表行未排该旁文", "status": "只把明确份数作为异读敏感性对象，不认房为改宿指令；大雪旁注末项未核清"}
+  ],
+  "references": {
+    "p41_table": "数据/历推P41_景祐十二月将宿度边界表_chatgpt.csv.md",
+    "p41_worktree_sha256": "a0612c66b8d907477e8afb40c5871ea36c90887f9af373054da52d2c16c5b0e6",
+    "gz52": "备忘/GZ52_状态增量_chatgpt.md",
+    "wu_yu": "https://www11.ihp.sinica.edu.tw/storage/w2_file/2857pjdPbqn.pdf#page=20"
+  },
+  "experiment_inputs": {
+    "solar_mansions_order": "角亢氐房心尾箕斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸",
+    "month_number_and_builds": "寅卯辰巳午未申酉戌亥子丑",
+    "nominal_generals": "亥戌酉申未午巳辰卯寅丑子",
+    "ms_terms": [
+      ["冬至","斗",6,26], ["小寒","斗",22,22], ["大寒","女",6,77],
+      ["立春","危",0,97], ["雨水","危",16,53], ["惊蛰","室",14,20],
+      ["春分","奎",2,50], ["清明","娄",0,40], ["谷雨","胃",2,40],
+      ["立夏","昴",1,52], ["小满","毕",6,28], ["芒种","参",3,89],
+      ["夏至","井",9,13], ["小暑","井",23,66], ["大暑","柳",5,48],
+      ["立秋","星",5,98], ["处暑","张",13,86], ["白露","翼",10,12],
+      ["秋分","轸",6,1], ["寒露","角",2,54], ["霜降","亢",4,98],
+      ["立冬","氐",11,5], ["小雪","危",1,48], ["大雪","箕",0,30]
+    ],
+    "print_changes": {"立夏":["昴",2,52], "大暑":["柳",5,40], "小雪":["尾",1,48]},
+    "clear_fraction_glosses": {"冬至":4, "大寒":9, "处暑":3, "白露":3, "寒露":5},
+    "native_case": [
+      {"month":11, "lunar_day":15, "term":"冬至", "solar":["斗",6,0], "general":"寅"},
+      {"month":11, "lunar_day":21, "term":null, "solar":["斗",12,0], "general":"丑"}
+    ],
+    "test_hour_only": "巳",
+    "synthetic_fraction_probe": ["斗",11,50]
+  }
+}
