@@ -24,7 +24,8 @@
 - **SJ-V01-E**：[校录](逐篇核读/v01-e/影本校录.md)｜[精读与校勘](逐篇核读/v01-e/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-e/证据索引.json)｜[实跑](逐篇核读/v01-e/actual-output.json)。卷一第十三、十四篇已读；四门同方异文，分开人体朝暮、地盘四隅与两盘对齐。复用占宅例反证把转身当成换正时。
 - **SJ-V01-F**：[校录](逐篇核读/v01-f/影本校录.md)｜[精读与校勘](逐篇核读/v01-f/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-f/证据索引.json)｜[实跑](逐篇核读/v01-f/actual-output.json)。读毕〈釋德〉；同盘两个加临锁定偏移，原例发用申不变，德改伤害判断，保留影本卯乙异读。
 - **SJ-V01-G**：[校录](逐篇核读/v01-g/影本校录.md)｜[精读与校勘](逐篇核读/v01-g/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-g/证据索引.json)｜[实跑](逐篇核读/v01-g/actual-output.json)。卷一第十六至十八篇已读；卷四同盘阳刑、阳德分址。NLC511 外存及哈希见索引。
-- 下批从影本 p033:R〈釋殺第十九〉开始。接续见 [SJ-V01-G 凭证](../../../凭证/神定经刑害鬼与刑德分址接续_20261208_codex.md)。
+- **SJ-V01-H**：[校录](逐篇核读/v01-h/影本校录.md)｜[精读与校勘](逐篇核读/v01-h/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-h/证据索引.json)｜[实跑](逐篇核读/v01-h/actual-output.json)。卷一第十九、二十篇已读，卷一20篇收尾；卷十金神加行年给明确下游，支数可区分金神标而不能唯一确定年月杀。
+- 下批从影本 p037:L 卷二〈釋相生第二十一〉开始。接续见 [SJ-V01-H 凭证](../../../凭证/神定经释杀释数与卷一完读接续_20261208_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -40,6 +41,7 @@ python -X utf8 实验/神定经六情与三宫酒味_codex.py "$book/逐篇核�
 python -X utf8 实验/神定经四门坐标与朝暮负控_codex.py "$book/逐篇核读/v01-e/证据索引.json"
 python -X utf8 实验/神定经德神后置与卯乙取址_codex.py "$book/逐篇核读/v01-f/证据索引.json"
 python -X utf8 实验/神定经刑害鬼与刑德分址_codex.py "$book/逐篇核读/v01-g/证据索引.json"
+python -X utf8 实验/神定经杀数与金神加行年_codex.py "$book/逐篇核读/v01-h/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 

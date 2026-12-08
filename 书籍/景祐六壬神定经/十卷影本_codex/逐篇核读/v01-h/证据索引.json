@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "batch": "SJ-V01-H",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "415cae53dc18bac503aa1acd02ea590b86266273",
+  "observed_upstream_commit": "0f3edd657a11fe2f69a265f159d4e9766edd9c58",
+  "read_scope": {
+    "first": "ms-29fc7660:p033:R 釋殺第十九",
+    "last": "ms-29fc7660:p035:L 十二支數末",
+    "pdf_pages_touched": 3,
+    "chapters_read": 2,
+    "continuous_chapters_cumulative": 20,
+    "distinct_pdf_pages_in_continuous_span_cumulative": 31,
+    "pdf_pages_exhaustively_collated": 0,
+    "other_selected_windows": ["p036:L-p037:R volume II contents", "p037:L next heading", "p292:L illness given Day-read rule", "p294:L illness year-class overlay", "p295:R adjacent rule"],
+    "next": "ms-29fc7660:p037:L 卷之二 釋相生第二十一"
+  },
+  "sections": [
+    {"id": "SJ-V01-19", "title": "釋殺", "range": ["p033:R", "p035:R"], "roles": ["三合组到劫灾天杀", "孟仲季金神定支", "年月与天杀同表", "三传与天将并杀读速重"], "citations": ["傳"]},
+    {"id": "SJ-V01-20", "title": "釋數", "range": ["p035:R", "p035:L"], "roles": ["五行生数成数", "十干五合共数", "十二支对冲共数"], "citations": ["傳"]},
+    {"id": "SJ-V10-121-SHA", "title": "占疾病的金神三殺加行年", "range": ["p294:L", "p294:L"], "roles": ["按年类定天盘标", "加临对象是行年", "同列另有月杀，不能互换"]}
+  ],
+  "variants": [
+    {"id": "SJ-V01-H01", "ms": "p033:R 陰氣死毒", "print": "p024 陰氣尤毒", "typed": "p007:l002 阴气尤毒", "status": "定义异读，不作用于表"},
+    {"id": "SJ-V01-H02", "ms": "p034:L 乘旺相氣來剋；p035:R 日辰人年", "print": "p025 乘三象氣來克日辰人年", "typed": "p007:l016 三象气", "status": "触发条件实质不同；p292:L 同影本再见旺相氣，不能据此抹去排印读法"},
+    {"id": "SJ-V01-H03", "ms": "p035:L 十干数在先，十二支数在后", "print": "p025 十二支数在先，十干数在后", "typed": "p007:l021-l022 先支后干", "status": "三套数值不变，前后次序不是运算顺序"}
+  ],
+  "cross_references": {
+    "ming_sanming": "https://www.shidianguji.com/zh/book/SK1610/chapter/1kutiho2qvrpv",
+    "song_wuxing": "https://www.shidianguji.com/book/NGJ892411999013122114408/chapter/1lmyjajth96vu",
+    "gz435_run": "实验/GZ435_金杀数值生成与勾绞实际输出_chatgpt.json",
+    "gz435_worktree_sha256": "2184693c3902f23cd004f4d04ce36aa81f0d25c5912f365b79f3ee8a3793376c"
+  },
+  "experiment_inputs": {
+    "groups": [
+      {"keys": "巳酉丑", "three": "寅卯辰", "year_month_marker": "辰"},
+      {"keys": "申子辰", "three": "巳午未", "year_month_marker": "未"},
+      {"keys": "亥卯未", "three": "申酉戌", "year_month_marker": "戌"},
+      {"keys": "寅午戌", "three": "亥子丑", "year_month_marker": "丑"}
+    ],
+    "golden_marker": {"寅申巳亥": "酉", "子午卯酉": "巳", "辰戌丑未": "丑"},
+    "late_application": {"locus": "ms-29fc7660:p294:L", "year_classes": {"孟": "酉", "仲": "巳", "季": "丑"},
+                         "exact_year_key": null, "earth_address_key": "行年"},
+    "birth_and_completion": {"水": [1, 6], "火": [2, 7], "木": [3, 8], "金": [4, 9], "土": [5, 10]},
+    "branch_number": {"子午": 9, "丑未": 8, "寅申": 7, "卯酉": 6, "辰戌": 5, "巳亥": 4},
+    "stem_number": {"甲己": 9, "乙庚": 8, "丙辛": 7, "丁壬": 6, "戊癸": 5},
+    "synthetic_year_class": "孟",
+    "synthetic_transmissions": ["卯", "巳", "未"],
+    "synthetic_auspicious_and_inauspicious": ["吉", "凶"]
+  }
+}

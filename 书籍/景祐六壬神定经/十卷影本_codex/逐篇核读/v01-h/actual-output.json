@@ -1,0 +1,176 @@
+{
+  "scope": "Direct collation and conditional placement. No clinical, historical outcome, or new native chart claimed.",
+  "three_marker_rows_agree_with_frozen_gz435": 12,
+  "branch_number_fibers_golden_mark": [
+    {
+      "shared_number": 9,
+      "keys": "子午",
+      "possible_outputs": [
+        "巳"
+      ]
+    },
+    {
+      "shared_number": 8,
+      "keys": "丑未",
+      "possible_outputs": [
+        "丑"
+      ]
+    },
+    {
+      "shared_number": 7,
+      "keys": "寅申",
+      "possible_outputs": [
+        "酉"
+      ]
+    },
+    {
+      "shared_number": 6,
+      "keys": "卯酉",
+      "possible_outputs": [
+        "巳"
+      ]
+    },
+    {
+      "shared_number": 5,
+      "keys": "辰戌",
+      "possible_outputs": [
+        "丑"
+      ]
+    },
+    {
+      "shared_number": 4,
+      "keys": "巳亥",
+      "possible_outputs": [
+        "酉"
+      ]
+    }
+  ],
+  "same_numbers_do_not_determine_year_month_positions": [
+    {
+      "shared_number": 9,
+      "keys": "子午",
+      "possible_outputs": [
+        "丑",
+        "未"
+      ]
+    },
+    {
+      "shared_number": 8,
+      "keys": "丑未",
+      "possible_outputs": [
+        "戌",
+        "辰"
+      ]
+    },
+    {
+      "shared_number": 7,
+      "keys": "寅申",
+      "possible_outputs": [
+        "丑",
+        "未"
+      ]
+    },
+    {
+      "shared_number": 6,
+      "keys": "卯酉",
+      "possible_outputs": [
+        "戌",
+        "辰"
+      ]
+    },
+    {
+      "shared_number": 5,
+      "keys": "辰戌",
+      "possible_outputs": [
+        "丑",
+        "未"
+      ]
+    },
+    {
+      "shared_number": 4,
+      "keys": "巳亥",
+      "possible_outputs": [
+        "戌",
+        "辰"
+      ]
+    }
+  ],
+  "stem_numbers_share_partition_with_stem_de": [
+    {
+      "shared_number": 9,
+      "keys": "甲己",
+      "possible_outputs": [
+        "甲"
+      ]
+    },
+    {
+      "shared_number": 8,
+      "keys": "乙庚",
+      "possible_outputs": [
+        "庚"
+      ]
+    },
+    {
+      "shared_number": 7,
+      "keys": "丙辛",
+      "possible_outputs": [
+        "丙"
+      ]
+    },
+    {
+      "shared_number": 6,
+      "keys": "丁壬",
+      "possible_outputs": [
+        "壬"
+      ]
+    },
+    {
+      "shared_number": 5,
+      "keys": "戊癸",
+      "possible_outputs": [
+        "戊"
+      ]
+    }
+  ],
+  "year_key_textual_gap": null,
+  "illustrative_year_overlay_not_an_illness_case": [
+    {
+      "reused_spatial_fixture": "V01-F",
+      "month_general": "亥",
+      "hour": "未",
+      "kept_year_mark": "酉",
+      "xingnian_addresses_activating": "巳",
+      "if_replace_year_key_with_xingnian": "酉",
+      "wrong_static_ground_address": "酉"
+    },
+    {
+      "reused_spatial_fixture": "V01-G",
+      "month_general": "亥",
+      "hour": "卯",
+      "kept_year_mark": "酉",
+      "xingnian_addresses_activating": "丑",
+      "if_replace_year_key_with_xingnian": "丑",
+      "wrong_static_ground_address": "酉"
+    }
+  ],
+  "fixed_synthetic_transmissions": [
+    "卯",
+    "巳",
+    "未"
+  ],
+  "post_transmission_predicate_controls": {
+    "coincides_with_auspicious_general": [
+      {
+        "sky": "巳",
+        "phase_of_result": "吉事速"
+      }
+    ],
+    "swap_general_placement_not_transmissions": [
+      {
+        "sky": "巳",
+        "phase_of_result": "凶尤重"
+      }
+    ],
+    "marker_off_transmissions": []
+  }
+}
