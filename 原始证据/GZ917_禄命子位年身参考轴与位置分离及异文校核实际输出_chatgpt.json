@@ -1,0 +1,350 @@
+{
+  "scope": "Textual role and element tests only; no fortune/children outcome validation or calendar dates. Two Tianyuan examples share one text; not independent historical witnesses.",
+  "rows": [
+    {
+      "id": "天元变化书A",
+      "p": [
+        "丁巳",
+        "壬寅",
+        "己亥",
+        "己巳"
+      ],
+      "target": "木",
+      "hourHas": true,
+      "v": {
+        "stem": [
+          "火",
+          "水",
+          "土",
+          "土"
+        ],
+        "branch": [
+          "火",
+          "木",
+          "水",
+          "火"
+        ],
+        "nayin": [
+          "土",
+          "金",
+          "木",
+          "木"
+        ]
+      },
+      "candidates": [
+        {
+          "carrier": "stem",
+          "axis": "年",
+          "element": "火",
+          "target": "水",
+          "targetMatches": false
+        },
+        {
+          "carrier": "stem",
+          "axis": "日",
+          "element": "土",
+          "target": "木",
+          "targetMatches": true
+        },
+        {
+          "carrier": "branch",
+          "axis": "年",
+          "element": "火",
+          "target": "水",
+          "targetMatches": false
+        },
+        {
+          "carrier": "branch",
+          "axis": "日",
+          "element": "水",
+          "target": "土",
+          "targetMatches": false
+        },
+        {
+          "carrier": "nayin",
+          "axis": "年",
+          "element": "土",
+          "target": "木",
+          "targetMatches": true
+        },
+        {
+          "carrier": "nayin",
+          "axis": "日",
+          "element": "木",
+          "target": "金",
+          "targetMatches": false
+        }
+      ],
+      "h": [
+        {
+          "carrier": "stem",
+          "has": false
+        },
+        {
+          "carrier": "branch",
+          "has": false
+        },
+        {
+          "carrier": "nayin",
+          "has": true
+        }
+      ],
+      "monthStem": "壬",
+      "hourStem": "己",
+      "monthConsistent": true,
+      "hourConsistent": true
+    },
+    {
+      "id": "天元变化书B",
+      "p": [
+        "丁巳",
+        "庚戌",
+        "壬申",
+        "己酉"
+      ],
+      "target": "木",
+      "hourHas": false,
+      "v": {
+        "stem": [
+          "火",
+          "金",
+          "水",
+          "土"
+        ],
+        "branch": [
+          "火",
+          "土",
+          "金",
+          "金"
+        ],
+        "nayin": [
+          "土",
+          "金",
+          "金",
+          "土"
+        ]
+      },
+      "candidates": [
+        {
+          "carrier": "stem",
+          "axis": "年",
+          "element": "火",
+          "target": "水",
+          "targetMatches": false
+        },
+        {
+          "carrier": "stem",
+          "axis": "日",
+          "element": "水",
+          "target": "土",
+          "targetMatches": false
+        },
+        {
+          "carrier": "branch",
+          "axis": "年",
+          "element": "火",
+          "target": "水",
+          "targetMatches": false
+        },
+        {
+          "carrier": "branch",
+          "axis": "日",
+          "element": "金",
+          "target": "火",
+          "targetMatches": false
+        },
+        {
+          "carrier": "nayin",
+          "axis": "年",
+          "element": "土",
+          "target": "木",
+          "targetMatches": true
+        },
+        {
+          "carrier": "nayin",
+          "axis": "日",
+          "element": "金",
+          "target": "火",
+          "targetMatches": false
+        }
+      ],
+      "h": [
+        {
+          "carrier": "stem",
+          "has": false
+        },
+        {
+          "carrier": "branch",
+          "has": false
+        },
+        {
+          "carrier": "nayin",
+          "has": false
+        }
+      ],
+      "monthStem": "庚",
+      "hourStem": "己",
+      "monthConsistent": true,
+      "hourConsistent": true
+    }
+  ],
+  "models": [
+    {
+      "axis": "年",
+      "carrier": "stem",
+      "matches": 0
+    },
+    {
+      "axis": "日",
+      "carrier": "stem",
+      "matches": 1
+    },
+    {
+      "axis": "年",
+      "carrier": "branch",
+      "matches": 0
+    },
+    {
+      "axis": "日",
+      "carrier": "branch",
+      "matches": 0
+    },
+    {
+      "axis": "年",
+      "carrier": "nayin",
+      "matches": 2
+    },
+    {
+      "axis": "日",
+      "carrier": "nayin",
+      "matches": 0
+    }
+  ],
+  "variant": [
+    {
+      "e": "木",
+      "old": "金",
+      "alternate": "金",
+      "expected": "金"
+    },
+    {
+      "e": "火",
+      "old": "水",
+      "alternate": "水",
+      "expected": "水"
+    },
+    {
+      "e": "土",
+      "old": "水",
+      "alternate": "木",
+      "expected": "木"
+    },
+    {
+      "e": "金",
+      "old": "火",
+      "alternate": "火",
+      "expected": "火"
+    },
+    {
+      "e": "水",
+      "old": "土",
+      "alternate": "土",
+      "expected": "土"
+    }
+  ],
+  "extra": {
+    "p": [
+      "癸未",
+      "癸亥",
+      "丙辰",
+      "戊子"
+    ],
+    "v": {
+      "stem": [
+        "水",
+        "水",
+        "火",
+        "土"
+      ],
+      "branch": [
+        "土",
+        "水",
+        "土",
+        "水"
+      ],
+      "nayin": [
+        "木",
+        "水",
+        "土",
+        "火"
+      ]
+    },
+    "yearTarget": "金",
+    "dayTarget": "木",
+    "yearHas": false,
+    "dayHas": true
+  },
+  "ghost": {
+    "base": "庚申",
+    "guest": "癸卯",
+    "wealth": "乙卯",
+    "baseNa": "木",
+    "guestNa": "金",
+    "wealthStem": "木",
+    "baseStem": "金",
+    "naGhost": true,
+    "stemWealth": true,
+    "stemCombine": true,
+    "wealthNa": "水"
+  },
+  "grouping": {
+    "p": [
+      "庚子",
+      "丙戌",
+      "庚辰",
+      "癸未",
+      "丁丑"
+    ],
+    "v": {
+      "stem": [
+        "金",
+        "火",
+        "金",
+        "水",
+        "火"
+      ],
+      "branch": [
+        "水",
+        "土",
+        "土",
+        "土",
+        "土"
+      ],
+      "nayin": [
+        "土",
+        "土",
+        "金",
+        "木",
+        "水"
+      ]
+    },
+    "yearMatches": 4,
+    "dayMatches": 0
+  },
+  "assertions": [
+    "oldFour",
+    "newFive",
+    "onlyYearNayin",
+    "yearNayinTwo",
+    "differentDay",
+    "hourNayinTwo",
+    "hourStemNotBoth",
+    "hourBranchNotBoth",
+    "monthHourFour",
+    "extraReference",
+    "ghostNayin",
+    "wealthStem",
+    "wealthNaDifferent",
+    "groupingYearFour"
+  ]
+}
