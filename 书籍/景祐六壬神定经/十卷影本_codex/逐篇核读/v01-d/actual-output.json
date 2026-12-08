@@ -1,0 +1,222 @@
+{
+  "scope": "source tables and conditional comparison on a shared twelve-branch rotation",
+  "historical_chart_count": 0,
+  "six_emotion_analysis": {
+    "branch_to_emotion": {
+      "申": "好",
+      "子": "好",
+      "寅": "惡",
+      "午": "惡",
+      "巳": "喜",
+      "酉": "喜",
+      "亥": "怒",
+      "卯": "怒",
+      "戌": "哀",
+      "丑": "哀",
+      "辰": "樂",
+      "未": "樂"
+    },
+    "emotion_counts_by_fixed_phase": {
+      "水": {
+        "好": 1,
+        "怒": 1
+      },
+      "土": {
+        "哀": 2,
+        "樂": 2
+      },
+      "木": {
+        "惡": 1,
+        "怒": 1
+      },
+      "火": {
+        "喜": 1,
+        "惡": 1
+      },
+      "金": {
+        "好": 1,
+        "喜": 1
+      }
+    },
+    "fixed_phase_only_best_matching_branches": 6,
+    "four_triads_reconstruction_matches": 12,
+    "hanshu_six_pair_matches": 12,
+    "huainanzi_earth_triad_not_consumed": "午戌寅"
+  },
+  "palace_groups": {
+    "絳宮": [
+      {
+        "offset": 2,
+        "palace_ground": "酉",
+        "congkui_ground": "未",
+        "ground_class": "季",
+        "ground_phase": "土",
+        "xinjing_ripeness": "無",
+        "yinhe_taste": "甜",
+        "wrong_forward_read_branch": "亥",
+        "wrong_forward_read_class": "孟"
+      },
+      {
+        "offset": 5,
+        "palace_ground": "午",
+        "congkui_ground": "辰",
+        "ground_class": "季",
+        "ground_phase": "土",
+        "xinjing_ripeness": "無",
+        "yinhe_taste": "甜",
+        "wrong_forward_read_branch": "寅",
+        "wrong_forward_read_class": "孟"
+      },
+      {
+        "offset": 8,
+        "palace_ground": "卯",
+        "congkui_ground": "丑",
+        "ground_class": "季",
+        "ground_phase": "土",
+        "xinjing_ripeness": "無",
+        "yinhe_taste": "甜",
+        "wrong_forward_read_branch": "巳",
+        "wrong_forward_read_class": "孟"
+      },
+      {
+        "offset": 11,
+        "palace_ground": "子",
+        "congkui_ground": "戌",
+        "ground_class": "季",
+        "ground_phase": "土",
+        "xinjing_ripeness": "無",
+        "yinhe_taste": "甜",
+        "wrong_forward_read_branch": "申",
+        "wrong_forward_read_class": "孟"
+      }
+    ],
+    "明堂": [
+      {
+        "offset": 0,
+        "palace_ground": "子",
+        "congkui_ground": "酉",
+        "ground_class": "仲",
+        "ground_phase": "金",
+        "xinjing_ripeness": "已熟",
+        "yinhe_taste": "辛",
+        "wrong_forward_read_branch": "酉",
+        "wrong_forward_read_class": "仲"
+      },
+      {
+        "offset": 3,
+        "palace_ground": "酉",
+        "congkui_ground": "午",
+        "ground_class": "仲",
+        "ground_phase": "火",
+        "xinjing_ripeness": "已熟",
+        "yinhe_taste": "苦",
+        "wrong_forward_read_branch": "子",
+        "wrong_forward_read_class": "仲"
+      },
+      {
+        "offset": 6,
+        "palace_ground": "午",
+        "congkui_ground": "卯",
+        "ground_class": "仲",
+        "ground_phase": "木",
+        "xinjing_ripeness": "已熟",
+        "yinhe_taste": "酸",
+        "wrong_forward_read_branch": "卯",
+        "wrong_forward_read_class": "仲"
+      },
+      {
+        "offset": 9,
+        "palace_ground": "卯",
+        "congkui_ground": "子",
+        "ground_class": "仲",
+        "ground_phase": "水",
+        "xinjing_ripeness": "已熟",
+        "yinhe_taste": "淡",
+        "wrong_forward_read_branch": "午",
+        "wrong_forward_read_class": "仲"
+      }
+    ],
+    "玉堂": [
+      {
+        "offset": 1,
+        "palace_ground": "子",
+        "congkui_ground": "申",
+        "ground_class": "孟",
+        "ground_phase": "金",
+        "xinjing_ripeness": "始釀",
+        "yinhe_taste": "辛",
+        "wrong_forward_read_branch": "戌",
+        "wrong_forward_read_class": "季"
+      },
+      {
+        "offset": 4,
+        "palace_ground": "酉",
+        "congkui_ground": "巳",
+        "ground_class": "孟",
+        "ground_phase": "火",
+        "xinjing_ripeness": "始釀",
+        "yinhe_taste": "苦",
+        "wrong_forward_read_branch": "丑",
+        "wrong_forward_read_class": "季"
+      },
+      {
+        "offset": 7,
+        "palace_ground": "午",
+        "congkui_ground": "寅",
+        "ground_class": "孟",
+        "ground_phase": "木",
+        "xinjing_ripeness": "始釀",
+        "yinhe_taste": "酸",
+        "wrong_forward_read_branch": "辰",
+        "wrong_forward_read_class": "季"
+      },
+      {
+        "offset": 10,
+        "palace_ground": "卯",
+        "congkui_ground": "亥",
+        "ground_class": "孟",
+        "ground_phase": "水",
+        "xinjing_ripeness": "始釀",
+        "yinhe_taste": "淡",
+        "wrong_forward_read_branch": "未",
+        "wrong_forward_read_class": "季"
+      }
+    ]
+  },
+  "ripeness_and_taste_as_written_in_manuscript": {
+    "絳宮": {
+      "ripeness": "未熟",
+      "quantity": null,
+      "taste": null
+    },
+    "明堂": {
+      "ripeness": "美熟",
+      "quantity": null,
+      "taste": null
+    },
+    "玉堂": {
+      "ripeness": null,
+      "quantity": "不多",
+      "taste": "酸"
+    }
+  },
+  "congkui_ground_classes": {
+    "絳宮": [
+      "季"
+    ],
+    "明堂": [
+      "仲"
+    ],
+    "玉堂": [
+      "孟"
+    ]
+  },
+  "acid_offsets_only_if_adopting_yinhe_selector": [
+    7
+  ],
+  "palace_overlay_ripeness_status": {
+    "絳宮": "conflict: 未熟 vs 無",
+    "明堂": "compatible: 美熟 vs 已熟",
+    "玉堂": "uncompared: manuscript specifies quantity and taste only"
+  }
+}

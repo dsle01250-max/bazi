@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "batch": "SJ-V01-D",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "08f79f8d48161b6b0ef7a8b006a3db8a4e5490ea",
+  "read_scope": {
+    "first":"ms-29fc7660:p021:R 釋六情第十一",
+    "last":"ms-29fc7660:p026:R before 釋四方第十三",
+    "pdf_pages_touched":6,
+    "chapters_read":2,
+    "continuous_chapters_cumulative":12,
+    "distinct_pdf_pages_in_continuous_span_cumulative":22,
+    "pdf_pages_exhaustively_collated":0,
+    "other_selected_windows":["p193-p199 for 三宮 and wine","p315:L for food decision"],
+    "next":"ms-29fc7660:p026:R 釋四方第十三"
+  },
+  "sections":[
+    {"id":"SJ-V01-11","title":"釋六情","range":["p021:R","p024:L"],"roles":["十二支到六情","生盛穷的解释坐标","同一五行内部按支细分"],"citations":["禮","翼奉傳","孟康","風角"]},
+    {"id":"SJ-V01-12","title":"釋五味","range":["p024:L","p026:R"],"roles":["用神五行按题读取","味与臭分字段","木酸明文"],"citations":["洪範","月令","白虎通","釋例"]},
+    {"id":"SJ-V06-33-WINE","title":"三宮占事吉凶酒类摘窗","range":["p193:L","p198:L"],"roles":["天盘三锚落四仲","按三宫取同题条目","数量-味道-熟度非同字段"],"citations":["曾門經"],"teaching_example_count":0}
+  ],
+  "variants":[
+    {"id":"SJ-V01-D01","ms":"p024:R 用起水神則無險詖","print":"p020 用起木神","typed":"p004:l039 用起木神","status":"底本水；不合并泛称水和特指神后的句子"},
+    {"id":"SJ-V01-D02","ms":"p023:L 木刑在未","print":"p019 木刑於亥","typed":"p004:l036-l037 本字亥","status":"穷位复算不依刑位字；未与亥保留"},
+    {"id":"SJ-V01-D03","ms":"p023:R 戌窮火、丑窮金；p023:L 上方東南","print":"p019 戌竊火、丑竊金；上方東南","typed":"p004:l031-l037 戌窃火、丑窃金；上下方位对不同","status":"三见证六组配对仍相同；解释语不能据同组反改"},
+    {"id":"SJ-V01-D04","ms":"p020:L 木性旁小字味鹹；p024:L-p026:R 木正文味酸","print":"p020-p021 释五味木酸","typed":"p005:l005-l007,l016-l017 木酸","status":"旁字和篇内操作原例分层"}
+  ],
+  "comparisons":{
+    "hanshu":"https://zh.wikisource.org/zh/%E6%BC%A2%E6%9B%B8/%E5%8D%B7075",
+    "huainanzi":"https://zh.wikisource.org/zh/%E6%B7%AE%E5%8D%97%E5%AD%90/%E5%A4%A9%E6%96%87%E8%A8%93",
+    "baihutong":"https://zh.wikisource.org/zh-hant/%E7%99%BD%E8%99%8E%E9%80%9A%E5%BE%B7%E8%AB%96_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%89",
+    "xinjing_wine_transcription":"https://nangwol.com/post/2782",
+    "yinhe_wine_transcription":"https://www.mingyisidao.cn/classics/liuren/%E5%85%AD%E5%A3%AC%E9%93%B6%E6%B2%B3%E6%AB%82/"
+  },
+  "experiment_inputs":{
+    "branch_cycle":"子丑寅卯辰巳午未申酉戌亥",
+    "branch_phase":{"子":"水","丑":"土","寅":"木","卯":"木","辰":"土","巳":"火","午":"火","未":"土","申":"金","酉":"金","戌":"土","亥":"水"},
+    "six_emotion_pairs":{"好":"申子","惡":"寅午","喜":"巳酉","怒":"亥卯","哀":"戌丑","樂":"辰未"},
+    "hanshu_pairs":{"好":"申子","怒":"亥卯","惡":"寅午","喜":"巳酉","樂":"辰未","哀":"戌丑"},
+    "huainan_three_stages":{"木":"亥卯未","火":"寅午戌","土":"午戌寅","金":"巳酉丑","水":"申子辰"},
+    "phase_to_born_and_robust_emotion":{"水":"好","火":"惡","金":"喜","木":"怒"},
+    "terminal_groups":{"哀":["火","金"],"樂":["水","木"]},
+    "palace_anchor":{"絳宮":"亥","明堂":"子","玉堂":"丑"},
+    "position_classes":{"孟":"寅巳申亥","仲":"子卯午酉","季":"辰未戌丑"},
+    "wine_marker":"酉",
+    "xinjing_ripeness":{"孟":"始釀","仲":"已熟","季":"無"},
+    "manuscript_wine_lines":{
+      "絳宮":{"ripeness":"未熟","quantity":null,"taste":null},
+      "明堂":{"ripeness":"美熟","quantity":null,"taste":null},
+      "玉堂":{"ripeness":null,"quantity":"不多","taste":"酸"}
+    },
+    "shendingjing_taste":{"木":"酸","火":"苦","金":"辛","水":"鹹","土":"甘"},
+    "yinhe_wine_taste":{"木":"酸","火":"苦","金":"辛","水":"淡","土":"甜"}
+  }
+}
