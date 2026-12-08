@@ -32,7 +32,8 @@
 - **SJ-V02-E**：[摘校和影像窗](逐篇核读/v02-e/影本校录.md)｜[精读](逐篇核读/v02-e/精读与校勘.md)｜[证据索引](逐篇核读/v02-e/证据索引.json)｜[实跑](逐篇核读/v02-e/actual-output.json)。读毕〈釋避忌〉〈釋次客〉〈釋次等〉；实核玄女十二人序、灵辖十/十二序及卷七亥加未、丑覆酉。
 - **SJ-V02-F**：[摘校和影像窗](逐篇核读/v02-f/影本校录.md)｜[精读](逐篇核读/v02-f/精读与校勘.md)｜[证据索引](逐篇核读/v02-f/证据索引.json)｜[实跑](逐篇核读/v02-f/actual-output.json)。读毕〈釋行年〉〈釋將傳〉；固定步长不能接合女性两主例，卷八盘上可分本命、行年地址与天乙另锚。
 - **SJ-V02-G**：[校录和影像](逐篇核读/v02-g/影本校录.md)｜[精读](逐篇核读/v02-g/精读与校勘.md)｜[证据索引](逐篇核读/v02-g/证据索引.json)｜[实跑](逐篇核读/v02-g/actual-output.json)。卷二收卷；神变水加水/木保留两读，内外战依据已有神将配对，四十日内非定日。
-- 下批从影本 p070:L 卷三〈元首卦第四十〉正式连读，复用先前卷三算例摘窗。见 [SJ-V02-G 凭证](../../../凭证/神定经神变常例卦略与卷二收卷接续_20261208_codex.md)。
+- **SJ-V03-A**：[校录和影像](逐篇核读/v03-a/影本校录.md)｜[精读](逐篇核读/v03-a/精读与校勘.md)｜[证据索引](逐篇核读/v03-a/证据索引.json)｜[实跑](逐篇核读/v03-a/actual-output.json)。读毕卷三第40–43篇；见机并列与六亲分层明确，深度边界未裁。
+- 下批从影本 p074:L〈蒿矢卦〉接〈虎視〉〈任信〉。见 [SJ-V03-A 凭证](../../../凭证/神定经卷三四卦取用与六亲接续_20261209_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -56,6 +57,7 @@ python -X utf8 实验/神定经知一比用遮蔽异文_codex.py "$book/逐篇�
 python -X utf8 实验/神定经次客次筹与重对齐实例_codex.py "$book/逐篇核读/v02-e/证据索引.json"
 python -X utf8 实验/神定经行年等距反例与卷八支址_codex.py "$book/逐篇核读/v02-f/证据索引.json"
 python -X utf8 实验/神定经神变异读与神将内外战_codex.py "$book/逐篇核读/v02-g/证据索引.json"
+python -X utf8 实验/神定经卷三四卦取用与六亲分层_codex.py "$book/逐篇核读/v03-a/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 

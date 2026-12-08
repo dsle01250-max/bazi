@@ -1,0 +1,251 @@
+{
+  "scope": "Four source examples, per-field replay; no calendar dates, predictions or claimed universal depth formula.",
+  "cases": [
+    {
+      "id": "V03-40",
+      "lessons": [
+        "戌丙",
+        "卯戌",
+        "丑申",
+        "午丑"
+      ],
+      "lower_over_upper": [],
+      "upper_over_lower": [
+        [
+          2,
+          "卯"
+        ]
+      ],
+      "survivors": [
+        "卯"
+      ],
+      "selected": "卯",
+      "three": [
+        "卯",
+        "申",
+        "丑"
+      ],
+      "attested_officers": [
+        "太常",
+        "六合",
+        "太陰"
+      ],
+      "kin_from_sky": [
+        "父母",
+        "妻財",
+        "子孫"
+      ],
+      "kin_from_officer_negative": [
+        "子孫",
+        "父母",
+        "妻財"
+      ]
+    },
+    {
+      "id": "V03-41",
+      "lessons": [
+        "巳甲",
+        "申巳",
+        "未辰",
+        "戌未"
+      ],
+      "lower_over_upper": [
+        [
+          2,
+          "申"
+        ]
+      ],
+      "upper_over_lower": [],
+      "survivors": [
+        "申"
+      ],
+      "selected": "申",
+      "three": [
+        "申",
+        "亥",
+        "寅"
+      ],
+      "attested_officers": [
+        "青龍",
+        "朱雀",
+        "天后"
+      ],
+      "kin_from_sky": [
+        "官鬼",
+        "父母",
+        "兄弟"
+      ],
+      "kin_from_officer_negative": [
+        "兄弟",
+        "子孫",
+        "父母"
+      ]
+    },
+    {
+      "id": "V03-42",
+      "lessons": [
+        "卯甲",
+        "辰卯",
+        "亥戌",
+        "子亥"
+      ],
+      "lower_over_upper": [
+        [
+          2,
+          "辰"
+        ],
+        [
+          3,
+          "亥"
+        ]
+      ],
+      "upper_over_lower": [],
+      "survivors": [
+        "辰"
+      ],
+      "selected": "辰",
+      "three": [
+        "辰",
+        "巳",
+        "午"
+      ],
+      "attested_officers": [
+        "六合",
+        "勾陳",
+        "青龍"
+      ],
+      "kin_from_sky": [
+        "妻財",
+        "子孫",
+        "子孫"
+      ],
+      "kin_from_officer_negative": [
+        "兄弟",
+        "妻財",
+        "兄弟"
+      ]
+    },
+    {
+      "id": "V03-43",
+      "lessons": [
+        "卯辛",
+        "申卯",
+        "寅酉",
+        "未寅"
+      ],
+      "lower_over_upper": [
+        [
+          1,
+          "卯"
+        ],
+        [
+          3,
+          "寅"
+        ],
+        [
+          4,
+          "未"
+        ]
+      ],
+      "upper_over_lower": [
+        [
+          2,
+          "申"
+        ]
+      ],
+      "survivors": [
+        "卯",
+        "未"
+      ],
+      "selected": "未",
+      "three": [
+        "未",
+        "子",
+        "巳"
+      ],
+      "attested_officers": [
+        "螣蛇",
+        "天空",
+        "天后"
+      ],
+      "kin_from_sky": [
+        "父母",
+        "子孫",
+        "官鬼"
+      ],
+      "kin_from_officer_negative": [
+        "官鬼",
+        "父母",
+        "子孫"
+      ],
+      "harm_comparison": {
+        "frozen_depths": {
+          "卯": {
+            "current_earth": "戌",
+            "including_start": 1,
+            "excluding_start": 0,
+            "meng_shortcut_first": false,
+            "path": [
+              {
+                "g": "戌",
+                "n": 1
+              },
+              {
+                "g": "亥",
+                "n": 0
+              },
+              {
+                "g": "子",
+                "n": 0
+              },
+              {
+                "g": "丑",
+                "n": 0
+              },
+              {
+                "g": "寅",
+                "n": 0
+              }
+            ]
+          },
+          "未": {
+            "current_earth": "寅",
+            "including_start": 4,
+            "excluding_start": 2,
+            "meng_shortcut_first": true,
+            "path": [
+              {
+                "g": "寅",
+                "n": 2
+              },
+              {
+                "g": "卯",
+                "n": 1
+              },
+              {
+                "g": "辰",
+                "n": 1
+              },
+              {
+                "g": "巳",
+                "n": 0
+              },
+              {
+                "g": "午",
+                "n": 0
+              }
+            ]
+          }
+        },
+        "branch_only_including_start": {
+          "卯": 0,
+          "未": 2
+        },
+        "four_meng_shortcut": "未",
+        "attested_initial": "未",
+        "old_path_detail_is_not_a_native_rule": true
+      }
+    }
+  ],
+  "kin_pairs": 12
+}
