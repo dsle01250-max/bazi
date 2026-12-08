@@ -1,0 +1,274 @@
+{
+  "scope": "Conditional element-level comparison; not proof of an original complete hidden-stem table, dates or divination.",
+  "st": [
+    {
+      "s": "甲",
+      "observed": "申",
+      "candidates": [
+        "申"
+      ]
+    },
+    {
+      "s": "乙",
+      "observed": "酉",
+      "candidates": [
+        "酉"
+      ]
+    },
+    {
+      "s": "丙",
+      "observed": "子",
+      "candidates": [
+        "子"
+      ]
+    },
+    {
+      "s": "丁",
+      "observed": "亥",
+      "candidates": [
+        "亥"
+      ]
+    },
+    {
+      "s": "戊",
+      "observed": "寅",
+      "candidates": [
+        "寅"
+      ]
+    },
+    {
+      "s": "己",
+      "observed": "卯",
+      "candidates": [
+        "卯"
+      ]
+    },
+    {
+      "s": "庚",
+      "observed": "午",
+      "candidates": [
+        "午"
+      ]
+    },
+    {
+      "s": "辛",
+      "observed": "巳",
+      "candidates": [
+        "巳"
+      ]
+    },
+    {
+      "s": "壬",
+      "observed": "戌",
+      "candidates": [
+        "辰",
+        "戌"
+      ]
+    },
+    {
+      "s": "癸",
+      "observed": "未",
+      "candidates": [
+        "丑",
+        "未"
+      ]
+    }
+  ],
+  "br": [
+    {
+      "b": "子",
+      "observed": "辰",
+      "candidates": [
+        "辰",
+        "戌"
+      ],
+      "viaStem": "戌"
+    },
+    {
+      "b": "丑",
+      "observed": "卯",
+      "candidates": [
+        "卯"
+      ],
+      "viaStem": "卯"
+    },
+    {
+      "b": "寅",
+      "observed": "申",
+      "candidates": [
+        "申"
+      ],
+      "viaStem": "申"
+    },
+    {
+      "b": "卯",
+      "observed": "酉",
+      "candidates": [
+        "酉"
+      ],
+      "viaStem": "酉"
+    },
+    {
+      "b": "辰",
+      "observed": "寅",
+      "candidates": [
+        "寅"
+      ],
+      "viaStem": "寅"
+    },
+    {
+      "b": "巳",
+      "observed": "亥",
+      "candidates": [
+        "亥"
+      ],
+      "viaStem": "亥"
+    },
+    {
+      "b": "午",
+      "observed": "子",
+      "candidates": [
+        "子"
+      ],
+      "viaStem": "子"
+    },
+    {
+      "b": "未",
+      "observed": "卯",
+      "candidates": [
+        "卯"
+      ],
+      "viaStem": "卯"
+    },
+    {
+      "b": "申",
+      "observed": "午",
+      "candidates": [
+        "午"
+      ],
+      "viaStem": "午"
+    },
+    {
+      "b": "酉",
+      "observed": "巳",
+      "candidates": [
+        "巳"
+      ],
+      "viaStem": "巳"
+    },
+    {
+      "b": "戌",
+      "observed": "寅",
+      "candidates": [
+        "寅"
+      ],
+      "viaStem": "寅"
+    },
+    {
+      "b": "亥",
+      "observed": "未",
+      "candidates": [
+        "丑",
+        "未"
+      ],
+      "viaStem": "未"
+    }
+  ],
+  "anchorA": [
+    7,
+    4
+  ],
+  "anchorB": [
+    8,
+    4
+  ],
+  "affineFits": [],
+  "ten": [
+    [
+      "亥",
+      "木",
+      "生"
+    ],
+    [
+      "未",
+      "木",
+      "墓"
+    ],
+    [
+      "寅",
+      "火",
+      "生"
+    ],
+    [
+      "戌",
+      "火",
+      "墓"
+    ],
+    [
+      "申",
+      "土",
+      "生"
+    ],
+    [
+      "辰",
+      "土",
+      "墓"
+    ],
+    [
+      "巳",
+      "金",
+      "生"
+    ],
+    [
+      "丑",
+      "金",
+      "墓"
+    ],
+    [
+      "申",
+      "水",
+      "生"
+    ],
+    [
+      "辰",
+      "水",
+      "墓"
+    ]
+  ],
+  "projection": {
+    "tenCount": 10,
+    "tenSubset": true,
+    "standardHidden": 28,
+    "coreAndTen": 21,
+    "missing": [
+      "丑水",
+      "寅土",
+      "辰木",
+      "巳土",
+      "午土",
+      "未火",
+      "戌金"
+    ],
+    "coreTenRemainder": 25,
+    "missingWithRemainder": [
+      "寅土",
+      "巳土",
+      "午土"
+    ],
+    "missingWithSiEarth": [
+      "寅土",
+      "午土"
+    ]
+  },
+  "assertions": [
+    "allStemControlParity",
+    "stemUnique",
+    "allBranchControlParity",
+    "branchUnique",
+    "stemProjectionOneMismatch",
+    "noAffine",
+    "tenSubset",
+    "tenCount",
+    "hiddenNotRecovered"
+  ]
+}
