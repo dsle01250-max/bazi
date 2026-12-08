@@ -1,0 +1,188 @@
+{
+  "scope": "historical date conversion plus low precision modern apparent Sun proxy, not a Datung historical solar-term recomputation; textual hour conditional; stage edges are candidates not empirical fate",
+  "cases": [
+    {
+      "name": "穆宗",
+      "ps": [
+        "丁酉",
+        "癸卯",
+        "癸卯",
+        "辛酉"
+      ],
+      "jul": [
+        1537,
+        3,
+        4
+      ],
+      "greg": [
+        1537,
+        3,
+        14
+      ],
+      "newMoon": [
+        1537,
+        2,
+        10
+      ],
+      "day": 23,
+      "first": "辛巳",
+      "J": 2282510,
+      "G": 2282510,
+      "N": 2282488,
+      "computedFirst": "辛巳",
+      "computedDay": "癸卯",
+      "offset": 22,
+      "solar": [
+        352.6263670469733,
+        353.1229029095955,
+        353.6192969637739
+      ],
+      "solarMonth": "卯",
+      "lunarMonth": "壬寅",
+      "rows": [
+        {
+          "pillar": "丁酉",
+          "element": "火"
+        },
+        {
+          "pillar": "癸卯",
+          "element": "金"
+        },
+        {
+          "pillar": "癸卯",
+          "element": "金"
+        },
+        {
+          "pillar": "辛酉",
+          "element": "木"
+        }
+      ],
+      "matrix": [
+        [
+          "死",
+          "败",
+          "败",
+          "死"
+        ],
+        [
+          "旺",
+          "胎",
+          "胎",
+          "旺"
+        ],
+        [
+          "旺",
+          "胎",
+          "胎",
+          "旺"
+        ],
+        [
+          "胎",
+          "旺",
+          "旺",
+          "胎"
+        ]
+      ],
+      "edges": [
+        "MH",
+        "DH"
+      ]
+    },
+    {
+      "name": "严嵩",
+      "ps": [
+        "庚子",
+        "己卯",
+        "癸卯",
+        "辛酉"
+      ],
+      "jul": [
+        1480,
+        3,
+        3
+      ],
+      "greg": [
+        1480,
+        3,
+        12
+      ],
+      "newMoon": [
+        1480,
+        2,
+        11
+      ],
+      "day": 22,
+      "first": "壬午",
+      "J": 2261690,
+      "G": 2261690,
+      "N": 2261669,
+      "computedFirst": "壬午",
+      "computedDay": "癸卯",
+      "offset": 21,
+      "solar": [
+        351.4510151709284,
+        351.94761205071916,
+        352.444067002971
+      ],
+      "solarMonth": "卯",
+      "lunarMonth": "戊寅",
+      "rows": [
+        {
+          "pillar": "庚子",
+          "element": "土"
+        },
+        {
+          "pillar": "己卯",
+          "element": "土"
+        },
+        {
+          "pillar": "癸卯",
+          "element": "金"
+        },
+        {
+          "pillar": "辛酉",
+          "element": "木"
+        }
+      ],
+      "matrix": [
+        [
+          "旺",
+          "死",
+          "死",
+          "败"
+        ],
+        [
+          "旺",
+          "死",
+          "死",
+          "败"
+        ],
+        [
+          "死",
+          "胎",
+          "胎",
+          "旺"
+        ],
+        [
+          "败",
+          "旺",
+          "旺",
+          "胎"
+        ]
+      ],
+      "edges": [
+        "DH"
+      ]
+    }
+  ],
+  "checks": {
+    "calendarEqual": true,
+    "dayMatches": true,
+    "solarMonth": true,
+    "lunarDiff": true,
+    "yearNotEdge": true,
+    "dayHour": true,
+    "muAmbiguity": true,
+    "yanUnique": true
+  }
+}
