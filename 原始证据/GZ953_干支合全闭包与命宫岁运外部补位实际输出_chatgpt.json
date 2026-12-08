@@ -1,0 +1,210 @@
+{
+  "scope": "Unordered marginal transversals; distinct stem and branch representatives, five labelled stems paired by parity, not actual natal charts; frozen double-combine rows reused, not recomputed. No date, fetal or fortune validation.",
+  "stemRepSets": 32,
+  "branchRepSets": 192,
+  "allMarginalPairs": 6144,
+  "compatible": 1512,
+  "matching": 23040,
+  "canonical": {
+    "stemCoverage": "甲乙丙丁戊己庚辛壬癸",
+    "branchCoverage": "寅卯辰巳午未申酉戌亥",
+    "missing": "子丑",
+    "matching": 12,
+    "examples": [
+      [
+        "甲寅",
+        "乙卯",
+        "丙辰",
+        "丁巳",
+        "戊午"
+      ],
+      [
+        "甲寅",
+        "乙卯",
+        "丙午",
+        "丁巳",
+        "戊辰"
+      ]
+    ],
+    "extraBranches": [
+      {
+        "branch": "子",
+        "covered": 12
+      },
+      {
+        "branch": "丑",
+        "covered": 12
+      },
+      {
+        "branch": "寅",
+        "covered": 10
+      },
+      {
+        "branch": "卯",
+        "covered": 10
+      },
+      {
+        "branch": "辰",
+        "covered": 10
+      },
+      {
+        "branch": "巳",
+        "covered": 10
+      },
+      {
+        "branch": "午",
+        "covered": 10
+      },
+      {
+        "branch": "未",
+        "covered": 10
+      },
+      {
+        "branch": "申",
+        "covered": 10
+      },
+      {
+        "branch": "酉",
+        "covered": 10
+      },
+      {
+        "branch": "戌",
+        "covered": 10
+      },
+      {
+        "branch": "亥",
+        "covered": 10
+      }
+    ]
+  },
+  "wuxing": {
+    "stemCoverage": 10,
+    "branchCoverage": 12,
+    "evenStems": 4,
+    "evenBranches": 0
+  },
+  "cases": [
+    {
+      "p": [
+        "庚辰",
+        "乙酉",
+        "丙戌",
+        "辛卯"
+      ],
+      "stemEdges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "branchEdges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "jointEdges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "monthValid": true,
+      "hourValid": true,
+      "oldPartners": [
+        "乙酉",
+        "庚辰",
+        "辛卯",
+        "丙戌"
+      ]
+    },
+    {
+      "p": [
+        "庚辰",
+        "己酉",
+        "丙戌",
+        "辛卯"
+      ],
+      "stemEdges": [
+        [
+          2,
+          3
+        ]
+      ],
+      "branchEdges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "jointEdges": [
+        [
+          2,
+          3
+        ]
+      ],
+      "monthValid": false,
+      "hourValid": true,
+      "oldPartners": [
+        "乙酉",
+        "甲辰",
+        "辛卯",
+        "丙戌"
+      ]
+    }
+  ],
+  "marginalCounter": {
+    "p": [
+      "甲子",
+      "己亥",
+      "乙丑",
+      "庚寅"
+    ],
+    "stemEdges": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "branchEdges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "jointEdges": [],
+    "monthValid": false,
+    "hourValid": false,
+    "oldPartners": [
+      "己丑",
+      "甲寅",
+      "庚子",
+      "乙亥"
+    ]
+  },
+  "assertions": 14
+}
