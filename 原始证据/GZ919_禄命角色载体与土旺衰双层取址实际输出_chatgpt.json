@@ -1,0 +1,234 @@
+{
+  "scope": "Conditional nominal-month comparison of already frozen role cases; not independent historical natal charts. Five-state seasonal alternatives diagnostic; no civil-day boundaries, no universal override or historical transmission claim.",
+  "roleRows": [
+    {
+      "year": "戊辰",
+      "month": 5,
+      "p": "戊午",
+      "role": "伯",
+      "e": "土",
+      "stem": "土",
+      "nayin": "火",
+      "branch": "火"
+    },
+    {
+      "year": "戊辰",
+      "month": 6,
+      "p": "己未",
+      "role": "叔",
+      "e": "土",
+      "stem": "土",
+      "nayin": "火",
+      "branch": "土"
+    },
+    {
+      "year": "己巳",
+      "month": 3,
+      "p": "戊辰",
+      "role": "伯",
+      "e": "土",
+      "stem": "土",
+      "nayin": "木",
+      "branch": "土"
+    },
+    {
+      "year": "己巳",
+      "month": 4,
+      "p": "己巳",
+      "role": "叔",
+      "e": "土",
+      "stem": "土",
+      "nayin": "木",
+      "branch": "火"
+    },
+    {
+      "year": "丁酉",
+      "month": 5,
+      "p": "丙午",
+      "role": "兄",
+      "e": "火",
+      "stem": "火",
+      "nayin": "水",
+      "branch": "火"
+    },
+    {
+      "year": "丁酉",
+      "month": 6,
+      "p": "丁未",
+      "role": "弟",
+      "e": "火",
+      "stem": "火",
+      "nayin": "水",
+      "branch": "土"
+    },
+    {
+      "year": "丙寅",
+      "month": 7,
+      "p": "丙申",
+      "role": "兄",
+      "e": "火",
+      "stem": "火",
+      "nayin": "火",
+      "branch": "金"
+    },
+    {
+      "year": "丙寅",
+      "month": 8,
+      "p": "丁酉",
+      "role": "弟",
+      "e": "火",
+      "stem": "火",
+      "nayin": "火",
+      "branch": "金"
+    }
+  ],
+  "counts": {
+    "stem": 8,
+    "nayin": 2,
+    "branch": 3
+  },
+  "exact": [
+    {
+      "p": "戊辰",
+      "e": "土",
+      "want": "墓",
+      "roleElement": "墓",
+      "roleStem": "冠带",
+      "monthNayin": "木",
+      "monthNayinPhase": "衰"
+    },
+    {
+      "p": "己巳",
+      "e": "土",
+      "want": "绝",
+      "roleElement": "绝",
+      "roleStem": "旺",
+      "monthNayin": "木",
+      "monthNayinPhase": "病"
+    },
+    {
+      "p": "丙申",
+      "e": "火",
+      "want": "病",
+      "roleElement": "病",
+      "roleStem": "病",
+      "monthNayin": "火",
+      "monthNayinPhase": "病"
+    },
+    {
+      "p": "丁酉",
+      "e": "火",
+      "want": "死",
+      "roleElement": "死",
+      "roleStem": "生",
+      "monthNayin": "火",
+      "monthNayinPhase": "死"
+    }
+  ],
+  "exactScores": {
+    "roleElement": 4,
+    "roleStem": 1,
+    "monthNayinPhase": 2
+  },
+  "holdout": {
+    "year": "壬申",
+    "role": "母",
+    "e": "土",
+    "branch": "丑",
+    "want": "衰",
+    "anchor": "申",
+    "pred": "衰"
+  },
+  "season": [
+    {
+      "b": "子",
+      "dominant": "水",
+      "life": "旺",
+      "season": "囚",
+      "seasonalSoilAlternative": null
+    },
+    {
+      "b": "丑",
+      "dominant": "水",
+      "life": "衰",
+      "season": "囚",
+      "seasonalSoilAlternative": null
+    },
+    {
+      "b": "辰",
+      "dominant": "木",
+      "life": "墓",
+      "season": "死",
+      "seasonalSoilAlternative": "旺（季末土旺时）"
+    },
+    {
+      "b": "巳",
+      "dominant": "火",
+      "life": "绝",
+      "season": "相",
+      "seasonalSoilAlternative": null
+    },
+    {
+      "b": "午",
+      "dominant": "火",
+      "life": "胎",
+      "season": "相",
+      "seasonalSoilAlternative": null
+    },
+    {
+      "b": "未",
+      "dominant": "土",
+      "life": "养",
+      "season": "旺",
+      "seasonalSoilAlternative": null
+    }
+  ],
+  "broad": [
+    {
+      "e": "土",
+      "b": "午",
+      "life": "胎",
+      "nominalJuneSplit": "相",
+      "wholeSummerProxy": "相"
+    },
+    {
+      "e": "土",
+      "b": "未",
+      "life": "养",
+      "nominalJuneSplit": "旺",
+      "wholeSummerProxy": "相"
+    },
+    {
+      "e": "火",
+      "b": "午",
+      "life": "旺",
+      "nominalJuneSplit": "旺",
+      "wholeSummerProxy": "旺"
+    },
+    {
+      "e": "火",
+      "b": "未",
+      "life": "衰",
+      "nominalJuneSplit": "休",
+      "wholeSummerProxy": "旺"
+    }
+  ],
+  "broadScores": {
+    "nominalJuneSplit": 3,
+    "wholeSummerProxy": 4
+  },
+  "assertions": [
+    "frozen60",
+    "carrier8",
+    "nayin2",
+    "branch3",
+    "exactRole4",
+    "exactStem1",
+    "exactNayin2",
+    "soilHeldOut",
+    "winterCounterexample",
+    "summerSoilSplit",
+    "broadJune3",
+    "broadWholeSummer4"
+  ]
+}
