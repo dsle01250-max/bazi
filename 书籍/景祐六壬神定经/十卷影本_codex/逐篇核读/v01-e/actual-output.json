@@ -1,0 +1,61 @@
+{
+  "scope": "Conditional discrete coordinate model. Not a reconstruction of the physical hold or a proven dawn/dusk case.",
+  "body_direction_matches_of_4": {
+    "南": 4,
+    "北": 0
+  },
+  "northeast_in_body_frame_if_plate_is_geographically_aligned": {
+    "南": "左後",
+    "北": "右前"
+  },
+  "door_interval_strings_share_exactly_one_endpoint_in_print": [
+    "鬼門",
+    "地戶",
+    "人門",
+    "天門"
+  ],
+  "pairs_same_between_print_and_typed": 4,
+  "coordinate_comparisons": 1728,
+  "different_when_both_frames_rotate": 0,
+  "different_when_only_hour_key_changes_by_6": 1728,
+  "house_case": {
+    "input": {
+      "id": "S08",
+      "locus": "ms-29fc7660:p270:L",
+      "anchor_text": "假令十一月丑將丙辰日巳時占宅／丙爲人丙祿在巳／辰爲宅子會辰爲水",
+      "month_general": "丑",
+      "hour": "巳",
+      "day_stem": "丙",
+      "day_branch": "辰",
+      "expected_house_upper": "子",
+      "pairs_ground_sky": [
+        "申辰",
+        "未卯",
+        "午寅",
+        "巳丑",
+        "辰子",
+        "卯亥",
+        "寅戌",
+        "丑酉",
+        "子申",
+        "亥未"
+      ]
+    },
+    "original": {
+      "text_upper": "子",
+      "text_match": true,
+      "image_matches": 10
+    },
+    "same_plate_different_view": {
+      "text_upper": "子",
+      "text_match": true,
+      "image_matches": 10
+    },
+    "incorrect_hour": "亥",
+    "incorrect_hour_only": {
+      "text_upper": "午",
+      "text_match": false,
+      "image_matches": 0
+    }
+  }
+}

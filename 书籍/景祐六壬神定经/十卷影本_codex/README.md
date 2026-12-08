@@ -21,7 +21,8 @@
 - **SJ-V01-B**：[校录](逐篇核读/v01-b/影本校录.md)｜[精读与校勘](逐篇核读/v01-b/精读与校勘.md)｜[机器证据、异文和进度](逐篇核读/v01-b/证据索引.json)｜[实跑](逐篇核读/v01-b/actual-output.json)。卷一第七、八篇已读；卷十 p315 射覆用神旺衰取色，另见直接配干色与冬木反例。后卷均为位点核查，不计逐卷精读。
 - **SJ-V01-C**：[校录及跨卷摘窗](逐篇核读/v01-c/影本校录.md)｜[精读与校勘](逐篇核读/v01-c/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-c/证据索引.json)｜[实跑](逐篇核读/v01-c/actual-output.json)。卷一第九、十篇已读，复装五性与卷三三条教学例，卷三两例四课和三传与明列相合。
 - **SJ-V01-D**：[校录](逐篇核读/v01-d/影本校录.md)｜[精读与校勘](逐篇核读/v01-d/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-d/证据索引.json)｜[实跑](逐篇核读/v01-d/actual-output.json)。卷一第十一、十二篇已读；六情保留支级差别，卷六三宫酒条按四仲归组，不能仅凭玉堂确定味道。
-- 下批从影本 p026:R〈釋四方第十三〉开始。接续见 [SJ-V01-D 凭证](../../../凭证/神定经六情五味与三宫接续_20261208_codex.md)。
+- **SJ-V01-E**：[校录](逐篇核读/v01-e/影本校录.md)｜[精读与校勘](逐篇核读/v01-e/精读与校勘.md)｜[机器证据、异文与进度](逐篇核读/v01-e/证据索引.json)｜[实跑](逐篇核读/v01-e/actual-output.json)。卷一第十三、十四篇已读；四门同方异文，分开人体朝暮、地盘四隅与两盘对齐。复用占宅例反证把转身当成换正时。
+- 下批从影本 p028:R〈釋德第十五〉开始。接续见 [SJ-V01-E 凭证](../../../凭证/神定经四方四门与式盘接续_20261208_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -34,6 +35,7 @@ python -X utf8 实验/神定经刚柔取址与脱申负控_codex.py "$book/逐�
 python -X utf8 实验/神定经五色与旺衰取色_codex.py "$book/逐篇核读/v01-b/证据索引.json"
 python -X utf8 实验/神定经五性原例四课复装_codex.py "$book/逐篇核读/v01-c/证据索引.json"
 python -X utf8 实验/神定经六情与三宫酒味_codex.py "$book/逐篇核读/v01-d/证据索引.json"
+python -X utf8 实验/神定经四门坐标与朝暮负控_codex.py "$book/逐篇核读/v01-e/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 

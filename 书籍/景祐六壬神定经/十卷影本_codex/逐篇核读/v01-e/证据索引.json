@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "batch": "SJ-V01-E",
+  "signed_by": "Codex",
+  "date": "2026-12-08",
+  "base_commit": "37d12053ea622b91799d36b360a29cb8fcc356d6",
+  "observed_upstream_commit": "50f41c252b8aea1fc664ce2b85cca750be1a086d",
+  "read_scope": {
+    "first": "ms-29fc7660:p026:R 釋四方第十三",
+    "last": "ms-29fc7660:p028:R before 釋德第十五",
+    "pdf_pages_touched": 3,
+    "chapters_read": 2,
+    "continuous_chapters_cumulative": 14,
+    "distinct_pdf_pages_in_continuous_span_cumulative": 24,
+    "pdf_pages_exhaustively_collated": 0,
+    "other_selected_windows": ["p055:R-L", "p056:R", "p199:R", "p270:L"],
+    "next": "ms-29fc7660:p028:R 釋德第十五"
+  },
+  "sections": [
+    {"id": "SJ-V01-13", "title": "釋四方", "range": ["p026:R", "p026:L"], "roles": ["身体方位和四方", "斗柄与物候", "未给反求占时的规则"], "citations": ["傳", "樂產"]},
+    {"id": "SJ-V01-14", "title": "釋四門", "range": ["p027:R", "p028:R"], "roles": ["固定地盘四隅", "四季交界", "同方位异边界词"], "citations": ["黃帝"]},
+    {"id": "SJ-V02-DOORS", "title": "造式与用式局部", "range": ["p055:R", "p056:R"], "roles": ["地盘刻四隅", "鬼门执持", "分开朝暮朝向与旋转对齐"], "citations": ["金匱經"]},
+    {"id": "SJ-V06-34-DOU", "title": "占斗加直事吉凶摘窗", "range": ["p199:R", "p199:R"], "roles": ["盘内斗相对日辰", "孟仲季分题"], "citations": ["曾門經"]},
+    {"id": "S08", "title": "占宅正时取址旧例", "range": ["p270:L", "p270:L"], "roles": ["地盘辰读天盘子", "反证只移正时键"]}
+  ],
+  "variants": [
+    {"id": "SJ-V01-E01", "ms": "p026:R 炳旁書柄，p026:L 柄/南者純", "print": "p021 杓/南者任", "typed": "p005:l020-l024 杓/南者任", "status": "同一左前右后关联，正文留异"},
+    {"id": "SJ-V01-E02", "ms": "p027:R-L 乾亥、巽巳、坤申、艮寅", "print": "p021-p022 戌亥、辰巳、申未、丑寅", "typed": "p005:l027-l034 同排印", "status": "方区同，边界文字不同；不等同于等角分割"},
+    {"id": "SJ-V01-E03", "ms": "p027:R 萬物歛藏、蟄虫咸俯（俯待覆）；四门有小字", "print": "p021-p022 草木黃落天門之內；未见四条小字", "typed": "p005:l027-l034 同排印此处", "status": "小注分存，不反改正文"},
+    {"id": "SJ-V01-E04", "ms": "p055:L 鬼路；p027:L及p056:R 鬼門", "status": "跨篇名称差异，方隅与执持语境相邻；不是现代改字"}
+  ],
+  "comparisons": {
+    "heguanzi_huanliu": "https://www.shidianguji.com/zh/book/SBCK086/chapter/SBCK086_8",
+    "gz886_role": "固定方隅、动态门与昏晓中星分路；本轮增原影中的区间异文，不重试24格",
+    "gz895_role": "条件性24地址与12支压缩对照；不把地平方向当占时"
+  },
+  "experiment_inputs": {
+    "branch_cycle": "子丑寅卯辰巳午未申酉戌亥",
+    "four_directions": {"前": "南", "右": "西", "後": "北", "左": "東"},
+    "readings_clockwise": [
+      {"door": "鬼門", "direction": "東北", "season": "冬春", "ms": "艮寅", "print": "丑寅", "typed": "丑寅"},
+      {"door": "地戶", "direction": "東南", "season": "春夏", "ms": "巽巳", "print": "辰巳", "typed": "辰巳"},
+      {"door": "人門", "direction": "西南", "season": "夏秋", "ms": "坤申", "print": "申未", "typed": "申未"},
+      {"door": "天門", "direction": "西北", "season": "秋冬", "ms": "乾亥", "print": "戌亥", "typed": "戌亥"}
+    ],
+    "operator_faces": {"朝": "南", "暮": "北"},
+    "named_grip": "鬼門",
+    "adopted_house_input": "house-case-run.json:input"
+  }
+}
