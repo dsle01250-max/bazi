@@ -1,0 +1,617 @@
+{
+  "scope": "Textual role generation and conditional nominal month addressing, not actual family outcomes or historical calendar. Summer broad vigor is not two exact 帝旺 claims.",
+  "role": [
+    {
+      "e": "木",
+      "mother": "水",
+      "father": "土",
+      "wife": "土",
+      "brothers": [
+        "甲",
+        "乙"
+      ],
+      "uncles": [
+        "戊",
+        "己"
+      ],
+      "maleChild": "金",
+      "femaleChild": "火"
+    },
+    {
+      "e": "火",
+      "mother": "木",
+      "father": "金",
+      "wife": "金",
+      "brothers": [
+        "丙",
+        "丁"
+      ],
+      "uncles": [
+        "庚",
+        "辛"
+      ],
+      "maleChild": "水",
+      "femaleChild": "土"
+    },
+    {
+      "e": "土",
+      "mother": "火",
+      "father": "水",
+      "wife": "水",
+      "brothers": [
+        "戊",
+        "己"
+      ],
+      "uncles": [
+        "壬",
+        "癸"
+      ],
+      "maleChild": "木",
+      "femaleChild": "金"
+    },
+    {
+      "e": "金",
+      "mother": "土",
+      "father": "木",
+      "wife": "木",
+      "brothers": [
+        "庚",
+        "辛"
+      ],
+      "uncles": [
+        "甲",
+        "乙"
+      ],
+      "maleChild": "火",
+      "femaleChild": "水"
+    },
+    {
+      "e": "水",
+      "mother": "金",
+      "father": "火",
+      "wife": "火",
+      "brothers": [
+        "壬",
+        "癸"
+      ],
+      "uncles": [
+        "丙",
+        "丁"
+      ],
+      "maleChild": "土",
+      "femaleChild": "木"
+    }
+  ],
+  "cases": [
+    {
+      "p": "戊辰",
+      "nayin": "木",
+      "role": "父",
+      "expected": "土",
+      "actual": "土"
+    },
+    {
+      "p": "丁卯",
+      "nayin": "火",
+      "role": "父",
+      "expected": "金",
+      "actual": "金"
+    },
+    {
+      "p": "庚午",
+      "nayin": "土",
+      "role": "母",
+      "expected": "火",
+      "actual": "火"
+    },
+    {
+      "p": "壬申",
+      "nayin": "金",
+      "role": "母",
+      "expected": "土",
+      "actual": "土"
+    },
+    {
+      "p": "戊辰",
+      "nayin": "木",
+      "role": "伯叔",
+      "expected": "土",
+      "actual": "土"
+    },
+    {
+      "p": "己巳",
+      "nayin": "木",
+      "role": "伯叔",
+      "expected": "土",
+      "actual": "土"
+    },
+    {
+      "p": "丁酉",
+      "nayin": "火",
+      "role": "兄弟",
+      "expected": "火",
+      "actual": "火"
+    },
+    {
+      "p": "丙寅",
+      "nayin": "火",
+      "role": "兄弟",
+      "expected": "火",
+      "actual": "火"
+    }
+  ],
+  "months": [
+    {
+      "p": "戊辰",
+      "m": 5,
+      "expected": "戊午",
+      "actual": "戊午",
+      "role": "伯",
+      "roleStem": "戊"
+    },
+    {
+      "p": "戊辰",
+      "m": 6,
+      "expected": "己未",
+      "actual": "己未",
+      "role": "叔",
+      "roleStem": "己"
+    },
+    {
+      "p": "己巳",
+      "m": 3,
+      "expected": "戊辰",
+      "actual": "戊辰",
+      "role": "伯",
+      "roleStem": "戊"
+    },
+    {
+      "p": "己巳",
+      "m": 4,
+      "expected": "己巳",
+      "actual": "己巳",
+      "role": "叔",
+      "roleStem": "己"
+    },
+    {
+      "p": "丁酉",
+      "m": 5,
+      "expected": "丙午",
+      "actual": "丙午",
+      "role": "兄",
+      "roleStem": "丙"
+    },
+    {
+      "p": "丁酉",
+      "m": 6,
+      "expected": "丁未",
+      "actual": "丁未",
+      "role": "弟",
+      "roleStem": "丁"
+    },
+    {
+      "p": "丙寅",
+      "m": 7,
+      "expected": "丙申",
+      "actual": "丙申",
+      "role": "兄",
+      "roleStem": "丙"
+    },
+    {
+      "p": "丙寅",
+      "m": 8,
+      "expected": "丁酉",
+      "actual": "丁酉",
+      "role": "弟",
+      "roleStem": "丁"
+    }
+  ],
+  "compare": [
+    {
+      "e": "木",
+      "parents": "亥",
+      "core": "水",
+      "mother": "水",
+      "father": "土",
+      "brother": "甲",
+      "older": "甲",
+      "younger": "乙"
+    },
+    {
+      "e": "火",
+      "parents": "寅",
+      "core": "木",
+      "mother": "木",
+      "father": "金",
+      "brother": "丙",
+      "older": "丙",
+      "younger": "丁"
+    },
+    {
+      "e": "土",
+      "parents": "巳",
+      "core": "火",
+      "mother": "火",
+      "father": "水",
+      "brother": "戊",
+      "older": "戊",
+      "younger": "己"
+    },
+    {
+      "e": "金",
+      "parents": "巳",
+      "core": "火",
+      "mother": "土",
+      "father": "木",
+      "brother": "庚",
+      "older": "庚",
+      "younger": "辛"
+    },
+    {
+      "e": "水",
+      "parents": "申",
+      "core": "金",
+      "mother": "金",
+      "father": "火",
+      "brother": "壬",
+      "older": "壬",
+      "younger": "癸"
+    }
+  ],
+  "soilAnchors": [
+    [
+      "子",
+      "旺"
+    ],
+    [
+      "辰",
+      "墓"
+    ],
+    [
+      "巳",
+      "绝"
+    ]
+  ],
+  "soilModels": [
+    {
+      "anchor": "子",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "生"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "旺"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "衰"
+        }
+      ],
+      "summer": [
+        "病",
+        "死"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "丑",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "养"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "临官"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "旺"
+        }
+      ],
+      "summer": [
+        "衰",
+        "病"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "寅",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "胎"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "冠带"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "临官"
+        }
+      ],
+      "summer": [
+        "旺",
+        "衰"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "卯",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "绝"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "沐浴"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "冠带"
+        }
+      ],
+      "summer": [
+        "临官",
+        "旺"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "辰",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "墓"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "生"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "沐浴"
+        }
+      ],
+      "summer": [
+        "冠带",
+        "临官"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "巳",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "死"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "养"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "生"
+        }
+      ],
+      "summer": [
+        "沐浴",
+        "冠带"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "午",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "病"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "胎"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "养"
+        }
+      ],
+      "summer": [
+        "生",
+        "沐浴"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "未",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "衰"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "绝"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "胎"
+        }
+      ],
+      "summer": [
+        "养",
+        "生"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "申",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "旺"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "墓"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "绝"
+        }
+      ],
+      "summer": [
+        "胎",
+        "养"
+      ],
+      "matches": 3
+    },
+    {
+      "anchor": "酉",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "临官"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "死"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "墓"
+        }
+      ],
+      "summer": [
+        "绝",
+        "胎"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "戌",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "冠带"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "病"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "死"
+        }
+      ],
+      "summer": [
+        "墓",
+        "绝"
+      ],
+      "matches": 0
+    },
+    {
+      "anchor": "亥",
+      "exact": [
+        {
+          "p": "子",
+          "expected": "旺",
+          "actual": "沐浴"
+        },
+        {
+          "p": "辰",
+          "expected": "墓",
+          "actual": "衰"
+        },
+        {
+          "p": "巳",
+          "expected": "绝",
+          "actual": "病"
+        }
+      ],
+      "summer": [
+        "死",
+        "墓"
+      ],
+      "matches": 0
+    }
+  ],
+  "fixed": [
+    {
+      "e": "火",
+      "p": "午",
+      "expected": "旺",
+      "actual": "旺"
+    },
+    {
+      "e": "金",
+      "p": "戌",
+      "expected": "衰",
+      "actual": "衰"
+    },
+    {
+      "e": "火",
+      "p": "申",
+      "expected": "病",
+      "actual": "病"
+    },
+    {
+      "e": "火",
+      "p": "酉",
+      "expected": "死",
+      "actual": "死"
+    }
+  ],
+  "assertions": [
+    "fatherEqualsWife",
+    "motherAll",
+    "fatherControlsMother",
+    "roles8",
+    "months8",
+    "motherCore4",
+    "fatherCore0",
+    "brotherYang5",
+    "oneSoilAnchor",
+    "soilSummerDifferent",
+    "fireSoilSummer",
+    "otherStates4"
+  ]
+}
