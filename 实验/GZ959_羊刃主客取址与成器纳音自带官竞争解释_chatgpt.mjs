@@ -1,0 +1,15 @@
+import {readFileSync} from 'node:fs';
+function study(t,n,l){
+ const G="甲乙丙丁戊己庚辛壬癸",B="子丑寅卯辰巳午未申酉戌亥",E="木火土金水",P="生浴冠临旺衰病死墓绝胎养",m=(x,k)=>(x%k+k)%k,T=new Map(t.self.map(x=>[x.s,x])),N=new Map(n.rows.map(x=>[x.pillar,x])),L=new Map(l.rows.map(x=>[x.year,x.b])),k=(a,b)=>m(E.indexOf(a)+2,5)===E.indexOf(b),rel=(a,b)=>["同","生","克","被克","被生"][m(E.indexOf(b)-E.indexOf(a),5)];
+ const stage=(e,z)=>P[m(B.indexOf(z)-B.indexOf({木:"亥",火:"寅",土:"申",金:"巳",水:"申"}[e]),12)];
+ const blade=(s,z)=>G.indexOf(s)%2===0&&m(B.indexOf(z)-B.indexOf(L.get(s)),12)===1;
+ const row=(a,b)=>{const x=N.get(a),y=N.get(b),s=T.get(a[0]),v=T.get(b[0]),z=y.i%12;return {a,b,nayin:x.nayin,guestNayin:y.nayin,hostTrue:s.hua,guestTrue:v.hua,guestOrdinary:v.ordinary,guestTrueToNayin:rel(v.hua,x.nayin),guestTrueToHostTrue:rel(v.hua,s.hua),ordinaryToHost:rel(v.ordinary,s.ordinary),hostBlade:blade(a[0],b[1]),guestBlade:blade(b[0],b[1]),hostVoid:[10,11].some(i=>m(Math.floor(x.i/10)*10+i,12)===z),branchHe:m(x.i+y.i,12)===1,oppositePolarity:(x.i%2)!==(y.i%2)};};
+ const jia=["丙申","辛酉","辛未","辛丑","辛卯"].map(b=>row("甲戌",b));
+ const sword=["壬申","癸酉"].map(a=>{const s=T.get(a[0]),x=N.get(a);return {a,nayin:x.nayin,ordinary:s.ordinary,true:s.hua,trueStage:stage(s.hua,a[1]),selfTrueOfficer:k(s.hua,x.nayin),selfOrdinaryOfficer:k(s.ordinary,s.hua),ordinaryControlsNayin:k(s.ordinary,x.nayin),guestTrue:"火",guestRelation:rel("火",s.hua),guestControlsNayin:k("火",x.nayin),wuRelation:rel(T.get("戊").ordinary,s.ordinary),wuOpposite:G.indexOf(a[0])%2!==G.indexOf("戊")%2};});
+ const projection=n.rows.map(x=>{const s=T.get(x.pillar[0]);return {p:x.pillar,a:k(s.hua,x.nayin),b:k(s.ordinary,s.hua)};});
+ const counts={both:projection.filter(x=>x.a&&x.b).length,aOnly:projection.filter(x=>x.a&&!x.b).length,bOnly:projection.filter(x=>!x.a&&x.b).length,neither:projection.filter(x=>!x.a&&!x.b).length};
+ const checks=[jia.every(x=>x.guestTrueToNayin==="克"),jia.filter(x=>x.hostBlade).map(x=>x.b).join()==="辛卯",jia.every(x=>!x.guestBlade),jia.filter(x=>x.hostVoid).map(x=>x.b).join()==="丙申,辛酉",jia[4].branchHe,jia.filter(x=>x.branchHe).length===1,sword.every(x=>x.nayin==="金"&&x.guestControlsNayin),sword[0].trueStage==="绝"&&sword[1].trueStage==="死",!sword[0].selfTrueOfficer&&sword[1].selfTrueOfficer,!sword[0].selfOrdinaryOfficer&&sword[1].selfOrdinaryOfficer,sword[0].guestRelation==="被生"&&sword[1].guestRelation==="同",sword.every(x=>x.wuRelation==="克")&&!sword[0].wuOpposite&&sword[1].wuOpposite,counts.aOnly>0&&counts.bOnly>0,Object.values(counts).reduce((a,b)=>a+b,0)===60];
+ if(checks.some(x=>!x))throw Error(JSON.stringify({checks,jia,sword,counts}));return {scope:"Native examples; yang-only blade by frozen lu+1; element forward stage not stem polarity; A=true stem controls own nayin, B=ordinary stem controls own true phase, competing readings not definitive. No historical charts, predictions or empirical validation.",jia,sword,projection,counts,assertions:checks.length};
+}
+const [t,n,l]=["实验/GZ207_真五行交互实际输出_chatgpt.json","原始证据/GZ619_胎月日时六合与991历日实际输出_chatgpt.json","实验/GZ203_禄位遁干与安命实际输出_chatgpt.json"].map(p=>JSON.parse(readFileSync(p,'utf8')));
+console.log(JSON.stringify(study(t,n,l),null,2));
