@@ -1,0 +1,582 @@
+{
+  "scope": "Frozen double-combination edges filtered by directed two-control chain and ordered short arc with both distinct noble addresses also forming Liuhe. Conditional table model, not natal calendar or historical sufficiency. Day/night and yin/yang labels from GZ914.",
+  "native": [
+    {
+      "a": "甲寅",
+      "b": "己亥",
+      "arc": [
+        "子",
+        "丑"
+      ],
+      "d": 3,
+      "shortArc": true,
+      "chain": [
+        "木",
+        "土",
+        "水"
+      ],
+      "sameTrue": true,
+      "first": true,
+      "second": true,
+      "reciprocal": false,
+      "pairs": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "丑",
+          "b": "子",
+          "inArc": true,
+          "he": true,
+          "distinct": true
+        },
+        {
+          "i": "day",
+          "j": "night",
+          "a": "丑",
+          "b": "申",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        },
+        {
+          "i": "night",
+          "j": "day",
+          "a": "未",
+          "b": "子",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        },
+        {
+          "i": "night",
+          "j": "night",
+          "a": "未",
+          "b": "申",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        }
+      ],
+      "ys": [
+        {
+          "i": "yin",
+          "j": "yin",
+          "a": "丑",
+          "b": "申",
+          "inArc": false
+        },
+        {
+          "i": "yin",
+          "j": "yang",
+          "a": "丑",
+          "b": "子",
+          "inArc": true
+        },
+        {
+          "i": "yang",
+          "j": "yin",
+          "a": "未",
+          "b": "申",
+          "inArc": false
+        },
+        {
+          "i": "yang",
+          "j": "yang",
+          "a": "未",
+          "b": "子",
+          "inArc": false
+        }
+      ],
+      "inner": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "丑",
+          "b": "子",
+          "inArc": true,
+          "he": true,
+          "distinct": true
+        }
+      ],
+      "hour": false,
+      "month": false
+    },
+    {
+      "a": "庚寅",
+      "b": "乙亥",
+      "arc": [
+        "子",
+        "丑"
+      ],
+      "d": 3,
+      "shortArc": true,
+      "chain": [
+        "火",
+        "金",
+        "木"
+      ],
+      "sameTrue": true,
+      "first": true,
+      "second": true,
+      "reciprocal": false,
+      "pairs": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "丑",
+          "b": "子",
+          "inArc": true,
+          "he": true,
+          "distinct": true
+        },
+        {
+          "i": "day",
+          "j": "night",
+          "a": "丑",
+          "b": "申",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        },
+        {
+          "i": "night",
+          "j": "day",
+          "a": "未",
+          "b": "子",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        },
+        {
+          "i": "night",
+          "j": "night",
+          "a": "未",
+          "b": "申",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        }
+      ],
+      "ys": [
+        {
+          "i": "yin",
+          "j": "yin",
+          "a": "未",
+          "b": "子",
+          "inArc": false
+        },
+        {
+          "i": "yin",
+          "j": "yang",
+          "a": "未",
+          "b": "申",
+          "inArc": false
+        },
+        {
+          "i": "yang",
+          "j": "yin",
+          "a": "丑",
+          "b": "子",
+          "inArc": true
+        },
+        {
+          "i": "yang",
+          "j": "yang",
+          "a": "丑",
+          "b": "申",
+          "inArc": false
+        }
+      ],
+      "inner": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "丑",
+          "b": "子",
+          "inArc": true,
+          "he": true,
+          "distinct": true
+        }
+      ],
+      "hour": false,
+      "month": false
+    }
+  ],
+  "reverse": [
+    {
+      "a": "己亥",
+      "b": "甲寅",
+      "arc": [
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌"
+      ],
+      "d": 9,
+      "shortArc": false,
+      "chain": [
+        "水",
+        "土",
+        "木"
+      ],
+      "sameTrue": true,
+      "first": false,
+      "second": false,
+      "reciprocal": false,
+      "pairs": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "子",
+          "b": "丑",
+          "inArc": false,
+          "he": true,
+          "distinct": true
+        },
+        {
+          "i": "day",
+          "j": "night",
+          "a": "子",
+          "b": "未",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        },
+        {
+          "i": "night",
+          "j": "day",
+          "a": "申",
+          "b": "丑",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        },
+        {
+          "i": "night",
+          "j": "night",
+          "a": "申",
+          "b": "未",
+          "inArc": true,
+          "he": false,
+          "distinct": true
+        }
+      ],
+      "ys": [
+        {
+          "i": "yin",
+          "j": "yin",
+          "a": "申",
+          "b": "丑",
+          "inArc": false
+        },
+        {
+          "i": "yin",
+          "j": "yang",
+          "a": "申",
+          "b": "未",
+          "inArc": true
+        },
+        {
+          "i": "yang",
+          "j": "yin",
+          "a": "子",
+          "b": "丑",
+          "inArc": false
+        },
+        {
+          "i": "yang",
+          "j": "yang",
+          "a": "子",
+          "b": "未",
+          "inArc": false
+        }
+      ],
+      "inner": [],
+      "hour": false,
+      "month": false
+    },
+    {
+      "a": "乙亥",
+      "b": "庚寅",
+      "arc": [
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌"
+      ],
+      "d": 9,
+      "shortArc": false,
+      "chain": [
+        "木",
+        "金",
+        "火"
+      ],
+      "sameTrue": true,
+      "first": false,
+      "second": false,
+      "reciprocal": false,
+      "pairs": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "子",
+          "b": "丑",
+          "inArc": false,
+          "he": true,
+          "distinct": true
+        },
+        {
+          "i": "day",
+          "j": "night",
+          "a": "子",
+          "b": "未",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        },
+        {
+          "i": "night",
+          "j": "day",
+          "a": "申",
+          "b": "丑",
+          "inArc": false,
+          "he": false,
+          "distinct": true
+        },
+        {
+          "i": "night",
+          "j": "night",
+          "a": "申",
+          "b": "未",
+          "inArc": true,
+          "he": false,
+          "distinct": true
+        }
+      ],
+      "ys": [
+        {
+          "i": "yin",
+          "j": "yin",
+          "a": "子",
+          "b": "未",
+          "inArc": false
+        },
+        {
+          "i": "yin",
+          "j": "yang",
+          "a": "子",
+          "b": "丑",
+          "inArc": false
+        },
+        {
+          "i": "yang",
+          "j": "yin",
+          "a": "申",
+          "b": "未",
+          "inArc": true
+        },
+        {
+          "i": "yang",
+          "j": "yang",
+          "a": "申",
+          "b": "丑",
+          "inArc": false
+        }
+      ],
+      "inner": [],
+      "hour": false,
+      "month": false
+    }
+  ],
+  "hostVariants": [
+    {
+      "h": "火",
+      "firstNayinControlsHost": true,
+      "same": false
+    },
+    {
+      "h": "水",
+      "firstNayinControlsHost": false,
+      "same": true
+    }
+  ],
+  "candidates": [
+    {
+      "a": "甲申",
+      "b": "己巳",
+      "chain": [
+        "木",
+        "土",
+        "水"
+      ],
+      "arc": [
+        "午",
+        "未"
+      ],
+      "inner": [],
+      "shortArc": true
+    },
+    {
+      "a": "丁亥",
+      "b": "壬寅",
+      "chain": [
+        "金",
+        "木",
+        "土"
+      ],
+      "arc": [
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌"
+      ],
+      "inner": [],
+      "shortArc": false
+    },
+    {
+      "a": "庚寅",
+      "b": "乙亥",
+      "chain": [
+        "火",
+        "金",
+        "木"
+      ],
+      "arc": [
+        "子",
+        "丑"
+      ],
+      "inner": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "丑",
+          "b": "子",
+          "inArc": true,
+          "he": true,
+          "distinct": true
+        }
+      ],
+      "shortArc": true
+    },
+    {
+      "a": "甲寅",
+      "b": "己亥",
+      "chain": [
+        "木",
+        "土",
+        "水"
+      ],
+      "arc": [
+        "子",
+        "丑"
+      ],
+      "inner": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "丑",
+          "b": "子",
+          "inArc": true,
+          "he": true,
+          "distinct": true
+        }
+      ],
+      "shortArc": true
+    },
+    {
+      "a": "丁巳",
+      "b": "壬申",
+      "chain": [
+        "金",
+        "木",
+        "土"
+      ],
+      "arc": [
+        "酉",
+        "戌",
+        "亥",
+        "子",
+        "丑",
+        "寅",
+        "卯",
+        "辰"
+      ],
+      "inner": [],
+      "shortArc": false
+    },
+    {
+      "a": "庚申",
+      "b": "乙巳",
+      "chain": [
+        "火",
+        "金",
+        "木"
+      ],
+      "arc": [
+        "午",
+        "未"
+      ],
+      "inner": [],
+      "shortArc": true
+    }
+  ],
+  "inners": [
+    {
+      "a": "庚寅",
+      "b": "乙亥",
+      "chain": [
+        "火",
+        "金",
+        "木"
+      ],
+      "inner": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "丑",
+          "b": "子",
+          "inArc": true,
+          "he": true,
+          "distinct": true
+        }
+      ]
+    },
+    {
+      "a": "甲寅",
+      "b": "己亥",
+      "chain": [
+        "木",
+        "土",
+        "水"
+      ],
+      "inner": [
+        {
+          "i": "day",
+          "j": "day",
+          "a": "丑",
+          "b": "子",
+          "inArc": true,
+          "he": true,
+          "distinct": true
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "chain": 6,
+    "inner": 2
+  },
+  "assertions": 14
+}
