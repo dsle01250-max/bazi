@@ -1,0 +1,354 @@
+{
+  "scope": "Conditional model, no original unified weights, broad window fitted to prior examples, no actual historical birth validation.",
+  "mass": [
+    {
+      "a": "壬申",
+      "b": "壬寅",
+      "e": "金",
+      "own": [
+        "临官",
+        "绝"
+      ],
+      "delta": 6,
+      "common": 12
+    },
+    {
+      "a": "癸酉",
+      "b": "癸卯",
+      "e": "金",
+      "own": [
+        "旺",
+        "胎"
+      ],
+      "delta": 6,
+      "common": 12
+    },
+    {
+      "a": "庚子",
+      "b": "庚午",
+      "e": "土",
+      "own": [
+        "旺",
+        "胎"
+      ],
+      "delta": 6,
+      "common": 12
+    },
+    {
+      "a": "辛丑",
+      "b": "辛未",
+      "e": "土",
+      "own": [
+        "衰",
+        "养"
+      ],
+      "delta": 6,
+      "common": 12
+    }
+  ],
+  "fire": [
+    {
+      "a": "戊子",
+      "b": "壬申",
+      "own": [
+        "胎",
+        "临官"
+      ],
+      "cross": [
+        "病",
+        "死"
+      ]
+    },
+    {
+      "a": "戊子",
+      "b": "癸酉",
+      "own": [
+        "胎",
+        "旺"
+      ],
+      "cross": [
+        "死",
+        "死"
+      ]
+    },
+    {
+      "a": "己丑",
+      "b": "壬申",
+      "own": [
+        "养",
+        "临官"
+      ],
+      "cross": [
+        "病",
+        "墓"
+      ]
+    },
+    {
+      "a": "己丑",
+      "b": "癸酉",
+      "own": [
+        "养",
+        "旺"
+      ],
+      "cross": [
+        "死",
+        "墓"
+      ]
+    },
+    {
+      "a": "丙寅",
+      "b": "壬申",
+      "own": [
+        "生",
+        "临官"
+      ],
+      "cross": [
+        "病",
+        "绝"
+      ]
+    },
+    {
+      "a": "丙寅",
+      "b": "癸酉",
+      "own": [
+        "生",
+        "旺"
+      ],
+      "cross": [
+        "死",
+        "绝"
+      ]
+    },
+    {
+      "a": "丁卯",
+      "b": "壬申",
+      "own": [
+        "沐浴",
+        "临官"
+      ],
+      "cross": [
+        "病",
+        "胎"
+      ]
+    },
+    {
+      "a": "丁卯",
+      "b": "癸酉",
+      "own": [
+        "沐浴",
+        "旺"
+      ],
+      "cross": [
+        "死",
+        "胎"
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "b": "子",
+      "fire": "胎",
+      "gold": "死",
+      "broad": true,
+      "strict": false
+    },
+    {
+      "b": "丑",
+      "fire": "养",
+      "gold": "墓",
+      "broad": true,
+      "strict": false
+    },
+    {
+      "b": "寅",
+      "fire": "生",
+      "gold": "绝",
+      "broad": true,
+      "strict": true
+    },
+    {
+      "b": "卯",
+      "fire": "沐浴",
+      "gold": "胎",
+      "broad": true,
+      "strict": false
+    },
+    {
+      "b": "辰",
+      "fire": "冠带",
+      "gold": "养",
+      "broad": false,
+      "strict": false
+    },
+    {
+      "b": "巳",
+      "fire": "临官",
+      "gold": "生",
+      "broad": false,
+      "strict": false
+    },
+    {
+      "b": "午",
+      "fire": "旺",
+      "gold": "沐浴",
+      "broad": false,
+      "strict": false
+    },
+    {
+      "b": "未",
+      "fire": "衰",
+      "gold": "冠带",
+      "broad": false,
+      "strict": false
+    },
+    {
+      "b": "申",
+      "fire": "病",
+      "gold": "临官",
+      "broad": false,
+      "strict": false
+    },
+    {
+      "b": "酉",
+      "fire": "死",
+      "gold": "旺",
+      "broad": false,
+      "strict": false
+    },
+    {
+      "b": "戌",
+      "fire": "墓",
+      "gold": "衰",
+      "broad": false,
+      "strict": false
+    },
+    {
+      "b": "亥",
+      "fire": "绝",
+      "gold": "病",
+      "broad": false,
+      "strict": false
+    }
+  ],
+  "pairs": [
+    {
+      "a": "辛卯",
+      "b": "癸酉",
+      "own": [
+        "旺",
+        "旺"
+      ],
+      "common": 0
+    },
+    {
+      "a": "戊午",
+      "b": "丙子",
+      "own": [
+        "旺",
+        "旺"
+      ],
+      "common": 0
+    },
+    {
+      "a": "甲寅",
+      "b": "庚午",
+      "own": [
+        "病",
+        "胎"
+      ],
+      "common": 1
+    },
+    {
+      "a": "甲寅",
+      "b": "辛未",
+      "own": [
+        "病",
+        "养"
+      ],
+      "common": 1
+    }
+  ],
+  "ghost": [
+    {
+      "host": "庚寅",
+      "enemy": "金",
+      "at": "寅",
+      "expected": "绝",
+      "own": "临官",
+      "atEnemy": "绝"
+    },
+    {
+      "host": "庚寅",
+      "enemy": "金",
+      "at": "申",
+      "expected": "临官",
+      "own": "临官",
+      "atEnemy": "临官"
+    },
+    {
+      "host": "庚午",
+      "enemy": "木",
+      "at": "午",
+      "expected": "死",
+      "own": "胎",
+      "atEnemy": "死"
+    },
+    {
+      "host": "戊申",
+      "enemy": "木",
+      "at": "申",
+      "expected": "绝",
+      "own": "生",
+      "atEnemy": "绝"
+    },
+    {
+      "host": "庚子",
+      "enemy": "木",
+      "at": "子",
+      "expected": "沐浴",
+      "own": "旺",
+      "atEnemy": "沐浴"
+    }
+  ],
+  "example": [
+    {
+      "a": "辛未",
+      "e": "土",
+      "own": "养",
+      "month": "墓"
+    },
+    {
+      "a": "壬辰",
+      "e": "水",
+      "own": "墓",
+      "month": "墓"
+    },
+    {
+      "a": "甲申",
+      "e": "水",
+      "own": "生",
+      "month": "墓"
+    },
+    {
+      "a": "甲戌",
+      "e": "火",
+      "own": "墓",
+      "month": "冠带"
+    }
+  ],
+  "assertions": [
+    "sameElement",
+    "antipodal",
+    "commonLosesMass",
+    "ownCluster",
+    "eightPairs",
+    "goldCrossBroad",
+    "goldExact2",
+    "fittedWindow",
+    "ownWang",
+    "weakBroad",
+    "enemyAddress",
+    "fetalHost",
+    "lightChart"
+  ]
+}
