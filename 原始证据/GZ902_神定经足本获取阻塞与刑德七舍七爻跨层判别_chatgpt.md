@@ -1,0 +1,10 @@
+# 神定经足本获取阻塞与刑德七舍七爻跨层判别
+作者：ChatGPT｜2026-12-08｜GZ902｜前驱06837ea0848a793751478eef4aac4ca22df29752 CI47950442884 success；固定树14917未截断。
+## 本轮实际网络检索
+- 书格 https://www.shuge.org/meet/topic/32655/ L14–38/59–80/107–130及第二页 https://www.shuge.org/meet/topic/32655/page/2/ L24–43；上图旧抄分享阿里 https://www.aliyundrive.com/s/rsgBKFyWw6G 打开0行，夸克 https://pan.quark.cn/s/8151082e5709 打开失败，不取得PDF；北大龙战七爻全文仅论坛转录L74–75，不冒原叶。哈佛式经目录链接HOLLIS 990101279060203941打开失败，不证明金匮玉门曾门三书。
+- 上海抄本聚合书目 https://www.guoxuedashi.com/shumu/1676736rr.html 搜索有上海图书馆十卷，详情打开失败；北大/浙图/上师大十卷尚无正式索书号。台湾古籍联合目录详目实读登记tracy20002828（中研院文哲所1965影印二卷）及ra re cat x0174087（国图赵刊二卷，实际登记rarec atx0174087无空格即rarecatx0174087）。《知命书院》https://shuyuan.zhiming.life/read/景祐六壬神定经 L4–13六章实际上下卷各三，非十卷。2015校订本出版入口沿GZ901，未购或获取全文。
+- 2010第三批国家珍贵古籍名录https://zh.wikisource.org/zh/第三批国家珍贵古籍名录 检索编号08439明抄五卷、山东省博物馆存1–2卷，明确另卷次；未取该本原影。徐氏家藏书目 https://upload.wikimedia.org/wikipedia/commons/e/e6/NLC892-411999007624-107264_%E5%BE%90%E6%B0%8F%E5%AE%B6%E8%97%8F%E6%9B%B8%E7%9B%AE_%E7%AC%AC2%E5%86%8A.pdf L1875–1909机器视觉提取称两楼书目四卷，零基43截图失败，不能把该条等于上师大十卷，也不能当作已目校。
+## 新证据触发：月气刑德
+- 京都《五行大义》卷2论德 https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html L49 原生12月建、六爻变、12消息卦及室堂庭门巷街野，刑德位置24字段与论坛转录同。论坛转录明确乾坤七爻、用爻为野、两组十四棋，非六爻原术全文；两来源可能文字承袭，不算独立12个历史实验。
+- 程少轩2016《月气刑德新证》https://www.global-sci.com/jas/article/view/17293 摘要及HKBU PDF https://jas.hkbu.edu.hk/content/ito/en/_jcr_content.ssocheck.json?pathPdf=%2Fcontent%2Fdam%2Fjas-assets%2Fpublications%2Fbulletin-of-the-jao-tsung-i-academy-of-sinology%2Fissue-3-june-2016%2F5.pdf L0–57/103–153/223–273，零基3/7/8（印114/118/119）实际截图；印118表格字形渲染缺失，表4数值来自电子表L260，非书影目读，孔家坡91–96引文截图清楚（含作者补文），海曲表119字缺不擅录。作者已提出六舍→七舍及中气变种，非本轮首次历史发现。肩水73EJT23:879月序为作者复原，原简未核。淮南电子 https://zh.wikisource.org/wiki/淮南子/天文訓 检索七舍；十二月/十一月、30日与月名分层，不裁历史真实日界。
+- 复用GZ901 c9019f43、GZ675 9b146be4、GZ676 399e6e77（年游/日小游，不混入月气）；路径搜索刑德/七爻/龙战，不冒全文查重。
