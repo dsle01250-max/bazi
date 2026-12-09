@@ -1,0 +1,127 @@
+{
+  "scope": "Textual reconstruction only, excluding clinical or birth outcome claims.",
+  "V04-80": {
+    "native": {
+      "year_labels": [
+        "甲子",
+        "己亥"
+      ],
+      "addresses": "子亥",
+      "pair_palace": "東宮",
+      "individually_named_de": [
+        "甲",
+        "甲"
+      ],
+      "wife_upper": "巳",
+      "receive_row": {
+        "month": 1,
+        "day_label": "壬申",
+        "hour_label": "晡"
+      },
+      "birth_row": {
+        "month": 7,
+        "day_label": "壬",
+        "hour_label": "平旦"
+      }
+    },
+    "synthetic": {
+      "husband_only": {
+        "year_labels": [
+          "丙子",
+          "己亥"
+        ],
+        "addresses": "子亥",
+        "pair_palace": null,
+        "individually_named_de": [
+          null,
+          "甲"
+        ],
+        "wife_upper": "巳",
+        "receive_row": {
+          "month": 1,
+          "day_label": "壬申",
+          "hour_label": "晡"
+        },
+        "birth_row": {
+          "month": 7,
+          "day_label": "壬",
+          "hour_label": "平旦"
+        }
+      },
+      "both": {
+        "year_labels": [
+          "丙子",
+          "辛亥"
+        ],
+        "addresses": "子亥",
+        "pair_palace": "南宮",
+        "individually_named_de": [
+          null,
+          null
+        ],
+        "wife_upper": "巳",
+        "receive_row": {
+          "month": 1,
+          "day_label": "壬申",
+          "hour_label": "晡"
+        },
+        "birth_row": {
+          "month": 7,
+          "day_label": "壬",
+          "hour_label": "平旦"
+        }
+      }
+    },
+    "day_branch": null,
+    "given_start_chain": "寅申寅",
+    "placement": {
+      "noble": "丑",
+      "ground": "未",
+      "direction": -1,
+      "officers": [
+        "天后",
+        "青龍",
+        "天后"
+      ]
+    },
+    "female_age_controls": {
+      "one_forward": "乙巳",
+      "two_reverse": "庚子"
+    },
+    "verse_age_11_computed": "壬戌",
+    "late_years": [
+      "甲寅",
+      "己亥"
+    ],
+    "month_offset_mod_12": [
+      6
+    ],
+    "keys_with_different_day_stems": "酉戌"
+  },
+  "V04-81": {
+    "lessons": [
+      "巳甲",
+      "申巳",
+      "未辰",
+      "戌未"
+    ],
+    "gate": "lower_over_upper",
+    "passes": "申亥寅",
+    "placement": {
+      "noble": "丑",
+      "ground": "戌",
+      "direction": -1,
+      "officers": [
+        "青龍",
+        "朱雀",
+        "天后"
+      ]
+    },
+    "standard_translations_checked": 144,
+    "both_ends_positive": 16,
+    "synthetic_non_board": {
+      "both_ends": true,
+      "all_three": false
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema":1,"batch":"SJ-V04-F","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"044b9775ff493d7eede767bbff992ab43dd4310a",
+  "observed_upstream_commit":"7d91663ad1f208fc92497cb64f8f7b3d0801a1c0",
+  "read_scope":{
+    "start":"ms-29fc7660:p124:L 德孕卦第八十","end":"ms-29fc7660:p128:R before 孤辰卦八十二",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":5,"new_to_continuous_span":[125,126,127,128],
+    "continuous_chapters_cumulative":81,"distinct_pdf_text_pages_in_continuous_span_cumulative":118,
+    "pdf_pages_exhaustively_collated":0,"next":"p128:L 孤辰卦八十二"
+  },
+  "sections":[
+    {"id":"V04-80","title":"德孕卦","ms":"p124:L–p127:L","citation":"曾門經","role":"年龄生行年；干德、干合及妻年地支上神分路；两个十二键文本表"},
+    {"id":"V04-81","title":"懸胎卦","ms":"p127:L–p128:R","citation":"靈轄經","role":"事件四课取初用，传支构型判名，将序另读"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "officer_check":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "age":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-f/证据索引.json",
+    "late":"https://zh.wikisource.org/zh-hans/六壬大全/8#繁昌课"
+  },
+  "de_case":{
+    "native":{"ages":[59,34],"years":["甲子","己亥"],"month":1,"day_stem":"甲","day_branch":null,"hour":"巳",
+              "wife_upper":"巳","selected_given":"寅","officers":["天后","青龍","天后"],"source":"p125:R–L"},
+    "stem_pairs":{"甲己":"東宮","乙庚":"西宮","丙辛":"南宮","丁壬":"北宮","戊癸":"中宮"},
+    "stated_de":{"甲":"甲","己":"甲"},
+    "synthetic":{"husband_only":["丙子","己亥"],"both":["丙子","辛亥"]},
+    "late_ages":{"ages":[49,34],"years":["甲寅","己亥"],"source":"《六壬大全》卷八，同一妻龄键，不独立复计"},
+    "received_rows":[
+      ["巳",1,"壬申","晡"],["午",2,"癸","酉"],["未",3,"己","戌"],["申",4,"甲","亥"],
+      ["酉",5,"乙","子"],["戌",6,"戊","丑"],["亥",7,"丙","寅"],["子",8,"丁","卯"],
+      ["丑",9,"己","辰"],["寅",10,"庚","巳"],["卯",11,"辛","午"],["辰",12,"戊","未"]
+    ],
+    "birth_rows":[
+      ["亥",1,"丙","日晡"],["子",2,"丁","日落"],["丑",3,"己","黃昏"],["寅",4,"庚","人定"],
+      ["卯",5,"辛","夜半"],["辰",6,"戊","雞鳴"],["巳",7,"壬","平旦"],["午",8,"癸","日出"],
+      ["未",9,"己","食時"],["申",10,"甲","日中"],["酉",11,"戊","午"],["戌",12,"壬","日晡"]
+    ],
+    "row_scope":"受孕表 p125:L–p126:R，生產表 p126:R–L；保持時稱和日粒度。首受孕行壬申為明寫日，勿全表規整為日干；月差僅為兩表關係。"
+  },
+  "xuan_case":{
+    "month":7,"day":"甲辰","hour":"寅","generational_group":"寅巳申亥",
+    "selected":"申","support":"巳","passes":"申亥寅","officers":["青龍","朱雀","天后"],
+    "synthetic_non_board":"申子寅","source":"p128:R；末天后與中朱雀皆明記"
+  },
+  "witnesses":[
+    {"file":"../v04-e/ms-124.jpg","page":124,"dpi":150,"box_px":null,"sha256":"13bc820e21686205e722bbe1c89b77d158528f6746083af850350244602cfcb7"},
+    {"file":"ms-125.jpg","page":125,"dpi":150,"box_px":null,"sha256":"87fa9bfc1046c3ae4a77ef01a3204dc6767a44aaa8044cda5505ac3ef99b556d"},
+    {"file":"ms-126.jpg","page":126,"dpi":150,"box_px":null,"sha256":"0ef437ac966e3ddc944b76d91dc1e6956afd69526e2bc64deeb62bc887455539"},
+    {"file":"ms-127.jpg","page":127,"dpi":150,"box_px":null,"sha256":"c810dceab4cc68d8a93afe5a6e21c889b223d2124fac0b14414899ff129ac517"},
+    {"file":"ms-128.jpg","page":128,"dpi":150,"box_px":null,"sha256":"4c3f28ee30f21b1dfa7c1dcca1a38e0b4ef59d95acfcaa866c7512de90b3ed36"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
