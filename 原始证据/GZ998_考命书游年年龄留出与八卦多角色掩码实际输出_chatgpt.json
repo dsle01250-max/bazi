@@ -1,0 +1,604 @@
+{
+  "rows": [
+    {
+      "q": "离",
+      "role": "祸害",
+      "dest": "艮",
+      "mask": 1,
+      "expected": 1
+    },
+    {
+      "q": "离",
+      "role": "绝命",
+      "dest": "乾",
+      "mask": 2,
+      "expected": 2
+    },
+    {
+      "q": "离",
+      "role": "生气",
+      "dest": "震",
+      "mask": 4,
+      "expected": 4
+    },
+    {
+      "q": "离",
+      "role": "天医",
+      "dest": "兑",
+      "mask": 6,
+      "expected": 6
+    },
+    {
+      "q": "离",
+      "role": "绝体",
+      "dest": "坎",
+      "mask": 7,
+      "expected": 7
+    },
+    {
+      "q": "离",
+      "role": "游魂",
+      "dest": "坤",
+      "mask": 5,
+      "expected": 5
+    },
+    {
+      "q": "离",
+      "role": "福德",
+      "dest": "巽",
+      "mask": 3,
+      "expected": 3
+    },
+    {
+      "q": "离",
+      "role": "五鬼",
+      "dest": "艮",
+      "mask": 1,
+      "expected": 1
+    },
+    {
+      "q": "离",
+      "role": "鬼吏",
+      "dest": "坎",
+      "mask": 7,
+      "expected": null
+    },
+    {
+      "q": "离",
+      "role": "养者",
+      "dest": "坤",
+      "mask": 5,
+      "expected": 5
+    },
+    {
+      "q": "坤",
+      "role": "祸害",
+      "dest": "震",
+      "mask": 1,
+      "expected": 1
+    },
+    {
+      "q": "坤",
+      "role": "绝命",
+      "dest": "坎",
+      "mask": 2,
+      "expected": 2
+    },
+    {
+      "q": "坤",
+      "role": "生气",
+      "dest": "艮",
+      "mask": 4,
+      "expected": 4
+    },
+    {
+      "q": "坤",
+      "role": "天医",
+      "dest": "巽",
+      "mask": 6,
+      "expected": 6
+    },
+    {
+      "q": "坤",
+      "role": "绝体",
+      "dest": "乾",
+      "mask": 7,
+      "expected": 7
+    },
+    {
+      "q": "坤",
+      "role": "游魂",
+      "dest": "离",
+      "mask": 5,
+      "expected": 5
+    },
+    {
+      "q": "坤",
+      "role": "福德",
+      "dest": "兑",
+      "mask": 3,
+      "expected": 3
+    },
+    {
+      "q": "坤",
+      "role": "五鬼",
+      "dest": "震",
+      "mask": 1,
+      "expected": 1
+    },
+    {
+      "q": "坤",
+      "role": "鬼吏",
+      "dest": "震",
+      "mask": 1,
+      "expected": null
+    },
+    {
+      "q": "坤",
+      "role": "养者",
+      "dest": "离",
+      "mask": 5,
+      "expected": 5
+    },
+    {
+      "q": "乾",
+      "role": "祸害",
+      "dest": "巽",
+      "mask": 1,
+      "expected": 1
+    },
+    {
+      "q": "乾",
+      "role": "绝命",
+      "dest": "离",
+      "mask": 2,
+      "expected": 2
+    },
+    {
+      "q": "乾",
+      "role": "生气",
+      "dest": "兑",
+      "mask": 4,
+      "expected": 4
+    },
+    {
+      "q": "乾",
+      "role": "天医",
+      "dest": "震",
+      "mask": 6,
+      "expected": 6
+    },
+    {
+      "q": "乾",
+      "role": "绝体",
+      "dest": "坤",
+      "mask": 7,
+      "expected": 7
+    },
+    {
+      "q": "乾",
+      "role": "游魂",
+      "dest": "坎",
+      "mask": 5,
+      "expected": 5
+    },
+    {
+      "q": "乾",
+      "role": "福德",
+      "dest": "艮",
+      "mask": 3,
+      "expected": 3
+    },
+    {
+      "q": "乾",
+      "role": "五鬼",
+      "dest": "巽",
+      "mask": 1,
+      "expected": 1
+    },
+    {
+      "q": "乾",
+      "role": "鬼吏",
+      "dest": "离",
+      "mask": 2,
+      "expected": null
+    },
+    {
+      "q": "乾",
+      "role": "养者",
+      "dest": "坎",
+      "mask": 5,
+      "expected": 5
+    },
+    {
+      "q": "坎",
+      "role": "祸害",
+      "dest": "兑",
+      "mask": 1,
+      "expected": 1
+    },
+    {
+      "q": "坎",
+      "role": "绝命",
+      "dest": "坤",
+      "mask": 2,
+      "expected": 2
+    },
+    {
+      "q": "坎",
+      "role": "生气",
+      "dest": "巽",
+      "mask": 4,
+      "expected": 4
+    },
+    {
+      "q": "坎",
+      "role": "天医",
+      "dest": "艮",
+      "mask": 6,
+      "expected": 6
+    },
+    {
+      "q": "坎",
+      "role": "绝体",
+      "dest": "离",
+      "mask": 7,
+      "expected": 7
+    },
+    {
+      "q": "坎",
+      "role": "游魂",
+      "dest": "乾",
+      "mask": 5,
+      "expected": 5
+    },
+    {
+      "q": "坎",
+      "role": "福德",
+      "dest": "震",
+      "mask": 3,
+      "expected": 3
+    },
+    {
+      "q": "坎",
+      "role": "五鬼",
+      "dest": "兑",
+      "mask": 1,
+      "expected": 1
+    },
+    {
+      "q": "坎",
+      "role": "鬼吏",
+      "dest": "坤",
+      "mask": 2,
+      "expected": null
+    },
+    {
+      "q": "坎",
+      "role": "养者",
+      "dest": "乾",
+      "mask": 5,
+      "expected": 5
+    }
+  ],
+  "ages": [
+    {
+      "q": "离",
+      "n": 1,
+      "gated": "离",
+      "naive": "离"
+    },
+    {
+      "q": "离",
+      "n": 8,
+      "gated": "离",
+      "naive": "巽"
+    },
+    {
+      "q": "离",
+      "n": 16,
+      "gated": "离",
+      "naive": "巽"
+    },
+    {
+      "q": "离",
+      "n": 24,
+      "gated": "离",
+      "naive": "巽"
+    },
+    {
+      "q": "离",
+      "n": 32,
+      "gated": "离",
+      "naive": "巽"
+    },
+    {
+      "q": "离",
+      "n": 40,
+      "gated": "离",
+      "naive": "巽"
+    },
+    {
+      "q": "离",
+      "n": 41,
+      "gated": "离",
+      "naive": "离"
+    },
+    {
+      "q": "离",
+      "n": 48,
+      "gated": "离",
+      "naive": "巽"
+    },
+    {
+      "q": "离",
+      "n": 56,
+      "gated": "离",
+      "naive": "巽"
+    },
+    {
+      "q": "离",
+      "n": 64,
+      "gated": "离",
+      "naive": "巽"
+    },
+    {
+      "q": "坤",
+      "n": 2,
+      "gated": "坤",
+      "naive": "坤"
+    },
+    {
+      "q": "坤",
+      "n": 9,
+      "gated": "坤",
+      "naive": "离"
+    },
+    {
+      "q": "坤",
+      "n": 17,
+      "gated": "坤",
+      "naive": "离"
+    },
+    {
+      "q": "坤",
+      "n": 25,
+      "gated": "坤",
+      "naive": "离"
+    },
+    {
+      "q": "坤",
+      "n": 33,
+      "gated": "坤",
+      "naive": "离"
+    },
+    {
+      "q": "坤",
+      "n": 42,
+      "gated": "坤",
+      "naive": "坤"
+    },
+    {
+      "q": "坤",
+      "n": 49,
+      "gated": "坤",
+      "naive": "离"
+    },
+    {
+      "q": "坤",
+      "n": 57,
+      "gated": "坤",
+      "naive": "离"
+    },
+    {
+      "q": "坤",
+      "n": 65,
+      "gated": "坤",
+      "naive": "离"
+    },
+    {
+      "q": "坤",
+      "n": 73,
+      "gated": "坤",
+      "naive": "离"
+    },
+    {
+      "q": "乾",
+      "n": 4,
+      "gated": "乾",
+      "naive": "乾"
+    },
+    {
+      "q": "乾",
+      "n": 11,
+      "gated": "乾",
+      "naive": "兑"
+    },
+    {
+      "q": "乾",
+      "n": 19,
+      "gated": "乾",
+      "naive": "兑"
+    },
+    {
+      "q": "乾",
+      "n": 27,
+      "gated": "乾",
+      "naive": "兑"
+    },
+    {
+      "q": "乾",
+      "n": 35,
+      "gated": "乾",
+      "naive": "兑"
+    },
+    {
+      "q": "乾",
+      "n": 44,
+      "gated": "乾",
+      "naive": "乾"
+    },
+    {
+      "q": "乾",
+      "n": 51,
+      "gated": "乾",
+      "naive": "兑"
+    },
+    {
+      "q": "乾",
+      "n": 59,
+      "gated": "乾",
+      "naive": "兑"
+    },
+    {
+      "q": "乾",
+      "n": 67,
+      "gated": "乾",
+      "naive": "兑"
+    },
+    {
+      "q": "乾",
+      "n": 75,
+      "gated": "乾",
+      "naive": "兑"
+    },
+    {
+      "q": "坎",
+      "n": 5,
+      "gated": "坎",
+      "naive": "坎"
+    },
+    {
+      "q": "坎",
+      "n": 12,
+      "gated": "坎",
+      "naive": "乾"
+    },
+    {
+      "q": "坎",
+      "n": 20,
+      "gated": "坎",
+      "naive": "乾"
+    },
+    {
+      "q": "坎",
+      "n": 28,
+      "gated": "坎",
+      "naive": "乾"
+    },
+    {
+      "q": "坎",
+      "n": 36,
+      "gated": "坎",
+      "naive": "乾"
+    },
+    {
+      "q": "坎",
+      "n": 45,
+      "gated": "坎",
+      "naive": "坎"
+    },
+    {
+      "q": "坎",
+      "n": 52,
+      "gated": "坎",
+      "naive": "乾"
+    },
+    {
+      "q": "坎",
+      "n": 60,
+      "gated": "坎",
+      "naive": "乾"
+    },
+    {
+      "q": "坎",
+      "n": 68,
+      "gated": "坎",
+      "naive": "乾"
+    },
+    {
+      "q": "坎",
+      "n": 76,
+      "gated": "坎",
+      "naive": "乾"
+    }
+  ],
+  "uncertain": [
+    {
+      "q": "离",
+      "n": 70,
+      "gated": "震",
+      "note": "尾段疑截断，不作完整年龄计数；按裸读均不合"
+    },
+    {
+      "q": "坤",
+      "n": 8,
+      "gated": "离",
+      "note": "尾段疑截断，不作完整年龄计数；按裸读均不合"
+    },
+    {
+      "q": "坎",
+      "n": 8,
+      "gated": "离",
+      "note": "尾段疑截断，不作完整年龄计数；按裸读均不合"
+    }
+  ],
+  "byRole": {
+    "祸害": [
+      1
+    ],
+    "绝命": [
+      2
+    ],
+    "生气": [
+      4
+    ],
+    "天医": [
+      6
+    ],
+    "绝体": [
+      7
+    ],
+    "游魂": [
+      5
+    ],
+    "福德": [
+      3
+    ],
+    "五鬼": [
+      1
+    ],
+    "鬼吏": [
+      7,
+      1,
+      2
+    ],
+    "养者": [
+      5
+    ]
+  },
+  "stats": {
+    "ageN": 40,
+    "gated": 40,
+    "naive": 8,
+    "primaryN": 28,
+    "primaryHit": 28,
+    "smallHit": 28,
+    "smallN": 28,
+    "largeHit": 12,
+    "largeN": 20
+  },
+  "tests": {
+    "primary": true,
+    "complete": true,
+    "age": true,
+    "naive": true,
+    "small": true,
+    "large": true,
+    "duplicate": true,
+    "nurse": true,
+    "clerk": true,
+    "aliases": true,
+    "uncertain": true
+  }
+}
