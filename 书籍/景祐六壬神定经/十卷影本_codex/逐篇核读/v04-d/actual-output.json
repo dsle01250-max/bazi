@@ -1,0 +1,521 @@
+{
+  "scope": "Two native teaching charts; no civil date, solar horizon, or predictive outcome.",
+  "V04-76": {
+    "native": {
+      "general": "午",
+      "hour": "辰",
+      "delta": 2,
+      "lessons": [
+        "未戊",
+        "酉未",
+        "子戌",
+        "寅子"
+      ],
+      "selection": "lower_over_upper",
+      "first": "子",
+      "support": "戌",
+      "passes": "子寅辰"
+    },
+    "placements": {
+      "first_anchor": {
+        "noble_sky": "丑",
+        "noble_ground": "亥",
+        "direction": 1,
+        "positions": [
+          {
+            "sky": "子",
+            "officer": "天后",
+            "offset": -1,
+            "side": "back"
+          },
+          {
+            "sky": "寅",
+            "officer": "螣蛇",
+            "offset": 1,
+            "side": "front"
+          },
+          {
+            "sky": "辰",
+            "officer": "六合",
+            "offset": 3,
+            "side": "front"
+          }
+        ]
+      },
+      "second_anchor": {
+        "noble_sky": "未",
+        "noble_ground": "巳",
+        "direction": -1,
+        "positions": [
+          {
+            "sky": "子",
+            "officer": "白虎",
+            "offset": -5,
+            "side": "back"
+          },
+          {
+            "sky": "寅",
+            "officer": "青龍",
+            "offset": 5,
+            "side": "front"
+          },
+          {
+            "sky": "辰",
+            "officer": "六合",
+            "offset": 3,
+            "side": "front"
+          }
+        ]
+      }
+    },
+    "endpoint_candidates_tested": 24,
+    "endpoint_hits": [
+      {
+        "noble_sky": "丑",
+        "noble_ground": "亥",
+        "direction": 1,
+        "positions": [
+          {
+            "sky": "子",
+            "officer": "天后",
+            "offset": -1,
+            "side": "back"
+          },
+          {
+            "sky": "寅",
+            "officer": "螣蛇",
+            "offset": 1,
+            "side": "front"
+          },
+          {
+            "sky": "辰",
+            "officer": "六合",
+            "offset": 3,
+            "side": "front"
+          }
+        ]
+      }
+    ],
+    "serial_middle_matches_prose": false,
+    "prose_middle_officer": "玄武",
+    "phase_readings": {
+      "initial_lesson_upper_to_lower": "reverse_overcomes",
+      "sky_branch_first_to_middle": "forward_generates",
+      "sky_branch_middle_to_last": "forward_overcomes",
+      "sky_branch_first_to_last": "reverse_overcomes",
+      "officer_first_to_last": "forward_generates"
+    },
+    "later_repeat": {
+      "general": "午",
+      "hour": "辰",
+      "delta": 2,
+      "lessons": [
+        "未戊",
+        "酉未",
+        "子戌",
+        "寅子"
+      ],
+      "selection": "lower_over_upper",
+      "first": "子",
+      "support": "戌",
+      "passes": "子寅辰"
+    },
+    "later_repeat_officers": [
+      "天后",
+      "螣蛇",
+      "六合"
+    ]
+  },
+  "V04-77": {
+    "native": {
+      "general": "亥",
+      "hour": "寅",
+      "delta": 9,
+      "lessons": [
+        "未辛",
+        "辰未",
+        "申亥",
+        "巳申"
+      ],
+      "selection": "upper_over_lower",
+      "first": "巳",
+      "support": "申",
+      "passes": "巳寅亥",
+      "noble_sky": "午",
+      "noble_ground": "酉",
+      "direction": -1,
+      "positions": [
+        {
+          "sky": "未",
+          "officer": "天后",
+          "offset": -1,
+          "side": "back"
+        },
+        {
+          "sky": "申",
+          "officer": "太陰",
+          "offset": -2,
+          "side": "back"
+        },
+        {
+          "sky": "辰",
+          "officer": "朱雀",
+          "offset": 2,
+          "side": "front"
+        },
+        {
+          "sky": "巳",
+          "officer": "螣蛇",
+          "offset": 1,
+          "side": "front"
+        }
+      ],
+      "first_lookup": "未申",
+      "second_lookup": "辰巳",
+      "first_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "second_lookup_sides": [
+        "front",
+        "front"
+      ],
+      "first_lookup_branch_parities": [
+        1,
+        0
+      ],
+      "second_lookup_branch_parities": [
+        0,
+        1
+      ],
+      "ground_door": true,
+      "sky_value_is_door_branch": false,
+      "reversed_roles": true
+    },
+    "force_positive": {
+      "general": "亥",
+      "hour": "寅",
+      "delta": 9,
+      "lessons": [
+        "未辛",
+        "辰未",
+        "申亥",
+        "巳申"
+      ],
+      "selection": "upper_over_lower",
+      "first": "巳",
+      "support": "申",
+      "passes": "巳寅亥",
+      "noble_sky": "午",
+      "noble_ground": "酉",
+      "direction": 1,
+      "positions": [
+        {
+          "sky": "未",
+          "officer": "螣蛇",
+          "offset": 1,
+          "side": "front"
+        },
+        {
+          "sky": "申",
+          "officer": "朱雀",
+          "offset": 2,
+          "side": "front"
+        },
+        {
+          "sky": "辰",
+          "officer": "太陰",
+          "offset": -2,
+          "side": "back"
+        },
+        {
+          "sky": "巳",
+          "officer": "天后",
+          "offset": -1,
+          "side": "back"
+        }
+      ],
+      "first_lookup": "未申",
+      "second_lookup": "辰巳",
+      "first_lookup_sides": [
+        "front",
+        "front"
+      ],
+      "second_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "first_lookup_branch_parities": [
+        1,
+        0
+      ],
+      "second_lookup_branch_parities": [
+        0,
+        1
+      ],
+      "ground_door": true,
+      "sky_value_is_door_branch": false,
+      "reversed_roles": false
+    },
+    "alternative_anchor": {
+      "general": "亥",
+      "hour": "寅",
+      "delta": 9,
+      "lessons": [
+        "未辛",
+        "辰未",
+        "申亥",
+        "巳申"
+      ],
+      "selection": "upper_over_lower",
+      "first": "巳",
+      "support": "申",
+      "passes": "巳寅亥",
+      "noble_sky": "寅",
+      "noble_ground": "巳",
+      "direction": -1,
+      "positions": [
+        {
+          "sky": "未",
+          "officer": "白虎",
+          "offset": -5,
+          "side": "back"
+        },
+        {
+          "sky": "申",
+          "officer": "天空",
+          "offset": -6,
+          "side": "back"
+        },
+        {
+          "sky": "辰",
+          "officer": "太陰",
+          "offset": -2,
+          "side": "back"
+        },
+        {
+          "sky": "巳",
+          "officer": "玄武",
+          "offset": -3,
+          "side": "back"
+        }
+      ],
+      "first_lookup": "未申",
+      "second_lookup": "辰巳",
+      "first_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "second_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "first_lookup_branch_parities": [
+        1,
+        0
+      ],
+      "second_lookup_branch_parities": [
+        0,
+        1
+      ],
+      "ground_door": false,
+      "sky_value_is_door_branch": false,
+      "reversed_roles": false
+    },
+    "synthetic_gate_only": {
+      "general": "亥",
+      "hour": "申",
+      "delta": 3,
+      "lessons": [
+        "丑辛",
+        "辰丑",
+        "寅亥",
+        "巳寅"
+      ],
+      "selection": "outside_scope",
+      "first": null,
+      "support": null,
+      "passes": null,
+      "noble_sky": "午",
+      "noble_ground": "卯",
+      "direction": 1,
+      "positions": [
+        {
+          "sky": "丑",
+          "officer": "白虎",
+          "offset": -5,
+          "side": "back"
+        },
+        {
+          "sky": "寅",
+          "officer": "太常",
+          "offset": -4,
+          "side": "back"
+        },
+        {
+          "sky": "辰",
+          "officer": "太陰",
+          "offset": -2,
+          "side": "back"
+        },
+        {
+          "sky": "巳",
+          "officer": "天后",
+          "offset": -1,
+          "side": "back"
+        }
+      ],
+      "first_lookup": "丑寅",
+      "second_lookup": "辰巳",
+      "first_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "second_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "first_lookup_branch_parities": [
+        1,
+        0
+      ],
+      "second_lookup_branch_parities": [
+        0,
+        1
+      ],
+      "ground_door": true,
+      "sky_value_is_door_branch": false,
+      "reversed_roles": false
+    },
+    "late_rekey": {
+      "general": "巳",
+      "hour": "申",
+      "delta": 9,
+      "lessons": [
+        "未辛",
+        "辰未",
+        "申亥",
+        "巳申"
+      ],
+      "selection": "upper_over_lower",
+      "first": "巳",
+      "support": "申",
+      "passes": "巳寅亥",
+      "noble_sky": "午",
+      "noble_ground": "酉",
+      "direction": -1,
+      "positions": [
+        {
+          "sky": "未",
+          "officer": "天后",
+          "offset": -1,
+          "side": "back"
+        },
+        {
+          "sky": "申",
+          "officer": "太陰",
+          "offset": -2,
+          "side": "back"
+        },
+        {
+          "sky": "辰",
+          "officer": "朱雀",
+          "offset": 2,
+          "side": "front"
+        },
+        {
+          "sky": "巳",
+          "officer": "螣蛇",
+          "offset": 1,
+          "side": "front"
+        }
+      ],
+      "first_lookup": "未申",
+      "second_lookup": "辰巳",
+      "first_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "second_lookup_sides": [
+        "front",
+        "front"
+      ],
+      "first_lookup_branch_parities": [
+        1,
+        0
+      ],
+      "second_lookup_branch_parities": [
+        0,
+        1
+      ],
+      "ground_door": true,
+      "sky_value_is_door_branch": false,
+      "reversed_roles": true
+    },
+    "late_distinct_example": {
+      "general": "午",
+      "hour": "申",
+      "delta": 10,
+      "lessons": [
+        "子甲",
+        "戌子",
+        "戌子",
+        "申戌"
+      ],
+      "selection": "outside_scope",
+      "first": null,
+      "support": null,
+      "passes": null,
+      "noble_sky": "丑",
+      "noble_ground": "卯",
+      "direction": 1,
+      "positions": [
+        {
+          "sky": "子",
+          "officer": "天后",
+          "offset": -1,
+          "side": "back"
+        },
+        {
+          "sky": "戌",
+          "officer": "玄武",
+          "offset": -3,
+          "side": "back"
+        },
+        {
+          "sky": "戌",
+          "officer": "玄武",
+          "offset": -3,
+          "side": "back"
+        },
+        {
+          "sky": "申",
+          "officer": "白虎",
+          "offset": -5,
+          "side": "back"
+        }
+      ],
+      "first_lookup": "子戌",
+      "second_lookup": "戌申",
+      "first_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "second_lookup_sides": [
+        "back",
+        "back"
+      ],
+      "first_lookup_branch_parities": [
+        0,
+        0
+      ],
+      "second_lookup_branch_parities": [
+        0,
+        0
+      ],
+      "ground_door": true,
+      "sky_value_is_door_branch": false,
+      "reversed_roles": false
+    }
+  }
+}

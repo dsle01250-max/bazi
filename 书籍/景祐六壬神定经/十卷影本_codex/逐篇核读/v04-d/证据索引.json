@@ -1,0 +1,51 @@
+{
+  "schema":1,
+  "batch":"SJ-V04-D",
+  "date":"2026-12-09",
+  "signed_by":"Codex",
+  "base_commit":"fbf3e248542277e287ad21bfbf21f348467cc36e",
+  "observed_upstream_commit":"55a82ca7a3c2eaf0b6d26bcda3631f896191c471",
+  "read_scope":{
+    "start":"ms-29fc7660:p120:L 校童泆女卦七十六",
+    "end":"ms-29fc7660:p122:R before 解離卦七十八",
+    "chapters_read":2,
+    "pdf_pages_touched_in_continuous_span":3,
+    "new_to_continuous_span":[121,122],
+    "continuous_chapters_cumulative":77,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative":112,
+    "pdf_pages_exhaustively_collated":0,
+    "next":"p122:R 解離卦七十八"
+  },
+  "sections":[
+    {"id":"V04-76","title":"校童泆女卦","ms":"p120:L–p121:R","citation":"曾門經","role":"三传既定后读取所乘天官；端点、中间条件、上下相生分别登记"},
+    {"id":"V04-77","title":"勵德卦","ms":"p121:R–p122:R","citation":"曾門經","role":"地盘门位筛查后，判四课一取和二取在贵人布列中的前后"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "officer_check":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "later_roles":"https://zh.wikisource.org/wiki/六壬大全/9#淫泆课",
+    "later_position":"https://zh.wikisource.org/wiki/六壬大全/10#励德课"
+  },
+  "significators":{
+    "old":{"month":6,"day":"戊戌","hour":"辰","initial":"子","support":"戌","last":"辰","endpoint_officers":["天后","六合"],"source":"p121:R"},
+    "prose_middle":{"officer":"玄武","source":"p121:R，假令前；若按串行三传读是中传条件"},
+    "later_repeat":{"general":"午","day":"戊戌","hour":"辰","passes":"子寅辰","officers":["天后","螣蛇","六合"],"source":"《六壬大全》卷九〈淫泆课〉；戊戌例重见，不算独立"}
+  },
+  "positions":{
+    "door":"卯酉",
+    "old":{"month":1,"day":"辛亥","hour":"寅","noble":"午","noble_ground":"酉","first_lookup":"未申","second_lookup":"辰巳","initial":"巳","source":"p121:L–p122:R"},
+    "later_same_board":{"month":7,"general":"巳","day":"辛亥","hour":"申","passes":"巳寅亥","source":"《六壬大全》卷十〈励德课〉引《定章》；换将换时但保同盘"},
+    "synthetic_gate_only":{"month":1,"day":"辛亥","hour":"申","source":"合成对照；固定旧例点名的天乙午，不推实际旦暮"},
+    "later_other_case":{"month":6,"day":"甲子","hour":"申","lessons":["子甲","戌子","戌子","申戌"],"noble_ground":"卯","source":"《六壬大全》卷十〈励德课〉引《观月经》‘俱在后’；不同算例，非预先封存"}
+  },
+  "witnesses":[
+    {"file":"../v04-c/ms-120.jpg","page":120,"dpi":150,"box_px":null,"sha256":"79f54f616a7e49797496c6fb39be398fff55a19f7b2a23cac17c0633aba1a9d6"},
+    {"file":"ms-121.jpg","page":121,"dpi":150,"box_px":null,"sha256":"d3b6348f2be8ab56066ef4cc15c7c3056329c3393aed7aa366e67af6ee79ee20"},
+    {"file":"ms-122.jpg","page":122,"dpi":150,"box_px":null,"sha256":"d4f96232e52151c8b74536047761aefc605d19b169fecc08097531749644ad24"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

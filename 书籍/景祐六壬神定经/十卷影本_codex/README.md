@@ -46,7 +46,8 @@
 - **SJ-V04-A**：[校录和影像](逐篇核读/v04-a/影本校录.md)｜[精读](逐篇核读/v04-a/精读与校勘.md)｜[证据索引](逐篇核读/v04-a/证据索引.json)｜[实跑](逐篇核读/v04-a/actual-output.json)。卷四〈斬關〉〈刑德〉，两案续传支持戌而不定改罡字，阳德两候选在丙寅相同而阴干可分。
 - **SJ-V04-B**：[校录和影像](逐篇核读/v04-b/影本校录.md)｜[精读](逐篇核读/v04-b/精读与校勘.md)｜[证据索引](逐篇核读/v04-b/证据索引.json)｜[实跑](逐篇核读/v04-b/actual-output.json)。卷四〈龍戰〉〈閉口〉；门位分天地，旬尾名与取阴盘位分开；晚书己巳补上一批刑德对照。
 - **SJ-V04-C**：[校录和影像](逐篇核读/v04-c/影本校录.md)｜[精读](逐篇核读/v04-c/精读与校勘.md)｜[证据索引](逐篇核读/v04-c/证据索引.json)｜[实跑](逐篇核读/v04-c/actual-output.json)。卷四〈游子〉〈三交〉：旬丁初未与月马中戌；全仲与门户组合分两案。
-- 下批 p120:L 卷四第七十六篇，核天后、六合与上下相生。见 [SJ-V04-C 凭证](../../../凭证/神定经卷四游子三交接续_20261209_codex.md)。
+- **SJ-V04-D**：[校录和影像](逐篇核读/v04-d/影本校录.md)｜[精读](逐篇核读/v04-d/精读与校勘.md)｜[证据索引](逐篇核读/v04-d/证据索引.json)｜[实跑](逐篇核读/v04-d/actual-output.json)。卷四〈校童泆女〉〈勵德〉：后合端点不等于中玄武，立卯酉不等于阴阳错位。
+- 下批 p122:R〈解離卦七十八〉，先验夫妇年命的取址与起终。见 [SJ-V04-D 凭证](../../../凭证/神定经卷四泆女励德接续_20261209_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -84,6 +85,7 @@ python -X utf8 实验/神定经卷三死奇三阴交叉检验_codex.py "$book/�
 python -X utf8 实验/神定经卷四斩关刑德复装_codex.py "$book/逐篇核读/v04-a/证据索引.json"
 python -X utf8 实验/神定经卷四龙战闭口分址_codex.py "$book/逐篇核读/v04-b/证据索引.json"
 python -X utf8 实验/神定经卷四游子三交位次_codex.py "$book/逐篇核读/v04-c/证据索引.json"
+python -X utf8 实验/神定经卷四泆女励德分层_codex.py "$book/逐篇核读/v04-d/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 
