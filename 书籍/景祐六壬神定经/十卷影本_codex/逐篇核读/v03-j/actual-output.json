@@ -1,0 +1,196 @@
+{
+  "batch": "SJ-V03-J",
+  "scope": "Symbolic source cases only; no regional clock, actual dates or prognostic tests.",
+  "luanshou": {
+    "original": {
+      "day": "壬戌",
+      "general": "亥",
+      "hour": "戌",
+      "stem_seat": "亥",
+      "stem_on_day_branch": true,
+      "day_branch_on_stem": false,
+      "day_branch_overcomes_stem": true,
+      "old_luanshou_shape": true,
+      "later_incoming_shape": false,
+      "lessons": [
+        "子壬",
+        "丑子",
+        "亥戌",
+        "子亥"
+      ],
+      "lower": [
+        "亥"
+      ],
+      "upper": [
+        "丑"
+      ],
+      "passes": "亥子丑",
+      "officer_rows": [
+        {
+          "light": "day",
+          "noble_sky": "巳",
+          "noble_earth": "辰",
+          "sign": 1,
+          "names": [
+            "天空",
+            "白虎",
+            "太常"
+          ]
+        },
+        {
+          "light": "night",
+          "noble_sky": "卯",
+          "noble_earth": "寅",
+          "sign": 1,
+          "names": [
+            "太常",
+            "玄武",
+            "太陰"
+          ]
+        }
+      ]
+    },
+    "same_board_geometry_only": {
+      "day": "戊辰",
+      "general": "亥",
+      "hour": "戌",
+      "stem_seat": "巳",
+      "stem_on_day_branch": true,
+      "day_branch_on_stem": false,
+      "day_branch_overcomes_stem": false,
+      "old_luanshou_shape": false,
+      "later_incoming_shape": false,
+      "lessons": [
+        "午戊",
+        "未午",
+        "巳辰",
+        "午巳"
+      ],
+      "lower": [],
+      "upper": [],
+      "passes": null
+    },
+    "comparison_same_day_reverse_placement": "壬戌"
+  },
+  "pohua": [
+    {
+      "day": "甲戌",
+      "general": "戌",
+      "hour": "寅",
+      "stem_seat": "寅",
+      "stem_on_day_branch": false,
+      "day_branch_on_stem": true,
+      "day_branch_overcomes_stem": false,
+      "old_luanshou_shape": false,
+      "later_incoming_shape": false,
+      "lessons": [
+        "戌甲",
+        "午戌",
+        "午戌",
+        "寅午"
+      ],
+      "lower": [
+        "戌"
+      ],
+      "upper": [],
+      "passes": "戌午寅",
+      "tiger_sky": "午",
+      "tiger_ground": "戌",
+      "tiger_transmission": 2,
+      "officer_rows": [
+        {
+          "light": "day",
+          "noble_sky": "丑",
+          "noble_earth": "巳",
+          "sign": -1,
+          "names": [
+            "六合",
+            "白虎",
+            "天后"
+          ]
+        },
+        {
+          "light": "night",
+          "noble_sky": "未",
+          "noble_earth": "亥",
+          "sign": 1,
+          "names": [
+            "六合",
+            "天后",
+            "白虎"
+          ]
+        }
+      ],
+      "tiger_compatible_noble_modes": [
+        "day"
+      ],
+      "named_side": "sky",
+      "monthly_points": {
+        "ms_death_qi": "未",
+        "late_death_shen": "午"
+      },
+      "qi_matches_named_side": false,
+      "shen_matches_sky": true
+    },
+    {
+      "day": "壬戌",
+      "general": "午",
+      "hour": "未",
+      "stem_seat": "亥",
+      "stem_on_day_branch": false,
+      "day_branch_on_stem": true,
+      "day_branch_overcomes_stem": true,
+      "old_luanshou_shape": false,
+      "later_incoming_shape": true,
+      "lessons": [
+        "戌壬",
+        "酉戌",
+        "酉戌",
+        "申酉"
+      ],
+      "lower": [],
+      "upper": [
+        "戌"
+      ],
+      "passes": "戌酉申",
+      "tiger_sky": "戌",
+      "tiger_ground": "亥",
+      "tiger_transmission": 1,
+      "officer_rows": [
+        {
+          "light": "day",
+          "noble_sky": "巳",
+          "noble_earth": "午",
+          "sign": -1,
+          "names": [
+            "白虎",
+            "太常",
+            "玄武"
+          ]
+        },
+        {
+          "light": "night",
+          "noble_sky": "卯",
+          "noble_earth": "辰",
+          "sign": 1,
+          "names": [
+            "白虎",
+            "天空",
+            "青龍"
+          ]
+        }
+      ],
+      "tiger_compatible_noble_modes": [
+        "day",
+        "night"
+      ],
+      "named_side": "ground",
+      "monthly_points": {
+        "ms_death_qi": "亥",
+        "late_death_shen": "戌"
+      },
+      "qi_matches_named_side": true,
+      "shen_matches_sky": true
+    }
+  ]
+}

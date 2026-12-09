@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "batch": "SJ-V03-J",
+  "date": "2026-12-09",
+  "signed_by": "Codex",
+  "base_commit": "ac42a9a10f087d7bab80521b306d6280ecde76e2",
+  "observed_upstream_commit": "36671667220111b341153cf8d31e1d7e10f4f3b1",
+  "read_scope": {
+    "start": "ms-29fc7660:p104:R 亂首卦六十六",
+    "end": "ms-29fc7660:p106:R before 死奇卦",
+    "chapters_read": 2,
+    "pdf_pages_touched_in_continuous_span": 3,
+    "new_nonrepeat_text_pages": [104, 105, 106],
+    "continuous_chapters_cumulative": 67,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative": 98,
+    "pdf_pages_exhaustively_collated": 0,
+    "next": "p106:R 死奇卦六十八"
+  },
+  "sections": [
+    {"id":"V03-66","title":"亂首卦","ms":"p104:R–p105:R","citations":["玉衡經"],"role":"日加于支、支反克干、发用角色分离"},
+    {"id":"V03-67","title":"魄化卦","ms":"p105:R–p106:R","citations":["靈轄經"],"role":"传用与白虎地址不必一致；死气、死神候选与天地盘上下位置分开"}
+  ],
+  "references": {
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "earlier_officer_output":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "late_luanshou":"https://zh.wikisource.org/wiki/六壬大全/9#乱首课",
+    "late_pohua":"https://zh.wikisource.org/wiki/六壬大全/9#魄化课",
+    "old_lingxia_context":"原始证据/GZ901_灵辖日本辑佚与金匮合宿异读及神定经十卷本_chatgpt.md",
+    "late_scope":"魄化二例为晚书复述，不算两条独立样本；晚本才把二月胜光明确说成甲之阴神并区分双月序"
+  },
+  "luanshou": {
+    "old":{"month":1,"day":"壬戌","hour":"戌","initial":"亥","officers":["太常","玄武","太陰"]},
+    "geometry_only":{"month":1,"day":"戊辰","hour":"戌","scope":"synthetic fixed plate with no elemental overcoming"}
+  },
+  "pohua": {
+    "monthly_seeds":{"ms_death_qi":"午","late_death_shen":"巳"},
+    "old":[
+      {"month":2,"day":"甲戌","hour":"寅","initial":"戌","side":"sky","tiger_sky":"午","ground_of_tiger":"戌","later_tiger_sky":"午","compatible_noble_modes":["day"],"source":"p105:L 勝光與白虎天上死氣；後本文義補其陰神"},
+      {"month":6,"day":"壬戌","hour":"未","initial":"戌","side":"ground","tiger_sky":"戌","ground_of_tiger":"亥","later_tiger_sky":"戌","compatible_noble_modes":["day","night"],"source":"p105:L–p106:R 河魁臨壬，白虎乘地下死氣；同一虎位不区分旦暮贵"}
+    ]
+  },
+  "witnesses": [
+    {"file":"ms-104.jpg","page":104,"dpi":155,"box_px":null,"sha256":"a7c278458c9be8429eb91ec7eff3c0f9b534c69bda96a73664e94ac73828831b"},
+    {"file":"ms-105.jpg","page":105,"dpi":155,"box_px":null,"sha256":"73f125fcba3793998150b1f66ccbf52bec109cbdf7db968b4d7665379210d97c"},
+    {"file":"ms-106.jpg","page":106,"dpi":155,"box_px":null,"sha256":"2163aced0036ea4dfff63baf889b73ee09c0be464063c04c5d59270af74c548a"}
+  ],
+  "source_sha256": "29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

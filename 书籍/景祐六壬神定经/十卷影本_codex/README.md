@@ -41,7 +41,8 @@
 - **SJ-V03-G**：[校录和影像](逐篇核读/v03-g/影本校录.md)｜[精读](逐篇核读/v03-g/精读与校勘.md)｜[证据索引](逐篇核读/v03-g/证据索引.json)｜[实跑](逐篇核读/v03-g/actual-output.json)。读毕卷三第60–61篇；九丑选丑反证深度、二烦历法残差、p096/p097重页及同编号异篇。
 - **SJ-V03-H**：[校录和影像](逐篇核读/v03-h/影本校录.md)｜[精读](逐篇核读/v03-h/精读与校勘.md)｜[证据索引](逐篇核读/v03-h/证据索引.json)｜[实跑](逐篇核读/v03-h/actual-output.json)。读毕〈天禍〉〈天寇〉，四绝前日、四离支址与月宿投影分层；房和心都能落申，不用临位倒验宿名。
 - **SJ-V03-I**：[校录和影像](逐篇核读/v03-i/影本校录.md)｜[精读](逐篇核读/v03-i/精读与校勘.md)｜[证据索引](逐篇核读/v03-i/证据索引.json)｜[实跑](逐篇核读/v03-i/actual-output.json)。读毕〈天網〉〈天獄〉，时用克日分别翻转，天狱两例同盘异用，未在盘不等于未在课。
-- 下批从影本 p104:R〈亂首卦六十六〉起，查上下克方向、判名与发用。见 [SJ-V03-I 凭证](../../../凭证/神定经卷三天网天狱接续_20261209_codex.md)。
+- **SJ-V03-J**：[校录和影像](逐篇核读/v03-j/影本校录.md)｜[精读](逐篇核读/v03-j/精读与校勘.md)｜[证据索引](逐篇核读/v03-j/证据索引.json)｜[实跑](逐篇核读/v03-j/actual-output.json)。读毕〈亂首〉〈魄化〉，临位换向而同一克者异用；白虎与初传分开，二月可辨死气／死神，六月不可辨。
+- 下批从影本 p106:R〈死奇卦六十八〉起，查三光、三奇、斗繫及时间层。见 [SJ-V03-J 凭证](../../../凭证/神定经卷三乱首魄化接续_20261209_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -74,6 +75,7 @@ python -X utf8 实验/神定经卷三官爵富贵将泰判名_codex.py "$book/�
 python -X utf8 实验/神定经卷三九丑二烦门控_codex.py "$book/逐篇核读/v03-g/证据索引.json"
 python -X utf8 实验/神定经卷三四绝四离与月宿投影_codex.py "$book/逐篇核读/v03-h/证据索引.json"
 python -X utf8 实验/神定经卷三天网天狱分址_codex.py "$book/逐篇核读/v03-i/证据索引.json"
+python -X utf8 实验/神定经卷三乱首魄化分层_codex.py "$book/逐篇核读/v03-j/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 
