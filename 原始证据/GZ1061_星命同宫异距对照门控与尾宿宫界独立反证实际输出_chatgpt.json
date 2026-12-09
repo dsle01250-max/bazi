@@ -1,0 +1,493 @@
+{
+  "rows": [
+    {
+      "label": "Yuan received",
+      "pairs": [
+        {
+          "a": 4,
+          "n": "張",
+          "b": 12,
+          "err": 25.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 4,
+          "n": "張",
+          "b": 13,
+          "err": 26.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 4,
+          "n": "柳",
+          "b": 7,
+          "err": 1.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 4,
+          "n": "柳",
+          "b": 8,
+          "err": 2.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 5,
+          "n": "張",
+          "b": 12,
+          "err": 24.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 5,
+          "n": "張",
+          "b": 13,
+          "err": 25.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 5,
+          "n": "柳",
+          "b": 7,
+          "err": 0.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 5,
+          "n": "柳",
+          "b": 8,
+          "err": 1.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        }
+      ],
+      "near": [
+        {
+          "a": 10,
+          "b": 13,
+          "distance": 3,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 10,
+          "b": 14,
+          "distance": 4,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 11,
+          "b": 13,
+          "distance": 2,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 11,
+          "b": 14,
+          "distance": 3,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 12,
+          "b": 13,
+          "distance": 1,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 12,
+          "b": 14,
+          "distance": 2,
+          "source": "子",
+          "target": "亥"
+        }
+      ],
+      "wide": {
+        "distance": 27.1275,
+        "source": "子",
+        "target": "子"
+      },
+      "tail": [
+        {
+          "a": 2,
+          "palace": "卯"
+        },
+        {
+          "a": 3,
+          "palace": "卯"
+        }
+      ],
+      "edge": [
+        {
+          "n": "虛",
+          "a": 9,
+          "palace": "子",
+          "valid": true
+        },
+        {
+          "n": "危",
+          "a": 0,
+          "palace": "子",
+          "valid": true
+        },
+        {
+          "n": "危",
+          "a": 1,
+          "palace": "子",
+          "valid": true
+        }
+      ],
+      "threshold": {
+        "min": 2.19875,
+        "maxExclusive": 24.50875
+      }
+    },
+    {
+      "label": "Siku Dou only",
+      "pairs": [
+        {
+          "a": 4,
+          "n": "張",
+          "b": 12,
+          "err": 25.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 4,
+          "n": "張",
+          "b": 13,
+          "err": 26.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 4,
+          "n": "柳",
+          "b": 7,
+          "err": 1.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 4,
+          "n": "柳",
+          "b": 8,
+          "err": 2.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 5,
+          "n": "張",
+          "b": 12,
+          "err": 24.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 5,
+          "n": "張",
+          "b": 13,
+          "err": 25.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 5,
+          "n": "柳",
+          "b": 7,
+          "err": 0.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 5,
+          "n": "柳",
+          "b": 8,
+          "err": 1.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        }
+      ],
+      "near": [
+        {
+          "a": 10,
+          "b": 13,
+          "distance": 3,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 10,
+          "b": 14,
+          "distance": 4,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 11,
+          "b": 13,
+          "distance": 2,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 11,
+          "b": 14,
+          "distance": 3,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 12,
+          "b": 13,
+          "distance": 1,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 12,
+          "b": 14,
+          "distance": 2,
+          "source": "子",
+          "target": "亥"
+        }
+      ],
+      "wide": {
+        "distance": 27.1275,
+        "source": "子",
+        "target": "子"
+      },
+      "tail": [
+        {
+          "a": 2,
+          "palace": "卯"
+        },
+        {
+          "a": 3,
+          "palace": "卯"
+        }
+      ],
+      "edge": [
+        {
+          "n": "虛",
+          "a": 9,
+          "palace": "子",
+          "valid": true
+        },
+        {
+          "n": "危",
+          "a": 0,
+          "palace": "子",
+          "valid": true
+        },
+        {
+          "n": "危",
+          "a": 1,
+          "palace": "子",
+          "valid": true
+        }
+      ],
+      "threshold": {
+        "min": 2.19875,
+        "maxExclusive": 24.50875
+      }
+    },
+    {
+      "label": "uncertain image Nu reading sensitivity only",
+      "pairs": [
+        {
+          "a": 4,
+          "n": "張",
+          "b": 12,
+          "err": 25.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 4,
+          "n": "張",
+          "b": 13,
+          "err": 26.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 4,
+          "n": "柳",
+          "b": 7,
+          "err": 1.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 4,
+          "n": "柳",
+          "b": 8,
+          "err": 2.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 5,
+          "n": "張",
+          "b": 12,
+          "err": 24.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 5,
+          "n": "張",
+          "b": 13,
+          "err": 25.50875,
+          "source": "子",
+          "target": "午",
+          "expected": false
+        },
+        {
+          "a": 5,
+          "n": "柳",
+          "b": 7,
+          "err": 0.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        },
+        {
+          "a": 5,
+          "n": "柳",
+          "b": 8,
+          "err": 1.19875,
+          "source": "子",
+          "target": "午",
+          "expected": true
+        }
+      ],
+      "near": [
+        {
+          "a": 10,
+          "b": 13,
+          "distance": 3,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 10,
+          "b": 14,
+          "distance": 4,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 11,
+          "b": 13,
+          "distance": 2,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 11,
+          "b": 14,
+          "distance": 3,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 12,
+          "b": 13,
+          "distance": 1,
+          "source": "子",
+          "target": "亥"
+        },
+        {
+          "a": 12,
+          "b": 14,
+          "distance": 2,
+          "source": "子",
+          "target": "亥"
+        }
+      ],
+      "wide": {
+        "distance": 27.1275,
+        "source": "子",
+        "target": "子"
+      },
+      "tail": [
+        {
+          "a": 2,
+          "palace": "卯"
+        },
+        {
+          "a": 3,
+          "palace": "卯"
+        }
+      ],
+      "edge": [
+        {
+          "n": "虛",
+          "a": 9,
+          "palace": "子",
+          "valid": true
+        },
+        {
+          "n": "危",
+          "a": 0,
+          "palace": "子",
+          "valid": true
+        },
+        {
+          "n": "危",
+          "a": 1,
+          "palace": "子",
+          "valid": true
+        }
+      ],
+      "threshold": {
+        "min": 2.19875,
+        "maxExclusive": 24.50875
+      }
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
