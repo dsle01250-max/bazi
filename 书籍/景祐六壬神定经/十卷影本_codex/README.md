@@ -35,7 +35,8 @@
 - **SJ-V03-A**：[校录和影像](逐篇核读/v03-a/影本校录.md)｜[精读](逐篇核读/v03-a/精读与校勘.md)｜[证据索引](逐篇核读/v03-a/证据索引.json)｜[实跑](逐篇核读/v03-a/actual-output.json)。读毕卷三第40–43篇；见机并列与六亲分层明确，深度边界未裁。
 - **SJ-V03-B**：[校录和影像](逐篇核读/v03-b/影本校录.md)｜[精读](逐篇核读/v03-b/精读与校勘.md)｜[证据索引](逐篇核读/v03-b/证据索引.json)｜[实跑](逐篇核读/v03-b/actual-output.json)。读毕卷三第44–46篇；蒿矢的比较优先级、虎视另取中末传、乙酉伏吟中末与冻结表分歧。
 - **SJ-V03-C**：[校录和影像](逐篇核读/v03-c/影本校录.md)｜[精读](逐篇核读/v03-c/精读与校勘.md)｜[证据索引](逐篇核读/v03-c/证据索引.json)｜[实跑](逐篇核读/v03-c/actual-output.json)。读毕卷三第47–48篇；返吟无克的两次回址、甲寅八专中末重复、丁己未两法同传异类。
-- 下批从影本 p082:R〈龍德卦〉起。见 [SJ-V03-C 凭证](../../../凭证/神定经卷三返吟八专接续_20261209_codex.md)。
+- **SJ-V03-D**：[校录和影像](逐篇核读/v03-d/影本校录.md)｜[精读](逐篇核读/v03-d/精读与校勘.md)｜[证据索引](逐篇核读/v03-d/证据索引.json)｜[实跑](逐篇核读/v03-d/actual-output.json)。读毕卷三第49–51篇；太岁与原生取用同出、三光和克边界、三阳同地盘异向。
+- 下批从影本 p085:R〈三奇卦〉起。见 [SJ-V03-D 凭证](../../../凭证/神定经卷三龙德三光三阳接续_20261209_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -62,6 +63,7 @@ python -X utf8 实验/神定经神变异读与神将内外战_codex.py "$book/�
 python -X utf8 实验/神定经卷三四卦取用与六亲分层_codex.py "$book/逐篇核读/v03-a/证据索引.json"
 python -X utf8 实验/神定经卷三遥克昴星与伏吟分路_codex.py "$book/逐篇核读/v03-b/证据索引.json"
 python -X utf8 实验/神定经卷三返吟八专分路_codex.py "$book/逐篇核读/v03-c/证据索引.json"
+python -X utf8 实验/神定经卷三龙德三光三阳分层_codex.py "$book/逐篇核读/v03-d/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 
