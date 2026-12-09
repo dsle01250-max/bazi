@@ -1,0 +1,255 @@
+{
+  "scope": "Formal month-label/birthday states, not real calendar samples. g=1 before birthday conditional on current civil-year label; e=1 extra ordinal step after leap insertion; l unknown lunar-anchor offset. Month labels zero-based. No assumption about actual leap birthday or lunar anchor.",
+  "a": [
+    1,
+    0,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2
+  ],
+  "z": [
+    1,
+    0,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2
+  ],
+  "s": 10,
+  "months": [
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0,
+    11
+  ],
+  "s2": 2,
+  "m2": [
+    2,
+    1,
+    0
+  ],
+  "birthday": {
+    "n": 156,
+    "before": 78,
+    "after": 78,
+    "diff": 78
+  },
+  "anchor": {
+    "joint": 24,
+    "single": 12,
+    "offsets": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "leap": [
+    {
+      "afterMonth": 1,
+      "distinct": 12
+    },
+    {
+      "afterMonth": 2,
+      "distinct": 11
+    },
+    {
+      "afterMonth": 3,
+      "distinct": 10
+    },
+    {
+      "afterMonth": 4,
+      "distinct": 9
+    },
+    {
+      "afterMonth": 5,
+      "distinct": 8
+    },
+    {
+      "afterMonth": 6,
+      "distinct": 7
+    },
+    {
+      "afterMonth": 7,
+      "distinct": 6
+    },
+    {
+      "afterMonth": 8,
+      "distinct": 5
+    },
+    {
+      "afterMonth": 9,
+      "distinct": 4
+    },
+    {
+      "afterMonth": 10,
+      "distinct": 3
+    },
+    {
+      "afterMonth": 11,
+      "distinct": 2
+    },
+    {
+      "afterMonth": 12,
+      "distinct": 1
+    }
+  ],
+  "gates": [
+    {
+      "g": 0,
+      "e": 0,
+      "s": 0,
+      "t": 2
+    },
+    {
+      "g": 0,
+      "e": 1,
+      "s": 0,
+      "t": 1
+    },
+    {
+      "g": 1,
+      "e": 0,
+      "s": 1,
+      "t": 3
+    },
+    {
+      "g": 1,
+      "e": 1,
+      "s": 1,
+      "t": 2
+    }
+  ],
+  "transitions": {
+    "month": 11,
+    "birthday": 11,
+    "both": 10,
+    "civilYearBeforeBirthday": 0
+  },
+  "checks": [
+    "大成亥生丑命十二年",
+    "集成甲子寅命壬辰小限",
+    "集成五月起十二月",
+    "大成午生戌年三四五月",
+    "生日分裂状态",
+    "月限单输出混淆生日与月锚",
+    "闰月两种计数逐月差",
+    "闰月差累计",
+    "生日与闰序相抵消",
+    "同刻二门控非单步",
+    "十二月及一次生日净一宫"
+  ]
+}
