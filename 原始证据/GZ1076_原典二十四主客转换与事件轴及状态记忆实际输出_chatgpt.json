@@ -1,0 +1,510 @@
+{
+  "checks": {
+    "ids": true,
+    "twelveClasses": true,
+    "allPaired": true,
+    "current": true,
+    "currentAxis": true,
+    "history": true,
+    "full": true,
+    "symmetry": true,
+    "carry": true,
+    "absent": true
+  },
+  "rows": [
+    {
+      "id": 1,
+      "axis": "B",
+      "old": "F",
+      "now": "F",
+      "section": 88,
+      "mode": "isolated"
+    },
+    {
+      "id": 2,
+      "axis": "B",
+      "old": "F",
+      "now": "I",
+      "section": 90,
+      "mode": "isolated"
+    },
+    {
+      "id": 3,
+      "axis": "B",
+      "old": "I",
+      "now": "F",
+      "section": 89,
+      "mode": "isolated"
+    },
+    {
+      "id": 4,
+      "axis": "B",
+      "old": "I",
+      "now": "I",
+      "section": 91,
+      "mode": "isolated"
+    },
+    {
+      "id": 5,
+      "axis": "P",
+      "old": "F",
+      "now": "F",
+      "section": 88,
+      "mode": "isolated"
+    },
+    {
+      "id": 6,
+      "axis": "P",
+      "old": "F",
+      "now": "I",
+      "section": 90,
+      "mode": "isolated"
+    },
+    {
+      "id": 7,
+      "axis": "P",
+      "old": "I",
+      "now": "F",
+      "section": 89,
+      "mode": "isolated"
+    },
+    {
+      "id": 8,
+      "axis": "P",
+      "old": "I",
+      "now": "I",
+      "section": 91,
+      "mode": "isolated"
+    },
+    {
+      "id": 9,
+      "axis": "B",
+      "old": "F",
+      "now": "F",
+      "stay": "F",
+      "prev": "FF",
+      "post": "FF",
+      "section": 92,
+      "mode": "joint"
+    },
+    {
+      "id": 10,
+      "axis": "B",
+      "old": "F",
+      "now": "F",
+      "stay": "I",
+      "prev": "FI",
+      "post": "FI",
+      "section": 94,
+      "mode": "joint"
+    },
+    {
+      "id": 11,
+      "axis": "B",
+      "old": "F",
+      "now": "I",
+      "stay": "F",
+      "prev": "FF",
+      "post": "IF",
+      "section": 97,
+      "mode": "joint"
+    },
+    {
+      "id": 12,
+      "axis": "B",
+      "old": "F",
+      "now": "I",
+      "stay": "I",
+      "prev": "FI",
+      "post": "II",
+      "section": 98,
+      "mode": "joint"
+    },
+    {
+      "id": 13,
+      "axis": "B",
+      "old": "I",
+      "now": "F",
+      "stay": "F",
+      "prev": "IF",
+      "post": "FF",
+      "section": 95,
+      "mode": "joint"
+    },
+    {
+      "id": 14,
+      "axis": "B",
+      "old": "I",
+      "now": "F",
+      "stay": "I",
+      "prev": "II",
+      "post": "FI",
+      "section": 96,
+      "mode": "joint"
+    },
+    {
+      "id": 15,
+      "axis": "B",
+      "old": "I",
+      "now": "I",
+      "stay": "F",
+      "prev": "IF",
+      "post": "IF",
+      "section": 99,
+      "mode": "joint"
+    },
+    {
+      "id": 16,
+      "axis": "B",
+      "old": "I",
+      "now": "I",
+      "stay": "I",
+      "prev": "II",
+      "post": "II",
+      "section": 100,
+      "mode": "joint"
+    },
+    {
+      "id": 17,
+      "axis": "P",
+      "old": "F",
+      "now": "F",
+      "stay": "F",
+      "prev": "FF",
+      "post": "FF",
+      "section": 92,
+      "mode": "joint"
+    },
+    {
+      "id": 18,
+      "axis": "P",
+      "old": "F",
+      "now": "F",
+      "stay": "I",
+      "prev": "IF",
+      "post": "IF",
+      "section": 94,
+      "mode": "joint"
+    },
+    {
+      "id": 19,
+      "axis": "P",
+      "old": "F",
+      "now": "I",
+      "stay": "F",
+      "prev": "FF",
+      "post": "FI",
+      "section": 97,
+      "mode": "joint"
+    },
+    {
+      "id": 20,
+      "axis": "P",
+      "old": "F",
+      "now": "I",
+      "stay": "I",
+      "prev": "IF",
+      "post": "II",
+      "section": 98,
+      "mode": "joint"
+    },
+    {
+      "id": 21,
+      "axis": "P",
+      "old": "I",
+      "now": "F",
+      "stay": "F",
+      "prev": "FI",
+      "post": "FF",
+      "section": 95,
+      "mode": "joint"
+    },
+    {
+      "id": 22,
+      "axis": "P",
+      "old": "I",
+      "now": "F",
+      "stay": "I",
+      "prev": "II",
+      "post": "IF",
+      "section": 96,
+      "mode": "joint"
+    },
+    {
+      "id": 23,
+      "axis": "P",
+      "old": "I",
+      "now": "I",
+      "stay": "F",
+      "prev": "FI",
+      "post": "FI",
+      "section": 99,
+      "mode": "joint"
+    },
+    {
+      "id": 24,
+      "axis": "P",
+      "old": "I",
+      "now": "I",
+      "stay": "I",
+      "prev": "II",
+      "post": "II",
+      "section": 100,
+      "mode": "joint"
+    }
+  ],
+  "projections": {
+    "current": {
+      "keys": 4,
+      "best": 6,
+      "conflicts": [
+        {
+          "k": "FF",
+          "ids": [
+            9,
+            13,
+            17,
+            21
+          ],
+          "sections": [
+            92,
+            95,
+            92,
+            95
+          ]
+        },
+        {
+          "k": "FI",
+          "ids": [
+            10,
+            14,
+            19,
+            23
+          ],
+          "sections": [
+            94,
+            96,
+            97,
+            99
+          ]
+        },
+        {
+          "k": "IF",
+          "ids": [
+            11,
+            15,
+            18,
+            22
+          ],
+          "sections": [
+            97,
+            99,
+            94,
+            96
+          ]
+        },
+        {
+          "k": "II",
+          "ids": [
+            12,
+            16,
+            20,
+            24
+          ],
+          "sections": [
+            98,
+            100,
+            98,
+            100
+          ]
+        }
+      ]
+    },
+    "currentAxis": {
+      "keys": 8,
+      "best": 8,
+      "conflicts": [
+        {
+          "k": "FFB",
+          "ids": [
+            9,
+            13
+          ],
+          "sections": [
+            92,
+            95
+          ]
+        },
+        {
+          "k": "FIB",
+          "ids": [
+            10,
+            14
+          ],
+          "sections": [
+            94,
+            96
+          ]
+        },
+        {
+          "k": "IFB",
+          "ids": [
+            11,
+            15
+          ],
+          "sections": [
+            97,
+            99
+          ]
+        },
+        {
+          "k": "IIB",
+          "ids": [
+            12,
+            16
+          ],
+          "sections": [
+            98,
+            100
+          ]
+        },
+        {
+          "k": "FFP",
+          "ids": [
+            17,
+            21
+          ],
+          "sections": [
+            92,
+            95
+          ]
+        },
+        {
+          "k": "IFP",
+          "ids": [
+            18,
+            22
+          ],
+          "sections": [
+            94,
+            96
+          ]
+        },
+        {
+          "k": "FIP",
+          "ids": [
+            19,
+            23
+          ],
+          "sections": [
+            97,
+            99
+          ]
+        },
+        {
+          "k": "IIP",
+          "ids": [
+            20,
+            24
+          ],
+          "sections": [
+            98,
+            100
+          ]
+        }
+      ]
+    },
+    "history": {
+      "keys": 12,
+      "best": 14,
+      "conflicts": [
+        {
+          "k": "FI>FI",
+          "ids": [
+            10,
+            23
+          ],
+          "sections": [
+            94,
+            99
+          ]
+        },
+        {
+          "k": "IF>IF",
+          "ids": [
+            15,
+            18
+          ],
+          "sections": [
+            99,
+            94
+          ]
+        }
+      ]
+    },
+    "full": {
+      "keys": 16,
+      "best": 16,
+      "conflicts": []
+    },
+    "symmetry": {
+      "keys": 8,
+      "best": 16,
+      "conflicts": []
+    }
+  },
+  "example": [
+    {
+      "section": 25,
+      "b": "Venus",
+      "p": null
+    },
+    {
+      "section": 29,
+      "b": "Mercury",
+      "p": null
+    },
+    {
+      "section": 31,
+      "b": "Mercury",
+      "p": "Saturn"
+    },
+    {
+      "section": 35,
+      "b": "Mercury",
+      "p": "Moon"
+    },
+    {
+      "section": 37,
+      "b": "Jupiter",
+      "p": "Moon"
+    },
+    {
+      "section": 41,
+      "b": "Jupiter",
+      "p": "Mars"
+    },
+    {
+      "section": 43,
+      "b": "Saturn",
+      "p": "Mars"
+    },
+    {
+      "section": 45,
+      "b": "Saturn",
+      "p": "Jupiter"
+    }
+  ],
+  "carried": [
+    {
+      "section": 37,
+      "b": "Jupiter",
+      "p": "Moon"
+    },
+    {
+      "section": 43,
+      "b": "Saturn",
+      "p": "Mars"
+    }
+  ]
+}
