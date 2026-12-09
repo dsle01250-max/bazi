@@ -1,0 +1,214 @@
+{
+  "batch": "SJ-V04-B",
+  "dragon": {
+    "old": {
+      "general": "亥",
+      "lessons": [
+        "寅丁",
+        "酉寅",
+        "戌卯",
+        "巳戌"
+      ],
+      "lower": [
+        "戌"
+      ],
+      "upper": [
+        "酉"
+      ],
+      "passes": "戌巳子",
+      "initial_ground": "卯",
+      "noble_mode": "day",
+      "noble_sky": "亥",
+      "officers": [
+        "天后",
+        "天空",
+        "螣蛇"
+      ],
+      "day_branch": "卯",
+      "age_branch": "卯",
+      "first": "戌",
+      "ground_of_first": "卯",
+      "shared_door_is_ground": true,
+      "shared_door_is_sky_use": false
+    },
+    "later": {
+      "general": "戌",
+      "lessons": [
+        "丑丁",
+        "未丑",
+        "酉卯",
+        "卯酉"
+      ],
+      "lower": [
+        "卯"
+      ],
+      "upper": [
+        "酉"
+      ],
+      "passes": "卯酉卯",
+      "initial_ground": "酉",
+      "noble_mode": "day",
+      "noble_sky": "亥",
+      "officers": [
+        "太常",
+        "朱雀",
+        "太常"
+      ],
+      "day_branch": "卯",
+      "age_branch": "卯",
+      "first": "卯",
+      "ground_of_first": "酉",
+      "shared_door_is_ground": false,
+      "shared_door_is_sky_use": true
+    },
+    "age_model_outputs": {
+      "male_forward": "辛卯",
+      "female_reverse_from_one": "丁未"
+    }
+  },
+  "closed": {
+    "old": {
+      "general": "申",
+      "lessons": [
+        "子乙",
+        "申子",
+        "巳酉",
+        "丑巳"
+      ],
+      "lower": [],
+      "upper": [
+        "巳"
+      ],
+      "passes": "巳丑酉",
+      "initial_ground": "酉",
+      "noble_mode": "night",
+      "noble_sky": "申",
+      "officers": [
+        "玄武",
+        "青龍",
+        "螣蛇"
+      ],
+      "xun_head": "申",
+      "xun_tail": "巳",
+      "tail_is_initial": true,
+      "tail_over_head": false,
+      "head_rides_xuanwu_and_is_initial": false,
+      "over_head_rides_xuanwu_and_is_initial": false,
+      "initial_upper": "丑",
+      "initial_static_backward_four": "寅",
+      "initial_upper_ground": "巳",
+      "officer_over_stem_seat": "勾陳"
+    },
+    "later": {
+      "general": "子",
+      "lessons": [
+        "亥甲",
+        "申亥",
+        "巳申",
+        "寅巳"
+      ],
+      "lower": [],
+      "upper": [
+        "巳"
+      ],
+      "passes": "巳寅亥",
+      "initial_ground": "申",
+      "noble_mode": "day",
+      "noble_sky": "丑",
+      "officers": [
+        "勾陳",
+        "螣蛇",
+        "太陰"
+      ],
+      "xun_head": "申",
+      "xun_tail": "巳",
+      "tail_is_initial": true,
+      "tail_over_head": true,
+      "head_rides_xuanwu_and_is_initial": false,
+      "over_head_rides_xuanwu_and_is_initial": false,
+      "initial_upper": "寅",
+      "initial_static_backward_four": "寅",
+      "initial_upper_ground": "巳",
+      "officer_over_stem_seat": "太陰"
+    },
+    "head_tail_pairs": {
+      "子": "酉",
+      "戌": "未",
+      "申": "巳",
+      "午": "卯",
+      "辰": "丑",
+      "寅": "亥"
+    },
+    "all_twelve_shifts": [
+      {
+        "shift": 0,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 1,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 2,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 3,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 4,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 5,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 6,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 7,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 8,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 9,
+        "tail_over_own_head_count": 6,
+        "four_count_equals_plate_count": 12
+      },
+      {
+        "shift": 10,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      },
+      {
+        "shift": 11,
+        "tail_over_own_head_count": 0,
+        "four_count_equals_plate_count": 0
+      }
+    ]
+  },
+  "parallel_de": {
+    "source_scope": "Later Xing-De example beside the closure section; not a second Shendingjing witness.",
+    "day": "己巳",
+    "rotation_from_attested_de": 3,
+    "de_stem": "甲",
+    "de_lookup_ground": "亥",
+    "own_seat_ground": "辰",
+    "independent_xing_ground": "巳"
+  }
+}
