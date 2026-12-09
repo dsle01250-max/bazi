@@ -1,0 +1,7 @@
+# GZ1028 原证
+2026-12-09 [ChatGPT] 固定前驱 9ba3e97b04fd562a1233aafd0f703870d25e10af，CI48324413532 success；树 e1c47f49df3e61208884e4ecae61f1eb34840bd4 15667路径未截断（上轮定向检索，非全文）。本轮接续中断，前驱仍GZ1027。
+1. CBETA T1308电子本 https://web.ss.ncu.edu.tw/~calin/scripture/t21/T21n1308.pdf 零基42/44实际截图 turn722536view0/1。第43页圆形十二扇区多环宫宿图及五星临十二宫标题；第45页长保元年三月五日附注重造图、白羊为初、昼日夜月、出生时位与卯时上宫。原“月”不改。嵌图非早期原写本，不能认现存图即999年新图，细字未全校。
+2. Yano 1986 Centaurus 29 pp32–33 https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1986b.pdf 零基4/5截图 turn722536view2/3。表3a/b I栏近似经度：1113月245.08/金307.33，1268水136.4/金175.2；古宿度另为尾4.93/女9.95/星6/轸1。1268出生亥时21–23。P391已有该表，非新独立古盘；原太阳Niu(24)异文不纳入。P62/P391/P22复用，P24一日冲突保留。
+3. Kotyk 2018 JJRS45(1) p70 https://nirc.nanzan-u.ac.jp/journal/6/article/1472/pdf/download#page=34 L533–539 turn579413view0；1113金宝瓶第一旬自身度，1268水狮子自度、金室女木度；论文已指出标准decan反例。原文Z31(1)与Momo1990 pp146–147尚未直接目校。文章p62 turn722536search13说明宫宿环及660共同积日；不把论文解读当古盘原文或独立星历。
+4. Ptolemy Tetrabiblos I.20–22 Robbins英文版 https://penelope.uchicago.edu/thayer/e/roman/texts/ptolemy/tetrabiblos/1b*.html L136–152 turn521372view0 及 L162–178 turn448454view0。埃及狮子木6金5土7水6火6，室女水7金10木4火7土2。托勒密狮子木6水7土6金6火5、室女水7金6木5土6火6。迦勒底狮子木金土水火、室女金土水火木，夜土水换序，8/7/6/5/4。章22另述2.5度及逐度配主，不等于标准十度区。仅两宫原生表，不扩全表。非证明日本采用任一模型。
+5. 统一平移仅条件敏感性，不为真实岁差拟合；保持同宫、左闭右开、0.01度网格。实际V8输出另存。
