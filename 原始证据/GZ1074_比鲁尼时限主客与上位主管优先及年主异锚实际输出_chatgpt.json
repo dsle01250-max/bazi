@@ -1,0 +1,469 @@
+{
+  "checks": {
+    "sameTotal": true,
+    "worldOrder": true,
+    "nonIdentical": true,
+    "conserve": true,
+    "states": true,
+    "priorityLoss": true,
+    "mainStillLoss": true,
+    "allRoles": true,
+    "nodeException": true,
+    "anchorSeven": true,
+    "anchorZero": true
+  },
+  "world": [
+    {
+      "p": "Sun",
+      "start": 0,
+      "end": 1750
+    },
+    {
+      "p": "Moon",
+      "start": 1750,
+      "end": 3325
+    },
+    {
+      "p": "North",
+      "start": 3325,
+      "end": 3850
+    },
+    {
+      "p": "Jupiter",
+      "start": 3850,
+      "end": 5950
+    },
+    {
+      "p": "Mercury",
+      "start": 5950,
+      "end": 8225
+    },
+    {
+      "p": "Saturn",
+      "start": 8225,
+      "end": 10150
+    },
+    {
+      "p": "South",
+      "start": 10150,
+      "end": 10500
+    },
+    {
+      "p": "Mars",
+      "start": 10500,
+      "end": 11725
+    },
+    {
+      "p": "Venus",
+      "start": 11725,
+      "end": 13125
+    }
+  ],
+  "day": [
+    {
+      "p": "Sun",
+      "start": 0,
+      "end": 1750
+    },
+    {
+      "p": "Venus",
+      "start": 1750,
+      "end": 3150
+    },
+    {
+      "p": "Mercury",
+      "start": 3150,
+      "end": 5425
+    },
+    {
+      "p": "Moon",
+      "start": 5425,
+      "end": 7000
+    },
+    {
+      "p": "Saturn",
+      "start": 7000,
+      "end": 8925
+    },
+    {
+      "p": "Jupiter",
+      "start": 8925,
+      "end": 11025
+    },
+    {
+      "p": "Mars",
+      "start": 11025,
+      "end": 12250
+    },
+    {
+      "p": "North",
+      "start": 12250,
+      "end": 12775
+    },
+    {
+      "p": "South",
+      "start": 12775,
+      "end": 13125
+    }
+  ],
+  "same": 3150,
+  "different": 9975,
+  "pairs": {
+    "Sun/Sun": 1750,
+    "Venus/Moon": 1400,
+    "Mercury/Moon": 175,
+    "Mercury/North": 525,
+    "Mercury/Jupiter": 1575,
+    "Moon/Jupiter": 525,
+    "Moon/Mercury": 1050,
+    "Saturn/Mercury": 1225,
+    "Saturn/Saturn": 700,
+    "Jupiter/Saturn": 1225,
+    "Jupiter/South": 350,
+    "Jupiter/Mars": 525,
+    "Mars/Mars": 700,
+    "Mars/Venus": 525,
+    "North/Venus": 525,
+    "South/Venus": 350
+  },
+  "projection": [
+    {
+      "keys": [
+        "e"
+      ],
+      "distinct": 9,
+      "hist": {
+        "51": 9
+      }
+    },
+    {
+      "keys": [
+        "e",
+        "p"
+      ],
+      "distinct": 81,
+      "hist": {
+        "1": 18,
+        "7": 63
+      }
+    },
+    {
+      "keys": [
+        "e",
+        "g"
+      ],
+      "distinct": 72,
+      "hist": {
+        "2": 9,
+        "7": 63
+      }
+    },
+    {
+      "keys": [
+        "e",
+        "p",
+        "g"
+      ],
+      "distinct": 459,
+      "hist": {
+        "1": 459
+      }
+    }
+  ],
+  "anchor": [
+    {
+      "a": 0,
+      "h": 0,
+      "offset": 0,
+      "matches": 7
+    },
+    {
+      "a": 0,
+      "h": 1,
+      "offset": 1,
+      "matches": 0
+    },
+    {
+      "a": 0,
+      "h": 2,
+      "offset": 2,
+      "matches": 0
+    },
+    {
+      "a": 0,
+      "h": 3,
+      "offset": 3,
+      "matches": 0
+    },
+    {
+      "a": 0,
+      "h": 4,
+      "offset": 4,
+      "matches": 0
+    },
+    {
+      "a": 0,
+      "h": 5,
+      "offset": 5,
+      "matches": 0
+    },
+    {
+      "a": 0,
+      "h": 6,
+      "offset": 6,
+      "matches": 0
+    },
+    {
+      "a": 1,
+      "h": 0,
+      "offset": 6,
+      "matches": 0
+    },
+    {
+      "a": 1,
+      "h": 1,
+      "offset": 0,
+      "matches": 7
+    },
+    {
+      "a": 1,
+      "h": 2,
+      "offset": 1,
+      "matches": 0
+    },
+    {
+      "a": 1,
+      "h": 3,
+      "offset": 2,
+      "matches": 0
+    },
+    {
+      "a": 1,
+      "h": 4,
+      "offset": 3,
+      "matches": 0
+    },
+    {
+      "a": 1,
+      "h": 5,
+      "offset": 4,
+      "matches": 0
+    },
+    {
+      "a": 1,
+      "h": 6,
+      "offset": 5,
+      "matches": 0
+    },
+    {
+      "a": 2,
+      "h": 0,
+      "offset": 5,
+      "matches": 0
+    },
+    {
+      "a": 2,
+      "h": 1,
+      "offset": 6,
+      "matches": 0
+    },
+    {
+      "a": 2,
+      "h": 2,
+      "offset": 0,
+      "matches": 7
+    },
+    {
+      "a": 2,
+      "h": 3,
+      "offset": 1,
+      "matches": 0
+    },
+    {
+      "a": 2,
+      "h": 4,
+      "offset": 2,
+      "matches": 0
+    },
+    {
+      "a": 2,
+      "h": 5,
+      "offset": 3,
+      "matches": 0
+    },
+    {
+      "a": 2,
+      "h": 6,
+      "offset": 4,
+      "matches": 0
+    },
+    {
+      "a": 3,
+      "h": 0,
+      "offset": 4,
+      "matches": 0
+    },
+    {
+      "a": 3,
+      "h": 1,
+      "offset": 5,
+      "matches": 0
+    },
+    {
+      "a": 3,
+      "h": 2,
+      "offset": 6,
+      "matches": 0
+    },
+    {
+      "a": 3,
+      "h": 3,
+      "offset": 0,
+      "matches": 7
+    },
+    {
+      "a": 3,
+      "h": 4,
+      "offset": 1,
+      "matches": 0
+    },
+    {
+      "a": 3,
+      "h": 5,
+      "offset": 2,
+      "matches": 0
+    },
+    {
+      "a": 3,
+      "h": 6,
+      "offset": 3,
+      "matches": 0
+    },
+    {
+      "a": 4,
+      "h": 0,
+      "offset": 3,
+      "matches": 0
+    },
+    {
+      "a": 4,
+      "h": 1,
+      "offset": 4,
+      "matches": 0
+    },
+    {
+      "a": 4,
+      "h": 2,
+      "offset": 5,
+      "matches": 0
+    },
+    {
+      "a": 4,
+      "h": 3,
+      "offset": 6,
+      "matches": 0
+    },
+    {
+      "a": 4,
+      "h": 4,
+      "offset": 0,
+      "matches": 7
+    },
+    {
+      "a": 4,
+      "h": 5,
+      "offset": 1,
+      "matches": 0
+    },
+    {
+      "a": 4,
+      "h": 6,
+      "offset": 2,
+      "matches": 0
+    },
+    {
+      "a": 5,
+      "h": 0,
+      "offset": 2,
+      "matches": 0
+    },
+    {
+      "a": 5,
+      "h": 1,
+      "offset": 3,
+      "matches": 0
+    },
+    {
+      "a": 5,
+      "h": 2,
+      "offset": 4,
+      "matches": 0
+    },
+    {
+      "a": 5,
+      "h": 3,
+      "offset": 5,
+      "matches": 0
+    },
+    {
+      "a": 5,
+      "h": 4,
+      "offset": 6,
+      "matches": 0
+    },
+    {
+      "a": 5,
+      "h": 5,
+      "offset": 0,
+      "matches": 7
+    },
+    {
+      "a": 5,
+      "h": 6,
+      "offset": 1,
+      "matches": 0
+    },
+    {
+      "a": 6,
+      "h": 0,
+      "offset": 1,
+      "matches": 0
+    },
+    {
+      "a": 6,
+      "h": 1,
+      "offset": 2,
+      "matches": 0
+    },
+    {
+      "a": 6,
+      "h": 2,
+      "offset": 3,
+      "matches": 0
+    },
+    {
+      "a": 6,
+      "h": 3,
+      "offset": 4,
+      "matches": 0
+    },
+    {
+      "a": 6,
+      "h": 4,
+      "offset": 5,
+      "matches": 0
+    },
+    {
+      "a": 6,
+      "h": 5,
+      "offset": 6,
+      "matches": 0
+    },
+    {
+      "a": 6,
+      "h": 6,
+      "offset": 0,
+      "matches": 7
+    }
+  ]
+}
