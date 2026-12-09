@@ -1,0 +1,48 @@
+{
+  "schema":1,
+  "batch":"SJ-V04-C",
+  "date":"2026-12-09",
+  "signed_by":"Codex",
+  "base_commit":"8f9fb55f765122b4a715616e962fcad3c8ecc7fd",
+  "observed_upstream_commit":"9ba3e97b04fd562a1233aafd0f703870d25e10af",
+  "read_scope":{
+    "start":"ms-29fc7660:p118:R 游子卦七十四","end":"ms-29fc7660:p120:R before V04-76 on p120:L",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":3,"new_to_continuous_span":[119,120],
+    "continuous_chapters_cumulative":75,"distinct_pdf_text_pages_in_continuous_span_cumulative":110,
+    "pdf_pages_exhaustively_collated":0,"next":"p120:L 第七十六篇，题头校童泆女首字保留待校"
+  },
+  "sections":[
+    {"id":"V04-74","title":"游子卦","ms":"p118:R–p119:R","citation":"靈轄經","role":"四季是传的构型，旬丁由日旬查，天马由月查，分占初中传"},
+    {"id":"V04-75","title":"三交卦","ms":"p119:R–p120:R","citation":"曾門經","role":"太冲六合例与三传四仲例互分，不能都硬作一条合取式"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "officer_check":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "mount_reference":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-e/证据索引.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "remote_prior":"实验/神定经卷三遥克昴星与伏吟分路_codex.py",
+    "late_travel":"https://zh.wikisource.org/wiki/六壬大全/9#游子课",
+    "late_cross":"https://zh.wikisource.org/wiki/六壬大全/9#三交课",
+    "late_scope":"晚书游子乙巳与三交《定章》丁酉属复述层，不算独立算例；戊子则为不同具名例"
+  },
+  "travel":{
+    "month_horse_start":"午","season_branches":"辰戌丑未",
+    "old":{"month":3,"day":"乙巳","hour":"午","passes":"未戌丑","stated_horse":"戌","mid_officer":"朱雀","source":"p118:L–p119:R"},
+    "same_plate_counterfactual":{"month":7,"day":"乙巳","hour":"寅","source":"synthetic same board; no native label"}
+  },
+  "cross":{
+    "cardinals":"子午卯酉","door_officers":["六合","太陰"],
+    "old_gate":{"month":1,"day":"己未","hour":"卯","initial":"卯","ground":"未","officer":"六合","source":"p120:R 太沖為六合加未"},
+    "old_group":{"month":1,"day":"丁酉","hour":"寅","passes":"午卯子","ground":"酉","source":"p120:R 勝光臨酉，傳見太沖，終於神后；本例未明寫所乘天將"},
+    "late_joint":{"day":"戊子","hour":"午","general":"酉","passes":"卯午酉","ground":"子","officers":["太陰","白虎","勾陳"],"allow_remote":true,"source":"《六壬大全》卷九三交课首例"}
+  },
+  "witnesses":[
+    {"file":"../v04-b/ms-118.jpg","page":118,"dpi":150,"box_px":null,"sha256":"56560904544bea829ecb09d420c4ec0df0e654abbded6b47456a65f687ab6bc8"},
+    {"file":"ms-119.jpg","page":119,"dpi":150,"box_px":null,"sha256":"1e3ba92560aa7c643b5b04def0aa3df09050965938f1db81cbccb31f66257e05"},
+    {"file":"ms-120.jpg","page":120,"dpi":150,"box_px":null,"sha256":"79f54f616a7e49797496c6fb39be398fff55a19f7b2a23cac17c0633aba1a9d6"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
