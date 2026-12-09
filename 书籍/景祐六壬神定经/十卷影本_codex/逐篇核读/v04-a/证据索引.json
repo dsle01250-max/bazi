@@ -1,0 +1,48 @@
+{
+  "schema":1,
+  "batch":"SJ-V04-A",
+  "date":"2026-12-09",
+  "signed_by":"Codex",
+  "base_commit":"d444c2010ebf8c33598a0096039eb0d92477165b",
+  "observed_upstream_commit":"6b0aea9ef6cd79129115f281bd0deda7283bfb5d",
+  "read_scope":{
+    "start":"ms-29fc7660:p111:L 斬關卦第七十","end":"ms-29fc7660:p115:R before 龍戰卦",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":5,
+    "new_to_continuous_span":[111,112,113,114,115],"previously_selected_window":"p113:L–p115:R in SJ-V01-G; now enters continuous count once",
+    "continuous_chapters_cumulative":71,"distinct_pdf_text_pages_in_continuous_span_cumulative":105,
+    "pdf_pages_exhaustively_collated":0,"next":"p115:R 龍戰卦七十二"
+  },
+  "sections":[
+    {"id":"V04-70","title":"斬關卦","ms":"p111:L–p113:R","citation":"曾門經","role":"魁罡临址与初传分离；两例罡字与续传、天将冲突"},
+    {"id":"V04-71","title":"刑德卦","ms":"p113:R–p115:R","citation":"曾門經","role":"日辰分角色；阴阳两层；古例日德选择器同值而未定"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "officer_check":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "frozen":"原始证据/GZ609_涉害76分型实际输出_chatgpt.json",
+    "xing_output":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-g/actual-output.json",
+    "xing_data":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-g/证据索引.json",
+    "de_data":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-f/证据索引.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "late_barrier":"https://zh.wikisource.org/wiki/六壬大全/8#斩关课",
+    "late_scope":"晚例甲寅为另具名实例；所引《曾门》的总述与旧抄平行，不是同版本第二影像"
+  },
+  "competing_labels":{"dipper":"辰","river":"戌"},
+  "barrier":[
+    {"month":1,"day":"乙巳","hour":"午","branch_pattern":"寅未?","officers":["太陰","青龍"],"initial_is_gate":false,"source":"p112:R 天罡臨巳，功曹為用；中見小吉"},
+    {"month":1,"day":"庚寅","hour":"卯","branch_pattern":"?午寅","officers":["六合","白虎","天后"],"initial_is_gate":true,"source":"p112:L–p113:R 天罡臨寅將得六合為用；中勝光，末功曹"}
+  ],
+  "later_case":{"day":"甲寅","hour":"亥","general":"未","branch_pattern":"戌午寅","initial_is_gate":true,"officers":["六合","天后","白虎"]},
+  "xing_de":{"old":{"month":1,"day":"丙寅","hour":"卯"},"probe":"Reuse chart coordinates from the first barrier teaching example; no Xing-De reading is claimed by its source."},
+  "witnesses":[
+    {"file":"ms-111.jpg","page":111,"dpi":150,"box_px":null,"sha256":"e750d49536865fc7099258cade914b17ca904454471a5f362e456e4f6e27af50"},
+    {"file":"ms-112.jpg","page":112,"dpi":150,"box_px":null,"sha256":"12dbd5bf180dffdd226b2279ce0a0b93c1c287775096dcd423357547d499b20b"},
+    {"file":"ms-113.jpg","page":113,"dpi":150,"box_px":null,"sha256":"cbe4fcd24aa1f8f9f79d87236b5885a9da944b11319b5a3c61e527b91023edb7"},
+    {"file":"ms-114.jpg","page":114,"dpi":150,"box_px":null,"sha256":"3f757ad5707cd6b00f51f820cd597edac5b13e82c7239401a5b1086b32da3913"},
+    {"file":"ms-115.jpg","page":115,"dpi":150,"box_px":null,"sha256":"fce577afd1f4abd67ac58d2f1f95f3abedefcba7d184677897b090960a107510"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

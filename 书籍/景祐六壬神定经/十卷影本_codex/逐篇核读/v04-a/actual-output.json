@@ -1,0 +1,146 @@
+{
+  "batch": "SJ-V04-A",
+  "barrier": [
+    {
+      "case": "乙巳",
+      "unique_fit": {
+        "general": "亥",
+        "over_day_branch": "戌",
+        "over_stem_seat": "酉",
+        "lessons": [
+          "酉乙",
+          "寅酉",
+          "戌巳",
+          "卯戌"
+        ],
+        "lower": [
+          "寅"
+        ],
+        "upper": [
+          "酉",
+          "卯"
+        ],
+        "passes": "寅未子",
+        "noble": "day",
+        "noble_sky": "子",
+        "noble_ground": "未",
+        "officers": [
+          "太陰",
+          "青龍",
+          "天乙"
+        ]
+      },
+      "recorded_gate": "辰",
+      "conditional_literal_chart": {
+        "general": "巳",
+        "over_day_branch": "辰",
+        "over_stem_seat": "卯",
+        "lessons": [
+          "卯乙",
+          "寅卯",
+          "辰巳",
+          "卯辰"
+        ],
+        "lower": [],
+        "upper": [
+          "卯"
+        ],
+        "forced_transmissions": "寅丑子"
+      },
+      "depth_controls": null
+    },
+    {
+      "case": "庚寅",
+      "unique_fit": {
+        "general": "亥",
+        "over_day_branch": "戌",
+        "over_stem_seat": "辰",
+        "lessons": [
+          "辰庚",
+          "子辰",
+          "戌寅",
+          "午戌"
+        ],
+        "lower": [
+          "子",
+          "戌"
+        ],
+        "upper": [],
+        "passes": "戌午寅",
+        "noble": "day",
+        "noble_sky": "丑",
+        "noble_ground": "巳",
+        "officers": [
+          "六合",
+          "白虎",
+          "天后"
+        ]
+      },
+      "recorded_gate": "辰",
+      "conditional_literal_chart": {
+        "general": "巳",
+        "over_day_branch": "辰",
+        "over_stem_seat": "戌",
+        "lessons": [
+          "戌庚",
+          "子戌",
+          "辰寅",
+          "午辰"
+        ],
+        "lower": [
+          "子",
+          "辰"
+        ],
+        "upper": [],
+        "forced_transmissions": "辰午申"
+      },
+      "depth_controls": {
+        "a": "子",
+        "z": "子",
+        "old_chart_table": "戌午寅"
+      }
+    }
+  ],
+  "different_later_case": {
+    "general": "未",
+    "over_day_branch": "戌",
+    "over_stem_seat": "戌",
+    "lessons": [
+      "戌甲",
+      "午戌",
+      "戌寅",
+      "午戌"
+    ],
+    "lower": [
+      "戌"
+    ],
+    "upper": [],
+    "passes": "戌午寅",
+    "noble": "night",
+    "noble_sky": "未",
+    "noble_ground": "亥",
+    "officers": [
+      "六合",
+      "天后",
+      "白虎"
+    ]
+  },
+  "xing_de": {
+    "existing_original_case": {
+      "branch_copied_to_sky": "午",
+      "branch_xing_successor": "酉",
+      "stem_seat_copied_to_sky": "酉",
+      "stem_de_then_seat": "酉",
+      "stem_de": "丙"
+    },
+    "constructed_cross_chapter_probe": {
+      "branch_copied_to_sky": "子",
+      "branch_xing_successor": "卯",
+      "stem_seat_copied_to_sky": "亥",
+      "stem_de_then_seat": "卯",
+      "stem_de": "庚"
+    },
+    "probe_has_native_xing_de_label": false,
+    "universal_selector_claimed": false
+  }
+}
