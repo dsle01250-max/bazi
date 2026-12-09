@@ -1,0 +1,88 @@
+{
+  "grid": "12 signs × 12 coarse cells × 12 fine cells; midpoint labels, endpoints separate",
+  "hist": {
+    "s_p_t": {
+      "keys": 1728,
+      "hist": {
+        "1": 1728
+      },
+      "min": 1,
+      "max": 1
+    },
+    "s_p_L2": {
+      "keys": 1008,
+      "hist": {
+        "1": 288,
+        "2": 720
+      },
+      "min": 1,
+      "max": 2
+    },
+    "s_L1_L2": {
+      "keys": 588,
+      "hist": {
+        "1": 48,
+        "2": 240,
+        "4": 300
+      },
+      "min": 1,
+      "max": 4
+    },
+    "L1_L2": {
+      "keys": 49,
+      "hist": {
+        "12": 4,
+        "24": 20,
+        "48": 25
+      },
+      "min": 12,
+      "max": 48
+    },
+    "s_L2": {
+      "keys": 84,
+      "hist": {
+        "12": 24,
+        "24": 60
+      },
+      "min": 12,
+      "max": 24
+    },
+    "L2": {
+      "keys": 7,
+      "hist": {
+        "144": 2,
+        "288": 5
+      },
+      "min": 144,
+      "max": 288
+    }
+  },
+  "sameSign": 144,
+  "sameLord": 264,
+  "gate1": 576,
+  "gate2": 576,
+  "diff": 768,
+  "rightCandidates": [
+    {
+      "q": 10,
+      "r": 2,
+      "j": 122,
+      "sign": 8,
+      "intervalDegrees": [
+        25.416666666666668,
+        25.625
+      ]
+    },
+    {
+      "q": 10,
+      "r": 5,
+      "j": 125,
+      "sign": 11,
+      "intervalDegrees": [
+        26.041666666666668,
+        26.25
+      ]
+    }
+  ],
+  "checks": 15
+}

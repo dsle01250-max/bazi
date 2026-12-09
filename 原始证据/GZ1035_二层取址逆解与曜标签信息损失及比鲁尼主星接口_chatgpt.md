@@ -1,0 +1,5 @@
+# GZ1035 原证
+前驱及范围：55a82ca7a3c2eaf0b6d26bcda3631f896191c471，固定树e1e934f08f32cb4d45f77dda7c4872ca21c3afde，15709路径，未截断。只做路径查重，未做全仓全文。GZ1034 原证blob99bb4f048342ed6688f5cace0694af09cab80503、实验bloba3a1bb924a4b2fafb5b0205e0a0245031b81100c、接续blobbd5052164088f76673e9ec54bc02cf01e2ae22bc。复用其输入及二层模型，不复算旧竞争。
+1. Wright 1934 比鲁尼Tafhim §456 https://www.skyscript.co.uk/pdf/pubs/texts/albiruni/docs/albiruni.pdf ，实际文本L1369–1374及表L1375–1575；“each of which has a lord”，2°30′；乘12取完整30°宫数，再取主星，作者明确称希腊印度一致。该段并不指定余度再取址。§455另列九分及改序批评，不混同。截图零基60/80失败，原阿波文字未核。库内同书ch001 blobd8e159ccb8567a825dbedd15ea1d8c678ba9c63c，电子OCR开头复读，精确英文串未命中，不冒独立底本。
+2. Abu Ma'shar Abbreviation IV.26,32–33 https://www.alchemy-texts.com/book/abbreviation-of-the-introduction-to-astrology/ L469–496，拉丁传统电子转译非原阿校勘：月在土火十二分为独立条件，十二倍分配至后续宫，派生性质也与源星相关。Burnett/Yamamoto/Yano 1994 Brill版书目 https://www.degruyterbrill.com/document/isbn/9789004450370/html ，未读该校订正文；Great Introduction Warburg链接仅首页截图成功，非简编，不作新增正文证据。
+3. Yano 1997 I17链接本轮无法打开；原例依GZ1034冻结原证。未得独立波斯二层例。不能由选段缺文推全书无或汉人发明。模型以十二宫0基、两层各12细区间、宫主L为七曜传统宫主；中心格与边界分离。火土二值门控只是用IV.26角色启发的合成反证，不宣称原文用第二层。右闭候选仅依据旧汉译实例，未推广为原生统一端点。
