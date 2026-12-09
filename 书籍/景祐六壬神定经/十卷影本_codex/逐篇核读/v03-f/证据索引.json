@@ -1,0 +1,43 @@
+{
+  "schema":1,
+  "batch":"SJ-V03-F",
+  "date":"2026-12-09",
+  "signed_by":"Codex",
+  "base_commit":"4ef277f8c9bd7a4cb410ca41f83c5b5d665a3942",
+  "observed_upstream_commit":"440baed8d9fcecd4ab0d73c6da21d90ca64f33fe",
+  "read_scope":{
+    "start":"ms-29fc7660:p089:L 官爵卦第五十七",
+    "end":"ms-29fc7660:p092:L before 九醜卦第六十",
+    "chapters_read":3,
+    "pdf_pages_touched_in_continuous_span":4,
+    "continuous_chapters_cumulative":59,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative":85,
+    "pdf_pages_exhaustively_collated":0,
+    "next":"p092:L 九醜、二煩：四仲、大小時煞、日月斗繫是否同時或分層會合"
+  },
+  "sections":[
+    {"id":"V03-57","title":"官爵卦","ms":"p089:L–p091:R","role":"太歲、本命、月建、今日四鍵分查驛馬；例四馬同申而傳內無明示印綬"},
+    {"id":"V03-58","title":"富貴卦","ms":"p091:R–p091:L","role":"無直接克時仍可遙克發用；天乙、旺氣、上下相生分層"},
+    {"id":"V03-59","title":"將泰卦","ms":"p091:L–p092:L","role":"歲支入初傳，月建與青龍在例中同居中傳，月將仍另起盤"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "stem_seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "fuyin_frozen":"原始证据/GZ610_伏吟刑冲实际输出_chatgpt.json",
+    "late_guan":"https://www.shidianguji.com/zh/book/SK1599/chapter/1k1lqkvrkv5ze"
+  },
+  "horse_by_groups":[["寅午戌","申"],["申子辰","寅"],["亥卯未","巳"],["巳酉丑","亥"]],
+  "horse_group_scope":"p090:R–L 抄影所引三命中驛馬。非未来时运断语，非天馬月序。",
+  "cases":[
+    {"id":"V03-57","day":"庚寅","month":1,"hour":"亥","general":"亥","month_builder":"寅","year_branch":"戌","birth_branch":"寅","age_text":45,"lessons":["申庚","申申","寅寅","寅寅"],"passes":"申寅巳","officers":["天后","青龍","朱雀"]},
+    {"id":"V03-58","day":"丙寅","month":10,"hour":"巳","general":"寅","life_year_branch":"寅","season":"冬","lessons":["寅丙","亥寅","亥寅","申亥"],"passes":"亥申巳","officers":["天乙","玄武","天空"]},
+    {"id":"V03-59","day":"乙丑","month":6,"hour":"丑","general":"午","month_builder":"未","year_branch":"寅","lessons":["酉乙","寅酉","午丑","亥午"],"passes":"寅未子","attested_officers":{"2":"青龍"}}
+  ],
+  "witnesses":[
+    {"file":"witness-p090-guan.jpg","page":90,"dpi":170,"box_px":null,"sha256":"88e8c3945654f7cc9d0e91d6156943cbfb1669dc15d9c7215887347883bad84c"},
+    {"file":"witness-p091-fugui.jpg","page":91,"dpi":170,"box_px":null,"sha256":"c4483363f26f33c1e7f5175822f55f386a875296d67094bd48168c94870dbed0"},
+    {"file":"witness-p092-jiangtai.jpg","page":92,"dpi":170,"box_px":null,"sha256":"0e1cb2a106504c82ab0a0d0138c43a8f3e417018fe7bcf0b1650256bed5d2dd4"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

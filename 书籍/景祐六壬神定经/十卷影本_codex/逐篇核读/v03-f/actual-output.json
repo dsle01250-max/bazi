@@ -1,0 +1,151 @@
+{
+  "scope": "Three named manuscript examples. No reconstructed dates or universal name predicates.",
+  "cases": [
+    {
+      "id": "V03-57",
+      "ordinary_rule": "伏吟日上再刑",
+      "passes": "申寅巳",
+      "low": [],
+      "high": [],
+      "remote_spirits_over_day": [],
+      "attested_officers_by_position": {
+        "1": "天后",
+        "2": "青龍",
+        "3": "朱雀"
+      },
+      "fitted_placement_model": {
+        "mode": "暮",
+        "sky": "未",
+        "earth": "未",
+        "sign": -1,
+        "pass_officers": [
+          "天后",
+          "青龍",
+          "朱雀"
+        ],
+        "four_lesson_upper_officers": [
+          "天后",
+          "天后",
+          "青龍",
+          "青龍"
+        ],
+        "taichang_earth": "亥"
+      },
+      "horse_source_addresses": {
+        "太歲": "戌",
+        "本命": "寅",
+        "月建": "寅",
+        "今日": "寅"
+      },
+      "horse_outputs": {
+        "太歲": "申",
+        "本命": "申",
+        "月建": "申",
+        "今日": "申"
+      },
+      "using_month_general_for_horse_countermodel": "巳",
+      "no_seals_in_four_upper_or_three_passes": true,
+      "cannot_reject_seal_outside_that_domain": true
+    },
+    {
+      "id": "V03-58",
+      "ordinary_rule": "神遙克日",
+      "passes": "亥申巳",
+      "low": [],
+      "high": [],
+      "remote_spirits_over_day": [
+        "亥"
+      ],
+      "attested_officers_by_position": {
+        "1": "天乙",
+        "2": "玄武",
+        "3": "天空"
+      },
+      "fitted_placement_model": {
+        "mode": "旦",
+        "sky": "亥",
+        "earth": "寅",
+        "sign": 1,
+        "pass_officers": [
+          "天乙",
+          "玄武",
+          "天空"
+        ],
+        "four_lesson_upper_officers": [
+          "六合",
+          "天乙",
+          "天乙",
+          "玄武"
+        ],
+        "taichang_earth": "戌"
+      },
+      "each_lesson_has_generation_relation": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "use_spirit_and_ground": [
+        "亥",
+        "寅"
+      ],
+      "use_spirit_generates_ground": true,
+      "noble_officer_overcomes_use_spirit": true,
+      "winter_pass_wang_xiang_under_conventional_five_phase_mask": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "V03-59",
+      "ordinary_rule": "四課上下克",
+      "passes": "寅未子",
+      "low": [
+        [
+          2,
+          "寅"
+        ]
+      ],
+      "high": [
+        [
+          1,
+          "酉"
+        ],
+        [
+          4,
+          "亥"
+        ]
+      ],
+      "remote_spirits_over_day": [
+        "酉"
+      ],
+      "attested_officers_by_position": {
+        "2": "青龍"
+      },
+      "fitted_placement_model": {
+        "mode": "旦",
+        "sky": "子",
+        "earth": "未",
+        "sign": -1,
+        "pass_officers": [
+          "太陰",
+          "青龍",
+          "天乙"
+        ],
+        "four_lesson_upper_officers": [
+          "六合",
+          "太陰",
+          "天空",
+          "螣蛇"
+        ],
+        "taichang_earth": "亥"
+      },
+      "attested_year_first": "寅",
+      "builder_dragon_position": 2,
+      "month_general_in_passes": false,
+      "forcing_builder_first_countermodel": "未子巳",
+      "initial_and_final_officers_not_attested": true
+    }
+  ]
+}
