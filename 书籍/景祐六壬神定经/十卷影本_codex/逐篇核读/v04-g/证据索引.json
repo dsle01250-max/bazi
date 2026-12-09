@@ -1,0 +1,49 @@
+{
+  "schema":1,"batch":"SJ-V04-G","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"7537c0c905be66df00ca7b79cd5ef53db49155f5",
+  "observed_upstream_commit":"701efe201f06f352f62646fefe178ade60a7f025",
+  "read_scope":{
+    "start":"ms-29fc7660:p128:L 孤辰卦八十二","end":"ms-29fc7660:p129:L before 無祿卦八十四",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":2,"new_to_continuous_span":[129],
+    "continuous_chapters_cumulative":83,"distinct_pdf_text_pages_in_continuous_span_cumulative":119,
+    "pdf_pages_exhaustively_collated":0,"next":"p129:L 無祿卦八十四"
+  },
+  "sections":[
+    {"id":"V04-82","title":"孤辰卦","ms":"p128:L–p129:R","citation":"靈轄經","role":"日旬标出两个候选支；原例比对发用天盘支"},
+    {"id":"V04-83","title":"寡宿卦","ms":"p129:R–L","citation":"靈轄經","role":"日旬给两宿和一支；原例用发用天盘支与该单支比较"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "officer_check":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "late_widow_same_example":"https://libokang.com/zh-hans/classics/liuren/the-classic-of-numinous-awareness-in-great-liuren/",
+    "late_solitary_table":"https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/111"
+  },
+  "named_branches":{
+    "神后":"子","大吉":"丑","功曹":"寅","太沖":"卯","天罡":"辰","太乙":"巳",
+    "勝光":"午","小吉":"未","傳送":"申","從魁":"酉","河魁":"戌","登明":"亥"
+  },
+  "solitary_rows":{
+    "甲子":["河魁","登明"],"甲戌":["傳送","河魁"],"甲申":["勝光","小吉"],
+    "甲午":["天罡","太乙"],"甲辰":["功曹","太沖"],"甲寅":["神后","大吉"]
+  },
+  "widow_rows":{
+    "甲子":["室壁","亥"],"甲戌":["昴畢","酉"],"甲申":["井鬼","未"],
+    "甲午":["翼軫","巳"],"甲辰":["房心","卯"],"甲寅":["斗牛","丑"]
+  },
+  "examples":[
+    {"id":"V04-82","topic":"solitary","day":"甲子","month":2,"hour":"寅",
+     "start":"戌","ground":"寅","passes":"戌午寅","officers":["六合","白虎","天后"],"source":"p128:L–p129:R"},
+    {"id":"V04-83","topic":"widow","day":"乙丑","month":12,"hour":"寅",
+     "start":"亥","ground":"丑","passes":"亥酉未","officers":["玄武","天后","螣蛇"],"source":"p129:L"}
+  ],
+  "table_control":{"xun":"甲戌","month":2,"source":"合成候选仅展示申戌/申酉差异，非书证"},
+  "witnesses":[
+    {"file":"../v04-f/ms-128.jpg","page":128,"dpi":150,"box_px":null,"sha256":"4c3f28ee30f21b1dfa7c1dcca1a38e0b4ef59d95acfcaa866c7512de90b3ed36"},
+    {"file":"ms-129.jpg","page":129,"dpi":150,"box_px":null,"sha256":"ffd7fe668c2d1cd61bb14e1448048099b95b598870a4d236da0accaaf4ea415d"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

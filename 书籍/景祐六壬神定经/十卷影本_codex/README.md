@@ -49,7 +49,8 @@
 - **SJ-V04-D**：[校录和影像](逐篇核读/v04-d/影本校录.md)｜[精读](逐篇核读/v04-d/精读与校勘.md)｜[证据索引](逐篇核读/v04-d/证据索引.json)｜[实跑](逐篇核读/v04-d/actual-output.json)。卷四〈校童泆女〉〈勵德〉：后合端点不等于中玄武，立卯酉不等于阴阳错位。
 - **SJ-V04-E**：[校录和影像](逐篇核读/v04-e/影本校录.md)｜[精读](逐篇核读/v04-e/精读与校勘.md)｜[证据索引](逐篇核读/v04-e/证据索引.json)｜[实跑](逐篇核读/v04-e/actual-output.json)。卷四〈解離〉〈妊孕〉：地年原支与上神不互代，异位同组与时令门控分读。
 - **SJ-V04-F**：[校录和影像](逐篇核读/v04-f/影本校录.md)｜[精读](逐篇核读/v04-f/精读与校勘.md)｜[证据索引](逐篇核读/v04-f/证据索引.json)｜[实跑](逐篇核读/v04-f/actual-output.json)。卷四〈德孕〉〈懸胎〉：年龄原例、干合与妻年上神分层，完整登记两个十二键表；四孟的起终与全传在匀转条件下等价。
-- 下批 p128:L〈孤辰卦八十二〉。见 [SJ-V04-F 凭证](../../../凭证/神定经卷四德孕悬胎接续_20261210_codex.md)。
+- **SJ-V04-G**：[校录和影像](逐篇核读/v04-g/影本校录.md)｜[精读](逐篇核读/v04-g/精读与校勘.md)｜[证据索引](逐篇核读/v04-g/证据索引.json)｜[实跑](逐篇核读/v04-g/actual-output.json)。卷四〈孤辰〉〈寡宿〉：初传天盘命中；旧抄甲戌旬申戌异读单列。
+- 下批 p129:L〈無祿卦八十四〉。见 [SJ-V04-G 凭证](../../../凭证/神定经卷四孤辰寡宿接续_20261210_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -90,6 +91,7 @@ python -X utf8 实验/神定经卷四游子三交位次_codex.py "$book/逐篇�
 python -X utf8 实验/神定经卷四泆女励德分层_codex.py "$book/逐篇核读/v04-d/证据索引.json"
 python -X utf8 实验/神定经卷四解离妊孕双键_codex.py "$book/逐篇核读/v04-e/证据索引.json"
 python -X utf8 实验/神定经卷四德孕悬胎键型_codex.py "$book/逐篇核读/v04-f/证据索引.json"
+python -X utf8 实验/神定经卷四孤辰寡宿旬址_codex.py "$book/逐篇核读/v04-g/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 

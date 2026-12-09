@@ -1,0 +1,156 @@
+{
+  "scope": "Textual rule reconstruction and synthetic discriminators, not prediction or constellation calculation.",
+  "six_xun": {
+    "甲子": {
+      "void_pair": "戌亥",
+      "solitary_literal": "戌亥",
+      "widow_branch": "亥",
+      "widow_mansions": "室壁"
+    },
+    "甲戌": {
+      "void_pair": "申酉",
+      "solitary_literal": "申戌",
+      "widow_branch": "酉",
+      "widow_mansions": "昴畢"
+    },
+    "甲申": {
+      "void_pair": "午未",
+      "solitary_literal": "午未",
+      "widow_branch": "未",
+      "widow_mansions": "井鬼"
+    },
+    "甲午": {
+      "void_pair": "辰巳",
+      "solitary_literal": "辰巳",
+      "widow_branch": "巳",
+      "widow_mansions": "翼軫"
+    },
+    "甲辰": {
+      "void_pair": "寅卯",
+      "solitary_literal": "寅卯",
+      "widow_branch": "卯",
+      "widow_mansions": "房心"
+    },
+    "甲寅": {
+      "void_pair": "子丑",
+      "solitary_literal": "子丑",
+      "widow_branch": "丑",
+      "widow_mansions": "斗牛"
+    }
+  },
+  "literal_mismatch": [
+    "甲戌"
+  ],
+  "source_examples": {
+    "V04-82": {
+      "day": "甲子",
+      "month": 2,
+      "hour": "寅",
+      "rotation": 8,
+      "xun": "甲子",
+      "lessons": [
+        "戌甲",
+        "午戌",
+        "申子",
+        "辰申"
+      ],
+      "gate": "lower_over_upper",
+      "first_lower_token": "甲",
+      "sky_passes": "戌午寅",
+      "ground_under_passes": "寅戌午",
+      "keys": "戌亥",
+      "sky_hit_stages": [
+        1
+      ],
+      "ground_hit_stages": [
+        2
+      ],
+      "matching_layout": {
+        "table_entry": "first",
+        "noble_sky": "丑",
+        "noble_ground": "巳",
+        "direction": -1,
+        "officers": [
+          "六合",
+          "白虎",
+          "天后"
+        ]
+      }
+    },
+    "V04-83": {
+      "day": "乙丑",
+      "month": 12,
+      "hour": "寅",
+      "rotation": 10,
+      "xun": "甲子",
+      "lessons": [
+        "寅乙",
+        "子寅",
+        "亥丑",
+        "酉亥"
+      ],
+      "gate": "lower_over_upper",
+      "first_lower_token": "丑",
+      "sky_passes": "亥酉未",
+      "ground_under_passes": "丑亥酉",
+      "keys": "亥",
+      "sky_hit_stages": [
+        1
+      ],
+      "ground_hit_stages": [
+        2
+      ],
+      "matching_layout": {
+        "table_entry": "second",
+        "noble_sky": "申",
+        "noble_ground": "戌",
+        "direction": -1,
+        "officers": [
+          "玄武",
+          "天后",
+          "螣蛇"
+        ]
+      }
+    }
+  },
+  "synthetic_no_text_labels": {
+    "literal_only": {
+      "day": "甲戌",
+      "month": 2,
+      "hour": "寅",
+      "rotation": 8,
+      "xun": "甲戌",
+      "lessons": [
+        "戌甲",
+        "午戌",
+        "午戌",
+        "寅午"
+      ],
+      "gate": "lower_over_upper",
+      "first_lower_token": "甲",
+      "sky_passes": "戌午寅",
+      "ground_under_passes": "寅戌午",
+      "literal_hit": true,
+      "canonical_hit": false
+    },
+    "canonical_only": {
+      "day": "丙子",
+      "month": 2,
+      "hour": "午",
+      "rotation": 4,
+      "xun": "甲戌",
+      "lessons": [
+        "酉丙",
+        "丑酉",
+        "辰子",
+        "申辰"
+      ],
+      "gate": "lower_over_upper",
+      "first_lower_token": "丙",
+      "sky_passes": "酉丑巳",
+      "ground_under_passes": "巳酉丑",
+      "literal_hit": false,
+      "canonical_hit": true
+    }
+  }
+}
