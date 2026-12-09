@@ -1,0 +1,3770 @@
+[
+  {
+    "label": "Yuan received",
+    "P": 3652575,
+    "Q": 43830900,
+    "source": [
+      {
+        "b": "丑",
+        "width": 286653
+      },
+      {
+        "b": "子",
+        "width": 307128
+      },
+      {
+        "b": "亥",
+        "width": 326972
+      },
+      {
+        "b": "戌",
+        "width": 322393
+      },
+      {
+        "b": "酉",
+        "width": 300249
+      },
+      {
+        "b": "申",
+        "width": 282989
+      },
+      {
+        "b": "未",
+        "width": 286586
+      },
+      {
+        "b": "午",
+        "width": 307026
+      },
+      {
+        "b": "巳",
+        "width": 326991
+      },
+      {
+        "b": "辰",
+        "width": 322455
+      },
+      {
+        "b": "卯",
+        "width": 300163
+      },
+      {
+        "b": "寅",
+        "width": 282970
+      }
+    ],
+    "rows": [
+      {
+        "k": 0,
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mismatch": 0,
+        "percent": 0,
+        "ancientDegrees": 0,
+        "maxBoundaryDegree": 0,
+        "pieces": []
+      },
+      {
+        "k": 1,
+        "delta": [
+          -212739,
+          32961,
+          271089,
+          216141,
+          -49587,
+          -256707,
+          -213543,
+          31737,
+          271317,
+          216885,
+          -50619,
+          -256935
+        ],
+        "mismatch": 2080260,
+        "percent": 4.74610377610316,
+        "ancientDegrees": 17.3355,
+        "maxBoundaryDegree": 2.260975,
+        "pieces": [
+          {
+            "from": 3439836,
+            "to": 3472797,
+            "source": "子",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 7125372,
+            "to": 7396461,
+            "source": "亥",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 11049036,
+            "to": 11265177,
+            "source": "戌",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 14868165,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "酉",
+            "actual": "申"
+          },
+          {
+            "from": 18264033,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 21703065,
+            "to": 21916608,
+            "source": "申",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 25355640,
+            "to": 25387377,
+            "source": "午",
+            "expected": "巳",
+            "actual": "午"
+          },
+          {
+            "from": 29039952,
+            "to": 29311269,
+            "source": "巳",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 32963844,
+            "to": 33180729,
+            "source": "辰",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 36782685,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 40178325,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 43618161,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "丑",
+            "actual": "子"
+          }
+        ]
+      },
+      {
+        "k": 2,
+        "delta": [
+          -179778,
+          304050,
+          487230,
+          166554,
+          -306294,
+          -470250,
+          -181806,
+          303054,
+          488202,
+          166266,
+          -307554,
+          -469674
+        ],
+        "mismatch": 3830712,
+        "percent": 8.739752092701725,
+        "ancientDegrees": 31.9226,
+        "maxBoundaryDegree": 4.06835,
+        "pieces": [
+          {
+            "from": 3439836,
+            "to": 3743886,
+            "source": "子",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 7125372,
+            "to": 7612602,
+            "source": "亥",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 11049036,
+            "to": 11215590,
+            "source": "戌",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 14611458,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 18050490,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 21734802,
+            "to": 21916608,
+            "source": "申",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 25355640,
+            "to": 25658694,
+            "source": "午",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 29039952,
+            "to": 29528154,
+            "source": "巳",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 32963844,
+            "to": 33130110,
+            "source": "辰",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 36525750,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 39965586,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 43651122,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "子",
+            "actual": "亥"
+          }
+        ]
+      },
+      {
+        "k": 3,
+        "delta": [
+          91311,
+          520191,
+          437643,
+          -90153,
+          -519837,
+          -438513,
+          89511,
+          519939,
+          437583,
+          -90669,
+          -520293,
+          -436713
+        ],
+        "mismatch": 4192356,
+        "percent": 9.564841242137396,
+        "ancientDegrees": 34.9363,
+        "maxBoundaryDegree": 4.335775,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 91311,
+            "source": "丑",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 3439836,
+            "to": 3960027,
+            "source": "子",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 7125372,
+            "to": 7563015,
+            "source": "亥",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 10958883,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 14397915,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 18082227,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 21916608,
+            "to": 22006119,
+            "source": "未",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 25355640,
+            "to": 25875579,
+            "source": "午",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 29039952,
+            "to": 29477535,
+            "source": "巳",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 32873175,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 36313011,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 39998547,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "子",
+            "actual": "亥"
+          }
+        ]
+      },
+      {
+        "k": 4,
+        "delta": [
+          307452,
+          470604,
+          180936,
+          -303696,
+          -488100,
+          -167196,
+          306396,
+          469320,
+          180648,
+          -303408,
+          -487332,
+          -165624
+        ],
+        "mismatch": 3830712,
+        "percent": 8.739752092701725,
+        "ancientDegrees": 31.9226,
+        "maxBoundaryDegree": 4.0675,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 307452,
+            "source": "丑",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 3439836,
+            "to": 3910440,
+            "source": "子",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 7125372,
+            "to": 7306308,
+            "source": "亥",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 10745340,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 14429652,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 18353544,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 21916608,
+            "to": 22223004,
+            "source": "未",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 25355640,
+            "to": 25824960,
+            "source": "午",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 29039952,
+            "to": 29220600,
+            "source": "巳",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 32660436,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 36345972,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 40269636,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "亥",
+            "actual": "戌"
+          }
+        ]
+      },
+      {
+        "k": 5,
+        "delta": [
+          257865,
+          213897,
+          -32607,
+          -271959,
+          -216783,
+          49689,
+          255777,
+          212385,
+          -32091,
+          -270447,
+          -216243,
+          50517
+        ],
+        "mismatch": 2080260,
+        "percent": 4.74610377610316,
+        "ancientDegrees": 17.3355,
+        "maxBoundaryDegree": 2.266325,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 257865,
+            "source": "丑",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 3439836,
+            "to": 3653733,
+            "source": "子",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 7092765,
+            "to": 7125372,
+            "source": "子",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 10777077,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 14700969,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 18520740,
+            "to": 18570429,
+            "source": "申",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 21916608,
+            "to": 22172385,
+            "source": "未",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 25355640,
+            "to": 25568025,
+            "source": "午",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 29007861,
+            "to": 29039952,
+            "source": "午",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 32693397,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 36617061,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 40435260,
+            "to": 40485777,
+            "source": "寅",
+            "expected": "酉",
+            "actual": "戌"
+          }
+        ]
+      },
+      {
+        "k": 6,
+        "delta": [
+          1158,
+          354,
+          -870,
+          -642,
+          102,
+          -930,
+          -1158,
+          -354,
+          870,
+          642,
+          -102,
+          930
+        ],
+        "mismatch": 8112,
+        "percent": 0.018507491290391025,
+        "ancientDegrees": 0.0676,
+        "maxBoundaryDegree": 0.00965,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 1158,
+            "source": "丑",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 3439836,
+            "to": 3440190,
+            "source": "子",
+            "expected": "午",
+            "actual": "未"
+          },
+          {
+            "from": 7124502,
+            "to": 7125372,
+            "source": "子",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 11048394,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 14917752,
+            "to": 14917854,
+            "source": "酉",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 18519810,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 21915450,
+            "to": 21916608,
+            "source": "申",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 25355286,
+            "to": 25355640,
+            "source": "未",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 29039952,
+            "to": 29040822,
+            "source": "巳",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 32963844,
+            "to": 32964486,
+            "source": "辰",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 36833202,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "戌",
+            "actual": "酉"
+          },
+          {
+            "from": 40435260,
+            "to": 40436190,
+            "source": "寅",
+            "expected": "申",
+            "actual": "酉"
+          }
+        ]
+      },
+      {
+        "k": 7,
+        "delta": [
+          -212385,
+          32091,
+          270447,
+          216243,
+          -50517,
+          -257865,
+          -213897,
+          32607,
+          271959,
+          216783,
+          -49689,
+          -255777
+        ],
+        "mismatch": 2080260,
+        "percent": 4.74610377610316,
+        "ancientDegrees": 17.3355,
+        "maxBoundaryDegree": 2.266325,
+        "pieces": [
+          {
+            "from": 3439836,
+            "to": 3471927,
+            "source": "子",
+            "expected": "巳",
+            "actual": "午"
+          },
+          {
+            "from": 7125372,
+            "to": 7395819,
+            "source": "亥",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 11049036,
+            "to": 11265279,
+            "source": "戌",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 14867235,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 18262875,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 21702711,
+            "to": 21916608,
+            "source": "申",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 25355640,
+            "to": 25388247,
+            "source": "午",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 29039952,
+            "to": 29311911,
+            "source": "巳",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 32963844,
+            "to": 33180627,
+            "source": "辰",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 36783615,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "酉",
+            "actual": "申"
+          },
+          {
+            "from": 40179483,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 43618515,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "未",
+            "actual": "午"
+          }
+        ]
+      },
+      {
+        "k": 8,
+        "delta": [
+          -180648,
+          303408,
+          487332,
+          165624,
+          -307452,
+          -470604,
+          -180936,
+          303696,
+          488100,
+          167196,
+          -306396,
+          -469320
+        ],
+        "mismatch": 3830712,
+        "percent": 8.739752092701725,
+        "ancientDegrees": 31.9226,
+        "maxBoundaryDegree": 4.0675,
+        "pieces": [
+          {
+            "from": 3439836,
+            "to": 3743244,
+            "source": "子",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 7125372,
+            "to": 7612704,
+            "source": "亥",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 11049036,
+            "to": 11214660,
+            "source": "戌",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 14610300,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 18050136,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 21735672,
+            "to": 21916608,
+            "source": "申",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 25355640,
+            "to": 25659336,
+            "source": "午",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 29039952,
+            "to": 29528052,
+            "source": "巳",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 32963844,
+            "to": 33131040,
+            "source": "辰",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 36526908,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 39965940,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 43650252,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "午",
+            "actual": "巳"
+          }
+        ]
+      },
+      {
+        "k": 9,
+        "delta": [
+          90669,
+          520293,
+          436713,
+          -91311,
+          -520191,
+          -437643,
+          90153,
+          519837,
+          438513,
+          -89511,
+          -519939,
+          -437583
+        ],
+        "mismatch": 4192356,
+        "percent": 9.564841242137396,
+        "ancientDegrees": 34.9363,
+        "maxBoundaryDegree": 4.335775,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 90669,
+            "source": "丑",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 3439836,
+            "to": 3960129,
+            "source": "子",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 7125372,
+            "to": 7562085,
+            "source": "亥",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 10957725,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 14397561,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 18083097,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 21916608,
+            "to": 22006761,
+            "source": "未",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 25355640,
+            "to": 25875477,
+            "source": "午",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 29039952,
+            "to": 29478465,
+            "source": "巳",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 32874333,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 36313365,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 39997677,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "午",
+            "actual": "巳"
+          }
+        ]
+      },
+      {
+        "k": 10,
+        "delta": [
+          307554,
+          469674,
+          179778,
+          -304050,
+          -487230,
+          -166554,
+          306294,
+          470250,
+          181806,
+          -303054,
+          -488202,
+          -166266
+        ],
+        "mismatch": 3830712,
+        "percent": 8.739752092701725,
+        "ancientDegrees": 31.9226,
+        "maxBoundaryDegree": 4.06835,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 307554,
+            "source": "丑",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 3439836,
+            "to": 3909510,
+            "source": "子",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 7125372,
+            "to": 7305150,
+            "source": "亥",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 10744986,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 14430522,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 18354186,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 21916608,
+            "to": 22222902,
+            "source": "未",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 25355640,
+            "to": 25825890,
+            "source": "午",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 29039952,
+            "to": 29221758,
+            "source": "巳",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 32660790,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 36345102,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 40268994,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "巳",
+            "actual": "辰"
+          }
+        ]
+      },
+      {
+        "k": 11,
+        "delta": [
+          256935,
+          212739,
+          -32961,
+          -271089,
+          -216141,
+          49587,
+          256707,
+          213543,
+          -31737,
+          -271317,
+          -216885,
+          50619
+        ],
+        "mismatch": 2080260,
+        "percent": 4.74610377610316,
+        "ancientDegrees": 17.3355,
+        "maxBoundaryDegree": 2.260975,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 256935,
+            "source": "丑",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 3439836,
+            "to": 3652575,
+            "source": "子",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 7092411,
+            "to": 7125372,
+            "source": "子",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 10777947,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 14701611,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 18520740,
+            "to": 18570327,
+            "source": "申",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 21916608,
+            "to": 22173315,
+            "source": "未",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 25355640,
+            "to": 25569183,
+            "source": "午",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 29008215,
+            "to": 29039952,
+            "source": "午",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 32692527,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 36616419,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 40435260,
+            "to": 40485879,
+            "source": "寅",
+            "expected": "卯",
+            "actual": "辰"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Siku Dou only",
+    "P": 3652575,
+    "Q": 43830900,
+    "source": [
+      {
+        "b": "丑",
+        "width": 296653
+      },
+      {
+        "b": "子",
+        "width": 307128
+      },
+      {
+        "b": "亥",
+        "width": 326972
+      },
+      {
+        "b": "戌",
+        "width": 322393
+      },
+      {
+        "b": "酉",
+        "width": 300249
+      },
+      {
+        "b": "申",
+        "width": 282989
+      },
+      {
+        "b": "未",
+        "width": 286586
+      },
+      {
+        "b": "午",
+        "width": 307026
+      },
+      {
+        "b": "巳",
+        "width": 326991
+      },
+      {
+        "b": "辰",
+        "width": 322455
+      },
+      {
+        "b": "卯",
+        "width": 300163
+      },
+      {
+        "b": "寅",
+        "width": 272970
+      }
+    ],
+    "rows": [
+      {
+        "k": 0,
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mismatch": 0,
+        "percent": 0,
+        "ancientDegrees": 0,
+        "maxBoundaryDegree": 0,
+        "pieces": []
+      },
+      {
+        "k": 1,
+        "delta": [
+          -92739,
+          32961,
+          271089,
+          216141,
+          -49587,
+          -256707,
+          -213543,
+          31737,
+          271317,
+          216885,
+          -50619,
+          -376935
+        ],
+        "mismatch": 2080260,
+        "percent": 4.74610377610316,
+        "ancientDegrees": 17.3355,
+        "maxBoundaryDegree": 3.141125,
+        "pieces": [
+          {
+            "from": 3559836,
+            "to": 3592797,
+            "source": "子",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 7245372,
+            "to": 7516461,
+            "source": "亥",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 11169036,
+            "to": 11385177,
+            "source": "戌",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 14988165,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "酉",
+            "actual": "申"
+          },
+          {
+            "from": 18384033,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 21823065,
+            "to": 22036608,
+            "source": "申",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 25475640,
+            "to": 25507377,
+            "source": "午",
+            "expected": "巳",
+            "actual": "午"
+          },
+          {
+            "from": 29159952,
+            "to": 29431269,
+            "source": "巳",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 33083844,
+            "to": 33300729,
+            "source": "辰",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 36902685,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 40178325,
+            "to": 40555260,
+            "source": "卯",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 43738161,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "丑",
+            "actual": "子"
+          }
+        ]
+      },
+      {
+        "k": 2,
+        "delta": [
+          -59778,
+          304050,
+          487230,
+          166554,
+          -306294,
+          -470250,
+          -181806,
+          303054,
+          488202,
+          166266,
+          -427554,
+          -469674
+        ],
+        "mismatch": 3830712,
+        "percent": 8.739752092701725,
+        "ancientDegrees": 31.9226,
+        "maxBoundaryDegree": 4.06835,
+        "pieces": [
+          {
+            "from": 3559836,
+            "to": 3863886,
+            "source": "子",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 7245372,
+            "to": 7732602,
+            "source": "亥",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 11169036,
+            "to": 11335590,
+            "source": "戌",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 14731458,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 18170490,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 21854802,
+            "to": 22036608,
+            "source": "申",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 25475640,
+            "to": 25778694,
+            "source": "午",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 29159952,
+            "to": 29648154,
+            "source": "巳",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 33083844,
+            "to": 33250110,
+            "source": "辰",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 36525750,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 40085586,
+            "to": 40555260,
+            "source": "卯",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 43771122,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "子",
+            "actual": "亥"
+          }
+        ]
+      },
+      {
+        "k": 3,
+        "delta": [
+          211311,
+          520191,
+          437643,
+          -90153,
+          -519837,
+          -438513,
+          89511,
+          519939,
+          437583,
+          -210669,
+          -520293,
+          -436713
+        ],
+        "mismatch": 4432356,
+        "percent": 10.11240015605429,
+        "ancientDegrees": 36.9363,
+        "maxBoundaryDegree": 4.335775,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 211311,
+            "source": "丑",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 3559836,
+            "to": 4080027,
+            "source": "子",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 7245372,
+            "to": 7683015,
+            "source": "亥",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 11078883,
+            "to": 11169036,
+            "source": "亥",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 14517915,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 18202227,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 22036608,
+            "to": 22126119,
+            "source": "未",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 25475640,
+            "to": 25995579,
+            "source": "午",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 29159952,
+            "to": 29597535,
+            "source": "巳",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 32873175,
+            "to": 33083844,
+            "source": "巳",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 36433011,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 40118547,
+            "to": 40555260,
+            "source": "卯",
+            "expected": "子",
+            "actual": "亥"
+          }
+        ]
+      },
+      {
+        "k": 4,
+        "delta": [
+          427452,
+          470604,
+          180936,
+          -303696,
+          -488100,
+          -167196,
+          306396,
+          469320,
+          60648,
+          -303408,
+          -487332,
+          -165624
+        ],
+        "mismatch": 3830712,
+        "percent": 8.739752092701725,
+        "ancientDegrees": 31.9226,
+        "maxBoundaryDegree": 4.0675,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 427452,
+            "source": "丑",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 3559836,
+            "to": 4030440,
+            "source": "子",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 7245372,
+            "to": 7426308,
+            "source": "亥",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 10865340,
+            "to": 11169036,
+            "source": "亥",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 14549652,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 18473544,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 22036608,
+            "to": 22343004,
+            "source": "未",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 25475640,
+            "to": 25944960,
+            "source": "午",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 29159952,
+            "to": 29220600,
+            "source": "巳",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 32780436,
+            "to": 33083844,
+            "source": "巳",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 36465972,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 40389636,
+            "to": 40555260,
+            "source": "卯",
+            "expected": "亥",
+            "actual": "戌"
+          }
+        ]
+      },
+      {
+        "k": 5,
+        "delta": [
+          377865,
+          213897,
+          -32607,
+          -271959,
+          -216783,
+          49689,
+          255777,
+          92385,
+          -32091,
+          -270447,
+          -216243,
+          50517
+        ],
+        "mismatch": 2080260,
+        "percent": 4.74610377610316,
+        "ancientDegrees": 17.3355,
+        "maxBoundaryDegree": 3.148875,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 377865,
+            "source": "丑",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 3559836,
+            "to": 3773733,
+            "source": "子",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 7212765,
+            "to": 7245372,
+            "source": "子",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 10897077,
+            "to": 11169036,
+            "source": "亥",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 14820969,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 18640740,
+            "to": 18690429,
+            "source": "申",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 22036608,
+            "to": 22292385,
+            "source": "未",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 25475640,
+            "to": 25568025,
+            "source": "午",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 29127861,
+            "to": 29159952,
+            "source": "午",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 32813397,
+            "to": 33083844,
+            "source": "巳",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 36737061,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 40555260,
+            "to": 40605777,
+            "source": "寅",
+            "expected": "酉",
+            "actual": "戌"
+          }
+        ]
+      },
+      {
+        "k": 6,
+        "delta": [
+          121158,
+          354,
+          -870,
+          -642,
+          102,
+          -930,
+          -121158,
+          -354,
+          870,
+          642,
+          -102,
+          930
+        ],
+        "mismatch": 248112,
+        "percent": 0.5660664052072854,
+        "ancientDegrees": 2.0676,
+        "maxBoundaryDegree": 1.00965,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 121158,
+            "source": "丑",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 3559836,
+            "to": 3560190,
+            "source": "子",
+            "expected": "午",
+            "actual": "未"
+          },
+          {
+            "from": 7244502,
+            "to": 7245372,
+            "source": "子",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 11168394,
+            "to": 11169036,
+            "source": "亥",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 15037752,
+            "to": 15037854,
+            "source": "酉",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 18639810,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 21915450,
+            "to": 22036608,
+            "source": "申",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 25475286,
+            "to": 25475640,
+            "source": "未",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 29159952,
+            "to": 29160822,
+            "source": "巳",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 33083844,
+            "to": 33084486,
+            "source": "辰",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 36953202,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "戌",
+            "actual": "酉"
+          },
+          {
+            "from": 40555260,
+            "to": 40556190,
+            "source": "寅",
+            "expected": "申",
+            "actual": "酉"
+          }
+        ]
+      },
+      {
+        "k": 7,
+        "delta": [
+          -92385,
+          32091,
+          270447,
+          216243,
+          -50517,
+          -377865,
+          -213897,
+          32607,
+          271959,
+          216783,
+          -49689,
+          -255777
+        ],
+        "mismatch": 2080260,
+        "percent": 4.74610377610316,
+        "ancientDegrees": 17.3355,
+        "maxBoundaryDegree": 3.148875,
+        "pieces": [
+          {
+            "from": 3559836,
+            "to": 3591927,
+            "source": "子",
+            "expected": "巳",
+            "actual": "午"
+          },
+          {
+            "from": 7245372,
+            "to": 7515819,
+            "source": "亥",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 11169036,
+            "to": 11385279,
+            "source": "戌",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 14987235,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 18262875,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 21822711,
+            "to": 22036608,
+            "source": "申",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 25475640,
+            "to": 25508247,
+            "source": "午",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 29159952,
+            "to": 29431911,
+            "source": "巳",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 33083844,
+            "to": 33300627,
+            "source": "辰",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 36903615,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "酉",
+            "actual": "申"
+          },
+          {
+            "from": 40299483,
+            "to": 40555260,
+            "source": "卯",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 43738515,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "未",
+            "actual": "午"
+          }
+        ]
+      },
+      {
+        "k": 8,
+        "delta": [
+          -60648,
+          303408,
+          487332,
+          165624,
+          -427452,
+          -470604,
+          -180936,
+          303696,
+          488100,
+          167196,
+          -306396,
+          -469320
+        ],
+        "mismatch": 3830712,
+        "percent": 8.739752092701725,
+        "ancientDegrees": 31.9226,
+        "maxBoundaryDegree": 4.0675,
+        "pieces": [
+          {
+            "from": 3559836,
+            "to": 3863244,
+            "source": "子",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 7245372,
+            "to": 7732704,
+            "source": "亥",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 11169036,
+            "to": 11334660,
+            "source": "戌",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 14610300,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 18170136,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 21855672,
+            "to": 22036608,
+            "source": "申",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 25475640,
+            "to": 25779336,
+            "source": "午",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 29159952,
+            "to": 29648052,
+            "source": "巳",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 33083844,
+            "to": 33251040,
+            "source": "辰",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 36646908,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 40085940,
+            "to": 40555260,
+            "source": "卯",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 43770252,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "午",
+            "actual": "巳"
+          }
+        ]
+      },
+      {
+        "k": 9,
+        "delta": [
+          210669,
+          520293,
+          436713,
+          -211311,
+          -520191,
+          -437643,
+          90153,
+          519837,
+          438513,
+          -89511,
+          -519939,
+          -437583
+        ],
+        "mismatch": 4432356,
+        "percent": 10.11240015605429,
+        "ancientDegrees": 36.9363,
+        "maxBoundaryDegree": 4.335775,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 210669,
+            "source": "丑",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 3559836,
+            "to": 4080129,
+            "source": "子",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 7245372,
+            "to": 7682085,
+            "source": "亥",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 10957725,
+            "to": 11169036,
+            "source": "亥",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 14517561,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 18203097,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 22036608,
+            "to": 22126761,
+            "source": "未",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 25475640,
+            "to": 25995477,
+            "source": "午",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 29159952,
+            "to": 29598465,
+            "source": "巳",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 32994333,
+            "to": 33083844,
+            "source": "巳",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 36433365,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 40117677,
+            "to": 40555260,
+            "source": "卯",
+            "expected": "午",
+            "actual": "巳"
+          }
+        ]
+      },
+      {
+        "k": 10,
+        "delta": [
+          427554,
+          469674,
+          59778,
+          -304050,
+          -487230,
+          -166554,
+          306294,
+          470250,
+          181806,
+          -303054,
+          -488202,
+          -166266
+        ],
+        "mismatch": 3830712,
+        "percent": 8.739752092701725,
+        "ancientDegrees": 31.9226,
+        "maxBoundaryDegree": 4.06835,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 427554,
+            "source": "丑",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 3559836,
+            "to": 4029510,
+            "source": "子",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 7245372,
+            "to": 7305150,
+            "source": "亥",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 10864986,
+            "to": 11169036,
+            "source": "亥",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 14550522,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 18474186,
+            "to": 18640740,
+            "source": "酉",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 22036608,
+            "to": 22342902,
+            "source": "未",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 25475640,
+            "to": 25945890,
+            "source": "午",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 29159952,
+            "to": 29341758,
+            "source": "巳",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 32780790,
+            "to": 33083844,
+            "source": "巳",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 36465102,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 40388994,
+            "to": 40555260,
+            "source": "卯",
+            "expected": "巳",
+            "actual": "辰"
+          }
+        ]
+      },
+      {
+        "k": 11,
+        "delta": [
+          376935,
+          92739,
+          -32961,
+          -271089,
+          -216141,
+          49587,
+          256707,
+          213543,
+          -31737,
+          -271317,
+          -216885,
+          50619
+        ],
+        "mismatch": 2080260,
+        "percent": 4.74610377610316,
+        "ancientDegrees": 17.3355,
+        "maxBoundaryDegree": 3.141125,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 376935,
+            "source": "丑",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 3559836,
+            "to": 3652575,
+            "source": "子",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 7212411,
+            "to": 7245372,
+            "source": "子",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 10897947,
+            "to": 11169036,
+            "source": "亥",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 14821611,
+            "to": 15037752,
+            "source": "戌",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 18640740,
+            "to": 18690327,
+            "source": "申",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 22036608,
+            "to": 22293315,
+            "source": "未",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 25475640,
+            "to": 25689183,
+            "source": "午",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 29128215,
+            "to": 29159952,
+            "source": "午",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 32812527,
+            "to": 33083844,
+            "source": "巳",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 36736419,
+            "to": 36953304,
+            "source": "辰",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 40555260,
+            "to": 40605879,
+            "source": "寅",
+            "expected": "卯",
+            "actual": "辰"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "uncertain image Nu reading sensitivity only",
+    "P": 3652575,
+    "Q": 43830900,
+    "source": [
+      {
+        "b": "丑",
+        "width": 276053
+      },
+      {
+        "b": "子",
+        "width": 317728
+      },
+      {
+        "b": "亥",
+        "width": 326972
+      },
+      {
+        "b": "戌",
+        "width": 322393
+      },
+      {
+        "b": "酉",
+        "width": 300249
+      },
+      {
+        "b": "申",
+        "width": 282989
+      },
+      {
+        "b": "未",
+        "width": 286586
+      },
+      {
+        "b": "午",
+        "width": 307026
+      },
+      {
+        "b": "巳",
+        "width": 326991
+      },
+      {
+        "b": "辰",
+        "width": 322455
+      },
+      {
+        "b": "卯",
+        "width": 300163
+      },
+      {
+        "b": "寅",
+        "width": 282970
+      }
+    ],
+    "rows": [
+      {
+        "k": 0,
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mismatch": 0,
+        "percent": 0,
+        "ancientDegrees": 0,
+        "maxBoundaryDegree": 0,
+        "pieces": []
+      },
+      {
+        "k": 1,
+        "delta": [
+          -339939,
+          160161,
+          271089,
+          216141,
+          -49587,
+          -256707,
+          -213543,
+          31737,
+          271317,
+          216885,
+          -50619,
+          -256935
+        ],
+        "mismatch": 2334660,
+        "percent": 5.326516224855068,
+        "ancientDegrees": 19.4555,
+        "maxBoundaryDegree": 2.832825,
+        "pieces": [
+          {
+            "from": 3312636,
+            "to": 3472797,
+            "source": "子",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 7125372,
+            "to": 7396461,
+            "source": "亥",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 11049036,
+            "to": 11265177,
+            "source": "戌",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 14868165,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "酉",
+            "actual": "申"
+          },
+          {
+            "from": 18264033,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 21703065,
+            "to": 21916608,
+            "source": "申",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 25355640,
+            "to": 25387377,
+            "source": "午",
+            "expected": "巳",
+            "actual": "午"
+          },
+          {
+            "from": 29039952,
+            "to": 29311269,
+            "source": "巳",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 32963844,
+            "to": 33180729,
+            "source": "辰",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 36782685,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 40178325,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 43490961,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "丑",
+            "actual": "子"
+          }
+        ]
+      },
+      {
+        "k": 2,
+        "delta": [
+          -179778,
+          431250,
+          487230,
+          166554,
+          -306294,
+          -470250,
+          -181806,
+          303054,
+          488202,
+          166266,
+          -307554,
+          -596874
+        ],
+        "mismatch": 4085112,
+        "percent": 9.320164541453632,
+        "ancientDegrees": 34.0426,
+        "maxBoundaryDegree": 4.97395,
+        "pieces": [
+          {
+            "from": 3312636,
+            "to": 3743886,
+            "source": "子",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 7125372,
+            "to": 7612602,
+            "source": "亥",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 11049036,
+            "to": 11215590,
+            "source": "戌",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 14611458,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 18050490,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 21734802,
+            "to": 21916608,
+            "source": "申",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 25355640,
+            "to": 25658694,
+            "source": "午",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 29039952,
+            "to": 29528154,
+            "source": "巳",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 32963844,
+            "to": 33130110,
+            "source": "辰",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 36525750,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 39838386,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 43651122,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "子",
+            "actual": "亥"
+          }
+        ]
+      },
+      {
+        "k": 3,
+        "delta": [
+          91311,
+          647391,
+          437643,
+          -90153,
+          -519837,
+          -438513,
+          89511,
+          519939,
+          437583,
+          -90669,
+          -647493,
+          -436713
+        ],
+        "mismatch": 4446756,
+        "percent": 10.145253690889303,
+        "ancientDegrees": 37.0563,
+        "maxBoundaryDegree": 5.395775,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 91311,
+            "source": "丑",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 3312636,
+            "to": 3960027,
+            "source": "子",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 7125372,
+            "to": 7563015,
+            "source": "亥",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 10958883,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 14397915,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 18082227,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 21916608,
+            "to": 22006119,
+            "source": "未",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 25355640,
+            "to": 25875579,
+            "source": "午",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 29039952,
+            "to": 29477535,
+            "source": "巳",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 32873175,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 36185811,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 39998547,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "子",
+            "actual": "亥"
+          }
+        ]
+      },
+      {
+        "k": 4,
+        "delta": [
+          307452,
+          597804,
+          180936,
+          -303696,
+          -488100,
+          -167196,
+          306396,
+          469320,
+          180648,
+          -430608,
+          -487332,
+          -165624
+        ],
+        "mismatch": 4085112,
+        "percent": 9.320164541453632,
+        "ancientDegrees": 34.0426,
+        "maxBoundaryDegree": 4.9817,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 307452,
+            "source": "丑",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 3312636,
+            "to": 3910440,
+            "source": "子",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 7125372,
+            "to": 7306308,
+            "source": "亥",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 10745340,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 14429652,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 18353544,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 21916608,
+            "to": 22223004,
+            "source": "未",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 25355640,
+            "to": 25824960,
+            "source": "午",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 29039952,
+            "to": 29220600,
+            "source": "巳",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 32533236,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 36345972,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 40269636,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "亥",
+            "actual": "戌"
+          }
+        ]
+      },
+      {
+        "k": 5,
+        "delta": [
+          257865,
+          341097,
+          -32607,
+          -271959,
+          -216783,
+          49689,
+          255777,
+          212385,
+          -159291,
+          -270447,
+          -216243,
+          50517
+        ],
+        "mismatch": 2334660,
+        "percent": 5.326516224855068,
+        "ancientDegrees": 19.4555,
+        "maxBoundaryDegree": 2.842475,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 257865,
+            "source": "丑",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 3312636,
+            "to": 3653733,
+            "source": "子",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 7092765,
+            "to": 7125372,
+            "source": "子",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 10777077,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 14700969,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 18520740,
+            "to": 18570429,
+            "source": "申",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 21916608,
+            "to": 22172385,
+            "source": "未",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 25355640,
+            "to": 25568025,
+            "source": "午",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 28880661,
+            "to": 29039952,
+            "source": "午",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 32693397,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 36617061,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 40435260,
+            "to": 40485777,
+            "source": "寅",
+            "expected": "酉",
+            "actual": "戌"
+          }
+        ]
+      },
+      {
+        "k": 6,
+        "delta": [
+          1158,
+          127554,
+          -870,
+          -642,
+          102,
+          -930,
+          -1158,
+          -127554,
+          870,
+          642,
+          -102,
+          930
+        ],
+        "mismatch": 262512,
+        "percent": 0.598919940042299,
+        "ancientDegrees": 2.1876,
+        "maxBoundaryDegree": 1.06295,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 1158,
+            "source": "丑",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 3312636,
+            "to": 3440190,
+            "source": "子",
+            "expected": "午",
+            "actual": "未"
+          },
+          {
+            "from": 7124502,
+            "to": 7125372,
+            "source": "子",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 11048394,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 14917752,
+            "to": 14917854,
+            "source": "酉",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 18519810,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 21915450,
+            "to": 21916608,
+            "source": "申",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 25228086,
+            "to": 25355640,
+            "source": "未",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 29039952,
+            "to": 29040822,
+            "source": "巳",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 32963844,
+            "to": 32964486,
+            "source": "辰",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 36833202,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "戌",
+            "actual": "酉"
+          },
+          {
+            "from": 40435260,
+            "to": 40436190,
+            "source": "寅",
+            "expected": "申",
+            "actual": "酉"
+          }
+        ]
+      },
+      {
+        "k": 7,
+        "delta": [
+          -212385,
+          159291,
+          270447,
+          216243,
+          -50517,
+          -257865,
+          -341097,
+          32607,
+          271959,
+          216783,
+          -49689,
+          -255777
+        ],
+        "mismatch": 2334660,
+        "percent": 5.326516224855068,
+        "ancientDegrees": 19.4555,
+        "maxBoundaryDegree": 2.842475,
+        "pieces": [
+          {
+            "from": 3312636,
+            "to": 3471927,
+            "source": "子",
+            "expected": "巳",
+            "actual": "午"
+          },
+          {
+            "from": 7125372,
+            "to": 7395819,
+            "source": "亥",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 11049036,
+            "to": 11265279,
+            "source": "戌",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 14867235,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "卯",
+            "actual": "寅"
+          },
+          {
+            "from": 18262875,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 21575511,
+            "to": 21916608,
+            "source": "申",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 25355640,
+            "to": 25388247,
+            "source": "午",
+            "expected": "亥",
+            "actual": "子"
+          },
+          {
+            "from": 29039952,
+            "to": 29311911,
+            "source": "巳",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 32963844,
+            "to": 33180627,
+            "source": "辰",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 36783615,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "酉",
+            "actual": "申"
+          },
+          {
+            "from": 40179483,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 43618515,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "未",
+            "actual": "午"
+          }
+        ]
+      },
+      {
+        "k": 8,
+        "delta": [
+          -180648,
+          430608,
+          487332,
+          165624,
+          -307452,
+          -597804,
+          -180936,
+          303696,
+          488100,
+          167196,
+          -306396,
+          -469320
+        ],
+        "mismatch": 4085112,
+        "percent": 9.320164541453632,
+        "ancientDegrees": 34.0426,
+        "maxBoundaryDegree": 4.9817,
+        "pieces": [
+          {
+            "from": 3312636,
+            "to": 3743244,
+            "source": "子",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 7125372,
+            "to": 7612704,
+            "source": "亥",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 11049036,
+            "to": 11214660,
+            "source": "戌",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 14610300,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 17922936,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 21735672,
+            "to": 21916608,
+            "source": "申",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 25355640,
+            "to": 25659336,
+            "source": "午",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 29039952,
+            "to": 29528052,
+            "source": "巳",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 32963844,
+            "to": 33131040,
+            "source": "辰",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 36526908,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 39965940,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 43650252,
+            "to": 43830900,
+            "source": "寅",
+            "expected": "午",
+            "actual": "巳"
+          }
+        ]
+      },
+      {
+        "k": 9,
+        "delta": [
+          90669,
+          647493,
+          436713,
+          -91311,
+          -647391,
+          -437643,
+          90153,
+          519837,
+          438513,
+          -89511,
+          -519939,
+          -437583
+        ],
+        "mismatch": 4446756,
+        "percent": 10.145253690889303,
+        "ancientDegrees": 37.0563,
+        "maxBoundaryDegree": 5.395775,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 90669,
+            "source": "丑",
+            "expected": "辰",
+            "actual": "巳"
+          },
+          {
+            "from": 3312636,
+            "to": 3960129,
+            "source": "子",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 7125372,
+            "to": 7562085,
+            "source": "亥",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 10957725,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "寅",
+            "actual": "丑"
+          },
+          {
+            "from": 14270361,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 18083097,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 21916608,
+            "to": 22006761,
+            "source": "未",
+            "expected": "戌",
+            "actual": "亥"
+          },
+          {
+            "from": 25355640,
+            "to": 25875477,
+            "source": "午",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 29039952,
+            "to": 29478465,
+            "source": "巳",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 32874333,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "申",
+            "actual": "未"
+          },
+          {
+            "from": 36313365,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 39997677,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "午",
+            "actual": "巳"
+          }
+        ]
+      },
+      {
+        "k": 10,
+        "delta": [
+          307554,
+          596874,
+          179778,
+          -431250,
+          -487230,
+          -166554,
+          306294,
+          470250,
+          181806,
+          -303054,
+          -488202,
+          -166266
+        ],
+        "mismatch": 4085112,
+        "percent": 9.320164541453632,
+        "ancientDegrees": 34.0426,
+        "maxBoundaryDegree": 4.97395,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 307554,
+            "source": "丑",
+            "expected": "卯",
+            "actual": "辰"
+          },
+          {
+            "from": 3312636,
+            "to": 3909510,
+            "source": "子",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 7125372,
+            "to": 7305150,
+            "source": "亥",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 10617786,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 14430522,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 18354186,
+            "to": 18520740,
+            "source": "酉",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 21916608,
+            "to": 22222902,
+            "source": "未",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 25355640,
+            "to": 25825890,
+            "source": "午",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 29039952,
+            "to": 29221758,
+            "source": "巳",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 32660790,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 36345102,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 40268994,
+            "to": 40435260,
+            "source": "卯",
+            "expected": "巳",
+            "actual": "辰"
+          }
+        ]
+      },
+      {
+        "k": 11,
+        "delta": [
+          256935,
+          339939,
+          -160161,
+          -271089,
+          -216141,
+          49587,
+          256707,
+          213543,
+          -31737,
+          -271317,
+          -216885,
+          50619
+        ],
+        "mismatch": 2334660,
+        "percent": 5.326516224855068,
+        "ancientDegrees": 19.4555,
+        "maxBoundaryDegree": 2.832825,
+        "pieces": [
+          {
+            "from": 0,
+            "to": 256935,
+            "source": "丑",
+            "expected": "寅",
+            "actual": "卯"
+          },
+          {
+            "from": 3312636,
+            "to": 3652575,
+            "source": "子",
+            "expected": "丑",
+            "actual": "寅"
+          },
+          {
+            "from": 6965211,
+            "to": 7125372,
+            "source": "子",
+            "expected": "丑",
+            "actual": "子"
+          },
+          {
+            "from": 10777947,
+            "to": 11049036,
+            "source": "亥",
+            "expected": "子",
+            "actual": "亥"
+          },
+          {
+            "from": 14701611,
+            "to": 14917752,
+            "source": "戌",
+            "expected": "亥",
+            "actual": "戌"
+          },
+          {
+            "from": 18520740,
+            "to": 18570327,
+            "source": "申",
+            "expected": "酉",
+            "actual": "戌"
+          },
+          {
+            "from": 21916608,
+            "to": 22173315,
+            "source": "未",
+            "expected": "申",
+            "actual": "酉"
+          },
+          {
+            "from": 25355640,
+            "to": 25569183,
+            "source": "午",
+            "expected": "未",
+            "actual": "申"
+          },
+          {
+            "from": 29008215,
+            "to": 29039952,
+            "source": "午",
+            "expected": "未",
+            "actual": "午"
+          },
+          {
+            "from": 32692527,
+            "to": 32963844,
+            "source": "巳",
+            "expected": "午",
+            "actual": "巳"
+          },
+          {
+            "from": 36616419,
+            "to": 36833304,
+            "source": "辰",
+            "expected": "巳",
+            "actual": "辰"
+          },
+          {
+            "from": 40435260,
+            "to": 40485879,
+            "source": "寅",
+            "expected": "卯",
+            "actual": "辰"
+          }
+        ]
+      }
+    ]
+  }
+]
