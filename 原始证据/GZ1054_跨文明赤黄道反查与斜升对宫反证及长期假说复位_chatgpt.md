@@ -1,0 +1,8 @@
+# GZ1054_跨文明赤黄道反查与斜升对宫反证及长期假说复位 原证
+前驱8e8a9ad73f868de9a7472947d17cf72ac1e31c3e CI48362780281 success；固定树853841752e9bb75bb741bb906099731e45059c8a 15823项未截断，定向路径查重非全仓全文。用户本轮询问赤道转换、汉白马寺、印度阿拉伯、希腊算法是否被放弃；回读GZ1021 263071321e33491f26e5112185779a739f9f2937、GZ1022 5dc7c5e264de2299aa7e4d8c4e903a6c11a40c87、GZ1023 81949887f809ad7e797703dc412eea8823dd334a、GZ1026 655a4fe9036afa3bd1b94dcf4ccf7222e2641af4、历推71 b4901b25b5ebb3a335c41240accf12479af5fa17；P481L8F2ba 实跑摘要3f0981d10c161188bfa69eed8e624eefdf948615仅统计非逐事件完整输入，本轮不重跑宣明/戊寅。GZ1053既有门控结论保留，真实隋唐地方日食独立验收继续BLOCKED，不以另一历法的84事件统计冒原生验收。
+1. 王广超《明清日曆十二宮（次）計算之轉變》https://www2.kansai-u.ac.jp/shkky/wakumon/no-37/03WANGGC.pdf L18–21，印32零基1实际截图turn706890view2。观天历赤道等分后经赤经圈投影至黄道；授时后续。属独立学者分析，非白马寺传播证明；本文早期巴比伦年代说不作为本次结论。
+2. Zieme 2023 https://journals.sagepub.com/doi/full/10.1177/00218286221140848 L109–110/132–151 (turn706890view1)：Almagest I.14–16及II.7–8弦表、赤纬与赤/斜升度、十度格与十北纬，希腊及现存阿语译本数据极近，而Gerard部分表重新计算，且纬度/最长日长双输入差异可判程序；实际读现代论文非托勒密原刻。
+3. 《太阳悉檀多》Burgess译 https://www.swaveda.com/texts/surya-siddhanta/3/ L317–365 (turn817629view1)，3.43–45兰卡升时1670/1795/1935及地方差，3.46–47宫内比例与扣除，3.49中天点，译者承认部分释译；复用P370不重复原表内插实算。
+4. al-Battani《Zij》升度反查 https://www.islam.museum/en/concept/zij-sabi-degree-from-risings-taqwis-al-matali/ L154–164 (turn706890view0)，馆方据Nallino版p45的英译/转述：按正球或地方升度表反查，1度/10度步长线性内插，从升度还原黄道度，区分升起和中天。https://www.islam.museum/en/invention/battani-sign-ascension-quadrants/ (turn706890search1) 第55章，天球象限间升度与星命推限接口，MPI学术条目 https://ismi.mpiwg-berlin.mpg.de/biography/Battani_BEA.htm (turn706890search6) 指向Zij55；尚未目读阿文原版/原始表行，不能冒称原生数表复装。
+5. 白马寺：复用GZ1021的《后汉书》楚王英65年诏书及《洛阳伽蓝记》后出建寺叙事；汉代官方支持佛教交流为候选，传统68年不等同期原证，未见汉代寺内传黄道历算直接证据。贾逵/耿寿昌前后黄道先例竞争保留；北齐佛经梵名与唐九执是更具体证据，不能反推首次输入年代。阿拉伯中世纪技术不能直接倒推东汉传播。 
+新实验只验证连续β=0条件的坐标不变量与反查类型错误；不重复GZ1022宫循环共轭或P370线性插值。
