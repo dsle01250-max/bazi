@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "batch": "SJ-V03-C",
+  "date": "2026-12-09",
+  "signed_by": "Codex",
+  "base_commit": "4e137196e947c425e516c0627ffc7c1d49b0591a",
+  "observed_upstream_commit": "a3f781cf612954b25261bc91f30c76833bcdfeae",
+  "read_scope": {
+    "start": "ms-29fc7660:p079:R 無依卦第四十七",
+    "end": "ms-29fc7660:p082:R before 龍德卦第四十九",
+    "chapters_read": 2,
+    "pdf_pages_touched_in_continuous_span": 4,
+    "continuous_chapters_cumulative": 48,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative": 75,
+    "pdf_pages_exhaustively_collated": 0,
+    "next": "p082:R 龍德卦；先判太歲發用是改選初傳還是判名"
+  },
+  "sections": [
+    {"id":"V03-47","title":"無依卦","ms":"p079:R–p081:R","role":"返吟辨有克與無克，另排兩八專日；有克例沿盤而無克例三傳分址"},
+    {"id":"V03-48","title":"帷簿不修","ms":"p081:R–p082:R","role":"八專日辰同址；無克剛順柔逆數三；中末同取日辰上神"}
+  ],
+  "references": {
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "frozen":"实验/历推GZ279_实际输出_chatgpt.json",
+    "parallel":"书籍/景祐六壬神定经/十卷影本_codex/typed-pages/p012.txt",
+    "later_bazhuan":"https://www.shidianguji.com/zh/book/SK1599/chapter/1k1lqkrmpy23p",
+    "later_scope":"卷三与《六壬大全》〈八專課〉的课名适用条件对照，不作卷三第二版本"
+  },
+  "stem_seats":{"甲":"寅","乙":"辰","丙":"巳","丁":"未","戊":"巳","己":"未","庚":"申","辛":"戌","壬":"亥","癸":"丑"},
+  "fanyin_no_direct_list":["辛未","丁未","辛丑","丁丑","己丑","己未"],
+  "overlap_bazhuan":["丁未","己未"],
+  "bazhuan_day_list":["癸丑","甲寅","丁未","己未","庚申"],
+  "native_cases":[
+    {"id":"V03-47-A","day":"辛未","offset":6,"hour":null,"general":null,"rule":"返吟無克","address":"亥","observed_passes":"巳丑辰","location":"p080:R 以未沖亥……太乙為用"},
+    {"id":"V03-47-B","day":"辛丑","offset":6,"hour":null,"general":null,"rule":"返吟無克","address":"巳","observed_passes":"亥未辰","location":"p080:R 以丑沖巳……登明為用"},
+    {"id":"V03-47-C","day":"丁卯","offset":6,"hour":"巳","general":"亥","rule":"返吟有克","lessons":["丑丁","未丑","酉卯","卯酉"],"observed_passes":"卯酉卯","location":"p080:L–p081:R 正月丁卯日巳時，下克上"},
+    {"id":"V03-48-A","day":"甲寅","offset":9,"hour":"寅","general":"亥","rule":"八專無克","lessons":["亥甲","申亥","亥寅","申亥"],"observed_passes":"丑亥亥","officers":["天乙","太陰","太陰"],"location":"p081:L–p082:R 正月甲寅日寅時，順數三辰，中末二傳重在日辰上"}
+  ],
+  "witnesses":[
+    {"file":"witness-p080-fanyin.jpg","page":80,"dpi":170,"box_px":null,"sha256":"d1c13f44a585ce448a7a07c8016b2dc77db84f8a2bca4b27925bc14291dfda5d","source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"},
+    {"file":"witness-p082-bazhuan.jpg","page":82,"dpi":170,"box_px":[1190,15,660,1390],"sha256":"286a960a4240e85241e9dc94c3d35e4454db3e66fd7141b08d4eb999f065fd98","source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"}
+  ]
+}

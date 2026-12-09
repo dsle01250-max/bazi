@@ -1,0 +1,124 @@
+{
+  "scope": "Four manuscript examples, with two labeled overlap inferences; no complete table rerun.",
+  "native_cases": [
+    {
+      "id": "V03-47-A",
+      "day": "辛未",
+      "mode_from_text": "返吟無克",
+      "lessons": [
+        "辰辛",
+        "戌辰",
+        "丑未",
+        "未丑"
+      ],
+      "lower_over_upper": [],
+      "upper_over_lower": [],
+      "replayed_passes": "巳丑辰",
+      "source_passes": "巳丑辰",
+      "ordinary_iteration": "巳亥巳",
+      "frozen_kind": "反吟无克",
+      "frozen_passes": "巳丑辰",
+      "ground_address": "亥",
+      "wrong_halfturn_anchor_initial": "未",
+      "direct_horse_initial": "巳"
+    },
+    {
+      "id": "V03-47-B",
+      "day": "辛丑",
+      "mode_from_text": "返吟無克",
+      "lessons": [
+        "辰辛",
+        "戌辰",
+        "未丑",
+        "丑未"
+      ],
+      "lower_over_upper": [],
+      "upper_over_lower": [],
+      "replayed_passes": "亥未辰",
+      "source_passes": "亥未辰",
+      "ordinary_iteration": "亥巳亥",
+      "frozen_kind": "反吟无克",
+      "frozen_passes": "亥未辰",
+      "ground_address": "巳",
+      "wrong_halfturn_anchor_initial": "丑",
+      "direct_horse_initial": "亥"
+    },
+    {
+      "id": "V03-47-C",
+      "day": "丁卯",
+      "mode_from_text": "返吟有克",
+      "lessons": [
+        "丑丁",
+        "未丑",
+        "酉卯",
+        "卯酉"
+      ],
+      "lower_over_upper": [
+        "卯"
+      ],
+      "upper_over_lower": [
+        "酉"
+      ],
+      "replayed_passes": "卯酉卯",
+      "source_passes": "卯酉卯",
+      "ordinary_iteration": "卯酉卯",
+      "frozen_kind": "反吟有克",
+      "frozen_passes": "卯酉卯"
+    },
+    {
+      "id": "V03-48-A",
+      "day": "甲寅",
+      "mode_from_text": "八專無克",
+      "lessons": [
+        "亥甲",
+        "申亥",
+        "亥寅",
+        "申亥"
+      ],
+      "lower_over_upper": [],
+      "upper_over_lower": [],
+      "replayed_passes": "丑亥亥",
+      "source_passes": "丑亥亥",
+      "ordinary_iteration": "丑戌未",
+      "frozen_kind": "八专",
+      "frozen_passes": "丑亥亥",
+      "inclusive_count_start": "亥",
+      "exclusive_count_initial_negative": "寅",
+      "terminal_equals_initial_negative": "丑亥丑",
+      "attested_officers": [
+        "天乙",
+        "太陰",
+        "太陰"
+      ],
+      "meets_later_name_condition": false
+    }
+  ],
+  "fanyin_no_direct_list_checked": [
+    "辛未",
+    "丁未",
+    "辛丑",
+    "丁丑",
+    "己丑",
+    "己未"
+  ],
+  "overlaps_without_independent_passes": [
+    {
+      "day": "丁未",
+      "native_label": "八專",
+      "frozen_kind": "反吟无克",
+      "yin_count_start": "未",
+      "bazhuan_inferred_passes": "巳丑丑",
+      "well_countermodel_passes": "巳丑丑",
+      "native_passes_not_attested": true
+    },
+    {
+      "day": "己未",
+      "native_label": "八專",
+      "frozen_kind": "反吟无克",
+      "yin_count_start": "未",
+      "bazhuan_inferred_passes": "巳丑丑",
+      "well_countermodel_passes": "巳丑丑",
+      "native_passes_not_attested": true
+    }
+  ]
+}
