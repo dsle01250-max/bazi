@@ -1,0 +1,773 @@
+{
+  "checks": {
+    "oneDayLoss": true,
+    "dayNightResolves": true,
+    "weekWithoutHalf": true,
+    "weekHalf": true,
+    "weekReconstruction": true,
+    "dayLordWithoutHalf": true,
+    "dayLordWithHalf": true,
+    "nightOffset": true,
+    "dayOffset": true,
+    "equinox": true,
+    "nonEquinox": true
+  },
+  "projections": [
+    {
+      "keys": [
+        "q",
+        "p"
+      ],
+      "distinct": 20,
+      "hist": {
+        "1": 16,
+        "2": 4
+      }
+    },
+    {
+      "keys": [
+        "b",
+        "q",
+        "p"
+      ],
+      "distinct": 24,
+      "hist": {
+        "1": 24
+      }
+    },
+    {
+      "keys": [
+        "q",
+        "p"
+      ],
+      "distinct": 28,
+      "hist": {
+        "6": 28
+      }
+    },
+    {
+      "keys": [
+        "b",
+        "q",
+        "p"
+      ],
+      "distinct": 56,
+      "hist": {
+        "3": 56
+      }
+    },
+    {
+      "keys": [
+        "b",
+        "q",
+        "r",
+        "p"
+      ],
+      "distinct": 168,
+      "hist": {
+        "1": 168
+      }
+    },
+    {
+      "keys": [
+        "a",
+        "q",
+        "p"
+      ],
+      "distinct": 140,
+      "hist": {
+        "1": 112,
+        "2": 28
+      }
+    },
+    {
+      "keys": [
+        "a",
+        "b",
+        "q",
+        "p"
+      ],
+      "distinct": 168,
+      "hist": {
+        "1": 168
+      }
+    }
+  ],
+  "timing": [
+    {
+      "D": 8,
+      "hourAgreement": 3,
+      "planetAgreement": 3,
+      "seasonAgreement": 9,
+      "jointAgreement": 3,
+      "samples": [
+        {
+          "x": 0.5,
+          "e": 0,
+          "h": 0,
+          "equal": "日",
+          "unequal": "日",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 1.5,
+          "e": 1,
+          "h": 2,
+          "equal": "金",
+          "unequal": "水",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 2.5,
+          "e": 2,
+          "h": 3,
+          "equal": "水",
+          "unequal": "月",
+          "qEqual": 0,
+          "qUnequal": 1
+        },
+        {
+          "x": 3.5,
+          "e": 3,
+          "h": 5,
+          "equal": "月",
+          "unequal": "木",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 4.5,
+          "e": 4,
+          "h": 6,
+          "equal": "土",
+          "unequal": "火",
+          "qEqual": 1,
+          "qUnequal": 2
+        },
+        {
+          "x": 5.5,
+          "e": 5,
+          "h": 8,
+          "equal": "木",
+          "unequal": "金",
+          "qEqual": 1,
+          "qUnequal": 2
+        },
+        {
+          "x": 6.5,
+          "e": 6,
+          "h": 9,
+          "equal": "火",
+          "unequal": "水",
+          "qEqual": 2,
+          "qUnequal": 3
+        },
+        {
+          "x": 7.5,
+          "e": 7,
+          "h": 11,
+          "equal": "日",
+          "unequal": "土",
+          "qEqual": 2,
+          "qUnequal": 3
+        },
+        {
+          "x": 8.5,
+          "e": 8,
+          "h": 12,
+          "equal": "金",
+          "unequal": "木",
+          "qEqual": 2,
+          "qUnequal": 0
+        },
+        {
+          "x": 9.5,
+          "e": 9,
+          "h": 13,
+          "equal": "水",
+          "unequal": "火",
+          "qEqual": 3,
+          "qUnequal": 0
+        },
+        {
+          "x": 10.5,
+          "e": 10,
+          "h": 13,
+          "equal": "月",
+          "unequal": "火",
+          "qEqual": 3,
+          "qUnequal": 0
+        },
+        {
+          "x": 11.5,
+          "e": 11,
+          "h": 14,
+          "equal": "土",
+          "unequal": "日",
+          "qEqual": 3,
+          "qUnequal": 0
+        },
+        {
+          "x": 12.5,
+          "e": 12,
+          "h": 15,
+          "equal": "木",
+          "unequal": "金",
+          "qEqual": 0,
+          "qUnequal": 1
+        },
+        {
+          "x": 13.5,
+          "e": 13,
+          "h": 16,
+          "equal": "火",
+          "unequal": "水",
+          "qEqual": 0,
+          "qUnequal": 1
+        },
+        {
+          "x": 14.5,
+          "e": 14,
+          "h": 16,
+          "equal": "日",
+          "unequal": "水",
+          "qEqual": 0,
+          "qUnequal": 1
+        },
+        {
+          "x": 15.5,
+          "e": 15,
+          "h": 17,
+          "equal": "金",
+          "unequal": "月",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 16.5,
+          "e": 16,
+          "h": 18,
+          "equal": "水",
+          "unequal": "土",
+          "qEqual": 1,
+          "qUnequal": 2
+        },
+        {
+          "x": 17.5,
+          "e": 17,
+          "h": 19,
+          "equal": "月",
+          "unequal": "木",
+          "qEqual": 1,
+          "qUnequal": 2
+        },
+        {
+          "x": 18.5,
+          "e": 18,
+          "h": 19,
+          "equal": "土",
+          "unequal": "木",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 19.5,
+          "e": 19,
+          "h": 20,
+          "equal": "木",
+          "unequal": "火",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 20.5,
+          "e": 20,
+          "h": 21,
+          "equal": "火",
+          "unequal": "日",
+          "qEqual": 2,
+          "qUnequal": 3
+        },
+        {
+          "x": 21.5,
+          "e": 21,
+          "h": 22,
+          "equal": "日",
+          "unequal": "金",
+          "qEqual": 3,
+          "qUnequal": 3
+        },
+        {
+          "x": 22.5,
+          "e": 22,
+          "h": 22,
+          "equal": "金",
+          "unequal": "金",
+          "qEqual": 3,
+          "qUnequal": 3
+        },
+        {
+          "x": 23.5,
+          "e": 23,
+          "h": 23,
+          "equal": "水",
+          "unequal": "水",
+          "qEqual": 3,
+          "qUnequal": 3
+        }
+      ]
+    },
+    {
+      "D": 12,
+      "hourAgreement": 24,
+      "planetAgreement": 24,
+      "seasonAgreement": 24,
+      "jointAgreement": 24,
+      "samples": [
+        {
+          "x": 0.5,
+          "e": 0,
+          "h": 0,
+          "equal": "日",
+          "unequal": "日",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 1.5,
+          "e": 1,
+          "h": 1,
+          "equal": "金",
+          "unequal": "金",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 2.5,
+          "e": 2,
+          "h": 2,
+          "equal": "水",
+          "unequal": "水",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 3.5,
+          "e": 3,
+          "h": 3,
+          "equal": "月",
+          "unequal": "月",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 4.5,
+          "e": 4,
+          "h": 4,
+          "equal": "土",
+          "unequal": "土",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 5.5,
+          "e": 5,
+          "h": 5,
+          "equal": "木",
+          "unequal": "木",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 6.5,
+          "e": 6,
+          "h": 6,
+          "equal": "火",
+          "unequal": "火",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 7.5,
+          "e": 7,
+          "h": 7,
+          "equal": "日",
+          "unequal": "日",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 8.5,
+          "e": 8,
+          "h": 8,
+          "equal": "金",
+          "unequal": "金",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 9.5,
+          "e": 9,
+          "h": 9,
+          "equal": "水",
+          "unequal": "水",
+          "qEqual": 3,
+          "qUnequal": 3
+        },
+        {
+          "x": 10.5,
+          "e": 10,
+          "h": 10,
+          "equal": "月",
+          "unequal": "月",
+          "qEqual": 3,
+          "qUnequal": 3
+        },
+        {
+          "x": 11.5,
+          "e": 11,
+          "h": 11,
+          "equal": "土",
+          "unequal": "土",
+          "qEqual": 3,
+          "qUnequal": 3
+        },
+        {
+          "x": 12.5,
+          "e": 12,
+          "h": 12,
+          "equal": "木",
+          "unequal": "木",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 13.5,
+          "e": 13,
+          "h": 13,
+          "equal": "火",
+          "unequal": "火",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 14.5,
+          "e": 14,
+          "h": 14,
+          "equal": "日",
+          "unequal": "日",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 15.5,
+          "e": 15,
+          "h": 15,
+          "equal": "金",
+          "unequal": "金",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 16.5,
+          "e": 16,
+          "h": 16,
+          "equal": "水",
+          "unequal": "水",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 17.5,
+          "e": 17,
+          "h": 17,
+          "equal": "月",
+          "unequal": "月",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 18.5,
+          "e": 18,
+          "h": 18,
+          "equal": "土",
+          "unequal": "土",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 19.5,
+          "e": 19,
+          "h": 19,
+          "equal": "木",
+          "unequal": "木",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 20.5,
+          "e": 20,
+          "h": 20,
+          "equal": "火",
+          "unequal": "火",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 21.5,
+          "e": 21,
+          "h": 21,
+          "equal": "日",
+          "unequal": "日",
+          "qEqual": 3,
+          "qUnequal": 3
+        },
+        {
+          "x": 22.5,
+          "e": 22,
+          "h": 22,
+          "equal": "金",
+          "unequal": "金",
+          "qEqual": 3,
+          "qUnequal": 3
+        },
+        {
+          "x": 23.5,
+          "e": 23,
+          "h": 23,
+          "equal": "水",
+          "unequal": "水",
+          "qEqual": 3,
+          "qUnequal": 3
+        }
+      ]
+    },
+    {
+      "D": 16,
+      "hourAgreement": 3,
+      "planetAgreement": 3,
+      "seasonAgreement": 9,
+      "jointAgreement": 3,
+      "samples": [
+        {
+          "x": 0.5,
+          "e": 0,
+          "h": 0,
+          "equal": "日",
+          "unequal": "日",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 1.5,
+          "e": 1,
+          "h": 1,
+          "equal": "金",
+          "unequal": "金",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 2.5,
+          "e": 2,
+          "h": 1,
+          "equal": "水",
+          "unequal": "金",
+          "qEqual": 0,
+          "qUnequal": 0
+        },
+        {
+          "x": 3.5,
+          "e": 3,
+          "h": 2,
+          "equal": "月",
+          "unequal": "水",
+          "qEqual": 1,
+          "qUnequal": 0
+        },
+        {
+          "x": 4.5,
+          "e": 4,
+          "h": 3,
+          "equal": "土",
+          "unequal": "月",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 5.5,
+          "e": 5,
+          "h": 4,
+          "equal": "木",
+          "unequal": "土",
+          "qEqual": 1,
+          "qUnequal": 1
+        },
+        {
+          "x": 6.5,
+          "e": 6,
+          "h": 4,
+          "equal": "火",
+          "unequal": "土",
+          "qEqual": 2,
+          "qUnequal": 1
+        },
+        {
+          "x": 7.5,
+          "e": 7,
+          "h": 5,
+          "equal": "日",
+          "unequal": "木",
+          "qEqual": 2,
+          "qUnequal": 1
+        },
+        {
+          "x": 8.5,
+          "e": 8,
+          "h": 6,
+          "equal": "金",
+          "unequal": "火",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 9.5,
+          "e": 9,
+          "h": 7,
+          "equal": "水",
+          "unequal": "日",
+          "qEqual": 3,
+          "qUnequal": 2
+        },
+        {
+          "x": 10.5,
+          "e": 10,
+          "h": 7,
+          "equal": "月",
+          "unequal": "日",
+          "qEqual": 3,
+          "qUnequal": 2
+        },
+        {
+          "x": 11.5,
+          "e": 11,
+          "h": 8,
+          "equal": "土",
+          "unequal": "金",
+          "qEqual": 3,
+          "qUnequal": 2
+        },
+        {
+          "x": 12.5,
+          "e": 12,
+          "h": 9,
+          "equal": "木",
+          "unequal": "水",
+          "qEqual": 0,
+          "qUnequal": 3
+        },
+        {
+          "x": 13.5,
+          "e": 13,
+          "h": 10,
+          "equal": "火",
+          "unequal": "月",
+          "qEqual": 0,
+          "qUnequal": 3
+        },
+        {
+          "x": 14.5,
+          "e": 14,
+          "h": 10,
+          "equal": "日",
+          "unequal": "月",
+          "qEqual": 0,
+          "qUnequal": 3
+        },
+        {
+          "x": 15.5,
+          "e": 15,
+          "h": 11,
+          "equal": "金",
+          "unequal": "土",
+          "qEqual": 1,
+          "qUnequal": 3
+        },
+        {
+          "x": 16.5,
+          "e": 16,
+          "h": 12,
+          "equal": "水",
+          "unequal": "木",
+          "qEqual": 1,
+          "qUnequal": 0
+        },
+        {
+          "x": 17.5,
+          "e": 17,
+          "h": 14,
+          "equal": "月",
+          "unequal": "日",
+          "qEqual": 1,
+          "qUnequal": 0
+        },
+        {
+          "x": 18.5,
+          "e": 18,
+          "h": 15,
+          "equal": "土",
+          "unequal": "金",
+          "qEqual": 2,
+          "qUnequal": 1
+        },
+        {
+          "x": 19.5,
+          "e": 19,
+          "h": 17,
+          "equal": "木",
+          "unequal": "月",
+          "qEqual": 2,
+          "qUnequal": 1
+        },
+        {
+          "x": 20.5,
+          "e": 20,
+          "h": 18,
+          "equal": "火",
+          "unequal": "土",
+          "qEqual": 2,
+          "qUnequal": 2
+        },
+        {
+          "x": 21.5,
+          "e": 21,
+          "h": 20,
+          "equal": "日",
+          "unequal": "火",
+          "qEqual": 3,
+          "qUnequal": 2
+        },
+        {
+          "x": 22.5,
+          "e": 22,
+          "h": 21,
+          "equal": "金",
+          "unequal": "日",
+          "qEqual": 3,
+          "qUnequal": 3
+        },
+        {
+          "x": 23.5,
+          "e": 23,
+          "h": 23,
+          "equal": "水",
+          "unequal": "水",
+          "qEqual": 3,
+          "qUnequal": 3
+        }
+      ]
+    }
+  ]
+}
