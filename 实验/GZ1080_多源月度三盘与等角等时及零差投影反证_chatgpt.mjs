@@ -1,0 +1,11 @@
+function run(){
+ const Y=365.25,e=.0167,peri=282.9,R=Math.PI/180,mod=(x,n)=>(x%n+n)%n,wrap=x=>mod(x+180,360)-180;
+ function mean(l){let v=(l-peri)*R,k=Math.floor((v+Math.PI)/(2*Math.PI)),u=v-2*Math.PI*k,E=Math.atan2(Math.sqrt(1-e*e)*Math.sin(u),e+Math.cos(u));return E-e*Math.sin(E)+2*Math.PI*k}
+ const asc=(th,phi)=>mod(Math.atan2(Math.cos(th*R),-Math.sin(th*R)*Math.cos(23.44*R)-Math.tan(phi*R)*Math.sin(23.44*R))/R,360);
+ let rows=[];for(let a=0;a<24;a++){const l=7.5+15*a;for(let m=0;m<=12;m++){let t=(mean(l+30*m)-mean(l))*Y/(2*Math.PI),equal=m*Y/12,dt=t-equal,theta=360.9856*t,th0=360.9856*equal;rows.push({a,l,m,t,equal,dt,asc:asc(theta,36),ascEqual:asc(th0,36),ascError:Math.abs(wrap(asc(theta,36)-asc(th0,36))),siderealError:Math.abs(wrap(theta-th0))})}}
+ const internal=rows.filter(z=>z.m>0&&z.m<12),mLengths=[];for(let a=0;a<24;a++){let g=rows.filter(z=>z.a===a);for(let m=1;m<=12;m++)mLengths.push(g[m].t-g[m-1].t)}
+ const max=internal.reduce((a,b)=>Math.abs(b.dt)>Math.abs(a.dt)?b:a),delta={min:Math.min(...mLengths),max:Math.max(...mLengths),maxOffset:max,overDay:internal.filter(z=>Math.abs(z.dt)>1).length,ascSame:internal.filter(z=>Math.floor(z.asc/30)===Math.floor(z.ascEqual/30)).length};
+ const zero=[];for(let a=0;a<12;a++)for(let sun=0;sun<12;sun++)for(let moon=0;moon<12;moon++){let path=Array.from({length:12},(_,m)=>({m,d:mod(moon-sun-m,12),out:mod(a+moon-sun-m,12)}));zero.push({a,sun,moon,zeroCount:path.filter(z=>z.d===0).length,atAsc:path.filter(z=>z.out===a).length,all:new Set(path.map(z=>z.out)).size})}
+ const checks={rows:rows.length===312,internal:internal.length===264,annual:rows.filter(z=>z.m===12).every(z=>Math.abs(z.t-Y)<1e-9),monotone:mLengths.every(x=>x>0),lengthTotal:Math.abs(mLengths.reduce((a,b)=>a+b,0)-24*Y)<1e-7,meanEqualNotArc:delta.max-delta.min>1,zeroCases:zero.length===1728&&zero.every(z=>z.zeroCount===1&&z.atAsc===1&&z.all===12),reverse:zero.every(z=>z.all===12),coincident:rows.filter(z=>z.m===0).every(z=>z.dt===0&&z.ascError===0)};if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify(checks));return {checks,model:{Y,e,peri,phi:36,theta0:0},rows,delta,mLengths,zeroSummary:{anchors:zero.length,events:zero.length*12,zero:zero.reduce((s,z)=>s+z.zeroCount,0),validAtAsc:zero.reduce((s,z)=>s+z.atAsc,0)}};
+}
+console.log(JSON.stringify(run(),null,2));
