@@ -1,0 +1,8 @@
+function experiment(){
+ const mod=x=>(x%12+12)%12,B=[...Array(12).keys()],raw=[2,5,7,11,3,6,9,0,4,7,10,1],alt=[10,5,6,7,2,3,4,11,0,1,8,9],earth=[11,9,7,2,0,10,5,3,1,8,6,4],A=n=>mod(4-Math.floor(n/4)-3*(n%4)),C=n=>mod(2+Math.floor(n/4)+3*(n%4)),D=n=>mod(11+3*Math.floor(n/3)-2*(n%3)),E=n=>mod(1+Math.floor(n/3)+4*(n%3));
+ const rows=B.map(n=>{let t=mod(n-1),q=Math.floor(t/3),r=t%3,p=4*(2-r)+q;return {n,month:n+1,kan:A(n),earthRaw:raw[n],earthCandidate:C(n),earthGod:earth[n],earthGodModel:D(n),alt:alt[n],altModel:mod(5-3*q+r),transposedIndex:p,altFromKan:mod(A(p)+3),earthSymbol:E(n),moonKill:mod(1-3*n)}});
+ const dseq=k=>rows.map((x,i)=>mod(rows[(i+1)%12][k]-x[k])),unique=k=>new Set(rows.map(x=>x[k])).size;
+ const tests={kanUnique:unique("kan")===12,earthCandidateUnique:unique("earthCandidate")===12,earthRawUnique:unique("earthRaw")===11,earthRawCounter:rows.filter(r=>r.earthRaw!==r.earthCandidate).map(r=>r.month).join(",")==="3",reflection:rows.every(r=>mod(r.kan+r.earthCandidate)===6),rawReflection:rows.filter(r=>mod(r.kan+r.earthRaw)===6).length===11,altFit:rows.every(r=>r.alt===r.altModel),transpose:rows.every(r=>r.alt===r.altFromKan)&&unique("transposedIndex")===12,earthGodFit:rows.every(r=>r.earthGod===r.earthGodModel)&&unique("earthGod")===12,earthSymbolUnique:unique("earthSymbol")===12,moonKillFour:unique("moonKill")===4,kanStep:dseq("kan").slice(0,11).filter(v=>v===9).length===9,altStep:dseq("alt").filter(v=>v===7).length===4};
+ if(!Object.values(tests).every(Boolean))throw Error(JSON.stringify({tests,rows}));return {rows,differences:{kan:dseq("kan"),earthCandidate:dseq("earthCandidate"),alt:dseq("alt"),earthGod:dseq("earthGod")},tests};
+}
+console.log(JSON.stringify(experiment(),null,2));
