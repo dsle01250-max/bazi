@@ -1,0 +1,938 @@
+{
+  "data": [
+    {
+      "b": "丑",
+      "n": "斗",
+      "yellow": 3.7685,
+      "gold": 4.3662,
+      "red": 4.092812499999965,
+      "ruler": 3,
+      "sameLodge": true,
+      "liu": 3,
+      "liuOwnership": 4
+    },
+    {
+      "b": "子",
+      "n": "女",
+      "yellow": 2.0638,
+      "gold": 2.9191,
+      "red": 2.1309374999999733,
+      "ruler": 2,
+      "sameLodge": true,
+      "liu": 0,
+      "liuOwnership": 2
+    },
+    {
+      "b": "亥",
+      "n": "危",
+      "yellow": 12.6491,
+      "gold": 13.3959,
+      "red": 12.261562499999997,
+      "ruler": 12,
+      "sameLodge": true,
+      "liu": 12,
+      "liuOwnership": 13
+    },
+    {
+      "b": "戌",
+      "n": "奎",
+      "yellow": 1.7363,
+      "gold": 2.3585,
+      "red": 1.599687499999959,
+      "ruler": 1,
+      "sameLodge": true,
+      "liu": 0,
+      "liuOwnership": 2
+    },
+    {
+      "b": "酉",
+      "n": "胃",
+      "yellow": 3.7456,
+      "gold": 4.2433,
+      "red": 3.637812499999967,
+      "ruler": 3,
+      "sameLodge": true,
+      "liu": 3,
+      "liuOwnership": null
+    },
+    {
+      "b": "申",
+      "n": "畢",
+      "yellow": 6.8805,
+      "gold": 7.9606,
+      "red": 7.175937499999975,
+      "ruler": 6,
+      "sameLodge": true,
+      "liu": 6,
+      "liuOwnership": 7
+    },
+    {
+      "b": "未",
+      "n": "井",
+      "yellow": 8.3494,
+      "gold": 9.471,
+      "red": 9.064062499999864,
+      "ruler": 8,
+      "sameLodge": true,
+      "liu": 8,
+      "liuOwnership": 9
+    },
+    {
+      "b": "午",
+      "n": "柳",
+      "yellow": 3.868,
+      "gold": 4.9526,
+      "red": 4.002187499999991,
+      "ruler": 4,
+      "sameLodge": true,
+      "liu": 3,
+      "liuOwnership": 4
+    },
+    {
+      "b": "巳",
+      "n": "張",
+      "yellow": 15.2606,
+      "gold": 15.5635,
+      "red": 14.840312499999868,
+      "ruler": 15,
+      "sameLodge": true,
+      "liu": 14,
+      "liuOwnership": 15
+    },
+    {
+      "b": "辰",
+      "n": "軫",
+      "yellow": 10.0797,
+      "gold": 10.4405,
+      "red": 9.278437499999995,
+      "ruler": 10,
+      "sameLodge": true,
+      "liu": 9,
+      "liuOwnership": 10
+    },
+    {
+      "b": "卯",
+      "n": "氐",
+      "yellow": 1.1452,
+      "gold": 1.7777,
+      "red": 1.1165625000000006,
+      "ruler": 1,
+      "sameLodge": true,
+      "liu": 1,
+      "liuOwnership": 2
+    },
+    {
+      "b": "寅",
+      "n": "尾",
+      "yellow": 3.0115,
+      "gold": 3.9792,
+      "red": 3.154687499999959,
+      "ruler": 3,
+      "sameLodge": true,
+      "liu": 2,
+      "liuOwnership": 3
+    }
+  ],
+  "fits": {
+    "yellow": {
+      "floor": {
+        "n": 11,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 3,
+            "target": 3,
+            "ok": true
+          },
+          {
+            "b": "子",
+            "pred": 2,
+            "target": 2,
+            "ok": true
+          },
+          {
+            "b": "亥",
+            "pred": 12,
+            "target": 12,
+            "ok": true
+          },
+          {
+            "b": "戌",
+            "pred": 1,
+            "target": 1,
+            "ok": true
+          },
+          {
+            "b": "酉",
+            "pred": 3,
+            "target": 3,
+            "ok": true
+          },
+          {
+            "b": "申",
+            "pred": 6,
+            "target": 6,
+            "ok": true
+          },
+          {
+            "b": "未",
+            "pred": 8,
+            "target": 8,
+            "ok": true
+          },
+          {
+            "b": "午",
+            "pred": 3,
+            "target": 4,
+            "ok": false
+          },
+          {
+            "b": "巳",
+            "pred": 15,
+            "target": 15,
+            "ok": true
+          },
+          {
+            "b": "辰",
+            "pred": 10,
+            "target": 10,
+            "ok": true
+          },
+          {
+            "b": "卯",
+            "pred": 1,
+            "target": 1,
+            "ok": true
+          },
+          {
+            "b": "寅",
+            "pred": 3,
+            "target": 3,
+            "ok": true
+          }
+        ]
+      },
+      "ceil": {
+        "n": 1,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "子",
+            "pred": 3,
+            "target": 2,
+            "ok": false
+          },
+          {
+            "b": "亥",
+            "pred": 13,
+            "target": 12,
+            "ok": false
+          },
+          {
+            "b": "戌",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "酉",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "申",
+            "pred": 7,
+            "target": 6,
+            "ok": false
+          },
+          {
+            "b": "未",
+            "pred": 9,
+            "target": 8,
+            "ok": false
+          },
+          {
+            "b": "午",
+            "pred": 4,
+            "target": 4,
+            "ok": true
+          },
+          {
+            "b": "巳",
+            "pred": 16,
+            "target": 15,
+            "ok": false
+          },
+          {
+            "b": "辰",
+            "pred": 11,
+            "target": 10,
+            "ok": false
+          },
+          {
+            "b": "卯",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "寅",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          }
+        ]
+      },
+      "nearest": {
+        "n": 7,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "子",
+            "pred": 2,
+            "target": 2,
+            "ok": true
+          },
+          {
+            "b": "亥",
+            "pred": 13,
+            "target": 12,
+            "ok": false
+          },
+          {
+            "b": "戌",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "酉",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "申",
+            "pred": 7,
+            "target": 6,
+            "ok": false
+          },
+          {
+            "b": "未",
+            "pred": 8,
+            "target": 8,
+            "ok": true
+          },
+          {
+            "b": "午",
+            "pred": 4,
+            "target": 4,
+            "ok": true
+          },
+          {
+            "b": "巳",
+            "pred": 15,
+            "target": 15,
+            "ok": true
+          },
+          {
+            "b": "辰",
+            "pred": 10,
+            "target": 10,
+            "ok": true
+          },
+          {
+            "b": "卯",
+            "pred": 1,
+            "target": 1,
+            "ok": true
+          },
+          {
+            "b": "寅",
+            "pred": 3,
+            "target": 3,
+            "ok": true
+          }
+        ]
+      }
+    },
+    "gold": {
+      "floor": {
+        "n": 6,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "子",
+            "pred": 2,
+            "target": 2,
+            "ok": true
+          },
+          {
+            "b": "亥",
+            "pred": 13,
+            "target": 12,
+            "ok": false
+          },
+          {
+            "b": "戌",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "酉",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "申",
+            "pred": 7,
+            "target": 6,
+            "ok": false
+          },
+          {
+            "b": "未",
+            "pred": 9,
+            "target": 8,
+            "ok": false
+          },
+          {
+            "b": "午",
+            "pred": 4,
+            "target": 4,
+            "ok": true
+          },
+          {
+            "b": "巳",
+            "pred": 15,
+            "target": 15,
+            "ok": true
+          },
+          {
+            "b": "辰",
+            "pred": 10,
+            "target": 10,
+            "ok": true
+          },
+          {
+            "b": "卯",
+            "pred": 1,
+            "target": 1,
+            "ok": true
+          },
+          {
+            "b": "寅",
+            "pred": 3,
+            "target": 3,
+            "ok": true
+          }
+        ]
+      },
+      "ceil": {
+        "n": 0,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 5,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "子",
+            "pred": 3,
+            "target": 2,
+            "ok": false
+          },
+          {
+            "b": "亥",
+            "pred": 14,
+            "target": 12,
+            "ok": false
+          },
+          {
+            "b": "戌",
+            "pred": 3,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "酉",
+            "pred": 5,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "申",
+            "pred": 8,
+            "target": 6,
+            "ok": false
+          },
+          {
+            "b": "未",
+            "pred": 10,
+            "target": 8,
+            "ok": false
+          },
+          {
+            "b": "午",
+            "pred": 5,
+            "target": 4,
+            "ok": false
+          },
+          {
+            "b": "巳",
+            "pred": 16,
+            "target": 15,
+            "ok": false
+          },
+          {
+            "b": "辰",
+            "pred": 11,
+            "target": 10,
+            "ok": false
+          },
+          {
+            "b": "卯",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "寅",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          }
+        ]
+      },
+      "nearest": {
+        "n": 1,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "子",
+            "pred": 3,
+            "target": 2,
+            "ok": false
+          },
+          {
+            "b": "亥",
+            "pred": 13,
+            "target": 12,
+            "ok": false
+          },
+          {
+            "b": "戌",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "酉",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "申",
+            "pred": 8,
+            "target": 6,
+            "ok": false
+          },
+          {
+            "b": "未",
+            "pred": 9,
+            "target": 8,
+            "ok": false
+          },
+          {
+            "b": "午",
+            "pred": 5,
+            "target": 4,
+            "ok": false
+          },
+          {
+            "b": "巳",
+            "pred": 16,
+            "target": 15,
+            "ok": false
+          },
+          {
+            "b": "辰",
+            "pred": 10,
+            "target": 10,
+            "ok": true
+          },
+          {
+            "b": "卯",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "寅",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          }
+        ]
+      }
+    },
+    "red": {
+      "floor": {
+        "n": 7,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "子",
+            "pred": 2,
+            "target": 2,
+            "ok": true
+          },
+          {
+            "b": "亥",
+            "pred": 12,
+            "target": 12,
+            "ok": true
+          },
+          {
+            "b": "戌",
+            "pred": 1,
+            "target": 1,
+            "ok": true
+          },
+          {
+            "b": "酉",
+            "pred": 3,
+            "target": 3,
+            "ok": true
+          },
+          {
+            "b": "申",
+            "pred": 7,
+            "target": 6,
+            "ok": false
+          },
+          {
+            "b": "未",
+            "pred": 9,
+            "target": 8,
+            "ok": false
+          },
+          {
+            "b": "午",
+            "pred": 4,
+            "target": 4,
+            "ok": true
+          },
+          {
+            "b": "巳",
+            "pred": 14,
+            "target": 15,
+            "ok": false
+          },
+          {
+            "b": "辰",
+            "pred": 9,
+            "target": 10,
+            "ok": false
+          },
+          {
+            "b": "卯",
+            "pred": 1,
+            "target": 1,
+            "ok": true
+          },
+          {
+            "b": "寅",
+            "pred": 3,
+            "target": 3,
+            "ok": true
+          }
+        ]
+      },
+      "ceil": {
+        "n": 2,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 5,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "子",
+            "pred": 3,
+            "target": 2,
+            "ok": false
+          },
+          {
+            "b": "亥",
+            "pred": 13,
+            "target": 12,
+            "ok": false
+          },
+          {
+            "b": "戌",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "酉",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "申",
+            "pred": 8,
+            "target": 6,
+            "ok": false
+          },
+          {
+            "b": "未",
+            "pred": 10,
+            "target": 8,
+            "ok": false
+          },
+          {
+            "b": "午",
+            "pred": 5,
+            "target": 4,
+            "ok": false
+          },
+          {
+            "b": "巳",
+            "pred": 15,
+            "target": 15,
+            "ok": true
+          },
+          {
+            "b": "辰",
+            "pred": 10,
+            "target": 10,
+            "ok": true
+          },
+          {
+            "b": "卯",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "寅",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          }
+        ]
+      },
+      "nearest": {
+        "n": 6,
+        "rows": [
+          {
+            "b": "丑",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "子",
+            "pred": 2,
+            "target": 2,
+            "ok": true
+          },
+          {
+            "b": "亥",
+            "pred": 12,
+            "target": 12,
+            "ok": true
+          },
+          {
+            "b": "戌",
+            "pred": 2,
+            "target": 1,
+            "ok": false
+          },
+          {
+            "b": "酉",
+            "pred": 4,
+            "target": 3,
+            "ok": false
+          },
+          {
+            "b": "申",
+            "pred": 7,
+            "target": 6,
+            "ok": false
+          },
+          {
+            "b": "未",
+            "pred": 9,
+            "target": 8,
+            "ok": false
+          },
+          {
+            "b": "午",
+            "pred": 4,
+            "target": 4,
+            "ok": true
+          },
+          {
+            "b": "巳",
+            "pred": 15,
+            "target": 15,
+            "ok": true
+          },
+          {
+            "b": "辰",
+            "pred": 9,
+            "target": 10,
+            "ok": false
+          },
+          {
+            "b": "卯",
+            "pred": 1,
+            "target": 1,
+            "ok": true
+          },
+          {
+            "b": "寅",
+            "pred": 3,
+            "target": 3,
+            "ok": true
+          }
+        ]
+      }
+    }
+  },
+  "shift": [
+    {
+      "b": "丑",
+      "lastOrIngress": 3,
+      "ownership": 4,
+      "diff": 1
+    },
+    {
+      "b": "子",
+      "lastOrIngress": 0,
+      "ownership": 2,
+      "diff": 2
+    },
+    {
+      "b": "亥",
+      "lastOrIngress": 12,
+      "ownership": 13,
+      "diff": 1
+    },
+    {
+      "b": "戌",
+      "lastOrIngress": 0,
+      "ownership": 2,
+      "diff": 2
+    },
+    {
+      "b": "申",
+      "lastOrIngress": 6,
+      "ownership": 7,
+      "diff": 1
+    },
+    {
+      "b": "未",
+      "lastOrIngress": 8,
+      "ownership": 9,
+      "diff": 1
+    },
+    {
+      "b": "午",
+      "lastOrIngress": 3,
+      "ownership": 4,
+      "diff": 1
+    },
+    {
+      "b": "巳",
+      "lastOrIngress": 14,
+      "ownership": 15,
+      "diff": 1
+    },
+    {
+      "b": "辰",
+      "lastOrIngress": 9,
+      "ownership": 10,
+      "diff": 1
+    },
+    {
+      "b": "卯",
+      "lastOrIngress": 1,
+      "ownership": 2,
+      "diff": 1
+    },
+    {
+      "b": "寅",
+      "lastOrIngress": 2,
+      "ownership": 3,
+      "diff": 1
+    }
+  ],
+  "role": {
+    "sameMansion": "尾火",
+    "branchElement": {
+      "卯": "木",
+      "寅": "木"
+    },
+    "palaceRuler": {
+      "卯": "火",
+      "寅": "木"
+    },
+    "sourcePolicies": [
+      {
+        "policy": "尾三属卯",
+        "palace": "卯",
+        "ruler": "火"
+      },
+      {
+        "policy": "尾三属寅",
+        "palace": "寅",
+        "ruler": "木"
+      }
+    ]
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
