@@ -1,0 +1,481 @@
+{
+  "models": {
+    "geography": [
+      -1,
+      2,
+      4,
+      5,
+      4,
+      2,
+      3,
+      7,
+      9,
+      7,
+      4,
+      -1
+    ],
+    "military": [
+      2,
+      3,
+      5,
+      5,
+      6,
+      3,
+      7,
+      8,
+      10,
+      8,
+      4,
+      1
+    ],
+    "xuan": [
+      -1,
+      2,
+      5,
+      5,
+      4,
+      3,
+      3,
+      7,
+      9,
+      7,
+      4,
+      1
+    ],
+    "baoyou": [
+      null,
+      2,
+      5,
+      5,
+      4,
+      3,
+      4,
+      7,
+      8,
+      8,
+      3,
+      1
+    ]
+  },
+  "rows": [
+    {
+      "term": "雨水",
+      "J": 11,
+      "oldJ": 0,
+      "hidden": false,
+      "offsets": {
+        "geography": -1,
+        "military": 2,
+        "xuan": -1,
+        "baoyou": null
+      }
+    },
+    {
+      "term": "春分",
+      "J": 10,
+      "oldJ": 11,
+      "hidden": true,
+      "offsets": {
+        "geography": 2,
+        "military": 3,
+        "xuan": 2,
+        "baoyou": 2
+      }
+    },
+    {
+      "term": "谷雨",
+      "J": 9,
+      "oldJ": 10,
+      "hidden": false,
+      "offsets": {
+        "geography": 4,
+        "military": 5,
+        "xuan": 5,
+        "baoyou": 5
+      }
+    },
+    {
+      "term": "小满",
+      "J": 8,
+      "oldJ": 9,
+      "hidden": false,
+      "offsets": {
+        "geography": 5,
+        "military": 5,
+        "xuan": 5,
+        "baoyou": 5
+      }
+    },
+    {
+      "term": "夏至",
+      "J": 7,
+      "oldJ": 8,
+      "hidden": true,
+      "offsets": {
+        "geography": 4,
+        "military": 6,
+        "xuan": 4,
+        "baoyou": 4
+      }
+    },
+    {
+      "term": "大暑",
+      "J": 6,
+      "oldJ": 7,
+      "hidden": false,
+      "offsets": {
+        "geography": 2,
+        "military": 3,
+        "xuan": 3,
+        "baoyou": 3
+      }
+    },
+    {
+      "term": "处暑",
+      "J": 5,
+      "oldJ": 6,
+      "hidden": false,
+      "offsets": {
+        "geography": 3,
+        "military": 7,
+        "xuan": 3,
+        "baoyou": 4
+      }
+    },
+    {
+      "term": "秋分",
+      "J": 4,
+      "oldJ": 5,
+      "hidden": true,
+      "offsets": {
+        "geography": 7,
+        "military": 8,
+        "xuan": 7,
+        "baoyou": 7
+      }
+    },
+    {
+      "term": "霜降",
+      "J": 3,
+      "oldJ": 4,
+      "hidden": false,
+      "offsets": {
+        "geography": 9,
+        "military": 10,
+        "xuan": 9,
+        "baoyou": 8
+      }
+    },
+    {
+      "term": "小雪",
+      "J": 2,
+      "oldJ": 3,
+      "hidden": false,
+      "offsets": {
+        "geography": 7,
+        "military": 8,
+        "xuan": 7,
+        "baoyou": 8
+      }
+    },
+    {
+      "term": "冬至",
+      "J": 1,
+      "oldJ": 2,
+      "hidden": true,
+      "offsets": {
+        "geography": 4,
+        "military": 4,
+        "xuan": 4,
+        "baoyou": 3
+      }
+    },
+    {
+      "term": "大寒",
+      "J": 0,
+      "oldJ": 1,
+      "hidden": false,
+      "offsets": {
+        "geography": -1,
+        "military": 1,
+        "xuan": 1,
+        "baoyou": 1
+      }
+    }
+  ],
+  "summaries": {
+    "geography": {
+      "n": 12,
+      "signed": 45,
+      "abs": 49,
+      "hidden": 17,
+      "visible": 32
+    },
+    "military": {
+      "n": 12,
+      "signed": 62,
+      "abs": 62,
+      "hidden": 21,
+      "visible": 41
+    },
+    "xuan": {
+      "n": 12,
+      "signed": 49,
+      "abs": 51,
+      "hidden": 17,
+      "visible": 34
+    },
+    "baoyou": {
+      "n": 11,
+      "signed": 50,
+      "abs": 50,
+      "hidden": 16,
+      "visible": 34
+    }
+  },
+  "cmp": {
+    "geography": {
+      "n": 11,
+      "exact": 4,
+      "mae": 0.7272727272727273,
+      "max": 2,
+      "residuals": [
+        {
+          "term": "春分",
+          "hidden": true,
+          "d": 0
+        },
+        {
+          "term": "谷雨",
+          "hidden": false,
+          "d": 1
+        },
+        {
+          "term": "小满",
+          "hidden": false,
+          "d": 0
+        },
+        {
+          "term": "夏至",
+          "hidden": true,
+          "d": 0
+        },
+        {
+          "term": "大暑",
+          "hidden": false,
+          "d": 1
+        },
+        {
+          "term": "处暑",
+          "hidden": false,
+          "d": 1
+        },
+        {
+          "term": "秋分",
+          "hidden": true,
+          "d": 0
+        },
+        {
+          "term": "霜降",
+          "hidden": false,
+          "d": -1
+        },
+        {
+          "term": "小雪",
+          "hidden": false,
+          "d": 1
+        },
+        {
+          "term": "冬至",
+          "hidden": true,
+          "d": -1
+        },
+        {
+          "term": "大寒",
+          "hidden": false,
+          "d": 2
+        }
+      ]
+    },
+    "military": {
+      "n": 11,
+      "exact": 5,
+      "mae": 0.9090909090909091,
+      "max": 3,
+      "residuals": [
+        {
+          "term": "春分",
+          "hidden": true,
+          "d": -1
+        },
+        {
+          "term": "谷雨",
+          "hidden": false,
+          "d": 0
+        },
+        {
+          "term": "小满",
+          "hidden": false,
+          "d": 0
+        },
+        {
+          "term": "夏至",
+          "hidden": true,
+          "d": -2
+        },
+        {
+          "term": "大暑",
+          "hidden": false,
+          "d": 0
+        },
+        {
+          "term": "处暑",
+          "hidden": false,
+          "d": -3
+        },
+        {
+          "term": "秋分",
+          "hidden": true,
+          "d": -1
+        },
+        {
+          "term": "霜降",
+          "hidden": false,
+          "d": -2
+        },
+        {
+          "term": "小雪",
+          "hidden": false,
+          "d": 0
+        },
+        {
+          "term": "冬至",
+          "hidden": true,
+          "d": -1
+        },
+        {
+          "term": "大寒",
+          "hidden": false,
+          "d": 0
+        }
+      ]
+    },
+    "xuan": {
+      "n": 11,
+      "exact": 7,
+      "mae": 0.36363636363636365,
+      "max": 1,
+      "residuals": [
+        {
+          "term": "春分",
+          "hidden": true,
+          "d": 0
+        },
+        {
+          "term": "谷雨",
+          "hidden": false,
+          "d": 0
+        },
+        {
+          "term": "小满",
+          "hidden": false,
+          "d": 0
+        },
+        {
+          "term": "夏至",
+          "hidden": true,
+          "d": 0
+        },
+        {
+          "term": "大暑",
+          "hidden": false,
+          "d": 0
+        },
+        {
+          "term": "处暑",
+          "hidden": false,
+          "d": 1
+        },
+        {
+          "term": "秋分",
+          "hidden": true,
+          "d": 0
+        },
+        {
+          "term": "霜降",
+          "hidden": false,
+          "d": -1
+        },
+        {
+          "term": "小雪",
+          "hidden": false,
+          "d": 1
+        },
+        {
+          "term": "冬至",
+          "hidden": true,
+          "d": -1
+        },
+        {
+          "term": "大寒",
+          "hidden": false,
+          "d": 0
+        }
+      ]
+    }
+  },
+  "anchors": [
+    {
+      "term": "谷雨",
+      "q": [
+        3,
+        18
+      ],
+      "start": [
+        3,
+        23
+      ],
+      "page": 8,
+      "time": "卯正三刻",
+      "d": 5
+    },
+    {
+      "term": "处暑",
+      "q": [
+        7,
+        22
+      ],
+      "start": [
+        7,
+        26
+      ],
+      "page": 16,
+      "time": "申正三刻",
+      "d": 4
+    }
+  ],
+  "monthLengths": [
+    30,
+    29,
+    30,
+    29,
+    29,
+    30,
+    29,
+    29,
+    30,
+    30,
+    30,
+    29
+  ],
+  "tests": {
+    "year": true,
+    "hidden": true,
+    "counts": true,
+    "partition": true,
+    "anchors": true,
+    "negative": true,
+    "comparisons": true,
+    "mid": true
+  }
+}
