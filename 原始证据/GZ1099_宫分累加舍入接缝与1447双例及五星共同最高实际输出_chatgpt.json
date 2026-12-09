@@ -1,0 +1,622 @@
+{
+  "input": {
+    "rateMicro": 9.858404665600602,
+    "rateBounds": {
+      "lo": 9.858376446242122,
+      "hi": 9.858432884959083
+    },
+    "palaceDays": [
+      31,
+      31,
+      31,
+      32,
+      31,
+      31,
+      30,
+      30,
+      29,
+      29,
+      30,
+      30
+    ],
+    "names": [
+      "白羊",
+      "金牛",
+      "阴阳",
+      "巨蟹",
+      "狮子",
+      "双女",
+      "天秤",
+      "天蝎",
+      "人马",
+      "磨羯",
+      "宝瓶",
+      "双鱼"
+    ],
+    "fixedStepArcsec": 5,
+    "months": [
+      {
+        "d": 30,
+        "v": 296
+      },
+      {
+        "d": 59,
+        "v": 582
+      },
+      {
+        "d": 89,
+        "v": 877
+      },
+      {
+        "d": 118,
+        "v": 1163
+      },
+      {
+        "d": 148,
+        "v": 1459
+      },
+      {
+        "d": 177,
+        "v": 1745
+      },
+      {
+        "d": 207,
+        "v": 2041
+      },
+      {
+        "d": 236,
+        "v": 2327
+      },
+      {
+        "d": 266,
+        "v": 2622
+      },
+      {
+        "d": 295,
+        "v": 2908
+      },
+      {
+        "d": 325,
+        "v": 3204
+      },
+      {
+        "d": 354,
+        "v": 3490
+      }
+    ],
+    "days": [
+      {
+        "d": 1,
+        "v": 10
+      },
+      {
+        "d": 2,
+        "v": 20
+      },
+      {
+        "d": 3,
+        "v": 30
+      },
+      {
+        "d": 4,
+        "v": 39
+      },
+      {
+        "d": 5,
+        "v": 49
+      },
+      {
+        "d": 6,
+        "v": 59
+      },
+      {
+        "d": 7,
+        "v": 69
+      },
+      {
+        "d": 8,
+        "v": 79
+      },
+      {
+        "d": 9,
+        "v": 89
+      },
+      {
+        "d": 10,
+        "v": 99
+      },
+      {
+        "d": 11,
+        "v": 108
+      },
+      {
+        "d": 12,
+        "v": 118
+      },
+      {
+        "d": 13,
+        "v": 128
+      },
+      {
+        "d": 14,
+        "v": 138
+      },
+      {
+        "d": 15,
+        "v": 148
+      },
+      {
+        "d": 16,
+        "v": 158
+      },
+      {
+        "d": 17,
+        "v": 168
+      },
+      {
+        "d": 18,
+        "v": 177
+      },
+      {
+        "d": 19,
+        "v": 187
+      },
+      {
+        "d": 20,
+        "v": 197
+      },
+      {
+        "d": 21,
+        "v": 207
+      },
+      {
+        "d": 22,
+        "v": 217
+      },
+      {
+        "d": 23,
+        "v": 227
+      },
+      {
+        "d": 24,
+        "v": 237
+      },
+      {
+        "d": 25,
+        "v": 246
+      },
+      {
+        "d": 26,
+        "v": 256
+      },
+      {
+        "d": 27,
+        "v": 266
+      },
+      {
+        "d": 28,
+        "v": 276
+      },
+      {
+        "d": 29,
+        "v": 286
+      },
+      {
+        "d": 30,
+        "v": 296
+      }
+    ],
+    "examples": [
+      {
+        "date": "1447-09-10 J",
+        "month": 5,
+        "day": 27,
+        "apogeeMicro": 19965045
+      },
+      {
+        "date": "1447-09-24 J",
+        "month": 6,
+        "day": 12,
+        "apogeeMicro": 19965183
+      }
+    ],
+    "baseApogee": {
+      "Sun": 5361,
+      "Saturn": 15288,
+      "Jupiter": 10808,
+      "Mars": 8104,
+      "Venus": 4626,
+      "Mercury": 12977
+    },
+    "firstYearVariants": [
+      0,
+      58
+    ]
+  },
+  "modes": [
+    {
+      "leap": 0,
+      "rows": [
+        {
+          "index": 0,
+          "palace": "白羊",
+          "d": 0,
+          "len": 31,
+          "exact": 0,
+          "fixed": 0,
+          "stepRounded": 0,
+          "cumulativeRounded": 0,
+          "fixedResidual": 0
+        },
+        {
+          "index": 1,
+          "palace": "金牛",
+          "d": 31,
+          "len": 31,
+          "exact": 5.093509077226978,
+          "fixed": 5,
+          "stepRounded": 5,
+          "cumulativeRounded": 5,
+          "fixedResidual": -0.09350907722697777
+        },
+        {
+          "index": 2,
+          "palace": "阴阳",
+          "d": 62,
+          "len": 31,
+          "exact": 10.187018154453956,
+          "fixed": 10,
+          "stepRounded": 10,
+          "cumulativeRounded": 10,
+          "fixedResidual": -0.18701815445395553
+        },
+        {
+          "index": 3,
+          "palace": "巨蟹",
+          "d": 93,
+          "len": 32,
+          "exact": 15.280527231680933,
+          "fixed": 15,
+          "stepRounded": 15,
+          "cumulativeRounded": 15,
+          "fixedResidual": -0.2805272316809333
+        },
+        {
+          "index": 4,
+          "palace": "狮子",
+          "d": 125,
+          "len": 31,
+          "exact": 20.538343053334586,
+          "fixed": 20,
+          "stepRounded": 20,
+          "cumulativeRounded": 21,
+          "fixedResidual": -0.5383430533345859
+        },
+        {
+          "index": 5,
+          "palace": "双女",
+          "d": 156,
+          "len": 31,
+          "exact": 25.631852130561565,
+          "fixed": 25,
+          "stepRounded": 25,
+          "cumulativeRounded": 26,
+          "fixedResidual": -0.6318521305615654
+        },
+        {
+          "index": 6,
+          "palace": "天秤",
+          "d": 187,
+          "len": 30,
+          "exact": 30.72536120778854,
+          "fixed": 30,
+          "stepRounded": 30,
+          "cumulativeRounded": 31,
+          "fixedResidual": -0.7253612077885414
+        },
+        {
+          "index": 7,
+          "palace": "天蝎",
+          "d": 217,
+          "len": 30,
+          "exact": 35.654563540588846,
+          "fixed": 35,
+          "stepRounded": 35,
+          "cumulativeRounded": 36,
+          "fixedResidual": -0.6545635405888461
+        },
+        {
+          "index": 8,
+          "palace": "人马",
+          "d": 247,
+          "len": 29,
+          "exact": 40.58376587338915,
+          "fixed": 40,
+          "stepRounded": 40,
+          "cumulativeRounded": 41,
+          "fixedResidual": -0.5837658733891473
+        },
+        {
+          "index": 9,
+          "palace": "磨羯",
+          "d": 276,
+          "len": 29,
+          "exact": 45.34866146176277,
+          "fixed": 45,
+          "stepRounded": 45,
+          "cumulativeRounded": 45,
+          "fixedResidual": -0.3486614617627666
+        },
+        {
+          "index": 10,
+          "palace": "宝瓶",
+          "d": 305,
+          "len": 30,
+          "exact": 50.11355705013639,
+          "fixed": 50,
+          "stepRounded": 50,
+          "cumulativeRounded": 50,
+          "fixedResidual": -0.11355705013639295
+        },
+        {
+          "index": 11,
+          "palace": "双鱼",
+          "d": 335,
+          "len": 30,
+          "exact": 55.042759382936694,
+          "fixed": 55,
+          "stepRounded": 55,
+          "cumulativeRounded": 55,
+          "fixedResidual": -0.042759382936694124
+        }
+      ],
+      "yearDays": 365,
+      "yearEnd": {
+        "fixed": 60,
+        "exact": 59.971961715736995,
+        "stepRounded": 60,
+        "cumulativeRounded": 60,
+        "fixedResidual": 0.028038284263004698
+      },
+      "maxPalaceStartResidual": 0.7253612077885414,
+      "allLocalStepsRoundTo5": true,
+      "differentAddresses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "leap": 1,
+      "rows": [
+        {
+          "index": 0,
+          "palace": "白羊",
+          "d": 0,
+          "len": 31,
+          "exact": 0,
+          "fixed": 0,
+          "stepRounded": 0,
+          "cumulativeRounded": 0,
+          "fixedResidual": 0
+        },
+        {
+          "index": 1,
+          "palace": "金牛",
+          "d": 31,
+          "len": 31,
+          "exact": 5.093509077226978,
+          "fixed": 5,
+          "stepRounded": 5,
+          "cumulativeRounded": 5,
+          "fixedResidual": -0.09350907722697777
+        },
+        {
+          "index": 2,
+          "palace": "阴阳",
+          "d": 62,
+          "len": 31,
+          "exact": 10.187018154453956,
+          "fixed": 10,
+          "stepRounded": 10,
+          "cumulativeRounded": 10,
+          "fixedResidual": -0.18701815445395553
+        },
+        {
+          "index": 3,
+          "palace": "巨蟹",
+          "d": 93,
+          "len": 32,
+          "exact": 15.280527231680933,
+          "fixed": 15,
+          "stepRounded": 15,
+          "cumulativeRounded": 15,
+          "fixedResidual": -0.2805272316809333
+        },
+        {
+          "index": 4,
+          "palace": "狮子",
+          "d": 125,
+          "len": 31,
+          "exact": 20.538343053334586,
+          "fixed": 20,
+          "stepRounded": 20,
+          "cumulativeRounded": 21,
+          "fixedResidual": -0.5383430533345859
+        },
+        {
+          "index": 5,
+          "palace": "双女",
+          "d": 156,
+          "len": 31,
+          "exact": 25.631852130561565,
+          "fixed": 25,
+          "stepRounded": 25,
+          "cumulativeRounded": 26,
+          "fixedResidual": -0.6318521305615654
+        },
+        {
+          "index": 6,
+          "palace": "天秤",
+          "d": 187,
+          "len": 30,
+          "exact": 30.72536120778854,
+          "fixed": 30,
+          "stepRounded": 30,
+          "cumulativeRounded": 31,
+          "fixedResidual": -0.7253612077885414
+        },
+        {
+          "index": 7,
+          "palace": "天蝎",
+          "d": 217,
+          "len": 30,
+          "exact": 35.654563540588846,
+          "fixed": 35,
+          "stepRounded": 35,
+          "cumulativeRounded": 36,
+          "fixedResidual": -0.6545635405888461
+        },
+        {
+          "index": 8,
+          "palace": "人马",
+          "d": 247,
+          "len": 29,
+          "exact": 40.58376587338915,
+          "fixed": 40,
+          "stepRounded": 40,
+          "cumulativeRounded": 41,
+          "fixedResidual": -0.5837658733891473
+        },
+        {
+          "index": 9,
+          "palace": "磨羯",
+          "d": 276,
+          "len": 29,
+          "exact": 45.34866146176277,
+          "fixed": 45,
+          "stepRounded": 45,
+          "cumulativeRounded": 45,
+          "fixedResidual": -0.3486614617627666
+        },
+        {
+          "index": 10,
+          "palace": "宝瓶",
+          "d": 305,
+          "len": 30,
+          "exact": 50.11355705013639,
+          "fixed": 50,
+          "stepRounded": 50,
+          "cumulativeRounded": 50,
+          "fixedResidual": -0.11355705013639295
+        },
+        {
+          "index": 11,
+          "palace": "双鱼",
+          "d": 335,
+          "len": 31,
+          "exact": 55.042759382936694,
+          "fixed": 55,
+          "stepRounded": 55,
+          "cumulativeRounded": 55,
+          "fixedResidual": -0.042759382936694124
+        }
+      ],
+      "yearDays": 366,
+      "yearEnd": {
+        "fixed": 60,
+        "exact": 60.13626846016367,
+        "stepRounded": 60,
+        "cumulativeRounded": 60,
+        "fixedResidual": -0.1362684601636701
+      },
+      "maxPalaceStartResidual": 0.7253612077885414,
+      "allLocalStepsRoundTo5": true,
+      "differentAddresses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "holdout": {
+    "examples": [
+      {
+        "date": "1447-09-10 J",
+        "month": 5,
+        "day": 27,
+        "apogeeMicro": 19965045,
+        "monthMicro": 1459,
+        "dayMicro": 266,
+        "elapsed": 175
+      },
+      {
+        "date": "1447-09-24 J",
+        "month": 6,
+        "day": 12,
+        "apogeeMicro": 19965183,
+        "monthMicro": 1745,
+        "dayMicro": 118,
+        "elapsed": 189
+      }
+    ],
+    "dt": 14,
+    "observedMicro": 138,
+    "tableDeltaMicro": 138,
+    "continuousMicro": 138.01766531840843,
+    "tableMinusReportedMicro": 0,
+    "continuousMinusReportedMicro": 0.017665318408432995
+  },
+  "relativeOffsets": [
+    {
+      "name": "Saturn",
+      "first": 595620,
+      "second": 595620
+    },
+    {
+      "name": "Jupiter",
+      "first": 326820,
+      "second": 326820
+    },
+    {
+      "name": "Mars",
+      "first": 164580,
+      "second": 164580
+    },
+    {
+      "name": "Venus",
+      "first": -44100,
+      "second": -44100
+    },
+    {
+      "name": "Mercury",
+      "first": 456960,
+      "second": 456960
+    }
+  ],
+  "variant": [
+    {
+      "value": 0,
+      "residualArcsec": -58.224833333333336
+    },
+    {
+      "value": 58,
+      "residualArcsec": -0.22483333333333633
+    }
+  ],
+  "tests": [
+    "native palace year lengths",
+    "all 29 to 32 day steps round to 5 arcsec",
+    "repeated rounding differs from cumulative rounding at five addresses",
+    "annual rounded endpoint cannot discriminate",
+    "second published example differential holdout closes",
+    "continuous prior rate predicts published 14-day differential",
+    "shared apogee correction preserves pairwise base offsets (conditional)",
+    "first-year variants discriminated mathematically"
+  ],
+  "initialFailedHypothesis": "expected palace-start continuous residual >1 arcsec; actual .725361; replaced with explicit distinct rounded-address comparison"
+}
