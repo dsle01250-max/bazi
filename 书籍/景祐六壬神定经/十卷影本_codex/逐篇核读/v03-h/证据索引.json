@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "batch": "SJ-V03-H",
+  "date": "2026-12-09",
+  "signed_by": "Codex",
+  "base_commit": "303bb098dd98fa3dd129ad67bd46e0a446514fcf",
+  "observed_upstream_commit": "1f89b745b5a237de2bc912010b34dc4b32539bd7",
+  "read_scope": {
+    "start": "ms-29fc7660:p098:R 天禍卦",
+    "end": "ms-29fc7660:p100:L final line of 天寇卦; p101:R is 天網卦",
+    "chapters_read": 2,
+    "pdf_pages_touched_in_continuous_span": 3,
+    "new_nonrepeat_text_pages": [99, 100],
+    "continuous_chapters_cumulative": 63,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative": 92,
+    "pdf_pages_exhaustively_collated": 0,
+    "next": "p101:R 天網卦六十四"
+  },
+  "sections": [
+    {"id": "V03-62", "title": "天禍卦", "toc_number": 62, "heading_number": 63, "ms": "p098:R–p099:R", "citation": "玉衡經", "role": "四立日前一日与见日分层；前日干支可算，甲临癸盘式缺参"},
+    {"id": "V03-63", "title": "天寇卦", "toc_number": 63, "heading_number": 63, "ms": "p099:R–p100:L", "citation": "玉衡經", "role": "四离取址；月宿名、十二次粗址和盘上临支可分别重装"}
+  ],
+  "references": {
+    "earlier_moon": "书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-g/证据索引.json",
+    "solar": "书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "p41_table": "数据/历推P41_景祐十二月将宿度边界表_chatgpt.csv.md",
+    "p41_loader": "实验/神定经月将换界与小雪异文_codex.py",
+    "board": "实验/神定经五性原例四课复装_codex.py",
+    "late_comparison": "https://zh.wikisource.org/wiki/六壬大全/9#天寇課",
+    "late_scope": "《大全》卷九〈天寇课〉《订讹》重述同一算例，补丁酉、辰将、氐留、房在卯；非独立原例，也非《神定经》第二本"
+  },
+  "experiment_inputs": {
+    "start_of_spring_day": "甲子", "attested_four_endings_day": "癸亥",
+    "seasonal_phases": {"立春": "木", "立夏": "火", "立秋": "金", "立冬": "水"},
+    "onset_and_ended_phases": {"立春": ["木", "水"], "立夏": ["火", "木"], "立秋": ["金", "土"], "立冬": ["水", "金"]},
+    "equinox_solstice_branches": {"春分": "卯", "夏至": "午", "秋分": "酉", "冬至": "子"},
+    "autumn": {"term": "秋分", "month": 8, "lunar_day": 5, "hour": "酉", "attested_mansion": "房", "attested_ground": "申"}
+  },
+  "witnesses": [
+    {"file":"ms-098.jpg", "page":98, "dpi":155, "box_px":null, "sha256":"257a66884e078bafc446953cf9a87c5c67bdea1a9589177a2144a492a7ffdfd8"},
+    {"file":"ms-099.jpg", "page":99, "dpi":155, "box_px":null, "sha256":"5e27d61c6fd64b2511e64cb7b28118ae82843977b632af4bda8f56da2d1fde3a"},
+    {"file":"ms-100.jpg", "page":100, "dpi":155, "box_px":null, "sha256":"f3b08c08b3dbb5494a61c27f7e075ab12ba8a284c1eeaefb57ce127a0a68f4f1"}
+  ],
+  "source_sha256": "29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

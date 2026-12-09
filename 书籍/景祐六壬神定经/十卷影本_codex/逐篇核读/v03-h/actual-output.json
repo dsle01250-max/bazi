@@ -1,0 +1,78 @@
+{
+  "batch": "SJ-V03-H",
+  "scope": "One native teaching example; no absolute dating or independent sky position.",
+  "endings": {
+    "onset_day": "甲子",
+    "previous_labeled_day": "癸亥",
+    "onset_and_ended_phases": {
+      "立春": [
+        "木",
+        "水"
+      ],
+      "立夏": [
+        "火",
+        "木"
+      ],
+      "立秋": [
+        "金",
+        "土"
+      ],
+      "立冬": [
+        "水",
+        "金"
+      ]
+    },
+    "earth_onset_if_defined_ends": "火",
+    "day_stem_seat_projection": null
+  },
+  "separation": {
+    "target_ground_branch": "申",
+    "native_replay": {
+      "walk": "角亢氐氐房",
+      "mansion": "房",
+      "sky_branch": "卯",
+      "general": "辰",
+      "ground": "申",
+      "matches_mansion": true,
+      "matches_ground": true
+    },
+    "omit_holds": {
+      "walk": "角亢氐房心",
+      "mansion": "心",
+      "sky_branch": "卯",
+      "general": "辰",
+      "ground": "申",
+      "matches_mansion": false,
+      "matches_ground": true
+    },
+    "substitute_month_builder": {
+      "walk": "角亢氐氐房",
+      "mansion": "房",
+      "sky_branch": "卯",
+      "general": "酉",
+      "ground": "卯",
+      "matches_mansion": true,
+      "matches_ground": false
+    },
+    "substitute_input_at_tabulated_term_position": {
+      "walk": "角亢氐氐房",
+      "mansion": "房",
+      "sky_branch": "卯",
+      "general": "巳",
+      "ground": "未",
+      "matches_mansion": true,
+      "matches_ground": false
+    },
+    "tabulated_term_position": [
+      "轸",
+      6,
+      1
+    ],
+    "actual_date_or_instant": null,
+    "calendar_day_gating_unresolved": true
+  },
+  "earlier_negative": {
+    "first_month_day_15_replay": "鬼",
+    "first_month_day_15_stated": "張"
+  }
+}
