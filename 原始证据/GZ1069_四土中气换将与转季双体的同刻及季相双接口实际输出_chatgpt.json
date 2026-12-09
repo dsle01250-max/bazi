@@ -1,0 +1,99 @@
+{
+  "scope": "Same physical tropical longitude model; relative-season phase shift is not physical coordinate equality. 1873 NAOJ modern column Tokyo mean solar time, timestamp parser uses Z solely for consistent subtraction, not UTC conversion. Hybrid entry frozen from GZ761 rounded to minute, no historical Tenpo reconstruction.",
+  "bins": {
+    "cardinal": 12,
+    "fixed": 60,
+    "mutable": 0
+  },
+  "relative": {
+    "cardinal": 0,
+    "fixed": 0,
+    "mutable": 72,
+    "lateMutable": 60
+  },
+  "soilGeneral": 12,
+  "sameD": 51,
+  "times": [
+    {
+      "season": "冬",
+      "b": "丑",
+      "g0": "丑",
+      "g1": "子",
+      "D_B": "土",
+      "D_G0": "土",
+      "D_G1": "土",
+      "start": "1873-01-17T09:04",
+      "cut": "1873-01-20T07:49",
+      "end": "1873-02-04T02:09",
+      "preMinutes": 4245,
+      "postMinutes": 21260,
+      "fraction": 0.16643795334248188,
+      "hybridPreMinutes": 3679
+    },
+    {
+      "season": "春",
+      "b": "辰",
+      "g0": "戌",
+      "g1": "酉",
+      "D_B": "金",
+      "D_G0": "火",
+      "D_G1": "金",
+      "start": "1873-04-17T08:26",
+      "cut": "1873-04-20T10:13",
+      "end": "1873-05-05T20:48",
+      "preMinutes": 4427,
+      "postMinutes": 22235,
+      "fraction": 0.1660415572725227,
+      "hybridPreMinutes": 4531
+    },
+    {
+      "season": "夏",
+      "b": "未",
+      "g0": "未",
+      "g1": "午",
+      "D_B": "月",
+      "D_G0": "月",
+      "D_G1": "日",
+      "start": "1873-07-20T02:14",
+      "cut": "1873-07-23T05:37",
+      "end": "1873-08-07T21:48",
+      "preMinutes": 4523,
+      "postMinutes": 22571,
+      "fraction": 0.16693732929799956,
+      "hybridPreMinutes": 5111
+    },
+    {
+      "season": "秋",
+      "b": "戌",
+      "g0": "辰",
+      "g1": "卯",
+      "D_B": "火",
+      "D_G0": "金",
+      "D_G1": "火",
+      "start": "1873-10-20T17:00",
+      "cut": "1873-10-23T17:15",
+      "end": "1873-11-07T16:57",
+      "preMinutes": 4335,
+      "postMinutes": 21582,
+      "fraction": 0.1672647297140873,
+      "hybridPreMinutes": 4222
+    }
+  ],
+  "totalPre": 17530,
+  "totalPost": 87648,
+  "preFraction": 0.16666983589724088,
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
