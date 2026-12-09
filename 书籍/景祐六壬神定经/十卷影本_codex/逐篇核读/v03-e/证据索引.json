@@ -1,0 +1,52 @@
+{
+  "schema":1,
+  "batch":"SJ-V03-E",
+  "date":"2026-12-09",
+  "signed_by":"Codex",
+  "base_commit":"aa0fbcd3133b6b010f8a8fdda5633d093855d605",
+  "observed_upstream_commit":"740f62f03bf0ef3594373061560badfe3d27b599",
+  "read_scope":{
+    "start":"ms-29fc7660:p085:R 三奇卦第五十二",
+    "end":"ms-29fc7660:p089:L before 官爵卦第五十七",
+    "chapters_read":5,
+    "pdf_pages_touched_in_continuous_span":5,
+    "continuous_chapters_cumulative":56,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative":82,
+    "pdf_pages_exhaustively_collated":0,
+    "next":"p089:L 官爵及相邻篇；查多标志以全部、任一还是指定位置判名"
+  },
+  "sections":[
+    {"id":"V03-52","title":"三奇卦","ms":"p085:R–p086:R","role":"以旬首分三组、以日干查十格；己卯双键同丑并恰好为用"},
+    {"id":"V03-53","title":"六儀卦","ms":"p086:R–p087:R","role":"旬儀取旬首支，日儀按日支另查；甲子日首尾各命中一个儀"},
+    {"id":"V03-54","title":"鑄印卦","ms":"p087:R–p088:R","role":"巳爐、戌印、卯軒按三传位置组合"},
+    {"id":"V03-55","title":"斲輪卦","ms":"p088:R–p089:R","role":"太衝加庚辛而取用，木与金的上下关系在原例中可复出"},
+    {"id":"V03-56","title":"高蓋卦","ms":"p089:R–p089:L","role":"正月天馬午、車卯、蓋子；与六儀甲子例同盘同传"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "stem_seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "late_sanqi_parallel":"https://www.shidianguji.com/zh/book/SK1599/chapter/1k1lqkrn9rz7u",
+    "ordinary_parallel":"https://www.shidianguji.com/zh/book/SK1391/chapter/1jurpcu27bi8r",
+    "parallel_scope":"晚出电子本或异书平行，不是同书卷三第二影本；异书《虎鈐經》只核正月甲子寅時普通上克下發勝光"
+  },
+  "xun_qi":[["甲子","丑"],["甲戌","丑"],["甲申","子"],["甲午","子"],["甲辰","亥"],["甲寅","亥"]],
+  "stem_qi":"午巳辰卯寅丑未申酉戌",
+  "literal_day_yi":[["子","午"],["丑","巳"],["酉","辰"],["卯","卯"],["辰","寅"],["巳","丑"],["午","未"],["未","申"],["申","酉"],["酉","戌"],["戌","亥"],["亥","子"]],
+  "literal_day_yi_note":"酉兩見，辰與戌兩出；第4至6條中縫黑，暫按可見字形與條序讀，需獨立見證。",
+  "candidate_day_yi_emendation":{"slot":3,"replace_key":"酉","with":"寅","status":"tentative_not_applied"},
+  "native_cases":[
+    {"id":"V03-52","day":"己卯","month":6,"hour":"未","general":"午","written_lessons":["午己","巳午","寅卯","丑寅"],"passes":"丑子亥","officers":["天后","天乙","螣蛇"]},
+    {"id":"V03-53","day":"甲子","month":1,"hour":"寅","general":"亥","written_lessons":["亥甲","申亥","酉子","午酉"],"first_lesson_glyph":"末字形近申，甲是日干语境下的规范写法，不改底本","passes":"午卯子","officers":["青龍","朱雀","天后"]},
+    {"id":"V03-54","day":"戊子","month":1,"hour":"午","general":"亥","written_lessons":["戌戊","卯戌","巳子","戌巳"],"passes":"巳戌卯","officers":["太常","六合","太陰"],"roles":["爐","印","軒"]},
+    {"id":"V03-55","day":"辛卯","month":1,"hour":"午","general":"亥","written_lessons":["卯辛","申卯","申卯","丑申"],"passes":"卯申丑","officers":["六合","太陰","青龍"]},
+    {"id":"V03-56","day":"甲子","month":1,"hour":"寅","general":"亥","written_lessons":["亥甲","申亥","酉子","午酉"],"first_lesson_glyph":"與六儀首課同形，規範甲，不另造異例","passes":"午卯子","officers":["青龍","朱雀","天后"],"roles":["天馬","車","華蓋"]}
+  ],
+  "later_case":{"day":"乙酉","hour":"未","general":"申","passes":"亥子丑","source_phrase":"初傳亥加戌。旬奇發用","scope":"《六壬大全》電子文本，未核原刊；此例不計神定經"},
+  "witnesses":[
+    {"file":"witness-p085-sanqi.jpg","page":85,"dpi":170,"box_px":[1020,45,715,1350],"sha256":"f46e85061ba2fec1a6eeb5d793aefaebdaadfcae3ffbfe72e6841a020c510942"},
+    {"file":"witness-p086-liuyi.jpg","page":86,"dpi":170,"box_px":null,"sha256":"947920d497895e0854e5def6b83b5d1bafd09008d047bb4d7d6127fc94205f63"},
+    {"file":"witness-p087-liuyi.jpg","page":87,"dpi":170,"box_px":[1230,50,750,1330],"sha256":"1609dba07129bce981bf96655a8ef0494bf1db17cac08abe8fbcb3d1decfbae0"},
+    {"file":"witness-p089-gaogai.jpg","page":89,"dpi":170,"box_px":[120,25,885,1390],"sha256":"8a2c3e98f3fd50cede50b47e611be7f7aae6ee88a4b4e8c35c6663c936db81ad"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
