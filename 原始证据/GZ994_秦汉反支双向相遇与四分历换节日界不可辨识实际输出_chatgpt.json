@@ -1,0 +1,309 @@
+{
+  "rows": [
+    {
+      "p": "子",
+      "r": 6,
+      "single": "巳",
+      "other": "亥",
+      "crossAt": 5.5
+    },
+    {
+      "p": "丑",
+      "r": 6,
+      "single": "午",
+      "other": "子",
+      "crossAt": 5
+    },
+    {
+      "p": "寅",
+      "r": 5,
+      "single": "午",
+      "other": "子",
+      "crossAt": 4.5
+    },
+    {
+      "p": "卯",
+      "r": 5,
+      "single": "未",
+      "other": "丑",
+      "crossAt": 4
+    },
+    {
+      "p": "辰",
+      "r": 4,
+      "single": "未",
+      "other": "丑",
+      "crossAt": 3.5
+    },
+    {
+      "p": "巳",
+      "r": 4,
+      "single": "申",
+      "other": "寅",
+      "crossAt": 3
+    },
+    {
+      "p": "午",
+      "r": 3,
+      "single": "申",
+      "other": "寅",
+      "crossAt": 2.5
+    },
+    {
+      "p": "未",
+      "r": 3,
+      "single": "酉",
+      "other": "卯",
+      "crossAt": 2
+    },
+    {
+      "p": "申",
+      "r": 2,
+      "single": "酉",
+      "other": "卯",
+      "crossAt": 1.5
+    },
+    {
+      "p": "酉",
+      "r": 2,
+      "single": "戌",
+      "other": "辰",
+      "crossAt": 1
+    },
+    {
+      "p": "戌",
+      "r": 1,
+      "single": "戌",
+      "other": "辰",
+      "crossAt": 0.5
+    },
+    {
+      "p": "亥",
+      "r": 1,
+      "single": "亥",
+      "other": "巳",
+      "crossAt": 0
+    }
+  ],
+  "samples": [
+    {
+      "month": 7,
+      "n": 28,
+      "observed": "癸未",
+      "moon": "丙辰",
+      "p": 4,
+      "day": "癸未",
+      "first": false,
+      "single": true,
+      "dual": true,
+      "firstDay": 4
+    },
+    {
+      "month": 12,
+      "n": 18,
+      "observed": "庚午",
+      "moon": "癸丑",
+      "p": 1,
+      "day": "庚午",
+      "first": false,
+      "single": true,
+      "dual": true,
+      "firstDay": 6
+    }
+  ],
+  "counts": {
+    "total": 708,
+    "first": 24,
+    "single": 70,
+    "dual": 118,
+    "dualOnly": 48,
+    "crossingMismatch": 0
+  },
+  "phase": [
+    {
+      "anchor": 0,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 1,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 2,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 3,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 4,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 5,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 6,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 7,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 8,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 9,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 10,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 11,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 12,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 13,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 14,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 15,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 16,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 17,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 18,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 19,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 20,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 21,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 22,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 23,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 24,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 25,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 26,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 27,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 28,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 29,
+      "exactMidnight": 1
+    },
+    {
+      "anchor": 30,
+      "exactMidnight": 0
+    },
+    {
+      "anchor": 31,
+      "exactMidnight": 1
+    }
+  ],
+  "ticks": [
+    1645,
+    4935,
+    705,
+    3995,
+    7285,
+    3055,
+    6345,
+    2115,
+    5405,
+    1175,
+    4465,
+    235,
+    3525,
+    6815,
+    2585,
+    5875
+  ],
+  "ext": [
+    {
+      "p": 0,
+      "single": 5,
+      "other": 11,
+      "match": true
+    },
+    {
+      "p": 3,
+      "single": 7,
+      "other": 1,
+      "match": true
+    },
+    {
+      "p": 7,
+      "single": 9,
+      "other": 3,
+      "match": true
+    },
+    {
+      "p": 8,
+      "single": 9,
+      "other": 3,
+      "match": true
+    }
+  ],
+  "tests": {
+    "oldConstants": true,
+    "phaseOdd": true,
+    "allOdd": true,
+    "distinct": true,
+    "dayMatch": true,
+    "repeat": true,
+    "crossing": true,
+    "counts": true,
+    "external": true,
+    "opposite": true,
+    "evenOdd": true
+  }
+}
