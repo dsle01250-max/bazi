@@ -1,0 +1,188 @@
+{
+  "scope": "Conditional horizontal vertical-gnomon azimuth projection, meridian-centered, geometric horizon; not a historical latitude estimate or night observation. Calibrate only on conventional winter 40-ke day and inherited epsilon.",
+  "eps": 23.7,
+  "p": 35.14402698234346,
+  "A": [
+    15,
+    45,
+    75,
+    105,
+    135,
+    165
+  ],
+  "obs": {
+    "winter": [
+      4,
+      14,
+      28,
+      41,
+      47,
+      49
+    ],
+    "equinox": [
+      2,
+      9,
+      18,
+      32,
+      41,
+      48
+    ],
+    "summer": [
+      1,
+      3,
+      9,
+      22,
+      36,
+      46
+    ]
+  },
+  "day": {
+    "winter": 20,
+    "equinox": 25,
+    "summer": 30
+  },
+  "pred": {
+    "winter": {
+      "values": [
+        3.9507714318896463,
+        13.347524098094429,
+        27.628772066456524,
+        41.496159277721254,
+        46.72186649465794,
+        49.079527770234314
+      ],
+      "residual": [
+        -0.0492285681103537,
+        -0.6524759019055715,
+        -0.3712279335434765,
+        0.49615927772125445,
+        -0.27813350534206194,
+        0.07952777023431423
+      ],
+      "rounded": [
+        4,
+        13,
+        28,
+        41,
+        47,
+        49
+      ],
+      "daylight": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "equinox": {
+      "values": [
+        2.4356218308276665,
+        8.312828801718238,
+        18.06630639436763,
+        31.93369360563236,
+        41.68717119828176,
+        47.564378169172336
+      ],
+      "residual": [
+        0.4356218308276665,
+        -0.6871711982817619,
+        0.0663063943676292,
+        -0.06630639436763985,
+        0.6871711982817601,
+        -0.4356218308276638
+      ],
+      "rounded": [
+        2,
+        8,
+        18,
+        32,
+        42,
+        48
+      ],
+      "daylight": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "summer": {
+      "values": [
+        0.9204722297656851,
+        3.2781335053420504,
+        8.503840722278742,
+        22.371227933543466,
+        36.652475901905554,
+        46.049228568110344
+      ],
+      "residual": [
+        -0.0795277702343149,
+        0.2781335053420504,
+        -0.496159277721258,
+        0.37122793354346584,
+        0.6524759019055537,
+        0.04922856811034393
+      ],
+      "rounded": [
+        1,
+        3,
+        9,
+        22,
+        37,
+        46
+      ],
+      "daylight": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  "bands": [
+    [
+      0.3527826686903741,
+      0.5910987784195303
+    ],
+    [
+      0.5913983513994713,
+      0.6795992982245267
+    ],
+    [
+      0.5258799000069425,
+      0.6191940498762254
+    ]
+  ],
+  "intersection": [
+    0.5913983513994713,
+    0.5910987784195303
+  ],
+  "bandGap": 0.0002995729799409874,
+  "daylightMidpoints": {
+    "winter": 21,
+    "equinox": 25,
+    "summer": 29
+  },
+  "visible": 9,
+  "extrapolated": 9,
+  "maxAbs": 0.6871711982817619,
+  "withinHalf": 14,
+  "withinOne": 18,
+  "checks": [
+    "phi above epsilon",
+    "18 boundaries",
+    "all within one ke",
+    "14 within half ke",
+    "equinox nearest-boundary bands disjoint",
+    "nine daylight and nine extrapolated",
+    "solstice theoretical half-turn",
+    "equinox theoretical symmetry",
+    "nominal midpoint mismatch at solstices"
+  ]
+}

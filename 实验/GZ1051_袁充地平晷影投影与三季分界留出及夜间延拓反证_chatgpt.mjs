@@ -1,0 +1,12 @@
+const calculate = function calculate(){
+ const d=Math.PI/180,A=[15,45,75,105,135,165],obs={winter:[4,14,28,41,47,49],equinox:[2,9,18,32,41,48],summer:[1,3,9,22,36,46]},day={winter:20,equinox:25,summer:30},eps=23.7,p=Math.atan(Math.cos(72*d)/Math.tan(eps*d))/d;
+ const bands=A.slice(0,3).map((a,i)=>[-.5,.5].map(e=>Math.tan((obs.equinox[i]+e)*3.6*d)/Math.tan(a*d)));
+ function az(h,phi,delta){return Math.atan2(Math.sin(h*d),Math.sin(phi*d)*Math.cos(h*d)-Math.cos(phi*d)*Math.tan(delta*d))/d}
+ function invert(a,phi,delta){let lo=0,hi=180;for(let i=0;i<60;i++){let m=(lo+hi)/2;if(az(m,phi,delta)<a)lo=m;else hi=m}return (lo+hi)/2/3.6}
+ let pred={};for(const [k,delta] of [["winter",-eps],["equinox",0],["summer",eps]]){let values=A.map(a=>invert(a,p,delta));pred[k]={values,residual:values.map((v,i)=>v-obs[k][i]),rounded:values.map(Math.round),daylight:values.map(v=>v<day[k])}}
+ const res=Object.values(pred).flatMap(x=>x.residual),visible=Object.values(pred).flatMap(x=>x.daylight).filter(Boolean).length,intersection=[Math.max(...bands.map(x=>x[0])),Math.min(...bands.map(x=>x[1]))],mid={winter:(14+28)/2,equinox:(18+32)/2,summer:(22+36)/2},checks=[];
+ function check(name,b){if(!b)throw Error(name);checks.push(name)}
+ check("phi above epsilon",p>eps);check("18 boundaries",res.length===18);check("all within one ke",res.every(x=>Math.abs(x)<1));check("14 within half ke",res.filter(x=>Math.abs(x)<=.5).length===14);check("equinox nearest-boundary bands disjoint",intersection[0]>intersection[1]);check("nine daylight and nine extrapolated",visible===9);check("solstice theoretical half-turn",pred.winter.values.every((v,i)=>Math.abs(v+pred.summer.values[5-i]-50)<1e-10));check("equinox theoretical symmetry",pred.equinox.values.every((v,i)=>Math.abs(v+pred.equinox.values[5-i]-50)<1e-10));check("nominal midpoint mismatch at solstices",mid.winter-day.winter===1&&mid.summer-day.summer===-1&&mid.equinox===day.equinox);
+ return {scope:"Conditional horizontal vertical-gnomon azimuth projection, meridian-centered, geometric horizon; not a historical latitude estimate or night observation. Calibrate only on conventional winter 40-ke day and inherited epsilon.",eps,p,A,obs,day,pred,bands,intersection,bandGap:intersection[0]-intersection[1],daylightMidpoints:mid,visible,extrapolated:18-visible,maxAbs:Math.max(...res.map(Math.abs)),withinHalf:res.filter(x=>Math.abs(x)<=.5).length,withinOne:res.filter(x=>Math.abs(x)<1).length,checks}
+};
+console.log(JSON.stringify(calculate(),null,2));
