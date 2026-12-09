@@ -1,0 +1,300 @@
+{
+  "rows": [
+    {
+      "b": 0,
+      "m": 10,
+      "f": 4,
+      "u": 0,
+      "v": 0,
+      "x": 9,
+      "y": 7,
+      "S": 16,
+      "M": 32,
+      "P": 63,
+      "wrongMale": 4,
+      "wrongFemale": 4
+    },
+    {
+      "b": 1,
+      "m": 9,
+      "f": 3,
+      "u": 11,
+      "v": 11,
+      "x": 4,
+      "y": 7,
+      "S": 11,
+      "M": 22,
+      "P": 28,
+      "wrongMale": 5,
+      "wrongFemale": 5
+    },
+    {
+      "b": 2,
+      "m": 8,
+      "f": 2,
+      "u": 10,
+      "v": 10,
+      "x": 5,
+      "y": 7,
+      "S": 12,
+      "M": 24,
+      "P": 35,
+      "wrongMale": 6,
+      "wrongFemale": 6
+    },
+    {
+      "b": 3,
+      "m": 7,
+      "f": 1,
+      "u": 9,
+      "v": 9,
+      "x": 6,
+      "y": 7,
+      "S": 13,
+      "M": 26,
+      "P": 42,
+      "wrongMale": 7,
+      "wrongFemale": 7
+    },
+    {
+      "b": 4,
+      "m": 6,
+      "f": 0,
+      "u": 8,
+      "v": 8,
+      "x": 7,
+      "y": 7,
+      "S": 14,
+      "M": 28,
+      "P": 49,
+      "wrongMale": 8,
+      "wrongFemale": 8
+    },
+    {
+      "b": 5,
+      "m": 5,
+      "f": 11,
+      "u": 7,
+      "v": 7,
+      "x": 8,
+      "y": 7,
+      "S": 15,
+      "M": 30,
+      "P": 56,
+      "wrongMale": 9,
+      "wrongFemale": 9
+    },
+    {
+      "b": 6,
+      "m": 4,
+      "f": 10,
+      "u": 6,
+      "v": 6,
+      "x": 9,
+      "y": 7,
+      "S": 16,
+      "M": 32,
+      "P": 63,
+      "wrongMale": 10,
+      "wrongFemale": 10
+    },
+    {
+      "b": 7,
+      "m": 3,
+      "f": 9,
+      "u": 5,
+      "v": 5,
+      "x": 4,
+      "y": 7,
+      "S": 11,
+      "M": 22,
+      "P": 28,
+      "wrongMale": 11,
+      "wrongFemale": 11
+    },
+    {
+      "b": 8,
+      "m": 2,
+      "f": 8,
+      "u": 4,
+      "v": 4,
+      "x": 5,
+      "y": 7,
+      "S": 12,
+      "M": 24,
+      "P": 35,
+      "wrongMale": 0,
+      "wrongFemale": 0
+    },
+    {
+      "b": 9,
+      "m": 1,
+      "f": 7,
+      "u": 3,
+      "v": 3,
+      "x": 6,
+      "y": 7,
+      "S": 13,
+      "M": 26,
+      "P": 42,
+      "wrongMale": 1,
+      "wrongFemale": 1
+    },
+    {
+      "b": 10,
+      "m": 0,
+      "f": 6,
+      "u": 2,
+      "v": 2,
+      "x": 7,
+      "y": 7,
+      "S": 14,
+      "M": 28,
+      "P": 49,
+      "wrongMale": 2,
+      "wrongFemale": 2
+    },
+    {
+      "b": 11,
+      "m": 11,
+      "f": 5,
+      "u": 1,
+      "v": 1,
+      "x": 8,
+      "y": 7,
+      "S": 15,
+      "M": 30,
+      "P": 56,
+      "wrongMale": 3,
+      "wrongFemale": 3
+    }
+  ],
+  "groups": {
+    "11": [
+      1,
+      7
+    ],
+    "12": [
+      2,
+      8
+    ],
+    "13": [
+      3,
+      9
+    ],
+    "14": [
+      4,
+      10
+    ],
+    "15": [
+      5,
+      11
+    ],
+    "16": [
+      0,
+      6
+    ]
+  },
+  "sets": {
+    "S": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "M": [
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ],
+    "P": [
+      28,
+      35,
+      42,
+      49,
+      56,
+      63
+    ]
+  },
+  "overlaps": [
+    {
+      "a": "S",
+      "b": "M",
+      "values": []
+    },
+    {
+      "a": "S",
+      "b": "P",
+      "values": []
+    },
+    {
+      "a": "M",
+      "b": "P",
+      "values": [
+        28
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "state": "王候选10",
+      "k": 10,
+      "addCommutes": true,
+      "productCommutes": false
+    },
+    {
+      "state": "王候选20",
+      "k": 20,
+      "addCommutes": true,
+      "productCommutes": false
+    },
+    {
+      "state": "相",
+      "k": 2,
+      "addCommutes": true,
+      "productCommutes": false
+    },
+    {
+      "state": "休",
+      "k": 1,
+      "addCommutes": true,
+      "productCommutes": true
+    },
+    {
+      "state": "囚死",
+      "k": 0.5,
+      "addCommutes": true,
+      "productCommutes": false
+    }
+  ],
+  "inverse": {
+    "addressMatches": [
+      4,
+      10
+    ],
+    "weightMatches": [
+      1,
+      4,
+      7,
+      10
+    ]
+  },
+  "tests": {
+    "bothSex": true,
+    "rotation": true,
+    "fixedWeight": true,
+    "sixGroups": true,
+    "opposite": true,
+    "example": true,
+    "linear": true,
+    "ordered": true,
+    "overlap": true,
+    "scale": true,
+    "inverseNegative": true
+  }
+}
