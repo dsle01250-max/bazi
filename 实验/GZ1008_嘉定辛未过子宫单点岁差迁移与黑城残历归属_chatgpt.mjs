@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+function run(g,e,k,a){
+const P=g.P,Y=g.Y,mod=(v,p)=>(v%p+p)%p,rate=251.01/16900,rateRounded=k.rows[1].period-k.rows[1].Y,rateTong=k.rows[0].period-k.rows[0].Y,years=45,window=a.rows.find(x=>x.julian[0]===1211).archiveCrossingDayWindow;
+const anchors=[{name:"开禧条件冬至",w:k.rows[1].W},{name:"统天条件冬至",w:k.rows[0].W}];
+const models=g.models.map((m,i)=>{let ang=mod(m.rows.find(x=>x.b==="子").x,P),arr=e.models[i].e,advance=t=>{let u=t/(Y/24),j=Math.floor(u),f=u-j;return t*P/Y+arr[j]*(1-f)+arr[j+1]*f;};
+const rows=anchors.map(({name,w})=>{let bounds=window.map(h=>(ang-advance((h-w.hour)/24-w.dayOffset))/years).reverse();
+let cases=[{name:"无漂移",rate:0},{name:"开禧原载岁差",rate},{name:"开禧约周天差",rate:rateRounded},{name:"统天约周天差",rate:rateTong},{name:"反号负控",rate:-rate}].map(c=>{let target=ang-years*c.rate,lo=0,hi=45;for(let j=0;j<60;j++){let t=(lo+hi)/2;if(advance(t)<target)lo=t;else hi=t;}let elapsed=(lo+hi)/2,hours=24*(w.dayOffset+elapsed)+w.hour;return {...c,target,elapsed,hours,hit:hours>=window[0]&&hours<window[1],residual:advance(elapsed)-target};});return {name,w,admissibleRateOpenClosed:bounds,cases};});return {name:m.name,ang,rows};});
+const tests={five:models.length===5,window:window.join()==="-72,-48",anchor2:anchors.length===2,ratePositive:rate>0&&rate<.02,driftPass:models.every(m=>m.rows.every(r=>r.cases.slice(1,4).every(c=>c.hit))),zeroFails:models.every(m=>m.rows.every(r=>!r.cases[0].hit)),reverseFails:models.every(m=>m.rows.every(r=>!r.cases[4].hit)),notUnique:models.every(m=>m.rows.every(r=>r.admissibleRateOpenClosed[1]-r.admissibleRateOpenClosed[0]>.02)),solver:models.every(m=>m.rows.every(r=>r.cases.every(c=>Math.abs(c.residual)<1e-9))),singlePoint:models.every(m=>m.ang>32&&m.ang<33)};
+for(let [k,v] of Object.entries(tests))if(!v)throw Error(k);
+return {scope:"One later-transmitted 1211 solar entry day; 1256 choosing-time proxy gate assumed homologous; conditional winter anchors from GZ450, shared GZ1006 interpolated correction. No fitted drift, no new calendar engine, no absolute stellar gate or complete shape test. Rate intervals open lower closed upper for half-open time window.",years,P,Y,window,rate,rateRounded,rateTong,models,tests};}
+const paths=["../原始证据/GZ1007_会天盈缩后十二次角界及赤道等分投影留验实际输出_chatgpt.json","../原始证据/GZ1006_宋历盈缩反对称与会天对宫时差无调参留验实际输出_chatgpt.json","../实验/GZ450_冬至锚竞争与太阳过宫实际输出_chatgpt.json","../实验/GZ445_宋代合璧宿度实际输出_chatgpt.json"];
+console.log(JSON.stringify(run(...paths.map(x=>JSON.parse(readFileSync(new URL(x,import.meta.url),'utf8')))),null,2));
