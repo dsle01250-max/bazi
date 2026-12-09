@@ -1,0 +1,11 @@
+import fs from "node:fs";
+function exp(g){
+let checks=0;const check=(x,m)=>{if(!x)throw Error(m);checks++};const ord=g.order,sheng=["木","火","土","金","水"],rows=[{host:"木",addresses:["甲","乙","寅","卯","辰"],roles:["木","金","火","水","土"]},{host:"火",addresses:["丙","丁","巳","午","未"],roles:["火","水","金","木","土"]},{host:"金",addresses:["庚","辛","申","酉","戌"],roles:["金","火","水","木","土"]},{host:"水",addresses:["壬","癸","亥","子","丑"],roles:["水","土","木","火","金"]}];
+const rotate=(o,h)=>o.map((_,i)=>o[(o.indexOf(h)+i)%5]);const compare=(o,r)=>rotate(o,r.host).filter((p,i)=>p===r.roles[i]).length;
+function perm(a){return a.length===0?[[]]:a.flatMap((p,i)=>perm(a.filter((_,j)=>i!==j)).map(b=>[p,...b]));}
+let candidates=perm(ord.filter(x=>x!=="木")).map(x=>["木",...x]).map(o=>({order:o,scores:rows.map(r=>compare(o,r))})).map(x=>({...x,total:x.scores.reduce((a,b)=>a+b,0),full:x.scores.filter(n=>n===5).length})).sort((a,b)=>b.total-a.total||b.full-a.full);
+const fixed=rows.map(r=>({...r,planet:rotate(ord,r.host),sheng:rotate(sheng,r.host),planetMatch:compare(ord,r),shengMatch:compare(sheng,r)}));
+const exclusions=[["金","木"],["木","金"],["水","火"],["火","水"],["水","金"],["水","木"],["火","金"]],abstract=ord.flatMap(h=>ord.map(q=>({h,q,abstract:true,explicitExclusion:exclusions.some(x=>x[0]===h&&x[1]===q)})));
+const z=Object.entries(g.pairs);check(z.length===25&&z.every(x=>x[1]===12),"GZ1044 pairs");check(rows.every(r=>new Set(r.roles).size===5&&r.roles[0]===r.host),"row complete");check(candidates.length===24,"cycles");check(candidates.every(c=>c.full<=1),"no full cycle");check(abstract.filter(r=>r.explicitExclusion).length===7,"negative directions");check(abstract.some(r=>r.h==="水"&&r.q==="金"&&r.explicitExclusion)&&!abstract.find(r=>r.h==="金"&&r.q==="水").explicitExclusion,"asymmetry");check(new Set(rows.flatMap(r=>r.roles.map(x=>r.host+"/"+x))).size===20,"four hosts");return {scope:"canonical typed addresses [yang stem,yin stem,meng,zhong,ji]; not a chronological guest sequence. Wuxing Dayi vol2 L38; explicit negs only, unknown not positive.",fixed,candidates,abstract,checks};
+}
+console.log(JSON.stringify(exp(JSON.parse(fs.readFileSync(process.argv[2]??"原始证据/GZ1044_五曜界限主客与七曜时权递归移植及联合取址实际输出_chatgpt.json","utf8"))),null,2));
