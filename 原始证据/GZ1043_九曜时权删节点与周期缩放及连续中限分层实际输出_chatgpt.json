@@ -1,0 +1,1060 @@
+{
+  "unitsPerYear": 175,
+  "weights": {
+    "Sun": 10,
+    "Venus": 8,
+    "Mercury": 13,
+    "Moon": 9,
+    "Saturn": 11,
+    "Jupiter": 12,
+    "Mars": 7,
+    "North": 3,
+    "South": 2
+  },
+  "models": {
+    "day": {
+      "original": [
+        {
+          "p": "Sun",
+          "start": 0,
+          "end": 1750
+        },
+        {
+          "p": "Venus",
+          "start": 1750,
+          "end": 3150
+        },
+        {
+          "p": "Mercury",
+          "start": 3150,
+          "end": 5425
+        },
+        {
+          "p": "Moon",
+          "start": 5425,
+          "end": 7000
+        },
+        {
+          "p": "Saturn",
+          "start": 7000,
+          "end": 8925
+        },
+        {
+          "p": "Jupiter",
+          "start": 8925,
+          "end": 11025
+        },
+        {
+          "p": "Mars",
+          "start": 11025,
+          "end": 12250
+        },
+        {
+          "p": "North",
+          "start": 12250,
+          "end": 12775
+        },
+        {
+          "p": "South",
+          "start": 12775,
+          "end": 13125
+        }
+      ],
+      "deleteNorth": [
+        {
+          "p": "Sun",
+          "start": 0,
+          "end": 1750
+        },
+        {
+          "p": "Venus",
+          "start": 1750,
+          "end": 3150
+        },
+        {
+          "p": "Mercury",
+          "start": 3150,
+          "end": 5425
+        },
+        {
+          "p": "Moon",
+          "start": 5425,
+          "end": 7000
+        },
+        {
+          "p": "Saturn",
+          "start": 7000,
+          "end": 8925
+        },
+        {
+          "p": "Jupiter",
+          "start": 8925,
+          "end": 11025
+        },
+        {
+          "p": "Mars",
+          "start": 11025,
+          "end": 12250
+        },
+        {
+          "p": "South",
+          "start": 12250,
+          "end": 12600
+        }
+      ],
+      "scale24over25": [
+        {
+          "p": "Sun",
+          "start": 0,
+          "end": 1680
+        },
+        {
+          "p": "Venus",
+          "start": 1680,
+          "end": 3024
+        },
+        {
+          "p": "Mercury",
+          "start": 3024,
+          "end": 5208
+        },
+        {
+          "p": "Moon",
+          "start": 5208,
+          "end": 6720
+        },
+        {
+          "p": "Saturn",
+          "start": 6720,
+          "end": 8568
+        },
+        {
+          "p": "Jupiter",
+          "start": 8568,
+          "end": 10584
+        },
+        {
+          "p": "Mars",
+          "start": 10584,
+          "end": 11760
+        },
+        {
+          "p": "North",
+          "start": 11760,
+          "end": 12264
+        },
+        {
+          "p": "South",
+          "start": 12264,
+          "end": 12600
+        }
+      ],
+      "angularBoundaries75": [
+        {
+          "p": "Sun",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "p": "Venus",
+          "start": 48,
+          "end": 86.4
+        },
+        {
+          "p": "Mercury",
+          "start": 86.4,
+          "end": 148.8
+        },
+        {
+          "p": "Moon",
+          "start": 148.8,
+          "end": 192
+        },
+        {
+          "p": "Saturn",
+          "start": 192,
+          "end": 244.8
+        },
+        {
+          "p": "Jupiter",
+          "start": 244.8,
+          "end": 302.4
+        },
+        {
+          "p": "Mars",
+          "start": 302.4,
+          "end": 336
+        },
+        {
+          "p": "North",
+          "start": 336,
+          "end": 350.4
+        },
+        {
+          "p": "South",
+          "start": 350.4,
+          "end": 360
+        }
+      ],
+      "weightedStartCoincidentWithTwelveEqual": [
+        "Sun"
+      ],
+      "weightedStartCoincidentWithNineEqual": [
+        "Sun"
+      ],
+      "comparison": {
+        "same": 10605,
+        "different": 1995,
+        "byPair": {
+          "Sun/Sun": 1680,
+          "Sun/Venus": 70,
+          "Venus/Venus": 1274,
+          "Venus/Mercury": 126,
+          "Mercury/Mercury": 2058,
+          "Mercury/Moon": 217,
+          "Moon/Moon": 1295,
+          "Moon/Saturn": 280,
+          "Saturn/Saturn": 1568,
+          "Saturn/Jupiter": 357,
+          "Jupiter/Jupiter": 1659,
+          "Jupiter/Mars": 441,
+          "Mars/Mars": 735,
+          "Mars/North": 490,
+          "South/North": 14,
+          "South/South": 336
+        }
+      },
+      "subperiods": [
+        {
+          "major": "Sun",
+          "minor": "Sun",
+          "start": 0,
+          "end": 250
+        },
+        {
+          "major": "Sun",
+          "minor": "Venus",
+          "start": 250,
+          "end": 500
+        },
+        {
+          "major": "Sun",
+          "minor": "Mercury",
+          "start": 500,
+          "end": 750
+        },
+        {
+          "major": "Sun",
+          "minor": "Moon",
+          "start": 750,
+          "end": 1000
+        },
+        {
+          "major": "Sun",
+          "minor": "Saturn",
+          "start": 1000,
+          "end": 1250
+        },
+        {
+          "major": "Sun",
+          "minor": "Jupiter",
+          "start": 1250,
+          "end": 1500
+        },
+        {
+          "major": "Sun",
+          "minor": "Mars",
+          "start": 1500,
+          "end": 1750
+        },
+        {
+          "major": "Venus",
+          "minor": "Venus",
+          "start": 1750,
+          "end": 1950
+        },
+        {
+          "major": "Venus",
+          "minor": "Mercury",
+          "start": 1950,
+          "end": 2150
+        },
+        {
+          "major": "Venus",
+          "minor": "Moon",
+          "start": 2150,
+          "end": 2350
+        },
+        {
+          "major": "Venus",
+          "minor": "Saturn",
+          "start": 2350,
+          "end": 2550
+        },
+        {
+          "major": "Venus",
+          "minor": "Jupiter",
+          "start": 2550,
+          "end": 2750
+        },
+        {
+          "major": "Venus",
+          "minor": "Mars",
+          "start": 2750,
+          "end": 2950
+        },
+        {
+          "major": "Venus",
+          "minor": "Sun",
+          "start": 2950,
+          "end": 3150
+        },
+        {
+          "major": "Mercury",
+          "minor": "Mercury",
+          "start": 3150,
+          "end": 3475
+        },
+        {
+          "major": "Mercury",
+          "minor": "Moon",
+          "start": 3475,
+          "end": 3800
+        },
+        {
+          "major": "Mercury",
+          "minor": "Saturn",
+          "start": 3800,
+          "end": 4125
+        },
+        {
+          "major": "Mercury",
+          "minor": "Jupiter",
+          "start": 4125,
+          "end": 4450
+        },
+        {
+          "major": "Mercury",
+          "minor": "Mars",
+          "start": 4450,
+          "end": 4775
+        },
+        {
+          "major": "Mercury",
+          "minor": "Sun",
+          "start": 4775,
+          "end": 5100
+        },
+        {
+          "major": "Mercury",
+          "minor": "Venus",
+          "start": 5100,
+          "end": 5425
+        },
+        {
+          "major": "Moon",
+          "minor": "Moon",
+          "start": 5425,
+          "end": 5650
+        },
+        {
+          "major": "Moon",
+          "minor": "Saturn",
+          "start": 5650,
+          "end": 5875
+        },
+        {
+          "major": "Moon",
+          "minor": "Jupiter",
+          "start": 5875,
+          "end": 6100
+        },
+        {
+          "major": "Moon",
+          "minor": "Mars",
+          "start": 6100,
+          "end": 6325
+        },
+        {
+          "major": "Moon",
+          "minor": "Sun",
+          "start": 6325,
+          "end": 6550
+        },
+        {
+          "major": "Moon",
+          "minor": "Venus",
+          "start": 6550,
+          "end": 6775
+        },
+        {
+          "major": "Moon",
+          "minor": "Mercury",
+          "start": 6775,
+          "end": 7000
+        },
+        {
+          "major": "Saturn",
+          "minor": "Saturn",
+          "start": 7000,
+          "end": 7275
+        },
+        {
+          "major": "Saturn",
+          "minor": "Jupiter",
+          "start": 7275,
+          "end": 7550
+        },
+        {
+          "major": "Saturn",
+          "minor": "Mars",
+          "start": 7550,
+          "end": 7825
+        },
+        {
+          "major": "Saturn",
+          "minor": "Sun",
+          "start": 7825,
+          "end": 8100
+        },
+        {
+          "major": "Saturn",
+          "minor": "Venus",
+          "start": 8100,
+          "end": 8375
+        },
+        {
+          "major": "Saturn",
+          "minor": "Mercury",
+          "start": 8375,
+          "end": 8650
+        },
+        {
+          "major": "Saturn",
+          "minor": "Moon",
+          "start": 8650,
+          "end": 8925
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Jupiter",
+          "start": 8925,
+          "end": 9225
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Mars",
+          "start": 9225,
+          "end": 9525
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Sun",
+          "start": 9525,
+          "end": 9825
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Venus",
+          "start": 9825,
+          "end": 10125
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Mercury",
+          "start": 10125,
+          "end": 10425
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Moon",
+          "start": 10425,
+          "end": 10725
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Saturn",
+          "start": 10725,
+          "end": 11025
+        },
+        {
+          "major": "Mars",
+          "minor": "Mars",
+          "start": 11025,
+          "end": 11200
+        },
+        {
+          "major": "Mars",
+          "minor": "Sun",
+          "start": 11200,
+          "end": 11375
+        },
+        {
+          "major": "Mars",
+          "minor": "Venus",
+          "start": 11375,
+          "end": 11550
+        },
+        {
+          "major": "Mars",
+          "minor": "Mercury",
+          "start": 11550,
+          "end": 11725
+        },
+        {
+          "major": "Mars",
+          "minor": "Moon",
+          "start": 11725,
+          "end": 11900
+        },
+        {
+          "major": "Mars",
+          "minor": "Saturn",
+          "start": 11900,
+          "end": 12075
+        },
+        {
+          "major": "Mars",
+          "minor": "Jupiter",
+          "start": 12075,
+          "end": 12250
+        },
+        {
+          "major": "North",
+          "minor": null,
+          "start": 12250,
+          "end": 12775
+        },
+        {
+          "major": "South",
+          "minor": null,
+          "start": 12775,
+          "end": 13125
+        }
+      ]
+    },
+    "night": {
+      "original": [
+        {
+          "p": "Moon",
+          "start": 0,
+          "end": 1575
+        },
+        {
+          "p": "Saturn",
+          "start": 1575,
+          "end": 3500
+        },
+        {
+          "p": "Jupiter",
+          "start": 3500,
+          "end": 5600
+        },
+        {
+          "p": "Mars",
+          "start": 5600,
+          "end": 6825
+        },
+        {
+          "p": "Sun",
+          "start": 6825,
+          "end": 8575
+        },
+        {
+          "p": "Venus",
+          "start": 8575,
+          "end": 9975
+        },
+        {
+          "p": "Mercury",
+          "start": 9975,
+          "end": 12250
+        },
+        {
+          "p": "North",
+          "start": 12250,
+          "end": 12775
+        },
+        {
+          "p": "South",
+          "start": 12775,
+          "end": 13125
+        }
+      ],
+      "deleteNorth": [
+        {
+          "p": "Moon",
+          "start": 0,
+          "end": 1575
+        },
+        {
+          "p": "Saturn",
+          "start": 1575,
+          "end": 3500
+        },
+        {
+          "p": "Jupiter",
+          "start": 3500,
+          "end": 5600
+        },
+        {
+          "p": "Mars",
+          "start": 5600,
+          "end": 6825
+        },
+        {
+          "p": "Sun",
+          "start": 6825,
+          "end": 8575
+        },
+        {
+          "p": "Venus",
+          "start": 8575,
+          "end": 9975
+        },
+        {
+          "p": "Mercury",
+          "start": 9975,
+          "end": 12250
+        },
+        {
+          "p": "South",
+          "start": 12250,
+          "end": 12600
+        }
+      ],
+      "scale24over25": [
+        {
+          "p": "Moon",
+          "start": 0,
+          "end": 1512
+        },
+        {
+          "p": "Saturn",
+          "start": 1512,
+          "end": 3360
+        },
+        {
+          "p": "Jupiter",
+          "start": 3360,
+          "end": 5376
+        },
+        {
+          "p": "Mars",
+          "start": 5376,
+          "end": 6552
+        },
+        {
+          "p": "Sun",
+          "start": 6552,
+          "end": 8232
+        },
+        {
+          "p": "Venus",
+          "start": 8232,
+          "end": 9576
+        },
+        {
+          "p": "Mercury",
+          "start": 9576,
+          "end": 11760
+        },
+        {
+          "p": "North",
+          "start": 11760,
+          "end": 12264
+        },
+        {
+          "p": "South",
+          "start": 12264,
+          "end": 12600
+        }
+      ],
+      "angularBoundaries75": [
+        {
+          "p": "Moon",
+          "start": 0,
+          "end": 43.2
+        },
+        {
+          "p": "Saturn",
+          "start": 43.2,
+          "end": 96
+        },
+        {
+          "p": "Jupiter",
+          "start": 96,
+          "end": 153.6
+        },
+        {
+          "p": "Mars",
+          "start": 153.6,
+          "end": 187.2
+        },
+        {
+          "p": "Sun",
+          "start": 187.2,
+          "end": 235.2
+        },
+        {
+          "p": "Venus",
+          "start": 235.2,
+          "end": 273.6
+        },
+        {
+          "p": "Mercury",
+          "start": 273.6,
+          "end": 336
+        },
+        {
+          "p": "North",
+          "start": 336,
+          "end": 350.4
+        },
+        {
+          "p": "South",
+          "start": 350.4,
+          "end": 360
+        }
+      ],
+      "weightedStartCoincidentWithTwelveEqual": [
+        "Moon"
+      ],
+      "weightedStartCoincidentWithNineEqual": [
+        "Moon"
+      ],
+      "comparison": {
+        "same": 10654,
+        "different": 1946,
+        "byPair": {
+          "Moon/Moon": 1512,
+          "Moon/Saturn": 63,
+          "Saturn/Saturn": 1785,
+          "Saturn/Jupiter": 140,
+          "Jupiter/Jupiter": 1876,
+          "Jupiter/Mars": 224,
+          "Mars/Mars": 952,
+          "Mars/Sun": 273,
+          "Sun/Sun": 1407,
+          "Sun/Venus": 343,
+          "Venus/Venus": 1001,
+          "Venus/Mercury": 399,
+          "Mercury/Mercury": 1785,
+          "Mercury/North": 490,
+          "South/North": 14,
+          "South/South": 336
+        }
+      },
+      "subperiods": [
+        {
+          "major": "Moon",
+          "minor": "Moon",
+          "start": 0,
+          "end": 225
+        },
+        {
+          "major": "Moon",
+          "minor": "Saturn",
+          "start": 225,
+          "end": 450
+        },
+        {
+          "major": "Moon",
+          "minor": "Jupiter",
+          "start": 450,
+          "end": 675
+        },
+        {
+          "major": "Moon",
+          "minor": "Mars",
+          "start": 675,
+          "end": 900
+        },
+        {
+          "major": "Moon",
+          "minor": "Sun",
+          "start": 900,
+          "end": 1125
+        },
+        {
+          "major": "Moon",
+          "minor": "Venus",
+          "start": 1125,
+          "end": 1350
+        },
+        {
+          "major": "Moon",
+          "minor": "Mercury",
+          "start": 1350,
+          "end": 1575
+        },
+        {
+          "major": "Saturn",
+          "minor": "Saturn",
+          "start": 1575,
+          "end": 1850
+        },
+        {
+          "major": "Saturn",
+          "minor": "Jupiter",
+          "start": 1850,
+          "end": 2125
+        },
+        {
+          "major": "Saturn",
+          "minor": "Mars",
+          "start": 2125,
+          "end": 2400
+        },
+        {
+          "major": "Saturn",
+          "minor": "Sun",
+          "start": 2400,
+          "end": 2675
+        },
+        {
+          "major": "Saturn",
+          "minor": "Venus",
+          "start": 2675,
+          "end": 2950
+        },
+        {
+          "major": "Saturn",
+          "minor": "Mercury",
+          "start": 2950,
+          "end": 3225
+        },
+        {
+          "major": "Saturn",
+          "minor": "Moon",
+          "start": 3225,
+          "end": 3500
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Jupiter",
+          "start": 3500,
+          "end": 3800
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Mars",
+          "start": 3800,
+          "end": 4100
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Sun",
+          "start": 4100,
+          "end": 4400
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Venus",
+          "start": 4400,
+          "end": 4700
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Mercury",
+          "start": 4700,
+          "end": 5000
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Moon",
+          "start": 5000,
+          "end": 5300
+        },
+        {
+          "major": "Jupiter",
+          "minor": "Saturn",
+          "start": 5300,
+          "end": 5600
+        },
+        {
+          "major": "Mars",
+          "minor": "Mars",
+          "start": 5600,
+          "end": 5775
+        },
+        {
+          "major": "Mars",
+          "minor": "Sun",
+          "start": 5775,
+          "end": 5950
+        },
+        {
+          "major": "Mars",
+          "minor": "Venus",
+          "start": 5950,
+          "end": 6125
+        },
+        {
+          "major": "Mars",
+          "minor": "Mercury",
+          "start": 6125,
+          "end": 6300
+        },
+        {
+          "major": "Mars",
+          "minor": "Moon",
+          "start": 6300,
+          "end": 6475
+        },
+        {
+          "major": "Mars",
+          "minor": "Saturn",
+          "start": 6475,
+          "end": 6650
+        },
+        {
+          "major": "Mars",
+          "minor": "Jupiter",
+          "start": 6650,
+          "end": 6825
+        },
+        {
+          "major": "Sun",
+          "minor": "Sun",
+          "start": 6825,
+          "end": 7075
+        },
+        {
+          "major": "Sun",
+          "minor": "Venus",
+          "start": 7075,
+          "end": 7325
+        },
+        {
+          "major": "Sun",
+          "minor": "Mercury",
+          "start": 7325,
+          "end": 7575
+        },
+        {
+          "major": "Sun",
+          "minor": "Moon",
+          "start": 7575,
+          "end": 7825
+        },
+        {
+          "major": "Sun",
+          "minor": "Saturn",
+          "start": 7825,
+          "end": 8075
+        },
+        {
+          "major": "Sun",
+          "minor": "Jupiter",
+          "start": 8075,
+          "end": 8325
+        },
+        {
+          "major": "Sun",
+          "minor": "Mars",
+          "start": 8325,
+          "end": 8575
+        },
+        {
+          "major": "Venus",
+          "minor": "Venus",
+          "start": 8575,
+          "end": 8775
+        },
+        {
+          "major": "Venus",
+          "minor": "Mercury",
+          "start": 8775,
+          "end": 8975
+        },
+        {
+          "major": "Venus",
+          "minor": "Moon",
+          "start": 8975,
+          "end": 9175
+        },
+        {
+          "major": "Venus",
+          "minor": "Saturn",
+          "start": 9175,
+          "end": 9375
+        },
+        {
+          "major": "Venus",
+          "minor": "Jupiter",
+          "start": 9375,
+          "end": 9575
+        },
+        {
+          "major": "Venus",
+          "minor": "Mars",
+          "start": 9575,
+          "end": 9775
+        },
+        {
+          "major": "Venus",
+          "minor": "Sun",
+          "start": 9775,
+          "end": 9975
+        },
+        {
+          "major": "Mercury",
+          "minor": "Mercury",
+          "start": 9975,
+          "end": 10300
+        },
+        {
+          "major": "Mercury",
+          "minor": "Moon",
+          "start": 10300,
+          "end": 10625
+        },
+        {
+          "major": "Mercury",
+          "minor": "Saturn",
+          "start": 10625,
+          "end": 10950
+        },
+        {
+          "major": "Mercury",
+          "minor": "Jupiter",
+          "start": 10950,
+          "end": 11275
+        },
+        {
+          "major": "Mercury",
+          "minor": "Mars",
+          "start": 11275,
+          "end": 11600
+        },
+        {
+          "major": "Mercury",
+          "minor": "Sun",
+          "start": 11600,
+          "end": 11925
+        },
+        {
+          "major": "Mercury",
+          "minor": "Venus",
+          "start": 11925,
+          "end": 12250
+        },
+        {
+          "major": "North",
+          "minor": null,
+          "start": 12250,
+          "end": 12775
+        },
+        {
+          "major": "South",
+          "minor": null,
+          "start": 12775,
+          "end": 13125
+        }
+      ]
+    }
+  },
+  "checks": 23,
+  "ocrHeadOneTotal": 73
+}
