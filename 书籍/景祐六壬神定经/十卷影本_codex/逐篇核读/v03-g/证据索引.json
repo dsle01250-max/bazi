@@ -1,0 +1,65 @@
+{
+  "schema":1,
+  "batch":"SJ-V03-G",
+  "date":"2026-12-09",
+  "signed_by":"Codex",
+  "base_commit":"0b3494c024635c2694f9e048af1a7f5a15457aa8",
+  "observed_upstream_commit":"ebcb03c3d488dd67ae6579817139f411197bfc68",
+  "read_scope":{
+    "start":"ms-29fc7660:p092:L 九醜卦第六十",
+    "end":"ms-29fc7660:p098:R before 天禍卦 title",
+    "chapters_read":2,
+    "pdf_pages_touched_in_continuous_span":7,
+    "new_nonrepeat_text_pages":[93,94,95,96,98],
+    "continuous_chapters_cumulative":61,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative":90,
+    "pdf_pages_exhaustively_collated":0,
+    "next":"p098:R 天禍、p099:R 天寇；目次為六十二/六十三，正文兩題頭均作六十三，按名定位"
+  },
+  "sections":[
+    {"id":"V03-60","title":"九醜卦","ms":"p092:L–p094:L","role":"日干与仲支先限候选；大小時按月两路，观测到卯地与子时分用；大吉与白虎为此例盘面标志"},
+    {"id":"V03-61","title":"二煩卦","ms":"p094:L–p098:R","role":"日宿月将、月宿枚举、仲位与斗系分层；分天烦、地烦与合用例，月宿算法未闭合"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "stem_seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "mansion_order":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "frozen_depth":"原始证据/GZ609_涉害76分型实际输出_chatgpt.json",
+    "earlier_moon_work":"原始证据/GZ417_心镜重留与二烦原表_chatgpt.md",
+    "late_nine":"https://www.shidianguji.com/zh/book/SK1599/chapter/1k1lql3qjpkqa",
+    "late_depth":"https://www.shidianguji.com/zh/book/SK1599/chapter/1m1g2evjvmoez",
+    "late_two":"https://www.shidianguji.com/book/SK1599/chapter/1m1g2fb89259u"
+  },
+  "nine":{
+    "day":"乙卯","month":2,"hour":"子","general":"戌","month_builder_start":"寅",
+    "great_shi_start":"卯","eligible_stems":"乙戊己辛壬","cardinals":"子卯午酉",
+    "attested_first":"丑","attested_ground":"卯","attested_first_officer":"白虎",
+    "native_passes_in_full_not_listed":true,
+    "late_same_board":{"day":"乙卯","hour":"寅","general":"子","attested_passes":"亥酉未"}
+  },
+  "two":{
+    "day":"壬子","month":6,"month_day":2,"hour":"卯","general":"午","day_luminary_address":"午","moon_address":"午",
+    "attested_ground":"卯","attested_dou_binding_set":"丑未","passes":"午酉子","officers":["螣蛇","勾陳","白虎"],
+    "mansion_month_seeds":["室","奎","胃","畢","井","鬼","張","角","氐","心","箕","女"],
+    "written_extra_hold":["奎","井","張","畢","氐","箕","室"],
+    "pace_wording":"每一月後一宿；月字照录，逐日推进另作候选而非释定",
+    "first_month_statement":{"month":1,"month_day":15,"stated_mansion":"張"},
+    "dou_proxy_sky":"辰","dou_proxy_scope":"仅并列用后传的天罡地址代理检查例中丑未可能性，非实测北斗朝向"
+  },
+  "pagination":{
+    "repeated_scan_pair":[96,97],
+    "same_content_not_byte_identical":true,
+    "toc_p069":{"天禍":62,"天寇":63},
+    "body_heading":{"p098:R 天禍":63,"p099:R 天寇":63},
+    "status":"正文天禍在，不登记为缺章；编号异同保留。"
+  },
+  "witnesses":[
+    {"file":"witness-p069-toc.jpg","page":69,"dpi":170,"box_px":[1025,140,400,975],"sha256":"8c3387d95f837a3bffd88e2bb82f6767523c05e314b098665a738d3dba72e883"},
+    {"file":"witness-p094-nine.jpg","page":94,"dpi":170,"box_px":null,"sha256":"5535b2b98fc629f14f8a8d2a73482b37e531621ee2c6b8656b00c1a4ebc05bcc"},
+    {"file":"witness-p096-two.jpg","page":96,"dpi":170,"box_px":null,"sha256":"49dab9fdf06d6cb1ca452766ad57a8376adc9cbc2106839abfc1a8ccf906d389"},
+    {"file":"witness-p097-repeat.jpg","page":97,"dpi":170,"box_px":null,"sha256":"5591ab6f8501899506e0efc727c09264059b8a43d05f4179bbabcd5925b78de6"},
+    {"file":"witness-p098-next.jpg","page":98,"dpi":170,"box_px":[1440,50,525,920],"sha256":"c31dc68863ee18fcf1f0fa7c7bfa489bcaad1ebdd548c7556fef6ba6aaf1516f"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
