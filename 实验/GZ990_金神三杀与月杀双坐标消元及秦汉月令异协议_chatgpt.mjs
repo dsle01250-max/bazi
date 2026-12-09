@@ -1,0 +1,7 @@
+function experiment(){
+ const B=[...Array(12).keys()],m=x=>(x%12+12)%12,G=b=>m(5-4*b),M=a=>m(7-3*a),J=a=>m(1-a);
+ const rows=B.flatMap(b=>B.map(a=>{const t=m(a+10-b),j=J(a),tj=m(j+10-b);return {b,a,j,t,tj,g:G(b),ms:M(a),gold:t===G(b),month:t===M(a),goldJ:tj===G(b),monthJ:tj===M(a),monthJJ:tj===M(j),yearMonth:a===M(b),qSeason:m(4+3*Math.floor(m(a-2)/3)),monthClock:M(a),direct:G(b)===a}}));
+ const hits=k=>rows.filter(r=>r[k]),pairs=arr=>arr.map(r=>[r.b,r.a]);const both=rows.filter(r=>r.gold&&r.month),bothJ=rows.filter(r=>r.goldJ&&r.monthJ),bothJJ=rows.filter(r=>r.goldJ&&r.monthJJ);const ms=B.map(a=>({a,M:M(a),qSeason:m(4+3*Math.floor(m(a-2)/3))}));const tests={goldEquiv:rows.every(r=>r.gold===r.yearMonth),goldCount:hits("gold").length===12,monthCount:hits("month").length===12,monthYears:[...new Set(hits("month").map(r=>r.b))].join(",")==="3,7,11",goldJCount:hits("goldJ").length===12,monthJCount:hits("monthJ").length===12,monthJYears:[...new Set(hits("monthJ").map(r=>r.b))].join(",")==="0,2,4,6,8,10",noGoldOverlap:rows.every(r=>!(r.gold&&r.goldJ)),noMonthOverlap:rows.every(r=>!(r.month&&r.monthJ)),both:pairs(both).flat().join(",")==="7,10",bothJ:pairs(bothJ).flat().join(",")==="4,6",bothJJ:pairs(bothJJ).flat().join(",")==="7,3",seasonDistinct:ms.filter(r=>r.M===r.qSeason).length===0};
+ if(!Object.values(tests).every(Boolean))throw Error(JSON.stringify({tests,ms,both,bothJ,bothJJ}));return {rows,ms,both,bothJ,bothJJ,tests};
+}
+console.log(JSON.stringify(experiment(),null,2));
