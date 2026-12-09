@@ -1,0 +1,119 @@
+{
+  "pairs": [
+    {
+      "m": 1,
+      "s": 0,
+      "y": 1
+    },
+    {
+      "m": 0,
+      "s": 1,
+      "y": 1
+    },
+    {
+      "m": 1,
+      "s": 1,
+      "y": 1
+    },
+    {
+      "m": 0,
+      "s": 0,
+      "y": 0
+    }
+  ],
+  "mixture": {
+    "identity": 3,
+    "mars": 3,
+    "saturn": 3,
+    "both": 4,
+    "eitherWet": 4
+  },
+  "climate": [
+    {
+      "planet": "土",
+      "context": "寒北冬",
+      "direction": -1,
+      "baseline": -1,
+      "y": 0
+    },
+    {
+      "planet": "土",
+      "context": "炎热地区",
+      "direction": -1,
+      "baseline": 1,
+      "y": 1
+    },
+    {
+      "planet": "火",
+      "context": "寒北冬",
+      "direction": 1,
+      "baseline": -1,
+      "y": 1
+    },
+    {
+      "planet": "火",
+      "context": "南方夏",
+      "direction": 1,
+      "baseline": 1,
+      "y": 0
+    }
+  ],
+  "region": {
+    "identity": 2,
+    "joint": 4,
+    "moderation": 4
+  },
+  "geometry": [
+    {
+      "lat": -45,
+      "altitude": 26.691657894252007,
+      "day": true
+    },
+    {
+      "lat": 0,
+      "altitude": 13.736708726447471,
+      "day": true
+    },
+    {
+      "lat": 15,
+      "altitude": 7.262422340238307,
+      "day": true
+    },
+    {
+      "lat": 45,
+      "altitude": -6.5095592813532415,
+      "day": false
+    }
+  ],
+  "chinese": [
+    {
+      "source": "火",
+      "target": "金",
+      "state": "衰",
+      "effect": 0
+    },
+    {
+      "source": "火",
+      "target": "金",
+      "state": "盛",
+      "effect": 1
+    }
+  ],
+  "china": {
+    "identity": 1,
+    "state": 2
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
