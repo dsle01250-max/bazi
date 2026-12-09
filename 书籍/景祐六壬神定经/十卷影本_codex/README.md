@@ -51,7 +51,8 @@
 - **SJ-V04-F**：[校录和影像](逐篇核读/v04-f/影本校录.md)｜[精读](逐篇核读/v04-f/精读与校勘.md)｜[证据索引](逐篇核读/v04-f/证据索引.json)｜[实跑](逐篇核读/v04-f/actual-output.json)。卷四〈德孕〉〈懸胎〉：年龄原例、干合与妻年上神分层，完整登记两个十二键表；四孟的起终与全传在匀转条件下等价。
 - **SJ-V04-G**：[校录和影像](逐篇核读/v04-g/影本校录.md)｜[精读](逐篇核读/v04-g/精读与校勘.md)｜[证据索引](逐篇核读/v04-g/证据索引.json)｜[实跑](逐篇核读/v04-g/actual-output.json)。卷四〈孤辰〉〈寡宿〉：初传天盘命中；旧抄甲戌旬申戌异读单列。
 - **SJ-V04-H**：[校录和影像](逐篇核读/v04-h/影本校录.md)｜[精读](逐篇核读/v04-h/精读与校勘.md)｜[证据索引](逐篇核读/v04-h/证据索引.json)｜[实跑](逐篇核读/v04-h/actual-output.json)。卷四〈無祿〉〈絕嗣〉：全盘克向与比用分读，庚辰初卯／午异读留存。
-- 下批 p132:L〈物類卦八十六〉。见 [SJ-V04-H 凭证](../../../凭证/神定经卷四无禄绝嗣接续_20261210_codex.md)。
+- **SJ-V04-I**：[校录和影像](逐篇核读/v04-i/影本校录.md)｜[精读](逐篇核读/v04-i/精读与校勘.md)｜[证据索引](逐篇核读/v04-i/证据索引.json)｜[实跑](逐篇核读/v04-i/actual-output.json)。卷四〈物類〉〈十雜〉：干内五项、支内十项、余气与子平藏遁分层，保留第五杂巳申异文。
+- 下批 p140:R〈贅婿卦八十八〉。见 [SJ-V04-I 凭证](../../../凭证/神定经卷四物类十杂接续_20261210_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -94,6 +95,7 @@ python -X utf8 实验/神定经卷四解离妊孕双键_codex.py "$book/逐篇�
 python -X utf8 实验/神定经卷四德孕悬胎键型_codex.py "$book/逐篇核读/v04-f/证据索引.json"
 python -X utf8 实验/神定经卷四孤辰寡宿旬址_codex.py "$book/逐篇核读/v04-g/证据索引.json"
 python -X utf8 实验/神定经卷四无禄绝嗣复验_codex.py "$book/逐篇核读/v04-h/证据索引.json"
+python -X utf8 实验/神定经卷四物类十杂分层_codex.py "$book/逐篇核读/v04-i/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 

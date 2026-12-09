@@ -1,0 +1,237 @@
+{
+  "scope": "Source-conditioned text replay, not predicting events or identifying transmission.",
+  "V04-86": {
+    "亥": {
+      "base_relation_from_day": "reverse_generates",
+      "kin": "父母",
+      "event_route": "生事／將來"
+    },
+    "寅": {
+      "base_relation_from_day": "same",
+      "kin": "兄弟",
+      "event_route": null
+    },
+    "卯": {
+      "base_relation_from_day": "same",
+      "kin": "兄弟",
+      "event_route": null
+    },
+    "未": {
+      "base_relation_from_day": "overcomes",
+      "kin": "外生下賤之類",
+      "event_route": "死事／過去"
+    }
+  },
+  "V04-87": {
+    "stem_mixes": {
+      "乙": {
+        "primary": "木",
+        "partner": "庚",
+        "contained": "金"
+      },
+      "丁": {
+        "primary": "火",
+        "partner": "壬",
+        "contained": "水"
+      },
+      "己": {
+        "primary": "土",
+        "partner": "甲",
+        "contained": "木"
+      },
+      "辛": {
+        "primary": "金",
+        "partner": "丙",
+        "contained": "火"
+      },
+      "癸": {
+        "primary": "水",
+        "partner": "戊",
+        "contained": "土"
+      }
+    },
+    "branch_stages": {
+      "木": {
+        "birth": "亥",
+        "peak": "卯",
+        "end": "未",
+        "spacing": [
+          0,
+          4,
+          8
+        ]
+      },
+      "火": {
+        "birth": "寅",
+        "peak": "午",
+        "end": "戌",
+        "spacing": [
+          0,
+          4,
+          8
+        ]
+      },
+      "金": {
+        "birth": "巳",
+        "peak": "酉",
+        "end": "丑",
+        "spacing": [
+          0,
+          4,
+          8
+        ]
+      },
+      "水": {
+        "birth": "申",
+        "peak": "子",
+        "end": "辰",
+        "spacing": [
+          0,
+          4,
+          8
+        ]
+      }
+    },
+    "calendar_partition": {
+      "non_earth_days_each": 72,
+      "earth_days": 72,
+      "total": 360,
+      "adding_again_would_give": 432
+    },
+    "old_phase_projection": {
+      "子": {
+        "old": "水",
+        "comparator": "水",
+        "only_old": "",
+        "only_comparator": ""
+      },
+      "丑": {
+        "old": "土水金",
+        "comparator": "土水金",
+        "only_old": "",
+        "only_comparator": ""
+      },
+      "寅": {
+        "old": "木火",
+        "comparator": "土木火",
+        "only_old": "",
+        "only_comparator": "土"
+      },
+      "卯": {
+        "old": "木",
+        "comparator": "木",
+        "only_old": "",
+        "only_comparator": ""
+      },
+      "辰": {
+        "old": "土木水",
+        "comparator": "土木水",
+        "only_old": "",
+        "only_comparator": ""
+      },
+      "巳": {
+        "old": "土火金",
+        "comparator": "土火金",
+        "only_old": "",
+        "only_comparator": ""
+      },
+      "午": {
+        "old": "火",
+        "comparator": "土火",
+        "only_old": "",
+        "only_comparator": "土"
+      },
+      "未": {
+        "old": "土木火",
+        "comparator": "土木火",
+        "only_old": "",
+        "only_comparator": ""
+      },
+      "申": {
+        "old": "水金",
+        "comparator": "土水金",
+        "only_old": "",
+        "only_comparator": "土"
+      },
+      "酉": {
+        "old": "金",
+        "comparator": "金",
+        "only_old": "",
+        "only_comparator": ""
+      },
+      "戌": {
+        "old": "土火金",
+        "comparator": "土火金",
+        "only_old": "",
+        "only_comparator": ""
+      },
+      "亥": {
+        "old": "木水",
+        "comparator": "木水",
+        "only_old": "",
+        "only_comparator": ""
+      }
+    },
+    "old_mismatches": "寅午申",
+    "late_mismatches": "寅巳午",
+    "plate": {
+      "lessons": [
+        "酉甲",
+        "辰酉",
+        "未子",
+        "寅未"
+      ],
+      "upper_over_lower": [
+        "酉",
+        "未",
+        "寅"
+      ],
+      "parity_winner": [
+        "寅"
+      ],
+      "passes": "寅酉辰",
+      "officer_options_tested": 24,
+      "first_officer_only": [
+        {
+          "anchor": "午",
+          "direction": -1,
+          "officers": [
+            "勾陳",
+            "玄武",
+            "朱雀"
+          ]
+        },
+        {
+          "anchor": "戌",
+          "direction": 1,
+          "officers": [
+            "勾陳",
+            "天后",
+            "天空"
+          ]
+        }
+      ],
+      "last_officer_only": [
+        {
+          "anchor": "丑",
+          "direction": -1,
+          "officers": [
+            "天后",
+            "勾陳",
+            "玄武"
+          ]
+        },
+        {
+          "anchor": "未",
+          "direction": 1,
+          "officers": [
+            "白虎",
+            "朱雀",
+            "玄武"
+          ]
+        }
+      ],
+      "joint_officer_matches": []
+    }
+  }
+}
