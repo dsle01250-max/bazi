@@ -2403,3 +2403,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1102 状态与日志增量
 2026-12-10 [ChatGPT] GZ1102 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱a34f6f101d976c3fcff7c8ffaefa6391fd72bc1e CI48430939604 success；树16120未截断定向非全文。BnF Arabe6040馆藏与IIIF定位，1362–63/1366年代竞争；实读Mozaffari太阳/金星论文电子、韩2020摘要、Yano1999及百衲本98–100截图。火金数字未可靠转录，转新1363具名最高二手留出：6020″、旧率预测残0.1991157934344301″，1238八月负控；岁差1°/73y与最高1°/60y分轨，阴阳年误换百年差147.31210475025875″。V8 7/7；阿文原影/火金数表/独立Node/全文CLI/新星历未得，不升E3–E5。下一GZ1103：凭证/GZ1102转GZ1103_阿文764历表双列与火金黄纬原影复读_chatgpt.md。
+
+
+# GZ1103 状态与日志增量
+2026-12-10 [ChatGPT] GZ1103 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱c7f71796576fcaf557a2032678057bd3c80683bc CI48432795055 success；树16126未截断定向非全文。Gallica IIIF失败，目标f44v–46r/50v与火金表暂BLOCKED_NATIVE_INPUT；转Lee2025 p468–471表3/4及BnF fol29、俄藏C2460论文影印，1998 p699复核；10异常地址中1四本同错、1双本同错、8单本，Cancer反射22/24字段同、经差−600″/−7″，时角量纲冲突与色标异常留存。V8 9/9；原本逐格/独立Node/全文CLI/新星历未做，不升E3–E5。下一GZ1104：凭证/GZ1103转GZ1104_视差时标转换与印度三差原生接口_chatgpt.md。

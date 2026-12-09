@@ -1,0 +1,506 @@
+{
+  "scope": "Lee2025 pp468,471 printed tables; selected anomalies, not independent historical transcription",
+  "names": [
+    "CJOP",
+    "Arabe6040",
+    "MSC2460",
+    "HHLF"
+  ],
+  "rows": [
+    [
+      "L:Cancer:4",
+      "arcsec",
+      2353,
+      1753,
+      2353,
+      2353,
+      2353
+    ],
+    [
+      "L:Cancer:11",
+      "arcsec",
+      1118,
+      1111,
+      1118,
+      1118,
+      1111
+    ],
+    [
+      "L:Leo:8",
+      "arcsec",
+      2787,
+      2787,
+      2776,
+      2787,
+      2787
+    ],
+    [
+      "L:Leo:14",
+      "arcsec",
+      1642,
+      1642,
+      1642,
+      1633,
+      1642
+    ],
+    [
+      "L:Libra:8",
+      "arcsec",
+      2987,
+      2987,
+      2987,
+      287,
+      2987
+    ],
+    [
+      "L:Aquarius:6",
+      "arcsec",
+      2100,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "B:Taurus:9",
+      "arcsec",
+      2010,
+      1950,
+      2010,
+      2010,
+      2010
+    ],
+    [
+      "B:Cancer:6",
+      "arcsec",
+      1675,
+      1675,
+      1675,
+      1655,
+      1675
+    ],
+    [
+      "B:Libra:8",
+      "arcsec",
+      414,
+      414,
+      414,
+      4014,
+      414
+    ],
+    [
+      "T:Leo:13",
+      "time_min",
+      29,
+      29,
+      29,
+      59,
+      29
+    ]
+  ],
+  "errors": [
+    {
+      "key": "L:Cancer:4",
+      "unit": "arcsec",
+      "expected": 2353,
+      "values": [
+        1753,
+        2353,
+        2353,
+        2353
+      ],
+      "residuals": [
+        -600,
+        0,
+        0,
+        0
+      ],
+      "carriers": [
+        "CJOP"
+      ]
+    },
+    {
+      "key": "L:Cancer:11",
+      "unit": "arcsec",
+      "expected": 1118,
+      "values": [
+        1111,
+        1118,
+        1118,
+        1111
+      ],
+      "residuals": [
+        -7,
+        0,
+        0,
+        -7
+      ],
+      "carriers": [
+        "CJOP",
+        "HHLF"
+      ]
+    },
+    {
+      "key": "L:Leo:8",
+      "unit": "arcsec",
+      "expected": 2787,
+      "values": [
+        2787,
+        2776,
+        2787,
+        2787
+      ],
+      "residuals": [
+        0,
+        -11,
+        0,
+        0
+      ],
+      "carriers": [
+        "Arabe6040"
+      ]
+    },
+    {
+      "key": "L:Leo:14",
+      "unit": "arcsec",
+      "expected": 1642,
+      "values": [
+        1642,
+        1642,
+        1633,
+        1642
+      ],
+      "residuals": [
+        0,
+        0,
+        -9,
+        0
+      ],
+      "carriers": [
+        "MSC2460"
+      ]
+    },
+    {
+      "key": "L:Libra:8",
+      "unit": "arcsec",
+      "expected": 2987,
+      "values": [
+        2987,
+        2987,
+        287,
+        2987
+      ],
+      "residuals": [
+        0,
+        0,
+        -2700,
+        0
+      ],
+      "carriers": [
+        "MSC2460"
+      ]
+    },
+    {
+      "key": "L:Aquarius:6",
+      "unit": "arcsec",
+      "expected": 2100,
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "residuals": [
+        -2100,
+        -2100,
+        -2100,
+        -2100
+      ],
+      "carriers": [
+        "CJOP",
+        "Arabe6040",
+        "MSC2460",
+        "HHLF"
+      ]
+    },
+    {
+      "key": "B:Taurus:9",
+      "unit": "arcsec",
+      "expected": 2010,
+      "values": [
+        1950,
+        2010,
+        2010,
+        2010
+      ],
+      "residuals": [
+        -60,
+        0,
+        0,
+        0
+      ],
+      "carriers": [
+        "CJOP"
+      ]
+    },
+    {
+      "key": "B:Cancer:6",
+      "unit": "arcsec",
+      "expected": 1675,
+      "values": [
+        1675,
+        1675,
+        1655,
+        1675
+      ],
+      "residuals": [
+        0,
+        0,
+        -20,
+        0
+      ],
+      "carriers": [
+        "MSC2460"
+      ]
+    },
+    {
+      "key": "B:Libra:8",
+      "unit": "arcsec",
+      "expected": 414,
+      "values": [
+        414,
+        414,
+        4014,
+        414
+      ],
+      "residuals": [
+        0,
+        0,
+        3600,
+        0
+      ],
+      "carriers": [
+        "MSC2460"
+      ]
+    },
+    {
+      "key": "T:Leo:13",
+      "unit": "time_min",
+      "expected": 29,
+      "values": [
+        29,
+        29,
+        59,
+        29
+      ],
+      "residuals": [
+        0,
+        0,
+        30,
+        0
+      ],
+      "carriers": [
+        "MSC2460"
+      ]
+    }
+  ],
+  "distances": [
+    [
+      0,
+      4,
+      8,
+      2
+    ],
+    [
+      4,
+      0,
+      6,
+      2
+    ],
+    [
+      8,
+      6,
+      0,
+      6
+    ],
+    [
+      2,
+      2,
+      6,
+      0
+    ]
+  ],
+  "pairs": [
+    {
+      "h": 4,
+      "reflectedH": 20,
+      "left": [
+        1753,
+        1600,
+        104
+      ],
+      "right": [
+        2353,
+        1600,
+        104
+      ],
+      "residual": [
+        -600,
+        0,
+        0
+      ]
+    },
+    {
+      "h": 5,
+      "reflectedH": 19,
+      "left": [
+        2420,
+        1635,
+        107
+      ],
+      "right": [
+        2420,
+        1635,
+        107
+      ],
+      "residual": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "h": 6,
+      "reflectedH": 18,
+      "left": [
+        2487,
+        1675,
+        109
+      ],
+      "right": [
+        2487,
+        1675,
+        109
+      ],
+      "residual": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "h": 7,
+      "reflectedH": 17,
+      "left": [
+        2549,
+        1602,
+        91
+      ],
+      "right": [
+        2549,
+        1602,
+        91
+      ],
+      "residual": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "h": 8,
+      "reflectedH": 16,
+      "left": [
+        2605,
+        1308,
+        92
+      ],
+      "right": [
+        2605,
+        1308,
+        92
+      ],
+      "residual": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "h": 9,
+      "reflectedH": 15,
+      "left": [
+        2369,
+        1065,
+        85
+      ],
+      "right": [
+        2369,
+        1065,
+        85
+      ],
+      "residual": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "h": 10,
+      "reflectedH": 14,
+      "left": [
+        1897,
+        825,
+        68
+      ],
+      "right": [
+        1897,
+        825,
+        68
+      ],
+      "residual": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "h": 11,
+      "reflectedH": 13,
+      "left": [
+        1111,
+        532,
+        40
+      ],
+      "right": [
+        1118,
+        532,
+        40
+      ],
+      "residual": [
+        -7,
+        0,
+        0
+      ]
+    }
+  ],
+  "matches": 22,
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limitations": [
+    "Cancer time and latitude pairs transcribed as equal magnitudes; no sign inference",
+    "table4 Aquarius pλ vs prose time difference conflict; figure table3 confirms Long label",
+    "HHLF Leo 8 highlighted but numerical match",
+    "no probabilistic phylogeny from selected rows",
+    "no primary raw numerical double collation"
+  ]
+}
