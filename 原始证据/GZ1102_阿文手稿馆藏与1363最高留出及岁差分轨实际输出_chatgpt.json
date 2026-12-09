@@ -1,0 +1,206 @@
+{
+  "input": {
+    "k": 0.1643067444266767,
+    "oldRateBoundsMicro": {
+      "lo": 9.858376446242122,
+      "hi": 9.858432884959083
+    },
+    "yearSolar": 365.2421874,
+    "yearLunar": 354.3666666666667,
+    "A0": 321660,
+    "A1": 327680,
+    "dates": {
+      "holdout": [
+        1363,
+        3,
+        10
+      ],
+      "candidate660": [
+        1262,
+        11,
+        15
+      ],
+      "earlierStart": [
+        1238,
+        8,
+        1
+      ],
+      "earlierEnd": [
+        1238,
+        8,
+        31
+      ]
+    },
+    "venus": 277560,
+    "precession": {
+      "arabicMinutes": 4,
+      "years": 5,
+      "yearRate73": 49.31506849315068
+    }
+  },
+  "anchor": 2218962,
+  "delta": 6020,
+  "rates": [
+    {
+      "name": "frozen Huihui",
+      "k": 0.1643067444266767
+    },
+    {
+      "name": "60 arcsec per solar year",
+      "k": 0.16427456101693472
+    },
+    {
+      "name": "60 arcsec per lunar year",
+      "k": 0.16931615087950333
+    },
+    {
+      "name": "73 solar years per degree",
+      "k": 0.13502018713720662
+    },
+    {
+      "name": "4 arcmin per 5 lunar years",
+      "k": 0.13545292070360268
+    }
+  ],
+  "grid": [
+    {
+      "name": "candidate660",
+      "jdn": 2182322,
+      "dt": 36640,
+      "models": [
+        {
+          "name": "frozen Huihui",
+          "pred": 6020.199115793434,
+          "res": 0.1991157934344301
+        },
+        {
+          "name": "60 arcsec per solar year",
+          "pred": 6019.019915660488,
+          "res": -0.9800843395123593
+        },
+        {
+          "name": "60 arcsec per lunar year",
+          "pred": 6203.743768225002,
+          "res": 183.743768225002
+        },
+        {
+          "name": "73 solar years per degree",
+          "pred": 4947.139656707251,
+          "res": -1072.8603432927493
+        },
+        {
+          "name": "4 arcmin per 5 lunar years",
+          "pred": 4962.995014580002,
+          "res": -1057.0049854199979
+        }
+      ]
+    },
+    {
+      "name": "earlierStart",
+      "jdn": 2173450,
+      "dt": 45512,
+      "models": [
+        {
+          "name": "frozen Huihui",
+          "pred": 7477.92855234691,
+          "res": 1457.9285523469098
+        },
+        {
+          "name": "60 arcsec per solar year",
+          "pred": 7476.463821002732,
+          "res": 1456.4638210027324
+        },
+        {
+          "name": "60 arcsec per lunar year",
+          "pred": 7705.916658827956,
+          "res": 1685.9166588279559
+        },
+        {
+          "name": "73 solar years per degree",
+          "pred": 6145.038756988548,
+          "res": 125.0387569885479
+        },
+        {
+          "name": "4 arcmin per 5 lunar years",
+          "pred": 6164.733327062365,
+          "res": 144.73332706236488
+        }
+      ]
+    },
+    {
+      "name": "earlierEnd",
+      "jdn": 2173480,
+      "dt": 45482,
+      "models": [
+        {
+          "name": "frozen Huihui",
+          "pred": 7472.99935001411,
+          "res": 1452.99935001411
+        },
+        {
+          "name": "60 arcsec per solar year",
+          "pred": 7471.535584172225,
+          "res": 1451.5355841722248
+        },
+        {
+          "name": "60 arcsec per lunar year",
+          "pred": 7700.8371743015705,
+          "res": 1680.8371743015705
+        },
+        {
+          "name": "73 solar years per degree",
+          "pred": 6140.988151374431,
+          "res": 120.98815137443125
+        },
+        {
+          "name": "4 arcmin per 5 lunar years",
+          "pred": 6160.669739441257,
+          "res": 140.66973944125675
+        }
+      ]
+    }
+  ],
+  "implied": [
+    {
+      "name": "frozen Huihui",
+      "days": 36638.78814595147,
+      "jdn": 2182323.2118540485
+    },
+    {
+      "name": "60 arcsec per solar year",
+      "days": 36645.966135799994,
+      "jdn": 2182316.0338642
+    },
+    {
+      "name": "60 arcsec per lunar year",
+      "days": 35554.78888888889,
+      "jdn": 2183407.211111111
+    },
+    {
+      "name": "73 solar years per degree",
+      "days": 44585.92546522333,
+      "jdn": 2174376.0745347766
+    },
+    {
+      "name": "4 arcmin per 5 lunar years",
+      "days": 44443.48611111111,
+      "jdn": 2174518.513888889
+    }
+  ],
+  "prec": {
+    "lunarAsSolar": 48,
+    "converted": 49.47312104750259,
+    "oneDegree73Solar": 49.31506849315068,
+    "differencePerCentury": 147.31210475025875
+  },
+  "separation": 12.25,
+  "tests": [
+    "new secondary-source solar apogee differential 6020 arcsec",
+    "candidate date interval about century",
+    "frozen rate candidate residual <30 arcsec",
+    "1238 August conditional negative control",
+    "separate precession not interchangeable",
+    "60 per lunar year not interchangeable",
+    "sun Venus base difference matches 12 deg 15 arcmin"
+  ]
+}
