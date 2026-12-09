@@ -1,0 +1,2410 @@
+{
+  "ghost": [
+    {
+      "q": "离",
+      "y": "坎",
+      "x": 5,
+      "v": 2
+    },
+    {
+      "q": "坤",
+      "y": "震",
+      "x": 0,
+      "v": 1
+    },
+    {
+      "q": "乾",
+      "y": "离",
+      "x": 7,
+      "v": 5
+    },
+    {
+      "q": "坎",
+      "y": "坤",
+      "x": 2,
+      "v": 0
+    }
+  ],
+  "inputXor": 0,
+  "outputXor": 6,
+  "histogram": {
+    "0": 2400,
+    "1": 1376,
+    "2": 288,
+    "3": 32
+  },
+  "invertibleHist": {
+    "0": 800,
+    "1": 432,
+    "2": 96,
+    "3": 16
+  },
+  "count": 4096,
+  "inv": 1344,
+  "best": 3,
+  "ibest": 3,
+  "tomb": [
+    {
+      "q": "离",
+      "raw": "亥",
+      "waterEarth": "戌",
+      "fireEarth": "戌",
+      "sector": "午"
+    },
+    {
+      "q": "坤",
+      "raw": "辰",
+      "waterEarth": "辰",
+      "fireEarth": "戌",
+      "sector": "未申"
+    },
+    {
+      "q": "乾",
+      "raw": "丑",
+      "waterEarth": "丑",
+      "fireEarth": "丑",
+      "sector": "戌亥"
+    },
+    {
+      "q": "坎",
+      "raw": "辰",
+      "waterEarth": "辰",
+      "fireEarth": "辰",
+      "sector": "子"
+    }
+  ],
+  "tombStats": {
+    "waterEarth": 3,
+    "fireEarth": 2,
+    "sector": 0,
+    "nonGrave": [
+      "离"
+    ]
+  },
+  "nameRows": [
+    {
+      "star": "罗睺",
+      "ageClass": 1,
+      "raw": "大清",
+      "same": "赤虚",
+      "previous": "太清",
+      "literalSame": false,
+      "literalPrevious": false
+    },
+    {
+      "star": "土",
+      "ageClass": 2,
+      "raw": "赤虚",
+      "same": "游盛",
+      "previous": "赤虚",
+      "literalSame": false,
+      "literalPrevious": true
+    },
+    {
+      "star": "水",
+      "ageClass": 3,
+      "raw": "游咸",
+      "same": "飞柱",
+      "previous": "游盛",
+      "literalSame": false,
+      "literalPrevious": false
+    },
+    {
+      "star": "金",
+      "ageClass": 4,
+      "raw": "飞揰",
+      "same": "通光",
+      "previous": "飞柱",
+      "literalSame": false,
+      "literalPrevious": false
+    },
+    {
+      "star": "日",
+      "ageClass": 5,
+      "raw": "通光■",
+      "same": "云贾",
+      "previous": "通光",
+      "literalSame": false,
+      "literalPrevious": false
+    },
+    {
+      "star": "火",
+      "ageClass": 6,
+      "raw": "云霄",
+      "same": "温土",
+      "previous": "云贾",
+      "literalSame": false,
+      "literalPrevious": false
+    },
+    {
+      "star": "计都",
+      "ageClass": 7,
+      "raw": "温独",
+      "same": "微精",
+      "previous": "温土",
+      "literalSame": false,
+      "literalPrevious": false
+    },
+    {
+      "star": "月",
+      "ageClass": 8,
+      "raw": "微供",
+      "same": "太仓",
+      "previous": "微精",
+      "literalSame": false,
+      "literalPrevious": false
+    },
+    {
+      "star": "木",
+      "ageClass": 9,
+      "raw": "高仓",
+      "same": "太清",
+      "previous": "太仓",
+      "literalSame": false,
+      "literalPrevious": false
+    }
+  ],
+  "anchors": [
+    {
+      "sky": "赤虚",
+      "nineSkyAge": 1,
+      "sameAge": "罗睺",
+      "t1311Star": "土",
+      "t1311Raw": "赤虚",
+      "shift": 1,
+      "status": "exact"
+    },
+    {
+      "sky": "游盛",
+      "nineSkyAge": 2,
+      "sameAge": "土",
+      "t1311Star": "水",
+      "t1311Raw": "游咸",
+      "shift": 1,
+      "status": "variant candidate"
+    },
+    {
+      "sky": "飞柱",
+      "nineSkyAge": 3,
+      "sameAge": "水",
+      "t1311Star": "金",
+      "t1311Raw": "飞揰",
+      "shift": 1,
+      "status": "variant candidate"
+    }
+  ],
+  "phase": [
+    {
+      "n": 1,
+      "q": "离",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 2,
+      "q": "坤",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 3,
+      "q": "兑",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 4,
+      "q": "乾",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 5,
+      "q": "坎",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 6,
+      "q": "艮",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 7,
+      "q": "震",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 8,
+      "q": "离",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 9,
+      "q": "坤",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 10,
+      "q": "兑",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 11,
+      "q": "乾",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 12,
+      "q": "坎",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 13,
+      "q": "艮",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 14,
+      "q": "震",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 15,
+      "q": "巽",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 16,
+      "q": "离",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 17,
+      "q": "坤",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 18,
+      "q": "兑",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 19,
+      "q": "乾",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 20,
+      "q": "坎",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 21,
+      "q": "艮",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 22,
+      "q": "震",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 23,
+      "q": "巽",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 24,
+      "q": "离",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 25,
+      "q": "坤",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 26,
+      "q": "兑",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 27,
+      "q": "乾",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 28,
+      "q": "坎",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 29,
+      "q": "艮",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 30,
+      "q": "震",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 31,
+      "q": "巽",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 32,
+      "q": "离",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 33,
+      "q": "坤",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 34,
+      "q": "兑",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 35,
+      "q": "乾",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 36,
+      "q": "坎",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 37,
+      "q": "艮",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 38,
+      "q": "震",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 39,
+      "q": "巽",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 40,
+      "q": "离",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 41,
+      "q": "离",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 42,
+      "q": "坤",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 43,
+      "q": "兑",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 44,
+      "q": "乾",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 45,
+      "q": "坎",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 46,
+      "q": "艮",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 47,
+      "q": "震",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 48,
+      "q": "离",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 49,
+      "q": "坤",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 50,
+      "q": "兑",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 51,
+      "q": "乾",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 52,
+      "q": "坎",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 53,
+      "q": "艮",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 54,
+      "q": "震",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 55,
+      "q": "巽",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 56,
+      "q": "离",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 57,
+      "q": "坤",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 58,
+      "q": "兑",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 59,
+      "q": "乾",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 60,
+      "q": "坎",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 61,
+      "q": "艮",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 62,
+      "q": "震",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 63,
+      "q": "巽",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 64,
+      "q": "离",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 65,
+      "q": "坤",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 66,
+      "q": "兑",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 67,
+      "q": "乾",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 68,
+      "q": "坎",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 69,
+      "q": "艮",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 70,
+      "q": "震",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 71,
+      "q": "巽",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 72,
+      "q": "离",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 73,
+      "q": "坤",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 74,
+      "q": "兑",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 75,
+      "q": "乾",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 76,
+      "q": "坎",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 77,
+      "q": "艮",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 78,
+      "q": "震",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 79,
+      "q": "巽",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 80,
+      "q": "离",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 81,
+      "q": "离",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 82,
+      "q": "坤",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 83,
+      "q": "兑",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 84,
+      "q": "乾",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 85,
+      "q": "坎",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 86,
+      "q": "艮",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 87,
+      "q": "震",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 88,
+      "q": "离",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 89,
+      "q": "坤",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 90,
+      "q": "兑",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 91,
+      "q": "乾",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 92,
+      "q": "坎",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 93,
+      "q": "艮",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 94,
+      "q": "震",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 95,
+      "q": "巽",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 96,
+      "q": "离",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 97,
+      "q": "坤",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 98,
+      "q": "兑",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 99,
+      "q": "乾",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 100,
+      "q": "坎",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 101,
+      "q": "艮",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 102,
+      "q": "震",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 103,
+      "q": "巽",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 104,
+      "q": "离",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 105,
+      "q": "坤",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 106,
+      "q": "兑",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 107,
+      "q": "乾",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 108,
+      "q": "坎",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 109,
+      "q": "艮",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 110,
+      "q": "震",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 111,
+      "q": "巽",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 112,
+      "q": "离",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 113,
+      "q": "坤",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 114,
+      "q": "兑",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 115,
+      "q": "乾",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 116,
+      "q": "坎",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 117,
+      "q": "艮",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 118,
+      "q": "震",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 119,
+      "q": "巽",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 120,
+      "q": "离",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 121,
+      "q": "离",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 122,
+      "q": "坤",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 123,
+      "q": "兑",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 124,
+      "q": "乾",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 125,
+      "q": "坎",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 126,
+      "q": "艮",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 127,
+      "q": "震",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 128,
+      "q": "离",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 129,
+      "q": "坤",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 130,
+      "q": "兑",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 131,
+      "q": "乾",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 132,
+      "q": "坎",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 133,
+      "q": "艮",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 134,
+      "q": "震",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 135,
+      "q": "巽",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 136,
+      "q": "离",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 137,
+      "q": "坤",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 138,
+      "q": "兑",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 139,
+      "q": "乾",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 140,
+      "q": "坎",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 141,
+      "q": "艮",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 142,
+      "q": "震",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 143,
+      "q": "巽",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 144,
+      "q": "离",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 145,
+      "q": "坤",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 146,
+      "q": "兑",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 147,
+      "q": "乾",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 148,
+      "q": "坎",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 149,
+      "q": "艮",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 150,
+      "q": "震",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 151,
+      "q": "巽",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 152,
+      "q": "离",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 153,
+      "q": "坤",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 154,
+      "q": "兑",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 155,
+      "q": "乾",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 156,
+      "q": "坎",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 157,
+      "q": "艮",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 158,
+      "q": "震",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 159,
+      "q": "巽",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 160,
+      "q": "离",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 161,
+      "q": "离",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 162,
+      "q": "坤",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 163,
+      "q": "兑",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 164,
+      "q": "乾",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 165,
+      "q": "坎",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 166,
+      "q": "艮",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 167,
+      "q": "震",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 168,
+      "q": "离",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 169,
+      "q": "坤",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 170,
+      "q": "兑",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 171,
+      "q": "乾",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 172,
+      "q": "坎",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 173,
+      "q": "艮",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 174,
+      "q": "震",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 175,
+      "q": "巽",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 176,
+      "q": "离",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 177,
+      "q": "坤",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 178,
+      "q": "兑",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 179,
+      "q": "乾",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 180,
+      "q": "坎",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 181,
+      "q": "艮",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 182,
+      "q": "震",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 183,
+      "q": "巽",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 184,
+      "q": "离",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 185,
+      "q": "坤",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 186,
+      "q": "兑",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 187,
+      "q": "乾",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 188,
+      "q": "坎",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 189,
+      "q": "艮",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 190,
+      "q": "震",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 191,
+      "q": "巽",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 192,
+      "q": "离",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 193,
+      "q": "坤",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 194,
+      "q": "兑",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 195,
+      "q": "乾",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 196,
+      "q": "坎",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 197,
+      "q": "艮",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 198,
+      "q": "震",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 199,
+      "q": "巽",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 200,
+      "q": "离",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 201,
+      "q": "离",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 202,
+      "q": "坤",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 203,
+      "q": "兑",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 204,
+      "q": "乾",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 205,
+      "q": "坎",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 206,
+      "q": "艮",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 207,
+      "q": "震",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 208,
+      "q": "离",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 209,
+      "q": "坤",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 210,
+      "q": "兑",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 211,
+      "q": "乾",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 212,
+      "q": "坎",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 213,
+      "q": "艮",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 214,
+      "q": "震",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 215,
+      "q": "巽",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 216,
+      "q": "离",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 217,
+      "q": "坤",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 218,
+      "q": "兑",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 219,
+      "q": "乾",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 220,
+      "q": "坎",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 221,
+      "q": "艮",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 222,
+      "q": "震",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 223,
+      "q": "巽",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 224,
+      "q": "离",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 225,
+      "q": "坤",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 226,
+      "q": "兑",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 227,
+      "q": "乾",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 228,
+      "q": "坎",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 229,
+      "q": "艮",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 230,
+      "q": "震",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 231,
+      "q": "巽",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 232,
+      "q": "离",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 233,
+      "q": "坤",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 234,
+      "q": "兑",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 235,
+      "q": "乾",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 236,
+      "q": "坎",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 237,
+      "q": "艮",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 238,
+      "q": "震",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 239,
+      "q": "巽",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 240,
+      "q": "离",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 241,
+      "q": "离",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 242,
+      "q": "坤",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 243,
+      "q": "兑",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 244,
+      "q": "乾",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 245,
+      "q": "坎",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 246,
+      "q": "艮",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 247,
+      "q": "震",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 248,
+      "q": "离",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 249,
+      "q": "坤",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 250,
+      "q": "兑",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 251,
+      "q": "乾",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 252,
+      "q": "坎",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 253,
+      "q": "艮",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 254,
+      "q": "震",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 255,
+      "q": "巽",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 256,
+      "q": "离",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 257,
+      "q": "坤",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 258,
+      "q": "兑",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 259,
+      "q": "乾",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 260,
+      "q": "坎",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 261,
+      "q": "艮",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 262,
+      "q": "震",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 263,
+      "q": "巽",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 264,
+      "q": "离",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 265,
+      "q": "坤",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 266,
+      "q": "兑",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 267,
+      "q": "乾",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 268,
+      "q": "坎",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 269,
+      "q": "艮",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 270,
+      "q": "震",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 271,
+      "q": "巽",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 272,
+      "q": "离",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 273,
+      "q": "坤",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 274,
+      "q": "兑",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 275,
+      "q": "乾",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 276,
+      "q": "坎",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 277,
+      "q": "艮",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 278,
+      "q": "震",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 279,
+      "q": "巽",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 280,
+      "q": "离",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 281,
+      "q": "离",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 282,
+      "q": "坤",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 283,
+      "q": "兑",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 284,
+      "q": "乾",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 285,
+      "q": "坎",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 286,
+      "q": "艮",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 287,
+      "q": "震",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 288,
+      "q": "离",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 289,
+      "q": "坤",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 290,
+      "q": "兑",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 291,
+      "q": "乾",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 292,
+      "q": "坎",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 293,
+      "q": "艮",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 294,
+      "q": "震",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 295,
+      "q": "巽",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 296,
+      "q": "离",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 297,
+      "q": "坤",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 298,
+      "q": "兑",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 299,
+      "q": "乾",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 300,
+      "q": "坎",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 301,
+      "q": "艮",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 302,
+      "q": "震",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 303,
+      "q": "巽",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 304,
+      "q": "离",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 305,
+      "q": "坤",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 306,
+      "q": "兑",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 307,
+      "q": "乾",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 308,
+      "q": "坎",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 309,
+      "q": "艮",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 310,
+      "q": "震",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 311,
+      "q": "巽",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 312,
+      "q": "离",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 313,
+      "q": "坤",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 314,
+      "q": "兑",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 315,
+      "q": "乾",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 316,
+      "q": "坎",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 317,
+      "q": "艮",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 318,
+      "q": "震",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 319,
+      "q": "巽",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 320,
+      "q": "离",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 321,
+      "q": "离",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 322,
+      "q": "坤",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 323,
+      "q": "兑",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 324,
+      "q": "乾",
+      "nine": 8,
+      "branch": 11
+    },
+    {
+      "n": 325,
+      "q": "坎",
+      "nine": 0,
+      "branch": 0
+    },
+    {
+      "n": 326,
+      "q": "艮",
+      "nine": 1,
+      "branch": 1
+    },
+    {
+      "n": 327,
+      "q": "震",
+      "nine": 2,
+      "branch": 2
+    },
+    {
+      "n": 328,
+      "q": "离",
+      "nine": 3,
+      "branch": 3
+    },
+    {
+      "n": 329,
+      "q": "坤",
+      "nine": 4,
+      "branch": 4
+    },
+    {
+      "n": 330,
+      "q": "兑",
+      "nine": 5,
+      "branch": 5
+    },
+    {
+      "n": 331,
+      "q": "乾",
+      "nine": 6,
+      "branch": 6
+    },
+    {
+      "n": 332,
+      "q": "坎",
+      "nine": 7,
+      "branch": 7
+    },
+    {
+      "n": 333,
+      "q": "艮",
+      "nine": 8,
+      "branch": 8
+    },
+    {
+      "n": 334,
+      "q": "震",
+      "nine": 0,
+      "branch": 9
+    },
+    {
+      "n": 335,
+      "q": "巽",
+      "nine": 1,
+      "branch": 10
+    },
+    {
+      "n": 336,
+      "q": "离",
+      "nine": 2,
+      "branch": 11
+    },
+    {
+      "n": 337,
+      "q": "坤",
+      "nine": 3,
+      "branch": 0
+    },
+    {
+      "n": 338,
+      "q": "兑",
+      "nine": 4,
+      "branch": 1
+    },
+    {
+      "n": 339,
+      "q": "乾",
+      "nine": 5,
+      "branch": 2
+    },
+    {
+      "n": 340,
+      "q": "坎",
+      "nine": 6,
+      "branch": 3
+    },
+    {
+      "n": 341,
+      "q": "艮",
+      "nine": 7,
+      "branch": 4
+    },
+    {
+      "n": 342,
+      "q": "震",
+      "nine": 8,
+      "branch": 5
+    },
+    {
+      "n": 343,
+      "q": "巽",
+      "nine": 0,
+      "branch": 6
+    },
+    {
+      "n": 344,
+      "q": "离",
+      "nine": 1,
+      "branch": 7
+    },
+    {
+      "n": 345,
+      "q": "坤",
+      "nine": 2,
+      "branch": 8
+    },
+    {
+      "n": 346,
+      "q": "兑",
+      "nine": 3,
+      "branch": 9
+    },
+    {
+      "n": 347,
+      "q": "乾",
+      "nine": 4,
+      "branch": 10
+    },
+    {
+      "n": 348,
+      "q": "坎",
+      "nine": 5,
+      "branch": 11
+    },
+    {
+      "n": 349,
+      "q": "艮",
+      "nine": 6,
+      "branch": 0
+    },
+    {
+      "n": 350,
+      "q": "震",
+      "nine": 7,
+      "branch": 1
+    },
+    {
+      "n": 351,
+      "q": "巽",
+      "nine": 8,
+      "branch": 2
+    },
+    {
+      "n": 352,
+      "q": "离",
+      "nine": 0,
+      "branch": 3
+    },
+    {
+      "n": 353,
+      "q": "坤",
+      "nine": 1,
+      "branch": 4
+    },
+    {
+      "n": 354,
+      "q": "兑",
+      "nine": 2,
+      "branch": 5
+    },
+    {
+      "n": 355,
+      "q": "乾",
+      "nine": 3,
+      "branch": 6
+    },
+    {
+      "n": 356,
+      "q": "坎",
+      "nine": 4,
+      "branch": 7
+    },
+    {
+      "n": 357,
+      "q": "艮",
+      "nine": 5,
+      "branch": 8
+    },
+    {
+      "n": 358,
+      "q": "震",
+      "nine": 6,
+      "branch": 9
+    },
+    {
+      "n": 359,
+      "q": "巽",
+      "nine": 7,
+      "branch": 10
+    },
+    {
+      "n": 360,
+      "q": "离",
+      "nine": 8,
+      "branch": 11
+    }
+  ],
+  "joint": {
+    "guaNine": 72,
+    "nineBranch": 36,
+    "guaBranch": 45,
+    "all": 135,
+    "qCounts": {
+      "坤": 9,
+      "震": 9,
+      "坎": 9,
+      "兑": 9,
+      "艮": 9,
+      "离": 9,
+      "巽": 9,
+      "乾": 9
+    }
+  },
+  "uncertain": [
+    {
+      "q": "离",
+      "n": 70,
+      "gated": "震",
+      "note": "尾段疑截断，不作完整年龄计数；按裸读均不合",
+      "status": "explicit transcription conflict; not merely snippet truncation"
+    },
+    {
+      "q": "坤",
+      "n": 8,
+      "gated": "离",
+      "note": "尾段疑截断，不作完整年龄计数；按裸读均不合",
+      "status": "unresolved fragment"
+    },
+    {
+      "q": "坎",
+      "n": 8,
+      "gated": "离",
+      "note": "尾段疑截断，不作完整年龄计数；按裸读均不合",
+      "status": "unresolved fragment"
+    }
+  ],
+  "tests": {
+    "plane": true,
+    "affine": true,
+    "bijective": true,
+    "tomb": true,
+    "anchor": true,
+    "ageSource": true,
+    "joint": true,
+    "allNine": true,
+    "crt": true,
+    "counter": true,
+    "coverage": true
+  }
+}
