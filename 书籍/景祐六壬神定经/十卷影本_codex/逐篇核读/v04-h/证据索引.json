@@ -1,0 +1,46 @@
+{
+  "schema":1,"batch":"SJ-V04-H","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"4e387d633e169519c12ed636f5c2012736c555aa",
+  "observed_upstream_commit":"0bd42eeb0f31caa2a28dae44cedc2661cfcb0c9e",
+  "read_scope":{
+    "start":"ms-29fc7660:p129:L 無祿卦八十四","end":"ms-29fc7660:p132:L before 物類卦八十六",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":4,"new_to_continuous_span":[130,131,132],
+    "continuous_chapters_cumulative":85,"distinct_pdf_text_pages_in_continuous_span_cumulative":122,
+    "pdf_pages_exhaustively_collated":0,"next":"p132:L 物類卦八十六"
+  },
+  "sections":[
+    {"id":"V04-84","title":"無祿卦","ms":"p129:L–p130:L","citation":"曾門經","role":"四上克下定结构，另以涉害选发用"},
+    {"id":"V04-85","title":"絕嗣卦","ms":"p130:L–p132:L before V04-86","citation":"曾門經","role":"四下克上定结构；保留用卯文字并以附随约束查候选"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "officer_check":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "depth_prior":"实验/GZ608_探原涉害26课含起点判别_chatgpt.mjs",
+    "late_text":"https://www.qiwentop.com/yizang/shu-shu/liu-ren-da-quan/10/"
+  },
+  "cases":[
+    {"id":"V04-84","day":"己巳","month":1,"hour":"辰","kind":"upper_over_lower",
+     "literal_first":"酉","literal_ground":"寅","attested_suffix":"辰亥","officers":["六合","太常","螣蛇"],
+     "source":"p130:R–L 从魁临寅"},
+    {"id":"V04-85","day":"庚辰","month":1,"general":"亥","hour":"辰","kind":"lower_over_upper",
+     "literal_first":"卯","attested_suffix":"丑申","officers":["白虎","天乙","青龍"],
+     "late_first":"午","source":"p131:R 惟卯與庚比；中大吉、末傳送。晚同例明排午白、丑貴、申青"}
+  ],
+  "late":{
+    "upper":{"id":"LATE-84","day":"己巳","month":3,"general":"酉","hour":"寅","kind":"upper_over_lower",
+             "passes":"酉辰亥","officers":["螣蛇","太常","六合"],"source":"《六壬大全》同盘重键、天将不同"},
+    "rescue":{"id":"LATE-RESCUE","day":"己未","general":"亥","hour":"午","kind":"lower_over_upper",
+              "passes":"巳戌卯","source":"《六壬大全》引《观月经》，四下而有救，不得言绝嗣"}
+  },
+  "witnesses":[
+    {"file":"../v04-g/ms-129.jpg","page":129,"dpi":150,"box_px":null,"sha256":"ffd7fe668c2d1cd61bb14e1448048099b95b598870a4d236da0accaaf4ea415d"},
+    {"file":"ms-130.jpg","page":130,"dpi":150,"box_px":null,"sha256":"eeaea488e255cf03d0914d9baf746e28f8fa3e6f52e90382d8350c6b62c24067"},
+    {"file":"ms-131.jpg","page":131,"dpi":150,"box_px":null,"sha256":"750dfd2af3036db31e65316f0d7da00963747e53ae67ae78f2039b744a098ec0"},
+    {"file":"ms-132.jpg","page":132,"dpi":150,"box_px":null,"sha256":"14c123fd5f999d23a4c5a565946ee9349262feb8cbc0d5f399b445f81a998880"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

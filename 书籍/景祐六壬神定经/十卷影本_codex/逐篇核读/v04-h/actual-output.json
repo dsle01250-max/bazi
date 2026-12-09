@@ -1,0 +1,554 @@
+{
+  "scope": "Named textual examples only; no prediction of life events.",
+  "native": {
+    "V04-84": {
+      "day": "己巳",
+      "rotation": 7,
+      "lessons": [
+        "寅己",
+        "酉寅",
+        "子巳",
+        "未子"
+      ],
+      "shape": {
+        "lower": 0,
+        "upper": 4,
+        "unique_pairs": 4
+      },
+      "candidates": [
+        {
+          "lesson": "寅己",
+          "ground": "未",
+          "sky": "寅",
+          "parity": false,
+          "steps": [
+            {
+              "ground": "未",
+              "hits": [
+                "未",
+                "己"
+              ]
+            },
+            {
+              "ground": "申",
+              "hits": []
+            },
+            {
+              "ground": "酉",
+              "hits": []
+            },
+            {
+              "ground": "戌",
+              "hits": [
+                "戌"
+              ]
+            },
+            {
+              "ground": "亥",
+              "hits": []
+            },
+            {
+              "ground": "子",
+              "hits": []
+            },
+            {
+              "ground": "丑",
+              "hits": [
+                "丑"
+              ]
+            }
+          ],
+          "with_origin": 4,
+          "without_origin": 2,
+          "branches_only": 3,
+          "ground_rank": 0
+        },
+        {
+          "lesson": "酉寅",
+          "ground": "寅",
+          "sky": "酉",
+          "parity": true,
+          "steps": [
+            {
+              "ground": "寅",
+              "hits": [
+                "寅",
+                "甲"
+              ]
+            },
+            {
+              "ground": "卯",
+              "hits": [
+                "卯"
+              ]
+            },
+            {
+              "ground": "辰",
+              "hits": [
+                "乙"
+              ]
+            },
+            {
+              "ground": "巳",
+              "hits": []
+            },
+            {
+              "ground": "午",
+              "hits": []
+            },
+            {
+              "ground": "未",
+              "hits": []
+            },
+            {
+              "ground": "申",
+              "hits": []
+            }
+          ],
+          "with_origin": 4,
+          "without_origin": 2,
+          "branches_only": 2,
+          "ground_rank": 2
+        },
+        {
+          "lesson": "子巳",
+          "ground": "巳",
+          "sky": "子",
+          "parity": false,
+          "steps": [
+            {
+              "ground": "巳",
+              "hits": [
+                "巳",
+                "丙"
+              ]
+            },
+            {
+              "ground": "午",
+              "hits": [
+                "午"
+              ]
+            },
+            {
+              "ground": "未",
+              "hits": [
+                "丁"
+              ]
+            },
+            {
+              "ground": "申",
+              "hits": []
+            },
+            {
+              "ground": "酉",
+              "hits": []
+            },
+            {
+              "ground": "戌",
+              "hits": []
+            },
+            {
+              "ground": "亥",
+              "hits": []
+            }
+          ],
+          "with_origin": 4,
+          "without_origin": 2,
+          "branches_only": 2,
+          "ground_rank": 2
+        },
+        {
+          "lesson": "未子",
+          "ground": "子",
+          "sky": "未",
+          "parity": true,
+          "steps": [
+            {
+              "ground": "子",
+              "hits": [
+                "子"
+              ]
+            },
+            {
+              "ground": "丑",
+              "hits": [
+                "癸"
+              ]
+            },
+            {
+              "ground": "寅",
+              "hits": []
+            },
+            {
+              "ground": "卯",
+              "hits": []
+            },
+            {
+              "ground": "辰",
+              "hits": []
+            },
+            {
+              "ground": "巳",
+              "hits": []
+            },
+            {
+              "ground": "午",
+              "hits": []
+            }
+          ],
+          "with_origin": 2,
+          "without_origin": 1,
+          "branches_only": 1,
+          "ground_rank": 1
+        }
+      ],
+      "eligible": "酉未",
+      "model_winners": {
+        "with_origin": [
+          "酉"
+        ],
+        "without_origin": [
+          "酉"
+        ],
+        "branches_only": [
+          "酉"
+        ],
+        "ground_rank": [
+          "酉"
+        ]
+      },
+      "with_origin_skipping_parity": [
+        "寅",
+        "酉",
+        "子"
+      ],
+      "source_literal_first": "酉",
+      "literal_chain": "酉辰亥",
+      "literal_layouts": [
+        {
+          "anchor": "子",
+          "earth": "巳",
+          "direction": -1,
+          "officers": [
+            "六合",
+            "太常",
+            "螣蛇"
+          ]
+        },
+        {
+          "anchor": "申",
+          "earth": "丑",
+          "direction": 1,
+          "officers": [
+            "螣蛇",
+            "太常",
+            "六合"
+          ]
+        }
+      ],
+      "recovered": {
+        "passes": "酉辰亥",
+        "placement": {
+          "anchor": "子",
+          "earth": "巳",
+          "direction": -1,
+          "officers": [
+            "六合",
+            "太常",
+            "螣蛇"
+          ]
+        }
+      }
+    },
+    "V04-85": {
+      "day": "庚辰",
+      "rotation": 7,
+      "lessons": [
+        "卯庚",
+        "戌卯",
+        "亥辰",
+        "午亥"
+      ],
+      "shape": {
+        "lower": 4,
+        "upper": 0,
+        "unique_pairs": 4
+      },
+      "candidates": [
+        {
+          "lesson": "卯庚",
+          "ground": "申",
+          "sky": "卯",
+          "parity": false,
+          "steps": [
+            {
+              "ground": "申",
+              "hits": [
+                "申",
+                "庚"
+              ]
+            },
+            {
+              "ground": "酉",
+              "hits": [
+                "酉"
+              ]
+            },
+            {
+              "ground": "戌",
+              "hits": [
+                "辛"
+              ]
+            },
+            {
+              "ground": "亥",
+              "hits": []
+            },
+            {
+              "ground": "子",
+              "hits": []
+            },
+            {
+              "ground": "丑",
+              "hits": []
+            },
+            {
+              "ground": "寅",
+              "hits": []
+            }
+          ],
+          "with_origin": 4,
+          "without_origin": 2,
+          "branches_only": 2,
+          "ground_rank": 2
+        },
+        {
+          "lesson": "戌卯",
+          "ground": "卯",
+          "sky": "戌",
+          "parity": true,
+          "steps": [
+            {
+              "ground": "卯",
+              "hits": [
+                "卯"
+              ]
+            },
+            {
+              "ground": "辰",
+              "hits": [
+                "乙"
+              ]
+            },
+            {
+              "ground": "巳",
+              "hits": []
+            },
+            {
+              "ground": "午",
+              "hits": []
+            },
+            {
+              "ground": "未",
+              "hits": []
+            },
+            {
+              "ground": "申",
+              "hits": []
+            },
+            {
+              "ground": "酉",
+              "hits": []
+            }
+          ],
+          "with_origin": 2,
+          "without_origin": 1,
+          "branches_only": 1,
+          "ground_rank": 1
+        },
+        {
+          "lesson": "亥辰",
+          "ground": "辰",
+          "sky": "亥",
+          "parity": false,
+          "steps": [
+            {
+              "ground": "辰",
+              "hits": [
+                "辰"
+              ]
+            },
+            {
+              "ground": "巳",
+              "hits": [
+                "戊"
+              ]
+            },
+            {
+              "ground": "午",
+              "hits": []
+            },
+            {
+              "ground": "未",
+              "hits": [
+                "未",
+                "己"
+              ]
+            },
+            {
+              "ground": "申",
+              "hits": []
+            },
+            {
+              "ground": "酉",
+              "hits": []
+            },
+            {
+              "ground": "戌",
+              "hits": [
+                "戌"
+              ]
+            }
+          ],
+          "with_origin": 5,
+          "without_origin": 4,
+          "branches_only": 3,
+          "ground_rank": 0
+        },
+        {
+          "lesson": "午亥",
+          "ground": "亥",
+          "sky": "午",
+          "parity": true,
+          "steps": [
+            {
+              "ground": "亥",
+              "hits": [
+                "亥",
+                "壬"
+              ]
+            },
+            {
+              "ground": "子",
+              "hits": [
+                "子"
+              ]
+            },
+            {
+              "ground": "丑",
+              "hits": [
+                "癸"
+              ]
+            },
+            {
+              "ground": "寅",
+              "hits": []
+            },
+            {
+              "ground": "卯",
+              "hits": []
+            },
+            {
+              "ground": "辰",
+              "hits": []
+            },
+            {
+              "ground": "巳",
+              "hits": []
+            }
+          ],
+          "with_origin": 4,
+          "without_origin": 2,
+          "branches_only": 2,
+          "ground_rank": 2
+        }
+      ],
+      "eligible": "戌午",
+      "model_winners": {
+        "with_origin": [
+          "午"
+        ],
+        "without_origin": [
+          "午"
+        ],
+        "branches_only": [
+          "午"
+        ],
+        "ground_rank": [
+          "午"
+        ]
+      },
+      "with_origin_skipping_parity": [
+        "亥"
+      ],
+      "source_literal_first": "卯",
+      "literal_chain": "卯戌巳",
+      "literal_layouts": [
+        {
+          "anchor": "丑",
+          "earth": "午",
+          "direction": -1,
+          "officers": [
+            "太陰",
+            "六合",
+            "太常"
+          ]
+        },
+        {
+          "anchor": "未",
+          "earth": "子",
+          "direction": 1,
+          "officers": [
+            "太常",
+            "六合",
+            "太陰"
+          ]
+        }
+      ],
+      "recovered": {
+        "passes": "午丑申",
+        "placement": {
+          "anchor": "丑",
+          "earth": "午",
+          "direction": -1,
+          "officers": [
+            "白虎",
+            "天乙",
+            "青龍"
+          ]
+        }
+      }
+    }
+  },
+  "late_same_plate": {
+    "source_id": "LATE-84",
+    "passes": "酉辰亥",
+    "matches": [
+      {
+        "anchor": "申",
+        "earth": "丑",
+        "direction": 1,
+        "officers": [
+          "螣蛇",
+          "太常",
+          "六合"
+        ]
+      }
+    ]
+  },
+  "late_rescue": {
+    "source_id": "LATE-RESCUE",
+    "shape": {
+      "lower": 4,
+      "upper": 0,
+      "unique_pairs": 3
+    },
+    "lessons": [
+      "子己",
+      "巳子",
+      "子未",
+      "巳子"
+    ],
+    "passes": "巳戌卯"
+  }
+}
