@@ -1,0 +1,65 @@
+{
+  "schema":1,
+  "batch":"SJ-V04-E",
+  "date":"2026-12-09",
+  "signed_by":"Codex",
+  "base_commit":"3c7d271172b73b6120dad295dd3c3dbbee22f913",
+  "observed_upstream_commit":"0fe00b8615d5d5c5000d6d6898a5473a9ab98687",
+  "read_scope":{
+    "start":"ms-29fc7660:p122:R 解離卦七十八",
+    "end":"ms-29fc7660:p124:L before 德孕卦第八十",
+    "chapters_read":2,
+    "pdf_pages_touched_in_continuous_span":3,
+    "new_to_continuous_span":[123,124],
+    "continuous_chapters_cumulative":79,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative":114,
+    "pdf_pages_exhaustively_collated":0,
+    "next":"p124:L 德孕卦第八十"
+  },
+  "sections":[
+    {"id":"V04-78","title":"解離卦","ms":"p122:R–p123:L","citation":"曾門經","role":"同一盘内，两人交换始终的取址角色；同阶段交叉读与各自垂直读分离"},
+    {"id":"V04-79","title":"妊孕卦","ms":"p124:R–L","citation":"曾門經","role":"先判两年支同组三合、异位，再以时令查组气旺相"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "age_read":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-f/精读与校勘.md",
+    "later_separation":"https://zh.wikisource.org/zh-hans/六壬大全_(四庫全書本)/卷07",
+    "later_conception":"https://zh.wikisource.org/zh-hant/六壬大全_(四庫全書本)/卷06"
+  },
+  "separation":{
+    "vertical_case":{
+      "year_tokens":["甲午","壬子"],"anchor":{"ground":"午","sky":"亥"},
+      "second_expected_sky":"巳","old_directions":["forward_overcomes","reverse_overcomes"],
+      "source":"p122:L，登明加午、太乙臨子；未明写占月、占时或年龄"
+    },
+    "crossed_case":{
+      "year_tokens":["辰","午"],"month":4,"hour":"卯",
+      "start_pair":"辰亥","end_pair":"酉午","sky_lookup_earth":"亥丑",
+      "start_relation":"forward_overcomes","end_relation":"reverse_overcomes",
+      "wife_upon_earth":"forward_generates",
+      "source":"p123:R–L，天罡克登明、勝光克從魁、勝光加丑"
+    },
+    "late_case":{
+      "year_tokens":["酉","亥"],"month":1,"hour":"午","start_pair":"酉辰","end_pair":"寅亥",
+      "expected_relation_type":"generates",
+      "source":"《六壬大全》卷七〈解離卦〉正月午時例；换两人托址但仍同移五，非异位移验证"
+    }
+  },
+  "conception":{
+    "groups":{"火":"寅午戌","水":"申子辰","木":"亥卯未","金":"巳酉丑"},
+    "spring":{"旺":"木","相":"火"},
+    "old":{"year_branches":"寅午","season":"春","source":"p124:L 春占；未明示各自年龄、出生年柱或占时"},
+    "negative_same_position":"寅寅",
+    "negative_same_group_without_spring_gate":"辰申",
+    "negative_same_direction_element_not_same_group":"寅卯",
+    "late_ages":{"male":37,"female":27,"source":"《六壬大全》卷六同春例的年龄说明；解释后出，旧抄不补字"}
+  },
+  "witnesses":[
+    {"file":"../v04-d/ms-122.jpg","page":122,"dpi":150,"box_px":null,"sha256":"d4f96232e52151c8b74536047761aefc605d19b169fecc08097531749644ad24"},
+    {"file":"ms-123.jpg","page":123,"dpi":150,"box_px":null,"sha256":"b4738735a9ffda038650a3b77825e73ca4bc253550bb3459736cb8a1ccd37793"},
+    {"file":"ms-124.jpg","page":124,"dpi":150,"box_px":null,"sha256":"13bc820e21686205e722bbe1c89b77d158528f6746083af850350244602cfcb7"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

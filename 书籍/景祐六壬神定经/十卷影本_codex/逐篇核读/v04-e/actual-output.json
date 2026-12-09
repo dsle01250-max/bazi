@@ -1,0 +1,214 @@
+{
+  "scope": "Named textual examples only; no real births, civil-hour reconstruction or empirical prediction.",
+  "V04-78": {
+    "first_fixed_anchor": {
+      "given_year_tokens": [
+        "甲午",
+        "壬子"
+      ],
+      "delta": 5,
+      "horizontal_start_h_sky_w_ground": {
+        "branches": "午巳",
+        "phases": "火火",
+        "relation": "same"
+      },
+      "horizontal_end_h_ground_w_sky": {
+        "branches": "亥子",
+        "phases": "水水",
+        "relation": "same"
+      },
+      "vertical_at_each_ground": [
+        {
+          "branches": "亥午",
+          "phases": "水火",
+          "relation": "forward_overcomes"
+        },
+        {
+          "branches": "巳子",
+          "phases": "火水",
+          "relation": "reverse_overcomes"
+        }
+      ],
+      "vertical_at_each_sky": [
+        {
+          "branches": "午丑",
+          "phases": "火土",
+          "relation": "forward_generates"
+        },
+        {
+          "branches": "子未",
+          "phases": "水土",
+          "relation": "reverse_overcomes"
+        }
+      ],
+      "both_ground_only_control": {
+        "branches": "亥巳",
+        "phases": "水火",
+        "relation": "forward_overcomes"
+      },
+      "unprojected_tokens_control": {
+        "branches": "午子",
+        "phases": "火水",
+        "relation": "reverse_overcomes"
+      }
+    },
+    "second_native_crossed": {
+      "given_year_tokens": [
+        "辰",
+        "午"
+      ],
+      "delta": 5,
+      "horizontal_start_h_sky_w_ground": {
+        "branches": "辰亥",
+        "phases": "土水",
+        "relation": "forward_overcomes"
+      },
+      "horizontal_end_h_ground_w_sky": {
+        "branches": "酉午",
+        "phases": "金火",
+        "relation": "reverse_overcomes"
+      },
+      "vertical_at_each_ground": [
+        {
+          "branches": "酉辰",
+          "phases": "金土",
+          "relation": "reverse_generates"
+        },
+        {
+          "branches": "亥午",
+          "phases": "水火",
+          "relation": "forward_overcomes"
+        }
+      ],
+      "vertical_at_each_sky": [
+        {
+          "branches": "辰亥",
+          "phases": "土水",
+          "relation": "forward_overcomes"
+        },
+        {
+          "branches": "午丑",
+          "phases": "火土",
+          "relation": "forward_generates"
+        }
+      ],
+      "both_ground_only_control": {
+        "branches": "酉亥",
+        "phases": "金水",
+        "relation": "forward_generates"
+      },
+      "unprojected_tokens_control": {
+        "branches": "辰午",
+        "phases": "土火",
+        "relation": "reverse_generates"
+      }
+    },
+    "later_new_addresses_same_delta": {
+      "given_year_tokens": [
+        "酉",
+        "亥"
+      ],
+      "delta": 5,
+      "horizontal_start_h_sky_w_ground": {
+        "branches": "酉辰",
+        "phases": "金土",
+        "relation": "reverse_generates"
+      },
+      "horizontal_end_h_ground_w_sky": {
+        "branches": "寅亥",
+        "phases": "木水",
+        "relation": "reverse_generates"
+      },
+      "vertical_at_each_ground": [
+        {
+          "branches": "寅酉",
+          "phases": "木金",
+          "relation": "reverse_overcomes"
+        },
+        {
+          "branches": "辰亥",
+          "phases": "土水",
+          "relation": "forward_overcomes"
+        }
+      ],
+      "vertical_at_each_sky": [
+        {
+          "branches": "酉辰",
+          "phases": "金土",
+          "relation": "reverse_generates"
+        },
+        {
+          "branches": "亥午",
+          "phases": "水火",
+          "relation": "forward_overcomes"
+        }
+      ],
+      "both_ground_only_control": {
+        "branches": "寅辰",
+        "phases": "木土",
+        "relation": "forward_overcomes"
+      },
+      "unprojected_tokens_control": {
+        "branches": "酉亥",
+        "phases": "金水",
+        "relation": "forward_generates"
+      }
+    }
+  },
+  "V04-79": {
+    "native": {
+      "branches": "寅午",
+      "personal_phases": "木火",
+      "steps_forward": 4,
+      "inclusive_distance": 5,
+      "distinct_same_group": true,
+      "shared_group": "火",
+      "spring_status_of_shared_group": "相",
+      "combined_gate": true
+    },
+    "controls": {
+      "negative_same_position": {
+        "branches": "寅寅",
+        "personal_phases": "木木",
+        "steps_forward": 0,
+        "inclusive_distance": 1,
+        "distinct_same_group": false,
+        "shared_group": "火",
+        "spring_status_of_shared_group": "相",
+        "combined_gate": false
+      },
+      "negative_same_group_without_spring_gate": {
+        "branches": "辰申",
+        "personal_phases": "土金",
+        "steps_forward": 4,
+        "inclusive_distance": 5,
+        "distinct_same_group": true,
+        "shared_group": "水",
+        "spring_status_of_shared_group": null,
+        "combined_gate": false
+      },
+      "negative_same_direction_element_not_same_group": {
+        "branches": "寅卯",
+        "personal_phases": "木木",
+        "steps_forward": 1,
+        "inclusive_distance": 2,
+        "distinct_same_group": false,
+        "shared_group": null,
+        "spring_status_of_shared_group": null,
+        "combined_gate": false
+      }
+    },
+    "late_age_annotation_comparison": {
+      "male_forward_from_one": "壬寅",
+      "female_reverse_from_one": "丙午",
+      "female_forward_from_one": "戊戌",
+      "female_reverse_from_two": "丁未",
+      "original_divergence_reverse_age_eleven": "壬戌"
+    },
+    "ordered_pair_counts": {
+      "total": 144,
+      "distinct_same_group": 24,
+      "combined_gate": 12
+    }
+  }
+}
