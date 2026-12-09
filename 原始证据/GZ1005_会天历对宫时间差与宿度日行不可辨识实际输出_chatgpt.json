@@ -1,0 +1,252 @@
+{
+  "scope": "Frozen nominal ke model; nine direct clock differences, two reconstructed pingqi times; old Tongtian yellow gates assembled on Jiyuan widths and Yuan table only proxy comparisons; no Huitian ephemeris or historical rate fit. Constructive segments are non-identifiability examples only.",
+  "Y": 365.24,
+  "P": 365.2575,
+  "rows": [
+    {
+      "term": "春分",
+      "b": "戌",
+      "i": 3,
+      "t": 29225,
+      "delta": 2.3866666666666667,
+      "direct": 2.3866666666666667
+    },
+    {
+      "term": "谷雨",
+      "b": "酉",
+      "i": 5,
+      "t": 48768,
+      "delta": 4.5216666666666665,
+      "direct": 4.52
+    },
+    {
+      "term": "小满",
+      "b": "申",
+      "i": 7,
+      "t": 67531,
+      "delta": 5.3566666666666665,
+      "direct": 5.355
+    },
+    {
+      "term": "夏至",
+      "b": "未",
+      "i": 9,
+      "t": 84931,
+      "delta": 3.92,
+      "direct": null
+    },
+    {
+      "term": "大暑",
+      "b": "午",
+      "i": 11,
+      "t": 102800,
+      "delta": 3.265,
+      "direct": null
+    },
+    {
+      "term": "处暑",
+      "b": "巳",
+      "i": 13,
+      "t": 121618,
+      "delta": 4.191666666666666,
+      "direct": 4.1866666666666665
+    },
+    {
+      "term": "秋分",
+      "b": "辰",
+      "i": 15,
+      "t": 141487,
+      "delta": 6.87,
+      "direct": 6.865
+    },
+    {
+      "term": "霜降",
+      "b": "卯",
+      "i": 17,
+      "t": 160743,
+      "delta": 8.526666666666667,
+      "direct": 8.53
+    },
+    {
+      "term": "小雪",
+      "b": "寅",
+      "i": 19,
+      "t": 178325,
+      "delta": 7.3933333333333335,
+      "direct": 7.3966666666666665
+    },
+    {
+      "term": "冬至",
+      "b": "丑",
+      "i": 21,
+      "t": 194325,
+      "delta": 3.6233333333333335,
+      "direct": 3.625
+    },
+    {
+      "term": "大寒",
+      "b": "子",
+      "i": 23,
+      "t": 210781,
+      "delta": 0.6133333333333333,
+      "direct": 0.615
+    }
+  ],
+  "pairs": [
+    {
+      "a": "春分",
+      "b": "秋分",
+      "d": 4.483333333333333,
+      "direct": 4.4783333333333335,
+      "tongPred": 0.39873089532724754,
+      "yuanPred": -0.005349743673983423,
+      "residual": 4.084602438006086,
+      "directTongResidual": 4.079602438006086,
+      "directYuanResidual": 4.483683077007317
+    },
+    {
+      "a": "谷雨",
+      "b": "霜降",
+      "d": 4.005000000000001,
+      "direct": 4.01,
+      "tongPred": -0.07514639945789607,
+      "yuanPred": 0.0008499592753057774,
+      "residual": 4.080146399457897,
+      "directTongResidual": 4.085146399457896,
+      "directYuanResidual": 4.009150040724694
+    },
+    {
+      "a": "小满",
+      "b": "小雪",
+      "d": 2.036666666666667,
+      "direct": 2.041666666666666,
+      "tongPred": -0.08274603533124324,
+      "yuanPred": -0.007749628686611501,
+      "residual": 2.11941270199791,
+      "directTongResidual": 2.124412701997909,
+      "directYuanResidual": 2.0494162953532777
+    },
+    {
+      "a": "夏至",
+      "b": "冬至",
+      "d": -0.2966666666666664,
+      "direct": null,
+      "tongPred": -0.19814050635513236,
+      "yuanPred": -0.009649537654942062,
+      "residual": -0.09852616031153405,
+      "directTongResidual": null,
+      "directYuanResidual": null
+    },
+    {
+      "a": "大暑",
+      "b": "大寒",
+      "d": -2.651666666666667,
+      "direct": null,
+      "tongPred": -0.18044135438700956,
+      "yuanPred": -0.002949858661355345,
+      "residual": -2.4712253122796572,
+      "directTongResidual": null,
+      "directYuanResidual": null
+    }
+  ],
+  "span": 7.914999999999999,
+  "minimaxConstantResidual": 3.9574999999999996,
+  "segments": [
+    {
+      "a": "春分",
+      "b": "谷雨",
+      "days": 32.571666666666665,
+      "uniformSpeedGateWidth": 32.57322729575074,
+      "tongProxyWidth": 33.56900000000002,
+      "requiredTongMeanSpeed": 1.030619659213018
+    },
+    {
+      "a": "谷雨",
+      "b": "小满",
+      "days": 31.27166666666667,
+      "uniformSpeedGateWidth": 31.273165007939983,
+      "tongProxyWidth": 30.128899999999987,
+      "requiredTongMeanSpeed": 0.9634568032830566
+    },
+    {
+      "a": "小满",
+      "b": "夏至",
+      "days": 29,
+      "uniformSpeedGateWidth": 29.001389497316833,
+      "tongProxyWidth": 28.358499999999992,
+      "requiredTongMeanSpeed": 0.9778793103448273
+    },
+    {
+      "a": "夏至",
+      "b": "大暑",
+      "days": 29.781666666666666,
+      "uniformSpeedGateWidth": 29.783093616526116,
+      "tongProxyWidth": 28.573800000000006,
+      "requiredTongMeanSpeed": 0.9594426101068892
+    },
+    {
+      "a": "大暑",
+      "b": "处暑",
+      "days": 31.363333333333333,
+      "uniformSpeedGateWidth": 31.36483606669587,
+      "tongProxyWidth": 30.621699999999976,
+      "requiredTongMeanSpeed": 0.9763534913380798
+    },
+    {
+      "a": "处暑",
+      "b": "秋分",
+      "days": 33.115,
+      "uniformSpeedGateWidth": 33.11658666219472,
+      "tongProxyWidth": 31.775599999999997,
+      "requiredTongMeanSpeed": 0.9595530726256982
+    },
+    {
+      "a": "秋分",
+      "b": "霜降",
+      "days": 32.093333333333334,
+      "uniformSpeedGateWidth": 32.094871043697296,
+      "tongProxyWidth": 33.0951,
+      "requiredTongMeanSpeed": 1.0312141670128792
+    },
+    {
+      "a": "霜降",
+      "b": "小雪",
+      "days": 29.303333333333335,
+      "uniformSpeedGateWidth": 29.30473736447268,
+      "tongProxyWidth": 30.12130000000002,
+      "requiredTongMeanSpeed": 1.0279137754521677
+    },
+    {
+      "a": "小雪",
+      "b": "冬至",
+      "days": 26.666666666666668,
+      "uniformSpeedGateWidth": 26.667944365348813,
+      "tongProxyWidth": 28.24309999999997,
+      "requiredTongMeanSpeed": 1.0591162499999989
+    },
+    {
+      "a": "冬至",
+      "b": "大寒",
+      "days": 27.426666666666666,
+      "uniformSpeedGateWidth": 27.42798077976125,
+      "tongProxyWidth": 28.591499999999996,
+      "requiredTongMeanSpeed": 1.0424708313077296
+    }
+  ],
+  "requiredSpeedRange": [
+    0.9594426101068892,
+    1.0591162499999989
+  ],
+  "checks": {
+    "observed": true,
+    "pairs": true,
+    "constantLagRejected": true,
+    "oppositeTimeAllDirect": true,
+    "uniformSpeedTongRejected": true,
+    "uniformSpeedYuanRejected": true,
+    "conditionalSeparated": true,
+    "monotone": true,
+    "constructiveUniform": true,
+    "constructiveVariable": true
+  }
+}
