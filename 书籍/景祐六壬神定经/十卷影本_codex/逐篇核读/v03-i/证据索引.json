@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "batch": "SJ-V03-I",
+  "date": "2026-12-09",
+  "signed_by": "Codex",
+  "base_commit": "3a827aecf225d2032402cc4a46ce13c84683acb5",
+  "observed_upstream_commit": "b0c38c30da80cc5d0fe74a7069f5f7c1e8910f0f",
+  "read_scope": {
+    "start": "ms-29fc7660:p101:R 天網卦六十四",
+    "end": "ms-29fc7660:p103:L final line before p104:R 亂首卦",
+    "chapters_read": 2,
+    "pdf_pages_touched_in_continuous_span": 3,
+    "new_nonrepeat_text_pages": [101, 102, 103],
+    "continuous_chapters_cumulative": 65,
+    "distinct_pdf_text_pages_in_continuous_span_cumulative": 95,
+    "pdf_pages_exhaustively_collated": 0,
+    "next": "p104:R 亂首卦六十六"
+  },
+  "sections": [
+    {"id":"V03-64","title":"天網卦","ms":"p101:R–p102:R","citations":["玉衡經","連珠經"],"role":"时支、始用并克日干；神将及五行类分流，非再次发用"},
+    {"id":"V03-65","title":"天獄卦","ms":"p102:R–p103:L","citations":["玉衡經","連珠經"],"role":"死囚、墓丘、下克与斗繫日本分层；日本为日干之生本；第二例丘在盘而不在课"}
+  ],
+  "references": {
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "seat":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "late_net":"https://zh.wikisource.org/wiki/六壬大全/9#天網課",
+    "late_prison":"https://zh.wikisource.org/wiki/六壬大全/9#天獄課",
+    "late_scope":"不同文献非第二抄本；天网乙酉次客例和天狱七月乙丑例有别于本书例；天狱乙酉春占重述不算独立例"
+  },
+  "net": {
+    "old":{"month":1,"day":"甲寅","hour":"申","initial":"申","initial_ground":"巳","source":"p101:R–L 傳送臨巳"},
+    "late":{"month":6,"day":"乙酉","hour":"酉","general":"丑","initial":"申","lessons":["申乙","子申","丑酉","巳丑"],"source":"《六壬大全》卷九天網課引《觀月經》，次客用大吉"},
+    "hour_off":{"day":"甲寅","hour":"午","general":"酉","source":"synthetic fixed plate"},
+    "initial_off":{"day":"甲寅","hour":"申","general":"戌","source":"synthetic fixed hour"}
+  },
+  "prison": {
+    "dipper":"辰",
+    "old":[
+      {"month":1,"day":"乙酉","hour":"午","mound":"未","mound_ground":"寅","birth_root":"亥","season_state":"春土死","source":"p102:L–p103:R"},
+      {"month":2,"day":"乙亥","hour":"巳","mound":"未","mound_ground":"寅","birth_root":"亥","season_state":"春土死","wording":"春土死為用在死囚","source":"p103:R–L"}
+    ],
+    "late":{"month":7,"day":"乙丑","hour":"子","general":"巳","initial":"寅","mound":"未","mound_ground":"寅","source":"《六壬大全》卷九天獄課引《袖中金》"}
+  },
+  "witnesses": [
+    {"file":"ms-101.jpg","page":101,"dpi":155,"box_px":null,"sha256":"f3d8aad26d9564e92c2bcf0f8b4577d4337159a6bbb19b5d4ddae2e10d4f4d0a"},
+    {"file":"ms-102.jpg","page":102,"dpi":155,"box_px":null,"sha256":"4fe2a7636caafa988efa9ec4f3d77019cf3ca289b5d9f6f671f182dd8dac523d"},
+    {"file":"ms-103.jpg","page":103,"dpi":155,"box_px":null,"sha256":"e85ae63cfe23ef6265c44bf82e66df6aed48c23e7b696f3272c41473f05fb1a0"}
+  ],
+  "source_sha256": "29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

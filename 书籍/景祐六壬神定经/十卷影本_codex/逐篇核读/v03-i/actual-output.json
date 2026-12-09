@@ -1,0 +1,201 @@
+{
+  "batch": "SJ-V03-I",
+  "scope": "Only ordinary direct overcoming with unique parity when needed. No domain-wide type classifier.",
+  "net": {
+    "native": {
+      "day": "甲寅",
+      "hour": "申",
+      "general": "亥",
+      "lessons": [
+        "巳甲",
+        "申巳",
+        "巳寅",
+        "申巳"
+      ],
+      "lower_overcomes": [
+        "申"
+      ],
+      "upper_overcomes": [],
+      "initial": "申",
+      "hour_overcomes_stem": true,
+      "initial_overcomes_stem": true,
+      "sky_over_hour_overcomes_stem": false,
+      "both_overcome_stem": true,
+      "hour_equals_initial": true,
+      "both_overcome_day_branch": true,
+      "subsequent_ordinary_transmissions": "申亥寅"
+    },
+    "same_board_hour_off": {
+      "day": "甲寅",
+      "hour": "午",
+      "general": "酉",
+      "lessons": [
+        "巳甲",
+        "申巳",
+        "巳寅",
+        "申巳"
+      ],
+      "lower_overcomes": [
+        "申"
+      ],
+      "upper_overcomes": [],
+      "initial": "申",
+      "hour_overcomes_stem": false,
+      "initial_overcomes_stem": true,
+      "sky_over_hour_overcomes_stem": true,
+      "both_overcome_stem": false,
+      "hour_equals_initial": false,
+      "both_overcome_day_branch": false,
+      "subsequent_ordinary_transmissions": "申亥寅"
+    },
+    "same_hour_initial_off": {
+      "day": "甲寅",
+      "hour": "申",
+      "general": "戌",
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "辰寅",
+        "午辰"
+      ],
+      "lower_overcomes": [
+        "辰"
+      ],
+      "upper_overcomes": [],
+      "initial": "辰",
+      "hour_overcomes_stem": true,
+      "initial_overcomes_stem": false,
+      "sky_over_hour_overcomes_stem": false,
+      "both_overcome_stem": false,
+      "hour_equals_initial": false,
+      "both_overcome_day_branch": false,
+      "subsequent_ordinary_transmissions": "辰午申"
+    },
+    "late_documented_unequal_hour_and_initial": {
+      "day": "乙酉",
+      "hour": "酉",
+      "general": "丑",
+      "lessons": [
+        "申乙",
+        "子申",
+        "丑酉",
+        "巳丑"
+      ],
+      "lower_overcomes": [],
+      "upper_overcomes": [
+        "申"
+      ],
+      "initial": "申",
+      "hour_overcomes_stem": true,
+      "initial_overcomes_stem": true,
+      "sky_over_hour_overcomes_stem": false,
+      "both_overcome_stem": true,
+      "hour_equals_initial": false,
+      "both_overcome_day_branch": false,
+      "subsequent_ordinary_transmissions": "申子辰"
+    }
+  },
+  "prison": {
+    "original_cases": [
+      {
+        "day": "乙酉",
+        "hour": "午",
+        "general": "亥",
+        "lessons": [
+          "酉乙",
+          "寅酉",
+          "寅酉",
+          "未寅"
+        ],
+        "lower_overcomes": [
+          "寅",
+          "未"
+        ],
+        "upper_overcomes": [
+          "酉"
+        ],
+        "initial": "未",
+        "hour_overcomes_stem": false,
+        "initial_overcomes_stem": false,
+        "sky_over_hour_overcomes_stem": false,
+        "both_overcome_stem": false,
+        "hour_equals_initial": false,
+        "both_overcome_day_branch": false,
+        "subsequent_ordinary_transmissions": "未子巳",
+        "mound": "未",
+        "mound_ground": "寅",
+        "mound_is_overcome_from_below": true,
+        "mound_season_state_reported": "春土死",
+        "dipper_over_birth_root": "辰",
+        "birth_root": "亥",
+        "dipper_over_day_branch": false,
+        "dipper_over_stem_seat": false,
+        "mound_is_lesson_upper": true,
+        "mound_equals_ordinary_initial": true
+      },
+      {
+        "day": "乙亥",
+        "hour": "巳",
+        "general": "戌",
+        "lessons": [
+          "酉乙",
+          "寅酉",
+          "辰亥",
+          "酉辰"
+        ],
+        "lower_overcomes": [
+          "寅"
+        ],
+        "upper_overcomes": [
+          "酉",
+          "辰"
+        ],
+        "initial": "寅",
+        "hour_overcomes_stem": false,
+        "initial_overcomes_stem": false,
+        "sky_over_hour_overcomes_stem": false,
+        "both_overcome_stem": false,
+        "hour_equals_initial": false,
+        "both_overcome_day_branch": false,
+        "subsequent_ordinary_transmissions": "寅未子",
+        "mound": "未",
+        "mound_ground": "寅",
+        "mound_is_overcome_from_below": true,
+        "mound_season_state_reported": "春土死",
+        "dipper_over_birth_root": "辰",
+        "birth_root": "亥",
+        "dipper_over_day_branch": true,
+        "dipper_over_stem_seat": false,
+        "mound_is_lesson_upper": false,
+        "mound_equals_ordinary_initial": false
+      }
+    ],
+    "later_explicit_initial_not_mound": {
+      "day": "乙丑",
+      "hour": "子",
+      "general": "巳",
+      "lessons": [
+        "酉乙",
+        "寅酉",
+        "午丑",
+        "亥午"
+      ],
+      "lower_overcomes": [
+        "寅"
+      ],
+      "upper_overcomes": [
+        "酉",
+        "亥"
+      ],
+      "initial": "寅",
+      "hour_overcomes_stem": false,
+      "initial_overcomes_stem": false,
+      "sky_over_hour_overcomes_stem": false,
+      "both_overcome_stem": false,
+      "hour_equals_initial": false,
+      "both_overcome_day_branch": false,
+      "subsequent_ordinary_transmissions": "寅未子"
+    },
+    "second_claim_as_initial_reproduced": false
+  }
+}
