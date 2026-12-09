@@ -1,0 +1,334 @@
+{
+  "rows": [
+    {
+      "n": "危",
+      "ds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "base": "月",
+      "changed": "土",
+      "static": "土",
+      "comparable": false,
+      "relationships": [
+        {
+          "x": "木",
+          "original": null,
+          "changed": "克我",
+          "palace": "克我"
+        },
+        {
+          "x": "火",
+          "original": null,
+          "changed": "生我",
+          "palace": "生我"
+        },
+        {
+          "x": "土",
+          "original": null,
+          "changed": "同类",
+          "palace": "同类"
+        },
+        {
+          "x": "金",
+          "original": null,
+          "changed": "我生",
+          "palace": "我生"
+        },
+        {
+          "x": "水",
+          "original": null,
+          "changed": "我克",
+          "palace": "我克"
+        }
+      ]
+    },
+    {
+      "n": "斗",
+      "ds": [
+        21
+      ],
+      "base": "木",
+      "changed": "土",
+      "static": "土",
+      "comparable": true,
+      "relationships": [
+        {
+          "x": "木",
+          "original": "同类",
+          "changed": "克我",
+          "palace": "克我"
+        },
+        {
+          "x": "火",
+          "original": "我生",
+          "changed": "生我",
+          "palace": "生我"
+        },
+        {
+          "x": "土",
+          "original": "我克",
+          "changed": "同类",
+          "palace": "同类"
+        },
+        {
+          "x": "金",
+          "original": "克我",
+          "changed": "我生",
+          "palace": "我生"
+        },
+        {
+          "x": "水",
+          "original": "生我",
+          "changed": "我克",
+          "palace": "我克"
+        }
+      ]
+    },
+    {
+      "n": "角",
+      "ds": [
+        11,
+        12
+      ],
+      "base": "木",
+      "changed": "金",
+      "static": "金",
+      "comparable": true,
+      "relationships": [
+        {
+          "x": "木",
+          "original": "同类",
+          "changed": "我克",
+          "palace": "我克"
+        },
+        {
+          "x": "火",
+          "original": "我生",
+          "changed": "克我",
+          "palace": "克我"
+        },
+        {
+          "x": "土",
+          "original": "我克",
+          "changed": "生我",
+          "palace": "生我"
+        },
+        {
+          "x": "金",
+          "original": "克我",
+          "changed": "同类",
+          "palace": "同类"
+        },
+        {
+          "x": "水",
+          "original": "生我",
+          "changed": "我生",
+          "palace": "我生"
+        }
+      ]
+    },
+    {
+      "n": "張",
+      "ds": [
+        1,
+        2,
+        3
+      ],
+      "base": "月",
+      "changed": "日",
+      "static": "日",
+      "comparable": false,
+      "relationships": [
+        {
+          "x": "木",
+          "original": null,
+          "changed": null,
+          "palace": null
+        },
+        {
+          "x": "火",
+          "original": null,
+          "changed": null,
+          "palace": null
+        },
+        {
+          "x": "土",
+          "original": null,
+          "changed": null,
+          "palace": null
+        },
+        {
+          "x": "金",
+          "original": null,
+          "changed": null,
+          "palace": null
+        },
+        {
+          "x": "水",
+          "original": null,
+          "changed": null,
+          "palace": null
+        }
+      ]
+    },
+    {
+      "n": "井",
+      "ds": [
+        29,
+        30
+      ],
+      "base": "木",
+      "changed": "金",
+      "static": "月",
+      "comparable": true,
+      "relationships": [
+        {
+          "x": "木",
+          "original": "同类",
+          "changed": "我克",
+          "palace": null
+        },
+        {
+          "x": "火",
+          "original": "我生",
+          "changed": "克我",
+          "palace": null
+        },
+        {
+          "x": "土",
+          "original": "我克",
+          "changed": "生我",
+          "palace": null
+        },
+        {
+          "x": "金",
+          "original": "克我",
+          "changed": "同类",
+          "palace": null
+        },
+        {
+          "x": "水",
+          "original": "生我",
+          "changed": "我生",
+          "palace": null
+        }
+      ]
+    },
+    {
+      "n": "奎",
+      "ds": [
+        17,
+        18
+      ],
+      "base": "木",
+      "changed": "金",
+      "static": "火",
+      "comparable": true,
+      "relationships": [
+        {
+          "x": "木",
+          "original": "同类",
+          "changed": "我克",
+          "palace": "生我"
+        },
+        {
+          "x": "火",
+          "original": "我生",
+          "changed": "克我",
+          "palace": "同类"
+        },
+        {
+          "x": "土",
+          "original": "我克",
+          "changed": "生我",
+          "palace": "我生"
+        },
+        {
+          "x": "金",
+          "original": "克我",
+          "changed": "同类",
+          "palace": "我克"
+        },
+        {
+          "x": "水",
+          "original": "生我",
+          "changed": "我生",
+          "palace": "克我"
+        }
+      ]
+    }
+  ],
+  "altered": 20,
+  "paths": [
+    {
+      "source": "木",
+      "mediator": "火",
+      "anchor": "土",
+      "direct": "克我",
+      "leg1": "生我",
+      "leg2": "生我"
+    },
+    {
+      "source": "金",
+      "mediator": "水",
+      "anchor": "木",
+      "direct": "克我",
+      "leg1": "生我",
+      "leg2": "生我"
+    },
+    {
+      "source": "水",
+      "mediator": "火",
+      "anchor": "土",
+      "direct": "我克",
+      "leg1": "克我",
+      "leg2": "生我"
+    },
+    {
+      "source": "土",
+      "mediator": "木",
+      "anchor": "水",
+      "direct": "克我",
+      "leg1": "我克",
+      "leg2": "我生"
+    }
+  ],
+  "twins": [
+    {
+      "anchor": "火",
+      "body": "火",
+      "extra": "羅",
+      "relation": "同类",
+      "differentIdentity": true
+    },
+    {
+      "anchor": "木",
+      "body": "木",
+      "extra": "炁",
+      "relation": "同类",
+      "differentIdentity": true
+    },
+    {
+      "anchor": "土",
+      "body": "火",
+      "extra": "羅",
+      "relation": "生我",
+      "differentIdentity": true
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
