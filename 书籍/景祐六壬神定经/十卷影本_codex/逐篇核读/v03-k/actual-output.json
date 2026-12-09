@@ -1,0 +1,94 @@
+{
+  "batch": "SJ-V03-K",
+  "death_qi": {
+    "dipper_ground": "亥",
+    "sun_sky": "未",
+    "sun_mansion_permits": [
+      "申",
+      "未"
+    ],
+    "written_moon_address": "亥",
+    "lunar_candidates": [
+      {
+        "holds": false,
+        "mansion": "箕",
+        "possible_sky": [
+          "寅"
+        ],
+        "possible_ground": [
+          "酉"
+        ]
+      },
+      {
+        "holds": true,
+        "mansion": "房",
+        "possible_sky": [
+          "卯"
+        ],
+        "possible_ground": [
+          "戌"
+        ]
+      }
+    ],
+    "previous_sanqi_conditional": {
+      "xun_qi": "丑",
+      "stem_qi": "午",
+      "scope": "Only if Jiazi is read as day; these are table outputs, not sky positions."
+    },
+    "moon's_source_degree_recovered": false
+  },
+  "three_yin": {
+    "lessons": [
+      "申乙",
+      "子申",
+      "未卯",
+      "亥未"
+    ],
+    "lower_candidates": [
+      "未",
+      "亥"
+    ],
+    "direct_textual_initial": "未",
+    "frozen_depth": {
+      "a": "未",
+      "z": "亥"
+    },
+    "frozen_scores": {
+      "未": [
+        1,
+        2
+      ],
+      "亥": [
+        1,
+        3
+      ]
+    },
+    "derived_passes": "未亥卯",
+    "noble_candidates": [
+      {
+        "mode": "day",
+        "sky": "子",
+        "earth": "申",
+        "reverse": true
+      },
+      {
+        "mode": "night",
+        "sky": "申",
+        "earth": "辰",
+        "reverse": false
+      }
+    ],
+    "prior_month_markers": {
+      "ms_death_qi": "子",
+      "late_death_shen": "亥"
+    },
+    "age_label_candidates": {
+      "male_age_one_forward": "己亥",
+      "female_age_one_backward": "己亥",
+      "female_age_two_backward": "庚子"
+    },
+    "hour_overcomes_age_branch": true,
+    "age_upper": "卯",
+    "full_three_gate_classifier_reconstructed": false
+  }
+}

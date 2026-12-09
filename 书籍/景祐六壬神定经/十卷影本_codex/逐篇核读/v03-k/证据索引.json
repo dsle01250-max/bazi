@@ -1,0 +1,45 @@
+{
+  "schema":1,
+  "batch":"SJ-V03-K",
+  "date":"2026-12-09",
+  "signed_by":"Codex",
+  "base_commit":"023ca2ca98977a6348a2d6e181f44a2ba53fc477",
+  "observed_upstream_commit":"2329ac0bde995f0233570d82965dab1d7192af57",
+  "read_scope":{
+    "start":"ms-29fc7660:p106:R 死奇卦六十八",
+    "end":"ms-29fc7660:p108:R 六壬神定經卷之三終",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":3,"new_nonrepeat_text_pages":[107,108],
+    "continuous_chapters_cumulative":69,"distinct_pdf_text_pages_in_continuous_span_cumulative":100,
+    "pdf_pages_exhaustively_collated":0,"volume_three_ending_verified":true,
+    "next":"p109:L 卷四目錄窗口；正文從 p111:L 斬關卦第七十"
+  },
+  "sections":[
+    {"id":"V03-68","title":"死奇卦","ms":"p106:R–p107:R","citation":"曾門經","role":"日/月/斗角色分列，按临址叠判并有日救；月宿未复装"},
+    {"id":"V03-69","title":"三陰卦","ms":"p107:L–p108:R","citation":"玉衡經","role":"贵逆与墓、用与死气、时克行年分层；涉害规则分叉"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "solar":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "moon":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-g/证据索引.json",
+    "qi":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-e/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "age":"书籍/景祐六壬神定经/十卷影本_codex/anchors.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "officer_check":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "frozen":"原始证据/GZ609_涉害76分型实际输出_chatgpt.json",
+    "previous":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-j/证据索引.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "bounds":"数据/历推P41_景祐十二月将宿度边界表_chatgpt.csv.md",
+    "bounds_loader":"实验/神定经月将换界与小雪异文_codex.py",
+    "later_death_qi":"https://www.shidianguji.com/zh/book/SK1599/chapter/1k1lqkzm8qyat",
+    "later_three_yin":"https://zh.wikisource.org/wiki/六壬大全/9#三阴课"
+  },
+  "death_qi":{"month":5,"lunar_day":14,"hour":"寅","conditional_day":"甲子","stem_reading":"甲","dipper":"辰","dipper_ground":"亥","sun_mansion":"井","moon_place":"亥","phrasing":"五月十四日甲子時加寅；句读及甲子究系日或时保持待定，寅时仅为盘式候选"},
+  "three_yin":{"month":7,"day":"乙卯","hour":"丑","initial":"未","age":34,"age_branch":"亥","secondary_state":"未土神又帶死氣","degree_or_clock":null},
+  "witnesses":[
+    {"file":"../v03-j/ms-106.jpg","page":106,"dpi":155,"box_px":null,"sha256":"2163aced0036ea4dfff63baf889b73ee09c0be464063c04c5d59270af74c548a"},
+    {"file":"ms-107.jpg","page":107,"dpi":145,"box_px":null,"sha256":"9ba7a548744a1f5c6fa713196c65f979671eb5ffefd1ddf644e05a7d4f9e36cb"},
+    {"file":"ms-108.jpg","page":108,"dpi":145,"box_px":null,"sha256":"6096d7342242fa82f8987d66ee69108c5c20e228bf485dd15b0edecd3ab4fc99"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
