@@ -2367,3 +2367,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1093 状态与日志增量
 2026-12-10 [ChatGPT] GZ1093 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱0bd42eeb0f31caa2a28dae44cedc2661cfcb0c9e CI48418037131 success；用户全语言规范ML-SOURCE写入AGENTS/总规范§23/专项凭证；长期总入口文件写入请求被安全检查拦截，本次未修改该文件，保留限制。韩文奎中1953目录实定位，波斯Wabkanawi p157/158实读与明史37原术对照，阿语原文节选、日语及英文检索；原影和完整数表未得，PDF截图失败。合成均差表366天相位变换实验8/8，正确共旋max 1.1368683772161603e-13°，错误只旋平行max 2.82836729416249°；非古表预测。独立Node/全文CLI未核，不升E3–E5。下一GZ1094：凭证/GZ1093转GZ1094_奎中1953原影及太阳加减立成独立表行_chatgpt.md。
+
+
+# GZ1094 状态与日志增量
+2026-12-10 [ChatGPT] GZ1094 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱a6ffd323030bba86c53a26bcdbd3bcf23c81d361 CI[{"id":48419266865,"status":"completed","conclusion":"success"}]；树16071未截断=true，定向非全文。ML-SOURCE韩/阿/波斯/英拉书名/日文检索；取得巴塔尼Nallino数字转录太阳180行（固定源commit与blob，机器/计算辅助校读非原影）。2度90留出RMS.945751角秒，6度150留出4.912380；同150几何4.401536/正弦86.111508；720点古度双轴转换正确恒等，漏输入/输出最大.178299/.029004古度。V8 8/8；原影、回回原表、独立Node、全文CLI未核，不升E3–E5。下一GZ1095：凭证/GZ1094转GZ1095_回回太阳加减立成原表与巴塔尼偏心距独立判别_chatgpt.md。

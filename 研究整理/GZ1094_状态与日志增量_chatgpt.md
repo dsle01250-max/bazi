@@ -1,0 +1,2 @@
+# GZ1094 状态与日志增量
+2026-12-10 [ChatGPT] GZ1094 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱a6ffd323030bba86c53a26bcdbd3bcf23c81d361 CI[{"id":48419266865,"status":"completed","conclusion":"success"}]；树16071未截断=true，定向非全文。ML-SOURCE韩/阿/波斯/英拉书名/日文检索；取得巴塔尼Nallino数字转录太阳180行（固定源commit与blob，机器/计算辅助校读非原影）。2度90留出RMS.945751角秒，6度150留出4.912380；同150几何4.401536/正弦86.111508；720点古度双轴转换正确恒等，漏输入/输出最大.178299/.029004古度。V8 8/8；原影、回回原表、独立Node、全文CLI未核，不升E3–E5。下一GZ1095：凭证/GZ1094转GZ1095_回回太阳加减立成原表与巴塔尼偏心距独立判别_chatgpt.md。
