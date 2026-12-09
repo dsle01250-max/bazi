@@ -1,0 +1,305 @@
+{
+  "scope": "Zhao Yi L17 directional vocabulary vs L11 exact branch lifecycle. Earth not included in fine-stage comparison; wood endpoint Wei retained separately from west. No time or historical derivation asserted.",
+  "rows": [
+    {
+      "p": "木",
+      "zhao": [
+        "金",
+        "水",
+        "木",
+        "火",
+        "金"
+      ],
+      "fine": [
+        {
+          "s": "胎",
+          "b": "酉",
+          "p": "金"
+        },
+        {
+          "s": "长生",
+          "b": "亥",
+          "p": "水"
+        },
+        {
+          "s": "王",
+          "b": "卯",
+          "p": "木"
+        },
+        {
+          "s": "衰",
+          "b": "辰",
+          "p": "土"
+        },
+        {
+          "s": "死",
+          "b": "午",
+          "p": "火"
+        }
+      ],
+      "matches": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "decline": [
+        "辰",
+        "巳"
+      ],
+      "terminal": [
+        "午",
+        "未"
+      ],
+      "declineExtended": true,
+      "terminalExtended": false,
+      "woodWeiAlternative": true
+    },
+    {
+      "p": "火",
+      "zhao": [
+        "水",
+        "木",
+        "火",
+        "金",
+        "水"
+      ],
+      "fine": [
+        {
+          "s": "胎",
+          "b": "子",
+          "p": "水"
+        },
+        {
+          "s": "长生",
+          "b": "寅",
+          "p": "木"
+        },
+        {
+          "s": "王",
+          "b": "午",
+          "p": "火"
+        },
+        {
+          "s": "衰",
+          "b": "未",
+          "p": "土"
+        },
+        {
+          "s": "死",
+          "b": "酉",
+          "p": "金"
+        }
+      ],
+      "matches": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "decline": [
+        "未",
+        "申"
+      ],
+      "terminal": [
+        "酉",
+        "戌"
+      ],
+      "declineExtended": true,
+      "terminalExtended": false,
+      "woodWeiAlternative": null
+    },
+    {
+      "p": "金",
+      "zhao": [
+        "木",
+        "火",
+        "金",
+        "水",
+        "木"
+      ],
+      "fine": [
+        {
+          "s": "胎",
+          "b": "卯",
+          "p": "木"
+        },
+        {
+          "s": "长生",
+          "b": "巳",
+          "p": "火"
+        },
+        {
+          "s": "王",
+          "b": "酉",
+          "p": "金"
+        },
+        {
+          "s": "衰",
+          "b": "戌",
+          "p": "土"
+        },
+        {
+          "s": "死",
+          "b": "子",
+          "p": "水"
+        }
+      ],
+      "matches": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "decline": [
+        "戌",
+        "亥"
+      ],
+      "terminal": [
+        "子",
+        "丑"
+      ],
+      "declineExtended": true,
+      "terminalExtended": false,
+      "woodWeiAlternative": null
+    },
+    {
+      "p": "水",
+      "zhao": [
+        "土",
+        "金",
+        "水",
+        "木",
+        "火"
+      ],
+      "fine": [
+        {
+          "s": "胎",
+          "b": "午",
+          "p": "火"
+        },
+        {
+          "s": "长生",
+          "b": "申",
+          "p": "金"
+        },
+        {
+          "s": "王",
+          "b": "子",
+          "p": "水"
+        },
+        {
+          "s": "衰",
+          "b": "丑",
+          "p": "土"
+        },
+        {
+          "s": "死",
+          "b": "卯",
+          "p": "木"
+        }
+      ],
+      "matches": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "decline": [
+        "丑",
+        "寅"
+      ],
+      "terminal": [
+        "卯",
+        "辰"
+      ],
+      "declineExtended": true,
+      "terminalExtended": false,
+      "woodWeiAlternative": null
+    }
+  ],
+  "byStage": [
+    {
+      "s": "胎",
+      "n": 3
+    },
+    {
+      "s": "长生",
+      "n": 4
+    },
+    {
+      "s": "王",
+      "n": 4
+    },
+    {
+      "s": "衰",
+      "n": 0
+    },
+    {
+      "s": "死",
+      "n": 0
+    }
+  ],
+  "rel": [
+    {
+      "p": "木",
+      "controller": "金",
+      "parent": "水",
+      "controllerParent": "土",
+      "zhaoFetal": "金",
+      "zhaoTerminal": "金",
+      "directFetal": true,
+      "directTerminal": true,
+      "typedTerminal": true
+    },
+    {
+      "p": "火",
+      "controller": "水",
+      "parent": "木",
+      "controllerParent": "金",
+      "zhaoFetal": "水",
+      "zhaoTerminal": "水",
+      "directFetal": true,
+      "directTerminal": true,
+      "typedTerminal": true
+    },
+    {
+      "p": "土",
+      "controller": "木",
+      "parent": "火",
+      "controllerParent": "水",
+      "zhaoFetal": "木",
+      "zhaoTerminal": "木",
+      "directFetal": true,
+      "directTerminal": true,
+      "typedTerminal": true
+    },
+    {
+      "p": "金",
+      "controller": "火",
+      "parent": "土",
+      "controllerParent": "木",
+      "zhaoFetal": "木",
+      "zhaoTerminal": "木",
+      "directFetal": false,
+      "directTerminal": false,
+      "typedTerminal": true
+    },
+    {
+      "p": "水",
+      "controller": "土",
+      "parent": "金",
+      "controllerParent": "火",
+      "zhaoFetal": "土",
+      "zhaoTerminal": "火",
+      "directFetal": true,
+      "directTerminal": false,
+      "typedTerminal": true
+    }
+  ],
+  "checks": 8
+}
