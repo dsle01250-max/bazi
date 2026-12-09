@@ -1,0 +1,6 @@
+# GZ1030 原证
+2026-12-09 [ChatGPT] 前驱f2cc2c4b6e80b8f45a7631f187845e884d70efe2 CI48328254909 success；固定树75513973266b318eec4b7c0370433ccadc0e8b60 15679路径未截断，定向查重非全仓全文。
+1. 库《灵台经》ch004.txt blob556c2746999b428073b6b7f0414f3a3e7eaad463 L5–8，识典另一电子本 https://www.shidianguji.com/book/LSDZ0293/chapter/1m692dt72v6eq L78–88 (turn394806view1)。明确向背由顺逆与目标前后决定；留逆或留顺阻断可达；向且及至减二、背或不及不至减四、三日得至减一、正度十。库本“城二/日月”与识典“减二/月”及日曜脱字有差，不视同底本电子转录为独立古刻；采用识典减二作条件分支。向但不及按减四覆盖候选，三日减一优先候选；原文并列不证明完备优先级。留在目标度与尚未抵达便留独立。原文“三十分”与再次倍增并存，不能擅改。识典L78天想地想宫三分十度有原文，但其后称具体算法另见五行定分经，非完整面主表。
+2. Mak2014 SCIAMVS 校订本库blob04d935706d097f5f16082b68a1c34290a6c774ed L725/732/1950/1964，原文与学者解释分开；七曜旺点旧Claude-A研究b4214980402155e70199915144499cf397a680c5（其首段已纠木位，非新复算）。Dorotheus Carmen I.2 英译 https://zodiac.stream/library/carmen/3-2-the-exaltation-of-the-stars/ L5–7 turn843278view1 对宫落陷；I.6 https://zodiac.stream/library/carmen/7-6-the-strength-of-the-seven-stars/ L7–14 turn394806view0 分本宫/三方/旺、吉凶、昼夜及逆行，未见灵台同一减分表。
+3. 矢野1997校订《明译天文书》 https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf L8907–8921、10150–10155 turn200559view0，印270–271：本体、相助、福气三类力，宫位次序与吉星顺行、拱扶等分别参与；本体与相助用于不同事项。PDF截图零基298失败turn200559view1，实际文字层，不冒原页。识典卷1打开失败。非已证同一分值算法。
+4. GZ1029、GZ595、P446旧轨道结果blobbe5704d50eb39774e3d794480b89b3a01a9ecf6d复用或定位，P446留逆求根不重算；此次仅合成局部运动接口，不把常速当古历真实运动。
