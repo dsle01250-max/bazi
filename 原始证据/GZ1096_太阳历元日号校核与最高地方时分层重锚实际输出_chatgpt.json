@@ -1,0 +1,219 @@
+{
+  "scope": "E1 calendar arithmetic and conditional same-frame model; no historic absolute solar longitude fit",
+  "input": {
+    "rows": [
+      [
+        "Hijri solar",
+        622,
+        3,
+        18,
+        622,
+        3,
+        21,
+        1948320
+      ],
+      [
+        "Hijri lunar",
+        622,
+        7,
+        16,
+        622,
+        7,
+        19,
+        1948440
+      ],
+      [
+        "Sultani solar",
+        1437,
+        3,
+        11,
+        1437,
+        3,
+        20,
+        2245992
+      ],
+      [
+        "Sultani lunar",
+        1437,
+        7,
+        5,
+        1437,
+        7,
+        14,
+        2246108
+      ],
+      [
+        "Jamal solar",
+        1262,
+        3,
+        13,
+        1262,
+        3,
+        20,
+        2182075
+      ],
+      [
+        "Jamal lunar",
+        1262,
+        11,
+        15,
+        1262,
+        11,
+        22,
+        2182322
+      ],
+      [
+        "Huihui solar",
+        598,
+        12,
+        20,
+        598,
+        12,
+        22,
+        1939831
+      ],
+      [
+        "Huihui lunar",
+        598,
+        4,
+        13,
+        598,
+        4,
+        15,
+        1939582
+      ],
+      [
+        "Oepyeon solar",
+        599,
+        3,
+        19,
+        599,
+        3,
+        21,
+        1939920
+      ],
+      [
+        "Oepyeon lunar",
+        598,
+        4,
+        11,
+        598,
+        4,
+        13,
+        1939578
+      ]
+    ],
+    "nC": 3548.3302777777776,
+    "nS": 3548.327025576231,
+    "aC": 0.16427456101693472,
+    "aS": 0.14091446511953168,
+    "dt": -0.02272222222222224,
+    "localSolarArcsec": -80.62595541565314,
+    "oldEffectiveEpoch": 1939579,
+    "oldEpochShift": 8861,
+    "oldMeanRate": 3548.3305,
+    "oldPhaseResidual": -0.4395,
+    "apS": 90.5,
+    "apC": 89.35
+  },
+  "rows": [
+    {
+      "name": "Hijri solar",
+      "j": 1948320,
+      "g": 1948320,
+      "printed": 1948320,
+      "delta": 0
+    },
+    {
+      "name": "Hijri lunar",
+      "j": 1948440,
+      "g": 1948440,
+      "printed": 1948440,
+      "delta": 0
+    },
+    {
+      "name": "Sultani solar",
+      "j": 2245992,
+      "g": 2245992,
+      "printed": 2245992,
+      "delta": 0
+    },
+    {
+      "name": "Sultani lunar",
+      "j": 2246108,
+      "g": 2246108,
+      "printed": 2246108,
+      "delta": 0
+    },
+    {
+      "name": "Jamal solar",
+      "j": 2182075,
+      "g": 2182075,
+      "printed": 2182075,
+      "delta": 0
+    },
+    {
+      "name": "Jamal lunar",
+      "j": 2182322,
+      "g": 2182322,
+      "printed": 2182322,
+      "delta": 0
+    },
+    {
+      "name": "Huihui solar",
+      "j": 1939831,
+      "g": 1939831,
+      "printed": 1939831,
+      "delta": 0
+    },
+    {
+      "name": "Huihui lunar",
+      "j": 1939580,
+      "g": 1939580,
+      "printed": 1939582,
+      "delta": 2
+    },
+    {
+      "name": "Oepyeon solar",
+      "j": 1939920,
+      "g": 1939920,
+      "printed": 1939920,
+      "delta": 0
+    },
+    {
+      "name": "Oepyeon lunar",
+      "j": 1939578,
+      "g": 1939578,
+      "printed": 1939578,
+      "delta": 0
+    }
+  ],
+  "delta": {
+    "days": 63786,
+    "apogeeCReanchored": 92.26067143028504,
+    "apogeeS": 90.5,
+    "meanRateOnlyDriftArcsec": 207.4449278596776,
+    "oneDayArcsec": 3548.3302777777776,
+    "twoDayArcsec": 7096.660555555555,
+    "localTimeArcsec": -80.62594908950624,
+    "localTimeMinutes": -32.72000000000003,
+    "apogeeResidualDeg": 1.7606714302850435,
+    "oneDayToLocalRatio": 44.00977995110021
+  },
+  "synthetic": {
+    "maxArcsec": 1.4901161193847656e-8,
+    "missingApogeeMaxArcsec": 1455.6368851710577
+  },
+  "tests": [
+    "ten Julian/Gregorian pairs agree",
+    "nine printed JDN agree",
+    "Huihui lunar two-day print discrepancy",
+    "old effective epoch separate by one day",
+    "reuse 8861-day historical anchor",
+    "paper solar-table epoch day difference",
+    "reuse GZ137 solar local-time shift within .01 arcsec",
+    "local-time correction cannot mask integer day",
+    "synthetic two-state reanchor identity",
+    "negative control missing apogee reanchor"
+  ]
+}
