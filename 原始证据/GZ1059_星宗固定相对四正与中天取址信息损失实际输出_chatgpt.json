@@ -1,0 +1,150 @@
+{
+  "rows": [
+    {
+      "m": "子",
+      "roles": "子酉午卯",
+      "fixed": "子卯午酉",
+      "same": true
+    },
+    {
+      "m": "丑",
+      "roles": "丑戌未辰",
+      "fixed": "子卯午酉",
+      "same": false
+    },
+    {
+      "m": "寅",
+      "roles": "寅亥申巳",
+      "fixed": "子卯午酉",
+      "same": false
+    },
+    {
+      "m": "卯",
+      "roles": "卯子酉午",
+      "fixed": "子卯午酉",
+      "same": true
+    },
+    {
+      "m": "辰",
+      "roles": "辰丑戌未",
+      "fixed": "子卯午酉",
+      "same": false
+    },
+    {
+      "m": "巳",
+      "roles": "巳寅亥申",
+      "fixed": "子卯午酉",
+      "same": false
+    },
+    {
+      "m": "午",
+      "roles": "午卯子酉",
+      "fixed": "子卯午酉",
+      "same": true
+    },
+    {
+      "m": "未",
+      "roles": "未辰丑戌",
+      "fixed": "子卯午酉",
+      "same": false
+    },
+    {
+      "m": "申",
+      "roles": "申巳寅亥",
+      "fixed": "子卯午酉",
+      "same": false
+    },
+    {
+      "m": "酉",
+      "roles": "酉午卯子",
+      "fixed": "子卯午酉",
+      "same": true
+    },
+    {
+      "m": "戌",
+      "roles": "戌未辰丑",
+      "fixed": "子卯午酉",
+      "same": false
+    },
+    {
+      "m": "亥",
+      "roles": "亥申巳寅",
+      "fixed": "子卯午酉",
+      "same": false
+    }
+  ],
+  "counts": {
+    "both": 16,
+    "relativeOnly": 32,
+    "fixedOnly": 32,
+    "neither": 64
+  },
+  "example": [
+    {
+      "x": "亥",
+      "offset": 0,
+      "fixed": false,
+      "relative": true
+    },
+    {
+      "x": "申",
+      "offset": 3,
+      "fixed": false,
+      "relative": true
+    },
+    {
+      "x": "巳",
+      "offset": 6,
+      "fixed": false,
+      "relative": true
+    },
+    {
+      "x": "寅",
+      "offset": 9,
+      "fixed": false,
+      "relative": true
+    }
+  ],
+  "geometry": [
+    {
+      "A": 245,
+      "M": 160.07437754298553,
+      "binA": 8,
+      "binM": 5,
+      "oppositeQuarter": 155,
+      "error": 5.0743775429855305
+    },
+    {
+      "A": 250,
+      "M": 166.18496778896383,
+      "binA": 8,
+      "binM": 5,
+      "oppositeQuarter": 160,
+      "error": 6.1849677889638315
+    },
+    {
+      "A": 255,
+      "M": 172.32403599413522,
+      "binA": 8,
+      "binM": 5,
+      "oppositeQuarter": 165,
+      "error": 7.324035994135215
+    }
+  ],
+  "india": {
+    "sun": 15,
+    "dt": 1800,
+    "RA": 46.128133704735376,
+    "wrongOA": 58.673780487804876,
+    "note": "Synthetic same noon offset; OA table from GZ478 Washington Burgess commentary, not actual horizon result."
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
