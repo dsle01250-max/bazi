@@ -1,0 +1,219 @@
+{
+  "head": "a77177d609d9cf1012129c2deccf8a3d43a94718",
+  "assets": [
+    {
+      "path": "原始证据/GZ1150_497希腊史盘多层度主双传本与端点复装输入_chatgpt.json",
+      "sha": "428e97618e0c22a0d6a96e8de4a6476f099c6930"
+    },
+    {
+      "path": "原始证据/GZ1150_497希腊史盘多层度主双传本与端点复装实际输出_chatgpt.json",
+      "sha": "2248eb4237bb2a57bd516729d4cf5f0acd3bcae2"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://archive.nyu.edu/jspui/bitstream/2451/75616/2/Jones%202026%20Horoscope%20of%20AD%20497%20Attributed%20to%20Eutocius.pdf",
+      "loc": "pp24–29,31–33,35–36, screenshots zero-index 23–28,30–32,34–35 successful; Jones Tables 1–4 and preceding full moon interpolation; no independent ephemeris execution"
+    },
+    {
+      "url": "https://archive.nyu.edu/jspui/bitstream/2451/59849/2/Jones%201990%20Ptolemys%20First%20Commentator%20Trans%20Am%20Phil%20Soc.pdf#page=15",
+      "loc": "search snippet only: Philip epoch 12 November 324 BC"
+    },
+    {
+      "url": "https://instonebrewer.com/TyndaleSites/Egypt/ptolemies/chron/egyptian/chron_eg_cal.htm",
+      "loc": "search snippet corroborates Philip epoch"
+    },
+    {
+      "url": "https://ccdl.claremont.edu/digital/collection/cce/id/404",
+      "loc": "search snippet Alexandrian calendar; epoch Aug29 284 corroborated by chronology sources"
+    }
+  ],
+  "date": {
+    "julian": [
+      497,
+      10,
+      28
+    ],
+    "civilEpoch": [
+      284,
+      8,
+      29
+    ],
+    "civil": [
+      214,
+      3,
+      1
+    ],
+    "philipEpoch": [
+      -323,
+      11,
+      12
+    ],
+    "philip": [
+      821,
+      7,
+      11
+    ],
+    "scope": "astronomical year -323 = 324 BCE; date JDN integer only"
+  },
+  "oa": {
+    "sun": 13194,
+    "asc": 19009,
+    "hour": 821
+  },
+  "lon": [
+    {
+      "id": "日",
+      "text": 12862,
+      "ht": 12862,
+      "alm": 12863
+    },
+    {
+      "id": "月",
+      "text": 2890,
+      "ht": 2889,
+      "alm": 2906
+    },
+    {
+      "id": "土",
+      "text": 1468,
+      "ht": 1467,
+      "alm": 1466
+    },
+    {
+      "id": "木",
+      "text": 9252,
+      "ht": 9252,
+      "alm": 9250
+    },
+    {
+      "id": "火",
+      "text": 8255,
+      "ht": 8256,
+      "alm": 8253
+    },
+    {
+      "id": "金",
+      "text": 13918,
+      "ht": 13919,
+      "alm": 13918
+    },
+    {
+      "id": "水",
+      "text": 13472,
+      "ht": 13467,
+      "alm": 13474
+    },
+    {
+      "id": "交点",
+      "text": 964,
+      "ht": 963,
+      "alm": 962
+    }
+  ],
+  "lat": [
+    [
+      "日赤纬",
+      -786,
+      -791,
+      -791
+    ],
+    [
+      "月",
+      162,
+      159,
+      160
+    ],
+    [
+      "土",
+      -185,
+      -176,
+      -171
+    ],
+    [
+      "木",
+      55,
+      55,
+      61
+    ],
+    [
+      "火",
+      65,
+      65,
+      79
+    ],
+    [
+      "金",
+      -39,
+      -38,
+      -22
+    ],
+    [
+      "水",
+      -98,
+      -98,
+      -132
+    ]
+  ],
+  "jupiterManuscript": 35,
+  "wind": [
+    [
+      "土",
+      -176,
+      -174,
+      186,
+      185,
+      1,
+      0.02
+    ],
+    [
+      "木",
+      55,
+      58,
+      123,
+      55,
+      3,
+      0.7
+    ],
+    [
+      "火",
+      65,
+      78,
+      263,
+      65,
+      2,
+      0.5
+    ],
+    [
+      "金",
+      -38,
+      -66,
+      536,
+      39,
+      1,
+      0.4
+    ],
+    [
+      "水",
+      -98,
+      -118,
+      258,
+      98,
+      3,
+      0.3
+    ]
+  ],
+  "full": {
+    "s0": 12788,
+    "s1": 12791,
+    "m0": 1984,
+    "m1": 2015,
+    "observed": 1987
+  },
+  "trope": {
+    "initial": 8,
+    "year": -157,
+    "rate": 0.0125
+  },
+  "scope": "Historical date conversion and downstream arithmetic; Jones's recomputation of ancient table outputs reused, not native ephemeris regeneration or modern sky fit."
+}

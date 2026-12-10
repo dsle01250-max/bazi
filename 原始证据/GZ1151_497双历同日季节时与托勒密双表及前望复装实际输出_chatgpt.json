@@ -1,0 +1,329 @@
+{
+  "dates": {
+    "target": 1902888,
+    "baseCivil": 1825030,
+    "basePhilip": 1603398,
+    "nc": 77858,
+    "np": 299490,
+    "civil": 1902888,
+    "philip": 1902888,
+    "civilNoLeap": 1902835,
+    "philipWithLeap": 1903093,
+    "previousFullTableDate": 1902886
+  },
+  "timing": {
+    "delta": 5815,
+    "time": [
+      {
+        "model": "7+1/12 seasonal",
+        "h": 7.083333333333333,
+        "unit": 821,
+        "pred": 5815.416666666666,
+        "residual": 0.41666666666606034
+      },
+      {
+        "model": "7;12 seasonal",
+        "h": 7.2,
+        "unit": 821,
+        "pred": 5911.2,
+        "residual": 96.19999999999982
+      },
+      {
+        "model": "7+1/12 equal",
+        "h": 7.083333333333333,
+        "unit": 900,
+        "pred": 6375,
+        "residual": 560
+      },
+      {
+        "model": "7;12 equal",
+        "h": 7.2,
+        "unit": 900,
+        "pred": 6480,
+        "residual": 665
+      }
+    ],
+    "dayLengthHours": 10.946666666666667,
+    "afterNoonHours": 0.9882407407407404,
+    "ascPred": 19009.416666666664
+  },
+  "lon": [
+    {
+      "id": "日",
+      "ht": 0,
+      "alm": 1
+    },
+    {
+      "id": "月",
+      "ht": -1,
+      "alm": 16
+    },
+    {
+      "id": "土",
+      "ht": -1,
+      "alm": -2
+    },
+    {
+      "id": "木",
+      "ht": 0,
+      "alm": -2
+    },
+    {
+      "id": "火",
+      "ht": 1,
+      "alm": -2
+    },
+    {
+      "id": "金",
+      "ht": 1,
+      "alm": 0
+    },
+    {
+      "id": "水",
+      "ht": -5,
+      "alm": 2
+    },
+    {
+      "id": "交点",
+      "ht": -1,
+      "alm": -2
+    }
+  ],
+  "lat": [
+    {
+      "id": "日赤纬",
+      "ht": -5,
+      "alm": -5
+    },
+    {
+      "id": "月",
+      "ht": -3,
+      "alm": -2
+    },
+    {
+      "id": "土",
+      "ht": 9,
+      "alm": 14
+    },
+    {
+      "id": "木",
+      "ht": 0,
+      "alm": 6
+    },
+    {
+      "id": "火",
+      "ht": 0,
+      "alm": 14
+    },
+    {
+      "id": "金",
+      "ht": 1,
+      "alm": 17
+    },
+    {
+      "id": "水",
+      "ht": 0,
+      "alm": -34
+    }
+  ],
+  "metrics": {
+    "longitude": {
+      "ht": {
+        "n": 8,
+        "mae": 1.25,
+        "max": 5,
+        "within2": 7
+      },
+      "alm": {
+        "n": 8,
+        "mae": 3.375,
+        "max": 16,
+        "within2": 7
+      }
+    },
+    "longitudeWithoutMoon": {
+      "ht": {
+        "n": 7,
+        "mae": 1.2857142857142858,
+        "max": 5,
+        "within2": 6
+      },
+      "alm": {
+        "n": 7,
+        "mae": 1.5714285714285714,
+        "max": 2,
+        "within2": 7
+      }
+    },
+    "latitudeAndDeclination": {
+      "ht": {
+        "n": 7,
+        "mae": 2.5714285714285716,
+        "max": 9,
+        "within2": 4
+      },
+      "alm": {
+        "n": 7,
+        "mae": 13.142857142857142,
+        "max": 34,
+        "within2": 1
+      }
+    },
+    "fivePlanetLatitude": {
+      "ht": {
+        "n": 5,
+        "mae": 2,
+        "max": 9,
+        "within2": 4
+      },
+      "alm": {
+        "n": 5,
+        "mae": 17,
+        "max": 34,
+        "within2": 0
+      }
+    },
+    "fivePlanetLatitudeUncorrectedJupiter": {
+      "ht": {
+        "n": 5,
+        "mae": 6,
+        "max": 20,
+        "within2": 3
+      },
+      "alm": {
+        "n": 5,
+        "mae": 21,
+        "max": 34,
+        "within2": 0
+      }
+    }
+  },
+  "wind": [
+    {
+      "id": "土",
+      "dir": "升",
+      "hem": "南",
+      "towardLimit": false,
+      "fromText": {
+        "q": 5.967741935483871,
+        "step": 1,
+        "fraction": 0.032258064516129004
+      },
+      "fromHT": {
+        "q": 5.67741935483871,
+        "step": 1,
+        "fraction": 0.32258064516129004
+      },
+      "observedStep": 1,
+      "observedFraction": 0.02
+    },
+    {
+      "id": "木",
+      "dir": "升",
+      "hem": "北",
+      "towardLimit": true,
+      "fromText": {
+        "q": 2.682926829268293,
+        "step": 3,
+        "fraction": 0.6829268292682928
+      },
+      "fromHT": {
+        "q": 2.682926829268293,
+        "step": 3,
+        "fraction": 0.6829268292682928
+      },
+      "observedStep": 3,
+      "observedFraction": 0.7
+    },
+    {
+      "id": "火",
+      "dir": "升",
+      "hem": "北",
+      "towardLimit": true,
+      "fromText": {
+        "q": 1.4828897338403042,
+        "step": 2,
+        "fraction": 0.4828897338403042
+      },
+      "fromHT": {
+        "q": 1.4828897338403042,
+        "step": 2,
+        "fraction": 0.4828897338403042
+      },
+      "observedStep": 2,
+      "observedFraction": 0.5
+    },
+    {
+      "id": "金",
+      "dir": "降",
+      "hem": "南",
+      "towardLimit": true,
+      "fromText": {
+        "q": 0.43656716417910446,
+        "step": 1,
+        "fraction": 0.43656716417910446
+      },
+      "fromHT": {
+        "q": 0.4253731343283582,
+        "step": 1,
+        "fraction": 0.4253731343283582
+      },
+      "observedStep": 1,
+      "observedFraction": 0.4
+    },
+    {
+      "id": "水",
+      "dir": "降",
+      "hem": "南",
+      "towardLimit": true,
+      "fromText": {
+        "q": 2.2790697674418605,
+        "step": 3,
+        "fraction": 0.2790697674418605
+      },
+      "fromHT": {
+        "q": 2.2790697674418605,
+        "step": 3,
+        "fraction": 0.2790697674418605
+      },
+      "observedStep": 3,
+      "observedFraction": 0.3
+    }
+  ],
+  "full": {
+    "g0": -4,
+    "g1": 24,
+    "t": 0.14285714285714285,
+    "hour": 20.142857142857142,
+    "moon": 1988.4285714285713,
+    "sun": 12788.42857142857,
+    "moonResidual": 1.4285714285713311
+  },
+  "trope": {
+    "minutes": -10.500000000000043,
+    "htShifted": {
+      "n": 8,
+      "mae": 11.250000000000043,
+      "max": 15.500000000000043,
+      "within2": 0
+    },
+    "phaseInvariant": true
+  },
+  "firstHypothesis": {
+    "claim": "Almagest MAE lower after removing Moon",
+    "supported": false
+  },
+  "checks": {
+    "calendar": true,
+    "calendarNegative": true,
+    "seasonalFraction": true,
+    "alternativeTime": true,
+    "lonEight": true,
+    "latSeven": true,
+    "htLatitudeBetter": true,
+    "withoutMoonMetricSplit": true,
+    "windSteps": true,
+    "fullMoon": true,
+    "tropeNegative": true
+  }
+}
