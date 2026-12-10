@@ -1,0 +1,306 @@
+{
+  "head": "1022b2cb48f21e2faa9019525a2335f1d19a815c",
+  "assets": [
+    {
+      "path": "原始证据/GZ1165_开元724岁星跨年定合与黄道宿位条件复装实际输出_chatgpt.json",
+      "sha": "7b80f0aa0e30dc50eaad2b1ce16e2a61f96cd785"
+    },
+    {
+      "path": "原始证据/GZ1165_开元724岁星跨年定合与黄道宿位条件复装输入_chatgpt.json",
+      "sha": "b4f1b553e1e732245943920b56c1d9ddbb1a87df"
+    },
+    {
+      "path": "实验/大衍历_五度限黄赤差_东七宿7中7_20261101_chatgpt.py",
+      "sha": "83f889e733dd552a6125f8aff2796035ee8c245d"
+    },
+    {
+      "path": "实验/大衍历_全28宿_虚分与斗十斗九半_20261101_chatgpt.py",
+      "sha": "e53ab9396d7c747d7d47e1c3c4098241170fb73c"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ancient-china-books.github.io/xintangshu/OEBPS/Text/4142.html",
+      "loc": "L137–147 赤黄宿宽及五度限；轸17/18.75，虚分779太，开元12年黄道表"
+    },
+    {
+      "url": "https://ancient-china-books.github.io/xintangshu/OEBPS/Text/4143.html",
+      "loc": "L185–223 爻象，L490–495 日行率及五星纬向门控"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/SK0724/chapter/1l9yz63b9tzxj",
+      "loc": "L16 正月庚午进贤东北尺三寸，直轸12；麟德轸15"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷35",
+      "loc": "开元改历与黄道游仪，承前赤道推步"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/LS0017/chapter/LS0017_37",
+      "loc": "天文志一 游仪开元11年成，与旧纪13年、集贤注记12年五月不可混"
+    },
+    {
+      "url": "https://ctext.org/wiki.pl?chapter=93643&if=gb&remap=gb",
+      "loc": "玉海卷3–4 转录游仪11/12/13年不同记载，不可断724正月观测仪器"
+    },
+    {
+      "url": "https://pinguji.cn/bookContent/5067301502a94e81beded8a143152f6c_9035208640274204a81839463957a16f.html",
+      "loc": "晋书天文志：进贤在平道西，单星"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/进贤_(星官)",
+      "loc": "现代识别44 Vir，清代星官传统，非唐距星身份独立验证"
+    }
+  ],
+  "C": 365.25649671052633,
+  "T": 365.25563815789474,
+  "red": [
+    26,
+    8,
+    12,
+    10,
+    17,
+    16,
+    9,
+    16,
+    12,
+    14,
+    11,
+    17,
+    1,
+    10,
+    33,
+    3,
+    15,
+    7,
+    18,
+    18,
+    17,
+    12,
+    9,
+    15,
+    5,
+    5,
+    18,
+    11
+  ],
+  "yellow": [
+    23.5,
+    7.5,
+    11.25,
+    10,
+    17.75,
+    17.25,
+    9.75,
+    17.5,
+    12.75,
+    14.75,
+    11,
+    16.25,
+    1,
+    9.25,
+    30,
+    2.75,
+    14.25,
+    6.75,
+    18.75,
+    19.25,
+    18.75,
+    13,
+    9.5,
+    15.75,
+    5,
+    4.75,
+    17,
+    10.25
+  ],
+  "names": "斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸角亢氐房心尾箕",
+  "redWinter": [
+    {
+      "lodge": "斗",
+      "du": 10.496546052631572
+    },
+    {
+      "lodge": "斗",
+      "du": 10.484457236842104
+    }
+  ],
+  "primary": [
+    {
+      "mode": "linear",
+      "axis": "mean",
+      "phase": 182.78301593544114,
+      "variants": [
+        {
+          "model": "nominal",
+          "idx": 4,
+          "elapsedInStage": 1.5516189329799204,
+          "angle": 22.17933047285001,
+          "winterYellow": 9.496833881578942,
+          "sunOffset": 256.1709433401494,
+          "generatedAnchor": {
+            "lodge": "轸",
+            "du": 16.597107694578312
+          },
+          "constantAnchor": {
+            "lodge": "轸",
+            "du": 16.600273812999376
+          },
+          "targetErrorGenerated": 4.5971076945783125
+        },
+        {
+          "model": "boundary_transfer_proxy",
+          "idx": 4,
+          "elapsedInStage": 2.5788139112864883,
+          "angle": 20.69899891800167,
+          "winterYellow": 9.496833881578942,
+          "sunOffset": 256.1709433401494,
+          "generatedAnchor": {
+            "lodge": "轸",
+            "du": 15.116776139730064
+          },
+          "constantAnchor": {
+            "lodge": "轸",
+            "du": 15.119942258151013
+          },
+          "targetErrorGenerated": 3.1167761397300637
+        }
+      ]
+    },
+    {
+      "mode": "linear",
+      "axis": "true",
+      "phase": 182.7538926287677,
+      "variants": [
+        {
+          "model": "nominal",
+          "idx": 4,
+          "elapsedInStage": 1.5807422396533752,
+          "angle": 22.17702027338041,
+          "winterYellow": 9.496833881578942,
+          "sunOffset": 256.1716790094957,
+          "generatedAnchor": {
+            "lodge": "轸",
+            "du": 16.59553316445499
+          },
+          "constantAnchor": {
+            "lodge": "轸",
+            "du": 16.59869928287617
+          },
+          "targetErrorGenerated": 4.5955331644549915
+        },
+        {
+          "model": "boundary_transfer_proxy",
+          "idx": 4,
+          "elapsedInStage": 2.608091560580192,
+          "angle": 20.695997778070378,
+          "winterYellow": 9.496833881578942,
+          "sunOffset": 256.1716790094957,
+          "generatedAnchor": {
+            "lodge": "轸",
+            "du": 15.11451066914492
+          },
+          "constantAnchor": {
+            "lodge": "轸",
+            "du": 15.117676787566097
+          },
+          "targetErrorGenerated": 3.11451066914492
+        }
+      ]
+    },
+    {
+      "mode": "quad",
+      "axis": "mean",
+      "phase": 182.78655209699352,
+      "variants": [
+        {
+          "model": "nominal",
+          "idx": 4,
+          "elapsedInStage": 1.548082771427545,
+          "angle": 22.179610978035573,
+          "winterYellow": 9.496833881578942,
+          "sunOffset": 256.1744346741039,
+          "generatedAnchor": {
+            "lodge": "轸",
+            "du": 16.6008795337184
+          },
+          "constantAnchor": {
+            "lodge": "轸",
+            "du": 16.60404565213946
+          },
+          "targetErrorGenerated": 4.600879533718398
+        },
+        {
+          "model": "boundary_transfer_proxy",
+          "idx": 4,
+          "elapsedInStage": 2.577672615659992,
+          "angle": 20.6917873319256,
+          "winterYellow": 9.496833881578942,
+          "sunOffset": 256.1744346741039,
+          "generatedAnchor": {
+            "lodge": "轸",
+            "du": 15.113055887608425
+          },
+          "constantAnchor": {
+            "lodge": "轸",
+            "du": 15.116222006029489
+          },
+          "targetErrorGenerated": 3.113055887608425
+        }
+      ]
+    },
+    {
+      "mode": "quad",
+      "axis": "true",
+      "phase": 182.75742823335872,
+      "variants": [
+        {
+          "model": "nominal",
+          "idx": 4,
+          "elapsedInStage": 1.577206635062339,
+          "angle": 22.17730073438515,
+          "winterYellow": 9.496833881578942,
+          "sunOffset": 256.17517035751933,
+          "generatedAnchor": {
+            "lodge": "轸",
+            "du": 16.599304973483413
+          },
+          "constantAnchor": {
+            "lodge": "轸",
+            "du": 16.602471091904476
+          },
+          "targetErrorGenerated": 4.599304973483413
+        },
+        {
+          "model": "boundary_transfer_proxy",
+          "idx": 4,
+          "elapsedInStage": 2.6070367198803126,
+          "angle": 20.688912794206825,
+          "winterYellow": 9.496833881578942,
+          "sunOffset": 256.17517035751933,
+          "generatedAnchor": {
+            "lodge": "轸",
+            "du": 15.1109170333051
+          },
+          "constantAnchor": {
+            "lodge": "轸",
+            "du": 15.114083151726163
+          },
+          "targetErrorGenerated": 3.1109170333050997
+        }
+      ]
+    }
+  ],
+  "stage4L": 13.189473684210526,
+  "stage4Width": 3.625,
+  "target": 12,
+  "eps": 23.7,
+  "betaSamples": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "scope": "GZ1165冻结输出；五度限局部/全周天/比例三接口；现代球面β扫描是合成敏感性，非724实际黄纬或古法纬度；原观测赤黄未裁，进贤星现代标识候选非唐代目验。"
+}

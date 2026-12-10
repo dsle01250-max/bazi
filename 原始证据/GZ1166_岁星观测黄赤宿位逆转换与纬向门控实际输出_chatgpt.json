@@ -1,0 +1,341 @@
+{
+  "C": 365.25649671052633,
+  "A": 273.25649671052633,
+  "B": 271.25,
+  "w": 10.496546052631572,
+  "x0": 262.75995065789476,
+  "lon0": 167.93684829446863,
+  "rawWidth": 18.631813151041683,
+  "printedWidth": 18.75,
+  "targetYellow": 13.13862630208331,
+  "globalStartOffset": 0.050083950109637954,
+  "rows": [
+    {
+      "mode": "linear",
+      "axis": "mean",
+      "model": "nominal",
+      "y": 16.597107694578312,
+      "redLocal": 15.144073993177187,
+      "redGlobal": 15.189604856913263,
+      "redProportional": 15.048044309751003,
+      "redResidual": 3.1440739931771873,
+      "beta": [
+        {
+          "b": -2,
+          "redLocal": 14.41004499273023
+        },
+        {
+          "b": -1,
+          "redLocal": 14.817917252657713
+        },
+        {
+          "b": 0,
+          "redLocal": 15.225188353578403
+        },
+        {
+          "b": 1,
+          "redLocal": 15.632067392524274
+        },
+        {
+          "b": 2,
+          "redLocal": 16.038762740363918
+        }
+      ],
+      "requiredBeta": -7.851945976573418,
+      "requiredBetaResidual": -2.3092638912203256e-14,
+      "stage4": {
+        "start": 195.9724896196517,
+        "end": 199.5974896196517,
+        "side": "south_candidate"
+      }
+    },
+    {
+      "mode": "linear",
+      "axis": "mean",
+      "model": "boundary_transfer_proxy",
+      "y": 15.116776139730064,
+      "redLocal": 13.798318034224224,
+      "redGlobal": 13.8438488979603,
+      "redProportional": 13.705877033355257,
+      "redResidual": 1.7983180342242235,
+      "beta": [
+        {
+          "b": -2,
+          "redLocal": 13.053091311548865
+        },
+        {
+          "b": -1,
+          "redLocal": 13.461202030176748
+        },
+        {
+          "b": 0,
+          "redLocal": 13.868844793416267
+        },
+        {
+          "b": 1,
+          "redLocal": 14.276228393325106
+        },
+        {
+          "b": 2,
+          "redLocal": 14.683561142683828
+        }
+      ],
+      "requiredBeta": -4.571536642627375,
+      "requiredBetaResidual": -2.3092638912203256e-14,
+      "stage4": {
+        "start": 195.9724896196517,
+        "end": 199.5974896196517,
+        "side": "south_candidate"
+      }
+    },
+    {
+      "mode": "linear",
+      "axis": "true",
+      "model": "nominal",
+      "y": 16.59553316445499,
+      "redLocal": 15.142642602156059,
+      "redGlobal": 15.18817346589202,
+      "redProportional": 15.046616735772526,
+      "redResidual": 3.1426426021560587,
+      "beta": [
+        {
+          "b": -2,
+          "redLocal": 14.40860110658629
+        },
+        {
+          "b": -1,
+          "redLocal": 14.816473716069376
+        },
+        {
+          "b": 0,
+          "redLocal": 15.223745308015895
+        },
+        {
+          "b": 1,
+          "redLocal": 15.630624979094478
+        },
+        {
+          "b": 2,
+          "redLocal": 16.037321100073417
+        }
+      ],
+      "requiredBeta": -7.848482667073682,
+      "requiredBetaResidual": 3.552713678800501e-14,
+      "stage4": {
+        "start": 195.94336631297824,
+        "end": 199.56836631297824,
+        "side": "south_candidate"
+      }
+    },
+    {
+      "mode": "linear",
+      "axis": "true",
+      "model": "boundary_transfer_proxy",
+      "y": 15.11451066914492,
+      "redLocal": 13.796258515510488,
+      "redGlobal": 13.841789379246563,
+      "redProportional": 13.703823006691394,
+      "redResidual": 1.7962585155104875,
+      "beta": [
+        {
+          "b": -2,
+          "redLocal": 13.051015427011988
+        },
+        {
+          "b": -1,
+          "redLocal": 13.4591263724386
+        },
+        {
+          "b": 0,
+          "redLocal": 13.86676956658501
+        },
+        {
+          "b": 1,
+          "redLocal": 14.2741538010985
+        },
+        {
+          "b": 2,
+          "redLocal": 14.68148738872699
+        }
+      ],
+      "requiredBeta": -4.566484892946399,
+      "requiredBetaResidual": 3.552713678800501e-14,
+      "stage4": {
+        "start": 195.94336631297824,
+        "end": 199.56836631297824,
+        "side": "south_candidate"
+      }
+    },
+    {
+      "mode": "quad",
+      "axis": "mean",
+      "model": "nominal",
+      "y": 16.6008795337184,
+      "redLocal": 15.147502937849993,
+      "redGlobal": 15.193033801586068,
+      "redProportional": 15.051464110571347,
+      "redResidual": 3.1475029378499926,
+      "beta": [
+        {
+          "b": -2,
+          "redLocal": 14.413503875387137
+        },
+        {
+          "b": -1,
+          "redLocal": 14.821375297110139
+        },
+        {
+          "b": 0,
+          "redLocal": 15.228645220932135
+        },
+        {
+          "b": 1,
+          "redLocal": 15.63552274475522
+        },
+        {
+          "b": 2,
+          "redLocal": 16.042216239688997
+        }
+      ],
+      "requiredBeta": -7.860242191352992,
+      "requiredBetaResidual": -2.3092638912203256e-14,
+      "stage4": {
+        "start": 195.97602578120404,
+        "end": 199.60102578120404,
+        "side": "south_candidate"
+      }
+    },
+    {
+      "mode": "quad",
+      "axis": "mean",
+      "model": "boundary_transfer_proxy",
+      "y": 15.113055887608425,
+      "redLocal": 13.794935986840926,
+      "redGlobal": 13.840466850577002,
+      "redProportional": 13.702504004764972,
+      "redResidual": 1.794935986840926,
+      "beta": [
+        {
+          "b": -2,
+          "redLocal": 13.049682390084508
+        },
+        {
+          "b": -1,
+          "redLocal": 13.457793480928684
+        },
+        {
+          "b": 0,
+          "redLocal": 13.86543695156189
+        },
+        {
+          "b": 1,
+          "redLocal": 14.272821593368008
+        },
+        {
+          "b": 2,
+          "redLocal": 14.68015571907397
+        }
+      ],
+      "requiredBeta": -4.5632408493198575,
+      "requiredBetaResidual": -2.3092638912203256e-14,
+      "stage4": {
+        "start": 195.97602578120404,
+        "end": 199.60102578120404,
+        "side": "south_candidate"
+      }
+    },
+    {
+      "mode": "quad",
+      "axis": "true",
+      "model": "nominal",
+      "y": 16.599304973483413,
+      "redLocal": 15.146071519454551,
+      "redGlobal": 15.191602383190627,
+      "redProportional": 15.050036509291628,
+      "redResidual": 3.1460715194545514,
+      "beta": [
+        {
+          "b": -2,
+          "redLocal": 14.412059958388497
+        },
+        {
+          "b": -1,
+          "redLocal": 14.819931730164075
+        },
+        {
+          "b": 0,
+          "redLocal": 15.227202145510315
+        },
+        {
+          "b": 1,
+          "redLocal": 15.634080301965735
+        },
+        {
+          "b": 2,
+          "redLocal": 16.04077457053959
+        }
+      ],
+      "requiredBeta": -7.856778967607864,
+      "requiredBetaResidual": -2.3092638912203256e-14,
+      "stage4": {
+        "start": 195.94690191756922,
+        "end": 199.57190191756922,
+        "side": "south_candidate"
+      }
+    },
+    {
+      "mode": "quad",
+      "axis": "true",
+      "model": "boundary_transfer_proxy",
+      "y": 15.1109170333051,
+      "redLocal": 13.792991573837924,
+      "redGlobal": 13.838522437574,
+      "redProportional": 13.70056477686329,
+      "redResidual": 1.7929915738379236,
+      "beta": [
+        {
+          "b": -2,
+          "redLocal": 13.047722529188459
+        },
+        {
+          "b": -1,
+          "redLocal": 13.455833833513363
+        },
+        {
+          "b": 0,
+          "redLocal": 13.863477710328926
+        },
+        {
+          "b": 1,
+          "redLocal": 14.27086295063193
+        },
+        {
+          "b": 2,
+          "redLocal": 14.67819786711839
+        }
+      ],
+      "requiredBeta": -4.558471321072208,
+      "requiredBetaResidual": 3.552713678800501e-14,
+      "stage4": {
+        "start": 195.94690191756922,
+        "end": 199.57190191756922,
+        "side": "south_candidate"
+      }
+    }
+  ],
+  "checks": {
+    "redClosure": true,
+    "yellowClosure": true,
+    "localRoundtrip": true,
+    "allResidualPositive": true,
+    "forwardTargetRoundtrip": true,
+    "monotone": true,
+    "allCoordinateModelsRemainPositive": true,
+    "correctMansion": true,
+    "n": true,
+    "allFinite": true,
+    "betaBoundNoHit": true,
+    "betaInverse": true,
+    "sideConditional": true
+  }
+}
