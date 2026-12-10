@@ -1,0 +1,9 @@
+function run(d){
+const raw=d.raw,A=d.base.map(x=>x/6),rad=Math.PI/180;
+const scenarios=[{label:"表列132",rates:[160,132,54],anchor:292},{label:"术文120连续",rates:[160,120,54],anchor:280},{label:"累计290连续",rates:[160,130,54],anchor:290},{label:"术文120后跳290",rates:[160,120,54],anchor:290},{label:"表列132后跳290",rates:[160,132,54],anchor:290}];
+const fits=scenarios.map(s=>{const diff=s.rates,starts=A.map((a,i)=>a-diff[i]/2),ends=A.map((a,i)=>a+diff[i]/2),pred=starts.concat(ends.slice().reverse()),cum=[diff[0],s.anchor,s.anchor+diff[2]],lat=cum.map((v,i)=>{const delta=Math.asin(Math.sin(24*rad)*Math.sin((i+1)*30*rad));return Math.atan(Math.sin(v/20*rad)/Math.tan(delta))/rad});return {...s,cum,joinJump:s.anchor-diff[0]-diff[1],pred,lat,period:2*pred.reduce((a,b)=>a+b,0),residual:pred.map((v,i)=>raw[i]-v),fiveKnownMAE:pred.reduce((a,v,i)=>a+(i===4?0:Math.abs(v-raw[i])),0)/5}});
+const comparisons=d.candidates.map(c=>{const t=raw.slice();t[4]=c.v;const diff=t.slice(0,3).map((v,i)=>t[5-i]-v);return {v:c.v,diff,against:scenarios.slice(0,3).map(s=>({label:s.label,res:diff.map((v,i)=>v-s.rates[i]),mae:diff.reduce((a,v,i)=>a+Math.abs(v-s.rates[i]),0)/3}))}});
+const geom=d.pp.slice(0,3).map((v,i)=>d.pp[5-i]-v);
+const checks=[fits.every(s=>Math.abs(s.period-3600)<1e-9),comparisons[0].diff[1]===28,comparisons.every(s=>s.diff[0]===160&&s.diff[2]===61),fits[3].joinJump===10,fits[4].joinJump===-2,fits.slice(0,3).every(s=>s.pred[4]>=359&&s.pred[4]<=366),fits[0].pred[2]===295.5,comparisons.slice(1).every(s=>s.against[0].mae<comparisons[0].against[0].mae)];return {fits,comparisons,geom,checks,passed:checks.filter(Boolean).length};}
+import {readFileSync} from 'node:fs';
+const d=JSON.parse(readFileSync(new URL('../原始证据/GZ1126_九执六段升时配对不变量与第五段留出实际输出_chatgpt.json',import.meta.url),'utf8'));const out=run(d);if(out.passed!==8)throw Error("assertions");console.log(JSON.stringify(out,null,2));
