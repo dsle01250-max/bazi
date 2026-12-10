@@ -1,0 +1,124 @@
+{
+  "cases": {
+    "V04-94": {
+      "group": "申子辰",
+      "inclusive_front_rear": "子辰",
+      "exclusive_front_rear": "丑卯",
+      "nominal_month": {
+        "general": "亥",
+        "hour": "寅",
+        "rotation": 9,
+        "lessons": [
+          "寅丙",
+          "亥寅",
+          "巳申",
+          "寅巳"
+        ],
+        "gate": "upper_over_lower",
+        "passes": "巳寅亥",
+        "day_address_upper": [
+          "寅",
+          "巳"
+        ],
+        "any_address_member": false,
+        "all_group_in_passes": false
+      },
+      "by_textual_placement": {
+        "general": "戌",
+        "hour": "寅",
+        "rotation": 8,
+        "lessons": [
+          "丑丙",
+          "酉丑",
+          "辰申",
+          "子辰"
+        ],
+        "gate": "lower_over_upper",
+        "passes": "子申辰",
+        "day_address_upper": [
+          "丑",
+          "辰"
+        ],
+        "any_address_member": true,
+        "all_group_in_passes": true
+      },
+      "literal_use_as_first_reading": "子申辰",
+      "literal_steps": [
+        8,
+        8
+      ],
+      "literal_can_be_uniform_rotation": true,
+      "by_placement_matches_literal": true
+    },
+    "V04-95": {
+      "group": "寅午戌",
+      "inclusive_front_rear": "午戌",
+      "exclusive_front_rear": "未酉",
+      "nominal_month": {
+        "general": "丑",
+        "hour": "酉",
+        "rotation": 4,
+        "lessons": [
+          "午甲",
+          "戌午",
+          "寅戌",
+          "午寅"
+        ],
+        "gate": "upper_over_lower",
+        "passes": "寅午戌",
+        "day_address_upper": [
+          "午",
+          "寅"
+        ],
+        "any_address_member": true,
+        "all_group_in_passes": true
+      },
+      "by_textual_placement": {
+        "general": "巳",
+        "hour": "酉",
+        "rotation": 8,
+        "lessons": [
+          "戌甲",
+          "午戌",
+          "午戌",
+          "寅午"
+        ],
+        "gate": "lower_over_upper",
+        "passes": "戌午寅",
+        "day_address_upper": [
+          "戌",
+          "午"
+        ],
+        "any_address_member": true,
+        "all_group_in_passes": true
+      },
+      "literal_use_as_first_reading": "辰午寅",
+      "literal_steps": [
+        2,
+        8
+      ],
+      "literal_can_be_uniform_rotation": false,
+      "by_placement_matches_literal": false
+    }
+  },
+  "synthetic_water_address_only": {
+    "general": "亥",
+    "hour": "未",
+    "rotation": 4,
+    "lessons": [
+      "酉丙",
+      "丑酉",
+      "子申",
+      "辰子"
+    ],
+    "gate": "lower_over_upper",
+    "passes": "酉丑巳",
+    "day_address_upper": [
+      "酉",
+      "子"
+    ],
+    "any_address_member": true,
+    "all_group_in_passes": false
+  },
+  "historical_date_or_alternative_trigger_proven": false
+}

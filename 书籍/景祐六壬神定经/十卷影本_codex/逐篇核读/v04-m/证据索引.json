@@ -1,0 +1,27 @@
+{
+  "schema":1,"batch":"SJ-V04-M","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"7a067042c09e10ec4c16edf388628242243190ed",
+  "observed_upstream_commit":"07ee7ced0307648f00eecc9c86e5fde682cf80bb",
+  "read_scope":{"start":"p149:R 潤下卦九十四","end":"p150:R before 曲直卦九十六",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":2,"new_to_continuous_span":[150],
+    "continuous_chapters_cumulative":95,"distinct_pdf_text_pages_in_continuous_span_cumulative":140,
+    "pdf_pages_exhaustively_collated":0,"next":"p150:R 曲直卦九十六"},
+  "reference_batch":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-k/证据索引.json",
+  "case_sources":[
+    {"id":"V04-94","title":"潤下","source":"p149:R–L","phase":"水",
+      "pattern":{"group":"申子辰","source":"洪範傳；申以小字補於子右上","reads":"三傳俱見或臨日辰"},
+      "dipper":{"anchor":"申","front_fifth":"子","rear_fifth":"辰","source":"p149:R 集靈經"},
+      "case":{"month":1,"day":"丙申","hour":"寅","upper":"子","ground":"辰","claimed_first":"子","middle":"申","last":"辰","source":"p149:L"}},
+    {"id":"V04-95","title":"炎上","source":"p149:L–p150:R","phase":"火",
+      "pattern":{"group":"寅午戌","source":"洪範傳","reads":"三傳俱見或臨日辰"},
+      "dipper":{"anchor":"寅","front_fifth":"午","rear_fifth":"戌","source":"p150:R 集靈經"},
+      "case":{"month":11,"day":"甲戌","hour":"酉","upper":"辰","ground":"申","claimed_first":"辰","middle":"午","last":"寅","source":"p150:R；天罡臨申為用，傳見勝光，末傳功曹"}}
+  ],
+  "synthetic_control":{"description":"same nominal month and 丙申 day as V04-94; only hour changes from 寅 to 未; no historical dating","modified_hour":"未"},
+  "parallel_witness":{"title":"大六壬金櫃經，識典錄文","url":"https://www.shidianguji.com/zh/book/NGJ892412000001553224873/chapter/1lqji6a92sxs6","scope":"named trine membership in transmissions; not independent evidence for the recorded hour or the 日辰 clause"},
+  "witnesses":[
+    {"file":"../v04-l/ms-149.jpg","page":149,"dpi":165,"box_px":null,"sha256":"be21f7d8c00f33e6ba1264c60665637e155c7a7995fdd6d6572d47ed6ba9f4c2"},
+    {"file":"ms-150.jpg","page":150,"dpi":165,"box_px":null,"sha256":"83441955dabba8786300ad7ed252d8084efe0c34d0a5ba22546c518c12bd8fce"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
