@@ -1,0 +1,15 @@
+// GZ1220_新法月离双输入差值不变量与第谷轮系原例负控
+console.log(JSON.stringify((function run(){
+const r=Math.PI/180,wrap=x=>(x%360+360)%360;
+const correction=A=>Math.atan2(-.087*Math.sin(A*r),1+.029*Math.cos(A*r))/r;
+const cases=[{L:100,A:60,S:20},{L:1,A:90,S:359},{L:359,A:270,S:2},{L:4,A:0,S:4},{L:210,A:180,S:30}].map(({L,A,S})=>{const E=correction(A),Lp=wrap(L+E),Ap=wrap(A+E),P=wrap(L-A),D=wrap(Lp-S),invariant=wrap(Lp-Ap);let lo=0,hi=360;for(let i=0;i<60;i++){const x=(lo+hi)/2;if(x+correction(x)<Ap)lo=x;else hi=x}const inverse=(lo+hi)/2;return {L,A,S,E,Lp,Ap,P,D,invariant,inverse,inverseL:wrap(D+S-correction(inverse)),naiveIndexOffset:wrap(Ap-A)}});
+const source=[273,489,596,572,423,186],angles=[15,30,45,60,75,90];
+const controls=[.085,.086,.087].map(R=>{const rows=angles.map((A,i)=>{const x=A*r,old=Math.atan2(R*Math.sin(x),1+R*Math.cos(x))/r*3600,now=-correction(A)*3600;return {A,source:source[i],old,now,delta:now-old,residual:now-old-source[i]}});return {R,rows,rms:Math.sqrt(rows.reduce((s,x)=>s+x.residual*x.residual,0)/6),maximum:Math.max(...rows.map(x=>Math.abs(x.residual))),oldMaximum:Math.asin(R)/r*3600}});
+const newMaxA=Math.acos(-.029)/r,newMax=-correction(newMaxA)*3600;
+const oldNativeMax=4*3600+56*60+19,newNativeMax=4*3600+58*60+27;
+const derivativeBound=(.087*(1+.029))/(1-.029)**2;
+const diffCases=[{A:60,L:100,S:20},{A:60,L:180,S:100}].map(z=>({A:z.A,D:wrap(z.L+correction(z.A)-z.S),P:wrap(z.L-z.A),Ap:wrap(z.A+correction(z.A))}));
+const checks={invariant:cases.every(x=>Math.abs(x.P-x.invariant)<1e-8),inverse:cases.every(x=>Math.abs(x.inverse-x.A)<1e-8&&Math.abs(x.inverseL-x.L)<1e-8),monotonicBound:derivativeBound<1,foldedAmbiguity:wrap(cases[0].D+180)%180===cases[0].D%180,source6:source.length===6,bestCandidate:controls[1].rms<controls[0].rms&&controls[1].rms<controls[2].rms,noExactFit:controls.every(x=>x.maximum>2),samePairDifferentAbsolute:Math.abs(diffCases[0].D-diffCases[1].D)<1e-9&&diffCases[0].Ap===diffCases[1].Ap&&diffCases[0].P!==diffCases[1].P,newMaximumNear:Math.abs(newMax-newNativeMax)<25,stageMismatch:Math.abs(cases[0].E)>1};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify({checks,cases,controls,newMax,derivativeBound}));
+return {scope:"Exact symbolic invariant assumes same signed correction applied to mean longitude and mean anomaly in one frame as Ming text. Cross-version map conditional on same apsis, anomaly origin/direction and correction function; not proof of identity. Tycho simplified planar model from printed 5800/2900 ratios, old candidates 8500/8600/8700 all explicitly sourced in different passages, no fitted radius; six original differences and maxima held out. Derivative bound proves inverse only for candidate continuous function, not quantized lookup. No original table images, no 1670 state or full Ming ephemeris. The 180-degree fold loses branch unless separately encoded; pair of indices loses absolute longitude without solar reference.",cases,controls,newMaxA,newMax,oldNativeMax,newNativeMax,derivativeBound,diffCases,checks}
+})(),null,2));

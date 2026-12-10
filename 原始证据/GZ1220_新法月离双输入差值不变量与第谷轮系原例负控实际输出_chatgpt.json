@@ -1,0 +1,276 @@
+{
+  "scope": "Exact symbolic invariant assumes same signed correction applied to mean longitude and mean anomaly in one frame as Ming text. Cross-version map conditional on same apsis, anomaly origin/direction and correction function; not proof of identity. Tycho simplified planar model from printed 5800/2900 ratios, old candidates 8500/8600/8700 all explicitly sourced in different passages, no fitted radius; six original differences and maxima held out. Derivative bound proves inverse only for candidate continuous function, not quantized lookup. No original table images, no 1670 state or full Ming ephemeris. The 180-degree fold loses branch unless separately encoded; pair of indices loses absolute longitude without solar reference.",
+  "cases": [
+    {
+      "L": 100,
+      "A": 60,
+      "S": 20,
+      "E": -4.247407182705126,
+      "Lp": 95.75259281729484,
+      "Ap": 55.7525928172949,
+      "P": 40,
+      "D": 75.75259281729484,
+      "invariant": 39.99999999999994,
+      "inverse": 60.000000000000014,
+      "inverseL": 100,
+      "naiveIndexOffset": 355.7525928172949
+    },
+    {
+      "L": 1,
+      "A": 90,
+      "S": 359,
+      "E": -4.972213144589008,
+      "Lp": 356.02778685541097,
+      "Ap": 85.02778685541102,
+      "P": 271,
+      "D": 357.02778685541097,
+      "invariant": 271,
+      "inverse": 90.00000000000003,
+      "inverseL": 1,
+      "naiveIndexOffset": 355.027786855411
+    },
+    {
+      "L": 359,
+      "A": 270,
+      "S": 2,
+      "E": 4.972213144589008,
+      "Lp": 3.972213144589034,
+      "Ap": 274.972213144589,
+      "P": 89,
+      "D": 1.972213144589034,
+      "invariant": 89.00000000000006,
+      "inverse": 269.9999999999999,
+      "inverseL": 359,
+      "naiveIndexOffset": 4.972213144588977
+    },
+    {
+      "L": 4,
+      "A": 0,
+      "S": 4,
+      "E": 0,
+      "Lp": 4,
+      "Ap": 0,
+      "P": 4,
+      "D": 0,
+      "invariant": 4,
+      "inverse": 1.5612511283791264e-16,
+      "inverseL": 4,
+      "naiveIndexOffset": 0
+    },
+    {
+      "L": 210,
+      "A": 180,
+      "S": 30,
+      "E": -6.286855911148652e-16,
+      "Lp": 210,
+      "Ap": 180,
+      "P": 30,
+      "D": 180,
+      "invariant": 30,
+      "inverse": 180,
+      "inverseL": 210,
+      "naiveIndexOffset": 0
+    }
+  ],
+  "controls": [
+    {
+      "R": 0.085,
+      "rows": [
+        {
+          "A": 15,
+          "source": 273,
+          "old": 4192.871812426541,
+          "now": 4517.238867932688,
+          "delta": 324.36705550614715,
+          "residual": 51.36705550614715
+        },
+        {
+          "A": 30,
+          "source": 489,
+          "old": 8160.935432170063,
+          "now": 8747.44948386111,
+          "delta": 586.5140516910469,
+          "residual": 97.51405169104692
+        },
+        {
+          "A": 45,
+          "source": 596,
+          "old": 11681.96389675029,
+          "now": 12419.05483795408,
+          "delta": 737.090941203789,
+          "residual": 141.09094120378904
+        },
+        {
+          "A": 60,
+          "source": 572,
+          "old": 14540.468269907838,
+          "now": 15290.665857738451,
+          "delta": 750.197587830613,
+          "residual": 178.19758783061297
+        },
+        {
+          "A": 75,
+          "source": 423,
+          "old": 16535.045885884923,
+          "now": 17164.711296903977,
+          "delta": 629.6654110190539,
+          "residual": 206.66541101905386
+        },
+        {
+          "A": 90,
+          "source": 186,
+          "old": 17490.466508523434,
+          "now": 17899.96732052043,
+          "delta": 409.5008119969971,
+          "residual": 223.50081199699707
+        }
+      ],
+      "rms": 161.4888044323751,
+      "maximum": 223.50081199699707,
+      "oldMaximum": 17553.68953060666
+    },
+    {
+      "R": 0.086,
+      "rows": [
+        {
+          "A": 15,
+          "source": 273,
+          "old": 4238.403598322382,
+          "now": 4517.238867932688,
+          "delta": 278.83526961030566,
+          "residual": 5.835269610305659
+        },
+        {
+          "A": 30,
+          "source": 489,
+          "old": 8250.196610961411,
+          "now": 8747.44948386111,
+          "delta": 497.25287289969856,
+          "residual": 8.25287289969856
+        },
+        {
+          "A": 45,
+          "source": 596,
+          "old": 11811.238811384166,
+          "now": 12419.05483795408,
+          "delta": 607.8160265699134,
+          "residual": 11.816026569913447
+        },
+        {
+          "A": 60,
+          "source": 572,
+          "old": 14703.928088835446,
+          "now": 15290.665857738451,
+          "delta": 586.7377689030054,
+          "residual": 14.737768903005417
+        },
+        {
+          "A": 75,
+          "source": 423,
+          "old": 16724.5119371801,
+          "now": 17164.711296903977,
+          "delta": 440.1993597238761,
+          "residual": 17.199359723876114
+        },
+        {
+          "A": 90,
+          "source": 186,
+          "old": 17695.234393768773,
+          "now": 17899.96732052043,
+          "delta": 204.73292675165794,
+          "residual": 18.732926751657942
+        }
+      ],
+      "rms": 13.575229391905337,
+      "maximum": 18.732926751657942,
+      "oldMaximum": 17760.712428255978
+    },
+    {
+      "R": 0.087,
+      "rows": [
+        {
+          "A": 15,
+          "source": 273,
+          "old": 4283.853830356142,
+          "now": 4517.238867932688,
+          "delta": 233.38503757654598,
+          "residual": -39.61496242345402
+        },
+        {
+          "A": 30,
+          "source": 489,
+          "old": 8339.310933144294,
+          "now": 8747.44948386111,
+          "delta": 408.1385507168161,
+          "residual": -80.8614492831839
+        },
+        {
+          "A": 45,
+          "source": 596,
+          "old": 11940.332228861964,
+          "now": 12419.05483795408,
+          "delta": 478.7226090921158,
+          "residual": -117.27739090788418
+        },
+        {
+          "A": 60,
+          "source": 572,
+          "old": 14867.212790779688,
+          "now": 15290.665857738451,
+          "delta": 423.4530669587639,
+          "residual": -148.54693304123612
+        },
+        {
+          "A": 75,
+          "source": 423,
+          "old": 16913.853814584236,
+          "now": 17164.711296903977,
+          "delta": 250.8574823197414,
+          "residual": -172.1425176802586
+        },
+        {
+          "A": 90,
+          "source": 186,
+          "old": 17899.96732052043,
+          "now": 17899.96732052043,
+          "delta": 0,
+          "residual": -186
+        }
+      ],
+      "rms": 134.26164962205013,
+      "maximum": 186,
+      "oldMaximum": 17967.753263321498
+    }
+  ],
+  "newMaxA": 91.66181059185813,
+  "newMax": 17907.46122672134,
+  "oldNativeMax": 17779,
+  "newNativeMax": 17907,
+  "derivativeBound": 0.09495026202721349,
+  "diffCases": [
+    {
+      "A": 60,
+      "D": 75.75259281729484,
+      "P": 40,
+      "Ap": 55.7525928172949
+    },
+    {
+      "A": 60,
+      "D": 75.75259281729484,
+      "P": 120,
+      "Ap": 55.7525928172949
+    }
+  ],
+  "checks": {
+    "invariant": true,
+    "inverse": true,
+    "monotonicBound": true,
+    "foldedAmbiguity": true,
+    "source6": true,
+    "bestCandidate": true,
+    "noExactFit": true,
+    "samePairDifferentAbsolute": true,
+    "newMaximumNear": true,
+    "stageMismatch": true
+  }
+}
