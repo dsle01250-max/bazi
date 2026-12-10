@@ -1,0 +1,2 @@
+# GZ1110 状态与日志增量
+2026-12-10 [ChatGPT] GZ1110 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱018f605840f7bacccea3cedced8ee9d0113b46ac CI48439796030首次in_progress，树16168未截断定向非全文。实读九执卷104 L139–150、印度Sūryasiddhānta英译印43、阿耶波多讲义实截图38、Almagest VI.7机读且截图失败、元史55/57。托勒密8例最大残0.5175095340262033角秒，双半径几何与授时等径候选、九执内接触线性语义待裁、独立接触点迭代合成反例。V8 9/9；原刻/独立Node/全文CLI/真实史食未做，不升E3–E5。下一GZ1111：凭证/GZ1110转GZ1111_九执蚀甚线性异文与印度半径差及接触点迭代_chatgpt.md。
