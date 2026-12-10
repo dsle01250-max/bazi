@@ -1,0 +1,138 @@
+{
+  "head": "79316377f39dcc75efa614ebf052c42a2a41b460",
+  "assets": [
+    {
+      "path": "原始证据/GZ1157_855四星均衡点生成及月龄朔日独立判别输入_chatgpt.json",
+      "sha": "045db70b859eda1f2849f4fd48db3a82f4a5db79"
+    },
+    {
+      "path": "原始证据/GZ1151_497双历同日季节时与托勒密双表及前望复装输入_chatgpt.json",
+      "sha": "579a7ecb10e0462121fefe8a7931ee135c71f2c3"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://classicalliberalarts.com/resources/PTOLEMY_ALMAGEST_ENGLISH.pdf",
+      "loc": "IX.6 L23147–23161 text; screenshot zero-index424 failed"
+    },
+    {
+      "url": "https://people.sc.fsu.edu/~dduke/planhyp-new-4.pdf",
+      "loc": "p15 Table5 actual screenshot; PH Greek/Arabic/HT separate"
+    },
+    {
+      "url": "https://www.sc.fsu.edu/~dduke/plan_mean_motions.pdf",
+      "loc": "actual screenshots zero-index0/1"
+    },
+    {
+      "url": "https://jonvoisey.net/blog/2023/12/almagest-book-ix-position-of-mercury-about-epicycle-264-bce-nov-14-15/",
+      "loc": "L11–16,24–78,101–139 worked geometric inverse example"
+    },
+    {
+      "url": "https://www.scribd.com/document/497770253/Pingree-A-Greek-Ephemeris-for-796",
+      "loc": "L148–167,183–210 six Mercury rows; f222 original not obtained"
+    }
+  ],
+  "scope": "Almagest planar crank + HT epoch, not PH or full latitude model; ancient inverse example tests geometry, 497 table and 855 edited rows test transfer; no target fit",
+  "params": {
+    "L": [
+      227,
+      40
+    ],
+    "A": [
+      214,
+      40
+    ],
+    "ap": [
+      185,
+      24
+    ],
+    "rL": [
+      0,
+      59,
+      8,
+      17,
+      13,
+      12,
+      31
+    ],
+    "rA": [
+      3,
+      6,
+      24,
+      6,
+      59,
+      35,
+      50
+    ],
+    "e": [
+      3
+    ],
+    "r": [
+      22,
+      30
+    ],
+    "first": [
+      284,
+      50
+    ],
+    "status": "not computed; rotating eccentric distinct"
+  },
+  "rows855": [
+    [
+      14,
+      50
+    ],
+    [
+      16,
+      40
+    ],
+    [
+      18,
+      30
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      22,
+      10
+    ],
+    [
+      24,
+      1
+    ]
+  ],
+  "ref497": {
+    "id": "水",
+    "text": 13472,
+    "ht": 13467,
+    "alm": 13474
+  },
+  "day497": 299490.04117669753,
+  "worked": {
+    "k": [
+      44,
+      50
+    ],
+    "a": [
+      212,
+      34
+    ],
+    "ap": [
+      186
+    ],
+    "observed": [
+      213,
+      20
+    ],
+    "distance": [
+      64,
+      7
+    ],
+    "center": [
+      42,
+      56
+    ]
+  }
+}
