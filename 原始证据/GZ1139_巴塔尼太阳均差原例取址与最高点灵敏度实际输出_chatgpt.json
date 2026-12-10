@@ -1,0 +1,95 @@
+{
+  "examples": [
+    {
+      "m": 30,
+      "reported": 3469,
+      "v": 29.03638888888889,
+      "table": 3469,
+      "atTextTrue": 3365.8936111111116,
+      "atGeometricTrue": 3365.882591482888,
+      "geometric": 3469.3707538467684,
+      "geometricTrue": 29.03628590170923
+    },
+    {
+      "m": 150,
+      "reported": 3684,
+      "v": 151.02333333333334,
+      "table": 3684,
+      "atTextTrue": 3566.3166666666657,
+      "atGeometricTrue": 3795.496720236415,
+      "geometric": 3684.0018023466587,
+      "geometricTrue": 148.9766661660148
+    }
+  ],
+  "slope": 129,
+  "apShiftArcsec": 120,
+  "rawBound": 4.3,
+  "inverseBound": 4.45980985306828,
+  "neighbors": [
+    {
+      "n": 28,
+      "q": 3254,
+      "page": 78,
+      "check": "AAA"
+    },
+    {
+      "n": 29,
+      "q": 3362,
+      "page": 78,
+      "check": "AAA"
+    },
+    {
+      "n": 30,
+      "q": 3469,
+      "page": 78,
+      "check": "AAA"
+    },
+    {
+      "n": 31,
+      "q": 3575,
+      "page": 79,
+      "check": "AAA"
+    },
+    {
+      "n": 148,
+      "q": 3900,
+      "page": 82,
+      "check": "AAA"
+    },
+    {
+      "n": 149,
+      "q": 3793,
+      "page": 82,
+      "check": "AAA"
+    },
+    {
+      "n": 150,
+      "q": 3684,
+      "page": 82,
+      "check": "EEE"
+    },
+    {
+      "n": 151,
+      "q": 3569,
+      "page": 83,
+      "check": "AAA"
+    },
+    {
+      "n": 152,
+      "q": 3454,
+      "page": 83,
+      "check": "AAA"
+    }
+  ],
+  "checks": {
+    "input180": true,
+    "firstExact": true,
+    "secondExact": true,
+    "geometryFirst": true,
+    "geometrySecond": true,
+    "firstTrueFails": true,
+    "secondTrueFails": true,
+    "apBound": true,
+    "secondTextDirectionDisagrees": true
+  }
+}
