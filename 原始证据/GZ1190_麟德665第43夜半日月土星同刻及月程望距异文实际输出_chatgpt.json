@@ -1,0 +1,130 @@
+{
+  "sources": [
+    {
+      "path": "原始证据/GZ1187_麟德665五星原生平见与半总夜半接口实际输出_chatgpt.json",
+      "blob": "cc7257c6dbbe6d8c710599ab2143a2603eae7132"
+    },
+    {
+      "path": "原始证据/GZ1188_麟德665李善兰独立历元复核及日躔宿界反证实际输出_chatgpt.json",
+      "blob": "2be6f3358d4e3030527bd19e4e9b513528603bc0"
+    }
+  ],
+  "scope": "conditional local nearest mean full moon replay; exact epoch/mean/anomaly; E and solar message endpoint candidates; lunar decreasing-rate two-stage continuous approximation, not calibrated original rounding; no absolute civil date or observed ephemeris",
+  "mean": 44.58097014925373,
+  "rawAnomaly": 35992.833333333336,
+  "period": 27.554539800995023,
+  "night": [
+    {
+      "d": 43,
+      "idx": 25,
+      "r": 374.33333333333576,
+      "rate": 971.0728855721393
+    },
+    {
+      "d": 44,
+      "idx": 26,
+      "r": 374.33333333333576,
+      "rate": 980.6761194029851
+    }
+  ],
+  "rows": [
+    {
+      "id": "endpoint-linear",
+      "E": 71.07345194649766,
+      "idx": 26,
+      "r": 1223.9067852798325,
+      "first": 113.49779723323334,
+      "pre": 82.50220276676666,
+      "mid": 1265.1578866632158,
+      "second": 8.160976936053023,
+      "delay": 74.34122583071364,
+      "fix": 44.68948856550538,
+      "day": 44,
+      "frac": 0.6894885655053784,
+      "sunAtFull": 32.978983037191135,
+      "fullMoon": 215.60137109689265,
+      "result": [
+        {
+          "div": 67,
+          "rewind": 24.585639647234103,
+          "moon": 191.01573144965855,
+          "mansion": {
+            "name": "井",
+            "degree": 11.770955330255589
+          },
+          "elongation": 159.77903661050982
+        },
+        {
+          "div": 63,
+          "rewind": 26.14663264070928,
+          "moon": 189.45473845618338,
+          "mansion": {
+            "name": "井",
+            "degree": 10.209962336780364
+          },
+          "elongation": 158.2180436170347
+        }
+      ],
+      "sunAtTarget": 31.236694839148658,
+      "saturnAtTarget": 14.079934845711767
+    },
+    {
+      "id": "endpoint-quadratic",
+      "E": 72.00705502432285,
+      "idx": 26,
+      "r": 1224.8403883576611,
+      "first": 113.58978716340373,
+      "pre": 82.41021283659627,
+      "mid": 1266.0454947759592,
+      "second": 8.152569984167496,
+      "delay": 74.25764285242877,
+      "fix": 44.690122908863245,
+      "day": 44,
+      "frac": 0.6901229088632448,
+      "sunAtFull": 32.98876638562365,
+      "fullMoon": 215.61115444532516,
+      "result": [
+        {
+          "div": 67,
+          "rewind": 24.59492450369024,
+          "moon": 191.01622994163492,
+          "mansion": {
+            "name": "井",
+            "degree": 11.771453822231962
+          },
+          "elongation": 159.77199438167008
+        },
+        {
+          "div": 63,
+          "rewind": 26.15650701186105,
+          "moon": 189.45464743346412,
+          "mansion": {
+            "name": "井",
+            "degree": 10.209871314061076
+          },
+          "elongation": 158.2104118734992
+        }
+      ],
+      "sunAtTarget": 31.24423555996487,
+      "saturnAtTarget": 14.079846912225523
+    }
+  ],
+  "weighted": 24681.221703980096,
+  "approxMeanRate": 895.7225154995632,
+  "expectedMeanSidereal": 13.368350559753356,
+  "rate67": 13.368992768650196,
+  "rate63": 14.217817706342274,
+  "checks": {
+    "meanNearest": true,
+    "halfCircle": true,
+    "oldHalfDiff": true,
+    "anomalyDay": true,
+    "midpointInside": true,
+    "fullDay": true,
+    "targetEarlier": true,
+    "nightIndices": true,
+    "finite": true,
+    "rateCloser": true,
+    "sameMoon": true
+  }
+}
