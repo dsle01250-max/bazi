@@ -2491,3 +2491,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1124 状态与日志增量
 2026-12-10 [ChatGPT] GZ1124 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱b37c48acb4e46f7a887958576c48f681787f264a CI48450746810 success；树16252未截断定向非全文。实读九执L137/147–150平行术51506/51566与30/3000，复用GZ1122表和GZ1123月域；234双正弦组合、18组节点距/投影门控，V8 9/9。Mak译注PDF不可开、顾原页未得；原影/独立Node/全文CLI/史食未做，不升E3–E5。下一GZ1125：凭证/GZ1124转GZ1125_随方眼与印度日食视差及上升时刻反演_chatgpt.md。
+
+
+# GZ1125 状态与日志增量
+2026-12-10 [ChatGPT] GZ1125 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱f62e064651de710abb0178aedc22774a5ffe5cab CI [{"id":48453990460,"status":"completed","conclusion":"success"}]；树16258未截断定向非全文；实读SS V1–13梵文/英译及九执两电子本，复用GZ1124 117格；分母/速度/球面投影三层误差恒等，30/3000段内尺度30组合，V8 8/8。初始断言总和误写已更正；原影/独立Node/全文CLI/史食未做，不升E3–E5。下一GZ1126：凭证/GZ1125转GZ1126_九执六段升时表与黄赤地方时反演_chatgpt.md。
