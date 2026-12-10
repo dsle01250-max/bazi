@@ -1,0 +1,81 @@
+{
+  "scope": "Single-reader provisional transcription of two Mercury cells from NCL-06340 page index4, no ambiguous adjacent cells filled by inferred offset. Solar data frozen GZ1212 except new day15. Cross-planet holdout from same publication, not independent astronomical observation. Absolute anchor tropical 300 degrees condition based on later official text, not independently verified 1670 longitude zero. Day14 printed 立春 marker; minute-level exact printed time not transcribed. Interpolation assumes local equal-hour day and constant daily displayed motion; rounding bound only if endpoint nearest minute independently (not historical uncertainty). Year/month changes using specified Lichun convention, hour 申 modern nominal local hours; not actual individuals, no independent ephemeris or time-zone conversion.",
+  "fit": {
+    "牛": -30,
+    "女": 431
+  },
+  "water": [
+    {
+      "d": 11,
+      "P": 854,
+      "S": 423,
+      "host": "女",
+      "predicted": 423,
+      "residual": 0,
+      "solar": 678,
+      "absolute": 18854
+    },
+    {
+      "d": 12,
+      "P": 961,
+      "S": 530,
+      "host": "女",
+      "predicted": 530,
+      "residual": 0,
+      "solar": 739,
+      "absolute": 18961
+    }
+  ],
+  "origin": {
+    "牛": 17970,
+    "女": 18431
+  },
+  "relative": [
+    176,
+    222
+  ],
+  "day14": 861,
+  "day15": 922,
+  "target": 900,
+  "termHours": 15.344262295081966,
+  "limits": {
+    "lowerHours": 15.147540983606557,
+    "upperHours": 15.540983606557377
+  },
+  "samples": [
+    {
+      "localHour": 15,
+      "solarArcmin": 899.125,
+      "absoluteLongitude": 314.98541666666665,
+      "termPassed": false,
+      "year": "己酉",
+      "month": "丁丑",
+      "day": "壬寅",
+      "hour": "戊申",
+      "lunarMonthPrinted": "戊寅"
+    },
+    {
+      "localHour": 16,
+      "solarArcmin": 901.6666666666666,
+      "absoluteLongitude": 315.02777777777777,
+      "termPassed": true,
+      "year": "庚戌",
+      "month": "戊寅",
+      "day": "壬寅",
+      "hour": "戊申",
+      "lunarMonthPrinted": "戊寅"
+    }
+  ],
+  "checks": {
+    "frozen": true,
+    "water": true,
+    "relative": true,
+    "relativeVelocity": true,
+    "term": true,
+    "interval": true,
+    "month": true,
+    "hour": true,
+    "sameDay": true,
+    "origins": true
+  }
+}
