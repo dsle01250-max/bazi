@@ -1,0 +1,217 @@
+{
+  "labels": [
+    "子",
+    "癸",
+    "丑",
+    "艮",
+    "寅",
+    "甲",
+    "卯",
+    "乙",
+    "辰",
+    "巽",
+    "巳",
+    "丙",
+    "午",
+    "丁",
+    "未",
+    "坤",
+    "申",
+    "庚",
+    "酉",
+    "辛",
+    "戌",
+    "乾",
+    "亥",
+    "壬"
+  ],
+  "el": [
+    "水",
+    "水",
+    "土",
+    "土",
+    "木",
+    "木",
+    "木",
+    "木",
+    "土",
+    "木",
+    "火",
+    "火",
+    "火",
+    "火",
+    "土",
+    "土",
+    "金",
+    "金",
+    "金",
+    "金",
+    "土",
+    "金",
+    "水",
+    "水"
+  ],
+  "example": {
+    "p": 21,
+    "d": 1,
+    "rows": [
+      {
+        "name": "腾蛇",
+        "q": 23,
+        "at": "壬",
+        "element": "水",
+        "hidden": true,
+        "p12": 0,
+        "at12": "子",
+        "hidden12": true
+      },
+      {
+        "name": "朱雀",
+        "q": 1,
+        "at": "癸",
+        "element": "水",
+        "hidden": true,
+        "p12": 1,
+        "at12": "丑",
+        "hidden12": false
+      },
+      {
+        "name": "勾陈",
+        "q": 5,
+        "at": "甲",
+        "element": "木",
+        "hidden": true,
+        "p12": 3,
+        "at12": "卯",
+        "hidden12": true
+      },
+      {
+        "name": "天空",
+        "q": 9,
+        "at": "巽",
+        "element": "木",
+        "hidden": true,
+        "p12": 5,
+        "at12": "巳",
+        "hidden12": false
+      },
+      {
+        "name": "白虎",
+        "q": 11,
+        "at": "丙",
+        "element": "火",
+        "hidden": true,
+        "p12": 6,
+        "at12": "午",
+        "hidden12": true
+      },
+      {
+        "name": "玄武",
+        "q": 15,
+        "at": "坤",
+        "element": "土",
+        "hidden": true,
+        "p12": 8,
+        "at12": "申",
+        "hidden12": false
+      }
+    ]
+  },
+  "expected": [
+    "壬",
+    "癸",
+    "甲",
+    "巽",
+    "丙",
+    "坤"
+  ],
+  "all": {
+    "count": 3456,
+    "dirCeil": 3456,
+    "dirFloor": 3168,
+    "placements": 20736,
+    "loss": 2448,
+    "scoreChange": 1008,
+    "all24": 144,
+    "all12": 0,
+    "full12Lost": 144,
+    "by": {
+      "0": {
+        "n": 1728,
+        "scoreChange": 0,
+        "loss": 0
+      },
+      "1": {
+        "n": 1728,
+        "scoreChange": 1008,
+        "loss": 2448
+      }
+    },
+    "hist": {
+      "0->0": 864,
+      "1->1": 1296,
+      "2->2": 144,
+      "3->3": 144,
+      "0->1": 288,
+      "1->0": 144,
+      "1->2": 144,
+      "2->1": 144,
+      "6->3": 144,
+      "3->0": 144
+    },
+    "fullAnchors": {
+      "乾": 144
+    }
+  },
+  "legal": {
+    "count": 5760,
+    "dirCeil": 5760,
+    "dirFloor": 5280,
+    "placements": 34560,
+    "loss": 4080,
+    "scoreChange": 1680,
+    "all24": 240,
+    "all12": 0,
+    "full12Lost": 240,
+    "by": {
+      "0": {
+        "n": 2880,
+        "scoreChange": 0,
+        "loss": 0
+      },
+      "1": {
+        "n": 2880,
+        "scoreChange": 1680,
+        "loss": 4080
+      }
+    },
+    "hist": {
+      "1->1": 2160,
+      "2->2": 240,
+      "0->0": 1440,
+      "3->3": 240,
+      "2->1": 240,
+      "3->0": 240,
+      "1->2": 240,
+      "0->1": 480,
+      "6->3": 240,
+      "1->0": 240
+    },
+    "fullAnchors": {
+      "乾": 240
+    }
+  },
+  "checks": {
+    "exampleAnchor": true,
+    "exampleDirection": true,
+    "example6": true,
+    "projected3": true,
+    "allDirections": true,
+    "floorFails": true,
+    "placement": true,
+    "evenLoss": true,
+    "oddLoss": true,
+    "legalSize": true,
+    "legalNoFull12": true
+  }
+}
