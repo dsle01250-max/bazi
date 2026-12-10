@@ -1,0 +1,74 @@
+{
+  "date": {
+    "winterDayGZ": 14,
+    "winterFraction": 0.743421052631579,
+    "monthStartGZ": 57,
+    "dayOfMonth": 10,
+    "monthLength": 30,
+    "offset": 52,
+    "dayGZ": 6
+  },
+  "period": {
+    "declared": "121257906",
+    "newMatches": true,
+    "oldDifferenceUnits100": "-19988",
+    "differenceDays": 0.06575,
+    "terminalRemainder100": "265906",
+    "triangleTicks": "96580",
+    "triangleDays": 31.769736842105264
+  },
+  "new": {
+    "P": 398.8746907894737,
+    "cycle": "88786614",
+    "residue": "32985716",
+    "prev": -108.5056447368421,
+    "next": 290.3690460526316,
+    "phase": 160.5056447368421,
+    "found": {
+      "name": "前退",
+      "index": 4,
+      "elapsedInStage": 4.068802631578933,
+      "cumulativeLinear": 21.780941304435352,
+      "daily": {
+        "delta": -0.002412280701754386,
+        "initialRate": -0.0769124847001224,
+        "dayIndex": 4,
+        "accumulated": 21.971920710598788
+      },
+      "angleRelativeWinterMean": 277.78837222548805
+    }
+  },
+  "old": {
+    "P": 398.8089407894737,
+    "cycle": "88801252",
+    "residue": "19182664",
+    "prev": -63.10086842105263,
+    "next": 335.708072368421,
+    "phase": 115.10086842105264,
+    "found": {
+      "name": "前顺",
+      "index": 2,
+      "elapsedInStage": 97.66402631578949,
+      "cumulativeLinear": 19.885520221606647,
+      "daily": {
+        "delta": -0.0015789473684210526,
+        "initialRate": 0.25605263157894737,
+        "dayIndex": 97,
+        "accumulated": 20.990693234072022
+      },
+      "angleRelativeWinterMean": 321.2977274584488
+    }
+  },
+  "checks": {
+    "sameDeclaredPeriod": true,
+    "oldDoesNotMatch": true,
+    "terminalMatches": true,
+    "dateGZ": true,
+    "insideMonth": true,
+    "nominalStagesDiffer": true,
+    "frontRetro": true,
+    "frontDirect": true,
+    "cycleClosureNew": true,
+    "cycleClosureOld": true
+  }
+}
