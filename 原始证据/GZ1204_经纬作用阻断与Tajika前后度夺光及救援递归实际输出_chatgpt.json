@@ -1,0 +1,205 @@
+{
+  "sources": [
+    {
+      "path": "原始证据/GZ1018_乾元七曜光度与阿拉伯Tajika移聚光及相遇反射轴实际输出_chatgpt.json",
+      "blob": "060902f9ea4e1f45bf7368dacce3383bbc359ca3"
+    },
+    {
+      "path": "原始证据/GZ1203_七政三身宫下游宫主碰撞与宫度四主分层实际输出_chatgpt.json",
+      "blob": "726c9ffe7283430796d195facab2ffd2e07d87ba"
+    },
+    {
+      "path": "原始证据/GZ1199_五星固定身份关系图与时令外部状态反证实际输出_chatgpt.json",
+      "blob": "3db946acf15497080b4466079c92f4cb597c7142"
+    }
+  ],
+  "scope": "native examples and explicitly conditional local abstractions; original degrees for two maṇau examples, illustrative velocities and outer-orb controls not historical chart; no complete Chinese Boolean rule or astrological efficacy; prior Arabic/Indian event examples reused",
+  "orb": {
+    "日": 15,
+    "月": 12,
+    "木": 9,
+    "火": 8,
+    "土": 9,
+    "金": 7,
+    "水": 7
+  },
+  "cases": [
+    {
+      "marsDegree": 9,
+      "mercury": 160,
+      "jupiter": 347,
+      "mars": 69,
+      "ePair": 7,
+      "eBlock": 1,
+      "tPair": 6.363636363636364,
+      "tBlock": -1.4285714285714286,
+      "baseApplication": true,
+      "manau": true,
+      "futureFirst": false
+    },
+    {
+      "marsDegree": 11,
+      "mercury": 160,
+      "jupiter": 347,
+      "mars": 71,
+      "ePair": 7,
+      "eBlock": -1,
+      "tPair": 6.363636363636364,
+      "tBlock": 1.4285714285714286,
+      "baseApplication": true,
+      "manau": true,
+      "futureFirst": true
+    },
+    {
+      "marsDegree": 1,
+      "mercury": 160,
+      "jupiter": 347,
+      "mars": 61,
+      "ePair": 7,
+      "eBlock": 9,
+      "tPair": 6.363636363636364,
+      "tBlock": -12.857142857142858,
+      "baseApplication": true,
+      "manau": false,
+      "futureFirst": false
+    },
+    {
+      "marsDegree": 19,
+      "mercury": 160,
+      "jupiter": 347,
+      "mars": 79,
+      "ePair": 7,
+      "eBlock": -9,
+      "tPair": 6.363636363636364,
+      "tBlock": 12.857142857142858,
+      "baseApplication": true,
+      "manau": false,
+      "futureFirst": false
+    }
+  ],
+  "oldSpeedCases": [
+    {
+      "pos": [
+        5,
+        66,
+        158
+      ],
+      "vel": [
+        0.5,
+        1.2,
+        0.1
+      ],
+      "transfer": true,
+      "collection": false
+    },
+    {
+      "pos": [
+        5,
+        66,
+        158
+      ],
+      "vel": [
+        1.5,
+        0.2,
+        0.1
+      ],
+      "transfer": false,
+      "collection": true
+    }
+  ],
+  "native": [
+    {
+      "kind": "support",
+      "target": "木",
+      "without": true,
+      "with": false
+    },
+    {
+      "kind": "restraint",
+      "target": "金",
+      "without": true,
+      "with": false
+    },
+    {
+      "kind": "rescue",
+      "target": "土",
+      "without": false,
+      "with": true
+    }
+  ],
+  "chains": [
+    {
+      "name": "恩星受制",
+      "targetRole": 1,
+      "blocked": true,
+      "rescued": false,
+      "activeBefore": false,
+      "activeAfter": false,
+      "effectBefore": 0,
+      "effectAfter": 0
+    },
+    {
+      "name": "恩星复能",
+      "targetRole": 1,
+      "blocked": true,
+      "rescued": true,
+      "activeBefore": false,
+      "activeAfter": true,
+      "effectBefore": 0,
+      "effectAfter": 1
+    },
+    {
+      "name": "难星受制",
+      "targetRole": -1,
+      "blocked": true,
+      "rescued": false,
+      "activeBefore": false,
+      "activeAfter": false,
+      "effectBefore": 0,
+      "effectAfter": 0
+    },
+    {
+      "name": "难星复能",
+      "targetRole": -1,
+      "blocked": true,
+      "rescued": true,
+      "activeBefore": false,
+      "activeAfter": true,
+      "effectBefore": 0,
+      "effectAfter": -1
+    }
+  ],
+  "nested": [
+    {
+      "secondRescue": false,
+      "firstRescuerInitiallyBlocked": true,
+      "firstRescuerActive": false,
+      "originalRescueAvailable": false
+    },
+    {
+      "secondRescue": true,
+      "firstRescuerInitiallyBlocked": true,
+      "firstRescuerActive": true,
+      "originalRescueAvailable": true
+    }
+  ],
+  "rescue": {
+    "victim": "土",
+    "attacker": "木",
+    "child": "金",
+    "childRestrainsAttacker": true,
+    "indianChildToAttacker": 0
+  },
+  "checks": {
+    "priorSamePosition": true,
+    "baseApplication": true,
+    "originalTwo": true,
+    "futureOnlyFails": true,
+    "outerOrb": true,
+    "oppositeRecovery": true,
+    "disabledBoth": true,
+    "nestedGate": true,
+    "cnRescue": true,
+    "priorLocalGates": true
+  }
+}
