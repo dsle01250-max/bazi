@@ -1,0 +1,528 @@
+{
+  "head": "a8e4cdfabdc99987276fc24fc54dd7ab12f39d26",
+  "assets": [
+    {
+      "path": "原始证据/GZ1151_497双历同日季节时与托勒密双表及前望复装实际输出_chatgpt.json",
+      "sha": "14b911141ff23b650fc561030765771f19007a76"
+    },
+    {
+      "path": "备忘/增量备忘_20261125_P442_托勒密太阳偏心圆与中印对照_chatgpt.md",
+      "sha": "2e3a5e8a6dc63f55933296ceeb1e68371d5b1a3f"
+    },
+    {
+      "path": "研究整理/GZ496_古太阳偏心圆及月离稀疏表替代代理_chatgpt.md",
+      "sha": "54a89635f51cbe4f925d8035ce6f0d65e0c77808"
+    }
+  ],
+  "scope": "213 CE rows from Jones 1990 recomputation, not independent ancient manuscript reading. 497 solar continuous geometry from independently documented HT epoch and rate, no 497 native full table, no equation-of-time correction or modern ephemeris. Local Alexandria noon origin, not UT/TT.",
+  "sources": [
+    {
+      "url": "https://www.sc.fsu.edu/~dduke/planhyp-new-4.pdf",
+      "loc": "Duke p12 screenshot; HT 162;10 mean anomaly at Philip epoch, common solar model, 227;40 mean longitude"
+    },
+    {
+      "url": "https://archive.nyu.edu/jspui/bitstream/2451/59849/2/Jones%201990%20Ptolemys%20First%20Commentator%20Trans%20Am%20Phil%20Soc.pdf",
+      "loc": "Jones 1990 pp9–10,51–52 screenshots zero-index14,56,57; section36–45, Vat.gr.1291 recomputation; original fragment 958 vs emended 959 elapsed years"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/324048110_Accuracy_of_Ptolemy%27s_Almagest_in_predicting_solar_eclipses",
+      "loc": "Shah §3.1 HTML L410–480; year, eccentricity and continuous equation"
+    },
+    {
+      "url": "https://www.particle-nuclear.lu.se/lars-gislen/downloads",
+      "loc": "L107–119 Astromodels/HandyTables.XLS; ZIP click inaccessible, not retrieved or executed"
+    },
+    {
+      "url": "https://isdistribution.com/work/ptolemaiou-procheiroi-kanones-ptolemys-handy-tables-volume-2b-tables-a3-a13/",
+      "loc": "critical commentary catalogue, A3–A13 not obtained"
+    }
+  ],
+  "params": {
+    "year": [
+      365,
+      14,
+      48
+    ],
+    "e": 0.041666666666666664,
+    "apogee": [
+      65,
+      30
+    ],
+    "htEpoch": [
+      227,
+      40
+    ],
+    "almEpoch": [
+      330,
+      45
+    ],
+    "epochSeparationDays": 154760
+  },
+  "time497": {
+    "days": 299490,
+    "afterNoon": 0.9882407407407404,
+    "obs": [
+      214,
+      22
+    ],
+    "htReference": [
+      214,
+      22
+    ],
+    "almReference": [
+      214,
+      23
+    ]
+  },
+  "example213": {
+    "date": "213-04-24 Julian; Payni 28/29 midnight (editor reconstructed)",
+    "htYears": 535,
+    "almYears": 959,
+    "monthDays": 270,
+    "dayOffset": 27,
+    "hours": 12,
+    "htRows": [
+      [
+        "526 Philip",
+        [
+          34,
+          32
+        ],
+        [
+          222,
+          11
+        ],
+        [
+          284,
+          26
+        ],
+        [
+          222,
+          37
+        ]
+      ],
+      [
+        "10 years",
+        [
+          357,
+          34
+        ],
+        [
+          218,
+          39
+        ],
+        [
+          72,
+          27
+        ],
+        [
+          167,
+          11
+        ]
+      ],
+      [
+        "Payni",
+        [
+          266,
+          7
+        ],
+        [
+          145,
+          23
+        ],
+        [
+          103,
+          0
+        ],
+        [
+          287,
+          33
+        ]
+      ],
+      [
+        "28th day",
+        [
+          26,
+          37
+        ],
+        [
+          302,
+          32
+        ],
+        [
+          298,
+          18
+        ],
+        [
+          352,
+          45
+        ]
+      ],
+      [
+        "12 hours",
+        [
+          0,
+          30
+        ],
+        [
+          5,
+          36
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          6,
+          32
+        ]
+      ]
+    ],
+    "almRows": [
+      [
+        "810 years",
+        [
+          163,
+          4,
+          12
+        ],
+        [
+          37,
+          24,
+          7
+        ],
+        [
+          222,
+          10,
+          57
+        ],
+        [
+          217,
+          37,
+          22
+        ],
+        [
+          234,
+          19,
+          55
+        ]
+      ],
+      [
+        "144 years",
+        [
+          324,
+          49,
+          25
+        ],
+        [
+          270,
+          38,
+          57
+        ],
+        [
+          175,
+          29,
+          57
+        ],
+        [
+          174,
+          41,
+          19
+        ],
+        [
+          305,
+          39,
+          32
+        ]
+      ],
+      [
+        "5 years",
+        [
+          358,
+          47,
+          4
+        ],
+        [
+          286,
+          53,
+          51
+        ],
+        [
+          83,
+          35,
+          37
+        ],
+        [
+          23,
+          33,
+          56
+        ],
+        [
+          288,
+          6,
+          47
+        ]
+      ],
+      [
+        "270 days",
+        [
+          266,
+          7,
+          17
+        ],
+        [
+          317,
+          37,
+          24
+        ],
+        [
+          287,
+          32,
+          43
+        ],
+        [
+          331,
+          55,
+          29
+        ],
+        [
+          51,
+          30,
+          6
+        ]
+      ],
+      [
+        "27 days",
+        [
+          26,
+          36,
+          44
+        ],
+        [
+          355,
+          45,
+          44
+        ],
+        [
+          352,
+          45,
+          16
+        ],
+        [
+          357,
+          11,
+          33
+        ],
+        [
+          329,
+          9,
+          1
+        ]
+      ],
+      [
+        "12 hours",
+        [
+          0,
+          29,
+          34
+        ],
+        [
+          6,
+          35,
+          17
+        ],
+        [
+          6,
+          31,
+          57
+        ],
+        [
+          6,
+          36,
+          53
+        ],
+        [
+          6,
+          5,
+          43
+        ]
+      ],
+      [
+        "epoch",
+        [
+          330,
+          45
+        ],
+        [
+          41,
+          22
+        ],
+        [
+          268,
+          49
+        ],
+        [
+          354,
+          15
+        ],
+        [
+          70,
+          37
+        ]
+      ]
+    ],
+    "almDurations": [
+      295650,
+      52560,
+      1825,
+      270,
+      27,
+      0.5
+    ],
+    "almPrintedTotals": [
+      [
+        30,
+        49
+      ],
+      [
+        236,
+        17
+      ],
+      [
+        316,
+        55
+      ],
+      [
+        25,
+        52
+      ],
+      [
+        205,
+        28
+      ]
+    ],
+    "text": {
+      "ht": {
+        "solarAnomaly": [
+          325,
+          20
+        ],
+        "solarEq": [
+          1,
+          19
+        ],
+        "lunarApoAddress": [
+          174,
+          22
+        ],
+        "doubleElongation": [
+          50,
+          22
+        ],
+        "trueAnomaly": [
+          323,
+          55
+        ],
+        "lunarEq": [
+          2,
+          56
+        ],
+        "solar": [
+          32,
+          9
+        ],
+        "lunar": [
+          238,
+          56
+        ]
+      },
+      "alm": {
+        "solarMean": [
+          30,
+          48
+        ],
+        "solarEq": [
+          1,
+          19
+        ],
+        "lunarMean": [
+          236,
+          16
+        ],
+        "doubleElongation": [
+          50,
+          58
+        ],
+        "lunarEq": [
+          2,
+          56
+        ],
+        "solar": [
+          32,
+          7
+        ],
+        "lunar": [
+          239,
+          12
+        ],
+        "latitudeArgument": [
+          28,
+          46
+        ]
+      }
+    },
+    "tableCorrection": {
+      "ht": {
+        "solarEq": [
+          1,
+          18,
+          20
+        ],
+        "c1": [
+          7,
+          17,
+          56
+        ],
+        "c4": [
+          0,
+          9
+        ],
+        "c2": [
+          2,
+          44
+        ],
+        "c3": [
+          1,
+          23
+        ]
+      },
+      "alm": {
+        "solarEq": [
+          1,
+          18,
+          24
+        ],
+        "c1": [
+          7,
+          22,
+          44
+        ],
+        "c4": [
+          0,
+          9,
+          19
+        ],
+        "c2": [
+          2,
+          42,
+          45
+        ],
+        "c3": [
+          1,
+          22,
+          21
+        ]
+      }
+    }
+  }
+}

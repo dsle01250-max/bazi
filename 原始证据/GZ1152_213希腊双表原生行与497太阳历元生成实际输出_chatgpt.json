@@ -1,0 +1,233 @@
+{
+  "year": 365.24666666666667,
+  "dailyRate": 0.9856352784419662,
+  "time497": {
+    "ht": {
+      "days": 299490.04117669753,
+      "mean": 215.6167924568872,
+      "k": 150.1167924568872,
+      "eq": -1.2338358649239876,
+      "true": 214.3829565919632,
+      "residualArcmin": 0.9773955177911375
+    },
+    "alm": {
+      "days": 454250.04117669753,
+      "mean": 215.61581746890442,
+      "k": 150.11581746890442,
+      "eq": -1.2338719390900144,
+      "true": 214.3819455298144,
+      "residualArcmin": 0.9167317888636717
+    },
+    "epochBridgeArcsec": -3.509956772768419,
+    "variants": [
+      {
+        "timeOffsetHours": -0.5,
+        "days": 299490.0203433642,
+        "mean": 215.59625838859938,
+        "k": 150.09625838859938,
+        "eq": -1.234595533160725,
+        "true": 214.36166285543868,
+        "residualArcmin": -0.30022867367961226
+      },
+      {
+        "timeOffsetHours": 0,
+        "days": 299490.04117669753,
+        "mean": 215.6167924568872,
+        "k": 150.1167924568872,
+        "eq": -1.2338358649239876,
+        "true": 214.3829565919632,
+        "residualArcmin": 0.9773955177911375
+      },
+      {
+        "timeOffsetHours": 0.5,
+        "days": 299490.06201003084,
+        "mean": 215.637326525175,
+        "k": 150.137326525175,
+        "eq": -1.2330760201598758,
+        "true": 214.40425050501517,
+        "residualArcmin": 2.255030300909766
+      }
+    ],
+    "noon": {
+      "days": 299490,
+      "mean": 215.57620725111337,
+      "k": 150.07620725111337,
+      "eq": -1.2353371646796318,
+      "true": 214.3408700864337,
+      "residualArcmin": -1.5477948139778164
+    }
+  },
+  "table": {
+    "htSumArcsec": [
+      1171200,
+      627660,
+      181320,
+      1139880
+    ],
+    "almSumArcsec": [
+      110356,
+      850640,
+      1140927,
+      93092,
+      739684
+    ],
+    "almSumRoundedArcsec": [
+      110340,
+      850620,
+      1140900,
+      93120,
+      739680
+    ],
+    "almPrintedTotalsArcsec": [
+      110940,
+      850620,
+      1140900,
+      93120,
+      739680
+    ],
+    "almPrintedResidualArcsec": [
+      -584,
+      20,
+      27,
+      -28,
+      4
+    ],
+    "solarRowAudit": [
+      {
+        "row": "810 years",
+        "days": 295650,
+        "printedArcsec": 587052,
+        "recomputedArcsec": 587052,
+        "differenceArcsec": -0.2569223309365043
+      },
+      {
+        "row": "144 years",
+        "days": 52560,
+        "printedArcsec": 1169365,
+        "recomputedArcsec": 1169965,
+        "differenceArcsec": -599.845675087181
+      },
+      {
+        "row": "5 years",
+        "days": 1825,
+        "printedArcsec": 1291624,
+        "recomputedArcsec": 1291624,
+        "differenceArcsec": 0.22063628221076215
+      },
+      {
+        "row": "270 days",
+        "days": 270,
+        "printedArcsec": 958037,
+        "recomputedArcsec": 958037,
+        "differenceArcsec": -0.49064559125326923
+      },
+      {
+        "row": "27 days",
+        "days": 27,
+        "printedArcsec": 95804,
+        "recomputedArcsec": 95804,
+        "differenceArcsec": 0.2509354407720821
+      },
+      {
+        "row": "12 hours",
+        "days": 0.5,
+        "printedArcsec": 1774,
+        "recomputedArcsec": 1774,
+        "differenceArcsec": -0.14350119536175043
+      }
+    ],
+    "anomalies": [
+      {
+        "row": "144 years",
+        "days": 52560,
+        "printedArcsec": 1169365,
+        "recomputedArcsec": 1169965,
+        "differenceArcsec": -599.845675087181
+      }
+    ],
+    "hypothesizedCorrection": {
+      "description": "144-year row +10 arcmin candidate, NOT editorial emendation",
+      "solarSumArcsec": 110956,
+      "rounded": 110940,
+      "matchesPrintedTotal": true
+    },
+    "htLunarMeanArcsec": 849660,
+    "htTextLunarMeanArcsec": 849600,
+    "almLunarMeanArcsec": 850640,
+    "htCorrections": {
+      "solar": 1.3055555555555556,
+      "lunar": 2.9408333333333334,
+      "c1": 7.2988888888888885
+    },
+    "almCorrections": {
+      "solar": 1.3066666666666666,
+      "lunar": 2.9256187500000004,
+      "c1": 7.378888888888889
+    },
+    "htAlphaFromRowsArcsec": 1166156,
+    "almAlphaFromRowsArcsec": 1167491,
+    "textOutputsArcsec": {
+      "htSolar": 115740,
+      "htLunar": 860160,
+      "almSolar": 115620,
+      "almLunar": 861120
+    },
+    "htVsAlmText": {
+      "solarArcmin": 2,
+      "lunarArcmin": -16
+    },
+    "htVsAlmRawMean": {
+      "solarArcmin": 10.733333333332666,
+      "lunarArcmin": -16.333333333334394,
+      "doubleElongationArcmin": -34.13333333333185
+    },
+    "geometry": {
+      "ht": {
+        "days": 195572.5,
+        "mean": 30.822159758099588,
+        "k": 325.3221597580996,
+        "eq": 1.3130653329823736,
+        "true": 32.13522509108196
+      },
+      "alm": {
+        "days": 350332.5,
+        "mean": 30.82118477014592,
+        "k": 325.3211847701459,
+        "eq": 1.3130981291470634,
+        "true": 32.134282899293
+      }
+    },
+    "dateBridgeDays": 154760,
+    "htSolarGeometricEquationFromTableArcmin": 78.76136743735913
+  },
+  "failedRuns": [
+    {
+      "almFiveTotals": false,
+      "observedSolarSumArcsec": 110356,
+      "printedTotalArcsec": 110940,
+      "reason": "printed rows differ from printed sum"
+    },
+    {
+      "almSolarAnomalyLocated": false,
+      "reason": "premature assumption 810-year row; actual row audit locates 144 years"
+    }
+  ],
+  "checks": {
+    "year": true,
+    "epochSeparation": true,
+    "htFourTotals": true,
+    "almFourNonSolarTotals": true,
+    "almSolarMismatchRetained": true,
+    "almSolarAnomalyLocated": true,
+    "candidateRestoresPrintedTotal": true,
+    "htTextSolar": true,
+    "htTextLunar": true,
+    "almTextSolar": true,
+    "almTextLunar": true,
+    "lunarDifference": true,
+    "solarDifference": true,
+    "solar497Within2": true,
+    "htLunarAddressDifference": true,
+    "solarEqGeomClose": true
+  }
+}
