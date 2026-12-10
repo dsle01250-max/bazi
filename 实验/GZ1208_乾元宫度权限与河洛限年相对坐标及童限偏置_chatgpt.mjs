@@ -1,0 +1,14 @@
+// GZ1208_乾元宫度权限与河洛限年相对坐标及童限偏置; run with node. Actual same V8 function used in chat.
+const result = (function run(){
+const names=["命","财","兄","田","子","奴","妻","疾","迁","禄","福","貌"],w=[30,10,10,9,9,9,22,14,16,30,22,20],mod=(x,n)=>((x%n)+n)%n;
+const rotations=[];for(let a=0;a<12;a++)for(const d of [1,-1]){let q=names.map((name,i)=>({name,i,b:mod(a+d*i,12),halfYears:w[i]})).filter(x=>x.b%3===0);rotations.push({a,d,absoluteCardinals:q.map(x=>x.name),halfYears:q.reduce((s,x)=>s+x.halfYears,0),sameRelativeCardinals:q.every(x=>x.i%3===0)})}
+const phases=[0,1,2].map(p=>w.reduce((s,x,i)=>s+(i%3===p?x:0),0));
+const cases=[{palace:"寅",palaceRuler:"木",mansion:"房",limitRuler:"日"},{palace:"寅",palaceRuler:"木",mansion:"心",limitRuler:"月"},{palace:"寅",palaceRuler:"木",mansion:"尾",limitRuler:"火"},{palace:"寅",palaceRuler:"木",mansion:"箕",limitRuler:"水"},{palace:"卯",palaceRuler:"火",mansion:"亢",limitRuler:"金"},{palace:"卯",palaceRuler:"火",mansion:"氐",limitRuler:"土"}];
+const element=["木","火","土","金","水"];function rel(r){let k=element.indexOf(r),m=element.indexOf("金");if(k<0)return "日月另类";if(k===m)return "同";if(mod(k+1,5)===m)return "主生金";if(mod(k+2,5)===m)return "主克金";if(mod(m+1,5)===k)return "金生主";return "金克主"}
+const roles=cases.map(c=>({...c, natalAuthority:c.palaceRuler,limitAuthority:c.limitRuler,natalMetal:rel(c.palaceRuler),limitMetal:rel(c.limitRuler)}));
+const examples=[{inputShichen:30,qianNominalDays:3600+30*10,expected:3900},{inputShichen:351,qianNominalDays:3600+351*10,expected:7110}];
+const commonInput={synthetic:true,sameBoundaryDays:5,alternativeBoundaryDays:20,ziPingAge:5/3,qianAgeIfSameBoundary:10+5/3,qianAgeIfDifferentBoundary:10+20/3,centeredDifferenceIfSame:0,centeredDifferenceIfDifferent:5};
+const checks={total:w.reduce((a,b)=>a+b,0)===201,phases:JSON.stringify(phases)==="[91,55,55]",rotations:rotations.length===24,cardinalAligned:rotations.filter(r=>r.sameRelativeCardinals).length===8,cardinalBudget:rotations.every(r=>r.halfYears===(r.sameRelativeCardinals?91:55)),eightComplement:rotations.filter(r=>!r.sameRelativeCardinals).every(r=>201-r.halfYears===146),roles:roles.every(c=>c.natalAuthority!==c.limitAuthority),tailExample:roles[2].natalMetal==="金克主"&&roles[2].limitMetal==="主克金",diExample:roles[5].natalMetal==="主克金"&&roles[5].limitMetal==="主生金",childCases:examples.every(x=>x.qianNominalDays===x.expected),commonInput:commonInput.centeredDifferenceIfDifferent===5};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify(checks));return {scope:"Original text conditional budget and role authorization, not empirical prediction or a complete historical chart. Assumed twelve equal symbolic addresses for the rotation test, both directions as controls. Nominal 360 day year/30 day month, not actual civil or solar year. Synthetic common boundary test only. No historical boundary equivalence assumed.",names,w,phases,rotations,roles,examples,commonInput,checks}
+})();
+console.log(JSON.stringify(result,null,2));
