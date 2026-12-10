@@ -1,0 +1,112 @@
+{
+  "head": "105d893445eb211b07dd98f2a2921a82aa63ac86",
+  "assets": [
+    {
+      "path": "备忘/增量备忘_20261125_P425_外星见伏与纬符号反证_chatgpt.md",
+      "sha": "abdf594fbbaa91847371849f8234aeae0472b7df"
+    },
+    {
+      "path": "实验/历推P469_金星留点定义与日度独立通道_chatgpt.py",
+      "sha": "d4d0594fdb4e17e01023bf4588015ce591e8dbe2"
+    },
+    {
+      "path": "研究整理/GZ523_每日直求等差恒等及火星迟段检验_chatgpt.md",
+      "sha": "7797ac88cbbde24b792ee877b61ebd133dc22538"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ancient-china-books.github.io/xintangshu/OEBPS/Text/4149.html",
+      "loc": "L94–97 900应见不见，902夕见及辰星弱光，904夕见；L112–117 755伏/768五星并出东方等候选"
+    },
+    {
+      "url": "https://ancient-china-books.github.io/xintangshu/OEBPS/Text/4143.html",
+      "loc": "L489 初见木14金11火土水17，伏减1"
+    },
+    {
+      "url": "https://ancient-china-books.github.io/xintangshu/OEBPS/Text/4146.html",
+      "loc": "L47–55 崇玄五星画度、辰星应见不见季节算子、893颁用；L374–432金水终率与画表；L468–485诸变常积日度"
+    },
+    {
+      "url": "https://www.chengxua.com/lishi/table_period_simp.html?period=tang5",
+      "loc": "900八月丙辰朔8/28、九月丙戌朔9/27，儒略历"
+    },
+    {
+      "url": "https://ctext.org/date.pl?entityid=104668&if=gb&year=3",
+      "loc": "八月壬申第17日、九月丁亥第2日"
+    },
+    {
+      "url": "https://ctext.org/date.pl?day=48&entityid=104668&if=en&month=9&year=3",
+      "loc": "九月丁亥9/28儒略历"
+    }
+  ],
+  "events": [
+    {
+      "date": [
+        900,
+        9,
+        13
+      ],
+      "gz": 8,
+      "role": "predicted_not_seen"
+    },
+    {
+      "date": [
+        900,
+        9,
+        28
+      ],
+      "gz": 23,
+      "role": "reported_seen"
+    }
+  ],
+  "site": {
+    "lon": 108.95,
+    "lat": 34.26,
+    "name": "长安条件地点"
+  },
+  "C": 365.25649671052633,
+  "thresholds": {
+    "venus": 11,
+    "mercury": 17
+  },
+  "chongxuan": {
+    "C": 365.2563881481482,
+    "venus": {
+      "evening": [
+        42,
+        53
+      ],
+      "morning": [
+        299,
+        288
+      ]
+    },
+    "mercury": {
+      "evening": [
+        17,
+        34
+      ],
+      "morning": [
+        69,
+        52
+      ]
+    }
+  },
+  "grid": [
+    -60,
+    35
+  ],
+  "sunAlt": [
+    -0.833,
+    -6,
+    -12
+  ],
+  "planetAlt": [
+    0,
+    3,
+    5,
+    10
+  ],
+  "scope": "900史例为崇玄时期预测/观测差，非大衍施行期盲验。黄经差/真实球面角距/地平高度/观测判词分层；没有恢复900崇玄定积输出，没有天气和观测时刻；长安条件位置，日落/暮光为几何太阳高度，使用地心赤道坐标与真恒星时近似，不含地形、消光、眼睛适应、折射及完整站心修正；现代阈值不反拟合古观测。"
+}
