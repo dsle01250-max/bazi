@@ -1,0 +1,12 @@
+function run(d){
+const rad=Math.PI/180,mod=(x,n)=>((x%n)+n)%n,wrap=x=>mod(x+180,360)-180;
+function F(l){const k=Math.floor(l/360),a=mod(l,360)*rad,e=24*rad,p=35*rad;return 360*k+mod(Math.atan2(Math.cos(e)*Math.sin(a),Math.cos(a))/rad,360)-Math.asin(Math.tan(p)*Math.tan(Math.asin(Math.sin(e)*Math.sin(a))))/rad}
+function trueInverse(x){let lo=-360,hi=1080;for(let k=0;k<55;k++){let m=(lo+hi)/2;if(F(m)<x)lo=m;else hi=m;}return (lo+hi)/2}
+function inverse(T,s,x,t,mode){let i=s,first=T[i]*(1800-x)/1800;if(mode==="floor")first=Math.floor(first);if(mode==="whole")first=T[i];if(t<first)return 30*i+x/60+30*t/T[i];t-=first;i++;while(t>=T[i%12]){t-=T[i%12];i++;}let v=30*t/T[i%12];return 30*i+(mode==="floor"?Math.floor(v*60)/60:v);}
+const out=[];for(const c of d.candidates){const half=d.raw.slice();half[4]=c.v;const T=half.concat(half.slice().reverse()),stats={};for(const mode of ["exact","floor","whole","restart"]){let errors=[],same=0,roundtrip=0;for(let s=0;s<12;s++)for(const x of [0,450,900,1350,1799])for(const t of [0,1,30,100,250,450,900,1350,1799,2700,3599,3600]){const target=trueInverse(F(s*30+x/60)+t/10);let y=inverse(T,s,x,t,mode);if(mode==="restart"&&t<T[s]*(1800-x)/1800)y-=x/60;let err=wrap(y-target);errors.push(err);same+=+(Math.floor(mod(y,360)/30)===Math.floor(mod(target,360)/30));if(t===0)roundtrip+=+(Math.abs(wrap(y-(s*30+x/60)))<1e-9);}
+stats[mode]={n:errors.length,mae:errors.reduce((a,b)=>a+Math.abs(b),0)/errors.length,max:Math.max(...errors.map(Math.abs)),same,roundtrip};}
+const boundary=[];for(let s=0;s<12;s++)for(const x of [450,900,1350,1799]){let t=T[s]*(1800-x)/1800;let before=inverse(T,s,x,t-1e-7,"exact"),at=inverse(T,s,x,t,"exact");boundary.push(Math.abs(at-before))}
+out.push({v:c.v,period:T.reduce((a,b)=>a+b,0),stats,boundaryMax:Math.max(...boundary)});}
+const checks=[out.length===4,out.every(x=>x.boundaryMax<1e-5),out.every(x=>x.stats.exact.roundtrip===60),out.every(x=>x.stats.restart.roundtrip<60),out.every(x=>x.stats.exact.mae<x.stats.whole.mae),out[0].stats.exact.mae>out[2].stats.exact.mae,out[3].period===3600,out.every(x=>x.stats.exact.n===720)];return {out,checks,passed:checks.filter(Boolean).length,failedAssertion:"exact beats whole for all four tables: false for 260; error cancellation, preserve negative result"}}
+import {readFileSync} from 'node:fs';
+const d=JSON.parse(readFileSync(new URL('../原始证据/GZ1126_九执六段升时配对不变量与第五段留出实际输出_chatgpt.json',import.meta.url),'utf8'));console.log(JSON.stringify(run(d),null,2));

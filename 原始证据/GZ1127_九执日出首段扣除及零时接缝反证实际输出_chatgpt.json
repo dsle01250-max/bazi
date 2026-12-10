@@ -1,0 +1,156 @@
+{
+  "out": [
+    {
+      "v": 260,
+      "period": 3378,
+      "stats": {
+        "exact": {
+          "n": 720,
+          "mae": 8.309308039547732,
+          "max": 35.07619396560631,
+          "same": 504,
+          "roundtrip": 60
+        },
+        "floor": {
+          "n": 720,
+          "mae": 8.313693015658062,
+          "max": 35.10043638984871,
+          "same": 492,
+          "roundtrip": 48
+        },
+        "whole": {
+          "n": 720,
+          "mae": 7.868452779550599,
+          "max": 54.008513010893296,
+          "same": 563,
+          "roundtrip": 60
+        },
+        "restart": {
+          "n": 720,
+          "mae": 11.367387304459518,
+          "max": 35.07619396560631,
+          "same": 504,
+          "roundtrip": 12
+        }
+      },
+      "boundaryMax": 1.515151737407905e-8
+    },
+    {
+      "v": 360,
+      "period": 3578,
+      "stats": {
+        "exact": {
+          "n": 720,
+          "mae": 1.0291646669731331,
+          "max": 5.90975394359657,
+          "same": 651,
+          "roundtrip": 60
+        },
+        "floor": {
+          "n": 720,
+          "mae": 1.033389185142089,
+          "max": 5.904006817159825,
+          "same": 639,
+          "roundtrip": 48
+        },
+        "whole": {
+          "n": 720,
+          "mae": 8.88386189294401,
+          "max": 54.20600849568655,
+          "same": 566,
+          "roundtrip": 60
+        },
+        "restart": {
+          "n": 720,
+          "mae": 4.1575533957594075,
+          "max": 29.98333333333335,
+          "same": 651,
+          "roundtrip": 12
+        }
+      },
+      "boundaryMax": 1.515151737407905e-8
+    },
+    {
+      "v": 366,
+      "period": 3590,
+      "stats": {
+        "exact": {
+          "n": 720,
+          "mae": 0.6446281772181481,
+          "max": 4.3580298056656375,
+          "same": 657,
+          "roundtrip": 60
+        },
+        "floor": {
+          "n": 720,
+          "mae": 0.6489973110330803,
+          "max": 4.3540068171598705,
+          "same": 643,
+          "roundtrip": 48
+        },
+        "whole": {
+          "n": 720,
+          "mae": 9.127523399198312,
+          "max": 55.11509940477748,
+          "same": 566,
+          "roundtrip": 60
+        },
+        "restart": {
+          "n": 720,
+          "mae": 3.7771380353304576,
+          "max": 29.98333333333335,
+          "same": 657,
+          "roundtrip": 12
+        }
+      },
+      "boundaryMax": 1.515151737407905e-8
+    },
+    {
+      "v": 371,
+      "period": 3600,
+      "stats": {
+        "exact": {
+          "n": 720,
+          "mae": 0.3815711931910886,
+          "max": 3.0649263573898224,
+          "same": 705,
+          "roundtrip": 60
+        },
+        "floor": {
+          "n": 720,
+          "mae": 0.3852217342092423,
+          "max": 3.0706734838265675,
+          "same": 679,
+          "roundtrip": 48
+        },
+        "whole": {
+          "n": 720,
+          "mae": 9.343611800439835,
+          "max": 55.87267516235323,
+          "same": 521,
+          "roundtrip": 60
+        },
+        "restart": {
+          "n": 720,
+          "mae": 3.5158882551741195,
+          "max": 29.98333333333335,
+          "same": 705,
+          "roundtrip": 12
+        }
+      },
+      "boundaryMax": 1.515151737407905e-8
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+  ],
+  "passed": 7,
+  "failedAssertion": "exact beats whole for all four tables: false for 260; error cancellation, preserve negative result"
+}
