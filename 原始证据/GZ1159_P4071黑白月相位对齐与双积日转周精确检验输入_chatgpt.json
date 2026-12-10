@@ -1,0 +1,199 @@
+{
+  "head": "9419243b72f6a32e4be616bb3eb46c1a0decd2ae",
+  "assets": [
+    {
+      "path": "原始证据/GZ583_敦煌P4071原叶核字与位置字段分层_chatgpt.json",
+      "sha": "4ec5c7b536a576f01f7fa277e2c361e5da1be799"
+    },
+    {
+      "path": "原始证据/GZ1146_P4071共同输入命宫下游三方主与行年联合辨识输入_chatgpt.json",
+      "sha": "7ae783746cb26d274c98e0644c673ab7b672fef2"
+    },
+    {
+      "path": "原始证据/GZ1147_太阴约法同卷分宫歌与宿数角色判别实际输出_chatgpt.json",
+      "sha": "3bccbecec19820b6c5c45ef0c5d5ca97b6425812"
+    },
+    {
+      "path": "凭证/历推J84_P4071_930真实行星与宫位_昼48刻_近点月225负控_chatgpt.md",
+      "sha": "cd125805031b75d191ef027077c3c3fbd586adab"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.researchgate.net/publication/398421805_dunhuangyishukaibaoqinianxingmingshuP4071xintanA_New_Exploration_into_Dunhuang_Manuscript_P4071_a_Horoscope_Text_Dating_to_the_Seventh_Year_of_the_Kaibao_Era",
+      "loc": "HTML L246–272,301–336; 葛业静2025 p101, 225转周及九月黑月9候选; not screenshot or original leaf"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/K0056/chapter/1kksgbomhn4lm",
+      "loc": "卷42 L68–95, ninth and tenth black/white, not facsimile"
+    },
+    {
+      "url": "https://www.mdpi.com/2077-1444/15/8/968",
+      "loc": "search snippet defines white waxing black waning; independent of P4071, not full article reading"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh/舊唐書/卷34",
+      "loc": "L218–242 转终分6701279, 转秒法80, 27日余1685秒79, 步月离；通法3040 from stored/existing text search"
+    }
+  ],
+  "scope": "P4071 stored leaf and stored J37 modern comparison; no new ancient ephemeris. Direct calendar labels vs physical phase-controlled lookup; exact Dayan period diagnostic, not asserted native P4071 algorithm.",
+  "fields": {
+    "dateTokens": [
+      "庚寅",
+      "丙戌月",
+      "己巳日",
+      "申時"
+    ],
+    "dayLabel": "積日",
+    "dayCount": 22073,
+    "secondLabel": "實□日",
+    "secondCount": 15873,
+    "daylight": 48,
+    "night": 52,
+    "moonLodge": "翼",
+    "moonPalace": "雙女"
+  },
+  "physical": [
+    {
+      "body": "月",
+      "longitude": 295.215085,
+      "label": "摩",
+      "printed": "室女（翼宿）",
+      "source": "J37 stored modern comparison; not native input"
+    },
+    {
+      "body": "日",
+      "longitude": 194.716194,
+      "label": "秤",
+      "printed": "天秤（角8度）",
+      "source": "J37 stored modern comparison; not native input"
+    }
+  ],
+  "map": {
+    "角": "秤",
+    "亢": "秤",
+    "氐": "蝎",
+    "房": "蝎",
+    "心": "蝎",
+    "尾": "弓",
+    "箕": "弓",
+    "斗": "摩",
+    "牛": "摩",
+    "女": "瓶",
+    "虚": "瓶",
+    "危": "瓶",
+    "室": "鱼",
+    "壁": "鱼",
+    "奎": "羊",
+    "娄": "羊",
+    "胃": "牛",
+    "昴": "牛",
+    "毕": "牛",
+    "觜": "婬",
+    "参": "婬",
+    "井": "蟹",
+    "鬼": "蟹",
+    "柳": "狮",
+    "星": "狮",
+    "张": "狮",
+    "翼": "女",
+    "轸": "女"
+  },
+  "month": 9,
+  "day": 9,
+  "dayan": {
+    "numer": 6701279,
+    "denom": 243200,
+    "integerDay": 27,
+    "remainder": 1685,
+    "seconds": 79
+  },
+  "candidateCycles": 225,
+  "table": {
+    "9": {
+      "black": [
+        "毕",
+        "觜",
+        "参",
+        "井",
+        "鬼",
+        "柳",
+        "星",
+        "张",
+        "翼",
+        "轸",
+        "角",
+        "亢",
+        "氐",
+        "房",
+        "心"
+      ],
+      "white": [
+        "尾",
+        "箕",
+        "斗",
+        "牛",
+        "女",
+        "虚",
+        "危",
+        "室",
+        "壁",
+        "奎",
+        "娄",
+        "胃",
+        "昴",
+        "毕",
+        "觜"
+      ]
+    },
+    "10": {
+      "black": [
+        "参",
+        "井",
+        "鬼",
+        "柳",
+        "星",
+        "张",
+        "翼",
+        "轸",
+        "角",
+        "亢",
+        "氐",
+        "房",
+        "心",
+        "尾",
+        "箕"
+      ],
+      "white": [
+        "斗",
+        "牛",
+        "女虚",
+        "危",
+        "室",
+        "壁",
+        "奎",
+        "娄",
+        "胃",
+        "昴",
+        "毕",
+        "觜",
+        "参",
+        "井",
+        "鬼"
+      ]
+    }
+  },
+  "sameFrameNativeMoon": "BLOCKED",
+  "fate": [
+    "命宮曰",
+    "房宿",
+    "天蝎宮"
+  ],
+  "body": {
+    "value": {
+      "branch": "酉",
+      "conditionalZodiac": "金牛"
+    },
+    "role": "CONDITIONAL_SECONDARY_INTERPRETATION"
+  }
+}

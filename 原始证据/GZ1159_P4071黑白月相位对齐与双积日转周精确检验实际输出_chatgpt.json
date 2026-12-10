@@ -1,0 +1,99 @@
+{
+  "phase": {
+    "sun": 194.716194,
+    "moon": 295.215085,
+    "E": 100.49889099999996,
+    "tithi": 9,
+    "half": "white",
+    "day": 9,
+    "illumination": 0.5911082469348079,
+    "black9Range": [
+      276,
+      288
+    ],
+    "direct": {
+      "month": 9,
+      "half": "black",
+      "day": 9,
+      "lodge": "翼",
+      "palace": "女",
+      "hit": true
+    },
+    "civilWhite": {
+      "month": 9,
+      "half": "white",
+      "day": 9,
+      "lodge": "壁",
+      "palace": "鱼",
+      "hit": false
+    },
+    "phase": {
+      "month": 9,
+      "half": "white",
+      "day": 9,
+      "lodge": "壁",
+      "palace": "鱼",
+      "hit": false
+    },
+    "monthShift": {
+      "month": 10,
+      "half": "white",
+      "day": 9,
+      "lodge": "胃",
+      "palace": "牛",
+      "hit": false
+    }
+  },
+  "counts": {
+    "D": 6200,
+    "T": 27.55460115131579,
+    "N": 225,
+    "periodProduct": 6199.7852590460525,
+    "diffNumer": 52225,
+    "delta": 0.21474095394736842,
+    "angular": 2.8055838295943207,
+    "phaseA": 1.7644777960521942,
+    "phaseB": 1.5497368421049487,
+    "resid": 0.21474095394724557,
+    "integerPeriod": 27.555555555555557,
+    "interval": [
+      27.551111111111112,
+      27.56
+    ],
+    "neighbors": [
+      {
+        "n": 224,
+        "period": 27.678571428571427,
+        "delta": 27.769342105262695
+      },
+      {
+        "n": 225,
+        "period": 27.555555555555557,
+        "delta": 0.21474095394751203
+      },
+      {
+        "n": 226,
+        "period": 27.43362831858407,
+        "delta": -27.33986019736858
+      }
+    ],
+    "roundCompatible": true,
+    "scope": "integer recorded values may each be quantized; exact period identity fails, role and rounding unknown"
+  },
+  "checks": {
+    "phaseWaxing": true,
+    "tithi9": true,
+    "black9Hits": true,
+    "white9Fails": true,
+    "phaseSameWhite": true,
+    "monthShiftFails": true,
+    "periodEquivalent": true,
+    "cycleNearest": true,
+    "notExact": true,
+    "roundedCompatible": true,
+    "phaseResid": true,
+    "neighborDiscriminates": true,
+    "unknownNative": true,
+    "bodyConditional": true
+  }
+}
