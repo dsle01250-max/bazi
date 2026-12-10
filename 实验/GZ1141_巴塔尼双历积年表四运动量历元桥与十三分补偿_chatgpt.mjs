@@ -1,0 +1,10 @@
+export function experiment(rows){
+ const C=1296000,wrap=x=>((x+C/2)%C+C)%C-C/2,prior=rows[0].find(x=>x.table==="days"&&x.arg==="30").vals.map((v,i)=>(v+[0,C,C,0][i])/30),epochs=rows.map(r=>r[0]);
+ const fits=rows.map((r,j)=>{let c=r.filter(x=>x.table==="collected"),a=c[1],b=c.at(-1),step=[10631,7305][j],span=(c.length-2)*step;let rate=a.vals.map((v,i)=>{let diff=b.vals[i]-v;return (diff+C*Math.round((span*prior[i]-diff)/C))/span});const held=c.slice(2,-1).map((r,k)=>({...r,errors:r.vals.map((v,i)=>wrap(v-a.vals[i]-rate[i]*(k+1)*step))}));return {span,rate,train:[a.arg,b.arg],held,heldMax:rate.map((v,i)=>Math.max(...held.map(r=>Math.abs(r.errors[i])))),epochs:[865,866,867,868].map(n=>({n,errors:epochs[0].vals.map((v,i)=>wrap(v-epochs[1].vals[i]-n*rate[i]))})),moonCorrection:rate[1]/60*235/21600,minutes13:13*21600/(rate[1]/60)/15}});
+ const short=rows.map(r=>r.filter(x=>["days","hours"].includes(x.table)).map(x=>({...x,errors:x.vals.map((v,i)=>wrap(v-fits[0].rate[i]*+x.arg/(x.table==="hours"?24:1)))})));
+ const checks={twoTables:rows.length===2,short54:short.every(r=>r.length===54),held60:fits.reduce((s,x)=>s+x.held.length,0)===60,epoch866:fits.every(x=>x.epochs.find(z=>z.n===866).errors.every(v=>Math.abs(v)<3)),neighborFails:fits.every(x=>x.epochs.filter(z=>z.n!==866).every(z=>Math.abs(z.errors[1])>47000)),ratesAgree:fits[0].rate.every((v,i)=>Math.abs(v-fits[1].rate[i])<.00004),moonHoldout:fits.every(x=>x.heldMax[1]<1),nodeException:fits[1].held.filter(r=>Math.abs(r.errors[3])>3).length===1,not13:fits.every(x=>Math.abs(x.moonCorrection-13)>4)};
+ return {prior,epochs,fits,short,checks};
+}
+import {readFileSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){let d=JSON.parse(readFileSync(new URL('../原始证据/GZ1141_巴塔尼双历积年表四运动量历元桥与十三分补偿输入_chatgpt.json',import.meta.url),'utf8'));let r=experiment(d.rows);console.log(JSON.stringify(r,null,2));if(!Object.values(r.checks).every(Boolean))process.exitCode=1;}
