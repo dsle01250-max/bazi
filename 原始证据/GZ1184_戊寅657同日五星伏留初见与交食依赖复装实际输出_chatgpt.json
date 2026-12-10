@@ -1,0 +1,116 @@
+{
+  "sourcePath": "原始证据/GZ1182_戊寅657辰星晨夕平见定见及初见连续宿度复装实际输出_chatgpt.json",
+  "sourceBlob": "1c1cd0c9d32ededc2c8ea5a86505b9291b02c2e5",
+  "scope": "conditional Wuyin continuous event model; floor elapsed days for seasonal per-day corrections, inclusive counting unresolved; Mars/Venus visibility bounds not full daily ephemerides; no original mansion labels or modern inputs",
+  "mean": [
+    {
+      "name": "木",
+      "P": "3775023",
+      "period": 398.8823964497041,
+      "next": 37.72886728655959,
+      "prev": -361.1535291631445
+    },
+    {
+      "name": "火",
+      "P": "7381223",
+      "period": 779.9263524936601,
+      "next": 186.6774091293322,
+      "prev": -593.2489433643279
+    },
+    {
+      "name": "土",
+      "P": "3578246",
+      "period": 378.09023668639054,
+      "next": 295.19706255283177,
+      "prev": -82.89317413355874
+    },
+    {
+      "name": "金",
+      "P": "5526200",
+      "period": 583.9180050718512,
+      "next": 489.26193998309384,
+      "prev": -94.6560650887574
+    },
+    {
+      "name": "水",
+      "P": "1096683",
+      "period": 115.87943786982248,
+      "next": 99.25549450549451,
+      "prev": -16.623943364327978
+    }
+  ],
+  "target": 161.134932375317,
+  "rows": [
+    {
+      "name": "木",
+      "mean": 37.72886728655959,
+      "corrected": 36.29247675401522,
+      "age": 124.84245562130178,
+      "state": "first hold",
+      "phase": 2.3100697379543536,
+      "delta": 19.309171597633135
+    },
+    {
+      "name": "火",
+      "mean": -593.2489433643279,
+      "corrected": -564.5625528317836,
+      "age": 725.6974852071006,
+      "state": "hidden (conditional upper-bound)",
+      "phase": null,
+      "maxVisible": 669.9263524936603,
+      "nextMean": 186.6774091293322,
+      "nextCorrected": 199.92445054945054,
+      "nextGap": 38.78951817413356
+    },
+    {
+      "name": "土",
+      "mean": -82.89317413355874,
+      "corrected": -78.53962383770076,
+      "age": 239.67455621301775,
+      "state": "second hold",
+      "phase": 231.7331994928149,
+      "delta": 1.301775147928994
+    },
+    {
+      "name": "金",
+      "mean": -94.6560650887574,
+      "corrected": -97.6560650887574,
+      "age": 258.7909974640744,
+      "state": "morning hidden (conditional upper-bound)",
+      "phase": null,
+      "maxVisible": 250,
+      "nextMean": 233.26193998309384,
+      "nextCorrected": 240.65838968723585,
+      "nextGap": 79.52345731191885
+    },
+    {
+      "name": "水",
+      "mean": 163.134932375317,
+      "corrected": 161.134932375317,
+      "age": 0,
+      "state": "evening initial",
+      "phase": 138.84335376162298
+    }
+  ],
+  "check": {
+    "woodFirstHold": true,
+    "earthSecondHold": true,
+    "woodRate": true,
+    "earthRate": true,
+    "earthRetro": true,
+    "marsPriorSeason": true,
+    "marsCorrectedSeason": true,
+    "marsBound": true,
+    "venusBound": true,
+    "venusPrevSeason": true,
+    "venusNextEveningSeason": true,
+    "marsBelow40": true,
+    "venusAbove22": true,
+    "waterReuse": true
+  },
+  "gate": {
+    "mars40": false,
+    "venusMorningHidden22": true,
+    "scope": "date-only conditional input predicate; not eclipse claim or completed eclipse algorithm"
+  }
+}
