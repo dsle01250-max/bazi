@@ -1,0 +1,1220 @@
+{
+  "source": "原始证据/GZ1198_七曜友敌宫位生成与迟疾因果方向分离实际输出_chatgpt.json",
+  "sourceBlob": "bb829c19f0f4642301c251704933150a1f513e2b",
+  "scope": "fixed physical planet identities; induced graph not whole seven-planet system; Chinese abstract relation/season role only, no quantified efficacy; Indian Satya main variant from GZ1198; synthetic independent context not historical ephemeris",
+  "p": [
+    "木",
+    "火",
+    "土",
+    "金",
+    "水"
+  ],
+  "N": [
+    [
+      null,
+      1,
+      0,
+      -1,
+      -1
+    ],
+    [
+      1,
+      null,
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      -1,
+      null,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      null,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      null
+    ]
+  ],
+  "rows": [
+    {
+      "a": "木",
+      "b": "火",
+      "offset": 1,
+      "role": "相",
+      "N": 1
+    },
+    {
+      "a": "木",
+      "b": "土",
+      "offset": 2,
+      "role": "死",
+      "N": 0
+    },
+    {
+      "a": "木",
+      "b": "金",
+      "offset": 3,
+      "role": "囚",
+      "N": -1
+    },
+    {
+      "a": "木",
+      "b": "水",
+      "offset": 4,
+      "role": "休",
+      "N": -1
+    },
+    {
+      "a": "火",
+      "b": "木",
+      "offset": 4,
+      "role": "休",
+      "N": 1
+    },
+    {
+      "a": "火",
+      "b": "土",
+      "offset": 1,
+      "role": "相",
+      "N": 0
+    },
+    {
+      "a": "火",
+      "b": "金",
+      "offset": 2,
+      "role": "死",
+      "N": 0
+    },
+    {
+      "a": "火",
+      "b": "水",
+      "offset": 3,
+      "role": "囚",
+      "N": -1
+    },
+    {
+      "a": "土",
+      "b": "木",
+      "offset": 3,
+      "role": "囚",
+      "N": 0
+    },
+    {
+      "a": "土",
+      "b": "火",
+      "offset": 4,
+      "role": "休",
+      "N": -1
+    },
+    {
+      "a": "土",
+      "b": "金",
+      "offset": 1,
+      "role": "相",
+      "N": 1
+    },
+    {
+      "a": "土",
+      "b": "水",
+      "offset": 2,
+      "role": "死",
+      "N": 1
+    },
+    {
+      "a": "金",
+      "b": "木",
+      "offset": 2,
+      "role": "死",
+      "N": 0
+    },
+    {
+      "a": "金",
+      "b": "火",
+      "offset": 3,
+      "role": "囚",
+      "N": 0
+    },
+    {
+      "a": "金",
+      "b": "土",
+      "offset": 4,
+      "role": "休",
+      "N": 1
+    },
+    {
+      "a": "金",
+      "b": "水",
+      "offset": 1,
+      "role": "相",
+      "N": 1
+    },
+    {
+      "a": "水",
+      "b": "木",
+      "offset": 1,
+      "role": "相",
+      "N": 0
+    },
+    {
+      "a": "水",
+      "b": "火",
+      "offset": 2,
+      "role": "死",
+      "N": 0
+    },
+    {
+      "a": "水",
+      "b": "土",
+      "offset": 3,
+      "role": "囚",
+      "N": 0
+    },
+    {
+      "a": "水",
+      "b": "金",
+      "offset": 4,
+      "role": "休",
+      "N": 1
+    }
+  ],
+  "groups": [
+    {
+      "d": 1,
+      "role": "相",
+      "counts": {
+        "0": 2,
+        "1": 3,
+        "-1": 0
+      }
+    },
+    {
+      "d": 2,
+      "role": "死",
+      "counts": {
+        "0": 4,
+        "1": 1,
+        "-1": 0
+      }
+    },
+    {
+      "d": 3,
+      "role": "囚",
+      "counts": {
+        "0": 3,
+        "1": 0,
+        "-1": 2
+      }
+    },
+    {
+      "d": 4,
+      "role": "休",
+      "counts": {
+        "0": 0,
+        "1": 3,
+        "-1": 2
+      }
+    }
+  ],
+  "pair": [
+    {
+      "a": "木",
+      "b": "火",
+      "ab": 1,
+      "ba": 1
+    },
+    {
+      "a": "木",
+      "b": "土",
+      "ab": 0,
+      "ba": 0
+    },
+    {
+      "a": "木",
+      "b": "金",
+      "ab": -1,
+      "ba": 0
+    },
+    {
+      "a": "木",
+      "b": "水",
+      "ab": -1,
+      "ba": 0
+    },
+    {
+      "a": "火",
+      "b": "土",
+      "ab": 0,
+      "ba": -1
+    },
+    {
+      "a": "火",
+      "b": "金",
+      "ab": 0,
+      "ba": 0
+    },
+    {
+      "a": "火",
+      "b": "水",
+      "ab": -1,
+      "ba": 0
+    },
+    {
+      "a": "土",
+      "b": "金",
+      "ab": 1,
+      "ba": 1
+    },
+    {
+      "a": "土",
+      "b": "水",
+      "ab": 1,
+      "ba": 0
+    },
+    {
+      "a": "金",
+      "b": "水",
+      "ab": 1,
+      "ba": 1
+    }
+  ],
+  "support": [
+    {
+      "a": "木",
+      "n": 1,
+      "z": 1,
+      "e": 2
+    },
+    {
+      "a": "火",
+      "n": 1,
+      "z": 2,
+      "e": 1
+    },
+    {
+      "a": "土",
+      "n": 2,
+      "z": 1,
+      "e": 1
+    },
+    {
+      "a": "金",
+      "n": 2,
+      "z": 2,
+      "e": 0
+    },
+    {
+      "a": "水",
+      "n": 1,
+      "z": 3,
+      "e": 0
+    }
+  ],
+  "hist": {
+    "0": 66,
+    "1": 54,
+    "2": 42,
+    "-2": 24,
+    "-1": 54
+  },
+  "bestRoleMap": 13,
+  "china": [
+    [
+      "旺",
+      "相",
+      "死",
+      "囚",
+      "休"
+    ],
+    [
+      "休",
+      "旺",
+      "相",
+      "死",
+      "囚"
+    ],
+    [
+      "囚",
+      "休",
+      "旺",
+      "相",
+      "死"
+    ],
+    [
+      "死",
+      "囚",
+      "休",
+      "旺",
+      "相"
+    ],
+    [
+      "相",
+      "死",
+      "囚",
+      "休",
+      "旺"
+    ]
+  ],
+  "states": [
+    {
+      "a": "木",
+      "b": "火",
+      "season": "木",
+      "relation": "相",
+      "state": "相",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "木",
+      "b": "火",
+      "season": "火",
+      "relation": "相",
+      "state": "旺",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "木",
+      "b": "火",
+      "season": "土",
+      "relation": "相",
+      "state": "休",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "木",
+      "b": "火",
+      "season": "金",
+      "relation": "相",
+      "state": "囚",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "木",
+      "b": "火",
+      "season": "水",
+      "relation": "相",
+      "state": "死",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "木",
+      "b": "土",
+      "season": "木",
+      "relation": "死",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "木",
+      "b": "土",
+      "season": "火",
+      "relation": "死",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "木",
+      "b": "土",
+      "season": "土",
+      "relation": "死",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "木",
+      "b": "土",
+      "season": "金",
+      "relation": "死",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "木",
+      "b": "土",
+      "season": "水",
+      "relation": "死",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "木",
+      "b": "金",
+      "season": "木",
+      "relation": "囚",
+      "state": "囚",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "金",
+      "season": "火",
+      "relation": "囚",
+      "state": "死",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "金",
+      "season": "土",
+      "relation": "囚",
+      "state": "相",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "金",
+      "season": "金",
+      "relation": "囚",
+      "state": "旺",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "金",
+      "season": "水",
+      "relation": "囚",
+      "state": "休",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "水",
+      "season": "木",
+      "relation": "休",
+      "state": "休",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "水",
+      "season": "火",
+      "relation": "休",
+      "state": "囚",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "水",
+      "season": "土",
+      "relation": "休",
+      "state": "死",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "水",
+      "season": "金",
+      "relation": "休",
+      "state": "相",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "木",
+      "b": "水",
+      "season": "水",
+      "relation": "休",
+      "state": "旺",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "火",
+      "b": "木",
+      "season": "木",
+      "relation": "休",
+      "state": "旺",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "火",
+      "b": "木",
+      "season": "火",
+      "relation": "休",
+      "state": "休",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "火",
+      "b": "木",
+      "season": "土",
+      "relation": "休",
+      "state": "囚",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "火",
+      "b": "木",
+      "season": "金",
+      "relation": "休",
+      "state": "死",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "火",
+      "b": "木",
+      "season": "水",
+      "relation": "休",
+      "state": "相",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "火",
+      "b": "土",
+      "season": "木",
+      "relation": "相",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "土",
+      "season": "火",
+      "relation": "相",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "土",
+      "season": "土",
+      "relation": "相",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "土",
+      "season": "金",
+      "relation": "相",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "土",
+      "season": "水",
+      "relation": "相",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "金",
+      "season": "木",
+      "relation": "死",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "金",
+      "season": "火",
+      "relation": "死",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "金",
+      "season": "土",
+      "relation": "死",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "金",
+      "season": "金",
+      "relation": "死",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "金",
+      "season": "水",
+      "relation": "死",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "火",
+      "b": "水",
+      "season": "木",
+      "relation": "囚",
+      "state": "休",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "火",
+      "b": "水",
+      "season": "火",
+      "relation": "囚",
+      "state": "囚",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "火",
+      "b": "水",
+      "season": "土",
+      "relation": "囚",
+      "state": "死",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "火",
+      "b": "水",
+      "season": "金",
+      "relation": "囚",
+      "state": "相",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "火",
+      "b": "水",
+      "season": "水",
+      "relation": "囚",
+      "state": "旺",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "土",
+      "b": "木",
+      "season": "木",
+      "relation": "囚",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "土",
+      "b": "木",
+      "season": "火",
+      "relation": "囚",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "土",
+      "b": "木",
+      "season": "土",
+      "relation": "囚",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "土",
+      "b": "木",
+      "season": "金",
+      "relation": "囚",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "土",
+      "b": "木",
+      "season": "水",
+      "relation": "囚",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "土",
+      "b": "火",
+      "season": "木",
+      "relation": "休",
+      "state": "相",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "土",
+      "b": "火",
+      "season": "火",
+      "relation": "休",
+      "state": "旺",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "土",
+      "b": "火",
+      "season": "土",
+      "relation": "休",
+      "state": "休",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "土",
+      "b": "火",
+      "season": "金",
+      "relation": "休",
+      "state": "囚",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "土",
+      "b": "火",
+      "season": "水",
+      "relation": "休",
+      "state": "死",
+      "indianFixedRelativeHouse": 0
+    },
+    {
+      "a": "土",
+      "b": "金",
+      "season": "木",
+      "relation": "相",
+      "state": "囚",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "金",
+      "season": "火",
+      "relation": "相",
+      "state": "死",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "金",
+      "season": "土",
+      "relation": "相",
+      "state": "相",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "金",
+      "season": "金",
+      "relation": "相",
+      "state": "旺",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "金",
+      "season": "水",
+      "relation": "相",
+      "state": "休",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "水",
+      "season": "木",
+      "relation": "死",
+      "state": "休",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "水",
+      "season": "火",
+      "relation": "死",
+      "state": "囚",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "水",
+      "season": "土",
+      "relation": "死",
+      "state": "死",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "水",
+      "season": "金",
+      "relation": "死",
+      "state": "相",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "土",
+      "b": "水",
+      "season": "水",
+      "relation": "死",
+      "state": "旺",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "木",
+      "season": "木",
+      "relation": "死",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "木",
+      "season": "火",
+      "relation": "死",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "木",
+      "season": "土",
+      "relation": "死",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "木",
+      "season": "金",
+      "relation": "死",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "木",
+      "season": "水",
+      "relation": "死",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "火",
+      "season": "木",
+      "relation": "囚",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "火",
+      "season": "火",
+      "relation": "囚",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "火",
+      "season": "土",
+      "relation": "囚",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "火",
+      "season": "金",
+      "relation": "囚",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "火",
+      "season": "水",
+      "relation": "囚",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "金",
+      "b": "土",
+      "season": "木",
+      "relation": "休",
+      "state": "死",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "土",
+      "season": "火",
+      "relation": "休",
+      "state": "相",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "土",
+      "season": "土",
+      "relation": "休",
+      "state": "旺",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "土",
+      "season": "金",
+      "relation": "休",
+      "state": "休",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "土",
+      "season": "水",
+      "relation": "休",
+      "state": "囚",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "水",
+      "season": "木",
+      "relation": "相",
+      "state": "休",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "水",
+      "season": "火",
+      "relation": "相",
+      "state": "囚",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "水",
+      "season": "土",
+      "relation": "相",
+      "state": "死",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "水",
+      "season": "金",
+      "relation": "相",
+      "state": "相",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "金",
+      "b": "水",
+      "season": "水",
+      "relation": "相",
+      "state": "旺",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "水",
+      "b": "木",
+      "season": "木",
+      "relation": "相",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "木",
+      "season": "火",
+      "relation": "相",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "木",
+      "season": "土",
+      "relation": "相",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "木",
+      "season": "金",
+      "relation": "相",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "木",
+      "season": "水",
+      "relation": "相",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "火",
+      "season": "木",
+      "relation": "死",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "火",
+      "season": "火",
+      "relation": "死",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "火",
+      "season": "土",
+      "relation": "死",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "火",
+      "season": "金",
+      "relation": "死",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "火",
+      "season": "水",
+      "relation": "死",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "土",
+      "season": "木",
+      "relation": "囚",
+      "state": "死",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "土",
+      "season": "火",
+      "relation": "囚",
+      "state": "相",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "土",
+      "season": "土",
+      "relation": "囚",
+      "state": "旺",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "土",
+      "season": "金",
+      "relation": "囚",
+      "state": "休",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "土",
+      "season": "水",
+      "relation": "囚",
+      "state": "囚",
+      "indianFixedRelativeHouse": 1
+    },
+    {
+      "a": "水",
+      "b": "金",
+      "season": "木",
+      "relation": "休",
+      "state": "囚",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "水",
+      "b": "金",
+      "season": "火",
+      "relation": "休",
+      "state": "死",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "水",
+      "b": "金",
+      "season": "土",
+      "relation": "休",
+      "state": "相",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "水",
+      "b": "金",
+      "season": "金",
+      "relation": "休",
+      "state": "旺",
+      "indianFixedRelativeHouse": 2
+    },
+    {
+      "a": "水",
+      "b": "金",
+      "season": "水",
+      "relation": "休",
+      "state": "休",
+      "indianFixedRelativeHouse": 2
+    }
+  ],
+  "rescue": [
+    {
+      "victim": "木",
+      "attacker": "金",
+      "child": "火",
+      "childRestrainsAttacker": true,
+      "indianChildToAttacker": 0
+    },
+    {
+      "victim": "火",
+      "attacker": "水",
+      "child": "土",
+      "childRestrainsAttacker": true,
+      "indianChildToAttacker": 1
+    },
+    {
+      "victim": "土",
+      "attacker": "木",
+      "child": "金",
+      "childRestrainsAttacker": true,
+      "indianChildToAttacker": 0
+    },
+    {
+      "victim": "金",
+      "attacker": "火",
+      "child": "水",
+      "childRestrainsAttacker": true,
+      "indianChildToAttacker": 0
+    },
+    {
+      "victim": "水",
+      "attacker": "土",
+      "child": "木",
+      "childRestrainsAttacker": true,
+      "indianChildToAttacker": 0
+    }
+  ],
+  "checks": {
+    "fixedIdentity": true,
+    "offdiag20": true,
+    "indianCounts": true,
+    "asym5": true,
+    "noUniformMap": true,
+    "seasonRows": true,
+    "dynamic240": true,
+    "perPairTwo": true,
+    "externalState": true,
+    "rescue5": true,
+    "degreeNonregular": true
+  }
+}
