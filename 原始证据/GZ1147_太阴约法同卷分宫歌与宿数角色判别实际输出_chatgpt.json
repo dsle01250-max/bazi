@@ -1,0 +1,4124 @@
+{
+  "map": {
+    "角": "秤",
+    "亢": "秤",
+    "氐": "蝎",
+    "房": "蝎",
+    "心": "蝎",
+    "尾": "弓",
+    "箕": "弓",
+    "斗": "摩",
+    "牛": "摩",
+    "女": "瓶",
+    "虚": "瓶",
+    "危": "瓶",
+    "室": "鱼",
+    "壁": "鱼",
+    "奎": "羊",
+    "娄": "羊",
+    "胃": "牛",
+    "昴": "牛",
+    "毕": "牛",
+    "觜": "婬",
+    "参": "婬",
+    "井": "蟹",
+    "鬼": "蟹",
+    "柳": "狮",
+    "星": "狮",
+    "张": "狮",
+    "翼": "女",
+    "轸": "女"
+  },
+  "cases": [
+    {
+      "cycle": 28,
+      "step": -1,
+      "example": "氐",
+      "examplePass": false,
+      "h": "参",
+      "bodySong": "婬",
+      "bodyGeo": "婬",
+      "bodyFoot": "婬",
+      "bodyHanSet": [
+        "婬"
+      ],
+      "textMoonHit": false,
+      "conditionalBodyHit": false
+    },
+    {
+      "cycle": 28,
+      "step": 1,
+      "example": "参",
+      "examplePass": true,
+      "h": "牛",
+      "bodySong": "摩",
+      "bodyGeo": "摩",
+      "bodyFoot": null,
+      "bodyHanSet": [
+        "摩"
+      ],
+      "textMoonHit": false,
+      "conditionalBodyHit": false
+    },
+    {
+      "cycle": 27,
+      "step": -1,
+      "example": "亢",
+      "examplePass": false,
+      "h": "参",
+      "bodySong": "婬",
+      "bodyGeo": "婬",
+      "bodyFoot": "婬",
+      "bodyHanSet": [
+        "婬"
+      ],
+      "textMoonHit": false,
+      "conditionalBodyHit": false
+    },
+    {
+      "cycle": 27,
+      "step": 1,
+      "example": "参",
+      "examplePass": true,
+      "h": "女",
+      "bodySong": "瓶",
+      "bodyGeo": "摩",
+      "bodyFoot": "摩",
+      "bodyHanSet": [
+        "摩",
+        "瓶"
+      ],
+      "textMoonHit": false,
+      "conditionalBodyHit": false
+    }
+  ],
+  "diff": [
+    {
+      "h": "角",
+      "song": "秤",
+      "geo": "秤",
+      "foot": "秤"
+    },
+    {
+      "h": "亢",
+      "song": "秤",
+      "geo": "秤",
+      "foot": "秤"
+    },
+    {
+      "h": "氐",
+      "song": "蝎",
+      "geo": "蝎",
+      "foot": "蝎"
+    },
+    {
+      "h": "房",
+      "song": "蝎",
+      "geo": "蝎",
+      "foot": "蝎"
+    },
+    {
+      "h": "心",
+      "song": "蝎",
+      "geo": "蝎",
+      "foot": "蝎"
+    },
+    {
+      "h": "尾",
+      "song": "弓",
+      "geo": "弓",
+      "foot": "弓"
+    },
+    {
+      "h": "箕",
+      "song": "弓",
+      "geo": "弓",
+      "foot": "弓"
+    },
+    {
+      "h": "斗",
+      "song": "摩",
+      "geo": "摩",
+      "foot": "摩"
+    },
+    {
+      "h": "牛",
+      "song": "摩",
+      "geo": "摩",
+      "foot": null
+    },
+    {
+      "h": "女",
+      "song": "瓶",
+      "geo": "摩",
+      "foot": "摩"
+    },
+    {
+      "h": "虚",
+      "song": "瓶",
+      "geo": "瓶",
+      "foot": "瓶"
+    },
+    {
+      "h": "危",
+      "song": "瓶",
+      "geo": "瓶",
+      "foot": "瓶"
+    },
+    {
+      "h": "室",
+      "song": "鱼",
+      "geo": "鱼",
+      "foot": "鱼"
+    },
+    {
+      "h": "壁",
+      "song": "鱼",
+      "geo": "鱼",
+      "foot": "鱼"
+    },
+    {
+      "h": "奎",
+      "song": "羊",
+      "geo": "羊",
+      "foot": "鱼"
+    },
+    {
+      "h": "娄",
+      "song": "羊",
+      "geo": "羊",
+      "foot": "羊"
+    },
+    {
+      "h": "胃",
+      "song": "牛",
+      "geo": "羊",
+      "foot": "羊"
+    },
+    {
+      "h": "昴",
+      "song": "牛",
+      "geo": "牛",
+      "foot": "牛"
+    },
+    {
+      "h": "毕",
+      "song": "牛",
+      "geo": "牛",
+      "foot": "牛"
+    },
+    {
+      "h": "觜",
+      "song": "婬",
+      "geo": "婬",
+      "foot": "婬"
+    },
+    {
+      "h": "参",
+      "song": "婬",
+      "geo": "婬",
+      "foot": "婬"
+    },
+    {
+      "h": "井",
+      "song": "蟹",
+      "geo": "蟹",
+      "foot": "蟹"
+    },
+    {
+      "h": "鬼",
+      "song": "蟹",
+      "geo": "蟹",
+      "foot": "蟹"
+    },
+    {
+      "h": "柳",
+      "song": "狮",
+      "geo": "狮",
+      "foot": "蟹"
+    },
+    {
+      "h": "星",
+      "song": "狮",
+      "geo": "狮",
+      "foot": "狮"
+    },
+    {
+      "h": "张",
+      "song": "狮",
+      "geo": "狮",
+      "foot": "狮"
+    },
+    {
+      "h": "翼",
+      "song": "女",
+      "geo": "女",
+      "foot": "女"
+    },
+    {
+      "h": "轸",
+      "song": "女",
+      "geo": "女",
+      "foot": "女"
+    }
+  ],
+  "obs": [
+    {
+      "body": "月",
+      "h": "翼",
+      "p": "女",
+      "song": [
+        "女"
+      ],
+      "hit": true
+    },
+    {
+      "body": "日",
+      "h": "角",
+      "p": "秤",
+      "song": [
+        "秤"
+      ],
+      "hit": true
+    },
+    {
+      "body": "木",
+      "h": "危",
+      "p": "瓶",
+      "song": [
+        "瓶"
+      ],
+      "hit": true
+    },
+    {
+      "body": "火",
+      "h": "轸",
+      "p": "女",
+      "song": [
+        "女"
+      ],
+      "hit": true
+    },
+    {
+      "body": "土",
+      "h": "斗",
+      "p": "摩",
+      "song": [
+        "摩"
+      ],
+      "hit": true
+    },
+    {
+      "body": "金",
+      "h": "角亢",
+      "p": "秤",
+      "song": [
+        "秤",
+        "秤"
+      ],
+      "hit": true
+    },
+    {
+      "body": "水",
+      "h": "轸",
+      "p": "女",
+      "song": [
+        "女"
+      ],
+      "hit": true
+    },
+    {
+      "body": "罗",
+      "h": "井",
+      "p": "蟹",
+      "song": [
+        "蟹"
+      ],
+      "hit": true
+    },
+    {
+      "body": "计",
+      "h": "牛",
+      "p": "摩",
+      "song": [
+        "摩"
+      ],
+      "hit": true
+    },
+    {
+      "body": "孛",
+      "h": "危",
+      "p": "瓶",
+      "song": [
+        "瓶"
+      ],
+      "hit": true
+    },
+    {
+      "body": "炁",
+      "h": "星",
+      "p": "狮",
+      "song": [
+        "狮"
+      ],
+      "hit": true
+    }
+  ],
+  "grids": [
+    {
+      "m": 1,
+      "d": 1,
+      "a": "危",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 2,
+      "a": "室",
+      "b": "室",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 3,
+      "a": "壁",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 4,
+      "a": "奎",
+      "b": "奎",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 5,
+      "a": "娄",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 6,
+      "a": "胃",
+      "b": "胃",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 7,
+      "a": "昴",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 8,
+      "a": "毕",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 9,
+      "a": "觜",
+      "b": "觜",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 10,
+      "a": "参",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 11,
+      "a": "井",
+      "b": "井",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 12,
+      "a": "鬼",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 13,
+      "a": "柳",
+      "b": "柳",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 14,
+      "a": "星",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 15,
+      "a": "张",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 16,
+      "a": "翼",
+      "b": "翼",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 17,
+      "a": "轸",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 18,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 19,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 20,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 21,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 22,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 23,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 24,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 25,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 26,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 1,
+      "d": 27,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 28,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 1,
+      "d": 29,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 1,
+      "d": 30,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 1,
+      "a": "奎",
+      "b": "奎",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 2,
+      "a": "娄",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 3,
+      "a": "胃",
+      "b": "胃",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 4,
+      "a": "昴",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 5,
+      "a": "毕",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 6,
+      "a": "觜",
+      "b": "觜",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 7,
+      "a": "参",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 8,
+      "a": "井",
+      "b": "井",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 9,
+      "a": "鬼",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 10,
+      "a": "柳",
+      "b": "柳",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 11,
+      "a": "星",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 12,
+      "a": "张",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 13,
+      "a": "翼",
+      "b": "翼",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 14,
+      "a": "轸",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 15,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 16,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 17,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 18,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 19,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 20,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 21,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 22,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 23,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 2,
+      "d": 24,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 25,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 26,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 2,
+      "d": 27,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 28,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 2,
+      "d": 29,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 2,
+      "d": 30,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 3,
+      "d": 1,
+      "a": "胃",
+      "b": "胃",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 2,
+      "a": "昴",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 3,
+      "a": "毕",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 4,
+      "a": "觜",
+      "b": "觜",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 5,
+      "a": "参",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 6,
+      "a": "井",
+      "b": "井",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 7,
+      "a": "鬼",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 8,
+      "a": "柳",
+      "b": "柳",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 9,
+      "a": "星",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 10,
+      "a": "张",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 11,
+      "a": "翼",
+      "b": "翼",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 12,
+      "a": "轸",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 13,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 14,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 15,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 16,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 17,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 18,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 19,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 20,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 21,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 3,
+      "d": 22,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 23,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 24,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 3,
+      "d": 25,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 26,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 3,
+      "d": 27,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 28,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 3,
+      "d": 29,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 3,
+      "d": 30,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 1,
+      "a": "毕",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 2,
+      "a": "觜",
+      "b": "觜",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 3,
+      "a": "参",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 4,
+      "a": "井",
+      "b": "井",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 5,
+      "a": "鬼",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 6,
+      "a": "柳",
+      "b": "柳",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 7,
+      "a": "星",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 8,
+      "a": "张",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 9,
+      "a": "翼",
+      "b": "翼",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 10,
+      "a": "轸",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 11,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 12,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 13,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 14,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 15,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 16,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 17,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 18,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 19,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 4,
+      "d": 20,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 21,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 22,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 4,
+      "d": 23,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 24,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 4,
+      "d": 25,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 26,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 4,
+      "d": 27,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 28,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 4,
+      "d": 29,
+      "a": "毕",
+      "b": "觜",
+      "pa": "牛",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 4,
+      "d": 30,
+      "a": "觜",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 1,
+      "a": "星",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 2,
+      "a": "张",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 3,
+      "a": "翼",
+      "b": "翼",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 4,
+      "a": "轸",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 5,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 6,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 7,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 8,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 9,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 10,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 11,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 12,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 13,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 5,
+      "d": 14,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 15,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 16,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 5,
+      "d": 17,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 18,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 5,
+      "d": 19,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 20,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 5,
+      "d": 21,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 22,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 23,
+      "a": "毕",
+      "b": "觜",
+      "pa": "牛",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 5,
+      "d": 24,
+      "a": "觜",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 25,
+      "a": "参",
+      "b": "井",
+      "pa": "婬",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 5,
+      "d": 26,
+      "a": "井",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 27,
+      "a": "鬼",
+      "b": "柳",
+      "pa": "蟹",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 5,
+      "d": 28,
+      "a": "柳",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 29,
+      "a": "星",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 5,
+      "d": 30,
+      "a": "张",
+      "b": "翼",
+      "pa": "狮",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 6,
+      "d": 1,
+      "a": "柳",
+      "b": "柳",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 2,
+      "a": "星",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 3,
+      "a": "张",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 4,
+      "a": "翼",
+      "b": "翼",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 5,
+      "a": "轸",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 6,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 7,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 8,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 9,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 10,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 11,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 12,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 13,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 14,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 6,
+      "d": 15,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 16,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 17,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 6,
+      "d": 18,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 19,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 6,
+      "d": 20,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 21,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 6,
+      "d": 22,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 23,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 24,
+      "a": "毕",
+      "b": "觜",
+      "pa": "牛",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 6,
+      "d": 25,
+      "a": "觜",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 26,
+      "a": "参",
+      "b": "井",
+      "pa": "婬",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 6,
+      "d": 27,
+      "a": "井",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 28,
+      "a": "鬼",
+      "b": "柳",
+      "pa": "蟹",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 6,
+      "d": 29,
+      "a": "柳",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 6,
+      "d": 30,
+      "a": "星",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 1,
+      "a": "张",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 2,
+      "a": "翼",
+      "b": "翼",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 3,
+      "a": "轸",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 4,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 5,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 6,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 7,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 8,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 9,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 10,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 11,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 12,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 7,
+      "d": 13,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 14,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 15,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 7,
+      "d": 16,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 17,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 7,
+      "d": 18,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 19,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 7,
+      "d": 20,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 21,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 22,
+      "a": "毕",
+      "b": "觜",
+      "pa": "牛",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 7,
+      "d": 23,
+      "a": "觜",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 24,
+      "a": "参",
+      "b": "井",
+      "pa": "婬",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 7,
+      "d": 25,
+      "a": "井",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 26,
+      "a": "鬼",
+      "b": "柳",
+      "pa": "蟹",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 7,
+      "d": 27,
+      "a": "柳",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 28,
+      "a": "星",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 7,
+      "d": 29,
+      "a": "张",
+      "b": "翼",
+      "pa": "狮",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 7,
+      "d": 30,
+      "a": "翼",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 1,
+      "a": "翼",
+      "b": "翼",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 2,
+      "a": "轸",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 3,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 4,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 5,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 6,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 7,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 8,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 9,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 10,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 11,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 8,
+      "d": 12,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 13,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 14,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 8,
+      "d": 15,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 16,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 8,
+      "d": 17,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 18,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 8,
+      "d": 19,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 20,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 21,
+      "a": "毕",
+      "b": "觜",
+      "pa": "牛",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 8,
+      "d": 22,
+      "a": "觜",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 23,
+      "a": "参",
+      "b": "井",
+      "pa": "婬",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 8,
+      "d": 24,
+      "a": "井",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 25,
+      "a": "鬼",
+      "b": "柳",
+      "pa": "蟹",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 8,
+      "d": 26,
+      "a": "柳",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 27,
+      "a": "星",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 28,
+      "a": "张",
+      "b": "翼",
+      "pa": "狮",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 8,
+      "d": 29,
+      "a": "翼",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 8,
+      "d": 30,
+      "a": "轸",
+      "b": "角",
+      "pa": "女",
+      "pb": "秤",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 1,
+      "a": "角",
+      "b": "角",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 2,
+      "a": "亢",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 3,
+      "a": "氐",
+      "b": "氐",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 4,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 5,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 6,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 7,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 8,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 9,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 10,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 11,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 12,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 13,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 14,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 15,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 16,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 17,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 18,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 19,
+      "a": "毕",
+      "b": "觜",
+      "pa": "牛",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 20,
+      "a": "觜",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 21,
+      "a": "参",
+      "b": "井",
+      "pa": "婬",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 22,
+      "a": "井",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 23,
+      "a": "鬼",
+      "b": "柳",
+      "pa": "蟹",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 24,
+      "a": "柳",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 25,
+      "a": "星",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 26,
+      "a": "张",
+      "b": "翼",
+      "pa": "狮",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 27,
+      "a": "翼",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 28,
+      "a": "轸",
+      "b": "角",
+      "pa": "女",
+      "pb": "秤",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 9,
+      "d": 29,
+      "a": "角",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 9,
+      "d": 30,
+      "a": "亢",
+      "b": "氐",
+      "pa": "秤",
+      "pb": "蝎",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 1,
+      "a": "房",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 2,
+      "a": "心",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 3,
+      "a": "尾",
+      "b": "尾",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 4,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 5,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 6,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 7,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 8,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 9,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 10,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 11,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 12,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 13,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 14,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 15,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 16,
+      "a": "毕",
+      "b": "觜",
+      "pa": "牛",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 17,
+      "a": "觜",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 18,
+      "a": "参",
+      "b": "井",
+      "pa": "婬",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 19,
+      "a": "井",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 20,
+      "a": "鬼",
+      "b": "柳",
+      "pa": "蟹",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 21,
+      "a": "柳",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 22,
+      "a": "星",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 23,
+      "a": "张",
+      "b": "翼",
+      "pa": "狮",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 24,
+      "a": "翼",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 25,
+      "a": "轸",
+      "b": "角",
+      "pa": "女",
+      "pb": "秤",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 26,
+      "a": "角",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 27,
+      "a": "亢",
+      "b": "氐",
+      "pa": "秤",
+      "pb": "蝎",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 10,
+      "d": 28,
+      "a": "氐",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 29,
+      "a": "房",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 10,
+      "d": 30,
+      "a": "心",
+      "b": "尾",
+      "pa": "蝎",
+      "pb": "弓",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 1,
+      "a": "箕",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 2,
+      "a": "斗",
+      "b": "斗",
+      "pa": "摩",
+      "pb": "摩",
+      "hostEqual": true,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 3,
+      "a": "牛",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 4,
+      "a": "女",
+      "b": "虚",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 5,
+      "a": "虚",
+      "b": "危",
+      "pa": "瓶",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 6,
+      "a": "危",
+      "b": "室",
+      "pa": "瓶",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 7,
+      "a": "室",
+      "b": "壁",
+      "pa": "鱼",
+      "pb": "鱼",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 8,
+      "a": "壁",
+      "b": "奎",
+      "pa": "鱼",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 9,
+      "a": "奎",
+      "b": "娄",
+      "pa": "羊",
+      "pb": "羊",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 10,
+      "a": "娄",
+      "b": "胃",
+      "pa": "羊",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 11,
+      "a": "胃",
+      "b": "昴",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 12,
+      "a": "昴",
+      "b": "毕",
+      "pa": "牛",
+      "pb": "牛",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 13,
+      "a": "毕",
+      "b": "觜",
+      "pa": "牛",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 14,
+      "a": "觜",
+      "b": "参",
+      "pa": "婬",
+      "pb": "婬",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 15,
+      "a": "参",
+      "b": "井",
+      "pa": "婬",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 16,
+      "a": "井",
+      "b": "鬼",
+      "pa": "蟹",
+      "pb": "蟹",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 17,
+      "a": "鬼",
+      "b": "柳",
+      "pa": "蟹",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 18,
+      "a": "柳",
+      "b": "星",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 19,
+      "a": "星",
+      "b": "张",
+      "pa": "狮",
+      "pb": "狮",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 20,
+      "a": "张",
+      "b": "翼",
+      "pa": "狮",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 21,
+      "a": "翼",
+      "b": "轸",
+      "pa": "女",
+      "pb": "女",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 22,
+      "a": "轸",
+      "b": "角",
+      "pa": "女",
+      "pb": "秤",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 23,
+      "a": "角",
+      "b": "亢",
+      "pa": "秤",
+      "pb": "秤",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 24,
+      "a": "亢",
+      "b": "氐",
+      "pa": "秤",
+      "pb": "蝎",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 25,
+      "a": "氐",
+      "b": "房",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 26,
+      "a": "房",
+      "b": "心",
+      "pa": "蝎",
+      "pb": "蝎",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 27,
+      "a": "心",
+      "b": "尾",
+      "pa": "蝎",
+      "pb": "弓",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 28,
+      "a": "尾",
+      "b": "箕",
+      "pa": "弓",
+      "pb": "弓",
+      "hostEqual": false,
+      "palaceEqual": true
+    },
+    {
+      "m": 11,
+      "d": 29,
+      "a": "箕",
+      "b": "斗",
+      "pa": "弓",
+      "pb": "摩",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 11,
+      "d": 30,
+      "a": "斗",
+      "b": "女",
+      "pa": "摩",
+      "pb": "瓶",
+      "hostEqual": false,
+      "palaceEqual": false
+    },
+    {
+      "m": 12,
+      "d": 1,
+      "a": "牛",
+      "b": null,
+      "pa": "摩",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 2,
+      "a": "女",
+      "b": null,
+      "pa": "瓶",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 3,
+      "a": "虚",
+      "b": null,
+      "pa": "瓶",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 4,
+      "a": "危",
+      "b": null,
+      "pa": "瓶",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 5,
+      "a": "室",
+      "b": null,
+      "pa": "鱼",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 6,
+      "a": "壁",
+      "b": null,
+      "pa": "鱼",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 7,
+      "a": "奎",
+      "b": null,
+      "pa": "羊",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 8,
+      "a": "娄",
+      "b": null,
+      "pa": "羊",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 9,
+      "a": "胃",
+      "b": null,
+      "pa": "牛",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 10,
+      "a": "昴",
+      "b": null,
+      "pa": "牛",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 11,
+      "a": "毕",
+      "b": null,
+      "pa": "牛",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 12,
+      "a": "觜",
+      "b": null,
+      "pa": "婬",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 13,
+      "a": "参",
+      "b": null,
+      "pa": "婬",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 14,
+      "a": "井",
+      "b": null,
+      "pa": "蟹",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 15,
+      "a": "鬼",
+      "b": null,
+      "pa": "蟹",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 16,
+      "a": "柳",
+      "b": null,
+      "pa": "狮",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 17,
+      "a": "星",
+      "b": null,
+      "pa": "狮",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 18,
+      "a": "张",
+      "b": null,
+      "pa": "狮",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 19,
+      "a": "翼",
+      "b": null,
+      "pa": "女",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 20,
+      "a": "轸",
+      "b": null,
+      "pa": "女",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 21,
+      "a": "角",
+      "b": null,
+      "pa": "秤",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 22,
+      "a": "亢",
+      "b": null,
+      "pa": "秤",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 23,
+      "a": "氐",
+      "b": null,
+      "pa": "蝎",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 24,
+      "a": "房",
+      "b": null,
+      "pa": "蝎",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 25,
+      "a": "心",
+      "b": null,
+      "pa": "蝎",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 26,
+      "a": "尾",
+      "b": null,
+      "pa": "弓",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 27,
+      "a": "箕",
+      "b": null,
+      "pa": "弓",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 28,
+      "a": "斗",
+      "b": null,
+      "pa": "摩",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 29,
+      "a": "牛",
+      "b": null,
+      "pa": "摩",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    },
+    {
+      "m": 12,
+      "d": 30,
+      "a": "女",
+      "b": null,
+      "pa": "瓶",
+      "pb": null,
+      "hostEqual": null,
+      "palaceEqual": null
+    }
+  ],
+  "perMonth": [
+    {
+      "m": 1,
+      "covered": 30,
+      "hostSame": 25,
+      "palaceSame": 28
+    },
+    {
+      "m": 2,
+      "covered": 30,
+      "hostSame": 22,
+      "palaceSame": 26
+    },
+    {
+      "m": 3,
+      "covered": 30,
+      "hostSame": 20,
+      "palaceSame": 26
+    },
+    {
+      "m": 4,
+      "covered": 30,
+      "hostSame": 18,
+      "palaceSame": 25
+    },
+    {
+      "m": 5,
+      "covered": 30,
+      "hostSame": 12,
+      "palaceSame": 22
+    },
+    {
+      "m": 6,
+      "covered": 30,
+      "hostSame": 13,
+      "palaceSame": 23
+    },
+    {
+      "m": 7,
+      "covered": 30,
+      "hostSame": 11,
+      "palaceSame": 22
+    },
+    {
+      "m": 8,
+      "covered": 30,
+      "hostSame": 10,
+      "palaceSame": 21
+    },
+    {
+      "m": 9,
+      "covered": 30,
+      "hostSame": 8,
+      "palaceSame": 20
+    },
+    {
+      "m": 10,
+      "covered": 30,
+      "hostSame": 5,
+      "palaceSame": 19
+    },
+    {
+      "m": 11,
+      "covered": 30,
+      "hostSame": 2,
+      "palaceSame": 17
+    },
+    {
+      "m": 12,
+      "covered": 0,
+      "hostSame": 0,
+      "palaceSame": 0
+    }
+  ],
+  "targetDates": [
+    {
+      "cycle": 28,
+      "month9": [
+        27
+      ],
+      "month9ConditionalBody": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "cycle": 27,
+      "month9": [
+        26
+      ],
+      "month9ConditionalBody": [
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "summary": {
+    "covered": 330,
+    "hostSame": 146,
+    "palaceSame": 249,
+    "songGeoDiff": [
+      {
+        "h": "女",
+        "song": "瓶",
+        "geo": "摩",
+        "foot": "摩"
+      },
+      {
+        "h": "胃",
+        "song": "牛",
+        "geo": "羊",
+        "foot": "羊"
+      }
+    ],
+    "songFootDiff": [
+      {
+        "h": "女",
+        "song": "瓶",
+        "geo": "摩",
+        "foot": "摩"
+      },
+      {
+        "h": "奎",
+        "song": "羊",
+        "geo": "羊",
+        "foot": "鱼"
+      },
+      {
+        "h": "胃",
+        "song": "牛",
+        "geo": "羊",
+        "foot": "羊"
+      },
+      {
+        "h": "柳",
+        "song": "狮",
+        "geo": "狮",
+        "foot": "蟹"
+      }
+    ]
+  },
+  "checks": {
+    "map28": true,
+    "allP4071": true,
+    "oldDirectionReproduced": true,
+    "acceptedTwo": true,
+    "acceptedDifferent": true,
+    "acceptedNeitherTarget": true,
+    "missingDecember": true,
+    "common330": true,
+    "geoDiffTwo": true,
+    "footDiffFour": true
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "head": "574870f1992671005f34332e3e84cf8a6d4d74bd",
+  "assets": [
+    {
+      "path": "原始证据/GZ1025_七曜分野与末足取宫竞争及汉书宿度界留出实际输出_chatgpt.json",
+      "sha": "783aa0c08311b012bc5306e42c357c76066ab4c3"
+    },
+    {
+      "path": "原始证据/GZ592_敦煌命身联合与编码实际输出_chatgpt.json",
+      "sha": "12a275c2d30cdd1b5fd0dc51babd69391bab803e"
+    },
+    {
+      "path": "原始证据/GZ1142_存量资产实际连接与敦煌P4071原题回归实际输出_chatgpt.json",
+      "sha": "0ba95926e4c5f253703e82ffd22002a5cb1a0936"
+    }
+  ],
+  "source": [
+    {
+      "url": "https://www.shidianguji.com/book/NGJ8922621209348/chapter/1lnvyw4kwhanc",
+      "lines": "10–22,118–141",
+      "note": "OCR omissions; same compilation different cited work"
+    },
+    {
+      "url": "https://www.suanzhun.net/dianji/wuxingjingji/1018.html",
+      "lines": "42–48,77–79",
+      "note": "parallel electronic text; normalized 氏→氐, 璧→壁, 赵酉 etc; not proven independent edition"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/NA09047/chapter/1m5wwjmj7lue3",
+      "lines": "508–547",
+      "note": "different work, old GZ116/117 reuse; coarse/fine distinct"
+    }
+  ],
+  "ring": [
+    "角",
+    "亢",
+    "氐",
+    "房",
+    "心",
+    "尾",
+    "箕",
+    "斗",
+    "牛",
+    "女",
+    "虚",
+    "危",
+    "室",
+    "壁",
+    "奎",
+    "娄",
+    "胃",
+    "昴",
+    "毕",
+    "觜",
+    "参",
+    "井",
+    "鬼",
+    "柳",
+    "星",
+    "张",
+    "翼",
+    "轸"
+  ],
+  "anchors": [
+    "危",
+    "奎",
+    "胃",
+    "毕",
+    "星",
+    "柳",
+    "张",
+    "翼",
+    "角",
+    "房",
+    "箕",
+    "牛"
+  ],
+  "song": [
+    [
+      "秤",
+      "角亢"
+    ],
+    [
+      "蝎",
+      "氐房心"
+    ],
+    [
+      "弓",
+      "尾箕"
+    ],
+    [
+      "摩",
+      "斗牛"
+    ],
+    [
+      "瓶",
+      "女虚危"
+    ],
+    [
+      "鱼",
+      "室壁"
+    ],
+    [
+      "羊",
+      "奎娄"
+    ],
+    [
+      "牛",
+      "胃昴毕"
+    ],
+    [
+      "婬",
+      "觜参"
+    ],
+    [
+      "蟹",
+      "井鬼"
+    ],
+    [
+      "狮",
+      "柳星张"
+    ],
+    [
+      "女",
+      "翼轸"
+    ]
+  ],
+  "prior": [
+    {
+      "h": "角",
+      "footLast": "秤",
+      "geo": "秤",
+      "hanFirst": "秤",
+      "hanLast": "秤",
+      "hanSet": [
+        "秤"
+      ]
+    },
+    {
+      "h": "亢",
+      "footLast": "秤",
+      "geo": "秤",
+      "hanFirst": "秤",
+      "hanLast": "秤",
+      "hanSet": [
+        "秤"
+      ]
+    },
+    {
+      "h": "氐",
+      "footLast": "蝎",
+      "geo": "蝎",
+      "hanFirst": "秤",
+      "hanLast": "蝎",
+      "hanSet": [
+        "秤",
+        "蝎"
+      ]
+    },
+    {
+      "h": "房",
+      "footLast": "蝎",
+      "geo": "蝎",
+      "hanFirst": "蝎",
+      "hanLast": "蝎",
+      "hanSet": [
+        "蝎"
+      ]
+    },
+    {
+      "h": "心",
+      "footLast": "蝎",
+      "geo": "蝎",
+      "hanFirst": "蝎",
+      "hanLast": "蝎",
+      "hanSet": [
+        "蝎"
+      ]
+    },
+    {
+      "h": "尾",
+      "footLast": "弓",
+      "geo": "弓",
+      "hanFirst": "蝎",
+      "hanLast": "弓",
+      "hanSet": [
+        "蝎",
+        "弓"
+      ]
+    },
+    {
+      "h": "箕",
+      "footLast": "弓",
+      "geo": "弓",
+      "hanFirst": "弓",
+      "hanLast": "弓",
+      "hanSet": [
+        "弓"
+      ]
+    },
+    {
+      "h": "斗",
+      "footLast": "摩",
+      "geo": "摩",
+      "hanFirst": "弓",
+      "hanLast": "摩",
+      "hanSet": [
+        "弓",
+        "摩"
+      ]
+    },
+    {
+      "h": "牛",
+      "footLast": null,
+      "geo": "摩",
+      "hanFirst": "摩",
+      "hanLast": "摩",
+      "hanSet": [
+        "摩"
+      ]
+    },
+    {
+      "h": "女",
+      "footLast": "摩",
+      "geo": "摩",
+      "hanFirst": "摩",
+      "hanLast": "瓶",
+      "hanSet": [
+        "摩",
+        "瓶"
+      ]
+    },
+    {
+      "h": "虚",
+      "footLast": "瓶",
+      "geo": "瓶",
+      "hanFirst": "瓶",
+      "hanLast": "瓶",
+      "hanSet": [
+        "瓶"
+      ]
+    },
+    {
+      "h": "危",
+      "footLast": "瓶",
+      "geo": "瓶",
+      "hanFirst": "瓶",
+      "hanLast": "鱼",
+      "hanSet": [
+        "瓶",
+        "鱼"
+      ]
+    },
+    {
+      "h": "室",
+      "footLast": "鱼",
+      "geo": "鱼",
+      "hanFirst": "鱼",
+      "hanLast": "鱼",
+      "hanSet": [
+        "鱼"
+      ]
+    },
+    {
+      "h": "壁",
+      "footLast": "鱼",
+      "geo": "鱼",
+      "hanFirst": "鱼",
+      "hanLast": "鱼",
+      "hanSet": [
+        "鱼"
+      ]
+    },
+    {
+      "h": "奎",
+      "footLast": "鱼",
+      "geo": "羊",
+      "hanFirst": "鱼",
+      "hanLast": "羊",
+      "hanSet": [
+        "鱼",
+        "羊"
+      ]
+    },
+    {
+      "h": "娄",
+      "footLast": "羊",
+      "geo": "羊",
+      "hanFirst": "羊",
+      "hanLast": "羊",
+      "hanSet": [
+        "羊"
+      ]
+    },
+    {
+      "h": "胃",
+      "footLast": "羊",
+      "geo": "羊",
+      "hanFirst": "羊",
+      "hanLast": "牛",
+      "hanSet": [
+        "羊",
+        "牛"
+      ]
+    },
+    {
+      "h": "昴",
+      "footLast": "牛",
+      "geo": "牛",
+      "hanFirst": "牛",
+      "hanLast": "牛",
+      "hanSet": [
+        "牛"
+      ]
+    },
+    {
+      "h": "毕",
+      "footLast": "牛",
+      "geo": "牛",
+      "hanFirst": "牛",
+      "hanLast": "婬",
+      "hanSet": [
+        "牛",
+        "婬"
+      ]
+    },
+    {
+      "h": "觜",
+      "footLast": "婬",
+      "geo": "婬",
+      "hanFirst": "婬",
+      "hanLast": "婬",
+      "hanSet": [
+        "婬"
+      ]
+    },
+    {
+      "h": "参",
+      "footLast": "婬",
+      "geo": "婬",
+      "hanFirst": "婬",
+      "hanLast": "婬",
+      "hanSet": [
+        "婬"
+      ]
+    },
+    {
+      "h": "井",
+      "footLast": "蟹",
+      "geo": "蟹",
+      "hanFirst": "婬",
+      "hanLast": "蟹",
+      "hanSet": [
+        "婬",
+        "蟹"
+      ]
+    },
+    {
+      "h": "鬼",
+      "footLast": "蟹",
+      "geo": "蟹",
+      "hanFirst": "蟹",
+      "hanLast": "蟹",
+      "hanSet": [
+        "蟹"
+      ]
+    },
+    {
+      "h": "柳",
+      "footLast": "蟹",
+      "geo": "狮",
+      "hanFirst": "蟹",
+      "hanLast": "狮",
+      "hanSet": [
+        "蟹",
+        "狮"
+      ]
+    },
+    {
+      "h": "星",
+      "footLast": "狮",
+      "geo": "狮",
+      "hanFirst": "狮",
+      "hanLast": "狮",
+      "hanSet": [
+        "狮"
+      ]
+    },
+    {
+      "h": "张",
+      "footLast": "狮",
+      "geo": "狮",
+      "hanFirst": "狮",
+      "hanLast": "女",
+      "hanSet": [
+        "狮",
+        "女"
+      ]
+    },
+    {
+      "h": "翼",
+      "footLast": "女",
+      "geo": "女",
+      "hanFirst": "女",
+      "hanLast": "女",
+      "hanSet": [
+        "女"
+      ]
+    },
+    {
+      "h": "轸",
+      "footLast": "女",
+      "geo": "女",
+      "hanFirst": "女",
+      "hanLast": "秤",
+      "hanSet": [
+        "女",
+        "秤"
+      ]
+    }
+  ],
+  "obs": [
+    {
+      "body": "月",
+      "h": "翼",
+      "p": "女"
+    },
+    {
+      "body": "日",
+      "h": "角",
+      "p": "秤"
+    },
+    {
+      "body": "木",
+      "h": "危",
+      "p": "瓶"
+    },
+    {
+      "body": "火",
+      "h": "轸",
+      "p": "女"
+    },
+    {
+      "body": "土",
+      "h": "斗",
+      "p": "摩"
+    },
+    {
+      "body": "金",
+      "h": "角亢",
+      "p": "秤"
+    },
+    {
+      "body": "水",
+      "h": "轸",
+      "p": "女"
+    },
+    {
+      "body": "罗",
+      "h": "井",
+      "p": "蟹"
+    },
+    {
+      "body": "计",
+      "h": "牛",
+      "p": "摩"
+    },
+    {
+      "body": "孛",
+      "h": "危",
+      "p": "瓶"
+    },
+    {
+      "body": "炁",
+      "h": "星",
+      "p": "狮"
+    }
+  ],
+  "priorMoon": {
+    "month": 9,
+    "day": 9,
+    "sourceExample": "正月初十，危→参→申",
+    "directionCandidates": [
+      {
+        "cycle": 28,
+        "step": -1,
+        "example": "氐",
+        "exampleMatches": false,
+        "ninthMonthNinthDay": "参",
+        "bodyBranch": "申",
+        "reason": "explicit source example maps 参 to 申"
+      },
+      {
+        "cycle": 28,
+        "step": 1,
+        "example": "参",
+        "exampleMatches": true,
+        "ninthMonthNinthDay": "牛",
+        "bodyBranch": null,
+        "reason": "host-to-palace unresolved; no forced label"
+      },
+      {
+        "cycle": 27,
+        "step": -1,
+        "example": "亢",
+        "exampleMatches": false,
+        "ninthMonthNinthDay": "参",
+        "bodyBranch": "申",
+        "reason": "explicit source example maps 参 to 申"
+      },
+      {
+        "cycle": 27,
+        "step": 1,
+        "example": "参",
+        "exampleMatches": true,
+        "ninthMonthNinthDay": "女",
+        "bodyBranch": null,
+        "reason": "host-to-palace unresolved; no forced label"
+      }
+    ],
+    "scope": "Printed reverse conflicts with both conventional ring sequences; example-compatible forward gives 牛 or 女; exact palace not assigned without same-source mapping. Literal reverse gives 参 but fails source example."
+  },
+  "leaf": {
+    "sourceDate": [
+      "庚寅",
+      "丙戌月",
+      "己巳日",
+      "申時"
+    ],
+    "days": [
+      {
+        "label": "積日",
+        "value": 22073
+      },
+      {
+        "label": "實□日",
+        "value": 15873
+      }
+    ],
+    "dayDifference": 6200,
+    "dayNight": [
+      48,
+      52
+    ],
+    "moon": {
+      "lodge": "翼",
+      "label": "雙女"
+    },
+    "life": [
+      "命宮曰",
+      "房宿",
+      "天蝎宮"
+    ],
+    "discVisible": false,
+    "bodyTarget": {
+      "value": {
+        "branch": "酉",
+        "conditionalZodiac": "金牛"
+      },
+      "role": "CONDITIONAL_SECONDARY_INTERPRETATION"
+    },
+    "nativeAstronomicalGenerator": "BLOCKED_NOT_RECONSTRUCTED"
+  },
+  "scope": "Same-compilation conditional mapping, not proven same original work. 27 ring deletes 牛 only as sensitivity, not full original 27 method. Nominal month/day grid, not real calendar."
+}
