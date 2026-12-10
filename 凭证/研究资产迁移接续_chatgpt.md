@@ -2463,3 +2463,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1117 状态与日志增量
 2026-12-10 [ChatGPT] GZ1117 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱2f84c69ede68b55f0c928cf6032aadb1d9b50fdf CI48445092875 success；树16210定向非全文。实际竹迫附表12全60节点，29反射26全同3异；60/90双侧异常；27/29近比例≤2″但78/150单次近整区间反证；GZ1116正文附表混用及C/S错行勘误，双路径食分13.000982/13.016732。V8 10/10，原影截图失败/独立Node/全文CLI/独立史食未做，E3–E5不升。下一GZ1118：凭证/GZ1117转GZ1118_影径原刻阻塞与双接触历时独立判别_chatgpt.md。
+
+
+# GZ1118 状态与日志增量
+2026-12-10 [ChatGPT] GZ1118 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱4a7f3104d0d8f24eeb0c65ea0f9660dd3d5b152b CI48446306653 success；树16216未截断定向非全文。实读Huber/De Meis Table1八组古巴比伦全食三段及现代对比、Stephenson/Morrison印172实际截图；新双中点及Q不变量，5/7超单次4分钟舍入，最大20分钟，Q相对差−24.621%至+38.163%；V8 7/7。原板/影径原刻/独立Node/全文CLI/独立星历未做，不升E3–E5。下一GZ1119：凭证/GZ1118转GZ1119_交食观测接口与线径面积食分重编码_chatgpt.md。
