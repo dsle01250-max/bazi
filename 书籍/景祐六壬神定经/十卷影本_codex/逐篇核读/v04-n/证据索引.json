@@ -1,0 +1,37 @@
+{
+  "schema":1,"batch":"SJ-V04-N","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"2057c0b0d9dd984ce42d3d8765836d78868af457",
+  "observed_upstream_commit":"4b218b3e44c4cb63f68b1bf9036128bcc24e22df",
+  "read_scope":{"start":"p150:R 曲直卦九十六","end":"p151:L before 稼穡卦九十八",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":2,"new_to_continuous_span":[151],
+    "continuous_chapters_cumulative":97,"distinct_pdf_text_pages_in_continuous_span_cumulative":141,
+    "pdf_pages_exhaustively_collated":0,"next":"p151:L 稼穡卦九十八"},
+  "reference_batch":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-k/证据索引.json",
+  "previous_replay":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-m/actual-output.json",
+  "cases":[
+    {"id":"V04-96","title":"曲直","source":"p150:R–L","group":"亥卯未",
+      "dipper":["亥","卯","未"],"reads":"三傳俱見或臨日辰",
+      "month":3,"day":"丁未","hour":"丑","initial_upper":"卯","initial_lower":"未",
+      "middle":"亥","last":"未","native_label":"曲直"},
+    {"id":"V04-97","title":"從革","source":"p150:L–p151:R","group":"巳酉丑",
+      "dipper":["巳","酉","丑"],"reads":"三傳俱見或臨日辰",
+      "month":5,"day":"乙丑","hour":"亥","initial_upper":"巳","initial_lower":"酉",
+      "middle":"丑","last":"酉","native_label":"從革"}
+  ],
+  "later_case":{
+    "title":"六壬粹言·經商第九","section":"日辰來湊定和合","source_class":"later_digital_transcription",
+    "url":"https://sanqing.com.tw/en/六壬粹言/","comparison_url":"https://libokang.com/zh-hant/classics/liuren/essential-words-on-liuren/",
+    "day":"癸卯","stem_upper":"卯","observed_passes":"未酉亥","target_group":"亥卯未","missing":"卯",
+    "native_label":"日辰湊合","year_month_hour_recovered":false
+  },
+  "later_rule":{
+    "title":"大六壬大全·合·湊合格","location":"PDF 57 / 印57",
+    "url":"https://upload.wikimedia.org/wikipedia/commons/7/7e/CNTS-00047977966_1_秘藏大六壬大全善本.pdf#page=57",
+    "role":"different text explicitly permits completing one missing member via day or day-branch; not an equivalence claim"
+  },
+  "witnesses":[
+    {"file":"../v04-m/ms-150.jpg","page":150,"dpi":165,"box_px":null,"sha256":"83441955dabba8786300ad7ed252d8084efe0c34d0a5ba22546c518c12bd8fce"},
+    {"file":"ms-151.jpg","page":151,"dpi":165,"box_px":null,"sha256":"30c7b7a3c61cd09697aff200a85ba31fb03a7ee81d92f6bf0037eec34dd5cbdf"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

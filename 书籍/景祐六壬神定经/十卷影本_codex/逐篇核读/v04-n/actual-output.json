@@ -1,0 +1,150 @@
+{
+  "native": {
+    "V04-96": {
+      "general": "酉",
+      "rotation": 8,
+      "lessons": [
+        "卯丁",
+        "亥卯",
+        "卯未",
+        "亥卯"
+      ],
+      "passes": "卯亥未",
+      "day_ground": [
+        "未",
+        "未"
+      ],
+      "day_uppers": [
+        "卯",
+        "卯"
+      ],
+      "distinct_day_ground": 1,
+      "initial_lesson_numbers": [
+        3
+      ],
+      "initial_directly_at_day_addresses": true,
+      "reads": {
+        "missing": [],
+        "address_hits": [
+          "卯"
+        ],
+        "address_adds": [],
+        "full_three": true,
+        "any_address_member": true,
+        "exactly_one_missing_completed": false,
+        "outside_group_in_passes": []
+      }
+    },
+    "V04-97": {
+      "general": "未",
+      "rotation": 8,
+      "lessons": [
+        "子乙",
+        "申子",
+        "酉丑",
+        "巳酉"
+      ],
+      "passes": "巳丑酉",
+      "day_ground": [
+        "辰",
+        "丑"
+      ],
+      "day_uppers": [
+        "子",
+        "酉"
+      ],
+      "distinct_day_ground": 2,
+      "initial_lesson_numbers": [
+        4
+      ],
+      "initial_directly_at_day_addresses": false,
+      "reads": {
+        "missing": [],
+        "address_hits": [
+          "酉"
+        ],
+        "address_adds": [],
+        "full_three": true,
+        "any_address_member": true,
+        "exactly_one_missing_completed": false,
+        "outside_group_in_passes": []
+      }
+    }
+  },
+  "later_text_case": {
+    "label": "日辰湊合",
+    "rotation": 2,
+    "lessons": [
+      "卯癸",
+      "巳卯",
+      "巳卯",
+      "未巳"
+    ],
+    "passes": "未酉亥",
+    "day_ground": [
+      "丑",
+      "卯"
+    ],
+    "day_uppers": [
+      "卯",
+      "巳"
+    ],
+    "unique_remote": "未",
+    "reads": {
+      "missing": [
+        "卯"
+      ],
+      "address_hits": [
+        "卯"
+      ],
+      "address_adds": [
+        "卯"
+      ],
+      "full_three": false,
+      "any_address_member": true,
+      "exactly_one_missing_completed": true,
+      "outside_group_in_passes": [
+        "酉"
+      ]
+    },
+    "not_a_historical_date": true
+  },
+  "feature_only_wrong_fill": {
+    "missing": [
+      "卯"
+    ],
+    "address_hits": [
+      "未"
+    ],
+    "address_adds": [],
+    "full_three": false,
+    "any_address_member": true,
+    "exactly_one_missing_completed": false,
+    "outside_group_in_passes": [
+      "酉"
+    ]
+  },
+  "reused_previous_synthetic": {
+    "missing": [
+      "申",
+      "子",
+      "辰"
+    ],
+    "address_hits": [
+      "子"
+    ],
+    "address_adds": [
+      "子"
+    ],
+    "full_three": false,
+    "any_address_member": true,
+    "exactly_one_missing_completed": false,
+    "outside_group_in_passes": [
+      "丑",
+      "巳",
+      "酉"
+    ]
+  },
+  "native_day_address_only_attested": false,
+  "later_rule_identical_to_native_rule_proven": false
+}
