@@ -1,0 +1,67 @@
+{
+  "scope": "manual typed input extraction from pinned prior reports",
+  "sources": {
+    "meanAndRounding": "46c5c711c38edbf07c1294d32f65e749be523f15",
+    "clockAndHorizon": "04c2965b1426700f54ae074039df9ce25298d995",
+    "oldDenominator": "76a6041fc4472f1dd93171a6427a7cc740ef979c",
+    "nativeGeometry": "0e242ff44e204153bb744af9781029f7b3c4422a",
+    "epochs": "d93bdd0790170dc1cb21e0f8fba791759f24241e",
+    "clockVariant": "b22fd4aebc631b5e0d0c0e927f461d3c0d454fd4",
+    "crossCivilizationGeometry": "d626f1b09da36b36d74ba5e54ac8cc78eb1fecf4",
+    "huihuiSeparate": "0b1bad15ca130c463443ddeb8374dbb90e92307d"
+  },
+  "input": {
+    "jdn": 2249841,
+    "epochs": [
+      {
+        "name": "回历",
+        "jdn": 1948440
+      },
+      {
+        "name": "朝鲜等效锚",
+        "jdn": 1939579
+      }
+    ],
+    "native": {
+      "solarParts": [
+        20.532,
+        23670.9991
+      ],
+      "lunarCorrection": 5.34551,
+      "constant": 820.08,
+      "meanOpposition": 11.2336555,
+      "moonSpeed": 1.115446,
+      "sunSpeed": 0.082008,
+      "nodeDistance": 3.470427,
+      "limit": 13.05,
+      "divisor": 0.87,
+      "K": 49.1992,
+      "v": 1.046791,
+      "five": [
+        5622.86,
+        6125.72,
+        6302.47,
+        6479.22,
+        6982.08
+      ],
+      "sunset": 7431.06
+    },
+    "oldReportCenterSeconds": 58305.6,
+    "modern": {
+      "TD": 30149,
+      "deltaT": 255,
+      "longitudes": [
+        {
+          "name": "北京",
+          "longitude": 116.42
+        },
+        {
+          "name": "汉阳",
+          "longitude": 126.98
+        }
+      ],
+      "moonrise": 63479.46,
+      "U4": 66702.77
+    }
+  }
+}

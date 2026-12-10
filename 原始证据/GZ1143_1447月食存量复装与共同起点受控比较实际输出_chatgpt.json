@@ -1,0 +1,106 @@
+{
+  "solar": 2.369153,
+  "A": 7.714663,
+  "M": 11.011,
+  "U": 679.61,
+  "J": 176.75,
+  "revised": {
+    "den": 1.0334379999999999,
+    "correction": 6121.93,
+    "mean": 10.6214625,
+    "frac": 6214.625,
+    "timeCorrection": 87.8537,
+    "G": 6302.47,
+    "five": [
+      5622.86,
+      6125.72,
+      6302.47,
+      6479.22,
+      6982.08
+    ],
+    "seconds": [
+      48581.5104,
+      52926.2208,
+      54453.340800000005,
+      55980.46080000001,
+      60325.171200000004
+    ],
+    "durations": [
+      195.72768000000005,
+      50.904
+    ],
+    "beforeSunset": true
+  },
+  "old": {
+    "den": 1.115446,
+    "correction": 5671.84,
+    "mean": 10.6664715,
+    "frac": 6664.715,
+    "timeCorrection": 83.3528,
+    "G": 6748.06,
+    "five": [
+      6068.45,
+      6571.31,
+      6748.06,
+      6924.81,
+      7427.67
+    ],
+    "seconds": [
+      52431.408,
+      56776.11840000001,
+      58303.23840000001,
+      59830.358400000005,
+      64175.06880000001
+    ],
+    "durations": [
+      195.72768000000005,
+      50.904
+    ],
+    "beforeSunset": true
+  },
+  "geometry": {
+    "r": 5,
+    "R": 10,
+    "b": 3.9890000000000008,
+    "sharedState": "conditional normalized diameter=10; not measured historical radii",
+    "outerNative": 14.45987133414402,
+    "outerCircle": 14.45987133414402,
+    "innerNative": 3.7607019291616277,
+    "innerCircle": 3.0146109201686366,
+    "nativeTotalMinutes": 50.904885110517874,
+    "circleTotalMinutes": 40.80579249159145,
+    "outerMinutes": 195.72890987974841
+  },
+  "regions": [
+    {
+      "name": "北京",
+      "lmtSeconds": 57834.8
+    },
+    {
+      "name": "汉阳",
+      "lmtSeconds": 60369.2
+    }
+  ],
+  "days": [
+    {
+      "name": "回历",
+      "D": 301401
+    },
+    {
+      "name": "朝鲜等效锚",
+      "D": 310262
+    }
+  ],
+  "checks": {
+    "nativeFive": true,
+    "revisedOpp": true,
+    "unchangedDuration": true,
+    "outerSame": true,
+    "innerDifferent": true,
+    "epochOffset": true,
+    "regionalOffset": true,
+    "oldCenter": true,
+    "ancientVisibility": true,
+    "modernVisibility": true
+  }
+}
