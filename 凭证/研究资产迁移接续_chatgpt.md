@@ -2447,3 +2447,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1113 状态与日志增量
 2026-12-10 [ChatGPT] GZ1113 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱4b218b3e44c4cb63f68b1bf9036128bcc24e22df CI48441896354 success；树16186未截断定向非全文。实读PAL阿文VI L634/660–667及fol101v、巴塔尼阿文现代整理和Vafea英文学术译释。新60合成组双表插弦与插半径不交换、4阈值假阳性、13/12时间校正等价条件；V8 8/8。巴塔尼II90原影及第三表、独立Node、全文CLI、史食未做；E3–E5不升。下一GZ1114：凭证/GZ1113转GZ1114_交食第三修正表原生权重与坐标取址_chatgpt.md。
+
+
+# GZ1114 状态与日志增量
+2026-12-10 [ChatGPT] GZ1114 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱f2404ce31f4553db4b406871fbb5fba62afb54c0 CI48442733524 success，树16192未截断定向非全文。实际Toomer VI.8 30行及V.15距离权重、巴塔尼阿文43章L621–623/641–646。新五模型竞争，15/15交错节点平均指纹，12°骨架距离模型RMSE .09545028668343294，单近表与双表门控原文，V8 9/9。PDF截图失败、巴塔尼原表/原影/独立Node/全文CLI/史食未做，不升E3–E5。下一GZ1115：凭证/GZ1114转GZ1115_回回历交食权重下游取址与单表门控_chatgpt.md。
