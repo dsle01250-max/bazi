@@ -2587,3 +2587,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1148 状态与日志增量
 2026-12-10 [ChatGPT] GZ1148 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱065cb1887e53add80f75ea1c22287774b41f4dfd CI48553594343 success；树16398未截断。实读Kotyk印70及Firmicus II.IV/VI拉丁，复用GZ1147/1025/J43/P64；1113女日/金与奎蚀头三条，1268四判别宿0；汉度界女5.19摩、9.95瓶，奎1.14鱼；金自度若为三分主，摩无金/瓶首金，歌与汉界相容，整宿分野/末足负控；界限语义不同且1268不合标准三分，不裁历史宫字。V8 8/8；原影/独立Node/全文CLI/新星历未做，不升E3–E5。下一GZ1149：凭证/GZ1148转GZ1149_原生度主宫主与宫足接口独立判别_chatgpt.md。
+
+
+# GZ1149 状态与日志增量
+2026-12-10 [ChatGPT] GZ1149 DIRECT_RESEARCH CONDITIONAL_E1_E2；前驱57c376f7a9d2c37a4d07294259517d84ac1936c9 CI48556288263 success；树16404未截断。实读Kotyk/Ptolemy/宫内厅目录，定位卷908及51–53图像入口、未取原叶。复用GZ1148/1032/387/1028，9种度主连续区间求交，共同域[-5.08,4.80)，[{"model":"house","zero":0,"two":[],"all":[]},{"model":"face","zero":1,"two":[],"all":[]},{"model":"egypt","zero":1,"two":[],"all":[]},{"model":"ptolemy","zero":0,"two":[],"all":[]},{"model":"chaldean_day","zero":0,"two":[[460,480]],"all":[]},{"model":"chaldean_night","zero":1,"two":[[80,460]],"all":[]},{"model":"mono7","zero":1,"two":[[-40,-20]],"all":[]},{"model":"mono5_day","zero":0,"two":[],"all":[]},{"model":"mono5_night","zero":0,"two":[],"all":[]}]；混合规则仅条件相容。V8 8/8；新原叶/独立Node/全文CLI/星历未做，不升E3–E5。下一GZ1150：凭证/GZ1149转GZ1150_原卷图像定位与独立度主复装门禁_chatgpt.md。
