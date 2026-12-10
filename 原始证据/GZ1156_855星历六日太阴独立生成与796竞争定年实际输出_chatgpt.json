@@ -1,0 +1,4130 @@
+{
+  "target": [
+    {
+      "day": 8,
+      "tybi": 13,
+      "lunarDay": 17,
+      "moon": 121.26666666666667,
+      "latitudeSign": "N"
+    },
+    {
+      "day": 9,
+      "tybi": 14,
+      "lunarDay": 18,
+      "moon": 132.95,
+      "latitudeSign": "S"
+    },
+    {
+      "day": 10,
+      "tybi": 15,
+      "lunarDay": 19,
+      "moon": 144.3,
+      "latitudeSign": "S"
+    },
+    {
+      "day": 11,
+      "tybi": 16,
+      "lunarDay": 20,
+      "moon": 156.6,
+      "latitudeSign": "S"
+    },
+    {
+      "day": 12,
+      "tybi": 17,
+      "lunarDay": 21,
+      "moon": 168.66666666666666,
+      "latitudeSign": "S"
+    },
+    {
+      "day": 13,
+      "tybi": 18,
+      "lunarDay": 22,
+      "moon": 181.33333333333334,
+      "latitudeSign": "S"
+    }
+  ],
+  "calendar": [
+    {
+      "year": 796,
+      "tybi": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "match": true
+    },
+    {
+      "year": 855,
+      "tybi": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "match": true
+    }
+  ],
+  "solarAmbiguity": [
+    {
+      "candidate": 289.1333333333333,
+      "pred": 289.11548382381784,
+      "residualArcmin": -1.0709705709291484
+    },
+    {
+      "candidate": 298.1333333333333,
+      "pred": 289.11548382381784,
+      "residualArcmin": -541.0709705709291
+    }
+  ],
+  "increment": [
+    {
+      "table": 701.0000000000036,
+      "pred": 706.1359194229908,
+      "error": 5.135919422987172
+    },
+    {
+      "table": 681.0000000000014,
+      "pred": 704.5822930920144,
+      "error": 23.58229309201306
+    },
+    {
+      "table": 737.9999999999973,
+      "pred": 709.8860469012402,
+      "error": -28.113953098757065
+    },
+    {
+      "table": 723.9999999999964,
+      "pred": 726.0047419201055,
+      "error": 2.0047419201091543
+    },
+    {
+      "table": 760.0000000000045,
+      "pred": 750.1778436473433,
+      "error": -9.822156352661295
+    }
+  ],
+  "cases": [
+    {
+      "year": 796,
+      "start": 1,
+      "time": -0.5,
+      "track": "ht",
+      "mae": 100.91711082504844,
+      "max": 217.1707741736691,
+      "latitudeHits": 1,
+      "signHits": 5,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": -0.5,
+            "elapsed": 408398.5,
+            "moon": 117.64715376377217,
+            "lat": 4.687645886242695,
+            "sun": 281.0231772651873,
+            "node": 7.311569884932396
+          },
+          "errorArcmin": -217.1707741736691,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": -0.5,
+            "elapsed": 408399.5,
+            "moon": 131.3272633544181,
+            "lat": 4.140181312312399,
+            "sun": 282.04319165080847,
+            "node": 7.258601101348177
+          },
+          "errorArcmin": -97.36419873491286,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": -0.5,
+            "elapsed": 408400.5,
+            "moon": 144.69917716131306,
+            "lat": 3.376033222811306,
+            "sun": 283.0627405204473,
+            "node": 7.205632317760319
+          },
+          "errorArcmin": 23.950629678779478,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": -0.5,
+            "elapsed": 408401.5,
+            "moon": 157.70256913458297,
+            "lat": 2.4559593934220842,
+            "sun": 284.08181340978217,
+            "node": 7.152663534176099
+          },
+          "errorArcmin": 66.154148074977,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": -0.5,
+            "elapsed": 408402.5,
+            "moon": 170.38447792988404,
+            "lat": 1.436400351106443,
+            "sun": 285.1004000540711,
+            "node": 7.099694750588242
+          },
+          "errorArcmin": 103.0686757930448,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": -0.5,
+            "elapsed": 408403.5,
+            "moon": 182.9632373082485,
+            "lat": 0.355600550352581,
+            "sun": 286.11849039113724,
+            "node": 7.046725967004022
+          },
+          "errorArcmin": 97.7942384949074,
+          "latitudeMatch": false,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 1,
+      "time": -0.5,
+      "track": "alm",
+      "mae": 105.96554263970347,
+      "max": 199.63464625962388,
+      "latitudeHits": 1,
+      "signHits": 5,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": -0.5,
+            "elapsed": 563158.5,
+            "moon": 117.93942256233964,
+            "lat": 4.678221638922895,
+            "sun": 281.02216804244927,
+            "node": 7.2959554102271795
+          },
+          "errorArcmin": -199.63464625962388,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": -0.5,
+            "elapsed": 563159.5,
+            "moon": 131.61379718347905,
+            "lat": 4.1253333380761275,
+            "sun": 282.0421828833721,
+            "node": 7.242986625991762
+          },
+          "errorArcmin": -80.17216899125287,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": -0.5,
+            "elapsed": 563160.5,
+            "moon": 144.97828582997977,
+            "lat": 3.357019505207052,
+            "sun": 283.06173221864105,
+            "node": 7.190017843618989
+          },
+          "errorArcmin": 40.697149798788814,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": -0.5,
+            "elapsed": 563161.5,
+            "moon": 157.97365536174402,
+            "lat": 2.434150070999531,
+            "sun": 284.08080558404004,
+            "node": 7.137049059383571
+          },
+          "errorArcmin": 82.41932170463997,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": -0.5,
+            "elapsed": 563162.5,
+            "moon": 170.6506067346445,
+            "lat": 1.412857825794065,
+            "sun": 285.09939271426674,
+            "node": 7.084080275148153
+          },
+          "errorArcmin": 119.03640407867215,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": -0.5,
+            "elapsed": 563163.5,
+            "moon": 183.2305594167541,
+            "lat": 0.3309989268570467,
+            "sun": 286.1174835471229,
+            "node": 7.031111492775381
+          },
+          "errorArcmin": 113.83356500524314,
+          "latitudeMatch": false,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 1,
+      "time": 0,
+      "track": "ht",
+      "mae": 387.4400777436949,
+      "max": 480.12946888665965,
+      "latitudeHits": 2,
+      "signHits": 5,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0,
+            "elapsed": 408399,
+            "moon": 124.5210276932155,
+            "lat": 4.444462690347475,
+            "sun": 281.5332419858148,
+            "node": 7.285085493142105
+          },
+          "errorArcmin": 195.26166159293098,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0,
+            "elapsed": 408400,
+            "moon": 138.05659798488074,
+            "lat": 3.781523320815855,
+            "sun": 282.55302493374506,
+            "node": 7.232116709554248
+          },
+          "errorArcmin": 306.395879092845,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0,
+            "elapsed": 408401,
+            "moon": 151.24790707146212,
+            "lat": 2.9316261338436,
+            "sun": 283.5723371089124,
+            "node": 7.179147925970028
+          },
+          "errorArcmin": 416.8744242877301,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0,
+            "elapsed": 408402,
+            "moon": 164.07368530595022,
+            "lat": 1.9557673264167537,
+            "sun": 284.59116814626736,
+            "node": 7.1261791423821705
+          },
+          "errorArcmin": 448.4211183570119,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0,
+            "elapsed": 408403,
+            "moon": 176.6688244814443,
+            "lat": 0.9018637653113389,
+            "sun": 285.6095078819112,
+            "node": 7.073210358794313
+          },
+          "errorArcmin": 480.12946888665965,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0,
+            "elapsed": 408404,
+            "moon": 189.29263190408324,
+            "lat": -0.19800034347741702,
+            "sun": 286.6273463562494,
+            "node": 7.020241575210093
+          },
+          "errorArcmin": 477.55791424499193,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 1,
+      "time": 0,
+      "track": "alm",
+      "mae": 403.94754538608026,
+      "max": 496.08844300974397,
+      "latitudeHits": 2,
+      "signHits": 5,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0,
+            "elapsed": 563159,
+            "moon": 124.8106130062518,
+            "lat": 4.432189347697575,
+            "sun": 281.5322329893793,
+            "node": 7.269471017643809
+          },
+          "errorArcmin": 212.63678037510545,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0,
+            "elapsed": 563160,
+            "moon": 138.33962590117426,
+            "lat": 3.7644190859241964,
+            "sun": 282.55201639792017,
+            "node": 7.216502235271037
+          },
+          "errorArcmin": 323.3775540704528,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0,
+            "elapsed": 563161,
+            "moon": 151.52289933880934,
+            "lat": 2.9110531221543248,
+            "sun": 283.5713290438689,
+            "node": 7.163533451035619
+          },
+          "errorArcmin": 433.37396032856304,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0,
+            "elapsed": 563162,
+            "moon": 164.3416289519049,
+            "lat": 1.9329901170880823,
+            "sun": 284.59016056215955,
+            "node": 7.1105646677315235
+          },
+          "errorArcmin": 464.49773711429316,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0,
+            "elapsed": 563163,
+            "moon": 176.9348073834957,
+            "lat": 0.8777107711571617,
+            "sun": 285.608500788813,
+            "node": 7.057595883496106
+          },
+          "errorArcmin": 496.08844300974397,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0,
+            "elapsed": 563164,
+            "moon": 189.56184662363876,
+            "lat": -0.22280294062884443,
+            "sun": 286.62633976385064,
+            "node": 7.00462710019201
+          },
+          "errorArcmin": 493.7107974183232,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 1,
+      "time": 0.5,
+      "track": "ht",
+      "mae": 776.1469489989554,
+      "max": 859.2782006869197,
+      "latitudeHits": 2,
+      "signHits": 4,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0.5,
+            "elapsed": 408399.5,
+            "moon": 131.3272633544181,
+            "lat": 4.140181312312399,
+            "sun": 282.04319165080847,
+            "node": 7.258601101348177
+          },
+          "errorArcmin": 603.6358012650908,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0.5,
+            "elapsed": 408400.5,
+            "moon": 144.69917716131306,
+            "lat": 3.376033222811306,
+            "sun": 283.0627405204473,
+            "node": 7.205632317760319
+          },
+          "errorArcmin": 704.9506296787877,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0.5,
+            "elapsed": 408401.5,
+            "moon": 157.70256913458297,
+            "lat": 2.4559593934220842,
+            "sun": 284.08181340978217,
+            "node": 7.152663534176099
+          },
+          "errorArcmin": 804.1541480749811,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0.5,
+            "elapsed": 408402.5,
+            "moon": 170.38447792988404,
+            "lat": 1.436400351106443,
+            "sun": 285.1004000540711,
+            "node": 7.099694750588242
+          },
+          "errorArcmin": 827.0686757930412,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0.5,
+            "elapsed": 408403.5,
+            "moon": 182.9632373082485,
+            "lat": 0.355600550352581,
+            "sun": 286.11849039113724,
+            "node": 7.046725967004022
+          },
+          "errorArcmin": 857.794238494912,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0.5,
+            "elapsed": 408404.5,
+            "moon": 195.65463667811537,
+            "lat": -0.7519956039610327,
+            "sun": 287.13607456481157,
+            "node": 6.9937571834161645
+          },
+          "errorArcmin": 859.2782006869197,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 1,
+      "time": 0.5,
+      "track": "alm",
+      "mae": 792.5502366960778,
+      "max": 875.4871485803801,
+      "latitudeHits": 2,
+      "signHits": 4,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0.5,
+            "elapsed": 563159.5,
+            "moon": 131.61379718347905,
+            "lat": 4.1253333380761275,
+            "sun": 282.0421828833721,
+            "node": 7.242986625991762
+          },
+          "errorArcmin": 620.8278310087439,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0.5,
+            "elapsed": 563160.5,
+            "moon": 144.97828582997977,
+            "lat": 3.357019505207052,
+            "sun": 283.06173221864105,
+            "node": 7.190017843618989
+          },
+          "errorArcmin": 721.6971497987834,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0.5,
+            "elapsed": 563161.5,
+            "moon": 157.97365536174402,
+            "lat": 2.434150070999531,
+            "sun": 284.08080558404004,
+            "node": 7.137049059383571
+          },
+          "errorArcmin": 820.4193217046441,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0.5,
+            "elapsed": 563162.5,
+            "moon": 170.6506067346445,
+            "lat": 1.412857825794065,
+            "sun": 285.09939271426674,
+            "node": 7.084080275148153
+          },
+          "errorArcmin": 843.0364040786685,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0.5,
+            "elapsed": 563163.5,
+            "moon": 183.2305594167541,
+            "lat": 0.3309989268570467,
+            "sun": 286.1174835471229,
+            "node": 7.031111492775381
+          },
+          "errorArcmin": 873.8335650052477,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0.5,
+            "elapsed": 563164.5,
+            "moon": 195.92478580967304,
+            "lat": -0.7766102746024732,
+            "sun": 287.1350682263544,
+            "node": 6.978142708539963
+          },
+          "errorArcmin": 875.4871485803801,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 8,
+      "time": -0.5,
+      "track": "ht",
+      "mae": 5244.035688371113,
+      "max": 5289.628028008669,
+      "latitudeHits": 5,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": -0.5,
+            "elapsed": 408405.5,
+            "moon": 208.31641890769583,
+            "lat": -1.8203978040975688,
+            "sun": 288.15314292793255,
+            "node": 6.940788399831945
+          },
+          "errorArcmin": 5222.985134461751,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": -0.5,
+            "elapsed": 408406.5,
+            "moon": 220.5958460296565,
+            "lat": -2.772365984573701,
+            "sun": 289.1696860452,
+            "node": 6.887819616244087
+          },
+          "errorArcmin": 5258.750761779388,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": -0.5,
+            "elapsed": 408407.5,
+            "moon": 232.46046713347778,
+            "lat": -3.5717054999796964,
+            "sun": 290.18569469618456,
+            "node": 6.83485083265623
+          },
+          "errorArcmin": 5289.628028008669,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": -0.5,
+            "elapsed": 408408.5,
+            "moon": 244.1692861039876,
+            "lat": -4.2101137146061385,
+            "sun": 291.2011598775923,
+            "node": 6.78188204907201
+          },
+          "errorArcmin": 5254.157166239254,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": -0.5,
+            "elapsed": 408409.5,
+            "moon": 255.97690696235645,
+            "lat": -4.674867015950135,
+            "sun": 292.21607280598346,
+            "node": 6.728913265484152
+          },
+          "errorArcmin": 5238.61441774139,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": -0.5,
+            "elapsed": 408410.5,
+            "moon": 268.0013103666038,
+            "lat": -4.942660644852501,
+            "sun": 293.2304249199874,
+            "node": 6.675944481899933
+          },
+          "errorArcmin": 5200.078621996225,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 8,
+      "time": -0.5,
+      "track": "alm",
+      "mae": 5259.235744958817,
+      "max": 5304.458510303821,
+      "latitudeHits": 5,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": -0.5,
+            "elapsed": 563165.5,
+            "moon": 208.58137906638922,
+            "lat": -1.8431590653889263,
+            "sun": 288.15213710435114,
+            "node": 6.9251739252358675
+          },
+          "errorArcmin": 5238.882743983354,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": -0.5,
+            "elapsed": 563166.5,
+            "moon": 220.8500102456993,
+            "lat": -2.7919179497666256,
+            "sun": 289.16868074590195,
+            "node": 6.87220514100045
+          },
+          "errorArcmin": 5274.000614741963,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": -0.5,
+            "elapsed": 563167.5,
+            "moon": 232.70764183839708,
+            "lat": -3.587716621638771,
+            "sun": 290.18468993000397,
+            "node": 6.819236357696354
+          },
+          "errorArcmin": 5304.458510303821,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": -0.5,
+            "elapsed": 563168.5,
+            "moon": 244.41617771427536,
+            "lat": -4.222433592935151,
+            "sun": 291.2001556533269,
+            "node": 6.766267574392259
+          },
+          "errorArcmin": 5268.97066285652,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": -0.5,
+            "elapsed": 563169.5,
+            "moon": 256.2277909836407,
+            "lat": -4.683073657071109,
+            "sun": 292.21506913233225,
+            "node": 6.713298790156841
+          },
+          "errorArcmin": 5253.667459018445,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": -0.5,
+            "elapsed": 563170.5,
+            "moon": 268.25724131414677,
+            "lat": -4.946187809371313,
+            "sun": 293.229421805249,
+            "node": 6.660330006852746
+          },
+          "errorArcmin": 5215.434478848803,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 8,
+      "time": 0,
+      "track": "ht",
+      "mae": 5603.905848042942,
+      "max": 5640.946218163558,
+      "latitudeHits": 5,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0,
+            "elapsed": 408406,
+            "moon": 214.51634355531542,
+            "lat": -2.314327934197429,
+            "sun": 288.6614807236381,
+            "node": 6.914304008038016
+          },
+          "errorArcmin": 5594.980613318926,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0,
+            "elapsed": 408407,
+            "moon": 226.56674617036924,
+            "lat": -3.1918003210057435,
+            "sun": 289.67775774684037,
+            "node": 6.861335224450158
+          },
+          "errorArcmin": 5617.004770222152,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0,
+            "elapsed": 408408,
+            "moon": 238.31577030272592,
+            "lat": -3.911515407156566,
+            "sun": 290.69349577470007,
+            "node": 6.808366440865939
+          },
+          "errorArcmin": 5640.946218163558,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0,
+            "elapsed": 408409,
+            "moon": 250.04995209708636,
+            "lat": -4.465495715877786,
+            "sun": 291.70868591369936,
+            "node": 6.755397657278081
+          },
+          "errorArcmin": 5606.997125825181,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0,
+            "elapsed": 408410,
+            "moon": 261.9599165147629,
+            "lat": -4.8349974532043065,
+            "sun": 292.7233194911205,
+            "node": 6.7024288736938615
+          },
+          "errorArcmin": 5597.594990885775,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0,
+            "elapsed": 408411,
+            "moon": 274.0985228307011,
+            "lat": -4.995032643593295,
+            "sun": 293.73738805754715,
+            "node": 6.649460090106004
+          },
+          "errorArcmin": 5565.911369842062,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 8,
+      "time": 0,
+      "track": "alm",
+      "mae": 5619.065258686827,
+      "max": 5655.723200754087,
+      "latitudeHits": 5,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0,
+            "elapsed": 563166,
+            "moon": 214.77593948792912,
+            "lat": -2.3355748837612653,
+            "sun": 288.66047516105823,
+            "node": 6.898689532652497
+          },
+          "errorArcmin": 5610.556369275748,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0,
+            "elapsed": 563167,
+            "moon": 226.81657358004577,
+            "lat": -3.209592273305533,
+            "sun": 289.6767527128977,
+            "node": 6.845720750279725
+          },
+          "errorArcmin": 5631.994414802743,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0,
+            "elapsed": 563168,
+            "moon": 238.5620533459014,
+            "lat": -3.9257148541461175,
+            "sun": 290.6924912784808,
+            "node": 6.792751966044307
+          },
+          "errorArcmin": 5655.723200754087,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0,
+            "elapsed": 563169,
+            "moon": 250.29852784503157,
+            "lat": -4.475827529490889,
+            "sun": 291.7076819637124,
+            "node": 6.7397831827402115
+          },
+          "errorArcmin": 5621.911670701893,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0,
+            "elapsed": 563170,
+            "moon": 262.2133452209546,
+            "lat": -4.84093244586394,
+            "sun": 292.7223160958349,
+            "node": 6.686814398504794
+          },
+          "errorArcmin": 5612.800713257277,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0,
+            "elapsed": 563171,
+            "moon": 274.35675305548705,
+            "lat": -4.996041760700834,
+            "sun": 293.73638522532997,
+            "node": 6.633845615200698
+          },
+          "errorArcmin": 5581.405183329221,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 8,
+      "time": 0.5,
+      "track": "ht",
+      "mae": 5963.337474226796,
+      "max": 5992.157166239258,
+      "latitudeHits": 5,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0.5,
+            "elapsed": 408406.5,
+            "moon": 220.5958460296565,
+            "lat": -2.772365984573701,
+            "sun": 289.1696860452,
+            "node": 6.887819616244087
+          },
+          "errorArcmin": 5959.750761779392,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0.5,
+            "elapsed": 408407.5,
+            "moon": 232.46046713347778,
+            "lat": -3.5717054999796964,
+            "sun": 290.18569469618456,
+            "node": 6.83485083265623
+          },
+          "errorArcmin": 5970.628028008664,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0.5,
+            "elapsed": 408408.5,
+            "moon": 244.1692861039876,
+            "lat": -4.2101137146061385,
+            "sun": 291.2011598775923,
+            "node": 6.78188204907201
+          },
+          "errorArcmin": 5992.157166239258,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0.5,
+            "elapsed": 408409.5,
+            "moon": 255.97690696235645,
+            "lat": -4.674867015950135,
+            "sun": 292.21607280598346,
+            "node": 6.728913265484152
+          },
+          "errorArcmin": 5962.614417741386,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0.5,
+            "elapsed": 408410.5,
+            "moon": 268.0013103666038,
+            "lat": -4.942660644852501,
+            "sun": 293.2304249199874,
+            "node": 6.675944481899933
+          },
+          "errorArcmin": 5960.078621996228,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0.5,
+            "elapsed": 408411.5,
+            "moon": 280.2465974932642,
+            "lat": -4.989978406178162,
+            "sun": 294.24420788273187,
+            "node": 6.622975698312075
+          },
+          "errorArcmin": 5934.795849595848,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 796,
+      "start": 8,
+      "time": 0.5,
+      "track": "alm",
+      "mae": 5978.490652275873,
+      "max": 6006.9706628565245,
+      "latitudeHits": 5,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0.5,
+            "elapsed": 563166.5,
+            "moon": 220.8500102456993,
+            "lat": -2.7919179497666256,
+            "sun": 289.16868074590195,
+            "node": 6.87220514100045
+          },
+          "errorArcmin": 5975.000614741959,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0.5,
+            "elapsed": 563167.5,
+            "moon": 232.70764183839708,
+            "lat": -3.587716621638771,
+            "sun": 290.18468993000397,
+            "node": 6.819236357696354
+          },
+          "errorArcmin": 5985.458510303829,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0.5,
+            "elapsed": 563168.5,
+            "moon": 244.41617771427536,
+            "lat": -4.222433592935151,
+            "sun": 291.2001556533269,
+            "node": 6.766267574392259
+          },
+          "errorArcmin": 6006.9706628565245,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0.5,
+            "elapsed": 563169.5,
+            "moon": 256.2277909836407,
+            "lat": -4.683073657071109,
+            "sun": 292.21506913233225,
+            "node": 6.713298790156841
+          },
+          "errorArcmin": 5977.667459018441,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0.5,
+            "elapsed": 563170.5,
+            "moon": 268.25724131414677,
+            "lat": -4.946187809371313,
+            "sun": 293.229421805249,
+            "node": 6.660330006852746
+          },
+          "errorArcmin": 5975.434478848809,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0.5,
+            "elapsed": 563171.5,
+            "moon": 280.5068697980946,
+            "lat": -4.988394939146602,
+            "sun": 294.24320533498167,
+            "node": 6.607361223548651
+          },
+          "errorArcmin": 5950.412187885675,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 1,
+      "time": -0.5,
+      "track": "ht",
+      "mae": 5345.680954542721,
+      "max": 5401.729726522746,
+      "latitudeHits": 1,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": -0.5,
+            "elapsed": 429948.5,
+            "moon": 31.23783789128754,
+            "lat": 4.98387851088661,
+            "sun": 281.47884054058727,
+            "node": 305.8342836012853
+          },
+          "errorArcmin": -5401.729726522746,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": -0.5,
+            "elapsed": 429949.5,
+            "moon": 43.85194161282931,
+            "lat": 4.950354592519934,
+            "sun": 282.4986483015043,
+            "node": 305.7813148176974
+          },
+          "errorArcmin": -5345.883503230241,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": -0.5,
+            "elapsed": 429950.5,
+            "moon": 56.069918480438105,
+            "lat": 4.687463868947261,
+            "sun": 283.517985847981,
+            "node": 305.7283460341132
+          },
+          "errorArcmin": -5293.804891173714,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": -0.5,
+            "elapsed": 429951.5,
+            "moon": 67.99464794280777,
+            "lat": 4.223874184868112,
+            "sun": 284.536842804338,
+            "node": 305.67537725052534
+          },
+          "errorArcmin": -5316.321123431535,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": -0.5,
+            "elapsed": 429952.5,
+            "moon": 79.7970253906135,
+            "lat": 3.583883666311064,
+            "sun": 285.55520899598775,
+            "node": 305.6224084669411
+          },
+          "errorArcmin": -5332.178476563187,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": -0.5,
+            "elapsed": 429953.5,
+            "moon": 91.59719989441822,
+            "lat": 2.79151522957414,
+            "sun": 286.5730744523562,
+            "node": 305.56943968335327
+          },
+          "errorArcmin": -5384.168006334905,
+          "latitudeMatch": false,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 1,
+      "time": -0.5,
+      "track": "alm",
+      "mae": 5330.388341950326,
+      "max": 5385.531589339538,
+      "latitudeHits": 1,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": -0.5,
+            "elapsed": 584708.5,
+            "moon": 31.50780684434102,
+            "lat": 4.985818640364503,
+            "sun": 281.47783151994713,
+            "node": 305.81866912636906
+          },
+          "errorArcmin": -5385.531589339538,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": -0.5,
+            "elapsed": 584709.5,
+            "moon": 44.1130707746571,
+            "lat": 4.946897780081701,
+            "sun": 282.49763974073653,
+            "node": 305.76570034306496
+          },
+          "errorArcmin": -5330.215753520573,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": -0.5,
+            "elapsed": 584710.5,
+            "moon": 56.32301785142067,
+            "lat": 4.679243806475793,
+            "sun": 283.51697775756793,
+            "node": 305.71273155882955
+          },
+          "errorArcmin": -5278.6189289147605,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": -0.5,
+            "elapsed": 584711.5,
+            "moon": 68.24332896856288,
+            "lat": 4.2114804817550455,
+            "sun": 284.53583519438416,
+            "node": 305.6597627764568
+          },
+          "errorArcmin": -5301.400261886229,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": -0.5,
+            "elapsed": 584712.5,
+            "moon": 80.04484177408062,
+            "lat": 3.5678153068261684,
+            "sun": 285.55420187639766,
+            "node": 305.60679399222136
+          },
+          "errorArcmin": -5317.30949355516,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": -0.5,
+            "elapsed": 584713.5,
+            "moon": 91.84576625857176,
+            "lat": 2.7723683462888227,
+            "sun": 286.5720678330108,
+            "node": 305.55382520798594
+          },
+          "errorArcmin": -5369.254024485697,
+          "latitudeMatch": false,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 1,
+      "time": 0,
+      "track": "ht",
+      "mae": 4983.517224730758,
+      "max": 5029.432579563868,
+      "latitudeHits": 1,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0,
+            "elapsed": 429949,
+            "moon": 37.595106207545086,
+            "lat": 4.997561282808581,
+            "sun": 281.98880254158917,
+            "node": 305.80779920949135
+          },
+          "errorArcmin": -5020.293627547294,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0,
+            "elapsed": 429950,
+            "moon": 50.0071940381323,
+            "lat": 4.845729899769232,
+            "sun": 283.0083765046634,
+            "node": 305.7548304259035
+          },
+          "errorArcmin": -4976.568357712062,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0,
+            "elapsed": 429951,
+            "moon": 62.05818891510182,
+            "lat": 4.479128639615625,
+            "sun": 284.02747504058425,
+            "node": 305.7018616423193
+          },
+          "errorArcmin": -4934.508665093891,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0,
+            "elapsed": 429952,
+            "moon": 73.90153448748521,
+            "lat": 3.924528297354837,
+            "sun": 285.04608787376924,
+            "node": 305.6488928587314
+          },
+          "errorArcmin": -4961.9079307508855,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0,
+            "elapsed": 429953,
+            "moon": 85.69346353805747,
+            "lat": 3.205014647015611,
+            "sun": 286.0642049312062,
+            "node": 305.5959240751472
+          },
+          "errorArcmin": -4978.392187716549,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0,
+            "elapsed": 429954,
+            "moon": 97.5094570072689,
+            "lat": 2.347613835057319,
+            "sun": 287.081816345604,
+            "node": 305.54295529155934
+          },
+          "errorArcmin": -5029.432579563868,
+          "latitudeMatch": false,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 1,
+      "time": 0,
+      "track": "alm",
+      "mae": 4968.339219195222,
+      "max": 5014.495479132827,
+      "latitudeHits": 1,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0,
+            "elapsed": 584709,
+            "moon": 37.86076495828115,
+            "lat": 4.996733402438425,
+            "sun": 281.98779374966807,
+            "node": 305.792184734717
+          },
+          "errorArcmin": -5004.35410250313,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0,
+            "elapsed": 584710,
+            "moon": 50.2639831748146,
+            "lat": 4.839809077386157,
+            "sun": 283.0073681778199,
+            "node": 305.7392159504816
+          },
+          "errorArcmin": -4961.161009511124,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0,
+            "elapsed": 584711,
+            "moon": 62.30855907708087,
+            "lat": 4.468757116196199,
+            "sun": 284.0264671890825,
+            "node": 305.6862471671775
+          },
+          "errorArcmin": -4919.486455375149,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0,
+            "elapsed": 584712,
+            "moon": 74.14944479826636,
+            "lat": 3.9102334766281155,
+            "sun": 285.0450805077944,
+            "node": 305.6332783838734
+          },
+          "errorArcmin": -4947.03331210402,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0,
+            "elapsed": 584713,
+            "moon": 85.94158405758208,
+            "lat": 3.1873198088620094,
+            "sun": 286.0631980605011,
+            "node": 305.5803096005693
+          },
+          "errorArcmin": -4963.504956545074,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0,
+            "elapsed": 584714,
+            "moon": 97.75840868111959,
+            "lat": 2.3272188389957327,
+            "sun": 287.08080998000685,
+            "node": 305.5273408163339
+          },
+          "errorArcmin": -5014.495479132827,
+          "latitudeMatch": false,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 1,
+      "time": 0.5,
+      "track": "ht",
+      "mae": 4623.782694826061,
+      "max": 4674.340168222778,
+      "latitudeHits": 1,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0.5,
+            "elapsed": 429949.5,
+            "moon": 43.85194161282931,
+            "lat": 4.950354592519934,
+            "sun": 282.4986483015043,
+            "node": 305.7813148176974
+          },
+          "errorArcmin": -4644.88350323024,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0.5,
+            "elapsed": 429950.5,
+            "moon": 56.069918480438105,
+            "lat": 4.687463868947261,
+            "sun": 283.517985847981,
+            "node": 305.7283460341132
+          },
+          "errorArcmin": -4612.804891173713,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0.5,
+            "elapsed": 429951.5,
+            "moon": 67.99464794280777,
+            "lat": 4.223874184868112,
+            "sun": 284.536842804338,
+            "node": 305.67537725052534
+          },
+          "errorArcmin": -4578.321123431534,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0.5,
+            "elapsed": 429952.5,
+            "moon": 79.7970253906135,
+            "lat": 3.583883666311064,
+            "sun": 285.55520899598775,
+            "node": 305.6224084669411
+          },
+          "errorArcmin": -4608.178476563191,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0.5,
+            "elapsed": 429953.5,
+            "moon": 91.59719989441822,
+            "lat": 2.79151522957414,
+            "sun": 286.5730744523562,
+            "node": 305.56943968335327
+          },
+          "errorArcmin": -4624.168006334908,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0.5,
+            "elapsed": 429954.5,
+            "moon": 103.4276638629537,
+            "lat": 1.8781670817237708,
+            "sun": 287.590429410262,
+            "node": 305.5164708997654
+          },
+          "errorArcmin": -4674.340168222778,
+          "latitudeMatch": false,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 1,
+      "time": 0.5,
+      "track": "alm",
+      "mae": 4608.698377964475,
+      "max": 4659.391805424437,
+      "latitudeHits": 1,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0.5,
+            "elapsed": 584709.5,
+            "moon": 44.1130707746571,
+            "lat": 4.946897780081701,
+            "sun": 282.49763974073653,
+            "node": 305.76570034306496
+          },
+          "errorArcmin": -4629.215753520573,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0.5,
+            "elapsed": 584710.5,
+            "moon": 56.32301785142067,
+            "lat": 4.679243806475793,
+            "sun": 283.51697775756793,
+            "node": 305.71273155882955
+          },
+          "errorArcmin": -4597.618928914759,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0.5,
+            "elapsed": 584711.5,
+            "moon": 68.24332896856288,
+            "lat": 4.2114804817550455,
+            "sun": 284.53583519438416,
+            "node": 305.6597627764568
+          },
+          "errorArcmin": -4563.400261886228,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0.5,
+            "elapsed": 584712.5,
+            "moon": 80.04484177408062,
+            "lat": 3.5678153068261684,
+            "sun": 285.55420187639766,
+            "node": 305.60679399222136
+          },
+          "errorArcmin": -4593.3094935551635,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0.5,
+            "elapsed": 584713.5,
+            "moon": 91.84576625857176,
+            "lat": 2.7723683462888227,
+            "sun": 286.5720678330108,
+            "node": 305.55382520798594
+          },
+          "errorArcmin": -4609.254024485692,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0.5,
+            "elapsed": 584714.5,
+            "moon": 103.67680324292604,
+            "lat": 1.8567545615702485,
+            "sun": 287.5894233005954,
+            "node": 305.50085642468184
+          },
+          "errorArcmin": -4659.391805424437,
+          "latitudeMatch": false,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 8,
+      "time": -0.5,
+      "track": "ht",
+      "mae": 361.0012260398446,
+      "max": 391.5591607013698,
+      "latitudeHits": 6,
+      "signHits": 4,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": -0.5,
+            "elapsed": 429955.5,
+            "moon": 115.26139140613617,
+            "lat": 0.8845165005128283,
+            "sun": 288.6072643167897,
+            "node": 305.4635021161812
+          },
+          "errorArcmin": -360.3165156318255,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": -0.5,
+            "elapsed": 429956.5,
+            "moon": 127.05686379682192,
+            "lat": -0.14346756045483364,
+            "sun": 289.62356983238124,
+            "node": 305.41053333259333
+          },
+          "errorArcmin": -353.5881721906844,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": -0.5,
+            "elapsed": 429957.5,
+            "moon": 138.80462784118856,
+            "lat": -1.1613386551936011,
+            "sun": 290.63933683317885,
+            "node": 305.3575645490091
+          },
+          "errorArcmin": -329.72232952869035,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": -0.5,
+            "elapsed": 429958.5,
+            "moon": 150.57177983344167,
+            "lat": -2.1319840938715293,
+            "sun": 291.65455641382573,
+            "node": 305.30459576542125
+          },
+          "errorArcmin": -361.69320999349793,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": -0.5,
+            "elapsed": 429959.5,
+            "moon": 162.51453386344997,
+            "lat": -3.024930482685834,
+            "sun": 292.66921988981994,
+            "node": 305.25162698183703
+          },
+          "errorArcmin": -369.12796819299956,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": -0.5,
+            "elapsed": 429960.5,
+            "moon": 174.80734732164387,
+            "lat": -3.806150046198294,
+            "sun": 293.6833187997245,
+            "node": 305.1986581982492
+          },
+          "errorArcmin": -391.5591607013698,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 8,
+      "time": -0.5,
+      "track": "alm",
+      "mae": 345.90846914239023,
+      "max": 375.74724002883613,
+      "latitudeHits": 6,
+      "signHits": 4,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": -0.5,
+            "elapsed": 584715.5,
+            "moon": 115.51009220862585,
+            "lat": 0.8618321704967823,
+            "sun": 288.6062587263269,
+            "node": 305.44788764137775
+          },
+          "errorArcmin": -345.39446748245155,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": -0.5,
+            "elapsed": 584716.5,
+            "moon": 127.30431895265923,
+            "lat": -0.16638461620113015,
+            "sun": 289.62256477007463,
+            "node": 305.39491885807365
+          },
+          "errorArcmin": -338.7408628404455,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": -0.5,
+            "elapsed": 584717.5,
+            "moon": 139.05130416873686,
+            "lat": -1.1835645060096878,
+            "sun": 290.63833230794626,
+            "node": 305.34195007383823
+          },
+          "errorArcmin": -314.9217498757889,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": -0.5,
+            "elapsed": 584718.5,
+            "moon": 150.82025199065686,
+            "lat": -2.1527905194010266,
+            "sun": 291.65355243448744,
+            "node": 305.28898129053414
+          },
+          "errorArcmin": -346.78488056058995,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": -0.5,
+            "elapsed": 584719.5,
+            "moon": 162.76897309889614,
+            "lat": -3.043655156161188,
+            "sun": 292.6682164647368,
+            "node": 305.23601250723004
+          },
+          "errorArcmin": -353.8616140662293,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": -0.5,
+            "elapsed": 584720.5,
+            "moon": 175.07087933285277,
+            "lat": -3.8219051801456505,
+            "sun": 293.68231593721566,
+            "node": 305.1830437229946
+          },
+          "errorArcmin": -375.74724002883613,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 8,
+      "time": 0,
+      "track": "ht",
+      "mae": 8.631227150432323,
+      "max": 22.666918628283383,
+      "latitudeHits": 6,
+      "signHits": 6,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0,
+            "elapsed": 429956,
+            "moon": 121.1658117685547,
+            "lat": 0.37191804800544015,
+            "sun": 289.11548382381784,
+            "node": 305.43701772438726
+          },
+          "errorArcmin": -6.051293886716849,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0,
+            "elapsed": 429957,
+            "moon": 132.93474375893788,
+            "lat": -0.6561975660248004,
+            "sun": 290.13152120889276,
+            "node": 305.38404894080304
+          },
+          "errorArcmin": -0.9153744637296768,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0,
+            "elapsed": 429958,
+            "moon": 144.67778197713812,
+            "lat": -1.6545462312284247,
+            "sun": 291.14701559897617,
+            "node": 305.3310801572152
+          },
+          "errorArcmin": 22.666918628283383,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0,
+            "elapsed": 429959,
+            "moon": 156.5092160921588,
+            "lat": -2.590049299628591,
+            "sun": 292.1619581989655,
+            "node": 305.2781113736273
+          },
+          "errorArcmin": -5.447034470473682,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0,
+            "elapsed": 429960,
+            "moon": 168.60929512416055,
+            "lat": -3.4321273287604255,
+            "sun": 293.176340435587,
+            "node": 305.2251425900431
+          },
+          "errorArcmin": -3.4422925503645274,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0,
+            "elapsed": 429961,
+            "moon": 181.1122591849496,
+            "lat": -4.14060947089381,
+            "sun": 294.1901539598317,
+            "node": 305.17217380645525
+          },
+          "errorArcmin": -13.264448903025823,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 8,
+      "time": 0,
+      "track": "alm",
+      "mae": 14.124927807370113,
+      "max": 37.49379283546659,
+      "latitudeHits": 6,
+      "signHits": 6,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0,
+            "elapsed": 584716,
+            "moon": 121.41393648628025,
+            "lat": 0.3489911900627985,
+            "sun": 289.1144784962148,
+            "node": 305.4214032497257
+          },
+          "errorArcmin": 8.836189176815878,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0,
+            "elapsed": 584717,
+            "moon": 133.18163061101654,
+            "lat": -0.6788722573667412,
+            "sun": 290.13051641405195,
+            "node": 305.3684344654903
+          },
+          "errorArcmin": 13.897836660989924,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0,
+            "elapsed": 584718,
+            "moon": 144.92489654725773,
+            "lat": -1.676143189197651,
+            "sun": 291.1460113456467,
+            "node": 305.3154656821862
+          },
+          "errorArcmin": 37.49379283546659,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0,
+            "elapsed": 584719,
+            "moon": 156.76013502196815,
+            "lat": -2.609905157999368,
+            "sun": 292.16095449567865,
+            "node": 305.2624968988821
+          },
+          "errorArcmin": 9.608101318087847,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0,
+            "elapsed": 584720,
+            "moon": 168.86808184743813,
+            "lat": -3.4495002859860042,
+            "sun": 293.17533729083266,
+            "node": 305.209528115578
+          },
+          "errorArcmin": 12.084910846290313,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0,
+            "elapsed": 584721,
+            "moon": 181.38047893344287,
+            "lat": -4.154449528325216,
+            "sun": 294.1891513816372,
+            "node": 305.1565593313426
+          },
+          "errorArcmin": 2.828736006570125,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 8,
+      "time": 0.5,
+      "track": "ht",
+      "mae": 361.5732092607311,
+      "max": 376.30679000649934,
+      "latitudeHits": 5,
+      "signHits": 5,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0.5,
+            "elapsed": 429956.5,
+            "moon": 127.05686379682192,
+            "lat": -0.14346756045483364,
+            "sun": 289.62356983238124,
+            "node": 305.41053333259333
+          },
+          "errorArcmin": 347.4118278093192,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0.5,
+            "elapsed": 429957.5,
+            "moon": 138.80462784118856,
+            "lat": -1.1613386551936011,
+            "sun": 290.63933683317885,
+            "node": 305.3575645490091
+          },
+          "errorArcmin": 351.27767047131783,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0.5,
+            "elapsed": 429958.5,
+            "moon": 150.57177983344167,
+            "lat": -2.1319840938715293,
+            "sun": 291.65455641382573,
+            "node": 305.30459576542125
+          },
+          "errorArcmin": 376.30679000649934,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0.5,
+            "elapsed": 429959.5,
+            "moon": 162.51453386344997,
+            "lat": -3.024930482685834,
+            "sun": 292.66921988981994,
+            "node": 305.25162698183703
+          },
+          "errorArcmin": 354.8720318069968,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0.5,
+            "elapsed": 429960.5,
+            "moon": 174.80734732164387,
+            "lat": -3.806150046198294,
+            "sun": 293.6833187997245,
+            "node": 305.1986581982492
+          },
+          "errorArcmin": 368.4408392986347,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0.5,
+            "elapsed": 429961.5,
+            "moon": 187.51883493619368,
+            "lat": -4.4287198527278555,
+            "sun": 294.69684490753184,
+            "node": 305.14568941466496
+          },
+          "errorArcmin": 371.1300961716188,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    {
+      "year": 855,
+      "start": 8,
+      "time": 0.5,
+      "track": "alm",
+      "mae": 376.9045031179144,
+      "max": 391.2151194394073,
+      "latitudeHits": 5,
+      "signHits": 5,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0.5,
+            "elapsed": 584716.5,
+            "moon": 127.30431895265923,
+            "lat": -0.16638461620113015,
+            "sun": 289.62256477007463,
+            "node": 305.39491885807365
+          },
+          "errorArcmin": 362.2591371595581,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0.5,
+            "elapsed": 584717.5,
+            "moon": 139.05130416873686,
+            "lat": -1.1835645060096878,
+            "sun": 290.63833230794626,
+            "node": 305.34195007383823
+          },
+          "errorArcmin": 366.07825012421245,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0.5,
+            "elapsed": 584718.5,
+            "moon": 150.82025199065686,
+            "lat": -2.1527905194010266,
+            "sun": 291.65355243448744,
+            "node": 305.28898129053414
+          },
+          "errorArcmin": 391.2151194394073,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0.5,
+            "elapsed": 584719.5,
+            "moon": 162.76897309889614,
+            "lat": -3.043655156161188,
+            "sun": 292.6682164647368,
+            "node": 305.23601250723004
+          },
+          "errorArcmin": 370.13838593376704,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0.5,
+            "elapsed": 584720.5,
+            "moon": 175.07087933285277,
+            "lat": -3.8219051801456505,
+            "sun": 293.68231593721566,
+            "node": 305.1830437229946
+          },
+          "errorArcmin": 384.2527599711684,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0.5,
+            "elapsed": 584721.5,
+            "moon": 187.79138943465625,
+            "lat": -4.440345027190413,
+            "sun": 294.6958426156923,
+            "node": 305.13007493969053
+          },
+          "errorArcmin": 387.4833660793729,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "best": {
+      "year": 855,
+      "start": 8,
+      "time": 0,
+      "track": "ht",
+      "mae": 8.631227150432323,
+      "max": 22.666918628283383,
+      "latitudeHits": 6,
+      "signHits": 6,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0,
+            "elapsed": 429956,
+            "moon": 121.1658117685547,
+            "lat": 0.37191804800544015,
+            "sun": 289.11548382381784,
+            "node": 305.43701772438726
+          },
+          "errorArcmin": -6.051293886716849,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0,
+            "elapsed": 429957,
+            "moon": 132.93474375893788,
+            "lat": -0.6561975660248004,
+            "sun": 290.13152120889276,
+            "node": 305.38404894080304
+          },
+          "errorArcmin": -0.9153744637296768,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0,
+            "elapsed": 429958,
+            "moon": 144.67778197713812,
+            "lat": -1.6545462312284247,
+            "sun": 291.14701559897617,
+            "node": 305.3310801572152
+          },
+          "errorArcmin": 22.666918628283383,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0,
+            "elapsed": 429959,
+            "moon": 156.5092160921588,
+            "lat": -2.590049299628591,
+            "sun": 292.1619581989655,
+            "node": 305.2781113736273
+          },
+          "errorArcmin": -5.447034470473682,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0,
+            "elapsed": 429960,
+            "moon": 168.60929512416055,
+            "lat": -3.4321273287604255,
+            "sun": 293.176340435587,
+            "node": 305.2251425900431
+          },
+          "errorArcmin": -3.4422925503645274,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0,
+            "elapsed": 429961,
+            "moon": 181.1122591849496,
+            "lat": -4.14060947089381,
+            "sun": 294.1901539598317,
+            "node": 305.17217380645525
+          },
+          "errorArcmin": -13.264448903025823,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    "old": {
+      "year": 796,
+      "start": 8,
+      "time": 0,
+      "track": "ht",
+      "mae": 5603.905848042942,
+      "max": 5640.946218163558,
+      "latitudeHits": 5,
+      "signHits": 0,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0,
+            "elapsed": 408406,
+            "moon": 214.51634355531542,
+            "lat": -2.314327934197429,
+            "sun": 288.6614807236381,
+            "node": 6.914304008038016
+          },
+          "errorArcmin": 5594.980613318926,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0,
+            "elapsed": 408407,
+            "moon": 226.56674617036924,
+            "lat": -3.1918003210057435,
+            "sun": 289.67775774684037,
+            "node": 6.861335224450158
+          },
+          "errorArcmin": 5617.004770222152,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0,
+            "elapsed": 408408,
+            "moon": 238.31577030272592,
+            "lat": -3.911515407156566,
+            "sun": 290.69349577470007,
+            "node": 6.808366440865939
+          },
+          "errorArcmin": 5640.946218163558,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0,
+            "elapsed": 408409,
+            "moon": 250.04995209708636,
+            "lat": -4.465495715877786,
+            "sun": 291.70868591369936,
+            "node": 6.755397657278081
+          },
+          "errorArcmin": 5606.997125825181,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0,
+            "elapsed": 408410,
+            "moon": 261.9599165147629,
+            "lat": -4.8349974532043065,
+            "sun": 292.7233194911205,
+            "node": 6.7024288736938615
+          },
+          "errorArcmin": 5597.594990885775,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0,
+            "elapsed": 408411,
+            "moon": 274.0985228307011,
+            "lat": -4.995032643593295,
+            "sun": 293.73738805754715,
+            "node": 6.649460090106004
+          },
+          "errorArcmin": 5565.911369842062,
+          "latitudeMatch": true,
+          "signMatch": false
+        }
+      ]
+    },
+    "mixed": {
+      "year": 796,
+      "start": 1,
+      "time": 0,
+      "track": "ht",
+      "mae": 387.4400777436949,
+      "max": 480.12946888665965,
+      "latitudeHits": 2,
+      "signHits": 5,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": 0,
+            "elapsed": 408399,
+            "moon": 124.5210276932155,
+            "lat": 4.444462690347475,
+            "sun": 281.5332419858148,
+            "node": 7.285085493142105
+          },
+          "errorArcmin": 195.26166159293098,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": 0,
+            "elapsed": 408400,
+            "moon": 138.05659798488074,
+            "lat": 3.781523320815855,
+            "sun": 282.55302493374506,
+            "node": 7.232116709554248
+          },
+          "errorArcmin": 306.395879092845,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": 0,
+            "elapsed": 408401,
+            "moon": 151.24790707146212,
+            "lat": 2.9316261338436,
+            "sun": 283.5723371089124,
+            "node": 7.179147925970028
+          },
+          "errorArcmin": 416.8744242877301,
+          "latitudeMatch": false,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": 0,
+            "elapsed": 408402,
+            "moon": 164.07368530595022,
+            "lat": 1.9557673264167537,
+            "sun": 284.59116814626736,
+            "node": 7.1261791423821705
+          },
+          "errorArcmin": 448.4211183570119,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": 0,
+            "elapsed": 408403,
+            "moon": 176.6688244814443,
+            "lat": 0.9018637653113389,
+            "sun": 285.6095078819112,
+            "node": 7.073210358794313
+          },
+          "errorArcmin": 480.12946888665965,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": 0,
+            "elapsed": 408404,
+            "moon": 189.29263190408324,
+            "lat": -0.19800034347741702,
+            "sun": 286.6273463562494,
+            "node": 7.020241575210093
+          },
+          "errorArcmin": 477.55791424499193,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    },
+    "bestOld": {
+      "year": 796,
+      "start": 1,
+      "time": -0.5,
+      "track": "ht",
+      "mae": 100.91711082504844,
+      "max": 217.1707741736691,
+      "latitudeHits": 1,
+      "signHits": 5,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 1,
+            "t": -0.5,
+            "elapsed": 408398.5,
+            "moon": 117.64715376377217,
+            "lat": 4.687645886242695,
+            "sun": 281.0231772651873,
+            "node": 7.311569884932396
+          },
+          "errorArcmin": -217.1707741736691,
+          "latitudeMatch": true,
+          "signMatch": false
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 2,
+            "t": -0.5,
+            "elapsed": 408399.5,
+            "moon": 131.3272633544181,
+            "lat": 4.140181312312399,
+            "sun": 282.04319165080847,
+            "node": 7.258601101348177
+          },
+          "errorArcmin": -97.36419873491286,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 3,
+            "t": -0.5,
+            "elapsed": 408400.5,
+            "moon": 144.69917716131306,
+            "lat": 3.376033222811306,
+            "sun": 283.0627405204473,
+            "node": 7.205632317760319
+          },
+          "errorArcmin": 23.950629678779478,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 4,
+            "t": -0.5,
+            "elapsed": 408401.5,
+            "moon": 157.70256913458297,
+            "lat": 2.4559593934220842,
+            "sun": 284.08181340978217,
+            "node": 7.152663534176099
+          },
+          "errorArcmin": 66.154148074977,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 5,
+            "t": -0.5,
+            "elapsed": 408402.5,
+            "moon": 170.38447792988404,
+            "lat": 1.436400351106443,
+            "sun": 285.1004000540711,
+            "node": 7.099694750588242
+          },
+          "errorArcmin": 103.0686757930448,
+          "latitudeMatch": false,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 6,
+            "t": -0.5,
+            "elapsed": 408403.5,
+            "moon": 182.9632373082485,
+            "lat": 0.355600550352581,
+            "sun": 286.11849039113724,
+            "node": 7.046725967004022
+          },
+          "errorArcmin": 97.7942384949074,
+          "latitudeMatch": false,
+          "signMatch": true
+        }
+      ]
+    },
+    "bestNew": {
+      "year": 855,
+      "start": 8,
+      "time": 0,
+      "track": "ht",
+      "mae": 8.631227150432323,
+      "max": 22.666918628283383,
+      "latitudeHits": 6,
+      "signHits": 6,
+      "rows": [
+        {
+          "target": {
+            "day": 8,
+            "tybi": 13,
+            "lunarDay": 17,
+            "moon": 121.26666666666667,
+            "latitudeSign": "N"
+          },
+          "pred": {
+            "day": 8,
+            "t": 0,
+            "elapsed": 429956,
+            "moon": 121.1658117685547,
+            "lat": 0.37191804800544015,
+            "sun": 289.11548382381784,
+            "node": 305.43701772438726
+          },
+          "errorArcmin": -6.051293886716849,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 9,
+            "tybi": 14,
+            "lunarDay": 18,
+            "moon": 132.95,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 9,
+            "t": 0,
+            "elapsed": 429957,
+            "moon": 132.93474375893788,
+            "lat": -0.6561975660248004,
+            "sun": 290.13152120889276,
+            "node": 305.38404894080304
+          },
+          "errorArcmin": -0.9153744637296768,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 10,
+            "tybi": 15,
+            "lunarDay": 19,
+            "moon": 144.3,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 10,
+            "t": 0,
+            "elapsed": 429958,
+            "moon": 144.67778197713812,
+            "lat": -1.6545462312284247,
+            "sun": 291.14701559897617,
+            "node": 305.3310801572152
+          },
+          "errorArcmin": 22.666918628283383,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 11,
+            "tybi": 16,
+            "lunarDay": 20,
+            "moon": 156.6,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 11,
+            "t": 0,
+            "elapsed": 429959,
+            "moon": 156.5092160921588,
+            "lat": -2.590049299628591,
+            "sun": 292.1619581989655,
+            "node": 305.2781113736273
+          },
+          "errorArcmin": -5.447034470473682,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 12,
+            "tybi": 17,
+            "lunarDay": 21,
+            "moon": 168.66666666666666,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 12,
+            "t": 0,
+            "elapsed": 429960,
+            "moon": 168.60929512416055,
+            "lat": -3.4321273287604255,
+            "sun": 293.176340435587,
+            "node": 305.2251425900431
+          },
+          "errorArcmin": -3.4422925503645274,
+          "latitudeMatch": true,
+          "signMatch": true
+        },
+        {
+          "target": {
+            "day": 13,
+            "tybi": 18,
+            "lunarDay": 22,
+            "moon": 181.33333333333334,
+            "latitudeSign": "S"
+          },
+          "pred": {
+            "day": 13,
+            "t": 0,
+            "elapsed": 429961,
+            "moon": 181.1122591849496,
+            "lat": -4.14060947089381,
+            "sun": 294.1901539598317,
+            "node": 305.17217380645525
+          },
+          "errorArcmin": -13.264448903025823,
+          "latitudeMatch": true,
+          "signMatch": true
+        }
+      ]
+    }
+  },
+  "checks": {
+    "sixRows": true,
+    "calendarBoth": true,
+    "newNativeUnder15Arcmin": true,
+    "newNativeAllSigns": true,
+    "oldSameDateOver80deg": true,
+    "newBeatsMixed": true,
+    "newBeatsAllOld": true,
+    "negativeDayShift": true,
+    "negativeTime": true,
+    "dailyIncrementsIndependent": true,
+    "solarAmbiguityRetained": true
+  }
+}
