@@ -1,0 +1,2 @@
+# GZ1138 状态与日志增量
+2026-12-10 [ChatGPT] GZ1138 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱fdad3f4a32da8f1189211a4cd1e9d86a4a03a890 CI48472936895 success；树16336未截断定向非全文。实际读巴塔尼360合表raeq blob9db0c1d2084b3badd3592aa1f0c8f5e1c89eaf0a及GZ1094冻结180点；4锚锁Z245.47726′，356留出MAE1.69957/1.82381/151.51324′，180对宫无Z差分MAE2.63826′，最大474′。真/平参数竞争未裁，反号明显不合。V8 9/9；原刻/独立Node/全文CLI/真实历日/Lewis全表未做，不升E3–E5。下一GZ1139：凭证/GZ1138转GZ1139_巴塔尼太阳均差自变量方向与历元重锚留出_chatgpt.md。
