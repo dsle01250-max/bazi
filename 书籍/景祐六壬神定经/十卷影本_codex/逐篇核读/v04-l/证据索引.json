@@ -1,0 +1,51 @@
+{
+  "schema":1,"batch":"SJ-V04-L","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"538e133e2210481557d98a578a50e944bf5ade1d",
+  "observed_upstream_commit":"4677260ee46544fb974a16ac3f8592eb7354394c",
+  "read_scope":{"start":"p147:R 八迍卦九十二","end":"p149:R before 潤下卦九十四",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":3,"new_to_continuous_span":[148,149],
+    "continuous_chapters_cumulative":93,"distinct_pdf_text_pages_in_continuous_span_cumulative":139,
+    "pdf_pages_exhaustively_collated":0,"next":"p149:R 潤下卦九十四"},
+  "sections":[
+    {"id":"V04-92","title":"八迍卦","source":"p147:R–p148:R","attribution_as_written":"靈轄經","role":"同一盤的初、中、日、辰多條件診斷"},
+    {"id":"V04-93","title":"五福卦","source":"p148:R–p149:R","attribution_as_written":"靈轄經","role":"同一盤的末傳回生、天官救應和日上德位"}
+  ],
+  "reference_batch":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-k/证据索引.json",
+  "parallel":{"title":"四庫本大六壬大全卷七，迍福重出條","url":"https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷07","kind":"digital_transcription_not_second_manuscript","day_upper_reading":"午","end_power":"相"},
+  "case":{
+    "source_in_each":["p147:L 正月癸酉日午時","p148:L 正月癸酉日午時"],
+    "day":"癸酉","month":1,"hour":"午","season":"春",
+    "anchors":{"寅":"未","未":"子","丑":"午","酉":"寅"},
+    "lesson_officers":{"午":"螣蛇","寅":"玄武"},
+    "use":"未","passes":"未子巳","pass_officers":["朱雀","白虎","天乙"],
+    "phase_attestations":{"土":"死","木":"旺"},
+    "wood_grave":"未","stellar_name_at_middle":"虛宿",
+    "de_stem":"戊","de_paired_with":"丙","de_locus_ms_probable":"未","de_locus_parallel":"午",
+    "last_outcome_gloss":"傳見五福終受其祿"
+  },
+  "channels":{
+    "obstacles":[
+      {"id":"D1","key":"initial_dead","source":"p147:L","status":"text_and_case"},
+      {"id":"D2","key":"ground_wood_overcomes_initial_earth","source":"p147:L","status":"replayed"},
+      {"id":"D3","key":"ground_wood_at_its_grave_and_overcomes","source":"p147:L–p148:R","status":"replayed"},
+      {"id":"D4","key":"initial_vermilion_bird","source":"p148:R","status":"replayed"},
+      {"id":"D5","key":"vermilion_bird_with_punishment","source":"p148:R","status":"punishment_key_unresolved"},
+      {"id":"D6","key":"lower_overcomes_middle_and_tiger","source":"p148:R","status":"replayed"},
+      {"id":"D7","key":"virtual_mansion_and_tiger","source":"p148:R","status":"textual_mansion_label_not_ephemeris"},
+      {"id":"D8","key":"day_and_branch_adverse_officers","source":"p148:R","status":"replayed_officers"}
+    ],
+    "reliefs":[
+      {"id":"F1","key":"initial_dead_later_recovers","source":"p148:L","status":"formula_attested_later_relative_power_from_parallel"},
+      {"id":"F2","key":"final_generates_initial","source":"p148:L","status":"replayed_end_to_start"},
+      {"id":"F3","key":"vermilion_bird_to_noble","source":"p148:L","status":"replayed_endpoints"},
+      {"id":"F4","key":"noble_rescue_on_final_fire","source":"p148:L–p149:R","status":"label_attested_counteraction_not_independent"},
+      {"id":"F5","key":"day_de_arrival","source":"p149:R","status":"glyph_and_coordinate_open"}
+    ]
+  },
+  "witnesses":[
+    {"file":"../v04-k/ms-147.jpg","page":147,"dpi":150,"box_px":null,"sha256":"ac2bf7d7ae141bd39c45ffefebde8dd925128fc677fdb9af9e14bf9fddad3054"},
+    {"file":"ms-148.jpg","page":148,"dpi":165,"box_px":null,"sha256":"81d66846911f540b18302d9a4aca885abe08bb43935b149322c91b0fce357688"},
+    {"file":"ms-149.jpg","page":149,"dpi":165,"box_px":null,"sha256":"be21f7d8c00f33e6ba1264c60665637e155c7a7995fdd6d6572d47ed6ba9f4c2"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
