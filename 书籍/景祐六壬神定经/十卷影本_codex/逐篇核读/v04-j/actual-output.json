@@ -1,0 +1,147 @@
+{
+  "scope": "Textual address and relation replay, no reconstructed historical birth or prediction.",
+  "V04-88": {
+    "manuscript": {
+      "day": "甲戌",
+      "month": 10,
+      "hour": "辰",
+      "general": "寅",
+      "rotation": 10,
+      "lessons": [
+        "子甲",
+        "戌子",
+        "申戌",
+        "午申"
+      ],
+      "unique_upper_branches": 4,
+      "all_upper_branches_yang": true,
+      "stem_address": "寅",
+      "stem_upper": "子",
+      "day_branch_upper": "申",
+      "day_branch_reaches_stem_address": false,
+      "direct_lower_winners": [],
+      "direct_upper_winners": [
+        "戌",
+        "午"
+      ],
+      "ordinary_remote_gate_open": false,
+      "cross": {
+        "branch_upper_strikes_bare_stem": true,
+        "stem_upper_strikes_bare_branch": false,
+        "upper_branches_strike_either_way": false,
+        "stem_upper_generates_branch_upper": false
+      }
+    },
+    "parallel_noon": {
+      "day": "甲戌",
+      "month": 10,
+      "hour": "午",
+      "general": "寅",
+      "rotation": 8,
+      "lessons": [
+        "戌甲",
+        "午戌",
+        "午戌",
+        "寅午"
+      ],
+      "unique_upper_branches": 3,
+      "all_upper_branches_yang": true,
+      "stem_address": "寅",
+      "stem_upper": "戌",
+      "day_branch_upper": "午",
+      "day_branch_reaches_stem_address": true,
+      "direct_lower_winners": [
+        "戌"
+      ],
+      "direct_upper_winners": [],
+      "ordinary_remote_gate_open": false,
+      "cross": {
+        "branch_upper_strikes_bare_stem": false,
+        "stem_upper_strikes_bare_branch": false,
+        "upper_branches_strike_either_way": false,
+        "stem_upper_generates_branch_upper": false
+      }
+    },
+    "crease_actual_upper": {
+      "manuscript": "午",
+      "noon": "辰"
+    },
+    "crease_clause_lower_over_upper": false,
+    "general_needed_if_manuscript_hour_held": [
+      "子"
+    ],
+    "noon_upper_addresses": {
+      "stem_upper": "戌",
+      "day_branch_upper": "午"
+    }
+  },
+  "V04-89": {
+    "native": {
+      "day": "甲子",
+      "month": 10,
+      "hour": "午",
+      "general": "寅",
+      "rotation": 8,
+      "lessons": [
+        "戌甲",
+        "午戌",
+        "申子",
+        "辰申"
+      ],
+      "unique_upper_branches": 4,
+      "all_upper_branches_yang": true,
+      "stem_address": "寅",
+      "stem_upper": "戌",
+      "day_branch_upper": "申",
+      "day_branch_reaches_stem_address": false,
+      "direct_lower_winners": [
+        "戌"
+      ],
+      "direct_upper_winners": [],
+      "ordinary_remote_gate_open": false,
+      "cross": {
+        "branch_upper_strikes_bare_stem": true,
+        "stem_upper_strikes_bare_branch": true,
+        "upper_branches_strike_either_way": false,
+        "stem_upper_generates_branch_upper": true
+      }
+    },
+    "synthetic_parity_only": {
+      "day": "甲子",
+      "month": 10,
+      "hour": "申",
+      "general": "寅",
+      "rotation": 6,
+      "lessons": [
+        "申甲",
+        "寅申",
+        "午子",
+        "子午"
+      ],
+      "unique_upper_branches": 4,
+      "all_upper_branches_yang": true,
+      "stem_address": "寅",
+      "stem_upper": "申",
+      "day_branch_upper": "午",
+      "day_branch_reaches_stem_address": false,
+      "direct_lower_winners": [
+        "寅",
+        "午"
+      ],
+      "direct_upper_winners": [
+        "申",
+        "子"
+      ],
+      "ordinary_remote_gate_open": false,
+      "cross": {
+        "branch_upper_strikes_bare_stem": false,
+        "stem_upper_strikes_bare_branch": false,
+        "upper_branches_strike_either_way": true,
+        "stem_upper_generates_branch_upper": false
+      }
+    },
+    "computable_passes": "戌午寅",
+    "forcing_late_line_literal": "辰子申",
+    "matches_earlier_V04_82": true
+  }
+}

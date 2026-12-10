@@ -1,0 +1,44 @@
+{
+  "schema":1,"batch":"SJ-V04-J","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"78463ac801e898241779fd7a89d89119f77693dd",
+  "observed_upstream_commit":"c74ba94d019ca8f7c53b4fa730a9dde3c7996651",
+  "read_scope":{
+    "start":"ms-29fc7660:p140:R 贅婿卦八十八","end":"ms-29fc7660:p142:L before 新故卦第九十",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":3,"new_to_continuous_span":[140,141,142],
+    "continuous_chapters_cumulative":89,"distinct_pdf_text_pages_in_continuous_span_cumulative":132,
+    "pdf_pages_exhaustively_collated":0,"next":"p142:L 新故卦第九十"
+  },
+  "sections":[
+    {"id":"V04-88","title":"贅婿卦","ms":"p140:R–p141:L","citation":"金匱經","role":"辰来加日的地址条件与日制辰方向；正面检验时键异文"},
+    {"id":"V04-89","title":"無淫卦","ms":"p141:L–p142:L","citation":"玉衡經","role":"四课完整性、支奇偶与日辰交叉取克分读，三合为后续结构"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "ordinary_remote_gate":"实验/神定经卷三遥克昴星与伏吟分路_codex.py",
+    "same_board":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-g/actual-output.json",
+    "lingjue":"https://ctext.org/wiki.pl?chapter=929826&if=gb",
+    "complete_zhuzui":"https://www.shidianguji.com/book/SK1599/chapter/1k1lqkdru2ubu",
+    "complete_wuyin":"https://zh.wikisource.org/zh-hans/六壬大全_(四庫全書本)/卷07",
+    "complete_local":"书籍/六壬大全/ch010.txt"
+  },
+  "zhuxu":{
+    "day":"甲戌","month":10,"hour":"辰","source_first":"戌",
+    "crease_pair":{"sky":"辰","earth":"申","predicate_word":"下賊上","reading":"來字暂读"},
+    "late_hour":"午","late_note":"同类十月甲戌午时，戌天魁临甲为下贼上，无另句辰加申",
+    "source":"p140:R，末段又曰诸日另登，不借为本例时刻"
+  },
+  "wuyin":{
+    "day":"甲子","month":10,"hour":"午","at_stem":"戌","at_branch":"申",
+    "explicit_late_line_first":"辰","mid":"午","end":"寅","group_in_text":"寅午戌",
+    "control_hour":"申","source":"p142:R 明写天魁临甲、传送临子；p142:L 用發天罡，且明举寅午戌"
+  },
+  "witnesses":[
+    {"file":"ms-140.jpg","page":140,"dpi":150,"box_px":null,"sha256":"13f6ea785066a3415bcbbe3dd2997fd30950d69d1293941be8dd7b1a72b7b0ca"},
+    {"file":"ms-141.jpg","page":141,"dpi":150,"box_px":null,"sha256":"51607808f3e0c69c58df361dea7180772b7bee1452db8d25354b19ac0a9b3575"},
+    {"file":"ms-142.jpg","page":142,"dpi":150,"box_px":null,"sha256":"06dfa05ddbaf6409e74cb7915b89bd4462fac05abb1f0a0ea19a7a59f9b5e27c"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
