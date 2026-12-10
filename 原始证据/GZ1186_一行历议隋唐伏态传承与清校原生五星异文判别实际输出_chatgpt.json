@@ -1,0 +1,74 @@
+{
+  "source": "原始证据/GZ1184_戊寅657同日五星伏留初见与交食依赖复装实际输出_chatgpt.json",
+  "sourceBlob": "d9eb889d99154aaf9e5d8dfcf322cfd69196988a",
+  "scope": "localized source-variant sensitivity; GZ1184 fixed event outputs reused; no new sky calculation; seasonal continuity is a conditional diagnostic, not proof of a reading",
+  "saturn": [
+    {
+      "reading": 6002,
+      "corrected": -78.53962383770076,
+      "age": 239.67455621301775,
+      "phase": 231.7331994928149,
+      "secondHold": true
+    },
+    {
+      "reading": 62,
+      "corrected": -87.32660608622147,
+      "age": 248.46153846153845,
+      "phase": 222.9462172442942,
+      "secondHold": true
+    }
+  ],
+  "jupiter": [
+    {
+      "initialRate": 171,
+      "sum114": 13053,
+      "printed": 13053,
+      "discrepancy": 0,
+      "phaseIfDailyRateUsed": 2.3100697379543362
+    },
+    {
+      "initialRate": 176,
+      "sum114": 13623,
+      "printed": 13053,
+      "discrepancy": 570,
+      "phaseIfDailyRateUsed": 3.1532650042265686
+    }
+  ],
+  "mercury": [
+    {
+      "excess": 609,
+      "tenDay": 12850,
+      "printed": 12850,
+      "residual": 0
+    },
+    {
+      "excess": 690,
+      "tenDay": 13660,
+      "printed": 12850,
+      "residual": 810
+    }
+  ],
+  "saturnBoundary": [
+    {
+      "reading": 6002,
+      "atBailu": 6002,
+      "deltaFromPriorNineDays": -82,
+      "atShuangjiangApprox": -70.19166050295826
+    },
+    {
+      "reading": 62,
+      "atBailu": 62,
+      "deltaFromPriorNineDays": -6022,
+      "atShuangjiangApprox": -6010.191660502958
+    }
+  ],
+  "checks": {
+    "saturnStateInvariant": true,
+    "saturnDelta": true,
+    "jupiter171Closes": true,
+    "jupiter176Fails": true,
+    "mercury609Closes": true,
+    "mercury690Fails": true,
+    "priorNineDayClose": true
+  }
+}
