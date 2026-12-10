@@ -1,0 +1,115 @@
+{
+  "sources": [
+    {
+      "path": "原始证据/GZ1187_麟德665五星原生平见与半总夜半接口实际输出_chatgpt.json",
+      "blob": "cc7257c6dbbe6d8c710599ab2143a2603eae7132"
+    },
+    {
+      "path": "原始证据/GZ1188_麟德665李善兰独立历元复核及日躔宿界反证实际输出_chatgpt.json",
+      "blob": "2be6f3358d4e3030527bd19e4e9b513528603bc0"
+    }
+  ],
+  "scope": "Li fine-work replay with printed intermediate 41 and solar shortcut scale interpreted, not independent derivation of entire ancient algorithm; 609 stepwise candidate, 610 literal discrepancy; moon at new-moon midnight distinct from earlier Saturn midnight; solar interpolation conditional",
+  "Q": "132087483577",
+  "meanDay": "98572748",
+  "meanR": "1257",
+  "mean": 147.93805970149253,
+  "age": 3.533084577114437,
+  "chen": 42.39701492537324,
+  "scaled": 38.863930348258805,
+  "z": 3.89,
+  "solarDecrease": 9,
+  "E": 167,
+  "raw": "321588",
+  "anomalyDay": 20,
+  "anomalyR": 166,
+  "first": 1.797932724437514,
+  "pre": 522,
+  "midpoint": 427,
+  "second": 3.2536333259077743,
+  "eRem": 84,
+  "branches": [
+    {
+      "id": "stepwise-floor",
+      "correction": 525,
+      "day": 9,
+      "rem": 609
+    },
+    {
+      "id": "literal-printed-delay",
+      "correction": 526,
+      "day": 9,
+      "rem": 610
+    },
+    {
+      "id": "continuous-final-floor",
+      "correction": 526,
+      "day": 9,
+      "rem": 610
+    }
+  ],
+  "nightIdx": 20,
+  "nightFrac": 82,
+  "moonDaily": 893.9791044776119,
+  "fix": 148.4544776119403,
+  "moon": [
+    {
+      "model": "linear",
+      "div": 67,
+      "sunAtConjunction": 137.69820310957866,
+      "moonShift": 6.06408191832107,
+      "moonMidnight": 131.63412119125758,
+      "mansion": {
+        "name": "胃",
+        "deg": 5.389345071854592
+      }
+    },
+    {
+      "model": "linear",
+      "div": 63,
+      "sunAtConjunction": 137.69820310957866,
+      "moonShift": 6.449102992500186,
+      "moonMidnight": 131.24910011707848,
+      "mansion": {
+        "name": "胃",
+        "deg": 5.0043239976754705
+      }
+    },
+    {
+      "model": "quadratic-endpoint-candidate",
+      "div": 67,
+      "sunAtConjunction": 137.690745262342,
+      "moonShift": 6.06408191832107,
+      "moonMidnight": 131.62666334402093,
+      "mansion": {
+        "name": "胃",
+        "deg": 5.381887224617941
+      }
+    },
+    {
+      "model": "quadratic-endpoint-candidate",
+      "div": 63,
+      "sunAtConjunction": 137.690745262342,
+      "moonShift": 6.449102992500186,
+      "moonMidnight": 131.24164226984183,
+      "mansion": {
+        "name": "胃",
+        "deg": 4.996866150438819
+      }
+    }
+  ],
+  "check": {
+    "meanDay": true,
+    "meanR": true,
+    "raw": true,
+    "anomaly": true,
+    "solarE": true,
+    "solarCarry": true,
+    "firstFloor": true,
+    "secondFloor": true,
+    "stepFloor609": true,
+    "printed610": true,
+    "nightIdx": true,
+    "moonRange": true
+  }
+}
