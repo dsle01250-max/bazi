@@ -1,0 +1,214 @@
+{
+  "head": "f58ef92d28fc3fc4289e478b951ff5511aeb70a0",
+  "assets": [
+    {
+      "path": "原始证据/GZ583_敦煌P4071原叶核字与位置字段分层_chatgpt.json",
+      "sha": "4ec5c7b536a576f01f7fa277e2c361e5da1be799"
+    },
+    {
+      "path": "原始证据/GZ583_X37积日及唐罗计表地址实际输出_chatgpt.json",
+      "sha": "de7ced759b24ada60136f78963969f964e086f2e"
+    },
+    {
+      "path": "凭证/历推J83_975P4071_九执符天积日与命宫日负控_S5553IIIF_chatgpt.md",
+      "sha": "8358c3966436664ae278b46528419b5a18e94ae2"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://brill.com/view/journals/east/13/1/article-p55_5.pdf",
+      "loc": "Kalinowski 1996 pp60–61,65, L219–249/267–301/443–491; PDF screenshots indexes5,6,10 failed; electronic text only; 1365/1794 first epoch derived by author; pre1582 'Gregorian' labels actually Julian by printed JDN"
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/historiascientiarum/26/3/26_153/_pdf/-char/en",
+      "loc": "Isahaya/Lin 2017 printed pp157,168 screenshots index4,15 succeeded; pp159–160 L202–234 translation and n41–42; 2017 reading 實仇日 vs prior leaf 實□日, role unknown"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/SK1619/chapter/1l9llosnxblsy",
+      "loc": "協紀二十八宿配日 L6; origin date unknown, seven epochs starts and weekday allocation"
+    },
+    {
+      "url": "https://www.sohu.com/a/395382595_120116137",
+      "loc": "Dunhuang Academy repost, L31–40, citing Deng 2006; 1368 lunar11/28 房; year selected partly by weekday; exact 28-lodge phase not used for year criterion as described"
+    },
+    {
+      "url": "https://www.fx361.com/page/2024/0101/23054283.shtml",
+      "loc": "Deng 2023 abstract and L60–66, full article paywalled; two early Dunhuang calendars have errors, actual rows unavailable"
+    }
+  ],
+  "scope": "1256 raw dated calendrical anchor frozen, not P4071 fit; paper's derived first-epoch rows and weekday-only witnesses explicitly separate; no source claim universal continuity before 1256; 1368 date selected partly by weekday",
+  "ring": "虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸角亢氐房心尾箕斗牛女",
+  "week": "日月火水木金土",
+  "animals": "鼠燕猪貐狼狗雉鸡乌猴猿犴羊獐马鹿蛇蚓蛟龙貉兔狐虎豹獬牛蝠",
+  "animalScope": "normalized labels; no new animal etymology; target 房兔 checked from printed table",
+  "anchor": {
+    "date": [
+      1256,
+      8,
+      27
+    ],
+    "jdn": 2180051,
+    "gz": "甲子",
+    "lodge": "虚",
+    "role": "dated raw calendar entry via Kalinowski"
+  },
+  "dates": [
+    {
+      "id": "1365 author-derived first epoch",
+      "date": [
+        1365,
+        11,
+        23
+      ],
+      "jdn": 2219951,
+      "calendar": "julian",
+      "gz": "甲子",
+      "lodge": "虚",
+      "role": "derived author anchor"
+    },
+    {
+      "id": "1794 author-derived first epoch",
+      "date": [
+        1794,
+        11,
+        2
+      ],
+      "jdn": 2376611,
+      "calendar": "gregorian",
+      "gz": "甲子",
+      "lodge": "虚",
+      "role": "derived author anchor"
+    },
+    {
+      "id": "1909 宣统历",
+      "date": [
+        1909,
+        10,
+        31
+      ],
+      "jdn": 2418611,
+      "calendar": "gregorian",
+      "gz": "甲子",
+      "lodge": "虚",
+      "role": "raw entry via study"
+    },
+    {
+      "id": "S1439v",
+      "date": [
+        858,
+        10,
+        16
+      ],
+      "jdn": 2034731,
+      "calendar": "julian",
+      "gz": "甲子",
+      "week": "日",
+      "role": "weekday only, not lodge"
+    },
+    {
+      "id": "P2705",
+      "date": [
+        989,
+        11,
+        17
+      ],
+      "jdn": 2082611,
+      "calendar": "julian",
+      "gz": "甲子",
+      "week": "日",
+      "role": "weekday only, not lodge"
+    },
+    {
+      "id": "P3403",
+      "date": [
+        986,
+        6,
+        6
+      ],
+      "jdn": 2081351,
+      "calendar": "julian",
+      "gz": "甲子",
+      "week": "日",
+      "role": "weekday only, not lodge"
+    },
+    {
+      "id": "P4071",
+      "date": [
+        930,
+        10,
+        3
+      ],
+      "jdn": 2061016,
+      "calendar": "julian",
+      "gz": "己巳",
+      "lodge": "房",
+      "week": "日",
+      "animal": "兔",
+      "role": "holdout P4071"
+    }
+  ],
+  "extra1368": {
+    "start": [
+      1368,
+      12,
+      11
+    ],
+    "monthStartGZ": "戊戌",
+    "day7GZ": "甲辰",
+    "day28Lodge": "房",
+    "role": "conditional on published dating; weekday used in dating, exact lodge not just weekday"
+  },
+  "raw1365": {
+    "dayGZ": "丁巳",
+    "lodge": "柳",
+    "epoch": 5,
+    "role": "author anchor derived from row; regression only"
+  },
+  "raw1795": {
+    "dayGZ": "戊子",
+    "lodge": "虚",
+    "epoch": 2,
+    "role": "author anchor derived from row; regression only"
+  },
+  "counts": [
+    {
+      "id": "P4071积日",
+      "n": 22073
+    },
+    {
+      "id": "P4071第二日数",
+      "n": 15873
+    },
+    {
+      "id": "九执657绝对差",
+      "n": 99910
+    },
+    {
+      "id": "符天660绝对差",
+      "n": 98845
+    },
+    {
+      "id": "X37原记录",
+      "n": 158492
+    }
+  ],
+  "knownEpochs": [
+    {
+      "id": "九执",
+      "jdn": 1961106
+    },
+    {
+      "id": "符天",
+      "jdn": 1962171
+    },
+    {
+      "id": "X37条件",
+      "jdn": 1962169
+    }
+  ],
+  "recordDate": [
+    975,
+    1,
+    25
+  ]
+}
