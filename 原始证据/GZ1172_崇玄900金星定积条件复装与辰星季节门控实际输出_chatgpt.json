@@ -1,0 +1,200 @@
+{
+  "out": {
+    "N": "53947316",
+    "yearUnits": "26600347968011600",
+    "dayQuotient": "19703961457",
+    "winterGz": 37,
+    "winterRemainder": "1061600",
+    "winterFraction": 0.7863703703703704,
+    "anchors": [
+      {
+        "d": 17,
+        "jdn": 2049768
+      }
+    ],
+    "venusPeriod": 583.8999081481481,
+    "C": 365.2563881481482,
+    "conjunctionRemainder": "262213344",
+    "conjunction": 194.23210666666665,
+    "shiftRemainder": "477931620",
+    "shift": 354.0234222222222,
+    "mid": 236.23210666666665,
+    "star": 247.23210666666665,
+    "entry": 258.4650725925926,
+    "local": 61.30507259259261,
+    "index0": 4,
+    "fraction": 0.37643293779216247,
+    "corr": 4.188789644012946,
+    "t": 240.4208963106796,
+    "solarH": 181.8682,
+    "solarCorrectionAtT": -2.102024814532538,
+    "starCandidateSeparateSolar": 249.31887149614707,
+    "starCandidateNormalPlanetSign": 240.94129220812115,
+    "anchorCivilJdn": 2049768,
+    "conditionalCivilDayIndex": 2050009.207266681,
+    "conditionalDay": 2050009,
+    "aug14": 2050009,
+    "predictedDay": 2050039,
+    "observedDay": 2050054,
+    "deltaPredicted": 29.79273331901618,
+    "deltaObserved": 44.79273331901618,
+    "requiredCorrection": 33.981522963029136,
+    "reverseSignNegativeControl": 38.17031260704209,
+    "maxPrintedMagnitude": 6.08,
+    "allShrinkTableRows": [
+      {
+        "row": 1,
+        "acc": 0,
+        "increment": 0.64,
+        "nextDelta": 0.64
+      },
+      {
+        "row": 2,
+        "acc": 0.64,
+        "increment": 1.19,
+        "nextDelta": 1.19
+      },
+      {
+        "row": 3,
+        "acc": 1.83,
+        "increment": 1.02,
+        "nextDelta": 1.02
+      },
+      {
+        "row": 4,
+        "acc": 2.85,
+        "increment": 1,
+        "nextDelta": 1
+      },
+      {
+        "row": 5,
+        "acc": 3.85,
+        "increment": 0.9,
+        "nextDelta": 0.8999999999999999
+      },
+      {
+        "row": 6,
+        "acc": 4.75,
+        "increment": 0.73,
+        "nextDelta": 0.7300000000000004
+      },
+      {
+        "row": 7,
+        "acc": 5.48,
+        "increment": 0.45,
+        "nextDelta": 0.4499999999999993
+      },
+      {
+        "row": 8,
+        "acc": 5.93,
+        "increment": 0.15,
+        "nextDelta": 0.15000000000000036
+      },
+      {
+        "row": 9,
+        "acc": 6.08,
+        "increment": 0.51,
+        "nextDelta": -0.5099999999999998
+      },
+      {
+        "row": 10,
+        "acc": 5.57,
+        "increment": -1.05,
+        "nextDelta": -1.0500000000000007
+      },
+      {
+        "row": 11,
+        "acc": 4.52,
+        "increment": -1.8,
+        "nextDelta": -1.7999999999999994
+      },
+      {
+        "row": 12,
+        "acc": 2.72,
+        "increment": -2.72,
+        "nextDelta": null
+      }
+    ],
+    "seasons": [
+      [
+        0,
+        0
+      ],
+      [
+        15,
+        0.45
+      ],
+      [
+        30,
+        1.8
+      ],
+      [
+        45,
+        4.05
+      ],
+      [
+        60,
+        7.2
+      ],
+      [
+        75,
+        11.25
+      ],
+      [
+        91.25,
+        16.653125
+      ],
+      [
+        91.5,
+        16.7445
+      ],
+      [
+        91.500001,
+        16.561999636000003
+      ],
+      [
+        120,
+        7.8125
+      ],
+      [
+        150,
+        2.1125
+      ],
+      [
+        182.5,
+        0
+      ]
+    ],
+    "seam": {
+      "left": 16.7445,
+      "rightLimit": 16.562,
+      "jump": -0.18249999999999744
+    },
+    "dates902": {
+      "month9Start": 2050791,
+      "month10Start": 2050820,
+      "venus": 2050821,
+      "mercury": 2050847
+    },
+    "dates902Gz": {
+      "month9Start": 40,
+      "month10Start": 9,
+      "venus": 10,
+      "mercury": 36
+    }
+  },
+  "checks": {
+    "integerClosure": true,
+    "entryRange": true,
+    "fifthDraw": true,
+    "dec17": true,
+    "aug14": true,
+    "observedGap": true,
+    "missingLargeCorrection": true,
+    "oppositeSignStillFails": true,
+    "month10Gz": true,
+    "venusGz": true,
+    "mercuryGz": true,
+    "seasonSeam": true
+  }
+}

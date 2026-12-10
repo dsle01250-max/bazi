@@ -1,0 +1,14 @@
+// GZ1172 independent conditional audit; no formal engine publication
+function calc(){
+ const N=53947316n,Y=493080100n,D=1350000n,C=493096124n,P=788264876n,S=13436n;const mod=(a,b)=>(a%b+b)%b;const jd=(y,m,d)=>{const a=Math.floor((14-m)/12),v=y+4800-a,k=m+12*a-3;return d+Math.floor((153*k+2)/5)+365*v+Math.floor(v/4)-32083};const gz=j=>(j+49)%60;
+ const a=N*Y,q=a/D,frac=Number(a%D)/Number(D),r=Number(mod(-a,P))/Number(D),shift=Number(mod(N*S,C))/Number(D),c=Number(C)/Number(D),mid=r+42,star=r+53,x=((star-shift)%c+c)%c,local=x-197.16,i=Math.floor(local/14.008),u=local/14.008-i;
+ const acc=[0,.64,1.83,2.85,3.85,4.75,5.48,5.93,6.08,5.57,4.52,2.72],inc=[.64,1.19,1.02,1,.9,.73,.45,.15,.51,-1.05,-1.8,-2.72],corr=acc[i]+u*inc[i],t=mid+corr;
+ const anchors=[];for(let d=1;d<=31;d++)if(gz(jd(899,12,d))===Number(q%60n))anchors.push({d,jdn:jd(899,12,d)});
+ const anchor=anchors[0].jdn,epoch=anchor+frac,obs=jd(900,9,13),obs2=jd(900,9,28),solarH=181.8682,z=t-solarH,solar=-z*(solarH-z)/3435;
+ const gate=x=>(x<=91.5?x:182.5-x)**2/500;
+ const dates902={month9Start:jd(902,10,5),month10Start:jd(902,11,3),venus:jd(902,11,4),mercury:jd(902,11,30)};
+ const out={N:String(N),yearUnits:String(a),dayQuotient:String(q),winterGz:Number(q%60n),winterRemainder:String(a%D),winterFraction:frac,anchors,venusPeriod:Number(P)/Number(D),C:c,conjunctionRemainder:String(mod(-a,P)),conjunction:r,shiftRemainder:String(mod(N*S,C)),shift,mid,star,entry:x,local,index0:i,fraction:u,corr,t,solarH,solarCorrectionAtT:solar,starCandidateSeparateSolar:star+corr+solar,starCandidateNormalPlanetSign:star-corr+solar,anchorCivilJdn:anchor,conditionalCivilDayIndex:epoch+t,conditionalDay:Math.floor(epoch+t),aug14:jd(900,8,14),predictedDay:obs,observedDay:obs2,deltaPredicted:obs-epoch-t,deltaObserved:obs2-epoch-t,requiredCorrection:obs-epoch-mid,reverseSignNegativeControl:obs-epoch-(mid-corr),maxPrintedMagnitude:Math.max(...acc),allShrinkTableRows:acc.map((v,j)=>({row:j+1,acc:v,increment:inc[j],nextDelta:j<11?acc[j+1]-v:null})),seasons:[0,15,30,45,60,75,91.25,91.5,91.500001,120,150,182.5].map(x=>[x,gate(x)]),seam:{left:gate(91.5),rightLimit:91**2/500,jump:91**2/500-gate(91.5)},dates902,dates902Gz:Object.fromEntries(Object.entries(dates902).map(([k,v])=>[k,gz(v)]))};
+ const checks={integerClosure:mod(a+mod(-a,P),P)===0n,entryRange:x>=0&&x<c,fifthDraw:i===4,dec17:anchors.length===1&&anchors[0].d===17,aug14:out.conditionalDay===out.aug14,observedGap:obs2-obs===15,missingLargeCorrection:out.requiredCorrection>30,oppositeSignStillFails:out.reverseSignNegativeControl>30,month10Gz:gz(dates902.month10Start)===9,venusGz:gz(dates902.venus)===10,mercuryGz:gz(dates902.mercury)===36,seasonSeam:Math.abs(out.seam.jump+.1825)<1e-10};
+ if(Object.values(checks).some(v=>!v))throw Error(JSON.stringify(checks));return {out,checks}
+}
+console.log(JSON.stringify(calc(),null,2));
