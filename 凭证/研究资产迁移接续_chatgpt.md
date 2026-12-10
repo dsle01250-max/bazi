@@ -2471,3 +2471,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1119 状态与日志增量
 2026-12-10 [ChatGPT] GZ1119 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱4776c6aeb35c3c15ff360cafddab4ee35e99e223 CI48447461087 success。实读Toomer VI.7/8 12行双列、巴塔尼阿文164、比鲁尼318–319，52组双圆弓等价、固定半径比留出竞争（非拟合）、面积反解与饱和损失，V8 8/8。截图失败、独立Node/全仓CLI/原影未做，E3–E5不升。下一GZ1120：凭证/GZ1119转GZ1120_面积食分观测语义与遮掩方向取址_chatgpt.md。
+
+
+# GZ1120 状态与日志增量
+2026-12-10 [ChatGPT] GZ1120 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱3f4c215770360f748a579a659837353a7bcb7ce2 CI48447994143 success。实读Toomer VI11–13 45格、印度IV24–25/VI、巴塔尼阿文方向术、七政卷一；45格asin复算、十/十二食分八方门控负控，V8 9/9。截图失败/巴塔尼表数字/独立Node/全文CLI/史食未得，不升E3–E5。下一GZ1121：凭证/GZ1120转GZ1121_九执方数圆规与印度投影接口_chatgpt.md。
