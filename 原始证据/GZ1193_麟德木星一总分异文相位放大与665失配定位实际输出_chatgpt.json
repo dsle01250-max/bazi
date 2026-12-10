@@ -1,0 +1,91 @@
+{
+  "sources": [
+    "原始证据/GZ1187_麟德665五星原生平见与半总夜半接口实际输出_chatgpt.json",
+    "原始证据/GZ1192_665同日Moshier外验及戊寅麟德木星反证实际输出_chatgpt.json",
+    "原始证据/GZ1191_麟德665共同历日锚及木火金水前周期阶段实际输出_chatgpt.json"
+  ],
+  "scope": "source-constrained variant intervention, same target, fixed existing modern output; no tuning; shared New Tang trajectory and conditional linear messages; not independent blind validation after prior mismatch known",
+  "rows": [
+    {
+      "id": "新唐",
+      "p": 534483.45,
+      "f": 24031.725,
+      "quotient": "247130",
+      "next": 125.50274253731344,
+      "prev": -273.36550373134327,
+      "fromWinter": 101.07886194029851,
+      "gas": 4,
+      "daysSinceBailu": -192
+    },
+    {
+      "id": "开元占经",
+      "p": 534482.45,
+      "f": 24031.225,
+      "quotient": "247131",
+      "next": 339.94375,
+      "prev": -58.92375,
+      "fromWinter": 315.5198694029851,
+      "gas": 18,
+      "daysSinceBailu": 23,
+      "common": -60.74315298507462,
+      "fix": -58.09993837458545,
+      "age": 101.09993837458545,
+      "initial": 166.75438596491227,
+      "move": 17.610163200386975,
+      "phase": 295.7849225196757,
+      "rel": -99.25058428801321,
+      "residual": -1.2551728910278825,
+      "scope": "first direct continuous approximation; shared Linde trajectory from new Tang; Kaiyuan event constants and BaiLu slope, not complete Kaiyuan native version"
+    },
+    {
+      "id": "仅伏分替换",
+      "p": 534483.45,
+      "f": 24031.225,
+      "quotient": "247130",
+      "next": 125.50236940298508,
+      "prev": -273.3658768656716,
+      "fromWinter": 101.07848880597015,
+      "gas": 4,
+      "daysSinceBailu": -192
+    },
+    {
+      "id": "仅总率替换",
+      "p": 534482.45,
+      "f": 24031.725,
+      "quotient": "247131",
+      "next": 339.9441231343284,
+      "prev": -58.92337686567164,
+      "fromWinter": 315.52024253731344,
+      "gas": 18,
+      "daysSinceBailu": 23,
+      "common": -60.708451492537314,
+      "fix": -58.06651056868802,
+      "age": 101.06651056868802,
+      "initial": 166.75438596491227,
+      "move": 17.60686177241324,
+      "phase": 295.8162758347326,
+      "rel": -99.21968119464003,
+      "residual": -1.224269797654756,
+      "scope": "first direct continuous approximation; shared Linde trajectory from new Tang; Kaiyuan event constants and BaiLu slope, not complete Kaiyuan native version"
+    }
+  ],
+  "delta": 214.44100746268657,
+  "period": 398.86824626865666,
+  "rawCycles": 247131,
+  "exactDifference": -184.42649253731344,
+  "originalResidual": 145.40702258700526,
+  "modern": -97.9954113969853,
+  "checks": {
+    "newClosure": true,
+    "kaiClosure": true,
+    "previousReproduced": true,
+    "ratePhaseShift": true,
+    "offsetSmall": true,
+    "rateOnlyNear": true,
+    "cycleQuotientIncrements": true,
+    "firstDirect": true,
+    "cumulative": true,
+    "externalResidual": true,
+    "oldCounterexample": true
+  }
+}
