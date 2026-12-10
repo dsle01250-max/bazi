@@ -1,0 +1,90 @@
+{
+  "sources": [
+    {
+      "path": "原始证据/GZ1187_麟德665五星原生平见与半总夜半接口实际输出_chatgpt.json",
+      "blob": "cc7257c6dbbe6d8c710599ab2143a2603eae7132"
+    },
+    {
+      "path": "原始证据/GZ1190_麟德665第43夜半日月土星同刻及月程望距异文实际输出_chatgpt.json",
+      "blob": "44792cf68ad19ba925a97f59f916fee38ed1780e"
+    }
+  ],
+  "scope": "conditional date anchor from civil tables and mean day ganzhi; previous-year event pursuit with endpoint-linear solar message; stage approximations, not complete native ephemeris; no modern ephemeris output",
+  "anchor": 1963912,
+  "target": 1963955,
+  "jan": 1963971,
+  "targetJulian": "665-01-06",
+  "targetGregorian": "665-01-09",
+  "ganzhi": "戊子",
+  "rows": [
+    {
+      "name": "木",
+      "mean": -273.36550373134327,
+      "gas": 4,
+      "common": -275.6655037313433,
+      "fixed": -277.6216923935494,
+      "age": 320.6216923935494,
+      "stage": "后顺 candidate",
+      "phase": 79.33903737959037,
+      "lastDays": 71.62169239354938
+    },
+    {
+      "name": "火",
+      "mean": -370.37037313432836,
+      "gas": 22,
+      "common": -397.37037313432836,
+      "fixed": -395.669337011379,
+      "age": 438.669337011379,
+      "stage": "UNKNOWN: seasonal stage duration and entry convention unresolved",
+      "phase": null
+    },
+    {
+      "name": "金",
+      "mean": -67.38386194029846,
+      "gas": 17,
+      "common": -70.38386194029846,
+      "fixed": -67.83087897154539,
+      "age": 110.83087897154539,
+      "stage": "晨疾 candidate",
+      "phase": null
+    },
+    {
+      "name": "水",
+      "mean": -16.37784328358208,
+      "gas": 21,
+      "common": -15.37784328358208,
+      "fixed": -14.109847936897797,
+      "age": 57.10984793689779,
+      "stage": "晨伏 candidate; no position",
+      "phase": null
+    }
+  ],
+  "prior": [
+    {
+      "model": "endpoint-linear",
+      "sun": 31.236694839148658,
+      "moon": 191.01573144965855,
+      "saturn": 14.079934845711767
+    },
+    {
+      "model": "endpoint-quadratic",
+      "sun": 31.24423555996487,
+      "moon": 191.01622994163492,
+      "saturn": 14.079846912225523
+    }
+  ],
+  "checks": {
+    "anchorGanzhi": true,
+    "targetGanzhi": true,
+    "nextYearAnchor": true,
+    "monthCarry": true,
+    "jGas": true,
+    "jLast": true,
+    "jCumulative": true,
+    "venusGas": true,
+    "venusFinal": true,
+    "mercuryGas": true,
+    "mercuryHidden": true,
+    "marsGas": true
+  }
+}
