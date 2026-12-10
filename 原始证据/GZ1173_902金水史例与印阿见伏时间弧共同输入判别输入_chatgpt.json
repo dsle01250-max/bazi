@@ -1,0 +1,98 @@
+{
+  "head": "9008859dcb63fba80c4c879ffd4569f5f034f9fa",
+  "dates": [
+    {
+      "julian": [
+        902,
+        11,
+        4
+      ],
+      "planet": "Venus",
+      "historical": "夕见在斗",
+      "role": "reported appearance not necessarily first"
+    },
+    {
+      "julian": [
+        902,
+        11,
+        30
+      ],
+      "planet": "Mercury",
+      "historical": "见氐中，小而不明",
+      "role": "reported appearance; no dawn/evening specified"
+    }
+  ],
+  "dateStatus": "conditional GZ1172, exact day pages not obtained",
+  "site": {
+    "lat": 34.26,
+    "lon": 108.95,
+    "role": "conditional, not documented observation site"
+  },
+  "thresholds": {
+    "china": {
+      "venus": [
+        10,
+        11
+      ],
+      "mercury": [
+        16,
+        17
+      ],
+      "unit": "old-degree longitude"
+    },
+    "india": {
+      "venus": [
+        8,
+        10
+      ],
+      "mercury": [
+        12,
+        14
+      ],
+      "unit": "time degrees"
+    },
+    "arabic": {
+      "venus": 5.666666666666667,
+      "mercury": 11.5,
+      "unit": "equatorial time degrees",
+      "abjad": "conditional electronic reading"
+    }
+  },
+  "latitudes": [
+    0,
+    23.15,
+    34.26,
+    36,
+    45
+  ],
+  "synthetic": {
+    "sunLon": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "deltaLon": 12,
+    "beta": [
+      0,
+      0
+    ],
+    "epsilon": 23.6,
+    "lat": 34.26
+  },
+  "sources": [
+    "新唐33 L96",
+    "新唐30下 L48–51",
+    "宋78 L456",
+    "Sūrya Siddhānta IX.2–10",
+    "al-Battani Zij al-Sabi L593–602"
+  ],
+  "reuses": [
+    "GZ1171",
+    "GZ1172",
+    "GZ260",
+    "P424",
+    "P425"
+  ],
+  "scope": "DIRECT_RESEARCH, conditional modern and synthetic, not formal historical reconstruction"
+}
