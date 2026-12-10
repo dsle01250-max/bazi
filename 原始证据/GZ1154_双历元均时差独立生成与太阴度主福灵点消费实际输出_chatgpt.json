@@ -1,0 +1,558 @@
+{
+  "epoch": {
+    "N": {
+      "L": 330.75,
+      "lon": 333.1359819214724,
+      "ra": 335.1433685033818,
+      "E": -17.573474013527175
+    },
+    "P": {
+      "L": 227.66666666666663,
+      "lon": 226.9053981873526,
+      "ra": 224.34850356453904,
+      "E": 13.272652408510112
+    },
+    "pA": {
+      "L": 227.6656916786742,
+      "lon": 226.90438310886486,
+      "ra": 224.3474865013698,
+      "E": 13.27282070921774
+    },
+    "H": {
+      "L": 215.6167924568872,
+      "lon": 214.3829565919632,
+      "ra": 212.039083020614,
+      "E": 14.310837745092613
+    },
+    "A": {
+      "L": 215.61581746890442,
+      "lon": 214.3819455298144,
+      "ra": 212.0381074483786,
+      "E": 14.310840082103368
+    },
+    "bridge": -30.846294722744915,
+    "priorInferred": -30.944483717970293,
+    "differenceSeconds": 5.891339713522683,
+    "epochResidualArcmin": [
+      2.4124803814765983,
+      2.1743625097019503,
+      0.05345156414932717,
+      0.8687896850096877
+    ]
+  },
+  "target": {
+    "moon": 48.166666666666664,
+    "sun": 214.36666666666667,
+    "fortune": 136,
+    "spirit": 108.4
+  },
+  "refRoles": {
+    "moon": {
+      "sign": 1,
+      "degree": 18.166666666666686,
+      "h": "金",
+      "a1": "木",
+      "egypt": "木",
+      "egyptFloor": "木",
+      "trip": "金月火",
+      "ex": "月",
+      "fall": null,
+      "n": 2,
+      "f": "月",
+      "mono": "木"
+    },
+    "fortune": {
+      "sign": 4,
+      "degree": 16,
+      "h": "日",
+      "a1": "金",
+      "egypt": "土",
+      "egyptFloor": "土",
+      "trip": "日木土",
+      "ex": null,
+      "fall": null,
+      "n": 2,
+      "f": "木",
+      "mono": "金"
+    },
+    "spirit": {
+      "sign": 3,
+      "degree": 18.399999999999977,
+      "h": "月",
+      "a1": "水",
+      "egypt": "水",
+      "egyptFloor": "水",
+      "trip": "金火月",
+      "ex": "木",
+      "fall": "火",
+      "n": 2,
+      "f": "水",
+      "mono": "日"
+    }
+  },
+  "scenarios": [
+    {
+      "tag": "native_off",
+      "track": "ht",
+      "shift": 0,
+      "positions": {
+        "moon": 48.158291679070885,
+        "sun": 214.3829565919632,
+        "fortune": 135.97533508710768,
+        "spirit": 108.42466491289235
+      },
+      "errorsArcmin": {
+        "moon": -0.502499255744624,
+        "sun": 0.9773955177911375,
+        "fortune": -1.4798947735425827,
+        "spirit": 1.4798947735425827
+      },
+      "roles": {
+        "moon": {
+          "sign": 1,
+          "degree": 18.158291679070885,
+          "h": "金",
+          "a1": "木",
+          "egypt": "木",
+          "egyptFloor": "木",
+          "trip": "金月火",
+          "ex": "月",
+          "fall": null,
+          "n": 2,
+          "f": "月",
+          "mono": "木"
+        },
+        "fortune": {
+          "sign": 4,
+          "degree": 15.97533508710768,
+          "h": "日",
+          "a1": "金",
+          "egypt": "土",
+          "egyptFloor": "土",
+          "trip": "日木土",
+          "ex": null,
+          "fall": null,
+          "n": 2,
+          "f": "木",
+          "mono": "金"
+        },
+        "spirit": {
+          "sign": 3,
+          "degree": 18.424664912892354,
+          "h": "月",
+          "a1": "水",
+          "egypt": "水",
+          "egyptFloor": "水",
+          "trip": "金火月",
+          "ex": "木",
+          "fall": "火",
+          "n": 2,
+          "f": "水",
+          "mono": "日"
+        }
+      },
+      "changes": {
+        "moon": [],
+        "fortune": [],
+        "spirit": []
+      },
+      "moon": {
+        "phase": [
+          342.01859001722187,
+          35.27076494973153,
+          77.5380658111535,
+          253.93984399173132
+        ],
+        "lon": 48.158291679070885,
+        "lat": 2.6544336249363005,
+        "node": 16.060156008268677,
+        "shift": 0
+      },
+      "wind": {
+        "elongation": 32.09813567080221,
+        "quadrant": 0,
+        "step": 3,
+        "fraction": 0.13987571138681384
+      },
+      "sumInvariant": 5.684341886080802e-14
+    },
+    {
+      "tag": "native_off",
+      "track": "alm",
+      "shift": 0,
+      "positions": {
+        "moon": 48.42377204323185,
+        "sun": 214.3819455298144,
+        "fortune": 136.24182651341744,
+        "spirit": 108.1581734865826
+      },
+      "errorsArcmin": {
+        "moon": 15.426322593909845,
+        "sun": 0.9167317888636717,
+        "fortune": 14.509590805046173,
+        "spirit": -14.509590805046173
+      },
+      "roles": {
+        "moon": {
+          "sign": 1,
+          "degree": 18.42377204323185,
+          "h": "金",
+          "a1": "木",
+          "egypt": "木",
+          "egyptFloor": "木",
+          "trip": "金月火",
+          "ex": "月",
+          "fall": null,
+          "n": 2,
+          "f": "月",
+          "mono": "木"
+        },
+        "fortune": {
+          "sign": 4,
+          "degree": 16.241826513417436,
+          "h": "日",
+          "a1": "金",
+          "egypt": "土",
+          "egyptFloor": "土",
+          "trip": "日木土",
+          "ex": null,
+          "fall": null,
+          "n": 2,
+          "f": "木",
+          "mono": "水"
+        },
+        "spirit": {
+          "sign": 3,
+          "degree": 18.158173486582598,
+          "h": "月",
+          "a1": "水",
+          "egypt": "水",
+          "egyptFloor": "水",
+          "trip": "金火月",
+          "ex": "木",
+          "fall": "火",
+          "n": 2,
+          "f": "水",
+          "mono": "日"
+        }
+      },
+      "changes": {
+        "moon": [],
+        "fortune": [
+          "mono"
+        ],
+        "spirit": []
+      },
+      "moon": {
+        "phase": [
+          53.53045808430761,
+          77.81882216501981,
+          307.4859165502712,
+          197.9146406147629
+        ],
+        "lon": 48.42377204323185,
+        "lat": 2.6751781294574415,
+        "node": 16.044541534036398,
+        "shift": 0
+      },
+      "wind": {
+        "elongation": 32.37923050919545,
+        "quadrant": 0,
+        "step": 3,
+        "fraction": 0.15861536727969677
+      },
+      "sumInvariant": 5.684341886080802e-14
+    },
+    {
+      "tag": "conditional_epoch_relative_on",
+      "track": "ht",
+      "shift": -1.038185336582501,
+      "positions": {
+        "moon": 48.14920749538578,
+        "sun": 214.3829565919632,
+        "fortune": 135.96625090342258,
+        "spirit": 108.43374909657746
+      },
+      "errorsArcmin": {
+        "moon": -1.0475502768508704,
+        "sun": 0.9773955177911375,
+        "fortune": -2.024945794642008,
+        "spirit": 2.024945794648829
+      },
+      "roles": {
+        "moon": {
+          "sign": 1,
+          "degree": 18.14920749538578,
+          "h": "金",
+          "a1": "木",
+          "egypt": "木",
+          "egyptFloor": "木",
+          "trip": "金月火",
+          "ex": "月",
+          "fall": null,
+          "n": 2,
+          "f": "月",
+          "mono": "木"
+        },
+        "fortune": {
+          "sign": 4,
+          "degree": 15.966250903422576,
+          "h": "日",
+          "a1": "金",
+          "egypt": "土",
+          "egyptFloor": "土",
+          "trip": "日木土",
+          "ex": null,
+          "fall": null,
+          "n": 2,
+          "f": "木",
+          "mono": "金"
+        },
+        "spirit": {
+          "sign": 3,
+          "degree": 18.433749096577458,
+          "h": "月",
+          "a1": "水",
+          "egypt": "水",
+          "egyptFloor": "水",
+          "trip": "金火月",
+          "ex": "木",
+          "fall": "火",
+          "n": 2,
+          "f": "水",
+          "mono": "日"
+        }
+      },
+      "changes": {
+        "moon": [],
+        "fortune": [],
+        "spirit": []
+      },
+      "moon": {
+        "phase": [
+          342.01051155707023,
+          35.253186818187544,
+          77.52864645446738,
+          253.9398058032491
+        ],
+        "lon": 48.14920749538578,
+        "lat": 2.653759335457756,
+        "node": 16.0601941967509,
+        "shift": -1.038185336582501
+      },
+      "wind": {
+        "elongation": 32.08901329863488,
+        "quadrant": 0,
+        "step": 3,
+        "fraction": 0.13926755324232545
+      },
+      "sumInvariant": 5.684341886080802e-14
+    },
+    {
+      "tag": "conditional_epoch_relative_on",
+      "track": "alm",
+      "shift": -31.884314095630543,
+      "positions": {
+        "moon": 48.14474025462454,
+        "sun": 214.3819455298144,
+        "fortune": 135.96279472481012,
+        "spirit": 108.43720527518991
+      },
+      "errorsArcmin": {
+        "moon": -1.3155847225289108,
+        "sun": 0.9167317888636717,
+        "fortune": -2.2323165113925825,
+        "spirit": 2.2323165113925825
+      },
+      "roles": {
+        "moon": {
+          "sign": 1,
+          "degree": 18.144740254624537,
+          "h": "金",
+          "a1": "木",
+          "egypt": "木",
+          "egyptFloor": "木",
+          "trip": "金月火",
+          "ex": "月",
+          "fall": null,
+          "n": 2,
+          "f": "月",
+          "mono": "木"
+        },
+        "fortune": {
+          "sign": 4,
+          "degree": 15.962794724810124,
+          "h": "日",
+          "a1": "金",
+          "egypt": "土",
+          "egyptFloor": "土",
+          "trip": "日木土",
+          "ex": null,
+          "fall": null,
+          "n": 2,
+          "f": "木",
+          "mono": "金"
+        },
+        "spirit": {
+          "sign": 3,
+          "degree": 18.43720527518991,
+          "h": "月",
+          "a1": "水",
+          "egypt": "水",
+          "egyptFloor": "水",
+          "trip": "金火月",
+          "ex": "木",
+          "fall": "火",
+          "n": 2,
+          "f": "水",
+          "mono": "日"
+        }
+      },
+      "changes": {
+        "moon": [],
+        "fortune": [],
+        "spirit": []
+      },
+      "moon": {
+        "phase": [
+          53.23870814736881,
+          77.52953881976691,
+          307.1929937846288,
+          197.64471450060296
+        ],
+        "lon": 48.14474025462454,
+        "lat": 2.654499422952799,
+        "node": 16.04571436274,
+        "shift": -31.884314095630543
+      },
+      "wind": {
+        "elongation": 32.09902589188454,
+        "quadrant": 0,
+        "step": 3,
+        "fraction": 0.13993505945896914
+      },
+      "sumInvariant": 5.684341886080802e-14
+    },
+    {
+      "tag": "wrong_sign_negative_control",
+      "track": "alm",
+      "shift": 31.884314095630543,
+      "positions": {
+        "moon": 48.70289802072318,
+        "sun": 214.3819455298144,
+        "fortune": 136.52095249090877,
+        "spirit": 107.87904750909127
+      },
+      "errorsArcmin": {
+        "moon": 32.173881243393225,
+        "sun": 0.9167317888636717,
+        "fortune": 31.257149454522732,
+        "spirit": -31.257149454522732
+      },
+      "roles": {
+        "moon": {
+          "sign": 1,
+          "degree": 18.702898020723183,
+          "h": "金",
+          "a1": "木",
+          "egypt": "木",
+          "egyptFloor": "木",
+          "trip": "金月火",
+          "ex": "月",
+          "fall": null,
+          "n": 2,
+          "f": "月",
+          "mono": "木"
+        },
+        "fortune": {
+          "sign": 4,
+          "degree": 16.52095249090877,
+          "h": "日",
+          "a1": "金",
+          "egypt": "土",
+          "egyptFloor": "土",
+          "trip": "日木土",
+          "ex": null,
+          "fall": null,
+          "n": 2,
+          "f": "木",
+          "mono": "水"
+        },
+        "spirit": {
+          "sign": 3,
+          "degree": 17.879047509091265,
+          "h": "月",
+          "a1": "水",
+          "egypt": "水",
+          "egyptFloor": "水",
+          "trip": "金火月",
+          "ex": "木",
+          "fall": "火",
+          "n": 2,
+          "f": "水",
+          "mono": "火"
+        }
+      },
+      "changes": {
+        "moon": [],
+        "fortune": [
+          "mono"
+        ],
+        "spirit": [
+          "mono"
+        ]
+      },
+      "moon": {
+        "phase": [
+          53.82220802124641,
+          78.10810551027271,
+          307.7788393159136,
+          198.18456672892285
+        ],
+        "lon": 48.70289802072318,
+        "lat": 2.6958000740024985,
+        "node": 16.043368705332796,
+        "shift": 31.884314095630543
+      },
+      "wind": {
+        "elongation": 32.65952931539039,
+        "quadrant": 0,
+        "step": 3,
+        "fraction": 0.1773019543593591
+      },
+      "sumInvariant": 5.684341886080802e-14
+    }
+  ],
+  "gapArcmin": {
+    "off": -15.92882184966129,
+    "on": 0.26803444567121915,
+    "wrong": -33.221431520244096
+  },
+  "failedRuns": [
+    {
+      "claim": "native HT lot role changes",
+      "passed": false,
+      "actual": {
+        "moon": [],
+        "fortune": [],
+        "spirit": []
+      }
+    }
+  ],
+  "checks": {
+    "bridgeNearPrior": true,
+    "epochAnomalyUnder1": true,
+    "epochOtherResidualRetained": true,
+    "unchangedNative": true,
+    "commonCorrectionShrinksGap": true,
+    "wrongSignWorse": true,
+    "nativeMoonRolesStable": true,
+    "lotSum": true,
+    "nativeHTMoonWithin1": true,
+    "nativeWindStep3": true,
+    "nodeNoRole": true,
+    "failedPredictionRetained": true,
+    "almOffFortuneBoundary": true,
+    "correctedFortuneStable": true
+  }
+}
