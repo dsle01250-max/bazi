@@ -1,0 +1,66 @@
+{
+  "source": "原始证据/GZ1194_开元十二年庚午木星轸宿历史预报双版本判别实际输出_chatgpt.json",
+  "sourceBlob": "8c91eb29a0f59958c45ced7ae0d67d1c0d6e4717",
+  "scope": "fixed GZ1194 event and source rate variants; monotonic endpoint bound conditional on same local gas, not universal native solar error bound; two discrete day-index conventions not adjudicated; nominal last day is not true hidden date",
+  "lo": -75.79964552238808,
+  "hi": -75.26083955223882,
+  "bound": [
+    16.12629751596296,
+    16.714207596408357
+  ],
+  "solarDailyCorrection": -0.01785064980440154,
+  "mid": -75,
+  "frac": 0.47795914749166,
+  "steps": 143,
+  "rows": [
+    {
+      "model": "with daily solar correction",
+      "firstCompleteDayIndex": 0,
+      "move": 18.750833070455002,
+      "degree": 16.769961546610887,
+      "residual": 1.7699615466108867
+    },
+    {
+      "model": "with daily solar correction",
+      "firstCompleteDayIndex": 1,
+      "move": 18.409788294335602,
+      "degree": 16.428916770491526,
+      "residual": 1.4289167704915258
+    },
+    {
+      "model": "Kaiyuan abbreviated interpolation",
+      "firstCompleteDayIndex": 0,
+      "move": 18.750833070455002,
+      "degree": 16.787812196415473,
+      "residual": 1.787812196415473
+    },
+    {
+      "model": "Kaiyuan abbreviated interpolation",
+      "firstCompleteDayIndex": 1,
+      "move": 18.409788294335602,
+      "degree": 16.446767420296,
+      "residual": 1.4467674202959984
+    }
+  ],
+  "nominalEnd": {
+    "day": 66.4976363845654,
+    "phase": 76.94053776443877,
+    "relativeSun": 13.786400595348113,
+    "heldPositionTargetGap": 12.245190892450267,
+    "targetAfter": 1.5023636154346036,
+    "actualHidden": "UNKNOWN"
+  },
+  "checks": {
+    "sameInput": true,
+    "phaseCompensation": true,
+    "localGas": true,
+    "fixInside": true,
+    "monotonic": true,
+    "boundContains": true,
+    "boundExcludes15": true,
+    "firstCumulative": true,
+    "retroCumulative": true,
+    "discreteNotExact": true,
+    "lastNotProven": true
+  }
+}
