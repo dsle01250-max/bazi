@@ -1,0 +1,14 @@
+import {readFileSync} from 'node:fs';
+function audit(x,y,z){
+const C=[..."木木火火土土金金水水"],W=[..."罗计金火金气木土日月"],K=[..."月日罗计火金水孛气木"],mod=n=>(n%12+12)%12,B="子丑寅卯辰巳午未申酉戌亥";
+const rows=x.stems.map((s,i)=>{const m=y.year[i].roleStars.map(t=>t.replace("炁","气")),f=t=>m.includes(t)?y.roles[m.indexOf(t)]:null;return{s,c:C[i],w:W[i],k:K[i],roles:[f(C[i]),f(W[i]),f(K[i])],lu:m[0],officer:m[7],sevenKill:m[6]}});
+const sets=[0,1,2].map(i=>[...new Set(rows.map(r=>r.roles[i]))]);
+const lu=[2,3,5,6,5,6,8,9,11,0],gold=lu.map(b=>mod(b+2)),blade=lu.map((b,i)=>mod(b+(i%2?-1:1))),older=lu.map(b=>mod(b+1)),bladeRows=x.stems.map((s,i)=>({s,lu:B[lu[i]],gold:B[gold[i]],blade:B[blade[i]],older:B[older[i]]}));
+const titles=[..."土水木气孛木水火土金金火"],branchRows=Array.from(B,(b,i)=>({b,three:B[mod(i+4)],general:B[mod(-3*i)],title:titles[i]}));
+const opposite=z.rows.map(r=>({b:B[r.b],oppositeLord:z.rows[mod(r.b+6)].D}));
+const grid=rows.flatMap(r=>opposite.map(o=>({stem:r.s,life:o.b,oppositeLord:o.oppositeLord,same:o.oppositeLord===r.c})));
+const examples=[{s:"庚",star:"木",role:"七煞",extra:"文星"},{s:"庚",star:"金",role:"正官",extra:"科名"},{s:"庚",star:"水",role:"比肩",extra:"魁星"},{s:"辛",star:"金",role:"七煞",extra:"科名"}];
+const checks={oldMap:y.stars.replaceAll("炁","气")===x.p.join(""),all10:rows.length===10,threeRoles:sets.map(s=>s.length).join()==="8,5,8",sunAbsent:rows.filter(r=>r.roles.includes(null)).length===2,oneCoincidence:rows.filter(r=>r.c===r.w).length===1&&rows.every(r=>r.c!==r.k&&r.w!==r.k),jiaCounter:rows[0].officer==="气"&&y.year[0].roleStars[3]==="金",examples:examples.every(e=>{let r=rows.find(r=>r.s===e.s),j=e.extra==="文星"?1:e.extra==="科名"?0:2;return [r.c,r.w,r.k][j]===e.star&&r.roles[j]===e.role}),bladeDiff:bladeRows.filter(r=>r.blade!==r.older).length===5,goldJia:bladeRows[0].gold==="辰",general:branchRows.map(r=>r.general).join("")==="子酉午卯子酉午卯子酉午卯",threeAll:new Set(branchRows.map(r=>r.three)).size===12,opp20:grid.filter(r=>r.same).length===20};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify(checks));return{scope:"textual role lookup and conditional palace proxy; no predictive efficacy or historical birth chart; older blade comparator specifically fixed forward lu+1, not all traditions; raw typed role comparisons",rows,sets,bladeRows,branchRows,opposite,oppositeCounts:{n:grid.length,same:grid.filter(r=>r.same).length},examples,checks};}
+const sources=[{"path":"原始证据/GZ1205_乾元十干化禄生克图与正变属性及四余门控实际输出_chatgpt.json","blob":"12f3da1946711d63c27553e71e0fd84f25048735"},{"path":"原始证据/GZ1016_天官通根功能中介与阴阳五合角色图及宿主缺域实际输出_chatgpt.json","blob":"101efc060205c9964c5b2f47cef6721ad3108ac3"},{"path":"原始证据/GZ1068_阿拉伯五星主客与四元素补址及中国四土转季同类实际输出_chatgpt.json","blob":"9981e7c87311f2b560a2e81db8a9bfa068395437"}];
+console.log(JSON.stringify({sources,...audit(...sources.map((r,i)=>JSON.parse(readFileSync(process.argv[i+2]||r.path,'utf8'))))},null,2));
