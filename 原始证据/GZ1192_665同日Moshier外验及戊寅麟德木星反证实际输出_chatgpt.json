@@ -1,0 +1,134 @@
+{
+  "sources": [
+    "原始证据/GZ1191_麟德665共同历日锚及木火金水前周期阶段实际输出_chatgpt.json",
+    "原始证据/GZ1182_戊寅657辰星晨夕平见定见及初见连续宿度复装实际输出_chatgpt.json",
+    "原始证据/GZ1192_665同日Moshier外验及戊寅麟德木星反证_现代实际输出_chatgpt.json"
+  ],
+  "scope": "same Julian date, LMT conditional, apparent geocentric RA vs Wuyin scaled equatorial phase and ecliptic longitude vs Linde scaled ecliptic phase; not physical elongation comparison; independent modern computation, no fitting; historical approximations retained",
+  "N": "164387",
+  "A": "568232433225",
+  "winterDay": "60041465",
+  "wr": "8465",
+  "m": "2033194",
+  "meanMoonDay": "60041441",
+  "mr": "3904",
+  "winterJdn": 1963936,
+  "targetT": 18.10555790363483,
+  "mean": [
+    {
+      "name": "木",
+      "next": 306.83114961961115,
+      "period": 398.8823964497041,
+      "prev": -92.05124683009298
+    },
+    {
+      "name": "火",
+      "next": 384.42592983939136,
+      "period": 779.9263524936601,
+      "prev": -395.5004226542688
+    },
+    {
+      "name": "土",
+      "next": 19.871830092983938,
+      "period": 378.09023668639054,
+      "prev": -358.2184065934066
+    },
+    {
+      "name": "金",
+      "next": 486.8950760777684,
+      "period": 583.9180050718512,
+      "prev": -97.02292899408285
+    },
+    {
+      "name": "水",
+      "next": 74.28455198647507,
+      "period": 115.87943786982248,
+      "prev": -41.59488588334742
+    }
+  ],
+  "wuyin": [
+    {
+      "name": "木",
+      "t": -90.37669061707523,
+      "age": 108.48224852071006,
+      "stage": "first direct",
+      "relative": -103.66493121413131,
+      "scaled": -102.17134877557993,
+      "modernRA": -99.91493080824677,
+      "residual": -2.2564179673331637
+    },
+    {
+      "name": "土",
+      "t": 10.871830092983938,
+      "age": 7.23372781065089,
+      "stage": "first direct",
+      "relative": -23.5916809635517,
+      "scaled": -23.251777005960832,
+      "modernRA": -15.178485043960052,
+      "residual": -8.07329196200078
+    },
+    {
+      "name": "金",
+      "t": -100.02292899408285,
+      "age": 118.12848689771768,
+      "stage": "morning fast",
+      "relative": -35.13085873402615,
+      "scaled": -34.62470073978616,
+      "modernRA": -45.22442357949623,
+      "residual": 10.599722839710125
+    },
+    {
+      "name": "水",
+      "t": -40.59488588334742,
+      "age": 58.70044378698225,
+      "stage": "hidden candidate",
+      "nextEvening": 22.284551986475066,
+      "relative": null,
+      "scaled": null,
+      "modernRA": 5.031531718673136,
+      "residual": null
+    },
+    {
+      "name": "火",
+      "stage": "UNKNOWN",
+      "relative": null,
+      "scaled": null,
+      "modernRA": 102.84273808882313,
+      "residual": null
+    }
+  ],
+  "linde": [
+    {
+      "name": "月",
+      "scaled": 157.48467039260117,
+      "modernLon": 155.42865926472484,
+      "residual": 2.0560111278763316
+    },
+    {
+      "name": "土",
+      "scaled": -16.910395442912886,
+      "modernLon": -14.019719096420147,
+      "residual": -2.8906763464926826
+    },
+    {
+      "name": "木",
+      "scaled": 47.411611190019926,
+      "modernLon": -97.9954113969853,
+      "residual": 145.40702258700526
+    }
+  ],
+  "checks": {
+    "N": true,
+    "anchor": true,
+    "anchorGanzhi": true,
+    "target": true,
+    "woodFirst": true,
+    "earthFirst": true,
+    "venusFast": true,
+    "waterHidden": true,
+    "allModernFlags": true,
+    "moonLinde": true,
+    "woodLindeCounterexample": true,
+    "woodWuyin": true
+  }
+}
