@@ -1,0 +1,115 @@
+{
+  "rows": [
+    {
+      "body": "日",
+      "h": "女",
+      "d": 5.19,
+      "projection": 302.64,
+      "song": "瓶",
+      "geo": "摩",
+      "foot": "摩",
+      "han": {
+        "p": "摩",
+        "offset": 27.189999999999998,
+        "span": 30,
+        "withinNormalized30": 27.189999999999998
+      },
+      "projectionSign": "瓶",
+      "projectionIsSecondary": true
+    },
+    {
+      "body": "金",
+      "h": "女",
+      "d": 9.95,
+      "projection": 307.33,
+      "song": "瓶",
+      "geo": "摩",
+      "foot": "摩",
+      "han": {
+        "p": "瓶",
+        "offset": 1.9499999999999886,
+        "span": 30,
+        "withinNormalized30": 1.9499999999999886
+      },
+      "projectionSign": "瓶",
+      "projectionIsSecondary": true
+    },
+    {
+      "body": "蚀神头",
+      "h": "奎",
+      "d": 1.14,
+      "projection": 0.97,
+      "song": "羊",
+      "geo": "羊",
+      "foot": "鱼",
+      "han": {
+        "p": "鱼",
+        "offset": 27.139999999999986,
+        "span": 31,
+        "withinNormalized30": 26.264516129032245
+      },
+      "projectionSign": "羊",
+      "projectionIsSecondary": true
+    }
+  ],
+  "candidates": [
+    {
+      "model": "song",
+      "p": "瓶",
+      "decans": "金水月",
+      "ownDecanPossible": true,
+      "ownDecanIndex": 0,
+      "ownDecanAtKnownDegree": null,
+      "ownBoundsPossible": true,
+      "ownBoundsAtKnownDegree": null
+    },
+    {
+      "model": "geo",
+      "p": "摩",
+      "decans": "木火日",
+      "ownDecanPossible": false,
+      "ownDecanIndex": -1,
+      "ownDecanAtKnownDegree": null,
+      "ownBoundsPossible": true,
+      "ownBoundsAtKnownDegree": null
+    },
+    {
+      "model": "foot",
+      "p": "摩",
+      "decans": "木火日",
+      "ownDecanPossible": false,
+      "ownDecanIndex": -1,
+      "ownDecanAtKnownDegree": null,
+      "ownBoundsPossible": true,
+      "ownBoundsAtKnownDegree": null
+    },
+    {
+      "model": "hanDegree",
+      "p": "瓶",
+      "within": 1.9499999999999886,
+      "decans": "金水月",
+      "ownDecanPossible": true,
+      "ownDecanIndex": 0,
+      "ownDecanAtKnownDegree": true,
+      "ownBoundsPossible": true,
+      "ownBoundsAtKnownDegree": false
+    }
+  ],
+  "control1268": [],
+  "checks": {
+    "threeRecords": true,
+    "no1268": true,
+    "hanSeparatesFemale": true,
+    "kuiHanFish": true,
+    "capNoVenusDecan": true,
+    "aquariusVenusPossible": true,
+    "termsNotEquivalent": true,
+    "allRowsPreserveProjectionRole": true
+  },
+  "limitations": [
+    "No direct independent zodiac glyph for three rows; Venus own degree is a conditional functional observation, not blind gold sign.",
+    "No astronomical recalculation. 1113 date disputed; 1268 no discriminating lodge.",
+    "Han integer boundary extension to fractional degrees and piecewise normalization are conditional, not ancient coordinate identification.",
+    "A decan and a bound differ; 1268's degree language is not guaranteed same role."
+  ]
+}
