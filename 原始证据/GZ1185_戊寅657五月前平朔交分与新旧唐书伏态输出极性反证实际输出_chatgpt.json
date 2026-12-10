@@ -1,0 +1,80 @@
+{
+  "source": "原始证据/GZ1184_戊寅657同日五星伏留初见与交食依赖复装实际输出_chatgpt.json",
+  "sourceBlob": "d9eb889d99154aaf9e5d8dfcf322cfd69196988a",
+  "scope": "fixed nearest mean new moon selected before crossing evaluation; Wuyin new-text conditional read; time units 3日法 per 交时, not modern hours; alternate zero/half/full positive gas corrections rather than resolve ambiguous 盈二时; no total eclipse prediction",
+  "m": "2033101",
+  "meanAccumDay": "60038694",
+  "meanRemainder": "12411",
+  "meanJdn": 1961165,
+  "t": 151.01669905196238,
+  "gasIndex": 9,
+  "gasAge": 14.049969867685121,
+  "anomalyDayZero": 18,
+  "anomalyFraction": 0.6700762416581424,
+  "lunarCorrection": 4682.39309829815,
+  "solarCorrection": 885,
+  "conditionalConjunctionDayCarry": 1,
+  "conditionalConjunctionFraction": 0.38231532356590425,
+  "conditionalJdn": 1961166,
+  "rawCrossUnits": 2345690.4,
+  "gasCrossCorrection": 28250,
+  "branches": [
+    {
+      "mode": "none",
+      "crossUnits": 2345690.4,
+      "nearNodeHalfHours": 60.118160848839,
+      "positiveCorrectionSuppressionWindow": false,
+      "terminalThreeShi": false
+    },
+    {
+      "mode": "half",
+      "crossUnits": 2359815.4,
+      "nearNodeHalfHours": 60.48017325337024,
+      "positiveCorrectionSuppressionWindow": false,
+      "terminalThreeShi": false
+    },
+    {
+      "mode": "full",
+      "crossUnits": 2373940.4,
+      "nearNodeHalfHours": 60.84218565790148,
+      "positiveCorrectionSuppressionWindow": false,
+      "terminalThreeShi": false
+    }
+  ],
+  "marsAge": 715.579251883746,
+  "marsGap": 48.907751497488164,
+  "marsGate": true,
+  "venusAge": 248.67276414071978,
+  "venusGap": 89.64169063527348,
+  "venusGate": "UNKNOWN",
+  "woodAge": 114.72422229794716,
+  "earthAge": 229.55632288966314,
+  "synthetic": {
+    "rawCrossUnits": 19509,
+    "outer": true,
+    "nearNodeHalfHours": 0.5,
+    "planetHidden": true,
+    "baseOuterEclipseCandidate": true,
+    "positiveCorrectionSuppressed": true,
+    "newTextTerminal": "NO_ECLIPSE",
+    "oldTextOuterTerminal": "ECLIPSE",
+    "qualification": "synthetic local witness; not historical event; comparison of terminal clauses under common abstract input, not old calendar full native run"
+  },
+  "test": {
+    "crossIdentity": true,
+    "halfCycle": true,
+    "nearestMeanMoon": true,
+    "gasIndex": true,
+    "lunarIndex": true,
+    "moonCarry": true,
+    "marsGate": true,
+    "marsGateMargin": true,
+    "venusUnresolved": true,
+    "woodHold": true,
+    "earthHold": true,
+    "positiveGateInactive": true,
+    "terminalInactive": true,
+    "syntheticNear": true,
+    "syntheticSuppress": true
+  }
+}
