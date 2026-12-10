@@ -1,0 +1,109 @@
+{
+  "scope": "Dot user-supplied transcription, not independently visually verified; signed within-palace differences assume same direction and column. Candidate 参三 is not established as old reference; contradictory signs vs memorial preserved. GZ1215 secondary modern comparison only. 新法算书 third example geometry is conditional on sexagesimal angles (second example subtraction supports this for that row), treating printed moon longitude as ecliptic for inversion control, not guaranteed because source distinguishes white path and ecliptic. No historical node solved; two possible nodes show underdetermination. Original 1 minute discrepancy preserved; 4°87分 elsewhere signals unresolved units/reading, no global radix inferred.",
+  "dot": [
+    [
+      "觜宿一",
+      72438,
+      72908
+    ],
+    [
+      "觜宿二",
+      72051,
+      72640
+    ],
+    [
+      "参宿三",
+      71564,
+      74880
+    ],
+    [
+      "参宿一",
+      76005,
+      79085
+    ]
+  ],
+  "differences": [
+    {
+      "from": "觜宿二",
+      "to": "觜宿一",
+      "yellow": 387,
+      "red": 268
+    },
+    {
+      "from": "参宿三",
+      "to": "觜宿一",
+      "yellow": 874,
+      "red": -1972
+    },
+    {
+      "from": "觜宿一",
+      "to": "参宿一",
+      "yellow": 3567,
+      "red": 6177
+    }
+  ],
+  "comparison": {
+    "newYellowObserved": 59.45,
+    "newYellowModern": 58.23354262022008,
+    "delta": 1.216457379779925,
+    "oldCandidateYellow": 14.566666666666666,
+    "oldModern": 81.22793881506084,
+    "oldDelta": -66.66127214839418
+  },
+  "example2": {
+    "solarMinutes": 1203,
+    "moonMinutes": 1204,
+    "mansion": 16380,
+    "nativeMansion": 16380
+  },
+  "example3": {
+    "solarMinutes": 349,
+    "moonMinutes": 357,
+    "longitudeDiff": 1500,
+    "nativeLongitudeDiff": 1440,
+    "latitudeDiff": 2866,
+    "nativeLatitudeRounded": 2820
+  },
+  "geometry": {
+    "I": 4.976388888888889,
+    "beta": -2.796111111111111,
+    "lambda": 100.11666666666666,
+    "angle": 34.21911674104746,
+    "roots": [
+      {
+        "u": 214.21911674104746,
+        "node": 245.99810031025038,
+        "white": 100.21721705129784,
+        "forward": {
+          "lambda": 100.11666666666667,
+          "beta": -2.7961111111111108
+        },
+        "inverse": 214.21911674104746
+      },
+      {
+        "u": 325.78088325895254,
+        "node": 134.2352330230829,
+        "white": 100.01611628203545,
+        "forward": {
+          "lambda": 100.11666666666667,
+          "beta": -2.7961111111111108
+        },
+        "inverse": 325.78088325895254
+      }
+    ]
+  },
+  "checks": {
+    "dotZui": true,
+    "dotNew": true,
+    "dotOldConflict": true,
+    "modernNew": true,
+    "nativeTime2": true,
+    "nativeMansion2": true,
+    "nativeTime3": true,
+    "nativeLongitudeMismatch": true,
+    "nativeLatitudeTrunc": true,
+    "bothSouth": true,
+    "inverse": true,
+    "ambiguity": true
+  }
+}
