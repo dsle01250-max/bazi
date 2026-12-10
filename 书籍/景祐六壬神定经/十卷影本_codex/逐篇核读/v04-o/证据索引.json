@@ -1,0 +1,34 @@
+{
+  "schema":1,"batch":"SJ-V04-O","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"0c0ac2d037358fcbb6ff2f51035809049f5c4f5f",
+  "observed_upstream_commit":"4b6da5a8f07ac0550c0ae1c90bbebee423b2cf28",
+  "read_scope":{"start":"p151:L 稼穡卦九十八","end":"p152:L before 喪魂卦第一百",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":2,"new_to_continuous_span":[152],
+    "continuous_chapters_cumulative":99,"distinct_pdf_text_pages_in_continuous_span_cumulative":142,
+    "pdf_pages_exhaustively_collated":0,"next":"p152:L 喪魂卦第一百"},
+  "reference_batch":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-k/证据索引.json",
+  "earth":{
+    "id":"V04-98","title":"稼穡","source":"p151:L–p152:R",
+    "general_words":{"day_stems":"戊己","opening_named":"大吉魁罡","end_addresses_named":"巳午","address_read":"或臨日辰"},
+    "season_branches":"丑辰未戌","native_gloss":"三神四季",
+    "case":{"month":4,"day":"乙未","hour":"巳","literal_landing_stem":"乙","initial":"未","middle":"戌","last":"丑"}
+  },
+  "soul":{
+    "id":"V04-99","title":"飛魂","source":"p152:R–L",
+    "month_key":{"start":"亥","direction":1,"source":"正月從登明，順行十二辰"},
+    "locations":["發用","日上","辰上","行年位上"],
+    "adverse_officer_clause_separate":true,
+    "case":{"month":1,"day":"己酉","hour":"未","literal_landing_stem":"己","initial":"亥","middle":"卯","last":"未",
+      "personal_annual_address":null,"officer_as_written":null},
+    "control":{"only_for_nominal_month_model":true,"month":2,"hour":"午"}
+  },
+  "parallels":{
+    "earth":{"title":"六壬大全，卷十·稼穡","url":"https://wk.100ke.info/zh-hant/六壬大全/10","scope":"戊己日取土神是平行门槛；非乙未一例的影本校字"},
+    "soul":{"title":"六壬大全，卷九·飛魂","url":"https://zh.wikisource.org/wiki/六壬大全/9","scope":"正月亥顺行与年、日辰读址；非本例完整独立见证"}
+  },
+  "witnesses":[
+    {"file":"../v04-n/ms-151.jpg","page":151,"dpi":165,"box_px":null,"sha256":"30c7b7a3c61cd09697aff200a85ba31fb03a7ee81d92f6bf0037eec34dd5cbdf"},
+    {"file":"ms-152.jpg","page":152,"dpi":165,"box_px":null,"sha256":"84e5c8302f996a29e480f8c15ee72bed358f92ece95c1b3232c1940998f99c5e"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}
