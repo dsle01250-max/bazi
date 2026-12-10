@@ -1,0 +1,182 @@
+{
+  "scope": "Old D is 月距日次引=初实行−太阳实行; newer S is 日距正交; phase grid is discriminator not historical observations. Old exact spherical triangle against printed table worked example. Later formula is tangent half-angle equivalent to 59:56 and inclination product using 163 arcsec as supported in detailed text and 皇朝文献通考; other OCR passage reads 3m43s. Later node-only amplitude negative control excludes additional annual correction; 570 arcsec allowance merely envelope not real phase fit. No 1670 lunar input, no modern ephemeris, no historical algorithm assignment.",
+  "table": [
+    {
+      "D": 188,
+      "C": -1810,
+      "I": 17933,
+      "exact": {
+        "C": -1809.4351422339985,
+        "I": 17932.76725774168
+      },
+      "Cres": 0.5648577660015235
+    },
+    {
+      "D": 189,
+      "C": -2028,
+      "exact": {
+        "C": -2027.8881079033085,
+        "I": 17938.760244439512
+      },
+      "Cres": 0.11189209669146294
+    },
+    {
+      "D": 188.25,
+      "C": -1865,
+      "exact": {
+        "C": -1864.285613599272,
+        "I": 17934.201479982094
+      },
+      "Cres": 0.7143864007280172
+    }
+  ],
+  "interpolation": 1865,
+  "testLate": [
+    {
+      "S": 30,
+      "C": 4599.166292078564,
+      "I": 18773.75
+    },
+    {
+      "S": 45,
+      "C": 5379.6009285595355,
+      "I": 18507.5
+    },
+    {
+      "S": 60,
+      "C": 4720.688259880817,
+      "I": 18241.25
+    }
+  ],
+  "cap1": 6371.588347299063,
+  "cap2": 5381.431520568472,
+  "ranges": [
+    {
+      "cap": 6371.588347299063,
+      "lower": 2355.611652700938,
+      "upper": 3245.9883472990637,
+      "feasible": true
+    },
+    {
+      "cap": 5381.431520568472,
+      "lower": 3345.768479431529,
+      "upper": 2255.8315205684726,
+      "feasible": false
+    },
+    {
+      "cap": 5951.431520568472,
+      "lower": 2775.768479431529,
+      "upper": 2825.8315205684726,
+      "feasible": true
+    }
+  ],
+  "phase": [
+    {
+      "D": 0,
+      "early": {
+        "C": 0,
+        "I": 17910.000000000004
+      },
+      "lateAtS0": {
+        "C": 0,
+        "I": 19040
+      },
+      "lateAtS90": {
+        "C": 6.766112537872916e-13,
+        "I": 17975
+      },
+      "lateAtS45": {
+        "C": 5379.6009285595355,
+        "I": 18507.5
+      }
+    },
+    {
+      "D": 45,
+      "early": {
+        "C": -6368.574897587527,
+        "I": 18488.764972520137
+      },
+      "lateAtS0": {
+        "C": 0,
+        "I": 19040
+      },
+      "lateAtS90": {
+        "C": 6.766112537872916e-13,
+        "I": 18056.5
+      },
+      "lateAtS45": {
+        "C": 5379.6009285595355,
+        "I": 18548.25
+      }
+    },
+    {
+      "D": 90,
+      "early": {
+        "C": -7.568902174407584e-13,
+        "I": 19050.000000000004
+      },
+      "lateAtS0": {
+        "C": 0,
+        "I": 19040
+      },
+      "lateAtS90": {
+        "C": 6.766112537872916e-13,
+        "I": 18138
+      },
+      "lateAtS45": {
+        "C": 5379.6009285595355,
+        "I": 18589
+      }
+    },
+    {
+      "D": 135,
+      "early": {
+        "C": 6368.574897587527,
+        "I": 18488.764972520137
+      },
+      "lateAtS0": {
+        "C": 0,
+        "I": 19040
+      },
+      "lateAtS90": {
+        "C": 6.766112537872916e-13,
+        "I": 18056.5
+      },
+      "lateAtS45": {
+        "C": 5379.6009285595355,
+        "I": 18548.25
+      }
+    },
+    {
+      "D": 180,
+      "early": {
+        "C": 1.6098690830428756e-12,
+        "I": 17910.000000000004
+      },
+      "lateAtS0": {
+        "C": 0,
+        "I": 19040
+      },
+      "lateAtS90": {
+        "C": 6.766112537872916e-13,
+        "I": 17975
+      },
+      "lateAtS45": {
+        "C": 5379.6009285595355,
+        "I": 18507.5
+      }
+    }
+  ],
+  "checks": {
+    "oldTable": true,
+    "Iold": true,
+    "interpolation": true,
+    "oldCap": true,
+    "oldFeasible": true,
+    "lateAloneFails": true,
+    "latePlusEnvelope": true,
+    "phaseDiscriminator": true,
+    "independentI": true,
+    "lateExample": true
+  }
+}
