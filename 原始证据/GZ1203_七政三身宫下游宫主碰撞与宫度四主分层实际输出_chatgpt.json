@@ -1,0 +1,220 @@
+{
+  "sources": [
+    {
+      "path": "原始证据/GZ817_星平日月双输入与紫微历月压缩条件及太阴反例_i11至14实际输出_chatgpt.json",
+      "blob": "32447d2bc4bd690947c933eb667907a7b64d5f82"
+    },
+    {
+      "path": "原始证据/GZ817_星平日月双输入与紫微历月压缩条件及太阴反例_i15至17实际输出_chatgpt.json",
+      "blob": "7dd0ceb1990d743ca75065ed2486db4b383f955b"
+    },
+    {
+      "path": "原始证据/GZ1068_阿拉伯五星主客与四元素补址及中国四土转季同类实际输出_chatgpt.json",
+      "blob": "9981e7c87311f2b560a2e81db8a9bfa068395437"
+    },
+    {
+      "path": "原始证据/GZ1199_五星固定身份关系图与时令外部状态反证实际输出_chatgpt.json",
+      "blob": "3db946acf15497080b4466079c92f4cb597c7142"
+    }
+  ],
+  "scope": "REUSE_ASSEMBLY frozen GZ817 conditional solar/lunar sector rows; no new ephemeris or actual native mansion degree; A rotated lunar, B direct lunar, O opposite life; lord identity collision not whole role equivalence; source example degree lord separately transcribed, rescue statements qualitative conditional not quantified prediction",
+  "d": [
+    "土",
+    "土",
+    "木",
+    "火",
+    "金",
+    "水",
+    "日",
+    "月",
+    "水",
+    "金",
+    "火",
+    "木"
+  ],
+  "pairs": [
+    {
+      "a": "A",
+      "b": "B",
+      "addr": 208,
+      "lord": 391,
+      "collide": 183,
+      "example": {
+        "i": 11,
+        "day": 1,
+        "h": 0,
+        "J": 4,
+        "K": 5,
+        "C": 7,
+        "A": 8,
+        "B": 5,
+        "O": 1
+      }
+    },
+    {
+      "a": "A",
+      "b": "O",
+      "addr": 213,
+      "lord": 389,
+      "collide": 176,
+      "example": {
+        "i": 11,
+        "day": 18,
+        "h": 4,
+        "J": 4,
+        "K": 9,
+        "C": 3,
+        "A": 4,
+        "B": 9,
+        "O": 9
+      }
+    },
+    {
+      "a": "B",
+      "b": "O",
+      "addr": 208,
+      "lord": 387,
+      "collide": 179,
+      "example": {
+        "i": 11,
+        "day": 1,
+        "h": 5,
+        "J": 4,
+        "K": 5,
+        "C": 2,
+        "A": 1,
+        "B": 5,
+        "O": 8
+      }
+    }
+  ],
+  "all3": 79,
+  "allAddress": 29,
+  "byh": [
+    {
+      "h": 0,
+      "n": 208,
+      "AO": 30,
+      "BO": 31
+    },
+    {
+      "h": 1,
+      "n": 208,
+      "AO": 28,
+      "BO": 29
+    },
+    {
+      "h": 2,
+      "n": 208,
+      "AO": 28,
+      "BO": 28
+    },
+    {
+      "h": 3,
+      "n": 208,
+      "AO": 39,
+      "BO": 29
+    },
+    {
+      "h": 4,
+      "n": 208,
+      "AO": 26,
+      "BO": 27
+    },
+    {
+      "h": 5,
+      "n": 208,
+      "AO": 27,
+      "BO": 28
+    },
+    {
+      "h": 6,
+      "n": 208,
+      "AO": 27,
+      "BO": 29
+    },
+    {
+      "h": 7,
+      "n": 208,
+      "AO": 31,
+      "BO": 33
+    },
+    {
+      "h": 8,
+      "n": 208,
+      "AO": 37,
+      "BO": 37
+    },
+    {
+      "h": 9,
+      "n": 208,
+      "AO": 48,
+      "BO": 48
+    },
+    {
+      "h": 10,
+      "n": 208,
+      "AO": 35,
+      "BO": 32
+    },
+    {
+      "h": 11,
+      "n": 208,
+      "AO": 33,
+      "BO": 36
+    }
+  ],
+  "nativeExample": {
+    "palace": "子",
+    "mansion": "虚",
+    "palaceLord": "土",
+    "degreeLord": "日",
+    "bodyStar": "月",
+    "bodyDegreeLord": "UNKNOWN"
+  },
+  "rescue": {
+    "victim": "土",
+    "attacker": "木",
+    "child": "金",
+    "childRestrainsAttacker": true,
+    "indianChildToAttacker": 0
+  },
+  "gates": [
+    {
+      "target": "木",
+      "helper": "水",
+      "blocker": "土",
+      "kind": "support",
+      "without": true,
+      "with": false
+    },
+    {
+      "target": "金",
+      "attacker": "火",
+      "blocker": "水",
+      "kind": "restraint",
+      "without": true,
+      "with": false
+    },
+    {
+      "target": "土",
+      "attacker": "木",
+      "helper": "金",
+      "kind": "rescue",
+      "without": false,
+      "with": true
+    }
+  ],
+  "checks": {
+    "columns": true,
+    "n2496": true,
+    "oldFormula": true,
+    "pairCounts": true,
+    "collision": true,
+    "all3": true,
+    "byHour": true,
+    "nativeExample": true,
+    "nativeRescue": true,
+    "fiveDualDomains": true
+  }
+}
