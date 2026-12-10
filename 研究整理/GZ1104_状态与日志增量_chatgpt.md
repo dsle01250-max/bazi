@@ -1,0 +1,2 @@
+# GZ1104 状态与日志增量
+2026-12-10 [ChatGPT] GZ1104 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱c74ba94d019ca8f7c53b4fa730a9dde3c7996651 CI48434843822 success；树16132未截断定向非全文。实际Lee2025 p468/471/472截图及印度梵文转写英译、七政推步/外篇电子；复用GZ1103 8行，新12行。20行角时固定速率舍位交集空，最大共同13/20，Cancer早三交、晚五空且早晚互斥；Aquarius原角0时75m校35′，Capricorn 7h反射61″疑读；V8 9/9。原影/独立Node/全文CLI/真实速率/罗计原证未得，不升E3–E5。下一GZ1105：凭证/GZ1104转GZ1105_视差时差分段速率及食甚重取与罗计坐标_chatgpt.md。
