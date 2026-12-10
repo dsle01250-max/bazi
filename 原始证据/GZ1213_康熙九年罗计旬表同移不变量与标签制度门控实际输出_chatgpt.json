@@ -1,0 +1,200 @@
+{
+  "scope": "Native Kangxi 9 printed first six decade rows page index 42 (single reader). Same mansion labels within the six entries. Constant displayed offsets do not alone establish physical antipodality, which comes from separate historical definition; no independent modern ephemeris. Linear fit is endpoint contrast, not mean node estimator. Apsis is book's 月孛, not uniquely verified physical apogee. Latitude signs idealized under same longitude, exact opposition and fixed inclination. Frozen Ox/Girl origins not refitted; independent planets unresolved due image resolution.",
+  "fit": {
+    "牛": -30,
+    "女": 431
+  },
+  "paired": [
+    {
+      "month": 1,
+      "day": 1,
+      "t": 0,
+      "rahuMansion": "奎",
+      "rahu": 536,
+      "ketuMansion": "角",
+      "ketu": 454,
+      "apogeeMansion": "张",
+      "apogee": 456,
+      "difference": 82,
+      "residual": 0
+    },
+    {
+      "month": 1,
+      "day": 11,
+      "t": 10,
+      "rahuMansion": "奎",
+      "rahu": 549,
+      "ketuMansion": "角",
+      "ketu": 467,
+      "apogeeMansion": "张",
+      "apogee": 522,
+      "difference": 82,
+      "residual": 0
+    },
+    {
+      "month": 1,
+      "day": 21,
+      "t": 20,
+      "rahuMansion": "奎",
+      "rahu": 327,
+      "ketuMansion": "角",
+      "ketu": 245,
+      "apogeeMansion": "张",
+      "apogee": 589,
+      "difference": 82,
+      "residual": 0
+    },
+    {
+      "month": 2,
+      "day": 1,
+      "t": 30,
+      "rahuMansion": "奎",
+      "rahu": 412,
+      "ketuMansion": "角",
+      "ketu": 330,
+      "apogeeMansion": "张",
+      "apogee": 656,
+      "difference": 82,
+      "residual": 0
+    },
+    {
+      "month": 2,
+      "day": 11,
+      "t": 40,
+      "rahuMansion": "奎",
+      "rahu": 461,
+      "ketuMansion": "角",
+      "ketu": 379,
+      "apogeeMansion": "张",
+      "apogee": 723,
+      "difference": 82,
+      "residual": 0
+    },
+    {
+      "month": 2,
+      "day": 21,
+      "t": 50,
+      "rahuMansion": "奎",
+      "rahu": 236,
+      "ketuMansion": "角",
+      "ketu": 154,
+      "apogeeMansion": "张",
+      "apogee": 790,
+      "difference": 82,
+      "residual": 0
+    }
+  ],
+  "offset": 82,
+  "increments": [
+    {
+      "t": 10,
+      "rahu": 13,
+      "ketu": 13,
+      "apogee": 66
+    },
+    {
+      "t": 20,
+      "rahu": -222,
+      "ketu": -222,
+      "apogee": 67
+    },
+    {
+      "t": 30,
+      "rahu": 85,
+      "ketu": 85,
+      "apogee": 67
+    },
+    {
+      "t": 40,
+      "rahu": 49,
+      "ketu": 49,
+      "apogee": 67
+    },
+    {
+      "t": 50,
+      "rahu": -225,
+      "ketu": -225,
+      "apogee": 67
+    }
+  ],
+  "slope": -6,
+  "fitResidual": [
+    0,
+    73,
+    -89,
+    56,
+    165,
+    0
+  ],
+  "apsisResidual": [
+    0,
+    -0.7999999999999972,
+    -0.5999999999999943,
+    -0.4000000000000057,
+    -0.19999999999998863,
+    0
+  ],
+  "phase": [
+    {
+      "relativeToAsc": 0,
+      "relativeToDesc": 180,
+      "latitudeSign": 0,
+      "wrongConventionSign": 0
+    },
+    {
+      "relativeToAsc": 30,
+      "relativeToDesc": 210,
+      "latitudeSign": 1,
+      "wrongConventionSign": -1
+    },
+    {
+      "relativeToAsc": 90,
+      "relativeToDesc": 270,
+      "latitudeSign": 1,
+      "wrongConventionSign": -1
+    },
+    {
+      "relativeToAsc": 150,
+      "relativeToDesc": 330,
+      "latitudeSign": 1,
+      "wrongConventionSign": -1
+    },
+    {
+      "relativeToAsc": 180,
+      "relativeToDesc": 0,
+      "latitudeSign": 0,
+      "wrongConventionSign": 0
+    },
+    {
+      "relativeToAsc": 210,
+      "relativeToDesc": 30,
+      "latitudeSign": -1,
+      "wrongConventionSign": 1
+    },
+    {
+      "relativeToAsc": 270,
+      "relativeToDesc": 90,
+      "latitudeSign": -1,
+      "wrongConventionSign": 1
+    },
+    {
+      "relativeToAsc": 330,
+      "relativeToDesc": 150,
+      "latitudeSign": -1,
+      "wrongConventionSign": 1
+    }
+  ],
+  "checks": {
+    "count": true,
+    "offset": true,
+    "heldout": true,
+    "pairedDelta": true,
+    "nonuniform": true,
+    "slope": true,
+    "maximum": true,
+    "apsis": true,
+    "apsisLinear": true,
+    "latitude": true,
+    "freeze": true
+  }
+}
