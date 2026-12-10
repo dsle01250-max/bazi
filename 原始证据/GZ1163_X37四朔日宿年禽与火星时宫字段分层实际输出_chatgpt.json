@@ -1,0 +1,160 @@
+{
+  "rows": [
+    {
+      "m": 1,
+      "len": 30,
+      "gz": "癸酉",
+      "lodge": "斗",
+      "jdn": 2120660,
+      "pred": {
+        "N": 2120660,
+        "gz": "癸酉",
+        "lodge": "斗",
+        "phase": 249
+      },
+      "gzHit": true,
+      "lodgeHit": true,
+      "accInclusive": 158492
+    },
+    {
+      "m": 2,
+      "len": 29,
+      "gz": "癸卯",
+      "lodge": "女",
+      "jdn": 2120690,
+      "pred": {
+        "N": 2120690,
+        "gz": "癸卯",
+        "lodge": "女",
+        "phase": 279
+      },
+      "gzHit": true,
+      "lodgeHit": true,
+      "accInclusive": 158522
+    },
+    {
+      "m": 3,
+      "len": 30,
+      "gz": "壬申",
+      "lodge": "虚",
+      "jdn": 2120719,
+      "pred": {
+        "N": 2120719,
+        "gz": "壬申",
+        "lodge": "虚",
+        "phase": 308
+      },
+      "gzHit": true,
+      "lodgeHit": true,
+      "accInclusive": 158551
+    },
+    {
+      "m": 4,
+      "len": 29,
+      "gz": "壬寅",
+      "lodge": "室",
+      "jdn": 2120749,
+      "pred": {
+        "N": 2120749,
+        "gz": "壬寅",
+        "lodge": "室",
+        "phase": 338
+      },
+      "gzHit": true,
+      "lodgeHit": true,
+      "accInclusive": 158581
+    }
+  ],
+  "year": {
+    "anchor": {
+      "year": 1864,
+      "lodge": "氐"
+    },
+    "control": {
+      "year": 1895,
+      "lodge": "尾",
+      "pred": "尾"
+    },
+    "x37": {
+      "year": 1094,
+      "lodge": "胃",
+      "pred": "胃"
+    },
+    "monthPoultry": [
+      {
+        "m": 1,
+        "monthPoultry": "胃",
+        "dayLodge": "斗",
+        "equals": false
+      },
+      {
+        "m": 2,
+        "monthPoultry": "昴",
+        "dayLodge": "女",
+        "equals": false
+      },
+      {
+        "m": 3,
+        "monthPoultry": "毕",
+        "dayLodge": "虚",
+        "equals": false
+      },
+      {
+        "m": 4,
+        "monthPoultry": "觜",
+        "dayLodge": "室",
+        "equals": false
+      }
+    ]
+  },
+  "mars": {
+    "jdn": 2120688,
+    "jd": 2120687.6458333335,
+    "sign": "蟹",
+    "bounds": [
+      90,
+      120
+    ],
+    "lon": 94.51614043904581,
+    "speed": 0.12270182316162084,
+    "distanceFromLower": 4.516140439045813,
+    "range": [
+      94.38939583917849,
+      94.6551747102778
+    ],
+    "hits": 9,
+    "root": {
+      "jd": 2120526.9049331956,
+      "relativeDays": -160.74090013792738,
+      "scan": "±180 days, daily brackets and scipy brentq; only one root in scanned interval"
+    }
+  },
+  "old1171Saturn": {
+    "span": 4.51692700000001,
+    "scope": "old GZ99 negative for equal width consecutive sign interpretation, not recomputed"
+  },
+  "birth5722": {
+    "pred": {
+      "N": 2148701,
+      "gz": "甲午",
+      "lodge": "参",
+      "phase": 150
+    },
+    "scope": "reuse GZ100 candidate; no independent 8085 row"
+  },
+  "checks": {
+    "allFourGZ": true,
+    "allFourLodge": true,
+    "x37Inclusive": true,
+    "yearControl": true,
+    "yearX37": true,
+    "monthLayerDistinct": true,
+    "marsDate": true,
+    "marsMembership": true,
+    "marsNotBoundary": true,
+    "marsCrossingNotNearby": true,
+    "marsDirect": true,
+    "saturnNegativeRetained": true,
+    "birth5722Reuse": true
+  }
+}

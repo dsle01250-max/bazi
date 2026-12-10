@@ -1,0 +1,223 @@
+{
+  "head": "bb97e11cc138558e523020204068d68c5ecd667e",
+  "assets": [
+    {
+      "path": "原始证据/GZ1162_七元日宿独立历日锚与P4071双积日职责负控输入_chatgpt.json",
+      "sha": "0f7e7c76ee01f5ce01af8822b79d1dd9d2c3e55b"
+    },
+    {
+      "path": "原始证据/GZ583_X37积日及唐罗计表地址实际输出_chatgpt.json",
+      "sha": "de7ced759b24ada60136f78963969f964e086f2e"
+    },
+    {
+      "path": "备忘/原始证据_20261127_GZ99_西夏星历非太阳字段_chatgpt.md",
+      "sha": "3e0f7b1e78a7aaf6d3bc4c2eecfe543d25c60f52"
+    },
+    {
+      "path": "备忘/原始证据_20261127_GZ100_黑水城5722生辰与星位_chatgpt.md",
+      "sha": "b89b7a6b5a92834f50e6e7b4416e4467dedc4df7"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://freewechat.com/a/MzkyODM0ODk1MQ==/2247490462/1",
+      "loc": "赵江红2022全文转载 L25–49,63–90; X37 孙继民释录、赵氏补二至四月、火正月29午初二未、胃年宿、九曜；非原图目验；8085图3仅1178，未获1170星历行"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/CADAL02119946/chapter/1lmmnlfn6rthm",
+      "loc": "四翼附编卷三 L58–75 同治3年氐、光绪21年尾，年一宿，月禽年宿分组；氏规范氐，门规范胃仅次序，清代晚期说明非1094原术证明"
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_23418222",
+      "loc": "靳志佳2023 L26–47 《谨算》星历查表、辰时、太阳卯，图1原图未核；已有GZ36/100不重复"
+    },
+    {
+      "url": "https://fengshui-168.net/thread-134063-1-1.html",
+      "loc": "打开失败，未升级5722转录"
+    }
+  ],
+  "scope": "X37 four month starts, fixed 1256 日宿 anchor, conditional separate late Qing year anchor, modern Mars comparison NOT historical ephemeris; no 8085 1170 table row, no original leaf",
+  "ring": "虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸角亢氐房心尾箕斗牛女",
+  "dayAnchor": {
+    "date": [
+      1256,
+      8,
+      27
+    ],
+    "jdn": 2180051,
+    "gz": "甲子",
+    "lodge": "虚",
+    "role": "dated raw calendar entry via Kalinowski"
+  },
+  "yearAnchor": {
+    "year": 1864,
+    "lodge": "氐"
+  },
+  "yearControl": {
+    "year": 1895,
+    "lodge": "尾"
+  },
+  "yearX37": {
+    "year": 1094,
+    "lodge": "胃"
+  },
+  "monthStart": {
+    "jdn": 2120660,
+    "rows": [
+      {
+        "m": 1,
+        "len": 30,
+        "gz": "癸酉",
+        "lodge": "斗"
+      },
+      {
+        "m": 2,
+        "len": 29,
+        "gz": "癸卯",
+        "lodge": "女"
+      },
+      {
+        "m": 3,
+        "len": 30,
+        "gz": "壬申",
+        "lodge": "虚"
+      },
+      {
+        "m": 4,
+        "len": 29,
+        "gz": "壬寅",
+        "lodge": "室"
+      }
+    ]
+  },
+  "x37Epoch": 1962169,
+  "x37Stated": 158492,
+  "mars": {
+    "m": 1,
+    "d": 29,
+    "clock": "午初二",
+    "localHour": 11.5,
+    "timezoneProxy": 8,
+    "branch": "未",
+    "scope": "赵氏释为在未宫，不必然入宫",
+    "modern": {
+      "version": "pyswisseph 2.10.03",
+      "flags": 260,
+      "jd": 2120687.6458333335,
+      "samples": [
+        [
+          -1,
+          -2,
+          94.38939583917849,
+          0.11125260782870043
+        ],
+        [
+          -1,
+          0,
+          94.39870392849512,
+          0.11214079072989151
+        ],
+        [
+          -1,
+          2,
+          94.40808597595006,
+          0.11302773907660944
+        ],
+        [
+          0,
+          -2,
+          94.50595164334857,
+          0.12182768369791658
+        ],
+        [
+          0,
+          0,
+          94.51614043904581,
+          0.12270182316162084
+        ],
+        [
+          0,
+          2,
+          94.52640196235123,
+          0.12357380782141042
+        ],
+        [
+          1,
+          -2,
+          94.63299399728558,
+          0.1322248870660667
+        ],
+        [
+          1,
+          0,
+          94.64404861054523,
+          0.13308333701471695
+        ],
+        [
+          1,
+          2,
+          94.6551747102778,
+          0.13394089332111084
+        ]
+      ],
+      "root90": {
+        "jd": 2120526.9049331956,
+        "relativeDays": -160.74090013792738,
+        "scan": "±180 days, daily brackets and scipy brentq; only one root in scanned interval"
+      }
+    }
+  },
+  "monthPoultryGroups": [
+    [
+      "房虚昴星",
+      "角"
+    ],
+    [
+      "心危毕张",
+      "室"
+    ],
+    [
+      "尾室觜翼",
+      "星"
+    ],
+    [
+      "箕壁参轸",
+      "牛"
+    ],
+    [
+      "角斗奎井",
+      "参"
+    ],
+    [
+      "亢牛娄鬼",
+      "心"
+    ],
+    [
+      "氐女胃柳",
+      "胃"
+    ]
+  ],
+  "old1171Saturn": [
+    [
+      352.341735,
+      "未"
+    ],
+    [
+      349.958084,
+      "午"
+    ],
+    [
+      347.824808,
+      "巳"
+    ]
+  ],
+  "birth5722": {
+    "year": 1170,
+    "jdn": 2148701,
+    "month": 9,
+    "day": 17,
+    "sourceMoonSign": "双子",
+    "modernMoon": 55.080666,
+    "source": "GZ100 stored candidate, no newly verified chart/ephemeris; don't treat as new independent case"
+  }
+}
