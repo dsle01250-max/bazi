@@ -1,0 +1,473 @@
+{
+  "head": "7e9801d0e73b749cd86c19187ea1f55b1c5978d8",
+  "assets": [
+    {
+      "path": "原始证据/GZ1142_存量资产实际连接与敦煌P4071原题回归实际输出_chatgpt.json",
+      "sha": "0ba95926e4c5f253703e82ffd22002a5cb1a0936"
+    },
+    {
+      "path": "实验/历推GZ15_P4071三方主与十二宫行年竞争_chatgpt.js",
+      "sha": "7c6dd1483ab539039b719f4809d9237dab782d0d"
+    },
+    {
+      "path": "凭证/历推J37_P4071七政黄经与申辰双时刻全球并列源证账_chatgpt.md",
+      "sha": "843479a57c8046bb70c37b8b7a2506779dd5ff61"
+    },
+    {
+      "path": "原始证据/GZ592_敦煌命身联合与编码实际输出_chatgpt.json",
+      "sha": "12a275c2d30cdd1b5fd0dc51babd69391bab803e"
+    }
+  ],
+  "physical": [
+    {
+      "body": "月",
+      "longitude": 295.215085,
+      "label": "摩",
+      "printed": "室女（翼宿）",
+      "source": "J37 stored modern comparison; not native input"
+    },
+    {
+      "body": "日",
+      "longitude": 194.716194,
+      "label": "秤",
+      "printed": "天秤（角8度）",
+      "source": "J37 stored modern comparison; not native input"
+    },
+    {
+      "body": "木",
+      "longitude": 318.123929,
+      "label": "瓶",
+      "printed": "宝瓶（危3度）",
+      "source": "J37 stored modern comparison; not native input"
+    },
+    {
+      "body": "火",
+      "longitude": 176.158123,
+      "label": "女",
+      "printed": "室女（轸）",
+      "source": "J37 stored modern comparison; not native input"
+    },
+    {
+      "body": "土",
+      "longitude": 278.225705,
+      "label": "摩",
+      "printed": "摩羯（斗）",
+      "source": "J37 stored modern comparison; not native input"
+    },
+    {
+      "body": "金",
+      "longitude": 184.045414,
+      "label": "秤",
+      "printed": "天秤（角亢）",
+      "source": "J37 stored modern comparison; not native input"
+    },
+    {
+      "body": "水",
+      "longitude": 177.968986,
+      "label": "女",
+      "printed": "室女（轸）",
+      "source": "J37 stored modern comparison; not native input"
+    }
+  ],
+  "status": {
+    "sourceDate": [
+      "庚寅",
+      "丙戌月",
+      "己巳日",
+      "申時"
+    ],
+    "days": [
+      {
+        "label": "積日",
+        "value": 22073
+      },
+      {
+        "label": "實□日",
+        "value": 15873
+      }
+    ],
+    "dayDifference": 6200,
+    "dayNight": [
+      48,
+      52
+    ],
+    "moon": {
+      "lodge": "翼",
+      "label": "雙女"
+    },
+    "life": [
+      "命宮曰",
+      "房宿",
+      "天蝎宮"
+    ],
+    "discVisible": false,
+    "bodyTarget": {
+      "value": {
+        "branch": "酉",
+        "conditionalZodiac": "金牛"
+      },
+      "role": "CONDITIONAL_SECONDARY_INTERPRETATION"
+    },
+    "nativeAstronomicalGenerator": "BLOCKED_NOT_RECONSTRUCTED"
+  },
+  "rows": [
+    {
+      "time": "申",
+      "model": "ASC_DESC",
+      "month": null,
+      "fate": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "body": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "申",
+      "model": "DAY_LODGE_OPPOSITE",
+      "month": null,
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "body": {
+        "branch": "酉",
+        "conditionalZodiac": "金牛"
+      },
+      "fateMatch": true,
+      "jointConditional": true,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_TEXT_MOON",
+      "month": null,
+      "fate": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "body": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_DAY_LODGE",
+      "month": null,
+      "fate": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "body": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_MONTH_TABLE_LITERAL_REVERSE",
+      "month": null,
+      "fate": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "body": {
+        "branch": "申",
+        "conditionalZodiac": "双子"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_MONTH_TABLE_EXAMPLE_DIRECTION",
+      "month": null,
+      "fate": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "body": null,
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "申",
+      "model": "WUXING_SUN_TRUE_MOON",
+      "month": null,
+      "fate": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "body": {
+        "branch": "丑",
+        "conditionalZodiac": "摩羯"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "申",
+      "model": "ZW_NATIVE_FORM_OR_MONTH_SENSITIVITY",
+      "month": 9,
+      "fate": {
+        "branch": "寅",
+        "conditionalZodiac": "人马"
+      },
+      "body": {
+        "branch": "午",
+        "conditionalZodiac": "狮子"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "申",
+      "model": "ZW_NATIVE_FORM_OR_MONTH_SENSITIVITY",
+      "month": 8,
+      "fate": {
+        "branch": "丑",
+        "conditionalZodiac": "摩羯"
+      },
+      "body": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "ASC_DESC",
+      "month": null,
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "body": {
+        "branch": "酉",
+        "conditionalZodiac": "金牛"
+      },
+      "fateMatch": true,
+      "jointConditional": true,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "DAY_LODGE_OPPOSITE",
+      "month": null,
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "body": {
+        "branch": "酉",
+        "conditionalZodiac": "金牛"
+      },
+      "fateMatch": true,
+      "jointConditional": true,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_TEXT_MOON",
+      "month": null,
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "body": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "fateMatch": true,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_DAY_LODGE",
+      "month": null,
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "body": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "fateMatch": true,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_MONTH_TABLE_LITERAL_REVERSE",
+      "month": null,
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "body": {
+        "branch": "申",
+        "conditionalZodiac": "双子"
+      },
+      "fateMatch": true,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_MONTH_TABLE_EXAMPLE_DIRECTION",
+      "month": null,
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "body": null,
+      "fateMatch": true,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "WUXING_SUN_TRUE_MOON",
+      "month": null,
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "body": null,
+      "fateMatch": true,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "ZW_NATIVE_FORM_OR_MONTH_SENSITIVITY",
+      "month": 9,
+      "fate": {
+        "branch": "午",
+        "conditionalZodiac": "狮子"
+      },
+      "body": {
+        "branch": "寅",
+        "conditionalZodiac": "人马"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    },
+    {
+      "time": "辰",
+      "model": "ZW_NATIVE_FORM_OR_MONTH_SENSITIVITY",
+      "month": 8,
+      "fate": {
+        "branch": "巳",
+        "conditionalZodiac": "室女"
+      },
+      "body": {
+        "branch": "丑",
+        "conditionalZodiac": "摩羯"
+      },
+      "fateMatch": false,
+      "jointConditional": false,
+      "bodyTargetStatus": "INTERPRETATION_NOT_DIRECTLY_CONFIRMED_BY_LEAF_ASSEMBLY"
+    }
+  ],
+  "tripDay": [
+    "土水木",
+    "金月火",
+    "日木土",
+    "金火月"
+  ],
+  "observedTrip": "金火月",
+  "observedAges": [
+    [
+      42,
+      0
+    ],
+    [
+      43,
+      1
+    ],
+    [
+      44,
+      2
+    ],
+    [
+      45,
+      3
+    ],
+    [
+      46,
+      4
+    ],
+    [
+      47,
+      5
+    ]
+  ],
+  "daylightCondition": "J37 both conditional local times have positive solar altitude; source daylight length alone not birth day/night",
+  "moonApprox": {
+    "month": 9,
+    "day": 9,
+    "sourceExample": "正月初十，危→参→申",
+    "directionCandidates": [
+      {
+        "cycle": 28,
+        "step": -1,
+        "example": "氐",
+        "exampleMatches": false,
+        "ninthMonthNinthDay": "参",
+        "bodyBranch": "申",
+        "reason": "explicit source example maps 参 to 申"
+      },
+      {
+        "cycle": 28,
+        "step": 1,
+        "example": "参",
+        "exampleMatches": true,
+        "ninthMonthNinthDay": "牛",
+        "bodyBranch": null,
+        "reason": "host-to-palace unresolved; no forced label"
+      },
+      {
+        "cycle": 27,
+        "step": -1,
+        "example": "亢",
+        "exampleMatches": false,
+        "ninthMonthNinthDay": "参",
+        "bodyBranch": "申",
+        "reason": "explicit source example maps 参 to 申"
+      },
+      {
+        "cycle": 27,
+        "step": 1,
+        "example": "参",
+        "exampleMatches": true,
+        "ninthMonthNinthDay": "女",
+        "bodyBranch": null,
+        "reason": "host-to-palace unresolved; no forced label"
+      }
+    ],
+    "scope": "Printed reverse conflicts with both conventional ring sequences; example-compatible forward gives 牛 or 女; exact palace not assigned without same-source mapping. Literal reverse gives 参 but fails source example."
+  },
+  "scope": "Conditional joint downstream reuse of already computed selectors and already transcribed outputs; not independent historical witnesses; no fit of phase to observations."
+}
