@@ -2443,3 +2443,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1112 状态与日志增量
 2026-12-10 [ChatGPT] GZ1112 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱07ee7ced0307648f00eecc9c86e5fde682cf80bb CI48441036138 success，树16180未截断定向非全文。实读Vafea电子Table5/6/7及阿文《القانون المسعودي》卷2页327/305，5原行+1论文修正行，新增m与半时长比的无量纲区间和九执混合核判别；前四圆弦可行、五原行第五超上界、六行均超线性上界；V8 6/6，原影/独立Node/全文CLI/真实史食未做，不升E3–E5。下一GZ1113：凭证/GZ1112转GZ1113_巴塔尼交食原表接触核与九执异文_chatgpt.md。
+
+
+# GZ1113 状态与日志增量
+2026-12-10 [ChatGPT] GZ1113 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱4b218b3e44c4cb63f68b1bf9036128bcc24e22df CI48441896354 success；树16186未截断定向非全文。实读PAL阿文VI L634/660–667及fol101v、巴塔尼阿文现代整理和Vafea英文学术译释。新60合成组双表插弦与插半径不交换、4阈值假阳性、13/12时间校正等价条件；V8 8/8。巴塔尼II90原影及第三表、独立Node、全文CLI、史食未做；E3–E5不升。下一GZ1114：凭证/GZ1113转GZ1114_交食第三修正表原生权重与坐标取址_chatgpt.md。
