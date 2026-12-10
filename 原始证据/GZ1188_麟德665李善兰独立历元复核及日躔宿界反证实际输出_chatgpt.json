@@ -1,0 +1,231 @@
+{
+  "source": "原始证据/GZ1187_麟德665五星原生平见与半总夜半接口实际输出_chatgpt.json",
+  "sourceBlob": "cc7257c6dbbe6d8c710599ab2143a2603eae7132",
+  "scope": "endpoint-respecting interpolation candidates, not claimed exact Linde native daily rates; no absolute JDN, no moon; raw diagnostic slopes not independent historical methods; midnight labels relative to mean moon midnight",
+  "q": 15.218532338308457,
+  "W": 24.423880597014925,
+  "h0": 39.64241293532338,
+  "h1": 54.86094527363184,
+  "g0": 39.10360696517412,
+  "g1": 53.86094527363184,
+  "n": 14.757338308457719,
+  "C": 365.244776119403,
+  "table": [
+    [
+      "斗",
+      24.244776119402985
+    ],
+    [
+      "牛",
+      7
+    ],
+    [
+      "女",
+      11
+    ],
+    [
+      "虚",
+      10
+    ],
+    [
+      "危",
+      16
+    ],
+    [
+      "室",
+      18
+    ],
+    [
+      "壁",
+      10
+    ],
+    [
+      "奎",
+      17
+    ],
+    [
+      "娄",
+      13
+    ],
+    [
+      "胃",
+      15
+    ],
+    [
+      "昴",
+      11
+    ],
+    [
+      "毕",
+      16
+    ],
+    [
+      "觜",
+      2
+    ],
+    [
+      "参",
+      9
+    ],
+    [
+      "井",
+      30
+    ],
+    [
+      "鬼",
+      4
+    ],
+    [
+      "柳",
+      14
+    ],
+    [
+      "星",
+      7
+    ],
+    [
+      "张",
+      17
+    ],
+    [
+      "翼",
+      19
+    ],
+    [
+      "轸",
+      18
+    ],
+    [
+      "角",
+      13
+    ],
+    [
+      "亢",
+      10
+    ],
+    [
+      "氐",
+      16
+    ],
+    [
+      "房",
+      5
+    ],
+    [
+      "心",
+      5
+    ],
+    [
+      "尾",
+      18
+    ],
+    [
+      "箕",
+      10
+    ]
+  ],
+  "rows": [
+    {
+      "id": "endpoint-linear",
+      "msgAtCommon": 906.2890490438186,
+      "fix": 42.827944739519545,
+      "mid": 43,
+      "solarAtFixed": 31.05926253456449,
+      "solarAtMid": 31.236694839148658,
+      "saturnAtMid": 14.079934845711767,
+      "sunMansion": {
+        "name": "牛",
+        "deg": 6.991918719745655
+      },
+      "saturnMansion": {
+        "name": "斗",
+        "deg": 14.079934845711762
+      },
+      "endpointResidual": 0,
+      "atSmallCold": 27.218532338308453,
+      "atGreatCold": 42.43706467661691,
+      "solarDistanceFromNiuNuBoundary": -0.008081280254327083
+    },
+    {
+      "id": "endpoint-quadratic-Li-inspired",
+      "msgAtCommon": 917.1714897728733,
+      "fix": 42.819823515094875,
+      "mid": 43,
+      "solarAtFixed": 31.058198842024236,
+      "solarAtMid": 31.24423555996487,
+      "saturnAtMid": 14.079846912225523,
+      "sunMansion": {
+        "name": "牛",
+        "deg": 6.999459440561878
+      },
+      "saturnMansion": {
+        "name": "斗",
+        "deg": 14.079846912225548
+      },
+      "endpointResidual": 0,
+      "atSmallCold": 27.218532338308453,
+      "atGreatCold": 42.43706467661691,
+      "solarDistanceFromNiuNuBoundary": -0.0005405594381144851
+    },
+    {
+      "id": "Li-11-over-10 continuous-rate diagnostic",
+      "msgAtCommon": 919.9462143130016,
+      "fix": 42.81775282513956,
+      "mid": 43,
+      "solarAtFixed": 31.05782172137474,
+      "solarAtMid": 31.246079241079773,
+      "saturnAtMid": 14.079718583428868,
+      "sunMansion": {
+        "name": "女",
+        "deg": 0.001303121676784258
+      },
+      "saturnMansion": {
+        "name": "斗",
+        "deg": 14.079718583428871
+      },
+      "endpointResidual": 8.233892645243031,
+      "atSmallCold": 27.218532338308453,
+      "atGreatCold": 42.44320937262083,
+      "solarDistanceFromNiuNuBoundary": 0.0013031216767878107
+    },
+    {
+      "id": "literal-12/16 daily-rate diagnostic",
+      "msgAtCommon": 902.3444742084035,
+      "fix": 42.830888452083286,
+      "mid": 43,
+      "solarAtFixed": 31.06018544637249,
+      "solarAtMid": 31.234386297929916,
+      "saturnAtMid": 14.080504072652035,
+      "sunMansion": {
+        "name": "牛",
+        "deg": 6.989610178526931
+      },
+      "saturnMansion": {
+        "name": "斗",
+        "deg": 14.080504072652047
+      },
+      "endpointResidual": -44.272824604482366,
+      "atSmallCold": 27.218532338308453,
+      "atGreatCold": 42.404025255270284,
+      "solarDistanceFromNiuNuBoundary": -0.010389821473069105
+    }
+  ],
+  "mercuryNextMeanGasIndex": 4,
+  "mercuryNextMeanGas": "启蛰",
+  "check": {
+    "liEpoch": true,
+    "liWinterDay": true,
+    "liWinterRem": true,
+    "liMoonDay": true,
+    "liMoonRem": true,
+    "nativeCircle": true,
+    "endpoint0": true,
+    "endpoint1": true,
+    "sameNight": true,
+    "saturnMansionInvariant": true,
+    "solarBoundaryWitness": true,
+    "mercuryGas": true,
+    "diagnosticNonclosure": true
+  },
+  "failedInitialAssertion": "all models Sun=牛 failed; retained as boundary counterexample; not counted as pass"
+}
