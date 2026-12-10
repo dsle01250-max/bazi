@@ -1,0 +1,53 @@
+{
+  "schema":1,"batch":"SJ-V04-K","date":"2026-12-10","signed_by":"Codex",
+  "base_commit":"22347172d1196f10304445f929d43b9a63f4f523",
+  "observed_upstream_commit":"0fefe2a90ff1a6c21cc5e8c9a5579d5aa82e2dec",
+  "read_scope":{
+    "start":"ms-29fc7660:p142:L 新故卦第九十","end":"ms-29fc7660:p147:R before 八迍卦九十二",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":6,"new_to_continuous_span":[143,144,145,146,147],
+    "continuous_chapters_cumulative":91,"distinct_pdf_text_pages_in_continuous_span_cumulative":137,
+    "pdf_pages_exhaustively_collated":0,"next":"p147:R 八迍卦九十二"
+  },
+  "sections":[
+    {"id":"V04-90","title":"新故卦","ms":"p142:L–p145:L","citation":"玉衡經","role":"柔日更换德干参考，另读日上支；附刚柔气势分路"},
+    {"id":"V04-91","title":"終始卦","ms":"p145:L–p147:R","citation":"曾門經","role":"按同一盘的初中末阶段记起落，终始各自保留"}
+  ],
+  "references":{
+    "phase":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v01-c/证据索引.json",
+    "generals":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-a/证据索引.json",
+    "seats":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v03-c/证据索引.json",
+    "officers":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/证据索引.json",
+    "officer_check":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v02-c/actual-output.json",
+    "board":"实验/神定经五性原例四课复装_codex.py",
+    "mixed_origin":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-i/证据索引.json",
+    "mixed_replay":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-i/actual-output.json",
+    "later_xinjia":"https://www.guoxuemi.com/a/4156m/53910l.html",
+    "later_jiyou_scan":"https://upload.wikimedia.org/wikipedia/commons/d/d9/ZJLib-6284d02ed8147868cc53299f-4_%E5%85%AD%E5%A3%AC%E9%9B%86%E8%A6%81%E5%9B%9B%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf#page=31"
+  },
+  "new_old":{
+    "soft_rows":[
+      {"stem":"乙","day":"乙丑","de":"庚","parent":"土","written_burial":"丑","new_upper":"辰","old_upper":"丑","source":"p143:R–L"},
+      {"stem":"丁","day":"丁丑","de":"壬","parent":"金","written_burial":"辰","new_upper":"丑","old_upper":"辰","source":"p143:L，申金"},
+      {"stem":"己","day":"己巳","de":"甲","parent":"水","written_birth":"亥","written_burial":"未","new_upper":"辰","old_upper":"未","source":"p143:L–p144:R"},
+      {"stem":"辛","day":null,"de":"丙","parent":"木","written_burial":"戌","new_upper":"未","old_upper":"辰","source":"p144:R"},
+      {"stem":"癸","day":null,"de":"戊","parent":"金","written_burial":"辰","new_upper":"戌","old_upper":"辰","source":"p144:R–L，土生于金照錄"}
+    ],
+    "supplement":{"day":"癸巳","new":["申","癸"],"old":["辰","巳"],"source":"p145:R–L，按干、支各给一组条件，无月时，不能并成同盘"},
+    "scope":"柔日具名两种日上临位是分开的条件示例，非同一占盘，未设刚日完整查表"
+  },
+  "endpoints":[
+    {"id":"V04-91-A","day":"癸未","month":6,"hour_key":"子","start":"未","anchor_address":"丑",
+     "passes":"未丑未","officers":["太常","朱雀","太常"],"assessment":"始吉終吉","source":"p146:R 時加子"},
+    {"id":"V04-91-B","day":"甲子","month":1,"hour_key":"未","start":"辰","anchor_address":"子",
+     "passes":"辰申子","officers":["玄武","青龍","螣蛇"],"assessment":"始終皆凶","source":"p146:R–L 時加未"}
+  ],
+  "witnesses":[
+    {"file":"../v04-j/ms-142.jpg","page":142,"dpi":150,"box_px":null,"sha256":"06dfa05ddbaf6409e74cb7915b89bd4462fac05abb1f0a0ea19a7a59f9b5e27c"},
+    {"file":"ms-143.jpg","page":143,"dpi":150,"box_px":null,"sha256":"df55cc7b921ab7e3db520227e109bee7db6e65e502f805a959aec99201cd69c5"},
+    {"file":"ms-144.jpg","page":144,"dpi":150,"box_px":null,"sha256":"53026f5b5ca2058f8b48d9c2836f8d395ee333994f9797ac1eb00ff270ff82f7"},
+    {"file":"ms-145.jpg","page":145,"dpi":150,"box_px":null,"sha256":"cc60d462a53ee43599a001d78c7b90743259ad61d81beb484f39646cce791453"},
+    {"file":"ms-146.jpg","page":146,"dpi":150,"box_px":null,"sha256":"a4654edbce01220d24fcebc7a0bd36ab6e7f49b32c509b8991a5607cb33d792a"},
+    {"file":"ms-147.jpg","page":147,"dpi":150,"box_px":null,"sha256":"ac2bf7d7ae141bd39c45ffefebde8dd925128fc677fdb9af9e14bf9fddad3054"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

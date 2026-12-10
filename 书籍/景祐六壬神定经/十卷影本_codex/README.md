@@ -53,7 +53,8 @@
 - **SJ-V04-H**：[校录和影像](逐篇核读/v04-h/影本校录.md)｜[精读](逐篇核读/v04-h/精读与校勘.md)｜[证据索引](逐篇核读/v04-h/证据索引.json)｜[实跑](逐篇核读/v04-h/actual-output.json)。卷四〈無祿〉〈絕嗣〉：全盘克向与比用分读，庚辰初卯／午异读留存。
 - **SJ-V04-I**：[校录和影像](逐篇核读/v04-i/影本校录.md)｜[精读](逐篇核读/v04-i/精读与校勘.md)｜[证据索引](逐篇核读/v04-i/证据索引.json)｜[实跑](逐篇核读/v04-i/actual-output.json)。卷四〈物類〉〈十雜〉：干内五项、支内十项、余气与子平藏遁分层，保留第五杂巳申异文。
 - **SJ-V04-J**：[校录和影像](逐篇核读/v04-j/影本校录.md)｜[精读](逐篇核读/v04-j/精读与校勘.md)｜[证据索引](逐篇核读/v04-j/证据索引.json)｜[实跑](逐篇核读/v04-j/actual-output.json)。卷四〈贅婿〉〈無淫〉：辰午时异读、日辰交叉克与同盘异名分层。
-- 下批 p142:L〈新故卦第九十〉。见 [SJ-V04-J 凭证](../../../凭证/神定经卷四赘婿无淫接续_20261210_codex.md)。
+- **SJ-V04-K**：[校录和影像](逐篇核读/v04-k/影本校录.md)｜[精读](逐篇核读/v04-k/精读与校勘.md)｜[证据索引](逐篇核读/v04-k/证据索引.json)｜[实跑](逐篇核读/v04-k/actual-output.json)。卷四〈新故〉〈終始〉：柔日取德不能直接等同查生死表，原例初中末分别核对。
+- 下批 p147:R〈八迍卦九十二〉。见 [SJ-V04-K 凭证](../../../凭证/神定经卷四新故终始接续_20261210_codex.md)。
 
 检索示例（项目根目录；Python 3.10+，仅重建时需要 `pypdf`，OCR 另需 Poppler、Pillow 和模型）：
 
@@ -98,6 +99,7 @@ python -X utf8 实验/神定经卷四孤辰寡宿旬址_codex.py "$book/逐篇�
 python -X utf8 实验/神定经卷四无禄绝嗣复验_codex.py "$book/逐篇核读/v04-h/证据索引.json"
 python -X utf8 实验/神定经卷四物类十杂分层_codex.py "$book/逐篇核读/v04-i/证据索引.json"
 python -X utf8 实验/神定经卷四赘婿无淫地址_codex.py "$book/逐篇核读/v04-j/证据索引.json"
+python -X utf8 实验/神定经卷四新故终始分层_codex.py "$book/逐篇核读/v04-k/证据索引.json"
 python -X utf8 工具/shendingjing_intake_codex.py build --asset-root $env:BAZI_SHENDINGJING_ROOT --ocr "$book/manuscript-ocr.jsonl" --anchors "$book/anchors.json" --out $book
 ```
 
