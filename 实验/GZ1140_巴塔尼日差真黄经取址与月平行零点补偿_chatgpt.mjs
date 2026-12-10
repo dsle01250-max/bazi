@@ -1,0 +1,9 @@
+export function experiment(o){
+ const rows=o.rr,mod=x=>(x%360+360)%360,by=new Map(rows.map(x=>[x.l,x.e])),interp=x=>{let t=mod(x),i=Math.floor(t),f=t-i;return by.get(i)*(1-f)+by.get((i+1)%360)*f},E0=by.get(20),rate=791;
+ const states=rows.map(r=>{let E=r.e,m=mod(r.l+r.proper/60),wrong=interp(m),delta=wrong-E;return {l:r.l,E,m,wrong,delta,moonDelta:rate*delta/21600,oldShift:(E0-E)/900,newShift:-E/900}});
+ const calc=states.map(r=>Math.abs(r.delta)),max=Math.max(...calc),mu=calc.reduce((a,b)=>a+b,0)/360;
+ const anchorMoon=rate*E0/21600,impliedE=13*21600/rate,moonMax=rate*o.max/21600;
+ return {n:states.length,anchor:{l:20,mean:18+19/60,E0,moonCompensation:anchorMoon,impliedE13:impliedE,impliedMinutes13:impliedE/15,epochResidual:13-anchorMoon},range:{maxE:o.max,maxMinutes:o.max/15,moonMax,atHalfHour:rate/48,rateFor12:12*48,rateFor18:18*48},wrongAddress:{mae:mu,max,at:states.filter(r=>Math.abs(r.delta)===max).map(r=>r.l),maxTimeSec:max*4,maxMoonArcmin:max*rate/21600,above1:calc.filter(x=>x>1).length},states,checks:{n:states.length===360,reference:E0===235,anchorZero:states.find(x=>x.l===20).oldShift===0,shiftConstant:states.every(r=>Math.abs(r.oldShift-r.newShift-E0/900)<1e-12),moonConstant:states.every(r=>Math.abs(rate*(r.oldShift-r.newShift)/24-anchorMoon)<1e-10),no13:Math.abs(anchorMoon-13)>4,impliedWithinTable:impliedE>0&&impliedE<o.max,wrongAddress:max>1,halfHour:rate/48>12&&rate/48<18}}}
+import {readFileSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){const input=JSON.parse(readFileSync(new URL('../原始证据/GZ1138_巴塔尼合表零点四锚留出与对宫差分实际输出_chatgpt.json',import.meta.url),'utf8'));const result=experiment(input);console.log(JSON.stringify(result,null,2));if(!Object.values(result.checks).every(Boolean))process.exitCode=1;}
