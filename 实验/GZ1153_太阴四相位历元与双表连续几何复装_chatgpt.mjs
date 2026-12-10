@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+function run(x){
+const s=a=>a.reduce((v,n,i)=>v+n/60**i,0),w=x=>((x%360)+360)%360,d=(x,y)=>w(x-y+180)-180,rad=Math.PI/180,adv=(a,r,t)=>a.map((v,i)=>w(v+r[i]*t)),T=([L,A,F,D])=>[w(2*D-L),w(2*D),A,w(F-L)],diff=(a,b)=>a.map((v,i)=>60*d(v,b[i]));
+const {L,A,Ac,F,Fc,year}=x.rates,rL=s(L),rA=s(A)-s(Ac),rF=s(F)+s(Fc),rD=rL-360/s(year),rates=[rL,rA,rF,rD],rh=[2*rD-rL,2*rD,rA,rF-rL],E=x.almEpoch.map(s),H=x.htEpoch.map(s),raw=T(adv(E,rates,x.epochDays)),err=diff(raw,H),minutes=err.map((v,i)=>v/rh[i]*24),shift=-minutes[2]/1440,after=adv(raw,rh,shift);
+const e=s(x.geometry.e),b=s(x.geometry.b),r=s(x.geometry.r);
+function geom(L,A,F,D2,sign=1){let t=D2*rad,R=e*Math.cos(t)+Math.sqrt(b*b-e*e*Math.sin(t)**2),c1=Math.atan2(e*Math.sin(t),R+e*Math.cos(t))/rad,alpha=w(A+sign*c1),c=-Math.atan2(r*Math.sin(alpha*rad),R+r*Math.cos(alpha*rad))/rad,lon=w(L+c),arg=w(F+c),lat=Math.asin(Math.sin(x.geometry.i*rad)*Math.cos(arg*rad))/rad;return{R,c1,alpha,c,lon,arg,lat}}
+function ht(a){let [P,D,A,N]=a,L=w(D-P);return{phase:a,mean:L,node:w(270-N),...geom(L,A,w(N+L),D)}}
+function alm(a){let [L,A,F,D]=a;return{phase:a,mean:L,node:w(270-F+L),...geom(L,A,F,w(2*D))}}
+let t=x.day497+x.hour497/24,h=ht(adv(H,rh,t)),a=alm(adv(E,rates,x.epochDays+t)),h213=ht(adv(H,rh,x.day213)),a213=alm(adv(E,rates,x.epochDays+x.day213));
+const hs=x.ht213Rows[0].slice(1).map((_,i)=>w(x.ht213Rows.reduce((n,row)=>n+s(row[i+1]),0))),as=x.alm213Rows[0].slice(1).map((_,i)=>w(x.alm213Rows.reduce((n,row)=>n+s(row[i+1]),0)));
+const rowHT=geom(w(hs[2]-hs[1]),hs[3],0,hs[2]),rowAlm=geom(s(x.ref213.alm.lunarMean),as[2],as[3],s(x.ref213.alm.doubleElongation));
+const hErr=diff(h213.phase.slice(0,3),hs.slice(1)),aErr=diff(a213.phase,as.slice(1)),err497=[h,a].map(z=>({lonArcmin:d(z.lon,x.ref497.lon.text/60)*60,latArcmin:z.lat*60-x.ref497.lat[1],nodeArcmin:d(z.node,x.ref497.node.text/60)*60}));
+const commute=diff(T(adv(E,rates,12345.678)),adv(T(E),rh,12345.678));const wrong=geom(w(hs[2]-hs[1]),hs[3],0,hs[2],-1);
+const checks={epochRawAnomaly:Math.abs(err[2]-17)<1,epochRawDouble:Math.abs(err[1]-34)<1,epochNodeSlow:Math.abs(err[3])<1,sharedTimeNotExact:Math.max(...diff(after,H).map(Math.abs))>1,commute:commute.every(z=>Math.abs(z)<1e-6),doubleAmbiguous:Math.abs(d(w(2*(E[3]+180)),w(2*E[3])))<1e-9,ht213MeanRows:hErr.every(z=>Math.abs(z)<2),alm213MeanRows:aErr.every(z=>Math.abs(z)<2),ht213C1:Math.abs(d(rowHT.c1,s(x.ref213.correction.ht.c1))*60)<2,ht213True:Math.abs(d(rowHT.lon,s(x.ref213.ht.lunar))*60)<3,wrongSignWorse:Math.abs(d(wrong.lon,s(x.ref213.ht.lunar)))>Math.abs(d(rowHT.lon,s(x.ref213.ht.lunar))),ht497Under1:Math.abs(err497[0].lonArcmin)<1,alm497Over10:Math.abs(err497[1].lonArcmin)>10,ht497NodeUnder2:Math.abs(err497[0].nodeArcmin)<2};
+return{rates,rh,epoch:{raw,errArcmin:err,impliedMinutes:minutes,anomalyAnchoredCorrectionMinutes:-minutes[2],adjusted:after,adjustedErrArcmin:diff(after,H),scope:"diagnostic fitted at Philip epoch, not independent equation of time"},commonStateCommutatorArcmin:commute,year213:{ht:h213,alm:a213,htRowErrorsArcmin:hErr,almRowErrorsArcmin:aErr,htRowGeometry:{...rowHT,arg:null,lat:null},almRowGeometry:rowAlm,wrongSignGeometry:{...wrong,arg:null,lat:null}},year497:{ht:h,alm:a,err:err497},checks};
+}
+const input=JSON.parse(fs.readFileSync(new URL('../原始证据/GZ1153_太阴四相位历元与双表连续几何复装输入_chatgpt.json',import.meta.url),'utf8'));const out=run(input);console.log(JSON.stringify(out,null,2));if(!Object.values(out.checks).every(Boolean))process.exitCode=1;
