@@ -1,0 +1,508 @@
+{
+  "head": "a60bd616d3e5345233321e7af0b4b7e5284ebb4d",
+  "assets": [
+    {
+      "path": "原始证据/GZ1156_855星历六日太阴独立生成与796竞争定年输入_chatgpt.json",
+      "sha": "063be0ae38c25354ba0df27f4ad0abb8b471d6ee"
+    },
+    {
+      "path": "备忘/增量备忘_20261125_P444_希腊火星均衡点几何_chatgpt.md",
+      "sha": "856fc211b1b9575357bc8f21185b0008a4ebb172"
+    },
+    {
+      "path": "原始证据/GZ1151_497双历同日季节时与托勒密双表及前望复装输入_chatgpt.json",
+      "sha": "579a7ecb10e0462121fefe8a7931ee135c71f2c3"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://people.sc.fsu.edu/~dduke/planhyp-new-4.pdf",
+      "loc": "actual screenshots zero-index14–16, printed pp15–17 Tables5–9 HT and PH epochs; L450–486 role definitions"
+    },
+    {
+      "url": "https://archive.nyu.edu/jspui/bitstream/2451/48027/2/Jones%202005%20Canobic%20Inscription%20SCIAMVS_06_053-097.pdf",
+      "loc": "actual screenshots zero-index33,35, printed pp86,88 eccentricities, radii, geometry"
+    },
+    {
+      "url": "https://www.academia.edu/27650334/Ptolemys_Planetary_Mean_Motions_Revisited",
+      "loc": "L1–4 daily motions table (Almagest IX.3)"
+    },
+    {
+      "url": "https://www.scribd.com/document/497770253/Pingree-A-Greek-Ephemeris-for-796",
+      "loc": "L148–167 table, L183–223 commentary including old corrections; not manuscript"
+    },
+    {
+      "url": "https://pinakes-dev.irht.cnrs.fr/notices/cote/52057/",
+      "loc": "catalogue search hit, open fails; BnF/Gallica searches no original leaf obtained"
+    }
+  ],
+  "scope": "HT epoch plus Almagest IX.3 rates as Duke consistency; P444 planar geometry reused; no latitude projection, no target fits, no native table reproduction; Mercury BLOCKED separate rotating eccentric; original f222 not obtained",
+  "lunar": {
+    "htEpoch": [
+      [
+        82,
+        40
+      ],
+      [
+        260,
+        40
+      ],
+      [
+        85,
+        17
+      ],
+      [
+        230,
+        19
+      ]
+    ],
+    "almEpoch": [
+      [
+        41,
+        22
+      ],
+      [
+        268,
+        49
+      ],
+      [
+        354,
+        15
+      ],
+      [
+        70,
+        37
+      ]
+    ],
+    "geometry": {
+      "e": [
+        10,
+        19
+      ],
+      "b": [
+        49,
+        41
+      ],
+      "r": [
+        5,
+        15
+      ],
+      "i": 5
+    },
+    "rates": [
+      13.176382215149175,
+      13.064982860060871,
+      13.229350998735423,
+      12.190746936707209
+    ],
+    "rh": [
+      11.205111658265242,
+      24.381493873414417,
+      13.064982860060871,
+      0.052968783586248236
+    ]
+  },
+  "solar": {
+    "year": [
+      365,
+      14,
+      48
+    ],
+    "e": 0.041666666666666664,
+    "apogee": [
+      65,
+      30
+    ],
+    "htEpoch": [
+      227,
+      40
+    ],
+    "almEpoch": [
+      330,
+      45
+    ],
+    "epochSeparationDays": 154760
+  },
+  "planets": [
+    {
+      "id": "土",
+      "L": [
+        79,
+        26
+      ],
+      "A": [
+        148,
+        16
+      ],
+      "ap": [
+        228,
+        24
+      ],
+      "rL": [
+        0,
+        2,
+        0,
+        33,
+        31,
+        28,
+        51
+      ],
+      "rA": [
+        0,
+        57,
+        7,
+        43,
+        41,
+        43,
+        40
+      ],
+      "e": [
+        3,
+        25
+      ],
+      "r": [
+        6,
+        30
+      ],
+      "sign": 2,
+      "rows": [
+        [
+          16,
+          49
+        ],
+        [
+          16,
+          44
+        ],
+        [
+          16,
+          41
+        ],
+        [
+          16,
+          37
+        ],
+        [
+          16,
+          33
+        ],
+        [
+          16,
+          30
+        ]
+      ]
+    },
+    {
+      "id": "木",
+      "L": [
+        88,
+        44
+      ],
+      "A": [
+        138,
+        57
+      ],
+      "ap": [
+        156,
+        24
+      ],
+      "rL": [
+        0,
+        4,
+        59,
+        14,
+        26,
+        46,
+        31
+      ],
+      "rA": [
+        0,
+        54,
+        9,
+        2,
+        46,
+        26,
+        0
+      ],
+      "e": [
+        2,
+        45
+      ],
+      "r": [
+        11,
+        30
+      ],
+      "sign": 6,
+      "rows": [
+        [
+          16,
+          40
+        ],
+        [
+          16,
+          44
+        ],
+        [
+          16,
+          48
+        ],
+        [
+          16,
+          52
+        ],
+        [
+          16,
+          56
+        ],
+        [
+          16,
+          59
+        ]
+      ]
+    },
+    {
+      "id": "火",
+      "L": [
+        107,
+        1
+      ],
+      "A": [
+        120,
+        39
+      ],
+      "ap": [
+        110,
+        54
+      ],
+      "rL": [
+        0,
+        31,
+        26,
+        36,
+        53,
+        51,
+        33
+      ],
+      "rA": [
+        0,
+        27,
+        41,
+        40,
+        19,
+        20,
+        58
+      ],
+      "e": [
+        6
+      ],
+      "r": [
+        39,
+        30
+      ],
+      "sign": 9,
+      "rows": [
+        [
+          16,
+          10
+        ],
+        [
+          15,
+          55
+        ],
+        [
+          15,
+          40
+        ],
+        [
+          15,
+          25
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          55
+        ]
+      ]
+    },
+    {
+      "id": "金",
+      "L": [
+        227,
+        41
+      ],
+      "A": [
+        82,
+        1
+      ],
+      "ap": [
+        50,
+        24
+      ],
+      "rL": [
+        0,
+        59,
+        8,
+        17,
+        13,
+        12,
+        31
+      ],
+      "rA": [
+        0,
+        36,
+        59,
+        25,
+        53,
+        11,
+        28
+      ],
+      "e": [
+        1,
+        15
+      ],
+      "r": [
+        43,
+        10
+      ],
+      "sign": 8,
+      "rows": [
+        [
+          21,
+          23
+        ],
+        null,
+        [
+          21,
+          28
+        ],
+        [
+          21,
+          34
+        ],
+        [
+          24,
+          40
+        ],
+        [
+          21,
+          47
+        ]
+      ]
+    }
+  ],
+  "rawVenusRow2": "21 25 40 (extraction ambiguous); omitted from aggregate",
+  "mercury": {
+    "L": [
+      227,
+      40
+    ],
+    "A": [
+      214,
+      40
+    ],
+    "ap": [
+      185,
+      24
+    ],
+    "rL": [
+      0,
+      59,
+      8,
+      17,
+      13,
+      12,
+      31
+    ],
+    "rA": [
+      3,
+      6,
+      24,
+      6,
+      59,
+      35,
+      50
+    ],
+    "e": [
+      3
+    ],
+    "r": [
+      22,
+      30
+    ],
+    "first": [
+      284,
+      50
+    ],
+    "status": "not computed; rotating eccentric distinct"
+  },
+  "solarRows": [
+    [
+      19,
+      8
+    ],
+    [
+      20,
+      9
+    ],
+    [
+      21,
+      9
+    ],
+    [
+      22,
+      9
+    ],
+    [
+      23,
+      10
+    ],
+    [
+      24,
+      11
+    ]
+  ],
+  "solarProse": [
+    298,
+    8
+  ],
+  "year497": {
+    "days": 299490.04117669753,
+    "reference": [
+      {
+        "id": "土",
+        "text": 1468,
+        "ht": 1467,
+        "alm": 1466
+      },
+      {
+        "id": "木",
+        "text": 9252,
+        "ht": 9252,
+        "alm": 9250
+      },
+      {
+        "id": "火",
+        "text": 8255,
+        "ht": 8256,
+        "alm": 8253
+      },
+      {
+        "id": "金",
+        "text": 13918,
+        "ht": 13919,
+        "alm": 13918
+      }
+    ]
+  },
+  "lunarAges": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ]
+}
