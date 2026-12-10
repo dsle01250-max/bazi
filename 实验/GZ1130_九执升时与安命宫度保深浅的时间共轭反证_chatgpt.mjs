@@ -1,0 +1,10 @@
+function run(a,b){
+ const mod=(x,n)=>((x%n)+n)%n;
+ const models=[{id:"raw260",half:b.raw},{id:"day132_indian",half:a.fits[0].pred},{id:"closure371",half:b.raw.map((x,i)=>i===4?371:x)},{id:"equal",half:Array(6).fill(300)}];
+ const records=models.map(m=>{const T=m.half.concat(m.half.slice().reverse()),N=T.reduce((s,x)=>s+x,0),by=[];for(let k=0;k<12;k++){let z=[],spans=[],whole=0,exactDepth=0,zero=0;for(let i=0;i<12;i++){let j=mod(i+k,12),base=0;for(let n=0;n<k;n++)base+=T[mod(i+n,12)];let slope=T[j]-T[i];spans.push(Math.abs(slope));if(Math.abs(slope)<1e-8&&Math.abs(base-300*k)<1e-8)whole++;for(let f of [0,.25,.5,.75,1799/1800]){const t=base+f*slope;z.push(t-300*k);if(Math.abs(t-300*k)<1e-8)exactDepth++;if(k===0&&Math.abs(t)<1e-8)zero++;}}
+ by.push({k,n:z.length,min:Math.min(...z),max:Math.max(...z),mae:z.reduce((s,x)=>s+Math.abs(x),0)/z.length,maxDepthSpan:Math.max(...spans),whole,exactDepth,zero});}
+ return {id:m.id,N,by,nontrivialWhole:by.slice(1).reduce((s,x)=>s+x.whole,0),nontrivialExact:by.slice(1).reduce((s,x)=>s+x.exactDepth,0),maxError:Math.max(...by.map(x=>Math.max(Math.abs(x.min),Math.abs(x.max))))};});
+ const address=[];for(let s=0;s<12;s++)for(let h=0;h<12;h++){let k=mod(h-3,12),m=mod(s+3-h,12),g=mod(-s+k,12);address.push({s,h,k,m,conjugate:mod(-m,12)===g});}
+ const checks=[address.every(x=>x.conjugate),address.find(x=>x.s===3&&x.h===0).m===6,address.find(x=>x.s===10&&x.h===5).m===8,records.every(x=>x.by[0].zero===60),records[3].nontrivialWhole===132,records[1].nontrivialWhole<132,Math.abs(records[1].N-3600)<1e-8,records[1].by[1].maxDepthSpan>100,records[0].N===3378];return {records,address,checks,passed:checks.filter(Boolean).length,failed:"单步最大深浅时差>100，实际62.3333，保留失败"}}
+import {readFileSync} from 'node:fs';
+const a=JSON.parse(readFileSync(new URL('../原始证据/GZ1128_九执昼夜刻与地方升时共同升差反演实际输出_chatgpt.json',import.meta.url),'utf8'));const b=JSON.parse(readFileSync(new URL('../原始证据/GZ1126_九执六段升时配对不变量与第五段留出实际输出_chatgpt.json',import.meta.url),'utf8'));console.log(JSON.stringify(run(a,b),null,2));
