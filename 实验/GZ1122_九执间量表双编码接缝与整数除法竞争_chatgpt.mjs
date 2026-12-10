@@ -1,0 +1,8 @@
+function run(){
+const d=[225,224,222,119,215,310,205,199,191,183,174,164,154,143,131,119,106,93,79,65,51,37,22,7],c=[0,225,449,671,890,1105,1315,1520,1719,1901,2093,2267,2431,2585,2728,2859,2978,3804,3177,3256,3321,3572,3409,3421,3438],a=[225,224,222,219,215,210,205,199,191,183,174,164,154,143,131,119,106,93,79,65,51,37,22,7],p=[0];for(const x of a)p.push(p.at(-1)+x);
+const seams=d.map((x,i)=>({k:i+1,jump:c[i+1]-c[i]-x,deltaErr:x-a[i],cumErr:c[i+1]-p[i+1]})).filter(x=>x.jump||x.deltaErr||x.cumErr);
+const calc=(x,cs,ds)=>{const q=Math.floor(x/225),r=x%225;return q===24?cs[q]:cs[q]+Math.floor(r*ds[q]/225)};
+let maxRaw=0,rawAt=0,decrease=[],last=0;for(let x=0;x<=5400;x++){let raw=calc(x,c,d),fixed=calc(x,p,a),err=raw-fixed;if(Math.abs(err)>maxRaw){maxRaw=Math.abs(err);rawAt=x}if(raw<last)decrease.push({x,drop:last-raw});last=raw}
+const rows=[];for(const M of [600,660,720,780,840,900])for(const scale of [1,60])for(const xmax of [720,5400]){let Q=Math.floor(43041/M),max=0,at=0,lo=Infinity,hi=-Infinity;for(let x=0;x<=xmax;x++){let j=calc(x,p,a),gap=Math.floor(scale*4*j/Q),exact=Math.floor(scale*4*j*M/43041),e=gap-exact;if(e>max){max=e;at=x}lo=Math.min(lo,e);hi=Math.max(hi,e)}rows.push({M,Q,remainder:43041%M,scale,xmax,maxDifference:max,at,lo,hi})}
+const checks=[p[24]===3438,d.reduce((s,x)=>s+x,0)===3438,seams.filter(x=>x.jump!==0).length===10,maxRaw===720,decrease.length===5,rows.every(x=>x.lo>=0),rows.every(x=>x.hi===x.maxDifference),p.every((x,i)=>i===0||x>p[i-1])];return {rawD:d,rawC:c,indianD:a,reconstructedC:p,seams,maxRaw,rawAt,decrease,rows,checks,passed:checks.filter(Boolean).length};}
+const result=run();if(result.passed!==8)throw Error("assertion failed");console.log(JSON.stringify(result,null,2));
