@@ -1,0 +1,148 @@
+{
+  "scope": "Native rounded distances from 皇朝文献通考 259; modern secondary reconstruction at epoch 1744 is not primary observation, old Shen input rounded from separate source, obliquity chosen approximate. Projected frame is intersection of RA meridian with ecliptic, only a geometric control. New native relative boundaries recovered; old -60 still proxy, modern sensitivity separately labelled. Not independent historical star-table transcription or new ephemeris.",
+  "eps": 23.474,
+  "data": [
+    {
+      "name": "毕",
+      "ra": 63.42611,
+      "dec": 18.58639,
+      "lon": 64.88379027188789,
+      "projected": 65.35446820593728
+    },
+    {
+      "name": "旧参",
+      "ra": 79.73,
+      "dec": -0.51,
+      "lon": 78.78281030611295,
+      "projected": 80.56398244622955
+    },
+    {
+      "name": "觜",
+      "ra": 80.26639,
+      "dec": 9.73583,
+      "lon": 80.13660928636396,
+      "projected": 81.05834797231626
+    },
+    {
+      "name": "新参",
+      "ra": 81.9625,
+      "dec": -2.10194,
+      "lon": 81.1071683300343,
+      "projected": 82.6200187998419
+    },
+    {
+      "name": "井",
+      "ra": 91.8675,
+      "dec": 22.61556,
+      "lon": 91.72404350975995,
+      "projected": 91.71304366745852
+    }
+  ],
+  "target": [
+    914,
+    60,
+    636
+  ],
+  "comparison": [
+    {
+      "frame": "ra",
+      "widths": [
+        1010.4168,
+        101.76660000000027,
+        594.3000000000001
+      ],
+      "residual": [
+        96.41679999999997,
+        41.76660000000027,
+        -41.69999999999993
+      ],
+      "rms": 65.2674962437915,
+      "oldShenToZui": 32.183399999999835,
+      "newZuiToShen": 101.76660000000027,
+      "total": 1706.4834000000005
+    },
+    {
+      "frame": "lon",
+      "widths": [
+        915.1691408685645,
+        58.23354262022008,
+        637.0125107835393
+      ],
+      "residual": [
+        1.1691408685644546,
+        -1.7664573797799221,
+        1.0125107835392555
+      ],
+      "rms": 1.3555368102600378,
+      "oldShenToZui": 81.22793881506084,
+      "newZuiToShen": 58.23354262022008,
+      "total": 1610.4151942723238
+    },
+    {
+      "frame": "projected",
+      "widths": [
+        942.2327859827385,
+        93.70024965153874,
+        545.5814920569971
+      ],
+      "residual": [
+        28.232785982738505,
+        33.70024965153874,
+        -90.41850794300285
+      ],
+      "rms": 58.046830546729026,
+      "oldShenToZui": 29.66193156520262,
+      "newZuiToShen": 93.70024965153874,
+      "total": 1581.5145276912745
+    }
+  ],
+  "nativeEdges": [
+    -914,
+    0,
+    60,
+    696
+  ],
+  "oldProxy": -60,
+  "intervals": [
+    {
+      "from": -914,
+      "to": -60,
+      "old": "毕",
+      "now": "毕"
+    },
+    {
+      "from": -60,
+      "to": 0,
+      "old": "参",
+      "now": "毕"
+    },
+    {
+      "from": 0,
+      "to": 60,
+      "old": "觜",
+      "now": "觜"
+    },
+    {
+      "from": 60,
+      "to": 696,
+      "old": "觜",
+      "now": "参"
+    }
+  ],
+  "mismatch": 120,
+  "sensitive": {
+    "oldGap": 81.22793881506084,
+    "newGap": 58.23354262022008,
+    "wrongSwapSpan": 139.46148143528092,
+    "deltaVs120": 19.461481435280916
+  },
+  "checks": {
+    "nativeSpan": true,
+    "intervalSpan": true,
+    "wrongSwap": true,
+    "allOrder": true,
+    "longitudeBetter": true,
+    "sourceGap": true,
+    "redOldGap": true
+  }
+}
