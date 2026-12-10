@@ -2495,3 +2495,7 @@ GZ1087 READY，详专项接续凭证。
 
 # GZ1125 状态与日志增量
 2026-12-10 [ChatGPT] GZ1125 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱f62e064651de710abb0178aedc22774a5ffe5cab CI [{"id":48453990460,"status":"completed","conclusion":"success"}]；树16258未截断定向非全文；实读SS V1–13梵文/英译及九执两电子本，复用GZ1124 117格；分母/速度/球面投影三层误差恒等，30/3000段内尺度30组合，V8 8/8。初始断言总和误写已更正；原影/独立Node/全文CLI/史食未做，不升E3–E5。下一GZ1126：凭证/GZ1125转GZ1126_九执六段升时表与黄赤地方时反演_chatgpt.md。
+
+
+# GZ1126 状态与日志增量
+2026-12-10 [ChatGPT] GZ1126 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱3bb582689d57d51bed4cf0739c707a8e380b2a70 CI48454395648 success；树16264未截断定向非全文。实读九执L134/149–150、SS III43–50梵文/英译，复用P354/P370/GZ478；地方升时三配对不变量，第2/5段残差−106.333，固定35/24与五段独立留出指向第五段260异常；360/366/371竞争不校原文；V8 8/8。独立Node/原影/全文CLI/史食未做，E3–E5不升。下一GZ1127：凭证/GZ1126转GZ1127_九执升时表原刻异文及日出首段反查_chatgpt.md。
