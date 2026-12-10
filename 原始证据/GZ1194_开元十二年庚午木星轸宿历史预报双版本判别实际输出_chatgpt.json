@@ -1,0 +1,92 @@
+{
+  "sources": [
+    {
+      "path": "原始证据/GZ1187_麟德665五星原生平见与半总夜半接口实际输出_chatgpt.json",
+      "blob": "cc7257c6dbbe6d8c710599ab2143a2603eae7132"
+    },
+    {
+      "path": "原始证据/GZ1193_麟德木星一总分异文相位放大与665失配定位实际输出_chatgpt.json",
+      "blob": "c384bf24d92a68b96f8d19680a07f06631f12979"
+    }
+  ],
+  "scope": "fixed historical date, two textual parameter branches with shared endpoint-linear solar approximation, continuous day rates, relative night; historical prediction and observation not known to be same coordinate; no exact integer native or UT; no modern fit",
+  "N": "269940",
+  "A": "132116194320",
+  "Q": "132116172552",
+  "T": "132116171720",
+  "anchor": 1985469,
+  "target": 1985537,
+  "t": 68,
+  "W": 16.865671641791046,
+  "C": 365.24477611940296,
+  "meanR": "832",
+  "civilNewMoonJdn": 1985470,
+  "civilFirstMonthJdn": 1985529,
+  "zhenStart": 270.244776119403,
+  "historical": {
+    "prediction": 15,
+    "observation": 12,
+    "coordinate": "not independently locked"
+  },
+  "rows": [
+    {
+      "name": "新唐",
+      "rate": 534483.45,
+      "offset": 24031.725,
+      "next": 107.38804104477612,
+      "prev": -291.4802052238806,
+      "loc": 56.898899253731315,
+      "gas": 3,
+      "cor": -3.4,
+      "common": -294.8802052238806,
+      "fix": -296.5023636154346,
+      "age": 364.5023636154346,
+      "stage": "伏或未定",
+      "initial": 166.75438596491227,
+      "retro": 55,
+      "move": null,
+      "phase": null,
+      "mansion": null,
+      "degree": null,
+      "err": null,
+      "observationDifference": null
+    },
+    {
+      "name": "开元",
+      "rate": 534482.45,
+      "offset": 24031.225,
+      "next": 321.78875,
+      "prev": -77.07875000000001,
+      "loc": 271.3003544776119,
+      "gas": 17,
+      "cor": -0.9492537313432836,
+      "common": -78.0280037313433,
+      "fix": -75.47795914749166,
+      "age": 143.47795914749167,
+      "stage": "旋退",
+      "initial": 167.5,
+      "retro": 55,
+      "move": 18.588200009259445,
+      "phase": 286.8521046048184,
+      "mansion": "轸",
+      "degree": 16.607328485415394,
+      "err": 1.607328485415394,
+      "observationDifference": 4.607328485415394
+    }
+  ],
+  "checks": {
+    "epoch": true,
+    "anchorGanzhi": true,
+    "civilAnchorGap": true,
+    "monthFirst": true,
+    "targetGanzhi": true,
+    "targetDay": true,
+    "sourceRateReuse": true,
+    "nativeCircle": true,
+    "retroClosure": true,
+    "newHiddenCandidate": true,
+    "kaiRetro": true,
+    "kaiZhen": true,
+    "historicalNotExact": true
+  }
+}

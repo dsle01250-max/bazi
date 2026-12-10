@@ -1,0 +1,17 @@
+import {readFileSync} from 'node:fs';
+function calc(x,y){
+const D=1340n,N=BigInt(x.N)+59n,A=N*489428n,Q=A/39571n*39571n,T=Q-Q%D,old=BigInt(x.T),anchor=1963912+Number((T-old)/D),target=1985537,t=target-anchor,W=Number(A-T)/1340,C=489428/1340,q=C/24,H=670;
+const msg=[0,722,1340,1854,2368,2986,3708,2986,2368,1854,1340,722,0,-722,-1340,-1854,-2368,-2986,-3708,-2986,-2368,-1854,-1340,-722,0],mod=(v,m)=>(v%m+m)%m;
+function M(v){const local=mod(v-W,C);let i=0;while(i<23&&local>=(i+1)*q-msg[i+1]/1340)i++;let a=i*q-msg[i]/1340,b=(i+1)*q-msg[i+1]/1340;return msg[i]+(msg[i+1]-msg[i])*(local-a)/(b-a);}
+const sun=v=>mod(12+v-W+M(v)/1340,C);
+const table=[["斗",24+328/1340],["牛",7],["女",11],["虚",10],["危",16],["室",18],["壁",10],["奎",17],["娄",13],["胃",15],["昴",11],["毕",16],["觜",2],["参",9],["井",30],["鬼",4],["柳",14],["星",7],["张",17],["翼",19],["轸",18],["角",13],["亢",10],["氐",16],["房",5],["心",5],["尾",18],["箕",10]];
+const zh=table.slice(0,20).reduce((s,r)=>s+r[1],0);
+const models=[["新唐",106896690n,4806345n,509,67,52],["开元",106896490n,4806245n,594,17,53]];
+const rows=models.map(([name,p,f,tail,spring,autumn])=>{let n=(200n*T-f)/p,r=p-(200n*T-f)%p,next=Number(r)/268000,period=Number(p)/268000,prev=next+Math.floor((t-next)/period)*period,loc=mod(prev-W,C),gas=Math.floor(loc/q),cor=gas===3?-6+Math.floor(loc-2*q)*spring/H:gas===17?-Math.floor(loc-17*q)*autumn/H:null;if(cor===null)throw Error("gas");let common=prev+cor,fix=common-M(common)/1340,age=t-fix,initial=(18*H+tail)/114+113/2,retro=(6*H+12)/42-41,late=age-249,reverse=age-140,move,stage;if(age>=249&&age<=363){move=(18*H+tail-2*(6*H+12)+(initial-113)*late+late*(late-1)/2)/H;stage="后顺"}else if(age>=140&&age<182){move=(18*H+tail-retro*reverse-reverse*(reverse-1))/H;stage="旋退"}else if(age>=114&&age<140){move=18+tail/H;stage="前留"}else{stage="伏或未定";move=null}
+let phase=move===null?null:mod(sun(fix)-14+move,C),mansion=phase!==null&&phase>=zh&&phase<zh+18?"轸":null,degree=mansion?phase-zh:null,err=degree!==null?degree-15:null;return{name,rate:Number(p)/200,offset:Number(f)/200,next,prev,loc,gas,cor,common,fix,age,stage,initial,retro,move,phase,mansion,degree,err,observationDifference:degree===null?null:degree-12};});
+const k=rows[1],n=rows[0],checks={epoch:N===269940n,anchorGanzhi:(anchor+49)%60===Number(T/D%60n),civilAnchorGap:anchor===1985469&&target-anchor===68,monthFirst:(1985529+49)%60===58,targetGanzhi:(target+49)%60===6,targetDay:target-1985529===8,sourceRateReuse:rows.every((r,i)=>r.rate===y.rows[i].p&&r.offset===y.rows[i].f),nativeCircle:Math.abs(table.reduce((s,r)=>s+r[1],0)-C)<1e-9,retroClosure:42*(k.retro+41)===6*H+12,newHiddenCandidate:n.age>363&&n.age<364.6,kaiRetro:k.age>140&&k.age<182,kaiZhen:k.mansion==="轸",historicalNotExact:Math.abs(k.err)>1&&Math.abs(k.err)<2};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify({checks,rows}));
+return {scope:"fixed historical date, two textual parameter branches with shared endpoint-linear solar approximation, continuous day rates, relative night; historical prediction and observation not known to be same coordinate; no exact integer native or UT; no modern fit",N:String(N),A:String(A),Q:String(Q),T:String(T),anchor,target,t,W,C,meanR:String(Q-T),civilNewMoonJdn:1985470,civilFirstMonthJdn:1985529,zhenStart:zh,historical:{prediction:15,observation:12,coordinate:"not independently locked"},rows,checks};
+}
+const read=p=>JSON.parse(readFileSync(p,'utf8'));
+console.log(JSON.stringify(calc(read("原始证据/GZ1187_麟德665五星原生平见与半总夜半接口实际输出_chatgpt.json"),read("原始证据/GZ1193_麟德木星一总分异文相位放大与665失配定位实际输出_chatgpt.json")),null,2));
