@@ -16,7 +16,7 @@ const refYuan={1273:[[1,21],[2,19],[3,21],[4,19],[5,18],[6,16],[7,16],[8,14],[9,
 const refSong=JSON.parse(JSON.stringify(refYuan));refSong[1273][5]=[6,17];refSong[1276][1]=[2,17];
 // 1277 is Southern Song remnant/ Yuan table, retain label "Song" as table convention.
 const obs=(r,y,k)=>{const [m,d]=r[y][k];return j(y+(m===13?1:0),m===13?1:m,d)}
-function fromSaved(k,threshold){const r=data.rows[k],f=mod(r[6],D),base=r[7]-(f>=7500?1:0);return {l:r[2],t:base*D+f,day:epoch+base+(f>=threshold?1:0)}}
+function fromSaved(k,threshold){const r=Object.fromEntries(data.columns.map((c,i)=>[c,data.rows[k][i]]));const f=mod(r.true,D),base=r.civil-(f>=7500?1:0);if(mod(base*D+f,60*D)!==r.true||gz(epoch+r.civil)!==r.gz||r.civil<3200||r.civil>3700)throw Error('saved schema invariant');return {l:r.l,t:base*D+f,day:epoch+base+(f>=threshold?1:0)}}
 const get=(y,k,mode,threshold)=>y===1273?fromSaved(k,threshold):calc(y-1264,k,mode,threshold);
 const rows=[],yearly=[];
 for(let y=1273;y<=1277;y++){
