@@ -1,0 +1,101 @@
+{
+  "source": "GZ387 frozen Egyptian bounds, P.Berl.9825 table3 two original complete rows; 10°40′,16°40′ synthetic only",
+  "bounds": [
+    [
+      "火",
+      7
+    ],
+    [
+      "金",
+      4
+    ],
+    [
+      "水",
+      8
+    ],
+    [
+      "木",
+      5
+    ],
+    [
+      "土",
+      6
+    ]
+  ],
+  "observed": {
+    "node": {
+      "min": 580,
+      "degree": 9,
+      "minute": 40,
+      "H": "火",
+      "B": "金",
+      "D": "金",
+      "distinct": 2
+    },
+    "mars": {
+      "min": 1352,
+      "degree": 22,
+      "minute": 32,
+      "H": "火",
+      "B": "木",
+      "D": "日",
+      "distinct": 3
+    }
+  },
+  "counterfactual": {
+    "sameBound": {
+      "min": 640,
+      "degree": 10,
+      "minute": 40,
+      "H": "火",
+      "B": "金",
+      "D": "水",
+      "distinct": 3
+    },
+    "sameDegreeLord": {
+      "min": 1000,
+      "degree": 16,
+      "minute": 40,
+      "H": "火",
+      "B": "水",
+      "D": "金",
+      "distinct": 3
+    }
+  },
+  "china": {
+    "scope": "《三命通会》首套5/5/20分日与醉醒子阳木主锚的条件并列，非同一作者规则或真实历日",
+    "rows": [
+      {
+        "t": 2,
+        "H": "甲木",
+        "selector": "艮土",
+        "hostGuestSame": false
+      },
+      {
+        "t": 7,
+        "H": "甲木",
+        "selector": "丙火",
+        "hostGuestSame": false
+      },
+      {
+        "t": 12,
+        "H": "甲木",
+        "selector": "甲木",
+        "hostGuestSame": true
+      }
+    ]
+  },
+  "checks": {
+    "sourceNode": true,
+    "sourceMars": true,
+    "sameChartDistinctBounds": true,
+    "sameChartDistinctDegrees": true,
+    "oneRulerFails": true,
+    "BDoesNotDetermineD": true,
+    "DDoesNotDetermineB": true,
+    "degreeCycle": true,
+    "hostStable": true,
+    "chinaSelectorChanges": true,
+    "chinaHostConstant": true
+  }
+}
