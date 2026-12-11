@@ -1,0 +1,116 @@
+{
+  "scope": "Original 12/13 lunation constants; monthly rates derived from differences with physical winding choices; exact source year examples separate from reverse-anchored time replay. No absolute ephemeris or independent observed eclipse, no table image.",
+  "rows": [
+    {
+      "name": "solarAnomaly",
+      "d12": 1257368,
+      "d13": 66149,
+      "per": 104781,
+      "res12": 4,
+      "res13": 4,
+      "rate12": 104780.66666666667,
+      "rate13": 104780.69230769231,
+      "roundingOverlap": true
+    },
+    {
+      "name": "lunarAnomaly",
+      "d12": 1115281,
+      "d13": 1208221,
+      "per": 1388940,
+      "res12": -1,
+      "res13": -1,
+      "rate12": 1388940.0833333333,
+      "rate13": 1388940.076923077,
+      "roundingOverlap": true
+    },
+    {
+      "name": "nodePhase",
+      "d12": 28967,
+      "d13": 139381,
+      "per": 1406414,
+      "res12": 1,
+      "res13": 1,
+      "rate12": 1406413.9166666667,
+      "rate13": 1406413.923076923,
+      "roundingOverlap": true
+    },
+    {
+      "name": "solarLongitude",
+      "d12": 1257412,
+      "d13": 66196,
+      "per": 104784,
+      "res12": -4,
+      "res13": -4,
+      "rate12": 104784.33333333333,
+      "rate13": 104784.30769230769,
+      "roundingOverlap": true
+    }
+  ],
+  "solarRoots": [
+    33682,
+    1291050,
+    61199
+  ],
+  "timeline": [
+    {
+      "year": 1628,
+      "root": 76128399,
+      "days": 14.685262152777778
+    },
+    {
+      "year": 1629,
+      "n": 12,
+      "root": 21007467,
+      "days": 4.052366319444444
+    },
+    {
+      "year": 1630,
+      "n": 13,
+      "root": 118973124,
+      "days": 22.9500625
+    },
+    {
+      "year": 1631,
+      "n": 12,
+      "root": 63852192,
+      "days": 12.317166666666667
+    },
+    {
+      "year": 1632,
+      "n": 12,
+      "root": 3547260,
+      "days": 0.6842708333333334
+    }
+  ],
+  "lunar": {
+    "moon": 571576,
+    "moonB": 571566,
+    "doubled": 1143152,
+    "printedDouble": 1143152,
+    "geometry": 6675.998680977296,
+    "geometryResidual": -4.001319022703683,
+    "geometryAlternative": 6676.827802934309,
+    "interpolationChange": 0.8277777777777777,
+    "interpolationResidual": -2.7911111111106948
+  },
+  "solar": {
+    "fromApsisHigh": 1103491,
+    "fromLow": 455491,
+    "backFromSecond": 455447,
+    "residual": 44
+  },
+  "checks": {
+    "fourRates": true,
+    "rateClosure": true,
+    "roundedRatesCompatible": true,
+    "firstAnnual": true,
+    "secondAnnual": true,
+    "borrowSequence": true,
+    "rootDayLabels": true,
+    "rootFinal": true,
+    "moonDoubled": true,
+    "moonTenArcseconds": true,
+    "moonResidualNotClosed": true,
+    "solar44": true
+  }
+}
