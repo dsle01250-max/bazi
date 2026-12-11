@@ -1,0 +1,18 @@
+// IR047: Halma 1825 Handy Tables printed pp.1-4, B/C/D arcminutes; A/E sixtieths.
+// Only actually read required cells, 3-degree grid. Jones targets not used in generation.
+const params=[{"id":"土","L":[79,26],"A":[148,16],"ap":[228,24],"rL":[0,2,0,33,31,28,51],"rA":[0,57,7,43,41,43,40],"e":[3,25],"r":[6,30],"sign":2,"rows":[[16,49],[16,44],[16,41],[16,37],[16,33],[16,30]]},{"id":"木","L":[88,44],"A":[138,57],"ap":[156,24],"rL":[0,4,59,14,26,46,31],"rA":[0,54,9,2,46,26,0],"e":[2,45],"r":[11,30],"sign":6,"rows":[[16,40],[16,44],[16,48],[16,52],[16,56],[16,59]]}];
+const t0=299490.04117669753;
+const cells={
+ 土:{A:{147:50,150:52},B:{},C:{159:34,162:34,168:34,171:34},D:{159:3,162:3,168:3,171:3},E:{150:52,153:54,159:56,162:57,171:60,174:60}},
+ 木:{A:{18:58,21:57},B:{69:2,72:2,78:2,81:2},C:{69:29,72:29,78:30,81:30},D:{},E:{27:54,30:52,33:50,138:44,141:46,147:50,150:52}}
+};
+const constants={土:{delta:220,nu:40,i:2.5},木:{delta:160,nu:340,i:1.5}};
+const target={土:{text:-185,ht:[-176,-174],alm:-171},木:{text:55,ht:[55,58],alm:61}};
+const sex=a=>a.reduce((s,v,i)=>s+v/60**i,0),w=x=>((x%360)+360)%360,rad=Math.PI/180,fold=x=>Math.min(w(x),360-w(x));
+function calc(p,t){let l=w(sex(p.L)+sex(p.rL)*t),a=w(sex(p.A)+sex(p.rA)*t),P=w(sex(p.ap)+t/36500),k=(l-P)*rad,e=sex(p.e),r=sex(p.r),rho=-e*Math.cos(k)+Math.sqrt(3600-e*e*Math.sin(k)**2),xx=2*e+rho*Math.cos(k)+r*Math.cos(k+a*rad),yy=rho*Math.sin(k)+r*Math.sin(k+a*rad);return{lon:w(P+Math.atan2(yy,xx)/rad),mean:l,anomaly:a,apogee:P,rho}}
+function interp(tab,x){const v=fold(x),lo=3*Math.floor(v/3),hi=3*Math.ceil(v/3);if(!(lo in tab)||!(hi in tab))throw Error('missing original row '+JSON.stringify({v,lo,hi,tab}));return lo===hi?tab[lo]:tab[lo]+(v-lo)/3*(tab[hi]-tab[lo]);}
+function lat(p,t){const c=calc(p,t),k=w(c.mean-c.apogee),e=sex(p.e),xp=w(Math.atan2(c.rho*Math.sin(k*rad),2*e+c.rho*Math.cos(k*rad))/rad),yp=w(k+c.anomaly-xp),s=w(xp+yp+constants[p.id].delta),u=w(c.lon-c.apogee+constants[p.id].nu),tab=cells[p.id],subtract=fold(xp)<90,sg=z=>fold(z)<=90?1:-1,A=interp(tab.A,xp),C=interp(tab.C,yp),cor=interp(subtract?tab.B:tab.D,yp)*A/60*(subtract?-1:1),E1=sg(s)*interp(tab.E,s),E2=sg(u)*interp(tab.E,u),b1=(C+cor)*E1/60,b2=constants[p.id].i*E2;return {t,longitude:c.lon,k,a:c.anomaly,xp,yp,s,u,A,C,cor,E1,E2,b1,b2,latitude:b1+b2,withoutDistanceCorrection:C*E1/60+b2,cosineControl:(C+cor)*Math.cos(s*rad)+constants[p.id].i*60*Math.cos(u*rad),onlyDeferent:b2,onlyEpicycle:b1};}
+const results=params.map(p=>{const rows=[t0,t0+10].map((t,j)=>{const q=lat(p,t);return {...q,targetHT:target[p.id].ht[j],errorHT:q.latitude-target[p.id].ht[j],targetText:j?null:target[p.id].text,errorText:j?null:q.latitude-target[p.id].text,onlyDeferentError:q.onlyDeferent-target[p.id].ht[j]};});return{id:p.id,rows,trend:rows[1].latitude-rows[0].latitude,targetTrend:target[p.id].ht[1]-target[p.id].ht[0]};});
+const checks={fourFinite:results.flatMap(q=>q.rows).every(q=>Number.isFinite(q.latitude)),northSouth:results.every(q=>q.rows.every(r=>Math.sign(r.latitude)===Math.sign(r.targetHT))),trend:results.every(q=>Math.sign(q.trend)===Math.sign(q.targetTrend)),twoTerm:results.every(q=>q.rows.every(r=>Math.abs(r.b1)>10&&Math.abs(r.b2)>10)),twoTermImprovesAgainstHT:results.every(q=>q.rows.every(r=>Math.abs(r.errorHT)<Math.abs(r.onlyDeferentError))),sum:results.every(q=>q.rows.every(r=>Math.abs(r.b1+r.b2-r.latitude)<1e-10))};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify(checks));
+console.log(JSON.stringify({scope:'conditional historical table computation, not independent full ephemeris',cells,constants,target,results,checks},null,2));
