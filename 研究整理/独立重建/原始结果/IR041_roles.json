@@ -1,0 +1,140 @@
+{
+  "scope": "historical source time and natal sign; conditional modern ephemeris/site/ayanamsa/muntha model; no native lord winner or historical month ascendant recovered",
+  "version": "2.10.03",
+  "site": [
+    74.63,
+    26.45
+  ],
+  "natal_asc_editor": 266.7,
+  "years": 32,
+  "year": {
+    "ut_jd": 2323163.3651708844,
+    "local_apparent_hour": 1.683333333581686,
+    "ayanamsa": 17.288333333333334,
+    "asc": 31.73970495785082,
+    "sun": 84.00422460351388,
+    "moon": 238.32634386131375,
+    "day": false,
+    "altitude": -34.84207831009717,
+    "muntha": 146.70000000000005,
+    "asc_lord": "Venus",
+    "mu_lord": "Sun",
+    "trip": "Moon",
+    "sect_lord": "Mars"
+  },
+  "month": {
+    "ut_jd": 2323194.918395028,
+    "local_apparent_hour": 14.925991985946894,
+    "ayanamsa": 17.28972222222222,
+    "asc": 239.55450579398445,
+    "sun": 114.14626330010967,
+    "moon": 293.62293769167434,
+    "day": true,
+    "altitude": 48.49001119531982,
+    "muntha": 149.20000000000005,
+    "asc_lord": "Mars",
+    "mu_lord": "Sun",
+    "trip": "Mars",
+    "sect_lord": "Moon"
+  },
+  "annual": {
+    "natal_asc": "Jupiter",
+    "annual_asc": "Venus",
+    "muntha": "Sun",
+    "triplicity": "Moon",
+    "sect": "Mars"
+  },
+  "month5": {
+    "parent_asc": "Venus",
+    "current_asc": "Mars",
+    "muntha": "Sun",
+    "triplicity": "Mars",
+    "sect": "Moon"
+  },
+  "month6": {
+    "natal_asc": "Jupiter",
+    "annual_asc": "Venus",
+    "monthly_asc": "Mars",
+    "muntha": "Sun",
+    "triplicity": "Mars",
+    "sect": "Moon"
+  },
+  "month_frozen": {
+    "parent_asc": "Jupiter",
+    "current_asc": "Venus",
+    "muntha": "Sun",
+    "triplicity": "Mars",
+    "sect": "Moon"
+  },
+  "month_simple": "Mars",
+  "unique": {
+    "annual": [
+      "Jupiter",
+      "Mars",
+      "Moon",
+      "Sun",
+      "Venus"
+    ],
+    "month5": [
+      "Mars",
+      "Moon",
+      "Sun",
+      "Venus"
+    ],
+    "month6": [
+      "Jupiter",
+      "Mars",
+      "Moon",
+      "Sun",
+      "Venus"
+    ],
+    "frozen": [
+      "Jupiter",
+      "Mars",
+      "Moon",
+      "Sun",
+      "Venus"
+    ]
+  },
+  "month6_only": [
+    "Jupiter"
+  ],
+  "day_slots": [
+    "muntha",
+    "triplicity",
+    "sect",
+    "selected_year_ruler",
+    "annual_asc",
+    "monthly_asc",
+    "daily_asc"
+  ],
+  "assertions": 10,
+  "cusp_minutes": 2.0225324481725693,
+  "time_sensitivity": [
+    {
+      "minutes": -5,
+      "asc": 238.45516681130962,
+      "asc_lord": "Mars",
+      "trip": "Mars",
+      "six_only": [
+        "Jupiter"
+      ]
+    },
+    {
+      "minutes": 0,
+      "asc": 239.55450579398445,
+      "asc_lord": "Mars",
+      "trip": "Mars",
+      "six_only": [
+        "Jupiter"
+      ]
+    },
+    {
+      "minutes": 5,
+      "asc": 240.65671705842652,
+      "asc_lord": "Jupiter",
+      "trip": "Saturn",
+      "six_only": []
+    }
+  ]
+}
