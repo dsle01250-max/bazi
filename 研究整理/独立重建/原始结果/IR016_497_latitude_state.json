@@ -1,0 +1,217 @@
+{
+  "scope": "conditional state encoder, not independent A16 latitude generation; table 4 maximum and printed latitude, table 3 ten-day comparison",
+  "input": [
+    {
+      "id": "土",
+      "text": -185,
+      "ht": -176,
+      "alm": -171,
+      "next": -174,
+      "max": 186,
+      "step": 1,
+      "frac": 0.02
+    },
+    {
+      "id": "木",
+      "text": 55,
+      "ht": 55,
+      "alm": 61,
+      "next": 58,
+      "max": 123,
+      "step": 3,
+      "frac": 0.7
+    },
+    {
+      "id": "火",
+      "text": 65,
+      "ht": 65,
+      "alm": 79,
+      "next": 78,
+      "max": 263,
+      "step": 2,
+      "frac": 0.5
+    },
+    {
+      "id": "金",
+      "text": -39,
+      "ht": -38,
+      "alm": -22,
+      "next": -66,
+      "max": 536,
+      "step": 1,
+      "frac": 0.39999999999999997
+    },
+    {
+      "id": "水",
+      "text": -98,
+      "ht": -98,
+      "alm": -132,
+      "next": -118,
+      "max": 258,
+      "step": 3,
+      "frac": 0.30000000000000004
+    }
+  ],
+  "rows": [
+    {
+      "id": "土",
+      "text": {
+        "wind": "南升",
+        "away": false,
+        "q": 5.967741935483871,
+        "u": 0.032258064516129004,
+        "step": 1,
+        "fraction": 0.032258064516129004
+      },
+      "ht": {
+        "wind": "南升",
+        "away": false,
+        "q": 5.67741935483871,
+        "u": 0.32258064516129004,
+        "step": 1,
+        "fraction": 0.32258064516129004
+      },
+      "observedStep": 1,
+      "observedFraction": 0.02,
+      "textFractionError": 0.012258064516129003,
+      "htFractionError": 0.30258064516129,
+      "htLatitudeError": 9,
+      "almLatitudeError": 14,
+      "forward": 6,
+      "reverse": 1,
+      "literalP28": 6
+    },
+    {
+      "id": "木",
+      "text": {
+        "wind": "北升",
+        "away": true,
+        "q": 2.682926829268293,
+        "u": 2.682926829268293,
+        "step": 3,
+        "fraction": 0.6829268292682928
+      },
+      "ht": {
+        "wind": "北升",
+        "away": true,
+        "q": 2.682926829268293,
+        "u": 2.682926829268293,
+        "step": 3,
+        "fraction": 0.6829268292682928
+      },
+      "observedStep": 3,
+      "observedFraction": 0.7,
+      "textFractionError": -0.01707317073170711,
+      "htFractionError": -0.01707317073170711,
+      "htLatitudeError": 0,
+      "almLatitudeError": 6,
+      "forward": 3,
+      "reverse": 4,
+      "literalP28": 3
+    },
+    {
+      "id": "火",
+      "text": {
+        "wind": "北升",
+        "away": true,
+        "q": 1.4828897338403042,
+        "u": 1.4828897338403042,
+        "step": 2,
+        "fraction": 0.4828897338403042
+      },
+      "ht": {
+        "wind": "北升",
+        "away": true,
+        "q": 1.4828897338403042,
+        "u": 1.4828897338403042,
+        "step": 2,
+        "fraction": 0.4828897338403042
+      },
+      "observedStep": 2,
+      "observedFraction": 0.5,
+      "textFractionError": -0.017110266159695797,
+      "htFractionError": -0.017110266159695797,
+      "htLatitudeError": 0,
+      "almLatitudeError": 14,
+      "forward": 2,
+      "reverse": 5,
+      "literalP28": 2
+    },
+    {
+      "id": "金",
+      "text": {
+        "wind": "南降",
+        "away": true,
+        "q": 0.43656716417910446,
+        "u": 0.43656716417910446,
+        "step": 1,
+        "fraction": 0.43656716417910446
+      },
+      "ht": {
+        "wind": "南降",
+        "away": true,
+        "q": 0.4253731343283582,
+        "u": 0.4253731343283582,
+        "step": 1,
+        "fraction": 0.4253731343283582
+      },
+      "observedStep": 1,
+      "observedFraction": 0.39999999999999997,
+      "textFractionError": 0.036567164179104494,
+      "htFractionError": 0.02537313432835825,
+      "htLatitudeError": 1,
+      "almLatitudeError": 17,
+      "forward": 1,
+      "reverse": 6,
+      "literalP28": 6
+    },
+    {
+      "id": "水",
+      "text": {
+        "wind": "南降",
+        "away": true,
+        "q": 2.2790697674418605,
+        "u": 2.2790697674418605,
+        "step": 3,
+        "fraction": 0.2790697674418605
+      },
+      "ht": {
+        "wind": "南降",
+        "away": true,
+        "q": 2.2790697674418605,
+        "u": 2.2790697674418605,
+        "step": 3,
+        "fraction": 0.2790697674418605
+      },
+      "observedStep": 3,
+      "observedFraction": 0.30000000000000004,
+      "textFractionError": -0.020930232558139528,
+      "htFractionError": -0.020930232558139528,
+      "htLatitudeError": 0,
+      "almLatitudeError": -34,
+      "forward": 3,
+      "reverse": 4,
+      "literalP28": 4
+    }
+  ],
+  "scores": {
+    "text": 5,
+    "ht": 5,
+    "forward": 4,
+    "reverse": 1,
+    "literalP28": 2
+  },
+  "maeHT": 2,
+  "maeAlm": 17,
+  "checks": {
+    "historicalStep": true,
+    "htStep": true,
+    "forwardNegative": true,
+    "reverseNegative": true,
+    "literalP28Negative": true,
+    "htLatitudeBetter": true,
+    "textFractionNear": true,
+    "saturnDiscrepancy": true,
+    "signTrend": true
+  }
+}
