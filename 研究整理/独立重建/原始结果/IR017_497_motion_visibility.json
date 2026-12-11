@@ -1,0 +1,197 @@
+{
+  "scope": "reused longitude producers; geometric stations not A17; A18 thresholds conditional; no independent historical observations",
+  "t": 299490.04117669753,
+  "rows": [
+    {
+      "id": "土",
+      "longitude": 24.45953489690652,
+      "elongation": 170.07657830494333,
+      "longitudeRateArcmin": -4.948033087089243,
+      "backwardElongationRateArcmin": -66.27605774247968,
+      "forwardElongationRateArcmin": -66.27129688157993,
+      "previousStation": {
+        "day": -78.63501704073906,
+        "from": "正",
+        "to": "负",
+        "residual": 1.0231815394945443e-10
+      },
+      "nextStation": {
+        "day": 57.78956151878856,
+        "from": "负",
+        "to": "正",
+        "residual": 5.1159076974727213e-11
+      },
+      "motion": "逆",
+      "stage": "留一后",
+      "side": "夕",
+      "literalSide": "晨",
+      "threshold": null,
+      "visible": null,
+      "target": [
+        "逆",
+        "留一后",
+        "夕",
+        true
+      ]
+    },
+    {
+      "id": "木",
+      "longitude": 154.21005450808173,
+      "elongation": -60.17290208388147,
+      "longitudeRateArcmin": 9.028707498714539,
+      "backwardElongationRateArcmin": -52.23090484041677,
+      "forwardElongationRateArcmin": -52.36442537956236,
+      "previousStation": {
+        "day": -214.78535099761166,
+        "from": "负",
+        "to": "正",
+        "residual": 1.7053025658242404e-11
+      },
+      "nextStation": {
+        "day": 58.672868651017325,
+        "from": "正",
+        "to": "负",
+        "residual": 2.2168933355715126e-10
+      },
+      "motion": "顺",
+      "stage": "留一前",
+      "side": "晨",
+      "literalSide": "夕",
+      "threshold": null,
+      "visible": null,
+      "target": [
+        "顺",
+        "留一前",
+        "晨",
+        true
+      ]
+    },
+    {
+      "id": "火",
+      "longitude": 137.54427608816172,
+      "elongation": -76.83868050380147,
+      "longitudeRateArcmin": 29.945763776822787,
+      "backwardElongationRateArcmin": -31.290590781750325,
+      "forwardElongationRateArcmin": -31.47095537243331,
+      "nextStation": {
+        "day": 79.50175214200817,
+        "from": "正",
+        "to": "负",
+        "residual": 7.275957614183426e-10
+      },
+      "motion": "顺",
+      "stage": "留一前",
+      "side": "晨",
+      "literalSide": "夕",
+      "threshold": null,
+      "visible": null,
+      "target": [
+        "顺",
+        "留一前",
+        "晨",
+        true
+      ]
+    },
+    {
+      "id": "金",
+      "longitude": 231.9724821699341,
+      "elongation": 17.589525577970903,
+      "longitudeRateArcmin": 75.84704702935596,
+      "backwardElongationRateArcmin": 14.533809962204032,
+      "forwardElongationRateArcmin": 14.507813924922175,
+      "previousStation": {
+        "day": -338.1638368983108,
+        "from": "负",
+        "to": "正",
+        "residual": 5.798028723802418e-10
+      },
+      "nextStation": {
+        "day": 203.89876753385715,
+        "from": "正",
+        "to": "负",
+        "residual": 1.1937117960769683e-10
+      },
+      "motion": "顺",
+      "stage": "留一前",
+      "side": "夕",
+      "literalSide": "晨",
+      "threshold": 7.36715098275961,
+      "visible": true,
+      "target": [
+        "顺",
+        "留一前",
+        "夕",
+        true
+      ]
+    },
+    {
+      "id": "水",
+      "longitude": 224.56886288875216,
+      "elongation": 10.185906296788971,
+      "longitudeRateArcmin": 99.76805212272666,
+      "backwardElongationRateArcmin": 38.75156183576337,
+      "forwardElongationRateArcmin": 38.11089753806755,
+      "previousStation": {
+        "day": -59.78840794492908,
+        "from": "负",
+        "to": "正",
+        "residual": -2.1600499167107046e-10
+      },
+      "nextStation": {
+        "day": 33.50485460934624,
+        "from": "正",
+        "to": "负",
+        "residual": -1.2846612662542611e-9
+      },
+      "motion": "顺",
+      "stage": "留一前",
+      "side": "夕",
+      "literalSide": "晨",
+      "threshold": 12.8,
+      "visible": false,
+      "target": [
+        "顺",
+        "留一前",
+        "夕",
+        false
+      ]
+    }
+  ],
+  "scores": {
+    "motion": 5,
+    "stage": 5,
+    "side": 5,
+    "literal": 0,
+    "innerVisibility": 2
+  },
+  "mercury": {
+    "linear": 4.047465824923494,
+    "forward": 4.115505861177752,
+    "wrong": 1.5721026807231122,
+    "exact": {
+      "day": 4.25320969804261,
+      "from": "负",
+      "to": "正",
+      "residual": -3.3431035717512714e-12
+    },
+    "delta": 2.6140937032110294
+  },
+  "saturnOpposition": {
+    "day": -8.98734581356939,
+    "from": "正",
+    "to": "负",
+    "residual": -2.5352164811920375e-11
+  },
+  "checks": {
+    "sameTime": true,
+    "motion": true,
+    "stage": true,
+    "side": true,
+    "literalNegative": true,
+    "visibility": true,
+    "mercuryRound": true,
+    "wrongSpeed": true,
+    "exactFixed": true,
+    "outerNull": true
+  }
+}
