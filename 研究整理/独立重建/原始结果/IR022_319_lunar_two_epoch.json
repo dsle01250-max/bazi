@@ -1,0 +1,250 @@
+{
+  "scope": "conditioned on papyrus mean longitude/apogee hypothesis and restored date; solar anchor supplied; prior full moon longitude a separate recorded field, not blind independent date; fitted simple is negative control only",
+  "input": {
+    "L": 114.05,
+    "ap": 288.05,
+    "A": 186,
+    "D": 238.61666666666667,
+    "alignedD": 238.4520557425285,
+    "baselineA": 178.86666666666667,
+    "elong": 241.36666666666667,
+    "fullMoon": 50.5,
+    "fullSun": 230.5,
+    "N": 219.66666666666666,
+    "elapsed": 4.508333333331393,
+    "vL": 13.176382215149175,
+    "vA": 13.064982860060871,
+    "vD": 12.190746936707209,
+    "e": 10.316666666666666,
+    "b": 49.68333333333333,
+    "r": 5.25,
+    "solarShift": -0.1797044750913983,
+    "targetLon": 116.49861537153697,
+    "targetEquation": 2.4486153715370165,
+    "fittedRatio": 0.2907888843763387
+  },
+  "base": {
+    "radius": 44.10811178880061,
+    "prosneusis": 13.110230804106367,
+    "anomaly": 191.9768974707731,
+    "eq": 1.6012751722473482
+  },
+  "native": 1.6080889513259535,
+  "rows": [
+    {
+      "mode": "simple",
+      "now": {
+        "dt": 0,
+        "mean": 114.05000000000001,
+        "anom": 186,
+        "meanElongation": 238.61666666666667,
+        "radius": 60,
+        "prosneusis": 0,
+        "anomaly": 186,
+        "eq": 0.5739707697040823,
+        "lon": 114.6239707697041,
+        "sun": 235.1319487048703,
+        "phase": 59.492022064833805,
+        "latitude": -4.828249452603686
+      },
+      "prev": {
+        "dt": -4.508333333331393,
+        "mean": 54.646476846728035,
+        "anom": 127.09870227258426,
+        "meanElongation": 183.65671589370197,
+        "radius": 60,
+        "prosneusis": 0,
+        "anomaly": 127.09870227258426,
+        "eq": -4.21385162517155,
+        "lon": 50.432625221556464,
+        "sun": 230.5,
+        "phase": -0.06737477844353634,
+        "latitude": -0.912387330968845
+      },
+      "prevMinute": -4.042486706612181,
+      "root": {
+        "dt": -4.5030711390355265,
+        "mean": 54.71581353006076,
+        "anom": 127.16745275086606,
+        "meanElongation": 183.7208659726947,
+        "radius": 60,
+        "prosneusis": 0,
+        "anomaly": 127.16745275086606,
+        "eq": -4.210409222237286,
+        "lon": 50.50540430782348,
+        "sun": 230.50540430782348,
+        "phase": 0,
+        "latitude": -0.9186476216377321,
+        "minutesFromReported": 7.577559786047914
+      },
+      "birthError": -112.47867610997605,
+      "alignedError": -112.47867610997605,
+      "latitudeTrend": -0.03130433273679767
+    },
+    {
+      "mode": "radiusOnly",
+      "now": {
+        "dt": 0,
+        "mean": 114.05000000000001,
+        "anom": 186,
+        "meanElongation": 238.61666666666667,
+        "radius": 44.10811178880061,
+        "prosneusis": 0,
+        "anomaly": 186,
+        "eq": 0.8085086397649238,
+        "lon": 114.85850863976492,
+        "sun": 235.1319487048703,
+        "phase": 59.726559934894624,
+        "latitude": -4.833533118918465
+      },
+      "prev": {
+        "dt": -4.508333333331393,
+        "mean": 54.646476846728035,
+        "anom": 127.09870227258426,
+        "meanElongation": 183.65671589370197,
+        "radius": 59.898710016503756,
+        "prosneusis": 0,
+        "anomaly": 127.09870227258426,
+        "eq": -4.221347918243582,
+        "lon": 50.42512892848447,
+        "sun": 230.5,
+        "phase": -0.07487107151553118,
+        "latitude": -0.9117448936051165
+      },
+      "prevMinute": -4.492264290931871,
+      "root": {
+        "dt": -4.502463045156659,
+        "mean": 54.7238260074314,
+        "anom": 127.17539748697078,
+        "meanElongation": 183.72827909128569,
+        "radius": 59.89471509911273,
+        "prosneusis": 0,
+        "anomaly": 127.17539748697078,
+        "eq": -4.217797182833168,
+        "lon": 50.50602882459822,
+        "sun": 230.50602882459805,
+        "phase": 1.7053025658242404e-13,
+        "latitude": -0.9187038895416216,
+        "minutesFromReported": 8.45321497161649
+      },
+      "birthError": -98.40640390632555,
+      "alignedError": -98.46584122333721,
+      "latitudeTrend": -0.032001860363961576
+    },
+    {
+      "mode": "full",
+      "now": {
+        "dt": 0,
+        "mean": 114.05000000000001,
+        "anom": 186,
+        "meanElongation": 238.61666666666667,
+        "radius": 44.10811178880061,
+        "prosneusis": 13.110230804106367,
+        "anomaly": 199.11023080410632,
+        "eq": 2.513973584112324,
+        "lon": 116.56397358411232,
+        "sun": 235.1319487048703,
+        "phase": 61.43202487924202,
+        "latitude": -4.86950800010332
+      },
+      "prev": {
+        "dt": -4.508333333331393,
+        "mean": 54.646476846728035,
+        "anom": 127.09870227258426,
+        "meanElongation": 183.65671589370197,
+        "radius": 59.898710016503756,
+        "prosneusis": 1.072795893143494,
+        "anomaly": 128.17149816572777,
+        "eq": -4.166748329096592,
+        "lon": 50.47972851763143,
+        "sun": 230.5,
+        "phase": -0.020271482368571014,
+        "latitude": -0.9164237599211251
+      },
+      "prevMinute": -1.2162889421142609,
+      "root": {
+        "dt": -4.506769209886997,
+        "mean": 54.66708633506306,
+        "anom": 127.11913751857628,
+        "meanElongation": 183.67578372679043,
+        "radius": 59.8976530849403,
+        "prosneusis": 1.0783877128265993,
+        "anomaly": 128.1975252314029,
+        "eq": -4.165479970712821,
+        "lon": 50.50160636435021,
+        "sun": 230.5016063643501,
+        "phase": 1.1368683772161603e-13,
+        "latitude": -0.9183054307743175,
+        "minutesFromReported": 2.2523377599304695
+      },
+      "birthError": 3.921492754518443,
+      "alignedError": 3.7747953983103333,
+      "latitudeTrend": -0.02810206628595946
+    },
+    {
+      "mode": "fittedSimple",
+      "now": {
+        "dt": 0,
+        "mean": 114.05000000000001,
+        "anom": 186,
+        "meanElongation": 238.61666666666667,
+        "radius": 60,
+        "prosneusis": 0,
+        "anomaly": 186,
+        "eq": 2.4486153715370174,
+        "lon": 116.49861537153703,
+        "sun": 235.1319487048703,
+        "phase": 61.36666666666673,
+        "latitude": -4.868208803467893
+      },
+      "prev": {
+        "dt": -4.508333333331393,
+        "mean": 54.646476846728035,
+        "anom": 127.09870227258426,
+        "meanElongation": 183.65671589370197,
+        "radius": 60,
+        "prosneusis": 0,
+        "anomaly": 127.09870227258426,
+        "eq": -15.70954081196221,
+        "lon": 38.936936034765836,
+        "sun": 230.5,
+        "phase": -11.563063965234164,
+        "latitude": 0.08440909833831245
+      },
+      "prevMinute": -693.7838379140499,
+      "root": null,
+      "birthError": 5.3290705182007514e-14,
+      "alignedError": 5.3290705182007514e-14,
+      "latitudeTrend": -0.03430502551326331
+    }
+  ],
+  "checks": {
+    "phaseIdentity": true,
+    "sourceSolar": true,
+    "baseNear96": true,
+    "baselineNative": true,
+    "simpleNear35": true,
+    "fullNear152": true,
+    "fullCloser": true,
+    "fullAligned": true,
+    "priorAllFixedNear5": true,
+    "fitBirth": true,
+    "fitPriorFails": true,
+    "roots": true,
+    "latitudeNoDiscrimination": true
+  },
+  "sources": [
+    {
+      "path": "原始证据/GZ1156_855星历六日太阴独立生成与796竞争定年输入_chatgpt.json",
+      "blob": "063be0ae38c25354ba0df27f4ad0abb8b471d6ee"
+    },
+    {
+      "path": "研究整理/独立重建/原始结果/IR021_319_ephemeris_transfer.json",
+      "blob": "26368409a005a9de642886456d9d59ddeace89b4"
+    },
+    {
+      "path": "实验/GZ1156_855星历六日太阴独立生成与796竞争定年_chatgpt.mjs",
+      "blob": "19ccb9dc5dc307ddbbef0ff0b10a63e27b51fe9a"
+    }
+  ]
+}

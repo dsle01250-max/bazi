@@ -1,0 +1,19 @@
+import {readFileSync} from 'node:fs';
+function run(x,prior,src){
+const R=Math.PI/180,w=x=>(x%360+360)%360,d=x=>w(x+180)-180,sex=a=>a.reduce((s,v,i)=>s+v/60**i,0);
+const {e:ee,b:bb,r:rr,i}=x.lunar.geometry,e=sex(ee),b=sex(bb),r=sex(rr),[vL,vA,,vD]=x.lunar.rates;
+const L=114+3/60,ap=288+3/60,A=w(L-ap),D=238+37/60,baselineA=178+52/60,elong=241+22/60,fullMoon=50.5,fullSun=230.5,N=219+40/60;
+const alm=prior.l.find(q=>q.track==="alm"),elapsed=prior.t-prior.fullT,solarShift=fullSun-alm.z.sun,calc=new Function(src.slice(src.indexOf("function run(x)"),src.indexOf("const target="))+"return calc;}return run")()(x);
+const sunAt=h=>w(calc(319,1,alm.q.t+h,"alm").sun+solarShift);
+const targetLon=w(sunAt(0)+elong),targetEquation=d(targetLon-L),fittedRatio=Math.tan(targetEquation*R)/(Math.sin((A-180)*R)+Math.tan(targetEquation*R)*Math.cos((A-180)*R));
+const alignedD=w(D+d(L-alm.mean)-solarShift);
+function eq(a,elongation,mode){let u=2*elongation*R,radius=["simple","fittedSimple"].includes(mode)?60:e*Math.cos(u)+Math.sqrt(b*b-e*e*Math.sin(u)**2),p=mode==="full"?Math.atan2(e*Math.sin(u),radius+e*Math.cos(u))/R:0,rr=mode==="fittedSimple"?60*fittedRatio:r,alpha=(a+p)*R;return{radius,prosneusis:p,anomaly:w(a+p),eq:-Math.atan2(rr*Math.sin(alpha),radius+rr*Math.cos(alpha))/R}}
+const models=["simple","radiusOnly","full","fittedSimple"];
+const rows=models.map(mode=>{const state=(dt,D0=D)=>{let mean=w(L+vL*dt),anom=w(A+vA*dt),meanElongation=w(D0+vD*dt),q=eq(anom,meanElongation,mode),lon=w(mean+q.eq);return{dt,mean,anom,meanElongation,...q,lon,sun:sunAt(dt),phase:d(lon-sunAt(dt)-180),latitude:Math.asin(Math.sin(i*R)*Math.sin((lon-(N-x.lunar.rh[3]*dt))*R))/R}};let now=state(0),prev=state(-elapsed),prevMinute=60*d(prev.lon-fullMoon),alt=state(0,alignedD),a=-elapsed-.5,b=-elapsed+.5,root=null;if(state(a).phase<0&&state(b).phase>0){for(let k=0;k<45;k++){let m=(a+b)/2;if(state(m).phase>0)b=m;else a=m}root=state((a+b)/2);root.minutesFromReported=(root.dt+elapsed)*1440}return{mode,now,prev,prevMinute,root,birthError:60*(now.eq-targetEquation),alignedError:60*(alt.eq-targetEquation),latitudeTrend:state(.1).latitude-now.latitude}});
+const base=eq(baselineA,D,"full"),native=alm.q.moon-alm.mean,match=rows.find(r=>r.mode==="full"),fitted=rows.find(r=>r.mode==="fittedSimple"),raw=rows.filter(r=>r.mode!=="fittedSimple");
+const checks={phaseIdentity:A===186,sourceSolar:Math.abs(sunAt(-elapsed)-fullSun)<1e-8,baseNear96:Math.abs(base.eq*60-96)<1,baselineNative:Math.abs(native*60-96)<1,simpleNear35:Math.abs(rows[0].now.eq*60-35)<1,fullNear152:Math.abs(match.now.eq*60-152)<2,fullCloser:Math.abs(match.birthError)<5&&Math.abs(rows[0].birthError)>100&&Math.abs(rows[1].birthError)>90,fullAligned:Math.abs(match.alignedError)<10,priorAllFixedNear5:raw.every(r=>Math.abs(r.prevMinute)<5),fitBirth:Math.abs(fitted.birthError)<1e-9,fitPriorFails:Math.abs(fitted.prevMinute)>600,roots:raw.every(r=>r.root!==null&&Math.abs(r.root.phase)<1e-6),latitudeNoDiscrimination:raw.every(r=>r.now.latitude< -4&&r.now.latitude> -5&&r.latitudeTrend<0)};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify(checks));
+return{scope:"conditioned on papyrus mean longitude/apogee hypothesis and restored date; solar anchor supplied; prior full moon longitude a separate recorded field, not blind independent date; fitted simple is negative control only",input:{L,ap,A,D,alignedD,baselineA,elong,fullMoon,fullSun,N,elapsed,vL,vA,vD,e,b,r,solarShift,targetLon,targetEquation,fittedRatio},base,native,rows,checks};
+}
+const paths=["原始证据/GZ1156_855星历六日太阴独立生成与796竞争定年输入_chatgpt.json","研究整理/独立重建/原始结果/IR021_319_ephemeris_transfer.json","实验/GZ1156_855星历六日太阴独立生成与796竞争定年_chatgpt.mjs"];
+const args=paths.map((p,i)=>i===2?readFileSync(p,'utf8'):JSON.parse(readFileSync(p,'utf8')));console.log(JSON.stringify(run(...args),null,2));
