@@ -1,0 +1,120 @@
+{
+  "scope": "modern Moshier eclipse and fixed TT inversion; spherical lunar parallax approximation; no native Zij producer",
+  "version": "2.10.03",
+  "site": [
+    31.25,
+    30.05
+  ],
+  "rows": [
+    {
+      "contact": "U1",
+      "reported_altitude": 64.5,
+      "reported_side": "E",
+      "tt_hours": 20.608596017584205,
+      "api_ut_hours": 20.17358737438917,
+      "api_delta_t_seconds": 1566.0311114203064,
+      "topocentric": {
+        "E": {
+          "ut_hours": 20.077661097049713,
+          "delta_t_seconds": 1911.3657139241695,
+          "hour_angle_deg": -23.383110708517847
+        },
+        "W": {
+          "ut_hours": 23.186896305531263,
+          "delta_t_seconds": -9281.881036609411,
+          "hour_angle_deg": 23.3831107458158
+        }
+      },
+      "geocentric": {
+        "E": {
+          "ut_hours": 20.04176438972354,
+          "delta_t_seconds": 2040.5938602983952,
+          "hour_angle_deg": -23.923035560503877
+        },
+        "W": {
+          "ut_hours": 23.222793012857437,
+          "delta_t_seconds": -9411.109182983637,
+          "hour_angle_deg": 23.923035600788296
+        }
+      }
+    },
+    {
+      "contact": "U4",
+      "reported_altitude": 65.0,
+      "reported_side": "W",
+      "tt_hours": 23.66067921370268,
+      "api_ut_hours": 23.225671084597707,
+      "api_delta_t_seconds": 1566.0292715172613,
+      "topocentric": {
+        "E": {
+          "ut_hours": 20.20319040119648,
+          "delta_t_seconds": 12446.959725022316,
+          "hour_angle_deg": -23.222589485335902
+        },
+        "W": {
+          "ut_hours": 23.291081227362156,
+          "delta_t_seconds": 1330.552750825882,
+          "hour_angle_deg": 23.222589650287546
+        }
+      },
+      "geocentric": {
+        "E": {
+          "ut_hours": 20.168290950357914,
+          "delta_t_seconds": 12572.597748041153,
+          "hour_angle_deg": -23.747514533778258
+        },
+        "W": {
+          "ut_hours": 23.32598066702485,
+          "delta_t_seconds": 1204.9147680401802,
+          "hour_angle_deg": 23.747514533449163
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "sides": "EE",
+      "chronological": true,
+      "delta_t_difference_seconds": 10535.594011098146,
+      "duration_hours": 0.12552930414676666
+    },
+    {
+      "sides": "EW",
+      "chronological": true,
+      "delta_t_difference_seconds": -580.8129630982876,
+      "duration_hours": 3.213420130312443
+    },
+    {
+      "sides": "WE",
+      "chronological": false,
+      "delta_t_difference_seconds": 21728.840761631727,
+      "duration_hours": -2.9837059043347836
+    },
+    {
+      "sides": "WW",
+      "chronological": true,
+      "delta_t_difference_seconds": 10612.433787435293,
+      "duration_hours": 0.10418492183089256
+    }
+  ],
+  "held_out": [
+    {
+      "model": "topocentric",
+      "from_first_delta_t": 1911.3657139241695,
+      "from_last_delta_t": 1330.552750825882,
+      "difference": -580.8129630982876,
+      "predicted_last_altitude": 66.90049059784448,
+      "last_altitude_residual": 1.900490597844481,
+      "side": "W"
+    },
+    {
+      "model": "geocentric",
+      "from_first_delta_t": 2040.5938602983952,
+      "from_last_delta_t": 1204.9147680401802,
+      "difference": -835.679092258215,
+      "predicted_last_altitude": 67.69083049547544,
+      "last_altitude_residual": 2.6908304954754385,
+      "side": "W"
+    }
+  ]
+}
