@@ -1,0 +1,186 @@
+{
+  "head": "c593f833526f7738839da2e7e77ad61912fd9c8d",
+  "rows": [
+    {
+      "s": "甲",
+      "partner": "己",
+      "partnerLu": "月",
+      "huaGui": "月",
+      "tianSi": "月",
+      "day": "土",
+      "night": "月",
+      "dayCoincides": false,
+      "nightCoincides": true
+    },
+    {
+      "s": "乙",
+      "partner": "庚",
+      "partnerLu": "水",
+      "huaGui": "水",
+      "tianSi": "水",
+      "day": "土",
+      "night": "水",
+      "dayCoincides": false,
+      "nightCoincides": true
+    },
+    {
+      "s": "丙",
+      "partner": "辛",
+      "partnerLu": "炁",
+      "huaGui": "炁",
+      "tianSi": "炁",
+      "day": "木",
+      "night": "金",
+      "dayCoincides": false,
+      "nightCoincides": false
+    },
+    {
+      "s": "丁",
+      "partner": "壬",
+      "partnerLu": "計",
+      "huaGui": "計",
+      "tianSi": "計",
+      "day": "木",
+      "night": "金",
+      "dayCoincides": false,
+      "nightCoincides": false
+    },
+    {
+      "s": "戊",
+      "partner": "癸",
+      "partnerLu": "羅",
+      "huaGui": "羅",
+      "tianSi": "羅",
+      "day": "土",
+      "night": "月",
+      "dayCoincides": false,
+      "nightCoincides": false
+    },
+    {
+      "s": "己",
+      "partner": "甲",
+      "partnerLu": "火",
+      "huaGui": "火",
+      "tianSi": "火",
+      "day": "土",
+      "night": "水",
+      "dayCoincides": false,
+      "nightCoincides": false
+    },
+    {
+      "s": "庚",
+      "partner": "乙",
+      "partnerLu": "孛",
+      "huaGui": "孛",
+      "tianSi": "孛",
+      "day": "土",
+      "night": "月",
+      "dayCoincides": false,
+      "nightCoincides": false
+    },
+    {
+      "s": "辛",
+      "partner": "丙",
+      "partnerLu": "木",
+      "huaGui": "木",
+      "tianSi": "木",
+      "day": "日",
+      "night": "木",
+      "dayCoincides": false,
+      "nightCoincides": true
+    },
+    {
+      "s": "壬",
+      "partner": "丁",
+      "partnerLu": "金",
+      "huaGui": "金",
+      "tianSi": "金",
+      "day": "水",
+      "night": "火",
+      "dayCoincides": false,
+      "nightCoincides": false
+    },
+    {
+      "s": "癸",
+      "partner": "戊",
+      "partnerLu": "土",
+      "huaGui": "土",
+      "tianSi": "土",
+      "day": "水",
+      "night": "火",
+      "dayCoincides": false,
+      "nightCoincides": false
+    }
+  ],
+  "matches": [
+    {
+      "s": "甲",
+      "sect": "night",
+      "star": "月"
+    },
+    {
+      "s": "乙",
+      "sect": "night",
+      "star": "水"
+    },
+    {
+      "s": "辛",
+      "sect": "night",
+      "star": "木"
+    }
+  ],
+  "roleTests": [
+    {
+      "s": "甲",
+      "sect": "night",
+      "star": "月",
+      "tianyi": true,
+      "huagui": true,
+      "childRole": true
+    },
+    {
+      "s": "甲",
+      "sect": "day",
+      "star": "月",
+      "tianyi": false,
+      "huagui": true,
+      "childRole": true
+    },
+    {
+      "s": "甲",
+      "sect": "day",
+      "star": "土",
+      "tianyi": true,
+      "huagui": false,
+      "childRole": false
+    },
+    {
+      "s": "庚",
+      "sect": "day",
+      "star": "土",
+      "tianyi": true,
+      "huagui": false,
+      "childRole": false
+    },
+    {
+      "s": "庚",
+      "sect": "night",
+      "star": "月",
+      "tianyi": true,
+      "huagui": false,
+      "childRole": false
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "scope": "role identity only; no actual positions, historical horoscope or efficacy test"
+}
