@@ -1,0 +1,132 @@
+{
+  "scope": "Actual Python CLI output, compact transcription (rounded); full output reproducible from script; not a historical producer",
+  "engine": "2.10.03",
+  "ephemeris": "Moshier apparent geocentric of-date UT Gregorian",
+  "place": [
+    116.4,
+    39.9
+  ],
+  "duskSunTrueAlt": -6,
+  "morningLocalMeanHour": 6.5,
+  "shifts": [
+    3,
+    -1,
+    -8
+  ],
+  "commonShiftMinimaxDays": 5.5,
+  "rows": [
+    {
+      "pair": "Mars-Saturn",
+      "newUTC": "1634-10-25T09:49:14Z",
+      "oldUTC": "1634-10-28T09:45:31Z",
+      "newEcl": [
+        -0.868537601,
+        -2.29768578
+      ],
+      "newEq": [
+        -1.166524791,
+        -2.209156951
+      ],
+      "oldEcl": [
+        1.080614242,
+        -2.301942696
+      ],
+      "oldEq": [
+        0.966392724,
+        -2.382527234
+      ],
+      "eclRootUTC": "1634-10-26T17:53:03Z",
+      "eqRootUTC": "1634-10-27T01:12:17Z",
+      "rootEclLat": -2.299704723,
+      "rootEqDec": -2.30867392,
+      "eclNewDays": 1.335978167,
+      "eclOldDays": -1.661441996,
+      "eqNewDays": 1.641009791,
+      "eqOldDays": -1.356410373,
+      "rootSeparationHours": 7.320759,
+      "reported": [
+        1,
+        54
+      ],
+      "latResidualArcmin60": -23.982283,
+      "latResidualArcmin100": -45.582283
+    },
+    {
+      "pair": "Venus-Saturn",
+      "newUTC": "1634-10-27T22:44:23Z",
+      "oldUTC": "1634-10-26T22:44:23Z",
+      "newEcl": [
+        -0.825029218,
+        -3.504026533
+      ],
+      "newEq": [
+        -1.239020811,
+        -3.416159995
+      ],
+      "oldEcl": [
+        -1.8937995,
+        -3.468710516
+      ],
+      "oldEq": [
+        -2.41242283,
+        -3.275118034
+      ],
+      "eclRootUTC": "1634-10-28T17:18:16Z",
+      "eqRootUTC": "1634-10-29T00:04:30Z",
+      "rootEclLat": -3.530486556,
+      "rootEqDec": -3.552673623,
+      "eclNewDays": 0.773524671,
+      "eclOldDays": 1.773524671,
+      "eqNewDays": 1.055631564,
+      "eqOldDays": 2.055631564,
+      "rootSeparationHours": 6.770565,
+      "reported": [
+        3,
+        30
+      ],
+      "latResidualArcmin60": -1.829193,
+      "latResidualArcmin100": -13.829193
+    },
+    {
+      "pair": "Venus-Mars",
+      "newUTC": "1634-11-01T09:40:53Z",
+      "oldUTC": "1634-10-24T09:50:31Z",
+      "newEcl": [
+        0.224353018,
+        -1.339485429
+      ],
+      "newEq": [
+        0.165386704,
+        -1.34985046
+      ],
+      "oldEcl": [
+        -3.098661514,
+        -1.07770675
+      ],
+      "oldEq": [
+        -3.51138713,
+        -0.723513967
+      ],
+      "eclRootUTC": "1634-10-31T20:24:16Z",
+      "eqRootUTC": "1634-11-01T00:58:24Z",
+      "rootEclLat": -1.323859171,
+      "rootEqDec": -1.331525363,
+      "eclNewDays": -0.55319663,
+      "eclOldDays": 7.440109788,
+      "eqNewDays": -0.362827556,
+      "eqOldDays": 7.630478863,
+      "rootSeparationHours": 4.568858,
+      "reported": [
+        1,
+        30
+      ],
+      "latResidualArcmin60": 10.56845,
+      "latResidualArcmin100": -1.43155
+    }
+  ],
+  "firstRunFailure": "snapshot eq_delta erroneously called diff without eq=True; root consistency assertion caught it. corrected and reran",
+  "cli": "exit 0; five top-level assertions plus engine flag checks",
+  "nativeInput": "BLOCKED_NATIVE_INPUT",
+  "sourceSha256": "c0a706c89b2cd6d0f8c8da5f4fabb610e72b426bcd278e1000b445e569b72b1e",
+  "fullOutputSha256": "de0e6b29388a46cf3221bb44da98d52b96ad911fa3137938c472fe0570241eec"
+}
