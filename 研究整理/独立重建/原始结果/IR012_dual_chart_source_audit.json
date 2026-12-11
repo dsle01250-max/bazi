@@ -1,0 +1,342 @@
+{
+  "sources": [
+    {
+      "path": "研究整理/独立重建/原始结果/IR011_tenei_chart_assembly.json",
+      "blob": "64bf56f056c065b1a8feb3167d3b261017d2b3c0"
+    },
+    {
+      "path": "原始证据/GZ1148_日本1113女奎宿与金星度主跨层判别输入_chatgpt.json",
+      "blob": "ef6c00045f0281db79954225c8ec845844813f94"
+    },
+    {
+      "path": "原始证据/GZ1025_七曜分野与末足取宫竞争及汉书宿度界留出实际输出_chatgpt.json",
+      "blob": "783aa0c08311b012bc5306e42c357c76066ab4c3"
+    },
+    {
+      "path": "原始证据/GZ1147_太阴约法同卷分宫歌与宿数角色判别实际输出_chatgpt.json",
+      "blob": "3bccbecec19820b6c5c45ef0c5d5ca97b6425812"
+    }
+  ],
+  "scope": "Source-type audit and second chart downstream sign transfer; chart positions supplied, no native ephemeris or original image. Not blind.",
+  "tab": [
+    {
+      "body": "太阳",
+      "h": "张",
+      "d": 3,
+      "projection": 139.5,
+      "song": "狮",
+      "geo": "狮",
+      "foot": "狮",
+      "han": "狮",
+      "approx": "狮"
+    },
+    {
+      "body": "太阴",
+      "h": "井",
+      "d": 6,
+      "projection": 91,
+      "song": "蟹",
+      "geo": "蟹",
+      "foot": "蟹",
+      "han": "婬",
+      "approx": "蟹"
+    },
+    {
+      "body": "木星",
+      "h": "张",
+      "d": 10,
+      "projection": 146.5,
+      "song": "狮",
+      "geo": "狮",
+      "foot": "狮",
+      "han": "狮",
+      "approx": "狮"
+    },
+    {
+      "body": "火星",
+      "h": "毕",
+      "d": 13,
+      "projection": 71.8,
+      "song": "牛",
+      "geo": "牛",
+      "foot": "牛",
+      "han": "婬",
+      "approx": "婬"
+    },
+    {
+      "body": "土星",
+      "h": "井",
+      "d": 23,
+      "projection": 107.8,
+      "song": "蟹",
+      "geo": "蟹",
+      "foot": "蟹",
+      "han": "蟹",
+      "approx": "蟹"
+    },
+    {
+      "body": "金星",
+      "h": "轸",
+      "d": 1,
+      "projection": 175.2,
+      "song": "女",
+      "geo": "女",
+      "foot": "女",
+      "han": "女",
+      "approx": "女"
+    },
+    {
+      "body": "水星",
+      "h": "星",
+      "d": 6,
+      "projection": 136.4,
+      "song": "狮",
+      "geo": "狮",
+      "foot": "狮",
+      "han": "狮",
+      "approx": "狮"
+    },
+    {
+      "body": "罗睺",
+      "h": "房",
+      "d": 1,
+      "projection": 232.3,
+      "song": "蝎",
+      "geo": "蝎",
+      "foot": "蝎",
+      "han": "蝎",
+      "approx": "蝎"
+    },
+    {
+      "body": "计都",
+      "h": "娄",
+      "d": 10,
+      "projection": 30.3,
+      "song": "羊",
+      "geo": "羊",
+      "foot": "羊",
+      "han": "羊",
+      "approx": "牛"
+    }
+  ],
+  "results": [
+    {
+      "mode": "song",
+      "direct": [
+        {
+          "t": "本主月宫人马",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": false
+        },
+        {
+          "t": "土罗同宫",
+          "pass": false
+        },
+        {
+          "t": "土计对冲",
+          "pass": true
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": false
+        }
+      ],
+      "quoted": [
+        {
+          "t": "金水同宫",
+          "pass": true
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        }
+      ],
+      "venus1113": true,
+      "score1113": 3,
+      "score1268": 2,
+      "mer": true,
+      "ven": true,
+      "moon": "蟹",
+      "moonProxy": true
+    },
+    {
+      "mode": "geo",
+      "direct": [
+        {
+          "t": "本主月宫人马",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": true
+        },
+        {
+          "t": "土罗同宫",
+          "pass": false
+        },
+        {
+          "t": "土计对冲",
+          "pass": true
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": false
+        }
+      ],
+      "quoted": [
+        {
+          "t": "金水同宫",
+          "pass": false
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        }
+      ],
+      "venus1113": false,
+      "score1113": 3,
+      "score1268": 2,
+      "mer": true,
+      "ven": true,
+      "moon": "蟹",
+      "moonProxy": true
+    },
+    {
+      "mode": "foot",
+      "direct": [
+        {
+          "t": "本主月宫人马",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": true
+        },
+        {
+          "t": "土罗同宫",
+          "pass": true
+        },
+        {
+          "t": "土计对冲",
+          "pass": true
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": true
+        }
+      ],
+      "quoted": [
+        {
+          "t": "金水同宫",
+          "pass": false
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        }
+      ],
+      "venus1113": false,
+      "score1113": 5,
+      "score1268": 2,
+      "mer": true,
+      "ven": true,
+      "moon": "蟹",
+      "moonProxy": true
+    },
+    {
+      "mode": "han",
+      "direct": [
+        {
+          "t": "本主月宫人马",
+          "pass": false
+        },
+        {
+          "t": "日木对冲",
+          "pass": true
+        },
+        {
+          "t": "土罗同宫",
+          "pass": true
+        },
+        {
+          "t": "土计对冲",
+          "pass": true
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": true
+        }
+      ],
+      "quoted": [
+        {
+          "t": "金水同宫",
+          "pass": true
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        }
+      ],
+      "venus1113": true,
+      "score1113": 5,
+      "score1268": 2,
+      "mer": true,
+      "ven": true,
+      "moon": "婬",
+      "moonProxy": false
+    },
+    {
+      "mode": "approx",
+      "direct": [
+        {
+          "t": "本主月宫人马",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": false
+        },
+        {
+          "t": "土罗同宫",
+          "pass": false
+        },
+        {
+          "t": "土计对冲",
+          "pass": false
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": false
+        }
+      ],
+      "quoted": [
+        {
+          "t": "金水同宫",
+          "pass": true
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        }
+      ],
+      "venus1113": true,
+      "score1113": 2,
+      "score1268": 2,
+      "mer": true,
+      "ven": true,
+      "moon": "蟹",
+      "moonProxy": true
+    }
+  ],
+  "checks": {
+    "frozen": true,
+    "nine": true,
+    "score": true,
+    "twoLabels": true,
+    "noUnique": true,
+    "moonSplit": true
+  }
+}
