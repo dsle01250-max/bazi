@@ -1,0 +1,562 @@
+{
+  "scope": "conditional stage-duration vs frozen Indian station predicate; common normalized mean conjunction, 72 arbitrary initial mean longitudes; no historical dates or phases fitted",
+  "sourceBlob": "da0576d55323f2c5195f6f37ff832b900665f0a1",
+  "samplesPerCycle": 720,
+  "initialLongitudes": 72,
+  "meio": {
+    "Jupiter": {
+      "d": [
+        17,
+        113,
+        28,
+        41,
+        41,
+        28,
+        113,
+        17
+      ],
+      "r": [
+        3,
+        4
+      ],
+      "s": [
+        2,
+        5
+      ],
+      "ang": [
+        3.5,
+        18,
+        0,
+        -5.5,
+        -5.5,
+        0,
+        21,
+        3.5
+      ],
+      "total": null,
+      "w": 1
+    },
+    "Mars": {
+      "d": [
+        72,
+        120,
+        94,
+        60,
+        13,
+        31,
+        31,
+        13,
+        60,
+        94,
+        120,
+        72
+      ],
+      "r": [
+        5,
+        6
+      ],
+      "s": [
+        4,
+        7
+      ],
+      "ang": [
+        null,
+        71,
+        60.25,
+        37.5,
+        0,
+        -14.5,
+        -14,
+        0,
+        37.5,
+        60.25,
+        71,
+        null
+      ],
+      "total": null,
+      "w": 1
+    },
+    "Saturn": {
+      "d": [
+        18,
+        83,
+        38,
+        50,
+        50,
+        38,
+        83,
+        18
+      ],
+      "r": [
+        3,
+        4
+      ],
+      "s": [
+        2,
+        5
+      ],
+      "ang": [
+        2,
+        7.5,
+        0,
+        -2.5,
+        -3,
+        0,
+        7.5,
+        2
+      ],
+      "total": 13.5,
+      "w": 1
+    },
+    "Venus": {
+      "d": [
+        42,
+        177,
+        49,
+        8,
+        16,
+        16,
+        8,
+        49,
+        177,
+        42
+      ],
+      "r": [
+        4,
+        5
+      ],
+      "s": [
+        3,
+        6
+      ],
+      "ang": [
+        50.5,
+        212,
+        38.5,
+        0,
+        -9,
+        -9,
+        0,
+        38.5,
+        212,
+        50.5
+      ],
+      "total": 584,
+      "w": 0
+    },
+    "Mercury": {
+      "d": [
+        17,
+        17,
+        10,
+        3,
+        11,
+        11,
+        3,
+        10,
+        17,
+        17
+      ],
+      "r": [
+        4,
+        5
+      ],
+      "s": [
+        3,
+        6
+      ],
+      "ang": [
+        34,
+        22,
+        7.5,
+        0,
+        -5.5,
+        -5.5,
+        0,
+        7.5,
+        22,
+        34
+      ],
+      "total": 116,
+      "w": 0
+    }
+  },
+  "rows": [
+    {
+      "name": "Jupiter",
+      "T": 398,
+      "Ti": 398.8884589679552,
+      "retroDays": 82,
+      "stationDays": 56,
+      "retroInterval": [
+        0.3969849246231156,
+        0.6030150753768844
+      ],
+      "stationEnvelope": [
+        0.32663316582914576,
+        0.6733668341708543
+      ],
+      "indNoMandaRetroDays": 121.882584684653,
+      "indRetroDaysRange": [
+        121.32857293608637,
+        122.43659643321959
+      ],
+      "indRetroStartFraction": [
+        0.3326388888888889,
+        0.36319444444444443
+      ],
+      "indRetroEndFraction": [
+        0.6368055555555555,
+        0.6673611111111111
+      ],
+      "mismatchBinsPer720": [
+        71,
+        73
+      ],
+      "mismatchMeanFraction": 0.1,
+      "outsideStationEnvelopeBins": [
+        0,
+        0
+      ],
+      "missingChineseRetroBins": [
+        0,
+        0
+      ],
+      "stationEnvelopeCompatibleInitials": 72,
+      "phaseUncertainBins": 44,
+      "phaseAlwaysRetroBins": 198,
+      "stageAngleKnownSum": 35,
+      "stageAngleMissing": 0,
+      "stageSumClosure": 2.25,
+      "printedTotal": null,
+      "closure": [
+        {
+          "days": 398,
+          "displacement": null,
+          "residual": null
+        },
+        {
+          "days": 398.5,
+          "displacement": 33.6,
+          "residual": 0.3500000000000014
+        },
+        {
+          "days": 398.88,
+          "displacement": 33.63,
+          "residual": 7.105427357601002e-15
+        },
+        {
+          "days": 398.87,
+          "displacement": 33.62,
+          "residual": -7.105427357601002e-15
+        }
+      ]
+    },
+    {
+      "name": "Mars",
+      "T": 780,
+      "Ti": 779.9458753985712,
+      "retroDays": 62,
+      "stationDays": 26,
+      "retroInterval": [
+        0.46025641025641023,
+        0.5397435897435897
+      ],
+      "stationEnvelope": [
+        0.44358974358974357,
+        0.5564102564102564
+      ],
+      "indNoMandaRetroDays": 73.66155489875395,
+      "indRetroDaysRange": [
+        68.24526409737497,
+        80.1611038604087
+      ],
+      "indRetroStartFraction": [
+        0.4173611111111111,
+        0.4895833333333333
+      ],
+      "indRetroEndFraction": [
+        0.5104166666666666,
+        0.5826388888888889
+      ],
+      "mismatchBinsPer720": [
+        5,
+        51
+      ],
+      "mismatchMeanFraction": 0.044502314814814814,
+      "outsideStationEnvelopeBins": [
+        0,
+        19
+      ],
+      "missingChineseRetroBins": [
+        0,
+        21
+      ],
+      "stationEnvelopeCompatibleInitials": 9,
+      "phaseUncertainBins": 104,
+      "phaseAlwaysRetroBins": 16,
+      "stageAngleKnownSum": 309,
+      "stageAngleMissing": 2,
+      "stageSumClosure": null,
+      "printedTotal": null,
+      "closure": [
+        {
+          "days": 780,
+          "displacement": null,
+          "residual": null
+        },
+        {
+          "days": 780,
+          "displacement": 413,
+          "residual": -1.75
+        },
+        {
+          "days": 779.94,
+          "displacement": 414,
+          "residual": -0.6900000000000546
+        },
+        {
+          "days": 779.93,
+          "displacement": 414.67,
+          "residual": -0.009999999999934062
+        }
+      ]
+    },
+    {
+      "name": "Saturn",
+      "T": 378,
+      "Ti": 378.0865236467576,
+      "retroDays": 100,
+      "stationDays": 76,
+      "retroInterval": [
+        0.36772486772486773,
+        0.6322751322751323
+      ],
+      "stationEnvelope": [
+        0.2671957671957672,
+        0.7328042328042328
+      ],
+      "indNoMandaRetroDays": 140.73220602407088,
+      "indRetroDaysRange": [
+        140.20708585233928,
+        141.25732619580248
+      ],
+      "indRetroStartFraction": [
+        0.2881944444444444,
+        0.33958333333333335
+      ],
+      "indRetroEndFraction": [
+        0.6590277777777778,
+        0.7118055555555556
+      ],
+      "mismatchBinsPer720": [
+        77,
+        79
+      ],
+      "mismatchMeanFraction": 0.10841049382716049,
+      "outsideStationEnvelopeBins": [
+        0,
+        0
+      ],
+      "missingChineseRetroBins": [
+        0,
+        0
+      ],
+      "stationEnvelopeCompatibleInitials": 72,
+      "phaseUncertainBins": 75,
+      "phaseAlwaysRetroBins": 231,
+      "stageAngleKnownSum": 13.5,
+      "stageAngleMissing": 0,
+      "stageSumClosure": 0.75,
+      "printedTotal": 13.5,
+      "closure": [
+        {
+          "days": 378,
+          "displacement": 13.5,
+          "residual": 0.75
+        },
+        {
+          "days": 378,
+          "displacement": 12,
+          "residual": -0.75
+        },
+        {
+          "days": 378.09,
+          "displacement": 13.11,
+          "residual": 0.27000000000002444
+        },
+        {
+          "days": 378.08,
+          "displacement": 13.65,
+          "residual": 0.8200000000000163
+        }
+      ]
+    },
+    {
+      "name": "Venus",
+      "T": 584,
+      "Ti": 583.8709677419356,
+      "retroDays": 32,
+      "stationDays": 16,
+      "retroInterval": [
+        0.4726027397260274,
+        0.5273972602739726
+      ],
+      "stationEnvelope": [
+        0.4589041095890411,
+        0.541095890410959
+      ],
+      "indNoMandaRetroDays": 42.16845878136201,
+      "indRetroDaysRange": [
+        41.35752688172044,
+        43.79032258064517
+      ],
+      "indRetroStartFraction": [
+        0.46041666666666664,
+        0.46875
+      ],
+      "indRetroEndFraction": [
+        0.53125,
+        0.5395833333333333
+      ],
+      "mismatchBinsPer720": [
+        11,
+        14
+      ],
+      "mismatchMeanFraction": 0.016647376543209875,
+      "outsideStationEnvelopeBins": [
+        0,
+        0
+      ],
+      "missingChineseRetroBins": [
+        0,
+        0
+      ],
+      "stationEnvelopeCompatibleInitials": 72,
+      "phaseUncertainBins": 12,
+      "phaseAlwaysRetroBins": 46,
+      "stageAngleKnownSum": 584,
+      "stageAngleMissing": 0,
+      "stageSumClosure": 0,
+      "printedTotal": 584,
+      "closure": [
+        {
+          "days": 584,
+          "displacement": 584,
+          "residual": 0
+        },
+        {
+          "days": 584,
+          "displacement": 584,
+          "residual": 0
+        },
+        {
+          "days": 583.89,
+          "displacement": 583.89,
+          "residual": 0
+        },
+        {
+          "days": 583.67,
+          "displacement": 583.67,
+          "residual": 0
+        }
+      ]
+    },
+    {
+      "name": "Mercury",
+      "T": 116,
+      "Ti": 115.87842607345259,
+      "retroDays": 22,
+      "stationDays": 6,
+      "retroInterval": [
+        0.4051724137931034,
+        0.5948275862068966
+      ],
+      "stationEnvelope": [
+        0.3793103448275862,
+        0.6206896551724138
+      ],
+      "indNoMandaRetroDays": 22.531916180949114,
+      "indRetroDaysRange": [
+        22.370973922513762,
+        22.692858439384466
+      ],
+      "indRetroStartFraction": [
+        0.39375,
+        0.4131944444444444
+      ],
+      "indRetroEndFraction": [
+        0.5868055555555556,
+        0.60625
+      ],
+      "mismatchBinsPer720": [
+        3,
+        14
+      ],
+      "mismatchMeanFraction": 0.0140625,
+      "outsideStationEnvelopeBins": [
+        0,
+        0
+      ],
+      "missingChineseRetroBins": [
+        0,
+        5
+      ],
+      "stationEnvelopeCompatibleInitials": 14,
+      "phaseUncertainBins": 28,
+      "phaseAlwaysRetroBins": 126,
+      "stageAngleKnownSum": 116,
+      "stageAngleMissing": 0,
+      "stageSumClosure": 0,
+      "printedTotal": 116,
+      "closure": [
+        {
+          "days": 116,
+          "displacement": 116,
+          "residual": 0
+        },
+        {
+          "days": 116,
+          "displacement": 116,
+          "residual": 0
+        },
+        {
+          "days": 115.88,
+          "displacement": 115.88,
+          "residual": 0
+        },
+        {
+          "days": 115.88,
+          "displacement": 115.88,
+          "residual": 0
+        }
+      ]
+    }
+  ],
+  "sourceLiteral": {
+    "Jupiter": {
+      "days": 396.5,
+      "approximatePrintedCycle": 399,
+      "appendixCycle": 398.5
+    },
+    "Mars": {
+      "days": 780,
+      "approximatePrintedCycle": 780,
+      "visibleDisplacement": 315,
+      "appendixVisibleDisplacement": 305
+    },
+    "Saturn": {
+      "days": 378,
+      "printedCycle": 378
+    },
+    "Venus": {
+      "specifiedDays": 552,
+      "printedCycle": 584,
+      "unallocatedDays": 32
+    },
+    "Mercury": {
+      "days": 116,
+      "printedCycle": 116
+    }
+  }
+}
