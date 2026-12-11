@@ -1,0 +1,271 @@
+{
+  "head": "942c356eae42347de684c14ecbc07e6b9e9be7c0",
+  "audit": [
+    {
+      "name": "IR011_tenei_chart_assembly",
+      "codeBlob": "f5ff582884c1ca506b104044078db13c74dcd33a",
+      "resultBlob": "64bf56f056c065b1a8feb3167d3b261017d2b3c0",
+      "checks": 5,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": [
+        "sources",
+        "input"
+      ]
+    },
+    {
+      "name": "IR012_dual_chart_source_audit",
+      "codeBlob": "afb84de2e747c5171a02645d2ae16b9452da1f8c",
+      "resultBlob": "30c9290ce0f048911dbdf508a09786ee57b32cf1",
+      "checks": 6,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": [
+        "sources"
+      ]
+    },
+    {
+      "name": "IR013_497_chart_assembly",
+      "codeBlob": "156c94d918de00b2de866aab27d30598a6f5f11e",
+      "resultBlob": "2717fb53846bc77676e15523bc76735f1fcb5fa4",
+      "checks": 8,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": [
+        "sources"
+      ]
+    },
+    {
+      "name": "IR014_497_preceding_full_moon",
+      "codeBlob": "a8ea5a726a93886baab9caa9ce081d871bf01a82",
+      "resultBlob": "f7586b0088c1de136e4654c783d00ba23de575d5",
+      "checks": 9,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": [
+        "sources"
+      ]
+    },
+    {
+      "name": "IR015_497_quadrant_places",
+      "codeBlob": "72a24436c6ef458daf54f7a007f9c5a59488f6cf",
+      "resultBlob": "998865fa9adb18c4e56581da911e68ad99891bce",
+      "checks": 9,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": [
+        "sources"
+      ]
+    },
+    {
+      "name": "IR016_497_latitude_state",
+      "codeBlob": "30791fce079acc25bc5b6fac99305de7b65461a6",
+      "resultBlob": "d4429a77a909c906a4a70c1f26028679d388f8f6",
+      "checks": 9,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": []
+    },
+    {
+      "name": "IR017_497_motion_visibility",
+      "codeBlob": "e702a4aa4eed3171a7ce79d693cf51e4fd074dc6",
+      "resultBlob": "87cc158f32704e32c43f0074042fcf682f052ccf",
+      "checks": 10,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": []
+    },
+    {
+      "name": "IR018_497_A20_neighbours",
+      "codeBlob": "3aa2898c96438fb772e4024f6501a97059a16b86",
+      "resultBlob": "e24d6ec58dafdb49c2d3ecce4e97cc0b322a1c05",
+      "checks": 12,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": [
+        "sources"
+      ]
+    },
+    {
+      "name": "IR019_321_star_reference",
+      "codeBlob": "db4d8f36521f2b3f53b0c45b1defa242af1a45c9",
+      "resultBlob": "4b4c7c7f7f0324cfd2e2cb4b1e206ea4fe86bbd5",
+      "checks": 12,
+      "pass": true,
+      "outputDiff": [],
+      "extraSavedKeys": []
+    }
+  ],
+  "stageAssertions": 80,
+  "replayScope": "actual three batches in connector V8; stripped node fs import, readFileSync backed by fetched immutable blobs, captured console output; compared all generated keys canonical JSON, excluded extra saved metadata only; not native Node CLI. Initial monolithic batch exceeded tool call limit, no output credited.",
+  "p319": [
+    {
+      "id": "木",
+      "lon": 9460,
+      "target": 10,
+      "kind": "raw",
+      "e": 2001,
+      "below": 10,
+      "above": 11,
+      "nearest": 11,
+      "distBelow": 411,
+      "distAbove": 144
+    },
+    {
+      "id": "木",
+      "lon": 9220,
+      "target": 10,
+      "kind": "restored",
+      "e": 1761,
+      "below": 10,
+      "above": 11,
+      "nearest": 10,
+      "distBelow": 171,
+      "distAbove": 384
+    },
+    {
+      "id": "火",
+      "lon": 13952,
+      "target": 43,
+      "kind": "raw",
+      "e": 6493,
+      "below": 43,
+      "above": 44,
+      "nearest": 44,
+      "distBelow": 373,
+      "distAbove": 27
+    },
+    {
+      "id": "金",
+      "lon": 12558,
+      "target": 26,
+      "kind": "raw",
+      "e": 5099,
+      "below": 26,
+      "above": 27,
+      "nearest": 27,
+      "distBelow": 209,
+      "distAbove": 21
+    },
+    {
+      "id": "水",
+      "lon": 15233,
+      "target": null,
+      "kind": "raw",
+      "e": 7774,
+      "belowArc": 7590,
+      "aboveArc": 7830,
+      "distBelow": 184,
+      "distAbove": 56,
+      "scope": "2017 article adjacent pair only; outside IR018 window"
+    }
+  ],
+  "p497": [
+    {
+      "id": "日",
+      "target": [
+        28
+      ],
+      "below": 27,
+      "above": 28,
+      "lowerHit": false,
+      "upperHit": true
+    },
+    {
+      "id": "月",
+      "target": [
+        146
+      ],
+      "below": 145,
+      "above": 146,
+      "lowerHit": false,
+      "upperHit": true
+    },
+    {
+      "id": "土",
+      "target": [
+        126,
+        127
+      ],
+      "below": 126,
+      "above": 127,
+      "lowerHit": true,
+      "upperHit": true
+    },
+    {
+      "id": "木",
+      "target": [
+        10
+      ],
+      "below": 10,
+      "above": 11,
+      "lowerHit": true,
+      "upperHit": false
+    },
+    {
+      "id": "火",
+      "target": [
+        5
+      ],
+      "below": 4,
+      "above": 5,
+      "lowerHit": false,
+      "upperHit": true
+    },
+    {
+      "id": "金",
+      "target": [
+        43,
+        44
+      ],
+      "below": 43,
+      "above": 44,
+      "lowerHit": true,
+      "upperHit": true
+    },
+    {
+      "id": "水",
+      "target": [
+        42
+      ],
+      "below": 40,
+      "above": 42,
+      "lowerHit": false,
+      "upperHit": true
+    }
+  ],
+  "lat319": [
+    {
+      "id": "火",
+      "planet": -20,
+      "star": 330,
+      "printed": 330,
+      "absoluteStar": 330,
+      "absoluteDifference": 350
+    },
+    {
+      "id": "金",
+      "planet": 95,
+      "star": -100,
+      "printed": 100,
+      "absoluteStar": 100,
+      "absoluteDifference": 195
+    },
+    {
+      "id": "水",
+      "planet": -73,
+      "star": -90,
+      "printed": 90,
+      "absoluteStar": 90,
+      "absoluteDifference": 17
+    }
+  ],
+  "checks": {
+    "rawPrevious": true,
+    "rawNextCloser": true,
+    "restoredJupiter": true,
+    "previousNotUniversal": true,
+    "latDirect": true,
+    "latDifferenceRejected": true
+  }
+}
