@@ -1,0 +1,102 @@
+{
+  "version": "2.10.03",
+  "inputs": {
+    "birth_LAT": "1616-07-02 19:00 Gregorian (editor)",
+    "return_LAT": "1648-07-03 01:41 Gregorian (editor)",
+    "loc_proxy": [
+      74.63,
+      26.45
+    ],
+    "sidereal_model": "Lahiri modern proxy",
+    "years_elapsed": 32
+  },
+  "constant_days": 365.25875,
+  "elapsed_days": 11688.28,
+  "source_mean_clock_error_seconds": 131.99996799230576,
+  "native_sun_difference_arcsec": 6,
+  "native_tithi_estimate": 12,
+  "native_second_month": {
+    "literal_delta_arcsec": 8615,
+    "printed_delta_arcsec": 6815,
+    "sanskrit_second_reading_delta_arcsec": 6815,
+    "literal_days": 2.506546406750073,
+    "literal_minus_printed_hours": 12.569100960139657,
+    "daily_motion_arcsec": 3437,
+    "days": 1.9828338667442538,
+    "recorded_days": 1.9827777777777778,
+    "residual_seconds": 4.846086703520512
+  },
+  "rows": {
+    "birth": {
+      "ut_jd": 2311475.0865817918,
+      "local_apparent": "1616-07-02 LAT 19.000000h",
+      "relative_to_source_h": -280518.68613822386,
+      "solar_tropical_residual_arcmin": 0,
+      "solar_sidereal_residual_arcmin": 0,
+      "tithi": 19,
+      "phase_deg": 223.2129383249956,
+      "asc_tropical_deg": 283.4831375903111
+    },
+    "source_return": {
+      "ut_jd": 2323163.3651708844,
+      "local_apparent": "1648-07-03 LAT 1.683333h",
+      "relative_to_source_h": 0,
+      "solar_tropical_residual_arcmin": 30.852721941711252,
+      "solar_sidereal_residual_arcmin": 4.449043028005235,
+      "tithi": 13,
+      "phase_deg": 154.32211925779984,
+      "asc_tropical_deg": 49.02803829118415
+    },
+    "constant_UT": {
+      "ut_jd": 2323163.3665817915,
+      "local_apparent": "1648-07-03 LAT 1.717191h",
+      "relative_to_source_h": 0.03386177122592926,
+      "solar_tropical_residual_arcmin": 30.933389589307012,
+      "solar_sidereal_residual_arcmin": 4.529704290460472,
+      "tithi": 13,
+      "phase_deg": 154.33988356799532,
+      "asc_tropical_deg": 49.62144677297247
+    },
+    "civil_Gregorian_proxy": {
+      "ut_jd": 2323163.086663085,
+      "local_apparent": "1648-07-02 LAT 19.000000h",
+      "relative_to_source_h": -6.684187185019255,
+      "solar_tropical_residual_arcmin": 14.929258178079863,
+      "solar_sidereal_residual_arcmin": -11.473180184485727,
+      "tithi": 13,
+      "phase_deg": 150.80737603661058,
+      "asc_tropical_deg": 283.7515194452808
+    },
+    "tropical_return": {
+      "ut_jd": 2323162.8255437165,
+      "local_apparent": "1648-07-02 LAT 12.733941h",
+      "relative_to_source_h": -12.951052028685808,
+      "solar_tropical_residual_arcmin": -1.2172449714853428e-8,
+      "solar_sidereal_residual_arcmin": -26.401315836471326,
+      "tithi": 13,
+      "phase_deg": 147.49768497005795,
+      "asc_tropical_deg": 200.31085551080443
+    },
+    "sidereal_return": {
+      "ut_jd": 2323163.2873492884,
+      "local_apparent": "1648-07-02 LAT 23.815853h",
+      "relative_to_source_h": -1.867718305438757,
+      "solar_tropical_residual_arcmin": 26.40332822817868,
+      "solar_sidereal_residual_arcmin": 9.087557373277377e-9,
+      "tithi": 13,
+      "phase_deg": 153.34164239085163,
+      "asc_tropical_deg": 13.070360474992121
+    },
+    "editor_modern": {
+      "ut_jd": 2323163.712437096,
+      "local_apparent": "1648-07-03 LAT 10.016667h",
+      "relative_to_source_h": 8.334389079362154,
+      "solar_tropical_residual_arcmin": 50.70748670178773,
+      "solar_sidereal_residual_arcmin": 24.302210528380783,
+      "tithi": 14,
+      "phase_deg": 158.68161279763467,
+      "asc_tropical_deg": 164.69247273285507
+    }
+  },
+  "assertions": 9
+}
