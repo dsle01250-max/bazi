@@ -1,0 +1,215 @@
+{
+  "rows": [
+    {
+      "day": 2,
+      "planet": "Venus",
+      "star": "外屏西一",
+      "delta": -3,
+      "reported": true
+    },
+    {
+      "day": 4,
+      "planet": "Mars",
+      "star": "人蛇像十四",
+      "delta": -18,
+      "reported": true
+    },
+    {
+      "day": 5,
+      "planet": "Mars",
+      "star": "人蛇像十三",
+      "delta": -65,
+      "reported": false
+    },
+    {
+      "day": 5,
+      "planet": "Venus",
+      "star": "雙魚像十二",
+      "delta": 38,
+      "reported": true
+    }
+  ],
+  "thresholds": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "inclusive": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "scores": [
+    {
+      "t": 30,
+      "strict": 3
+    },
+    {
+      "t": 38,
+      "strict": 3
+    },
+    {
+      "t": 39,
+      "strict": 4
+    },
+    {
+      "t": 43,
+      "strict": 4
+    },
+    {
+      "t": 60,
+      "strict": 4
+    },
+    {
+      "t": 65,
+      "strict": 4
+    },
+    {
+      "t": 66,
+      "strict": 3
+    }
+  ],
+  "controls": [
+    {
+      "dl": 0,
+      "delta": 38,
+      "latOnly": true,
+      "coordinateBox": true,
+      "sphericalDistance": 38,
+      "spherical": true
+    },
+    {
+      "dl": 59,
+      "delta": 38,
+      "latOnly": true,
+      "coordinateBox": true,
+      "sphericalDistance": 70.17733409179814,
+      "spherical": false
+    },
+    {
+      "dl": 61,
+      "delta": 38,
+      "latOnly": true,
+      "coordinateBox": false,
+      "sphericalDistance": 71.86688002773298,
+      "spherical": false
+    }
+  ],
+  "aggregate": {
+    "categories": [
+      136,
+      41,
+      148
+    ],
+    "bodies": [
+      196,
+      129
+    ],
+    "planets": [
+      5,
+      7,
+      16,
+      53,
+      38
+    ]
+  },
+  "planetSubtotal": 119,
+  "planetGap": 10,
+  "firstRunFailedAssertion": "planet count: expected 129, observed 119",
+  "assertions": [
+    {
+      "name": "strict interval",
+      "ok": true
+    },
+    {
+      "name": "inclusive interval",
+      "ok": true
+    },
+    {
+      "name": "one degree",
+      "ok": true
+    },
+    {
+      "name": "43 competitor not excluded",
+      "ok": true
+    },
+    {
+      "name": "30 competitor fails",
+      "ok": true
+    },
+    {
+      "name": "latitude collision",
+      "ok": true
+    },
+    {
+      "name": "box sphere differ",
+      "ok": true
+    },
+    {
+      "name": "longitude gate",
+      "ok": true
+    },
+    {
+      "name": "category total",
+      "ok": true
+    },
+    {
+      "name": "body total",
+      "ok": true
+    },
+    {
+      "name": "published planet subtotal discrepancy",
+      "ok": true
+    }
+  ],
+  "nativeInput": "BLOCKED_NATIVE_INPUT",
+  "scope": "published transcription and synthetic controls, not independent historical ephemeris"
+}
