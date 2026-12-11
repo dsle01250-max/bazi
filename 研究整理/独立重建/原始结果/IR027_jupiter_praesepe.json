@@ -1,0 +1,87 @@
+{
+  "engine": "2.10.03",
+  "coordinates": "mean of date; geocentric true position, Moshier; fixed J2000 center; local mean time 116.4E",
+  "center_j2000": [
+    130.1,
+    19.67
+  ],
+  "rows": [
+    {
+      "ecl": "1634-10-17T20:47",
+      "eq": "1634-10-19T23:48",
+      "eq_minus_ecl_days": 2.1255651130340993,
+      "velocity": 0.10220742276628719,
+      "beta_diff": -0.9095124908545399,
+      "jupiter_ecl": [
+        122.2521054139481,
+        0.3332883595052577
+      ],
+      "center_ecl": [
+        122.25210541396874,
+        1.2428008503597976
+      ],
+      "ganzhi": 45
+    },
+    {
+      "ecl": "1634-12-24T07:20",
+      "eq": "1634-12-22T15:58",
+      "eq_minus_ecl_days": -1.6400213986635208,
+      "velocity": -0.10172114473719296,
+      "beta_diff": -0.6950013234133434,
+      "jupiter_ecl": [
+        122.25468094963179,
+        0.547817905019012
+      ],
+      "center_ecl": [
+        122.25468094964964,
+        1.2428192284323554
+      ],
+      "ganzhi": 53
+    },
+    {
+      "ecl": "1635-06-07T17:23",
+      "eq": "1635-06-08T11:37",
+      "eq_minus_ecl_days": 0.7600931548513472,
+      "velocity": 0.18216247164981847,
+      "beta_diff": -0.5935862997037727,
+      "jupiter_ecl": [
+        122.26099835050155,
+        0.6492780060615423
+      ],
+      "center_ecl": [
+        122.26099835053354,
+        1.242864305765315
+      ],
+      "ganzhi": 38
+    }
+  ],
+  "local": [
+    {
+      "case": "first",
+      "hours": 15.319148936170214,
+      "relative_to_cited_day": 15.319148936170214,
+      "center_gap_arcmin": 56,
+      "edge_gap_arcmin": 44
+    },
+    {
+      "case": "second",
+      "hours": 9.777777777777779,
+      "relative_to_cited_day": -33.77777777777778,
+      "center_gap_arcmin": 42,
+      "edge_gap_arcmin": 30
+    },
+    {
+      "case": "third",
+      "hours": 19.636363636363637,
+      "relative_to_cited_day": 19.636363636363637,
+      "center_gap_arcmin": 35,
+      "edge_gap_arcmin": 23
+    }
+  ],
+  "vol44_reported_eq_minus_ecl_calendar_days": [
+    -2,
+    -1
+  ],
+  "vol43_third_ecl_day": 23,
+  "vol44_third_ecl_day": 24
+}
