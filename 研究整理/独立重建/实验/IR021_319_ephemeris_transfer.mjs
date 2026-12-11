@@ -1,0 +1,23 @@
+import {readFileSync} from 'node:fs';
+function run(s56,x56,s57,x57,s58,x58){
+const f=new Function(s57.slice(s57.indexOf("function run(x)"),s57.indexOf("const yearRows="))+"return {calc,sun,j,epoch};}return run")()(x57);
+const g=new Function(s58.slice(s58.indexOf("function run(x)"),s58.indexOf("let a=x.worked"))+"return calc;}return run")()(x58);
+const moon=new Function(s56.slice(s56.indexOf("function run(x)"),s56.indexOf("const target="))+"return calc;}return run")()(x56);
+const w=x=>(x%360+360)%360,d=x=>w(x+180)-180,sex=a=>a.reduce((s,v,i)=>s+v/60**i,0),{j,epoch}=f,day=j(319,11,19),jan=j(319,1,1),fullDay=j(319,11,14),t=day-epoch+(1.1-12)/24,fullT=fullDay-epoch+.9/24;
+const sunmoon=(T,track)=>moon(319,1,T-(jan-epoch),track);
+const getPlanets=T=>Object.fromEntries([...x57.planets.map(p=>[p.id,f.calc(p,T).lon]),["水",g(T).lon]]);
+const compare=[["土",155,223,296,"restored"],["木",9182,9220,9251,"corrected"],["火",13827,13952,13932,"raw"],["金",12436,12558,12592,"raw"],["水",15168,15233,15240,"raw"]];
+const model=getPlanets(t),rows=compare.map(([id,alm,pap,jpl,status])=>({id,status,model:model[id],alm:alm/60,pap:pap/60,jpl:jpl/60,modelAlm:60*d(model[id]-alm/60),papModel:60*d(pap/60-model[id]),papAlm:60*d((pap-alm)/60),papJpl:60*d((pap-jpl)/60),modelJpl:60*d(model[id]-jpl/60),papRaw:id==="木"?9460/60:status==="raw"?pap/60:null}));
+const l=["ht","alm"].map(track=>{let q=sunmoon(t,track),z=sunmoon(fullT,track),mean=track==="alm"?w(sex(x56.lunar.almEpoch[0])+x56.lunar.rates[0]*q.elapsed):w(sex(x56.lunar.htEpoch[1])+x56.lunar.rh[1]*q.elapsed-sex(x56.lunar.htEpoch[0])-x56.lunar.rh[0]*q.elapsed),elong=w(q.moon-q.sun);let a=fullT-.5,b=fullT+.5;const phase=T=>{let p=sunmoon(T,track);return d(p.moon-p.sun-180)};if(!(phase(a)<0&&phase(b)>0))throw Error("opposition bracket");for(let i=0;i<45;i++){let m=(a+b)/2;if(phase(m)>0)b=m;else a=m}let root=(a+b)/2;return{track,q,z,mean,elong,fullErrors:[60*d(z.sun-(230+41/60)),60*d(z.moon-50.5)],birthErrors:[60*d(elong-(240+42/60)),60*d(mean-(114+24/60)),60*d(q.node-(218+40/60))],opposition:{root,minutesAfterReported:(root-fullT)*1440,phaseResidual:phase(root),sunmoon:sunmoon(root,track)}}});
+const shifts=[0,123],raw=rows.filter(r=>r.papRaw!==null),three=rows.filter(r=>r.status==="raw");
+const offset=shifts.map(shift=>({shift,rawResiduals:raw.map(r=>({id:r.id,residual:60*d(r.papRaw-r.model-shift/60)})),correctedResiduals:rows.map(r=>({id:r.id,residual:r.papModel-shift})),fullResiduals:l.map(r=>({track:r.track,residuals:[60*d(230.5-r.z.sun-shift/60),60*d(50.5-r.z.moon-shift/60)]}))}));
+const ma=a=>a.reduce((s,r)=>s+Math.abs(r.residual),0)/a.length;
+const pairwise=raw.flatMap((r,i)=>raw.slice(i+1).map(v=>({pair:r.id+v.id,papModelDifference:60*d((r.papRaw-v.papRaw)-(r.model-v.model)),papAlmDifference:60*d((r.papRaw-v.papRaw)-(r.alm-v.alm))})));
+const residualRange=a=>Math.max(...a)-Math.min(...a);
+const timeControl=[-.9,0,.9].map(h=>{let m=getPlanets(t+h/24),residuals=three.map(r=>60*d(r.papRaw-m[r.id]));return{hoursFromTable4:h,residuals,bestPossibleCommonShiftMaxError:residualRange(residuals)/2}});
+const checks={sharedT:t===234496.54583333334,htPlanetAlmClose:rows.every(r=>Math.abs(r.modelAlm)<3),almFull: l[1].fullErrors.every(v=>Math.abs(v)<1),almBirth:l[1].birthErrors.every(v=>Math.abs(v)<1.2),htMoonDifference:Math.abs(l[0].fullErrors[1])>15,rawThree:raw.filter(r=>r.status==="raw").length===3,rawJupiterRetained:raw.find(r=>r.id==="木").papRaw===9460/60,shiftImprovesRaw:ma(offset[1].rawResiduals)<ma(offset[0].rawResiduals),shiftNotUniversal:offset[1].fullResiduals.every(v=>v.residuals.every(x=>Math.abs(x)>100)),invariantPairs:pairwise.some(r=>Math.abs(r.papModelDifference)>60),oppositionAlmLater:l[1].opposition.minutesAfterReported>0,rootResidual:l.every(r=>Math.abs(r.opposition.phaseResidual)<1e-6),threePlanetShiftBound:timeControl.every(r=>r.bestPossibleCommonShiftMaxError>25)};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify(checks));
+return {scope:"HT planet continuous producers compared with published Alm, native Alm planetary epochs not implemented; HT and Alm separate lunar models; author-restored local times; JPL published comparisons only",t,fullT,rows,l,offset,pairwise,timeControl,checks};
+}
+const paths=["实验/GZ1156_855星历六日太阴独立生成与796竞争定年_chatgpt.mjs","原始证据/GZ1156_855星历六日太阴独立生成与796竞争定年输入_chatgpt.json","实验/GZ1157_855四星均衡点生成及月龄朔日独立判别_chatgpt.mjs","原始证据/GZ1157_855四星均衡点生成及月龄朔日独立判别输入_chatgpt.json","实验/GZ1158_水星活动偏心圆与古例497及855三重判别_chatgpt.mjs","原始证据/GZ1158_水星活动偏心圆与古例497及855三重判别输入_chatgpt.json"];
+const args=paths.map((p,i)=>i%2?JSON.parse(readFileSync(p,'utf8')):readFileSync(p,'utf8'));console.log(JSON.stringify(run(...args),null,2));

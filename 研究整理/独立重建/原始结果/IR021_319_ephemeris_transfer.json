@@ -1,0 +1,393 @@
+{
+  "scope": "HT planet continuous producers compared with published Alm, native Alm planetary epochs not implemented; HT and Alm separate lunar models; author-restored local times; JPL published comparisons only",
+  "t": 234496.54583333334,
+  "fullT": 234492.0375,
+  "rows": [
+    {
+      "id": "土",
+      "status": "restored",
+      "model": 2.6099134449406733,
+      "alm": 2.5833333333333335,
+      "pap": 3.716666666666667,
+      "jpl": 4.933333333333334,
+      "modelAlm": 1.5948066964415375,
+      "papModel": 66.40519330355801,
+      "papAlm": 67.99999999999955,
+      "papJpl": -73.00000000000182,
+      "modelJpl": -139.40519330355983,
+      "papRaw": null
+    },
+    {
+      "id": "木",
+      "status": "corrected",
+      "model": 153.06149797192813,
+      "alm": 153.03333333333333,
+      "pap": 153.66666666666666,
+      "jpl": 154.18333333333334,
+      "modelAlm": 1.689878315689839,
+      "papModel": 36.310121684309706,
+      "papAlm": 37.999999999999545,
+      "papJpl": -30.99999999999909,
+      "modelJpl": -67.3101216843088,
+      "papRaw": 157.66666666666666
+    },
+    {
+      "id": "火",
+      "status": "raw",
+      "model": 230.4435818825641,
+      "alm": 230.45,
+      "pap": 232.53333333333333,
+      "jpl": 232.2,
+      "modelAlm": -0.3850870461565137,
+      "papModel": 125.38508704615197,
+      "papAlm": 125.00000000000227,
+      "papJpl": 20.000000000002274,
+      "modelJpl": -105.38508704615651,
+      "papRaw": 232.53333333333333
+    },
+    {
+      "id": "金",
+      "status": "raw",
+      "model": 207.2948033566047,
+      "alm": 207.26666666666668,
+      "pap": 209.3,
+      "jpl": 209.86666666666667,
+      "modelAlm": 1.6882013962822384,
+      "papModel": 120.31179860371594,
+      "papAlm": 121.99999999999818,
+      "papJpl": -33.99999999999636,
+      "modelJpl": -154.31179860371913,
+      "papRaw": 209.3
+    },
+    {
+      "id": "水",
+      "status": "raw",
+      "model": 252.7969111704865,
+      "alm": 252.8,
+      "pap": 253.88333333333333,
+      "jpl": 254,
+      "modelAlm": -0.1853297708066748,
+      "papModel": 65.18532977080895,
+      "papAlm": 65.00000000000227,
+      "papJpl": -7.000000000000455,
+      "modelJpl": -72.1853297708094,
+      "papRaw": 253.88333333333333
+    }
+  ],
+  "l": [
+    {
+      "track": "ht",
+      "q": {
+        "day": 1,
+        "t": 321.5458333333372,
+        "elapsed": 234496.54583333334,
+        "moon": 115.68516493109081,
+        "lat": -4.87150935273053,
+        "sun": 235.3126698629269,
+        "node": 218.68654536475879
+      },
+      "z": {
+        "day": 1,
+        "t": 317.0375000000058,
+        "elapsed": 234492.0375,
+        "moon": 50.204037170774996,
+        "lat": -0.9767137083750048,
+        "sun": 230.68072038696835,
+        "node": 218.9253462974266
+      },
+      "mean": 114.11603224696591,
+      "elong": 240.37249506816391,
+      "fullErrors": [
+        -0.15677678189604194,
+        -17.75776975350027
+      ],
+      "birthErrors": [
+        -19.65029591016446,
+        -17.038065182043738,
+        1.1927218855294086
+      ],
+      "opposition": {
+        "root": 234492.07480671868,
+        "minutesAfterReported": 53.72167489025742,
+        "phaseResidual": -2.3715074348729104e-10,
+        "sunmoon": {
+          "day": 1,
+          "t": 317.0748067186796,
+          "elapsed": 234492.07480671868,
+          "moon": 50.719034759302986,
+          "lat": -1.020867118092185,
+          "sun": 230.71903475954014,
+          "node": 218.92337020591913
+        }
+      }
+    },
+    {
+      "track": "alm",
+      "q": {
+        "day": 1,
+        "t": 321.5458333333372,
+        "elapsed": 389256.54583333334,
+        "moon": 116.00240435055548,
+        "lat": -4.877977145733982,
+        "sun": 235.3116531799617,
+        "node": 218.6709308894351
+      },
+      "z": {
+        "day": 1,
+        "t": 317.0375000000058,
+        "elapsed": 389252.0375,
+        "moon": 50.49590355907969,
+        "lat": -1.002984610712903,
+        "sun": 230.6797044750914,
+        "node": 218.90973182208836
+      },
+      "mean": 114.39431539922953,
+      "elong": 240.69075117059378,
+      "fullErrors": [
+        -0.2177314945129183,
+        -0.2457864552184219
+      ],
+      "birthErrors": [
+        -0.554929764375629,
+        -0.34107604622704457,
+        0.2558533661090223
+      ],
+      "opposition": {
+        "root": 234492.051881961,
+        "minutesAfterReported": 20.71002383250743,
+        "phaseResidual": 5.453557605505921e-10,
+        "sunmoon": {
+          "day": 1,
+          "t": 317.0518819610006,
+          "elapsed": 389252.051881961,
+          "moon": 50.69447485665785,
+          "lat": -1.0200001849612526,
+          "sun": 230.6944748561125,
+          "node": 218.908970028162
+        }
+      }
+    }
+  ],
+  "offset": [
+    {
+      "shift": 0,
+      "rawResiduals": [
+        {
+          "id": "木",
+          "residual": 276.3101216843097
+        },
+        {
+          "id": "火",
+          "residual": 125.38508704615197
+        },
+        {
+          "id": "金",
+          "residual": 120.31179860371594
+        },
+        {
+          "id": "水",
+          "residual": 65.18532977080895
+        }
+      ],
+      "correctedResiduals": [
+        {
+          "id": "土",
+          "residual": 66.40519330355801
+        },
+        {
+          "id": "木",
+          "residual": 36.310121684309706
+        },
+        {
+          "id": "火",
+          "residual": 125.38508704615197
+        },
+        {
+          "id": "金",
+          "residual": 120.31179860371594
+        },
+        {
+          "id": "水",
+          "residual": 65.18532977080895
+        }
+      ],
+      "fullResiduals": [
+        {
+          "track": "ht",
+          "residuals": [
+            -10.843223218100775,
+            17.75776975350027
+          ]
+        },
+        {
+          "track": "alm",
+          "residuals": [
+            -10.782268505483898,
+            0.2457864552184219
+          ]
+        }
+      ]
+    },
+    {
+      "shift": 123,
+      "rawResiduals": [
+        {
+          "id": "木",
+          "residual": 153.31012168431243
+        },
+        {
+          "id": "火",
+          "residual": 2.3850870461546947
+        },
+        {
+          "id": "金",
+          "residual": -2.688201396281329
+        },
+        {
+          "id": "水",
+          "residual": -57.814670229195144
+        }
+      ],
+      "correctedResiduals": [
+        {
+          "id": "土",
+          "residual": -56.59480669644199
+        },
+        {
+          "id": "木",
+          "residual": -86.6898783156903
+        },
+        {
+          "id": "火",
+          "residual": 2.385087046151966
+        },
+        {
+          "id": "金",
+          "residual": -2.6882013962840574
+        },
+        {
+          "id": "水",
+          "residual": -57.81467022919105
+        }
+      ],
+      "fullResiduals": [
+        {
+          "track": "ht",
+          "residuals": [
+            -133.84322321810487,
+            -105.24223024650382
+          ]
+        },
+        {
+          "track": "alm",
+          "residuals": [
+            -133.782268505488,
+            -122.75421354478567
+          ]
+        }
+      ]
+    }
+  ],
+  "pairwise": [
+    {
+      "pair": "木火",
+      "papModelDifference": 150.92503463815774,
+      "papAlmDifference": 152.99999999999727
+    },
+    {
+      "pair": "木金",
+      "papModelDifference": 155.99832308059376,
+      "papAlmDifference": 156.00000000000136
+    },
+    {
+      "pair": "木水",
+      "papModelDifference": 211.12479191350076,
+      "papAlmDifference": 212.99999999999727
+    },
+    {
+      "pair": "火金",
+      "papModelDifference": 5.073288442436024,
+      "papAlmDifference": 2.9999999999972715
+    },
+    {
+      "pair": "火水",
+      "papModelDifference": 60.19975727534302,
+      "papAlmDifference": 60
+    },
+    {
+      "pair": "金水",
+      "papModelDifference": 55.126468832913815,
+      "papAlmDifference": 57.00000000000273
+    }
+  ],
+  "timeControl": [
+    {
+      "hoursFromTable4": -0.9,
+      "residuals": [
+        127.05066286733881,
+        123.126340132917,
+        68.29335339649788
+      ],
+      "bestPossibleCommonShiftMaxError": 29.37865473542047
+    },
+    {
+      "hoursFromTable4": 0,
+      "residuals": [
+        125.38508704615197,
+        120.31179860371594,
+        65.18532977080895
+      ],
+      "bestPossibleCommonShiftMaxError": 30.09987863767151
+    },
+    {
+      "hoursFromTable4": 0.9,
+      "residuals": [
+        123.7194479371692,
+        117.49720969430655,
+        62.08025494398271
+      ],
+      "bestPossibleCommonShiftMaxError": 30.81959649659325
+    }
+  ],
+  "checks": {
+    "sharedT": true,
+    "htPlanetAlmClose": true,
+    "almFull": true,
+    "almBirth": true,
+    "htMoonDifference": true,
+    "rawThree": true,
+    "rawJupiterRetained": true,
+    "shiftImprovesRaw": true,
+    "shiftNotUniversal": true,
+    "invariantPairs": true,
+    "oppositionAlmLater": true,
+    "rootResidual": true,
+    "threePlanetShiftBound": true
+  },
+  "sources": [
+    {
+      "path": "实验/GZ1156_855星历六日太阴独立生成与796竞争定年_chatgpt.mjs",
+      "blob": "19ccb9dc5dc307ddbbef0ff0b10a63e27b51fe9a"
+    },
+    {
+      "path": "原始证据/GZ1156_855星历六日太阴独立生成与796竞争定年输入_chatgpt.json",
+      "blob": "063be0ae38c25354ba0df27f4ad0abb8b471d6ee"
+    },
+    {
+      "path": "实验/GZ1157_855四星均衡点生成及月龄朔日独立判别_chatgpt.mjs",
+      "blob": "86e6c2090afa0e832f09f4fba602d502e830344f"
+    },
+    {
+      "path": "原始证据/GZ1157_855四星均衡点生成及月龄朔日独立判别输入_chatgpt.json",
+      "blob": "045db70b859eda1f2849f4fd48db3a82f4a5db79"
+    },
+    {
+      "path": "实验/GZ1158_水星活动偏心圆与古例497及855三重判别_chatgpt.mjs",
+      "blob": "415b815b44b11a6d998a4e0464c94adc652d8ad9"
+    },
+    {
+      "path": "原始证据/GZ1158_水星活动偏心圆与古例497及855三重判别输入_chatgpt.json",
+      "blob": "ef881fffbac5bc4e922c201a833000b4ecf04781"
+    }
+  ]
+}
