@@ -1,0 +1,140 @@
+{
+  "head": "e4ded6dbb8ac240990b7bff816c2f4d79a30bc8c",
+  "scope": "actual V8 replay five scripts; actual container Python CLI four scripts; explicit JSON booleans only; not original-image verification or full CI",
+  "swisseph": "2.10.03",
+  "records": [
+    {
+      "n": "IR051_gh81_clock",
+      "runtime": "V8",
+      "source": "c3c34c40276afd9d9722a4bf383dde0845518024",
+      "output": "6c40be203282b7a2e151919b5de48faec47f2d5a",
+      "leaves": 268,
+      "byteEqual": true,
+      "checks": 6,
+      "true": 6,
+      "false": 0
+    },
+    {
+      "n": "IR052_gh137_solar",
+      "runtime": "V8",
+      "source": "2c704df21331f6ebd890f5dbaa59f1b92cab6724",
+      "output": "57b6163111cb71ff577c11622c25fa9abac3411f",
+      "leaves": 50,
+      "byteEqual": true,
+      "checks": 6,
+      "true": 6,
+      "false": 0
+    },
+    {
+      "n": "IR053_gh137_axes",
+      "runtime": "V8",
+      "source": "c7864700ba15ba0ce1b816bc5fb69725cbf6f94a",
+      "output": "76c96dc17936219180b0d2d27b56510628dbc063",
+      "leaves": 119,
+      "byteEqual": true,
+      "checks": 10,
+      "true": 10,
+      "false": 0
+    },
+    {
+      "n": "IR054_yunus",
+      "runtime": "Python CLI",
+      "source": "7134623d3fa6538fc8353acf10bfd57bc91db63a",
+      "output": "dca5c74c313cf9c3eeb7c8379ff803c27479f467",
+      "sourceEqual": true,
+      "stdoutEqual": true,
+      "exit": 0
+    },
+    {
+      "n": "IR055_watch",
+      "runtime": "Python CLI",
+      "source": "76c084a904d0e7a663e189cb63725231d79324bd",
+      "output": "1d82899103410468bbe5a387d54026f609e81e0f",
+      "sourceEqual": true,
+      "stdoutEqual": true,
+      "exit": 0
+    },
+    {
+      "n": "IR056_jingchu",
+      "runtime": "Python CLI",
+      "source": "b6c9614029467c4bab3a5988cce24bffb14b1da3",
+      "output": "b6f98677e5ccf761820731165db8a45038d33294",
+      "sourceEqual": true,
+      "stdoutEqual": true,
+      "exit": 0,
+      "checks": 8,
+      "true": 8,
+      "false": 0
+    },
+    {
+      "n": "IR057_jingchu_eclipse",
+      "runtime": "Python CLI",
+      "source": "2d6b31aacace794cfaa0eb12f7828bb973505318",
+      "output": "993a264f4eb1d0639b5c6fd90cc5d1ba8ad20e26",
+      "sourceEqual": true,
+      "stdoutEqual": true,
+      "exit": 0,
+      "checks": 9,
+      "true": 7,
+      "false": 2,
+      "failed": [
+        "floor_branch_all",
+        "center_branch_all"
+      ]
+    },
+    {
+      "n": "IR058_jingchu_clock",
+      "runtime": "V8",
+      "source": "bef91d691253cb7ba9d4f8c2033cfe9b5918f8d1",
+      "output": "299872563e784c7c7e50e42ad50e43d8c33d3e5c",
+      "leaves": 294,
+      "byteEqual": true,
+      "checks": 7,
+      "true": 4,
+      "false": 3,
+      "failed": [
+        "explicit_fine_pair_common_shift",
+        "all_exact",
+        "all_coarse_plus_explicit"
+      ]
+    },
+    {
+      "n": "IR059_yuanjia",
+      "runtime": "V8",
+      "source": "459f480fa8124fc1c53af4c04d29b683b051da5e",
+      "output": "04f41b85c92e376ce1be38a8929e1984b772f2e7",
+      "leaves": 887,
+      "byteEqual": true,
+      "checks": 13,
+      "true": 12,
+      "false": 1,
+      "failed": [
+        "raw929Recurrence"
+      ]
+    }
+  ],
+  "aggregate": {
+    "scripts": 9,
+    "byteEqual": 9,
+    "explicitChecks": 59,
+    "true": 53,
+    "false": 6,
+    "v8Leaves": 1618
+  },
+  "sourceAudit": {
+    "confirmed": [
+      "BL 130/110 catalogue dates",
+      "Stephenson Morrison 2005 printed pp168/169/172/173 screenshots",
+      "Song shu 12 L313–355/590–602/665–670",
+      "Song shu 13 L114–192/214–250/583/585–603",
+      "Song shu 5 L525/550/647",
+      "Macquarie 2026 GH137c abstract"
+    ],
+    "notReverified": [
+      "GH1959 inaccessible in IR060",
+      "Tolsa detailed GH81/GH137 passages inaccessible in IR060",
+      "Arabic and Chinese original manuscript images not read",
+      "matched GZ comparative experiment not executed"
+    ]
+  }
+}
