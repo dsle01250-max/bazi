@@ -1,0 +1,619 @@
+{
+  "source": {
+    "path": "原始证据/GZ802_景祐三层式盘附录年代与丙寅日双盘复装及神盘反向实际输出_chatgpt.json",
+    "blob": "6810205a2330041d55297b37b3170c334e9fce82"
+  },
+  "scope": "synthetic ring configurations and alternative raw addresses, not 128 valid historical layouts",
+  "ring": [
+    1,
+    8,
+    3,
+    4,
+    9,
+    2,
+    7,
+    6
+  ],
+  "tests": [
+    {
+      "fields": [
+        "relative"
+      ],
+      "keys": 8,
+      "max": 16,
+      "ambiguous": 8,
+      "uniquePhysical": 0
+    },
+    {
+      "fields": [
+        "open"
+      ],
+      "keys": 8,
+      "max": 16,
+      "ambiguous": 8,
+      "uniquePhysical": 0
+    },
+    {
+      "fields": [
+        "skyBing",
+        "ren"
+      ],
+      "keys": 8,
+      "max": 16,
+      "ambiguous": 8,
+      "uniquePhysical": 0
+    },
+    {
+      "fields": [
+        "open",
+        "skyBing",
+        "earthBing",
+        "ren"
+      ],
+      "keys": 64,
+      "max": 2,
+      "ambiguous": 64,
+      "uniquePhysical": 64
+    },
+    {
+      "fields": [
+        "open",
+        "relative"
+      ],
+      "keys": 64,
+      "max": 2,
+      "ambiguous": 64,
+      "uniquePhysical": 64
+    },
+    {
+      "fields": [
+        "skyBing",
+        "relative"
+      ],
+      "keys": 64,
+      "max": 2,
+      "ambiguous": 64,
+      "uniquePhysical": 64
+    },
+    {
+      "fields": [
+        "open",
+        "skyBing",
+        "raw"
+      ],
+      "keys": 128,
+      "max": 1,
+      "ambiguous": 0,
+      "uniquePhysical": 128
+    },
+    {
+      "fields": [
+        "open",
+        "skyBing",
+        "earthBing",
+        "ren",
+        "relative",
+        "raw"
+      ],
+      "keys": 128,
+      "max": 1,
+      "ambiguous": 0,
+      "uniquePhysical": 128
+    }
+  ],
+  "min": [
+    [
+      "open",
+      "skyBing",
+      "raw"
+    ],
+    [
+      "open",
+      "ren",
+      "raw"
+    ],
+    [
+      "open",
+      "relative",
+      "raw"
+    ],
+    [
+      "skyBing",
+      "relative",
+      "raw"
+    ],
+    [
+      "ren",
+      "relative",
+      "raw"
+    ]
+  ],
+  "actual": [
+    {
+      "s": 0,
+      "g": 2,
+      "mode": "outer",
+      "relative": 2,
+      "raw": 3,
+      "open": 8,
+      "skyBing": 8,
+      "earthBing": 8,
+      "ren": 8
+    },
+    {
+      "s": 0,
+      "g": 2,
+      "mode": "centerHosted",
+      "relative": 2,
+      "raw": 5,
+      "open": 8,
+      "skyBing": 8,
+      "earthBing": 8,
+      "ren": 8
+    }
+  ],
+  "raw3": [
+    {
+      "s": 0,
+      "g": 2,
+      "mode": "outer",
+      "relative": 2,
+      "raw": 3,
+      "open": 8,
+      "skyBing": 8,
+      "earthBing": 8,
+      "ren": 8
+    }
+  ],
+  "interventions": [
+    {
+      "s": 0,
+      "g": 0,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 0,
+      "g": 1,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 0,
+      "g": 2,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 0,
+      "g": 3,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 0,
+      "g": 4,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 0,
+      "g": 5,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 0,
+      "g": 6,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 0,
+      "g": 7,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 1,
+      "g": 0,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 1,
+      "g": 1,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 1,
+      "g": 2,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 1,
+      "g": 3,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 1,
+      "g": 4,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 1,
+      "g": 5,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 1,
+      "g": 6,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 1,
+      "g": 7,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 2,
+      "g": 0,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 2,
+      "g": 1,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 2,
+      "g": 2,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 2,
+      "g": 3,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 2,
+      "g": 4,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 2,
+      "g": 5,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 2,
+      "g": 6,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 2,
+      "g": 7,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 3,
+      "g": 0,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 3,
+      "g": 1,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 3,
+      "g": 2,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 3,
+      "g": 3,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 3,
+      "g": 4,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 3,
+      "g": 5,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 3,
+      "g": 6,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 3,
+      "g": 7,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 4,
+      "g": 0,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 4,
+      "g": 1,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 4,
+      "g": 2,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 4,
+      "g": 3,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 4,
+      "g": 4,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 4,
+      "g": 5,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 4,
+      "g": 6,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 4,
+      "g": 7,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 5,
+      "g": 0,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 5,
+      "g": 1,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 5,
+      "g": 2,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 5,
+      "g": 3,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 5,
+      "g": 4,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 5,
+      "g": 5,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 5,
+      "g": 6,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 5,
+      "g": 7,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 6,
+      "g": 0,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 6,
+      "g": 1,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 6,
+      "g": 2,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 6,
+      "g": 3,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 6,
+      "g": 4,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 6,
+      "g": 5,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 6,
+      "g": 6,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 6,
+      "g": 7,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 7,
+      "g": 0,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 7,
+      "g": 1,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 7,
+      "g": 2,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 7,
+      "g": 3,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 7,
+      "g": 4,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 7,
+      "g": 5,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 7,
+      "g": 6,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    },
+    {
+      "s": 7,
+      "g": 7,
+      "commonRelativeUnchanged": true,
+      "starOnlyChanges": true,
+      "gateOnlyChanges": true
+    }
+  ],
+  "assertions": 12
+}
