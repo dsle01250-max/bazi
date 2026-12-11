@@ -1,0 +1,381 @@
+{
+  "dates": [
+    "1987-05-27",
+    "1987-06-26",
+    "1987-07-26",
+    "1987-08-24",
+    "1987-09-23",
+    "1987-10-23"
+  ],
+  "offset": [
+    0,
+    30,
+    60,
+    89,
+    119,
+    149
+  ],
+  "rows": [
+    {
+      "date": "1987-05-27",
+      "day": 0,
+      "label": 5,
+      "leap": false,
+      "labelAddress": "戌",
+      "ordinalAddress": "戌",
+      "clock28Address": "戌",
+      "clock30Address": "戌"
+    },
+    {
+      "date": "1987-06-26",
+      "day": 30,
+      "label": 6,
+      "leap": false,
+      "labelAddress": "酉",
+      "ordinalAddress": "酉",
+      "clock28Address": "酉",
+      "clock30Address": "酉"
+    },
+    {
+      "date": "1987-07-26",
+      "day": 60,
+      "label": 6,
+      "leap": true,
+      "labelAddress": "酉",
+      "ordinalAddress": "申",
+      "clock28Address": "申",
+      "clock30Address": "申"
+    },
+    {
+      "date": "1987-08-24",
+      "day": 89,
+      "label": 7,
+      "leap": false,
+      "labelAddress": "申",
+      "ordinalAddress": "未",
+      "clock28Address": "未",
+      "clock30Address": "申"
+    },
+    {
+      "date": "1987-09-23",
+      "day": 119,
+      "label": 8,
+      "leap": false,
+      "labelAddress": "未",
+      "ordinalAddress": "午",
+      "clock28Address": "午",
+      "clock30Address": "未"
+    },
+    {
+      "date": "1987-10-23",
+      "day": 149,
+      "label": 9,
+      "leap": false,
+      "labelAddress": "午",
+      "ordinalAddress": "巳",
+      "clock28Address": "巳",
+      "clock30Address": "午"
+    }
+  ],
+  "mismatches": {
+    "labelVsOrdinal": 89,
+    "ordinalVs28": 27,
+    "ordinalVs30": 2,
+    "labelVs28": 95,
+    "labelVs30": 87
+  },
+  "gates": [
+    {
+      "h": 28,
+      "observed": [
+        30,
+        60,
+        89,
+        119
+      ],
+      "residual": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "minimaxShift": 4.5,
+      "minimaxError": 2.5
+    },
+    {
+      "h": 30,
+      "observed": [
+        30,
+        60,
+        89,
+        119
+      ],
+      "residual": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "minimaxShift": -0.5,
+      "minimaxError": 0.5
+    },
+    {
+      "h": 28,
+      "observed": [
+        30,
+        89,
+        119,
+        149
+      ],
+      "residual": [
+        2,
+        33,
+        35,
+        37
+      ],
+      "minimaxShift": 19.5,
+      "minimaxError": 17.5
+    },
+    {
+      "h": 30,
+      "observed": [
+        30,
+        89,
+        119,
+        149
+      ],
+      "residual": [
+        0,
+        29,
+        29,
+        29
+      ],
+      "minimaxShift": 14.5,
+      "minimaxError": 14.5
+    }
+  ],
+  "greek": {
+    "monthlyDays": [
+      28,
+      30
+    ],
+    "dailyDays": [
+      2.3333333333333335,
+      2.5
+    ],
+    "twelveMonths": [
+      336,
+      360
+    ],
+    "conditionalYear365Remainder": [
+      29,
+      5
+    ]
+  },
+  "arabic": {
+    "weights": [
+      4,
+      5,
+      3,
+      3,
+      15
+    ],
+    "roles": [
+      "Asc",
+      "Jupiter",
+      "Moon",
+      "Mars",
+      "Sun"
+    ],
+    "ends": [
+      4,
+      9,
+      12,
+      15,
+      30
+    ],
+    "events": [
+      {
+        "arc": 4,
+        "nominalDay": 48,
+        "from": "Asc",
+        "to": "Jupiter",
+        "onEqualMonthBoundary": false,
+        "month": 2,
+        "absoluteLongitude": 204
+      },
+      {
+        "arc": 9,
+        "nominalDay": 108,
+        "from": "Jupiter",
+        "to": "Moon",
+        "onEqualMonthBoundary": false,
+        "month": 4,
+        "absoluteLongitude": 209
+      },
+      {
+        "arc": 12,
+        "nominalDay": 144,
+        "from": "Moon",
+        "to": "Mars",
+        "onEqualMonthBoundary": false,
+        "month": 5,
+        "absoluteLongitude": 212
+      },
+      {
+        "arc": 15,
+        "nominalDay": 180,
+        "from": "Mars",
+        "to": "Sun",
+        "onEqualMonthBoundary": true,
+        "month": 7,
+        "absoluteLongitude": 215
+      }
+    ],
+    "months": [
+      {
+        "month": 1,
+        "arc": [
+          0,
+          2.5
+        ],
+        "roles": [
+          "Asc"
+        ]
+      },
+      {
+        "month": 2,
+        "arc": [
+          2.5,
+          5
+        ],
+        "roles": [
+          "Asc",
+          "Jupiter"
+        ]
+      },
+      {
+        "month": 3,
+        "arc": [
+          5,
+          7.5
+        ],
+        "roles": [
+          "Jupiter"
+        ]
+      },
+      {
+        "month": 4,
+        "arc": [
+          7.5,
+          10
+        ],
+        "roles": [
+          "Jupiter",
+          "Moon"
+        ]
+      },
+      {
+        "month": 5,
+        "arc": [
+          10,
+          12.5
+        ],
+        "roles": [
+          "Moon",
+          "Mars"
+        ]
+      },
+      {
+        "month": 6,
+        "arc": [
+          12.5,
+          15
+        ],
+        "roles": [
+          "Mars"
+        ]
+      },
+      {
+        "month": 7,
+        "arc": [
+          15,
+          17.5
+        ],
+        "roles": [
+          "Sun"
+        ]
+      },
+      {
+        "month": 8,
+        "arc": [
+          17.5,
+          20
+        ],
+        "roles": [
+          "Sun"
+        ]
+      },
+      {
+        "month": 9,
+        "arc": [
+          20,
+          22.5
+        ],
+        "roles": [
+          "Sun"
+        ]
+      },
+      {
+        "month": 10,
+        "arc": [
+          22.5,
+          25
+        ],
+        "roles": [
+          "Sun"
+        ]
+      },
+      {
+        "month": 11,
+        "arc": [
+          25,
+          27.5
+        ],
+        "roles": [
+          "Sun"
+        ]
+      },
+      {
+        "month": 12,
+        "arc": [
+          27.5,
+          30
+        ],
+        "roles": [
+          "Sun"
+        ]
+      }
+    ],
+    "sourceStartLongitude": 200,
+    "endpointLongitude": 230,
+    "editorClaimEndpointLongitude": 215
+  },
+  "checks": {
+    "sourceDates": true,
+    "labelRepeat": true,
+    "ordinalAdvance": true,
+    "ordinaryBeforeLeap": true,
+    "postLeap": true,
+    "greek28Daily": true,
+    "greek30Daily": true,
+    "greekCycles": true,
+    "ordinal28Shift": true,
+    "ordinal30Shift": true,
+    "labelLongGap": true,
+    "arabicCloses": true,
+    "arabicPrefix": true,
+    "arabicIntersection": true,
+    "arabicMixed": true
+  }
+}
