@@ -1,0 +1,19 @@
+import {readFileSync} from 'node:fs';
+const prior=JSON.parse(readFileSync("研究整理/独立重建/原始结果/IR028_regulus_latitude.json","utf8"));
+const R=Math.PI/180,D=1/R,eps=prior.eps;
+const s=x=>Math.sin(x*R),c=x=>Math.cos(x*R),asin=x=>Math.asin(x)*D,wrap=x=>(x%360+360)%360,delta=(a,b)=>wrap(a-b+180)-180;
+function eq(l,b){return [wrap(Math.atan2(c(b)*s(l)*c(eps)-s(b)*s(eps),c(b)*c(l))*D),asin(c(b)*s(l)*s(eps)+s(b)*c(eps))]}
+function ad(d,p){let x=Math.tan(d*R)*Math.tan(p*R);if(Math.abs(x)>=1)throw Error("no ordinary rising");return asin(x)}
+function oa(l,b,p){const [a,d]=eq(l,b);return wrap(a-ad(d,p))}
+function inv(q,p){let lo=0,hi=360;for(let i=0;i<55;i++){const m=(lo+hi)/2;if(oa(m,0,p)<q)lo=m;else hi=m}return (lo+hi)/2}
+const base=[1670,1795,1935,1935,1795,1670,1670,1795,1935,1935,1795,1670];
+function nativeTable(p){let C=0;return base.map((x,i)=>{let next=ad(eq((i+1)*30,0)[1],p)*60,v=x-(next-C);C=next;return v})}
+function nativeOA(l,p){l=wrap(l);const i=Math.floor(l/30),table=nativeTable(p);return (table.slice(0,i).reduce((a,b)=>a+b,0)+table[i]*(l%30)/30)/60}
+function altitude(l,b,p,theta){const [a,d]=eq(l,b);return asin(s(p)*s(d)+c(p)*c(d)*c(theta-a))}
+const [l,b]=prior.rows[0].s,sun=158,limit=14,[alpha,dec]=eq(l,b);
+const rows=[0,24,40,55].map(p=>{const q=oa(l,b,p),theta=wrap(q-90),exact=inv(q,p),A=-b*asin(s(eps)*c(l))/60,K=-b*Math.tan(p*R),approx=l+A+K,sep=delta(oa(sun,0,p),q),raw=delta(oa(sun,0,p),oa(l,0,p)),native=delta(nativeOA(sun,p),nativeOA(approx,p));const culminant=inv(alpha,0),Hstar=90+ad(dec,p),Hc=90+ad(eq(culminant,0)[1],p),q1=wrap(oa(culminant,0,p)-(Hstar-Hc)),q2=wrap(alpha+90-Hstar),setOpp=inv(wrap(q1+2*Hstar),p),set=wrap(setOpp+180);return {p,l,b,sun,theta,q,exact,approx,altitudeStar:altitude(l,b,p,theta),altitudeExact:altitude(exact,0,p,theta),altitudeApprox:altitude(approx,0,p,theta),exactSep:sep,uncorrectedSep:raw,nativeSep:native,exactVisible:sep>=limit,nativeVisible:native>=limit,rawVisible:raw>=limit,tableSum:nativeTable(p).reduce((a,b)=>a+b,0),signDurationFirst:nativeTable(p)[0]/15,signDurationCancer:nativeTable(p)[3]/15,battani:{culminant,Hstar,Hc,q1,q2,set,altitudeSet:altitude(set,0,p,wrap(alpha+Hstar))}}});
+const measurement=[-45,45].map(H=>{let p=40,theta=wrap(alpha+H),h=altitude(l,b,p,theta),hmax=90-Math.abs(p-dec),Hstar=90+ad(dec,p),v=(1-c(Hstar))*(1-s(h)/s(hmax)),recoveredH=Math.acos(1-v)*D,elapsed=Hstar+Math.sign(H)*recoveredH,asc=inv(wrap(oa(l,b,p)+elapsed),p),target=inv(wrap(theta+90),p);return{H,p,h,hmax,Hstar,recoveredH,elapsed,asc,target,error:delta(asc,target)}});
+const checks={horizon:rows.every(x=>Math.abs(x.altitudeStar)<1e-8&&Math.abs(x.altitudeExact)<1e-8),sum:rows.every(x=>Math.abs(x.tableSum-21600)<1e-8),zeroBeta:rows.every(x=>Math.abs(inv(oa(l,0,x.p),x.p)-l)<1e-8),varyingRise:Math.abs(rows[0].exact-rows[3].exact)>0.2,notExact:rows.some(x=>Math.abs(x.altitudeApprox)>0.005),limitCross:rows.some(x=>x.exactVisible)&&rows.some(x=>!x.exactVisible),noOrdinaryRise:(()=>{try{ad(60,55);return false}catch{return true}})(),battaniTwoMethods:rows.every(x=>Math.abs(delta(x.battani.q1,x.q))<1e-10&&Math.abs(delta(x.battani.q2,x.q))<1e-10),battaniSetting:rows.every(x=>Math.abs(x.battani.altitudeSet)<1e-8),battaniMeasurement:measurement.every(x=>Math.abs(x.error)<1e-9&&Math.abs(x.recoveredH-Math.abs(x.H))<1e-9),eastWestAmbiguity:Math.abs(measurement[0].h-measurement[1].h)<1e-10&&Math.abs(delta(measurement[0].asc,measurement[1].asc))>30};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify(checks));
+const result={scope:"IR028 archived conditional star; synthetic Sun longitude and latitude interventions; exact geometry and continuous Battani endpoint vs Indian horizon approximation plus III sign durations; not original dated observations",eps,limit,rows,measurement,checks};
+console.log(JSON.stringify(result,null,2));
