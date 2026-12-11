@@ -1,0 +1,304 @@
+{
+  "scope": "IR059 frozen producer, 19 years 443–461; civil-day versus instantaneous assignment; correction changes label only, not month mapping; notes separate; no short day",
+  "leap": [
+    {
+      "y": 445,
+      "formula": 5,
+      "civil": 5,
+      "instant": 6
+    },
+    {
+      "y": 448,
+      "formula": 1,
+      "civil": 2,
+      "instant": 2
+    },
+    {
+      "y": 450,
+      "formula": 10,
+      "civil": 10,
+      "instant": 11
+    },
+    {
+      "y": 453,
+      "formula": 6,
+      "civil": 6,
+      "instant": 7
+    },
+    {
+      "y": 456,
+      "formula": 3,
+      "civil": 3,
+      "instant": 4
+    },
+    {
+      "y": 458,
+      "formula": 12,
+      "civil": 12,
+      "instant": 12
+    },
+    {
+      "y": 461,
+      "formula": 8,
+      "civil": 9,
+      "instant": 9
+    }
+  ],
+  "boundary": [
+    {
+      "y": 445,
+      "leapCivil": 5,
+      "leapInstant": 6,
+      "moonDay": 85254,
+      "qiDay": 85254,
+      "qiMinusMoonMinutes": -186.50895856662933
+    },
+    {
+      "y": 450,
+      "leapCivil": 10,
+      "leapInstant": 11,
+      "moonDay": 87233,
+      "qiDay": 87233,
+      "qiMinusMoonMinutes": -373.01791713325866
+    },
+    {
+      "y": 453,
+      "leapCivil": 6,
+      "leapInstant": 7,
+      "moonDay": 88207,
+      "qiDay": 88207,
+      "qiMinusMoonMinutes": -1119.053751399776
+    },
+    {
+      "y": 456,
+      "leapCivil": 3,
+      "leapInstant": 4,
+      "moonDay": 89211,
+      "qiDay": 89211,
+      "qiMinusMoonMinutes": -559.526875699888
+    }
+  ],
+  "obs": [
+    {
+      "y": 453,
+      "m": 7,
+      "raw": "辛丑",
+      "type": "eclipse",
+      "civil": {
+        "ordinal": 8,
+        "month": 7,
+        "leap": false,
+        "qi": [
+          7
+        ],
+        "mean": "辛丑",
+        "corrected": "辛丑",
+        "node": 930,
+        "gate": true,
+        "shift": 0,
+        "small": 645,
+        "anomalyDay": 27
+      },
+      "instant": {
+        "ordinal": 7,
+        "month": 7,
+        "leap": false,
+        "qi": [
+          7
+        ],
+        "mean": "壬申",
+        "corrected": "壬申",
+        "node": 770,
+        "gate": false,
+        "shift": 0,
+        "small": 246,
+        "anomalyDay": 25
+      },
+      "meanRaw": true,
+      "correctedRaw": true,
+      "meanNote": null,
+      "correctedNote": null
+    },
+    {
+      "y": 454,
+      "m": 7,
+      "raw": "丙戌",
+      "note": "丙申",
+      "parallel": "丙申",
+      "type": "eclipse",
+      "civil": {
+        "ordinal": 7,
+        "month": 7,
+        "leap": false,
+        "qi": [
+          7
+        ],
+        "mean": "丙申",
+        "corrected": "丙申",
+        "node": 33,
+        "gate": true,
+        "shift": 0,
+        "small": 169,
+        "anomalyDay": 23
+      },
+      "instant": {
+        "ordinal": 7,
+        "month": 7,
+        "leap": false,
+        "qi": [
+          7
+        ],
+        "mean": "丙申",
+        "corrected": "丙申",
+        "node": 33,
+        "gate": true,
+        "shift": 0,
+        "small": 169,
+        "anomalyDay": 23
+      },
+      "meanRaw": false,
+      "correctedRaw": false,
+      "meanNote": true,
+      "correctedNote": true
+    },
+    {
+      "y": 461,
+      "m": 9,
+      "raw": "甲寅",
+      "parallel": "甲寅",
+      "type": "eclipse",
+      "civil": {
+        "ordinal": 9,
+        "month": 9,
+        "leap": false,
+        "qi": [
+          9
+        ],
+        "mean": "甲寅",
+        "corrected": "甲寅",
+        "node": 28,
+        "gate": true,
+        "shift": 0,
+        "small": 689,
+        "anomalyDay": 4
+      },
+      "instant": {
+        "ordinal": 9,
+        "month": 9,
+        "leap": false,
+        "qi": [
+          9
+        ],
+        "mean": "甲寅",
+        "corrected": "甲寅",
+        "node": 28,
+        "gate": true,
+        "shift": 0,
+        "small": 689,
+        "anomalyDay": 4
+      },
+      "meanRaw": true,
+      "correctedRaw": true,
+      "meanNote": null,
+      "correctedNote": null
+    },
+    {
+      "y": 452,
+      "m": 11,
+      "raw": "己卯",
+      "note": "丙子",
+      "type": "solar colour; note suspects extra 朔",
+      "civil": {
+        "ordinal": 11,
+        "month": 11,
+        "leap": false,
+        "qi": [
+          11
+        ],
+        "mean": "丙子",
+        "corrected": "乙亥",
+        "node": 429,
+        "gate": false,
+        "shift": -1,
+        "small": 62,
+        "anomalyDay": 9
+      },
+      "instant": {
+        "ordinal": 11,
+        "month": 11,
+        "leap": false,
+        "qi": [
+          11
+        ],
+        "mean": "丙子",
+        "corrected": "乙亥",
+        "node": 429,
+        "gate": false,
+        "shift": -1,
+        "small": 62,
+        "anomalyDay": 9
+      },
+      "meanRaw": false,
+      "correctedRaw": false,
+      "meanNote": true,
+      "correctedNote": false
+    },
+    {
+      "y": 454,
+      "m": 1,
+      "raw": "己亥",
+      "type": "civil inaugural day; Song shu 6 L162",
+      "civil": {
+        "ordinal": 1,
+        "month": 1,
+        "leap": false,
+        "qi": [
+          1
+        ],
+        "mean": "己亥",
+        "corrected": "戊戌",
+        "node": 12,
+        "gate": true,
+        "shift": -1,
+        "small": 31,
+        "anomalyDay": 11
+      },
+      "instant": {
+        "ordinal": 1,
+        "month": 1,
+        "leap": false,
+        "qi": [
+          1
+        ],
+        "mean": "己亥",
+        "corrected": "戊戌",
+        "node": 12,
+        "gate": true,
+        "shift": -1,
+        "small": 31,
+        "anomalyDay": 11
+      },
+      "meanRaw": true,
+      "correctedRaw": false,
+      "meanNote": null,
+      "correctedNote": null
+    }
+  ],
+  "checks": {
+    "yearClosure": true,
+    "monthClosure": true,
+    "civilAllMonths": true,
+    "instantAllMonths": true,
+    "civilFormula": false,
+    "instantFormula": false,
+    "rawMeanAll": false,
+    "rawCorrectedAll": false,
+    "noteMeanAll": true,
+    "noteCorrectedAll": false,
+    "civil448Leap2": true,
+    "civil461Leap9": true,
+    "allEclipseGates": true,
+    "civil453Discriminates": true,
+    "raw454InauguralDiscriminates": true
+  }
+}
