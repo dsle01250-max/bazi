@@ -1,0 +1,5 @@
+// Conditional constructed pair, not actual ephemerides or divination.
+import fs from 'node:fs';
+const input=JSON.parse(fs.readFileSync('实验/历推GZ285_实际输出_chatgpt.json','utf8'));
+const run=(input)=>{const names=["日","月","水","金","火","木","土"],D=["火","金","水","月","日","水","金","火","木","土","土","木"],branches="子丑寅卯辰巳午未申酉戌亥",m=x=>(x%12+12)%12;const rows=[5,2].map(s=>{const signs=input.raw[0].map(x=>x[0]);signs[5]=s;const b=m(10-s),h=m(2-b),edges=signs.map((v,i)=>[names[i],D[v]]);return {signs,b,branch:branches[b],h,house:h===9?"官禄":h===6?"疾厄/八煞":null,edges}});const equal=JSON.stringify(rows[0].edges)===JSON.stringify(rows[1].edges);const waterRoles=["命母","命度","官星"];const zheng={earthBranch:11,fireBranch:7,earthHost:"木",fireHost:"月",relationChain:["木","火","土"],direct:"木克土",mediated:["木生火","火生土"]};if(!equal||rows[0].b!==5||rows[1].b!==8||rows[0].h!==9||rows[1].h!==6||rows.some(r=>r.edges[5][1]!=="水")||waterRoles.length!==3)throw Error("check");return {rows,equal,waterRoles,zheng}};
+console.log(JSON.stringify(run(input),null,2));
