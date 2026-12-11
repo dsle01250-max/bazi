@@ -1,0 +1,116 @@
+{
+  "scope": "historical source arithmetic + conditional geometry + synthetic common-time test, not a recovered historical chart",
+  "version": "2.10.03",
+  "india": {
+    "solar_arc_deg": 29.368333333333332,
+    "solar_gate_deg": 128.98472222222222,
+    "civil_print_days": 29.79722222222222,
+    "civil_from_year_days": 29.797335341435186,
+    "week_total_pala": 129206,
+    "weekday_mod7": 0
+  },
+  "umar": {
+    "mean_speed_deg_day": 0.9855555555555555,
+    "year_from_speed_days": 365.2762119503946,
+    "year_minus_indian_civil_days": 0.0174619503945885,
+    "gaps_print": [
+      19,
+      9,
+      4,
+      8,
+      13,
+      3
+    ],
+    "gaps_edited": [
+      19,
+      9,
+      4,
+      8,
+      12,
+      3
+    ],
+    "printed_total_days": 56,
+    "edited_total_days": 55,
+    "span_degrees": 55,
+    "first_19_mean_days": 19.27846674182638,
+    "greater_gaps": [
+      4,
+      5,
+      3,
+      3
+    ],
+    "greater_print_days": [
+      48,
+      60,
+      36,
+      36
+    ],
+    "greater_mean_days": [
+      48.70349492671928,
+      60.879368658399095,
+      36.52762119503946,
+      36.52762119503946
+    ]
+  },
+  "greek": {
+    "epsilon_deg": 23.85,
+    "latitude_proxy_deg": 30.34629015557749,
+    "source": [
+      46,
+      58,
+      70,
+      64
+    ],
+    "geometry": [
+      45.09550727191742,
+      57.737629144696434,
+      70.37975101747546,
+      64.05869008108594
+    ],
+    "equator": [
+      57.737629144696434,
+      57.737629144696434,
+      57.737629144696434,
+      57.737629144696434
+    ]
+  },
+  "clock_test": [
+    {
+      "start": "IR038_time_proxy",
+      "ut_jd": 2323163.3651708844,
+      "coordinate": "tropical",
+      "sun_deg": 101.29255793684722,
+      "elapsed_days": 30.744493872392923,
+      "minus_printed_civil_hours": 22.734519604096846,
+      "minus_umar_mean_hours": 22.697616184329775
+    },
+    {
+      "start": "IR038_time_proxy",
+      "ut_jd": 2323163.3651708844,
+      "coordinate": "sidereal_Lahiri",
+      "sun_deg": 82.34619998158833,
+      "elapsed_days": 30.746039626654238,
+      "minus_printed_civil_hours": 22.771617706368403,
+      "minus_umar_mean_hours": 22.73471428660133
+    },
+    {
+      "start": "opposite_solar_phase_control",
+      "ut_jd": 2323345.6952969376,
+      "coordinate": "tropical",
+      "sun_deg": 281.2997896427059,
+      "elapsed_days": 28.866513861343265,
+      "minus_printed_civil_hours": -22.337000661094947,
+      "minus_umar_mean_hours": -22.37390408086202
+    },
+    {
+      "start": "opposite_solar_phase_control",
+      "ut_jd": 2323345.6952969376,
+      "coordinate": "sidereal_Lahiri",
+      "sun_deg": 262.34619998112044,
+      "elapsed_days": 28.86788161471486,
+      "minus_printed_civil_hours": -22.304174580176635,
+      "minus_umar_mean_hours": -22.341077999943707
+    }
+  ],
+  "assertions": 10
+}
