@@ -1,0 +1,97 @@
+{
+  "scope": "Electronic historical text local arithmetic only, not reconstructed upstream tables or measured eclipse. s converts sexagesimal degrees/time; rate computed degrees/day via angle arcsec/time seconds*24. Moon interpolation fraction not independently recovered. Volume65 second sum 1-second difference preserved. Volume66 search excerpt; radius for 1631 inferred only from Beijing printed margin and reused as a conditional constant-radius negative control in Hangzhou; actual local apparent radii or two-dimensional geometry unknown. OCR on alternate PDF not used as primary reading; no visual verification. General table exact sign curve remains unavailable.",
+  "sun": {
+    "table": 5856,
+    "step": 76,
+    "fraction": 0.5133333333333333,
+    "printed": 5817,
+    "exact": 5816.986666666667,
+    "rounded": 5817
+  },
+  "moon": {
+    "table": 6907,
+    "step": 298,
+    "printed": 6680
+  },
+  "angle1": 12497,
+  "angle2": 11356,
+  "mean": 49416,
+  "t1": 74018,
+  "t2": 71790,
+  "steps": [
+    {
+      "angle": 12497,
+      "correction": 24602,
+      "rate": 12.191203967157142
+    },
+    {
+      "angle": 11356,
+      "correction": 22374,
+      "rate": 12.18128184499866
+    }
+  ],
+  "secondText": 22375,
+  "secDiff": -1,
+  "observedSecant": -0.09056174294772783,
+  "eclipses": [
+    {
+      "year": 1629,
+      "place": "顺天",
+      "beta": -529,
+      "parallax": 1060,
+      "printed": 1589,
+      "radius": 1924,
+      "printedMargin": 335,
+      "apparent": -1589,
+      "margin": 335
+    },
+    {
+      "year": 1629,
+      "place": "杭州",
+      "beta": -529,
+      "parallax": 429,
+      "printed": 958,
+      "radius": 1924,
+      "apparent": -958,
+      "margin": 966
+    },
+    {
+      "year": 1631,
+      "place": "顺天",
+      "beta": 4522,
+      "parallax": 2880,
+      "printed": 1642,
+      "radius": 1958,
+      "printedMargin": 316,
+      "apparent": 1642,
+      "margin": 316
+    },
+    {
+      "year": 1631,
+      "place": "杭州",
+      "beta": 4522,
+      "parallax": 2640,
+      "printed": 1882,
+      "radius": 1958,
+      "textSaysNoEclipse": true,
+      "apparent": 1882,
+      "margin": 76
+    }
+  ],
+  "oldTime": 72840,
+  "moonTime": 72240,
+  "checks": {
+    "solar": true,
+    "moonDifference": true,
+    "firstAngle": true,
+    "firstTime": true,
+    "secondAngle": true,
+    "secondDiscrepancy": true,
+    "iteration": true,
+    "rates": true,
+    "localRows": true,
+    "printedMargins": true,
+    "conflict": true,
+    "notObservation": true
+  }
+}
