@@ -1,0 +1,203 @@
+{
+  "scope": "IR001–009 stored source replay in V8 with simulated imports/filesystem, not native Node CLI or historical independent validation",
+  "fixedBase": "4d5972d071e4dee3000b7ffe579e1db13202bcc4",
+  "head": "fc32c261d9128a5b9789000851e4851808858ddf",
+  "originalBranchObserved": "e8e8d74e2e7623cb2c1af9279f73b6c9538f9300",
+  "replay": [
+    {
+      "id": "IR001",
+      "source": "研究整理/独立重建/实验/IR001_1018_inverse.mjs",
+      "sourceBlob": "038be69eb1a29b5d99566fc7c6c312444c56b5a3",
+      "output": "研究整理/独立重建/原始结果/IR001_1018_inverse.json",
+      "outputBlob": "a5f81e05098c0fff459f3f9a09ca722ff3ac5ee4",
+      "extraArchiveMetadata": [],
+      "differences": [],
+      "checks": 12,
+      "pass": true
+    },
+    {
+      "id": "IR002",
+      "source": "研究整理/独立重建/实验/IR002_P4071_observability.mjs",
+      "sourceBlob": "f78bfb2e7fa55e2c3ce735934a73d573ebcb90a9",
+      "output": "研究整理/独立重建/原始结果/IR002_P4071_observability.json",
+      "outputBlob": "5d564cf40c6ef28998f222fe7eb6a7a7457f56e7",
+      "extraArchiveMetadata": [
+        "source"
+      ],
+      "differences": [],
+      "checks": 10,
+      "pass": true
+    },
+    {
+      "id": "IR003",
+      "source": "研究整理/独立重建/实验/IR003_tenei_cross_case.mjs",
+      "sourceBlob": "33016d1a578732bcf9d45eaf4ec3a09600fc559c",
+      "output": "研究整理/独立重建/原始结果/IR003_tenei_cross_case.json",
+      "outputBlob": "97a1a2cbb7793ae329b8397b5af39fa40a1d4690",
+      "extraArchiveMetadata": [
+        "sources"
+      ],
+      "differences": [],
+      "checks": 7,
+      "pass": true
+    },
+    {
+      "id": "IR004",
+      "source": "研究整理/独立重建/实验/IR004_observation_cost.mjs",
+      "sourceBlob": "a7d6e77cb275e0cbaae37b5572e7b23a7d3dc972",
+      "output": "研究整理/独立重建/原始结果/IR004_observation_cost.json",
+      "outputBlob": "76d1f1d08d4549b507b1465c67f70288b91cb5ea",
+      "extraArchiveMetadata": [],
+      "differences": [],
+      "checks": 9,
+      "pass": true
+    },
+    {
+      "id": "IR005",
+      "source": "研究整理/独立重建/实验/IR005_plate_state.mjs",
+      "sourceBlob": "63ed24789a5bf0d6aeaf3c75b11a386dfe0cd9f2",
+      "output": "研究整理/独立重建/原始结果/IR005_plate_state.json",
+      "outputBlob": "576c5db50e1153c49d863f55028d947cd7265b08",
+      "extraArchiveMetadata": [
+        "source"
+      ],
+      "differences": [],
+      "checks": 12,
+      "pass": true
+    },
+    {
+      "id": "IR006",
+      "source": "研究整理/独立重建/实验/IR006_eclipse_native.mjs",
+      "sourceBlob": "1ab82d0ebf97116a6c91116ab9a1fdec704e43b1",
+      "output": "研究整理/独立重建/原始结果/IR006_eclipse_native.json",
+      "outputBlob": "d709de0cba831a61410335595695bbf94fe637ac",
+      "extraArchiveMetadata": [
+        "sources"
+      ],
+      "differences": [],
+      "checks": 19,
+      "pass": true
+    },
+    {
+      "id": "IR007",
+      "source": "研究整理/独立重建/实验/IR007_solar_lunar_core.mjs",
+      "sourceBlob": "9f3e2ae235b15c8beb93a325459299d2cc99b8b4",
+      "output": "研究整理/独立重建/原始结果/IR007_solar_lunar_core.json",
+      "outputBlob": "2c01cc03fd66ad4959e0d6e96132db576902e3fa",
+      "extraArchiveMetadata": [],
+      "differences": [],
+      "checks": 30,
+      "pass": true
+    },
+    {
+      "id": "IR008",
+      "source": "研究整理/独立重建/实验/IR008_calendar_role_interface.mjs",
+      "sourceBlob": "f6e4883ba6afd35d79042261eca737b37e37cd83",
+      "output": "研究整理/独立重建/原始结果/IR008_calendar_role_interface.json",
+      "outputBlob": "87ea5d7123cf08a011a4dcd29833f04f5fcb8155",
+      "extraArchiveMetadata": [
+        "sources"
+      ],
+      "differences": [],
+      "checks": 10,
+      "pass": true
+    },
+    {
+      "id": "IR009",
+      "source": "研究整理/独立重建/实验/IR009_cross_role_boundary.mjs",
+      "sourceBlob": "5361826db4a4029164aef9e6e7e235b43389fde5",
+      "output": "研究整理/独立重建/原始结果/IR009_cross_role_boundary.json",
+      "outputBlob": "a71f1dbbce08c0447a8fb8cf06f06b75c47ab95b",
+      "extraArchiveMetadata": [
+        "sources"
+      ],
+      "differences": [],
+      "checks": 10,
+      "pass": true
+    }
+  ],
+  "baseComparison": [
+    {
+      "path": "原始证据/GZ1146_P4071共同输入命宫下游三方主与行年联合辨识实际输出_chatgpt.json",
+      "base": "6c4a27e4d9a6f3b2a4cf06292aa69504624002dc",
+      "current": "6c4a27e4d9a6f3b2a4cf06292aa69504624002dc",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ1162_七元日宿独立历日锚与P4071双积日职责负控输入_chatgpt.json",
+      "base": "0f7e7c76ee01f5ce01af8822b79d1dd9d2c3e55b",
+      "current": "0f7e7c76ee01f5ce01af8822b79d1dd9d2c3e55b",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ1024_敦煌P4071整宿取宫与宿曜宫足末端选择及角色留出实际输出_chatgpt.json",
+      "base": "575619b3ee81e15ac0c66e01243246f8dbd89b66",
+      "current": "575619b3ee81e15ac0c66e01243246f8dbd89b66",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ802_景祐三层式盘附录年代与丙寅日双盘复装及神盘反向实际输出_chatgpt.json",
+      "base": "6810205a2330041d55297b37b3170c334e9fce82",
+      "current": "6810205a2330041d55297b37b3170c334e9fce82",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ1144_丁卯距算至月食五限与日出入原生复装输入_chatgpt.json",
+      "base": "a7610cea6198ae9449c3580dd8d7845578083192",
+      "current": "a7610cea6198ae9449c3580dd8d7845578083192",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ940_功侔具名历日与纳音交叉作用域实际输出_chatgpt.json",
+      "base": "fdd1e1a01d4a1457a3ba9d2443697203c75aa915",
+      "current": "fdd1e1a01d4a1457a3ba9d2443697203c75aa915",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ614_五方配筹与纳音实际输出_chatgpt.json",
+      "base": "ea95ad835be007251c87da2ddea02c43813ae4d8",
+      "current": "ea95ad835be007251c87da2ddea02c43813ae4d8",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ593_早期时干与禄命反演实际输出_chatgpt.json",
+      "base": "9cda6ef58813ce88be60c79908caf5c6e3ebec72",
+      "current": "9cda6ef58813ce88be60c79908caf5c6e3ebec72",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ1044_五曜界限主客与七曜时权递归移植及联合取址实际输出_chatgpt.json",
+      "base": "5c9c07aeefbd8be66e8c5f3588404baa751d6bc6",
+      "current": "5c9c07aeefbd8be66e8c5f3588404baa751d6bc6",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ1077_印度九分三分主客移植与循环起相及升度权重实际输出_chatgpt.json",
+      "base": "e5bc04183f0707776b91efdb4cf6cf5d6b1f23fe",
+      "current": "e5bc04183f0707776b91efdb4cf6cf5d6b1f23fe",
+      "identical": true
+    },
+    {
+      "path": "原始证据/GZ1045_五行体杂方位杂类型地址与五曜循环门控反证实际输出_chatgpt.json",
+      "base": "e887234bf5a613edfbd5379581452b70c46013ad",
+      "current": "e887234bf5a613edfbd5379581452b70c46013ad",
+      "identical": true
+    },
+    {
+      "path": "实验/GZ1144_丁卯距算至月食五限与日出入原生复装_chatgpt.mjs",
+      "base": "c7dd32a1b5a7fca662637d49066a3be53b131433",
+      "current": "c7dd32a1b5a7fca662637d49066a3be53b131433",
+      "identical": true
+    }
+  ],
+  "freshIR006FeedsIR007": true,
+  "priorPushCI": [],
+  "failedAttempt": "single batch exceeded tool-call limit; split into 5+4 replays and separate 12-source comparison, all completed",
+  "notRun": [
+    "native Node CLI",
+    "full repository semantic audit",
+    "new independent historical observation",
+    "new ephemeris",
+    "original manuscript image verification"
+  ]
+}
