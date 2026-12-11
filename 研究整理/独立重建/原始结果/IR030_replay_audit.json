@@ -1,0 +1,107 @@
+{
+  "fixedRef": "1e4e0275c3b0727c995f4d636643b189a8c0801d",
+  "baseline": "4d5972d071e4dee3000b7ffe579e1db13202bcc4",
+  "jsMode": "V8 Function execution using pinned remote source and dependencies; no Node CLI",
+  "js": [
+    {
+      "id": "IR021",
+      "assertions": 13,
+      "exactLeaves": 223,
+      "sourceBlob": "3712102cde77e8c78a77b50a1ae5e67227a56ab7",
+      "storedBlob": "26368409a005a9de642886456d9d59ddeace89b4",
+      "sourcesMetadataOnlyDifference": true
+    },
+    {
+      "id": "IR022",
+      "assertions": 13,
+      "exactLeaves": 196,
+      "sourceBlob": "461151a11883a699e253fce28d833eaf6c65d2e9",
+      "storedBlob": "faa9422ca591aa82966d4003b5ceff9b12ea4eec",
+      "sourcesMetadataOnlyDifference": true
+    },
+    {
+      "id": "IR023",
+      "assertions": 12,
+      "exactLeaves": 241,
+      "sourceBlob": "bab18281324a976d6e052bf9974672247237972f",
+      "storedBlob": "0899897f7f3745e034786183b46bda13539c36da",
+      "sourcesMetadataOnlyDifference": true
+    },
+    {
+      "id": "IR024",
+      "assertions": 13,
+      "exactLeaves": 195,
+      "sourceBlob": "4a25482e2e8c54bcf7fc57445916a301a30e3b85",
+      "storedBlob": "1fe0400ba9c6b0482515e8d5fe0a2e966ef3cfca",
+      "sourcesMetadataOnlyDifference": true
+    },
+    {
+      "id": "IR025",
+      "assertions": 11,
+      "exactLeaves": 143,
+      "sourceBlob": "99d75d3eb5fd505f51d62f3c9cb1671ef0571e9c",
+      "storedBlob": "c48844f6333ae3e46b33aa38186f55a138cb7d28",
+      "sourcesMetadataOnlyDifference": false
+    },
+    {
+      "id": "IR028",
+      "assertions": 7,
+      "exactLeaves": 59,
+      "sourceBlob": "59d55cc2cd469c469a4e2fdfd26c4353d52d4ec2",
+      "storedBlob": "7c4f52834b32e498cf7b3b316be796e224547e47",
+      "sourcesMetadataOnlyDifference": false
+    }
+  ],
+  "pythonEnvironment": {
+    "swisseph": "2.10.03",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5"
+  },
+  "python": [
+    {
+      "id": "IR026",
+      "topLevelAssertionExpressions": 5,
+      "gitBlob": "f3f3fa25a2296895b8cd821f523ad8f1ee44bacd",
+      "sourceSHA256": "c0a706c89b2cd6d0f8c8da5f4fabb610e72b426bcd278e1000b445e569b72b1e",
+      "stdoutSHA256": "de0e6b29388a46cf3221bb44da98d52b96ad911fa3137938c472fe0570241eec",
+      "exitCode": 0,
+      "stdoutHashMatchesPrevious": true
+    },
+    {
+      "id": "IR027",
+      "topLevelAssertionExpressions": 5,
+      "gitBlob": "2f8ec46ccbfaac35027c9426180b0b3526265f39",
+      "sourceSHA256": "8d2c0b6258184bd880dc24b103580b55aa50998b096288cd63aa924e8466c685",
+      "stdoutSHA256": "70db021d15480226890c8740013f90da9420a85bbf1e38a903d7a93c74d1735e",
+      "exitCode": 0,
+      "stdoutHashMatchesPrevious": true
+    },
+    {
+      "id": "IR029",
+      "topLevelAssertionExpressions": 7,
+      "gitBlob": "11273da51ca58aaa28bd652f83f77c2e8da833ba",
+      "sourceSHA256": "c03988ab689cb4c648006c76cb6d1a941177ba7abae38bd9c1ad721c0bbe2613",
+      "stdoutSHA256": "81c99e5c8b0da4fad206c67fb440f4e2e49fb9f1c57bb4165ef8a36ac5accb52",
+      "exitCode": 0,
+      "stdoutHashMatchesPrevious": true
+    }
+  ],
+  "baselineDependencies": [
+    "19ccb9dc5dc307ddbbef0ff0b10a63e27b51fe9a",
+    "063be0ae38c25354ba0df27f4ad0abb8b471d6ee",
+    "86e6c2090afa0e832f09f4fba602d502e830344f",
+    "045db70b859eda1f2849f4fd48db3a82f4a5db79",
+    "415b815b44b11a6d998a4e0464c94adc652d8ad9",
+    "ef881fffbac5bc4e922c201a833000b4ecf04781",
+    "6ac9f5e7c8d1b805d013f35d9c3fce0e58b2e1a3",
+    "3e74df0984d518a5fcc6341dee87883f962d294f"
+  ],
+  "limitations": [
+    "no independent Node CLI",
+    "Python stored summary not byte-identical to stdout; stdout hash matched prior record",
+    "no new external source reading or ancient ephemeris producer",
+    "no full-repo CI or CLI",
+    "not a matched parallel old/new method trial"
+  ],
+  "firstBatchFailure": "tool-call limit exceeded; split replay into smaller batches"
+}
