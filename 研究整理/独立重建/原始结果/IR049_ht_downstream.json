@@ -1,0 +1,147 @@
+{
+  "scope": "conditional downstream composition; original track mixes historical initial with HT later",
+  "results": [
+    {
+      "id": "土",
+      "B": 186,
+      "targetFraction": 0.02,
+      "latitudeImpliedByFraction": 185.38,
+      "decoded": {
+        "table": {
+          "values": [
+            -184.529884548492,
+            -182.1520200050548
+          ],
+          "wind": "Sasc",
+          "step": 1,
+          "fraction": 0.04742307908090293,
+          "u": 0.04742307908090293,
+          "marginToStepBoundary": 1.4701154515079908,
+          "trendMargin": 1.188932271718599,
+          "fractionResidual": 0.02742307908090293
+        },
+        "geometry": {
+          "values": [
+            -181.31153280248915,
+            -178.9893401116014
+          ],
+          "wind": "Sasc",
+          "step": 1,
+          "fraction": 0.15124087733905967,
+          "u": 0.15124087733905967,
+          "marginToStepBoundary": 4.68846719751085,
+          "trendMargin": 1.1610963454438803,
+          "fractionResidual": 0.13124087733905968
+        },
+        "HT": {
+          "values": [
+            -176,
+            -174
+          ],
+          "wind": "Sasc",
+          "step": 1,
+          "fraction": 0.32258064516129004,
+          "u": 0.32258064516129004,
+          "marginToStepBoundary": 9.999999999999991,
+          "trendMargin": 1,
+          "fractionResidual": 0.30258064516129
+        },
+        "original": {
+          "values": [
+            -185,
+            -174
+          ],
+          "wind": "Sasc",
+          "step": 1,
+          "fraction": 0.032258064516129004,
+          "u": 0.032258064516129004,
+          "marginToStepBoundary": 0.9999999999999991,
+          "trendMargin": 5.5,
+          "fractionResidual": 0.012258064516129003
+        }
+      },
+      "previousGeometry": [
+        -181.31153280248915,
+        -178.9893401116014
+      ],
+      "replayDelta": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "木",
+      "B": 123,
+      "targetFraction": 0.7,
+      "latitudeImpliedByFraction": 55.35,
+      "decoded": {
+        "table": {
+          "values": [
+            54.440326626792114,
+            58.07609316463357
+          ],
+          "wind": "Nasc",
+          "step": 3,
+          "fraction": 0.6556256891118104,
+          "u": 2.6556256891118104,
+          "marginToStepBoundary": 7.059673373207887,
+          "trendMargin": 1.8178832689207276,
+          "fractionResidual": -0.04437431088818955
+        },
+        "geometry": {
+          "values": [
+            55.660784340121324,
+            58.85637662584392
+          ],
+          "wind": "Nasc",
+          "step": 3,
+          "fraction": 0.7151602117132354,
+          "u": 2.7151602117132354,
+          "marginToStepBoundary": 5.839215659878675,
+          "trendMargin": 1.5977961428612986,
+          "fractionResidual": 0.01516021171323545
+        },
+        "HT": {
+          "values": [
+            55,
+            58
+          ],
+          "wind": "Nasc",
+          "step": 3,
+          "fraction": 0.6829268292682928,
+          "u": 2.682926829268293,
+          "marginToStepBoundary": 6.4999999999999964,
+          "trendMargin": 1.5,
+          "fractionResidual": -0.01707317073170711
+        },
+        "original": {
+          "values": [
+            55,
+            58
+          ],
+          "wind": "Nasc",
+          "step": 3,
+          "fraction": 0.6829268292682928,
+          "u": 2.682926829268293,
+          "marginToStepBoundary": 6.4999999999999964,
+          "trendMargin": 1.5,
+          "fractionResidual": -0.01707317073170711
+        }
+      },
+      "previousGeometry": [
+        55.660784340121324,
+        58.85637662584392
+      ],
+      "replayDelta": [
+        0,
+        0
+      ]
+    }
+  ],
+  "checks": {
+    "bothTableStepMatch": true,
+    "bothTableWindMatch": true,
+    "bothTableFractionCloserThanHT": false,
+    "geometryReplayWithin1e8": true
+  }
+}
