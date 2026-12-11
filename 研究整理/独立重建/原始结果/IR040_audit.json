@@ -1,0 +1,116 @@
+{
+  "head": "e046407c98ead403915b42bfa449f745ef2159ad",
+  "tree": "11786b4bfc7c12afdd56a330faba296fddb84cb2",
+  "treeEntries": 17108,
+  "js": [
+    {
+      "id": "IR032",
+      "leaves": 165,
+      "checks": 8,
+      "sourceBlob": "d3e49d0dfd8b7f25fa61ec166e8f32a7667b3bb2",
+      "resultBlob": "12db57cf7c7219a9403257bd41e4e24ca26750f7",
+      "mismatch": 0
+    },
+    {
+      "id": "IR033",
+      "leaves": 192,
+      "checks": 8,
+      "sourceBlob": "289851001927babb974c396a2df65ef3dc95f220",
+      "resultBlob": "0248ba0ac506857ee25502ecab215d5ab80bd3f2",
+      "mismatch": 0
+    },
+    {
+      "id": "IR034",
+      "leaves": 142,
+      "checks": 11,
+      "sourceBlob": "f33bfea91f0f3acbfecfb6471619dcedb7743010",
+      "resultBlob": "8356efb03ca2d46d643e4c66574df16403c3ef4f",
+      "mismatch": 0
+    },
+    {
+      "id": "IR035",
+      "leaves": 231,
+      "checks": 7,
+      "sourceBlob": "1e7200db1bde099935a99c22c873ff09e6f868aa",
+      "resultBlob": "9f89ca6c0db9bba5aca66f352e692bea2646ad54",
+      "mismatch": 0
+    },
+    {
+      "id": "IR036",
+      "leaves": 181,
+      "checks": 11,
+      "sourceBlob": "cf8901e7c717e1d0bd80d230f8329f600ab9466e",
+      "resultBlob": "3eb4edccab645f7ee009a882be06b90ec4f3789b",
+      "mismatch": 0
+    },
+    {
+      "id": "IR037",
+      "leaves": 334,
+      "checks": 12,
+      "sourceBlob": "457481cacd220bf062bc3f64fa44a68b2d43134f",
+      "resultBlob": "ca302b7c6ee7b4ad3878d97c321e3e476cd16a87",
+      "mismatch": 0
+    }
+  ],
+  "py": [
+    {
+      "id": "IR031",
+      "sourceBlob": "b814e727e1d726027d545520ae91a297de21270c",
+      "sourceSHA256": "10e52fd00e17b4a671b07d9692fad54762c09dbdc5970d0ce4f4d9cbeeb1a716",
+      "stdoutSHA256": "57e09b709b50906fd131f127ddfedfe50ee5133a87b3c65a5d0faf67c53fb430",
+      "resultBlob": "21c550bdb2f9926080ef9d4acb9be6d005282691",
+      "stdoutBlob": "21c550bdb2f9926080ef9d4acb9be6d005282691",
+      "exit": 0,
+      "priorRecordedHashMatches": true
+    },
+    {
+      "id": "IR038",
+      "sourceBlob": "3236633a2b02eb3183ff2a03bfd000996c8f50ab",
+      "sourceSHA256": "a9307db1a7957d082ff8023197256ea5b3573f32b1b6f6334d7f2e6d369fe1df",
+      "stdoutSHA256": "1318d5b22ce834cb60d43032abada911a2bacacd98f5e2da2befd834e62491c8",
+      "resultBlob": "06971e3b10cda2b68517d25de0759d931ddd2315",
+      "stdoutBlob": "7821df1187636f5a91193abb45e7091233e727ef",
+      "exit": 0,
+      "priorRecordedHashMatches": true
+    },
+    {
+      "id": "IR039",
+      "sourceBlob": "d0611b1014d73a460b320553712e0f9c25093c1d",
+      "sourceSHA256": "f07004ca42fcc72b3143f130f74d13e0c1aac07b242577bf05ff1d38e6b52519",
+      "stdoutSHA256": "cfe354d2b6d6f94710f4b013577cc0b5880f2d8b7af12c0df8c0aac0ffc7f80a",
+      "resultBlob": "8fe5bfb9fe4a63903b1097a86db83e6d5e8b42e3",
+      "stdoutBlob": "8fe5bfb9fe4a63903b1097a86db83e6d5e8b42e3",
+      "exit": 0,
+      "priorRecordedHashMatches": true
+    }
+  ],
+  "totals": {
+    "experiments": 9,
+    "jsChecks": 57,
+    "jsLeaves": 1245,
+    "pythonPriorHashesMatched": 3,
+    "pythonByteIdenticalToStoredJSON": 2,
+    "pythonTopLevelAssertSites": 26,
+    "pythonAdditionalFixedPointChecks": 2,
+    "pythonAdditionalRootBracketChecks": 2
+  },
+  "dependencies": [
+    {
+      "id": "IR028_regulus_latitude",
+      "sha": "7c4f52834b32e498cf7b3b316be796e224547e47"
+    },
+    {
+      "id": "GZ1056",
+      "sha": "1d3f22c1cabd4cc27ef81e6301d8c66d3cf2b7f2",
+      "baselineMatch": true
+    }
+  ],
+  "geometryProbe": {
+    "obliquity_pala": 8.4933436552528,
+    "eccentricity_pala": -2.21666666666664,
+    "latitude_pala": -119.97324691607908,
+    "sum_pala": -113.69656992749292,
+    "scaled_arcsec": -112.05428613965137
+  },
+  "scope": "JS V8 with exact fetched dependency injection, not Node CLI; Python exact git source blob verified and run separately in container (Swiss 2.10.03, SciPy 1.17.0); IR038 JSON numeric fields visually compared, 0 versus 0.0; not new source verification or full repository CI."
+}
