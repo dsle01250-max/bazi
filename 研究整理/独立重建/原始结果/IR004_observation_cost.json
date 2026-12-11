@@ -1,0 +1,7823 @@
+{
+  "scope": "conditional interval sets; samples only for query cost; no historical frequencies",
+  "e": 23.4392911,
+  "out": [
+    {
+      "p": 0,
+      "n": 34560,
+      "full": 0,
+      "solar": 896,
+      "clock": 1200,
+      "adaptive": 1648,
+      "thetaOnly": 34560,
+      "coverage": 34560,
+      "queryCost": {
+        "solarFirst": 1.974074074074074,
+        "clockFirst": 1.9652777777777777,
+        "adaptive": 1.9523148148148148
+      },
+      "preferences": {
+        "solar": 24,
+        "clock": 32,
+        "tie": 88
+      },
+      "boundaryDegrees": [
+        270,
+        297.9105497880598,
+        327.8187408337157,
+        0,
+        32.181259166284235,
+        62.089450211940175,
+        90,
+        117.91054978805983,
+        147.8187408337157,
+        180,
+        212.18125916628424,
+        242.08945021194017
+      ],
+      "gaps": [
+        27.910549788059825,
+        29.908191045655883,
+        32.18125916628429,
+        32.181259166284235,
+        29.90819104565594,
+        27.910549788059825,
+        27.910549788059825,
+        29.90819104565594,
+        32.18125916628429,
+        32.18125916628429,
+        29.908191045655883,
+        27.910549788059825
+      ],
+      "precision": [
+        {
+          "halfWidthDegrees": 0.5,
+          "halfWidthSiderealMinutes": 2,
+          "uniquePhaseFraction": 0.9666666666666668
+        },
+        {
+          "halfWidthDegrees": 1,
+          "halfWidthSiderealMinutes": 4,
+          "uniquePhaseFraction": 0.9333333333333335
+        },
+        {
+          "halfWidthDegrees": 1.8,
+          "halfWidthSiderealMinutes": 7.2,
+          "uniquePhaseFraction": 0.88
+        },
+        {
+          "halfWidthDegrees": 3.6,
+          "halfWidthSiderealMinutes": 14.4,
+          "uniquePhaseFraction": 0.7600000000000003
+        },
+        {
+          "halfWidthDegrees": 7.5,
+          "halfWidthSiderealMinutes": 30,
+          "uniquePhaseFraction": 0.5000000000000001
+        },
+        {
+          "halfWidthDegrees": 15,
+          "halfWidthSiderealMinutes": 60,
+          "uniquePhaseFraction": 0.0242362129587142
+        }
+      ],
+      "cells": [
+        {
+          "s": 0,
+          "h": 0,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 1,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 2,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 3,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 4,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 5,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 6,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 7,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 8,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 9,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 10,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 11,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 0,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 1,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 2,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 3,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 4,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 5,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 6,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 7,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 8,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 9,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 10,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 11,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 0,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 1,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 2,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 3,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 4,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 5,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 6,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 7,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 8,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 9,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 10,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 11,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 0,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 1,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 2,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 3,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 4,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 5,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 6,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 7,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 8,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 9,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 10,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 11,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 0,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 1,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 2,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 3,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 4,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 5,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 6,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 7,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 8,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 9,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 10,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 11,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 0,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 1,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 2,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 3,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 4,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 5,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 6,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 7,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 8,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 9,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 10,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 11,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 0,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 1,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 2,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 3,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 4,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 5,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 6,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 7,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 8,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 9,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 10,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 11,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 0,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 1,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 2,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 3,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 4,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 5,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 6,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 7,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 8,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 9,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 10,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 11,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 0,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 1,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 2,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 3,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 4,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 5,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 6,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 7,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 8,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 9,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 10,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 11,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 0,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 1,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 2,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 3,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 4,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 5,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 6,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 7,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 8,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 9,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 10,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 11,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 0,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 1,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 2,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 3,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 4,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 5,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 6,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 7,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 8,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 9,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 10,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 11,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 0,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 1,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 2,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 3,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 4,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 5,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 6,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 7,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 8,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 9,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 10,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 11,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        }
+      ]
+    },
+    {
+      "p": 20,
+      "n": 34560,
+      "full": 0,
+      "solar": 1888,
+      "clock": 1920,
+      "adaptive": 2584,
+      "thetaOnly": 34560,
+      "coverage": 34560,
+      "queryCost": {
+        "solarFirst": 1.9453703703703704,
+        "clockFirst": 1.9444444444444444,
+        "adaptive": 1.9252314814814815
+      },
+      "preferences": {
+        "solar": 48,
+        "clock": 44,
+        "tie": 52
+      },
+      "boundaryDegrees": [
+        270,
+        293.67452799725555,
+        320.14354715162943,
+        350.920752920484,
+        24.50606548419796,
+        57.8534284211359,
+        90,
+        122.14657157886404,
+        155.49393451580193,
+        189.0792470795161,
+        219.8564528483705,
+        246.3254720027444
+      ],
+      "gaps": [
+        23.674527997255552,
+        26.469019154373882,
+        30.777205768854515,
+        33.58531256371401,
+        33.34736293693794,
+        32.1465715788641,
+        32.14657157886404,
+        33.347362936937884,
+        33.58531256371407,
+        30.777205768854515,
+        26.469019154373882,
+        23.674527997255552
+      ],
+      "precision": [
+        {
+          "halfWidthDegrees": 0.5,
+          "halfWidthSiderealMinutes": 2,
+          "uniquePhaseFraction": 0.9666666666666666
+        },
+        {
+          "halfWidthDegrees": 1,
+          "halfWidthSiderealMinutes": 4,
+          "uniquePhaseFraction": 0.9333333333333331
+        },
+        {
+          "halfWidthDegrees": 1.8,
+          "halfWidthSiderealMinutes": 7.2,
+          "uniquePhaseFraction": 0.8799999999999997
+        },
+        {
+          "halfWidthDegrees": 3.6,
+          "halfWidthSiderealMinutes": 14.4,
+          "uniquePhaseFraction": 0.76
+        },
+        {
+          "halfWidthDegrees": 7.5,
+          "halfWidthSiderealMinutes": 30,
+          "uniquePhaseFraction": 0.49999999999999983
+        },
+        {
+          "halfWidthDegrees": 15,
+          "halfWidthSiderealMinutes": 60,
+          "uniquePhaseFraction": 0.05475807137983632
+        }
+      ],
+      "cells": [
+        {
+          "s": 0,
+          "h": 0,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 8,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 1,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 2,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 3,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 4,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 5,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 6,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 0,
+          "h": 7,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 0,
+          "h": 8,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 9,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 10,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 11,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 0,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 1,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 2,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 3,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 4,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 5,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 6,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 7,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 8,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 9,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 10,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 11,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 0,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 1,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 2,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 3,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 4,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 2,
+          "h": 5,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 6,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 7,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 8,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 9,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 10,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 11,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 0,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 1,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 2,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 3,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 32,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 4,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 5,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 6,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 7,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 8,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 3,
+          "h": 9,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 10,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 11,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 0,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 1,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 2,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 3,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 4,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 5,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 6,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 7,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 8,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 9,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 10,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 11,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 0,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 8,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 1,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 32,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 2,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 3,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 4,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 5,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 5,
+          "h": 6,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 5,
+          "h": 7,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 8,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 9,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 10,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 11,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 0,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 6,
+          "h": 1,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 6,
+          "h": 2,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 3,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 4,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 5,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 6,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 8,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 7,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 8,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 9,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 10,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 11,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 0,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 1,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 2,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 3,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 4,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 5,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 6,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 7,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 8,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 9,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 10,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 11,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 0,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 1,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 2,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 3,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 4,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 5,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 6,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 7,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 8,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 9,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 10,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 8,
+          "h": 11,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 0,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 1,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 2,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 9,
+          "h": 3,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 4,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 5,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 6,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 7,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 8,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 9,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 32,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 10,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 11,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 0,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 1,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 2,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 3,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 4,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 5,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 6,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 7,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 8,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 9,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 10,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 11,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 0,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 11,
+          "h": 1,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 2,
+          "coarse": [
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 3,
+          "coarse": [
+            0,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 4,
+          "coarse": [
+            0,
+            1,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 5,
+          "coarse": [
+            0,
+            1,
+            2
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 6,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 8,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 7,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 32,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 8,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 9,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 10,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 11,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        }
+      ]
+    },
+    {
+      "p": 40,
+      "n": 34560,
+      "full": 0,
+      "solar": 4096,
+      "clock": 4080,
+      "adaptive": 4832,
+      "thetaOnly": 34560,
+      "coverage": 34560,
+      "queryCost": {
+        "solarFirst": 1.8814814814814815,
+        "clockFirst": 1.8819444444444444,
+        "adaptive": 1.8601851851851852
+      },
+      "preferences": {
+        "solar": 56,
+        "clock": 36,
+        "tie": 52
+      },
+      "boundaryDegrees": [
+        270,
+        288.1059066259242,
+        309.88580567921065,
+        338.6666046649622,
+        14.248324011779118,
+        52.284807049804556,
+        90,
+        127.71519295019539,
+        165.75167598822077,
+        201.33339533503772,
+        230.11419432078935,
+        251.89409337407574
+      ],
+      "gaps": [
+        18.105906625924206,
+        21.779899053286442,
+        28.780798985751574,
+        35.58171934681695,
+        38.03648303802538,
+        37.715192950195444,
+        37.71519295019539,
+        38.03648303802538,
+        35.58171934681701,
+        28.780798985751574,
+        21.779899053286442,
+        18.105906625924206
+      ],
+      "precision": [
+        {
+          "halfWidthDegrees": 0.5,
+          "halfWidthSiderealMinutes": 2,
+          "uniquePhaseFraction": 0.9666666666666667
+        },
+        {
+          "halfWidthDegrees": 1,
+          "halfWidthSiderealMinutes": 4,
+          "uniquePhaseFraction": 0.9333333333333333
+        },
+        {
+          "halfWidthDegrees": 1.8,
+          "halfWidthSiderealMinutes": 7.2,
+          "uniquePhaseFraction": 0.8799999999999999
+        },
+        {
+          "halfWidthDegrees": 3.6,
+          "halfWidthSiderealMinutes": 14.4,
+          "uniquePhaseFraction": 0.7600000000000002
+        },
+        {
+          "halfWidthDegrees": 7.5,
+          "halfWidthSiderealMinutes": 30,
+          "uniquePhaseFraction": 0.5
+        },
+        {
+          "halfWidthDegrees": 15,
+          "halfWidthSiderealMinutes": 60,
+          "uniquePhaseFraction": 0.1185188629724321
+        }
+      ],
+      "cells": [
+        {
+          "s": 0,
+          "h": 0,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 48,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 1,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 2,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 3,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 4,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 5,
+          "coarse": [
+            2,
+            3
+          ],
+          "solar": 32,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 6,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 7,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 0,
+          "h": 8,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 64,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 9,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 10,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 40,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 11,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 8,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 0,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 1,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 2,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 3,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 4,
+          "coarse": [
+            2,
+            3
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 5,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 6,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 7,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 56,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 8,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 9,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 10,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 11,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 48,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 0,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 1,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 2,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 3,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 4,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 5,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 6,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 7,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 8,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 9,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 10,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 11,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 0,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 1,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 2,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 3,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 4,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 5,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 6,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 7,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 8,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 9,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 10,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 11,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 0,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 1,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 48,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 2,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 3,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 4,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 5,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 56,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 6,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 7,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 8,
+          "coarse": [
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 9,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 10,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 11,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 0,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 48,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 1,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 8,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 2,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 40,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 3,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 4,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 64,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 5,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 5,
+          "h": 6,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 7,
+          "coarse": [
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 8,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 9,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 10,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 11,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 0,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 1,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 6,
+          "h": 2,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 64,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 3,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 4,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 40,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 5,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 8,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 6,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 48,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 7,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 8,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 9,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 10,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 11,
+          "coarse": [
+            2,
+            3
+          ],
+          "solar": 32,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 0,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 1,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 56,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 2,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 3,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 4,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 5,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 48,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 6,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 7,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 8,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 9,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 10,
+          "coarse": [
+            2,
+            3
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 11,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 0,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 1,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 2,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 3,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 4,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 5,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 6,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 7,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 8,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 9,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 10,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 11,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 0,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 1,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 2,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 3,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 4,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 5,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 6,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 7,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 8,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 9,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 10,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 11,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 56,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 0,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 1,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 8,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 2,
+          "coarse": [
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 3,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 4,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 5,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 6,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 7,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 48,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 8,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 24,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 9,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 40,
+          "clock": 30,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 10,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 11,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 56,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 0,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 1,
+          "coarse": [
+            8,
+            9
+          ],
+          "solar": 32,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 2,
+          "coarse": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 3,
+          "coarse": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 4,
+          "coarse": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 5,
+          "coarse": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 6,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 48,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 7,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 8,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 8,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 40,
+          "clock": 60,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 9,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 10,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 64,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 11,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        }
+      ]
+    },
+    {
+      "p": 55,
+      "n": 34560,
+      "full": 0,
+      "solar": 7392,
+      "clock": 7440,
+      "adaptive": 8064,
+      "thetaOnly": 34560,
+      "coverage": 34560,
+      "queryCost": {
+        "solarFirst": 1.7861111111111112,
+        "clockFirst": 1.7847222222222223,
+        "adaptive": 1.7666666666666666
+      },
+      "preferences": {
+        "solar": 44,
+        "clock": 40,
+        "tie": 60
+      },
+      "boundaryDegrees": [
+        270,
+        281.0626173106899,
+        296.21429229099584,
+        321.74387197002176,
+        0.57681062356437,
+        45.241517734570266,
+        90,
+        134.75848226542973,
+        179.42318937643552,
+        218.2561280299783,
+        243.7857077090041,
+        258.9373826893101
+      ],
+      "gaps": [
+        11.062617310689916,
+        15.151674980305927,
+        25.529579679025915,
+        38.83293865354261,
+        44.664707111005896,
+        44.758482265429734,
+        44.758482265429734,
+        44.66470711100578,
+        38.832938653542726,
+        25.529579679025915,
+        15.151674980305927,
+        11.062617310689916
+      ],
+      "precision": [
+        {
+          "halfWidthDegrees": 0.5,
+          "halfWidthSiderealMinutes": 2,
+          "uniquePhaseFraction": 0.9666666666666667
+        },
+        {
+          "halfWidthDegrees": 1,
+          "halfWidthSiderealMinutes": 4,
+          "uniquePhaseFraction": 0.9333333333333333
+        },
+        {
+          "halfWidthDegrees": 1.8,
+          "halfWidthSiderealMinutes": 7.2,
+          "uniquePhaseFraction": 0.8799999999999999
+        },
+        {
+          "halfWidthDegrees": 3.6,
+          "halfWidthSiderealMinutes": 14.4,
+          "uniquePhaseFraction": 0.7600000000000002
+        },
+        {
+          "halfWidthDegrees": 7.5,
+          "halfWidthSiderealMinutes": 30,
+          "uniquePhaseFraction": 0.521874348273945
+        },
+        {
+          "halfWidthDegrees": 15,
+          "halfWidthSiderealMinutes": 60,
+          "uniquePhaseFraction": 0.21253404461099024
+        }
+      ],
+      "cells": [
+        {
+          "s": 0,
+          "h": 0,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 1,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 2,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 3,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 4,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 5,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 80,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 6,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 104,
+          "clock": 120,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 7,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 8,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 128,
+          "clock": 150,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 9,
+          "coarse": [
+            5,
+            6
+          ],
+          "solar": 112,
+          "clock": 120,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 0,
+          "h": 10,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 0,
+          "h": 11,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 128,
+          "clock": 120,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 0,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 1,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 2,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 3,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 4,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 5,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 96,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 6,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 7,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 120,
+          "clock": 120,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 8,
+          "coarse": [
+            5,
+            6
+          ],
+          "solar": 104,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 1,
+          "h": 9,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 1,
+          "h": 10,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 120,
+          "clock": 120,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 1,
+          "h": 11,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 2,
+          "h": 0,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 1,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 2,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 2,
+          "h": 3,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 72,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 4,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 104,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 5,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 6,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 7,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 8,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 9,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 10,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 2,
+          "h": 11,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 0,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 1,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 2,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 3,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 4,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 5,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 6,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 7,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 8,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 104,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 9,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 72,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 3,
+          "h": 10,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 3,
+          "h": 11,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 0,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 1,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 2,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 120,
+          "clock": 120,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 3,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 4,
+          "coarse": [
+            5,
+            6
+          ],
+          "solar": 104,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 5,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 120,
+          "clock": 120,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 6,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 7,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 96,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 4,
+          "h": 8,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 4,
+          "h": 9,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 10,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 4,
+          "h": 11,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 0,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 1,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 128,
+          "clock": 120,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 5,
+          "h": 2,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 3,
+          "coarse": [
+            5,
+            6
+          ],
+          "solar": 112,
+          "clock": 120,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 4,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 128,
+          "clock": 150,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 5,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 6,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 104,
+          "clock": 120,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 7,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 80,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 5,
+          "h": 8,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 9,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 10,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 5,
+          "h": 11,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 0,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 104,
+          "clock": 120,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 1,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 2,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 128,
+          "clock": 150,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 3,
+          "coarse": [
+            5,
+            6
+          ],
+          "solar": 112,
+          "clock": 120,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 4,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 5,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 128,
+          "clock": 120,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 6,
+          "h": 6,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 6,
+          "h": 7,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 8,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 9,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 10,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 6,
+          "h": 11,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 80,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 0,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 1,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 120,
+          "clock": 120,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 2,
+          "coarse": [
+            5,
+            6
+          ],
+          "solar": 104,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 7,
+          "h": 3,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 4,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 120,
+          "clock": 120,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 5,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 6,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 7,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 8,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 9,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 7,
+          "h": 10,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 7,
+          "h": 11,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 96,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 0,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 1,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 2,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 3,
+          "coarse": [
+            6,
+            7,
+            8
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 4,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 5,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 6,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 7,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 8,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 8,
+          "h": 9,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 72,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 10,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 104,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 8,
+          "h": 11,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 0,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 1,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 2,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 104,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 3,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 72,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 4,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 5,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 6,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 7,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 9,
+          "h": 8,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 64,
+          "clock": 60,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 9,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 10,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 16,
+          "clock": 0,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 9,
+          "h": 11,
+          "coarse": [
+            4,
+            5,
+            6
+          ],
+          "solar": 112,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 0,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 1,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 96,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 2,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 3,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 4,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 5,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 6,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 7,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 8,
+          "coarse": [
+            3,
+            4,
+            5
+          ],
+          "solar": 120,
+          "clock": 120,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 10,
+          "h": 9,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 16,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 10,
+          "h": 10,
+          "coarse": [
+            5,
+            6
+          ],
+          "solar": 104,
+          "clock": 90,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 10,
+          "h": 11,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 120,
+          "clock": 120,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 0,
+          "coarse": [
+            7,
+            8
+          ],
+          "solar": 104,
+          "clock": 120,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 1,
+          "coarse": [
+            7,
+            8,
+            9
+          ],
+          "solar": 80,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 2,
+          "coarse": [
+            8,
+            9,
+            10
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 3,
+          "coarse": [
+            0,
+            1,
+            9,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 4,
+          "coarse": [
+            0,
+            1,
+            2,
+            10,
+            11
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 5,
+          "coarse": [
+            1,
+            2,
+            3
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 6,
+          "coarse": [
+            2,
+            3,
+            4
+          ],
+          "solar": 72,
+          "clock": 90,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 7,
+          "coarse": [
+            3,
+            4
+          ],
+          "solar": 128,
+          "clock": 120,
+          "n": 240,
+          "prefer": "solar"
+        },
+        {
+          "s": 11,
+          "h": 8,
+          "coarse": [
+            4,
+            5
+          ],
+          "solar": 0,
+          "clock": 0,
+          "n": 240,
+          "prefer": "tie"
+        },
+        {
+          "s": 11,
+          "h": 9,
+          "coarse": [
+            5,
+            6
+          ],
+          "solar": 112,
+          "clock": 120,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 10,
+          "coarse": [
+            5,
+            6,
+            7
+          ],
+          "solar": 128,
+          "clock": 150,
+          "n": 240,
+          "prefer": "clock"
+        },
+        {
+          "s": 11,
+          "h": 11,
+          "coarse": [
+            6,
+            7
+          ],
+          "solar": 0,
+          "clock": 30,
+          "n": 240,
+          "prefer": "clock"
+        }
+      ]
+    }
+  ],
+  "assertions": 9
+}
