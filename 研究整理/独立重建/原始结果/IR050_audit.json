@@ -1,0 +1,127 @@
+{
+  "scope": "fixed head replay, not source-wide or independent historical validation",
+  "head": "725fec67fc741f8799671b84efde6eae128c4acb",
+  "js_environment": "V8 function execution (not node CLI)",
+  "python_environment": {
+    "swisseph": "2.10.03",
+    "scipy": "1.17.0",
+    "mode": "actual Python CLI, git hash-object source/stdout compared to pinned blobs"
+  },
+  "js": [
+    {
+      "name": "IR042_periods",
+      "source_blob": "3145629920237097535126a6b7390009c65914ae",
+      "output_blob": "ccd622119071031c129b522857861449ae94fbc3",
+      "leaves": 421,
+      "diffs": [],
+      "extra": [],
+      "checks_true": 14,
+      "checks_false": []
+    },
+    {
+      "name": "IR044_nested_gates",
+      "source_blob": "d4fb78343b76d23ff79d5a46d53ccb17000ba0a9",
+      "output_blob": "a46dc8f86bf910b40aab8c9d6ebd2990ece887dd",
+      "leaves": 229,
+      "diffs": [],
+      "extra": [],
+      "checks_true": 15,
+      "checks_false": []
+    },
+    {
+      "name": "IR045_hadda",
+      "source_blob": "c05947ddb0eb34c7abaff1695f41d7a8e6221ef5",
+      "output_blob": "5aa95c93d7767035e2c469d0f58503c889a6407c",
+      "leaves": 732,
+      "diffs": [],
+      "extra": [],
+      "checks_true": 14,
+      "checks_false": []
+    },
+    {
+      "name": "IR046_aspect_weights",
+      "source_blob": "a8a67c589f49547391a887b00526e13a3b166d1e",
+      "output_blob": "d17db0ed77d1dab48028599e2bf73504fd308ada",
+      "leaves": 429,
+      "diffs": [],
+      "extra": [],
+      "checks_true": 10,
+      "checks_false": []
+    },
+    {
+      "name": "IR047_ht_latitude",
+      "source_blob": "143b3639aafe96bc078d1318cca6f42c1802cdf1",
+      "output_blob": "887d9a95653d1a8140a7e8fb499b4521d314bcb4",
+      "leaves": 160,
+      "diffs": [],
+      "extra": [],
+      "checks_true": 6,
+      "checks_false": []
+    },
+    {
+      "name": "IR049_ht_downstream",
+      "source_blob": "e3a95c7802179d3c8a597f98a98d9eb5affa4ad9",
+      "output_blob": "51698f2e36c5bf232fab45a4f1ceffe9a06a71a8",
+      "leaves": 93,
+      "diffs": [],
+      "extra": [],
+      "checks_true": 3,
+      "checks_false": [
+        "bothTableFractionCloserThanHT"
+      ]
+    }
+  ],
+  "python": [
+    {
+      "name": "IR041_roles",
+      "source_blob": "c1e5bb86791bad4cb96efe91a2dfd5f77e8d69fb",
+      "output_blob": "171c0d12afe6ab9e0f0b7cabe7d702e010743e8f",
+      "source_sha256": "424337025501e0490e02f193ea00d8fa4341e3df06bfeec67357658366ebc334",
+      "stdout_sha256": "cea9ef7a10091291f22e6444e2812f942734e40394013f2a90c66961bd5aee14",
+      "exit": 0,
+      "top_level_asserts": 10,
+      "stdout_blob_match": true
+    },
+    {
+      "name": "IR043_clocks",
+      "source_blob": "3a428fffe99f9b34d61c39b966d423eafd0d7bf8",
+      "output_blob": "673095e523a48702e9c9703119b5d37ff0ee1679",
+      "source_sha256": "f609af6a4dd759186b41b126fa194ca4e6cb40245da1ed6b8d54ae7e014863eb",
+      "stdout_sha256": "251b1f205bde6bf9db2e00afc5ba0a217b5d986211b0ac76a541aa49424615b3",
+      "exit": 0,
+      "top_level_asserts": 10,
+      "root_bracket_asserts": 5,
+      "stdout_blob_match": true
+    },
+    {
+      "name": "IR048_ht_geometry",
+      "source_blob": "22e824154c4e133ae57239551bb2a85843b90492",
+      "output_blob": "31a5ca3df83999ecb3d8391467a8bb9a1c41fecb",
+      "source_sha256": "9fbc73f40b4368fa2b6db954802f875c3b3ce007a1d6b22a6f6692f4d55da928",
+      "stdout_sha256": "14e15ced5b885456f525df220a677862789ae8858f978f3a59de03b371f672e9",
+      "exit": 1,
+      "top_level_asserts": 1,
+      "checks_true": 3,
+      "checks_false": [
+        "saturn_geometry_does_not_close_HT_gap"
+      ],
+      "stdout_blob_match": true,
+      "stderr": "AssertionError: {'all_finite': True, 'direction_preserved': True, 'saturn_geometry_does_not_close_HT_gap': False, 'jupiter_geometric_within_3_arcmin': True}"
+    }
+  ],
+  "tally": {
+    "js": 6,
+    "js_leaves": 2064,
+    "js_true": 62,
+    "js_false": 1,
+    "js_identical": 6,
+    "python": 3,
+    "python_exit0": 2,
+    "python_preserved_failure": 1,
+    "python_stdout_blob_match": 3
+  },
+  "external_recheck": {
+    "heiberg": "printed 171–173, zero-based 383–385, actual screenshot",
+    "jones": "printed 29, zero-based 28, actual screenshot"
+  }
+}
