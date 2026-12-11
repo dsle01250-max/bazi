@@ -1,0 +1,343 @@
+{
+  "sources": [
+    {
+      "path": "实验/GZ1157_855四星均衡点生成及月龄朔日独立判别_chatgpt.mjs",
+      "blob": "86e6c2090afa0e832f09f4fba602d502e830344f"
+    },
+    {
+      "path": "实验/GZ1156_855星历六日太阴独立生成与796竞争定年_chatgpt.mjs",
+      "blob": "19ccb9dc5dc307ddbbef0ff0b10a63e27b51fe9a"
+    },
+    {
+      "path": "原始证据/GZ1157_855四星均衡点生成及月龄朔日独立判别输入_chatgpt.json",
+      "blob": "045db70b859eda1f2849f4fd48db3a82f4a5db79"
+    },
+    {
+      "path": "原始证据/GZ1150_497希腊史盘多层度主双传本与端点复装输入_chatgpt.json",
+      "blob": "428e97618e0c22a0d6a96e8de4a6476f099c6930"
+    },
+    {
+      "path": "原始证据/GZ1151_497双历同日季节时与托勒密双表及前望复装实际输出_chatgpt.json",
+      "blob": "14b911141ff23b650fc561030765771f19007a76"
+    },
+    {
+      "path": "研究整理/独立重建/原始结果/IR013_497_chart_assembly.json",
+      "blob": "2717fb53846bc77676e15523bc76735f1fcb5fa4"
+    }
+  ],
+  "scope": "Historical-model continuous opposition from reused actual source functions; Jones interpolation is comparative table reconstruction, not independent observation; seasonal geometry approximation, not native table lookup",
+  "target": 33.11666666666667,
+  "seasonalTarget": 1.7916666666666667,
+  "t": 299490.04117669753,
+  "day": 299488,
+  "tracks": [
+    {
+      "track": "ht",
+      "root": 299488.8409908537,
+      "roots": [
+        299459.10130371817,
+        299488.8409908537
+      ],
+      "day": 1,
+      "t": 298.8409908537287,
+      "elapsed": 299488.8409908537,
+      "moon": 33.15653857287009,
+      "lat": 1.46289712622837,
+      "sun": 213.1565385721268,
+      "node": 16.123728392491103,
+      "g": 7.432845450239256e-10,
+      "bracket": [
+        {
+          "day": 1,
+          "t": 298.83333333331393,
+          "elapsed": 299488.8333333333,
+          "moon": 33.061533565675234,
+          "lat": 1.454941684767926,
+          "sun": 213.1487156065948,
+          "node": 16.124134002033315,
+          "g": -0.08718204091957205
+        },
+        {
+          "day": 1,
+          "t": 298.875,
+          "elapsed": 299488.875,
+          "moon": 33.578586504369696,
+          "lat": 1.4981891361903084,
+          "sun": 213.19128280334348,
+          "node": 16.121926969382912,
+          "g": 0.38730370102621237
+        }
+      ],
+      "phaseAgreement": 7.432845450239256e-10,
+      "fromNoon": 20.183780489489436,
+      "JDN": 1902886.8409908537,
+      "age": 1.2001858438015915,
+      "moonErrorArcmin": 2.3923143722049645,
+      "time": {
+        "dayHours": 10.981755917267972,
+        "sunrise": 6.509122041366014,
+        "clock": 8.183780489489436,
+        "seasonal": 1.8299351696463946
+      },
+      "seasonalErrorMinutes": 2.29611017878367,
+      "roles": [
+        {
+          "quantize": false,
+          "values": [
+            "金",
+            "金",
+            "金",
+            "金月火",
+            "月",
+            null,
+            1,
+            "水",
+            "土"
+          ],
+          "hits": 9
+        },
+        {
+          "quantize": true,
+          "values": [
+            "金",
+            "金",
+            "金",
+            "金月火",
+            "月",
+            null,
+            1,
+            "水",
+            "土"
+          ],
+          "hits": 9
+        }
+      ]
+    },
+    {
+      "track": "alm",
+      "root": 299488.8179364614,
+      "roots": [
+        299459.0782365812,
+        299488.8179364614
+      ],
+      "day": 1,
+      "t": 298.81793646141887,
+      "elapsed": 454248.8179364614,
+      "moon": 33.13197558942545,
+      "lat": 1.4620493593573534,
+      "sun": 213.13197558956017,
+      "node": 16.109335080720484,
+      "g": -1.34718902700115e-10,
+      "bracket": [
+        {
+          "day": 1,
+          "t": 298.83333333331393,
+          "elapsed": 454248.8333333333,
+          "moon": 33.32302145794256,
+          "lat": 1.4780356221622821,
+          "sun": 213.147705038622,
+          "node": 16.10851952712983,
+          "g": 0.17531641932055209
+        },
+        {
+          "day": 1,
+          "t": 298.875,
+          "elapsed": 454248.875,
+          "moon": 33.840200969116836,
+          "lat": 1.5212287967002895,
+          "sun": 213.1902722181071,
+          "node": 16.10631249472499,
+          "g": 0.6499287510097247
+        }
+      ],
+      "phaseAgreement": null,
+      "fromNoon": 19.63047507405281,
+      "JDN": 1902886.8179364614,
+      "age": 1.223240236111451,
+      "moonErrorArcmin": 0.9185353655266226,
+      "time": {
+        "dayHours": 10.982462728591274,
+        "sunrise": 6.508768635704363,
+        "clock": 7.630475074052811,
+        "seasonal": 1.225633775668452
+      },
+      "seasonalErrorMinutes": -33.961973459892874,
+      "roles": [
+        {
+          "quantize": false,
+          "values": [
+            "金",
+            "金",
+            "金",
+            "金月火",
+            "月",
+            null,
+            1,
+            "水",
+            "土"
+          ],
+          "hits": 9
+        },
+        {
+          "quantize": true,
+          "values": [
+            "金",
+            "金",
+            "金",
+            "金月火",
+            "月",
+            null,
+            1,
+            "水",
+            "土"
+          ],
+          "hits": 9
+        }
+      ]
+    }
+  ],
+  "tab": {
+    "track": "Jones_hourly_interpolation",
+    "root": 299488.83928571426,
+    "sun": 213.14047619047616,
+    "moon": 33.140476190476186,
+    "g": 0,
+    "fromNoon": 20.142857142258435,
+    "JDN": 1902886.8392857143,
+    "age": 1.20189098326955,
+    "moonErrorArcmin": 1.4285714285711038,
+    "time": {
+      "dayHours": 10.982218106521556,
+      "sunrise": 6.508890946739222,
+      "clock": 8.142857142258435,
+      "seasonal": 1.7853947313782639
+    },
+    "seasonalErrorMinutes": -0.3763161173041718,
+    "roles": [
+      {
+        "quantize": false,
+        "values": [
+          "金",
+          "金",
+          "金",
+          "金月火",
+          "月",
+          null,
+          1,
+          "水",
+          "土"
+        ],
+        "hits": 9
+      },
+      {
+        "quantize": true,
+        "values": [
+          "金",
+          "金",
+          "金",
+          "金月火",
+          "月",
+          null,
+          1,
+          "水",
+          "土"
+        ],
+        "hits": 9
+      }
+    ]
+  },
+  "meanControl": {
+    "track": "HT_mean_opposition",
+    "root": 299488.5945563578,
+    "day": 1,
+    "t": 298.59455635782797,
+    "elapsed": 299488.5945563578,
+    "moon": 30.10345096589805,
+    "lat": 1.2053448023496462,
+    "sun": 212.90479211594732,
+    "node": 16.136781727973357,
+    "g": -2.801341150049268,
+    "fromNoon": 14.269352587871253,
+    "JDN": 1902886.5945563577,
+    "age": 1.4466203397023492,
+    "moonErrorArcmin": -180.79294204611415,
+    "time": {
+      "dayHours": 10.989005590215053,
+      "sunrise": 6.505497204892474,
+      "clock": 2.2693525878712535,
+      "seasonal": -4.625872194433913
+    },
+    "seasonalErrorMinutes": -385.0523316660348,
+    "roles": [
+      {
+        "quantize": false,
+        "values": [
+          "金",
+          "金",
+          "金",
+          "金月火",
+          "月",
+          null,
+          1,
+          "水",
+          "金"
+        ],
+        "hits": 8
+      },
+      {
+        "quantize": true,
+        "values": [
+          "金",
+          "金",
+          "金",
+          "金月火",
+          "月",
+          null,
+          1,
+          "水",
+          "金"
+        ],
+        "hits": 8
+      }
+    ]
+  },
+  "summary": {
+    "priorPositions": 12,
+    "withPreFullMoon": 13,
+    "priorRoleMatches": 93,
+    "priorRoleTotal": 95,
+    "combinedRoleMatches": 102,
+    "combinedRoleTotal": 104
+  },
+  "failedFirst": {
+    "assertion": "roots.length===1",
+    "actual": [
+      {
+        "track": "ht",
+        "roots": [
+          299459.10130371817,
+          299488.8409908537
+        ]
+      },
+      {
+        "track": "alm",
+        "roots": [
+          299459.0782365812,
+          299488.8179364614
+        ]
+      }
+    ],
+    "reason": "32-day window includes two oppositions; use latest valid root, not a single-root assumption"
+  },
+  "checks": {
+    "allRoot": true,
+    "phaseAgreement": true,
+    "htBracket": true,
+    "almEarlier": true,
+    "htTimeBetter": true,
+    "almAngleBetter": true,
+    "roles": true,
+    "meanNegative": true,
+    "chart": true
+  }
+}
