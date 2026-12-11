@@ -1,0 +1,659 @@
+{
+  "scope": "transmitted table encoded; leave-one-row rotation is internal compression, not blind historical test; month labels not day allocations",
+  "cv": [
+    {
+      "id": "辰",
+      "training": "未",
+      "heldOutScore": 12,
+      "best": [
+        9
+      ]
+    },
+    {
+      "id": "未",
+      "training": "戌",
+      "heldOutScore": 12,
+      "best": [
+        9
+      ]
+    },
+    {
+      "id": "戌",
+      "training": "丑",
+      "heldOutScore": 12,
+      "best": [
+        9
+      ]
+    },
+    {
+      "id": "丑",
+      "training": "辰",
+      "heldOutScore": 12,
+      "best": [
+        9
+      ]
+    }
+  ],
+  "correspond": [
+    {
+      "id": "辰",
+      "element": "木",
+      "same": 3,
+      "rotations": [
+        {
+          "d": 0,
+          "score": 3
+        },
+        {
+          "d": 1,
+          "score": 8
+        },
+        {
+          "d": 2,
+          "score": 0
+        },
+        {
+          "d": 3,
+          "score": 0
+        },
+        {
+          "d": 4,
+          "score": 0
+        },
+        {
+          "d": 5,
+          "score": 0
+        },
+        {
+          "d": 6,
+          "score": 0
+        },
+        {
+          "d": 7,
+          "score": 0
+        },
+        {
+          "d": 8,
+          "score": 0
+        },
+        {
+          "d": 9,
+          "score": 0
+        },
+        {
+          "d": 10,
+          "score": 0
+        },
+        {
+          "d": 11,
+          "score": 0
+        }
+      ],
+      "best": 8,
+      "sameBranches": [
+        "午",
+        "未",
+        "申"
+      ],
+      "normalPeak": "卯",
+      "soilPeak": "辰",
+      "soilBorn": "子",
+      "previousElementPeak": "子",
+      "soilBurial": "未",
+      "normalBurial": "未",
+      "followingSoil": "未"
+    },
+    {
+      "id": "未",
+      "element": "火",
+      "same": 3,
+      "rotations": [
+        {
+          "d": 0,
+          "score": 3
+        },
+        {
+          "d": 1,
+          "score": 8
+        },
+        {
+          "d": 2,
+          "score": 0
+        },
+        {
+          "d": 3,
+          "score": 0
+        },
+        {
+          "d": 4,
+          "score": 0
+        },
+        {
+          "d": 5,
+          "score": 0
+        },
+        {
+          "d": 6,
+          "score": 0
+        },
+        {
+          "d": 7,
+          "score": 0
+        },
+        {
+          "d": 8,
+          "score": 0
+        },
+        {
+          "d": 9,
+          "score": 0
+        },
+        {
+          "d": 10,
+          "score": 0
+        },
+        {
+          "d": 11,
+          "score": 0
+        }
+      ],
+      "best": 8,
+      "sameBranches": [
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "normalPeak": "午",
+      "soilPeak": "未",
+      "soilBorn": "卯",
+      "previousElementPeak": "卯",
+      "soilBurial": "戌",
+      "normalBurial": "戌",
+      "followingSoil": "戌"
+    },
+    {
+      "id": "戌",
+      "element": "金",
+      "same": 3,
+      "rotations": [
+        {
+          "d": 0,
+          "score": 3
+        },
+        {
+          "d": 1,
+          "score": 8
+        },
+        {
+          "d": 2,
+          "score": 0
+        },
+        {
+          "d": 3,
+          "score": 0
+        },
+        {
+          "d": 4,
+          "score": 0
+        },
+        {
+          "d": 5,
+          "score": 0
+        },
+        {
+          "d": 6,
+          "score": 0
+        },
+        {
+          "d": 7,
+          "score": 0
+        },
+        {
+          "d": 8,
+          "score": 0
+        },
+        {
+          "d": 9,
+          "score": 0
+        },
+        {
+          "d": 10,
+          "score": 0
+        },
+        {
+          "d": 11,
+          "score": 0
+        }
+      ],
+      "best": 8,
+      "sameBranches": [
+        "子",
+        "丑",
+        "寅"
+      ],
+      "normalPeak": "酉",
+      "soilPeak": "戌",
+      "soilBorn": "午",
+      "previousElementPeak": "午",
+      "soilBurial": "丑",
+      "normalBurial": "丑",
+      "followingSoil": "丑"
+    },
+    {
+      "id": "丑",
+      "element": "水",
+      "same": 3,
+      "rotations": [
+        {
+          "d": 0,
+          "score": 3
+        },
+        {
+          "d": 1,
+          "score": 8
+        },
+        {
+          "d": 2,
+          "score": 0
+        },
+        {
+          "d": 3,
+          "score": 0
+        },
+        {
+          "d": 4,
+          "score": 0
+        },
+        {
+          "d": 5,
+          "score": 0
+        },
+        {
+          "d": 6,
+          "score": 0
+        },
+        {
+          "d": 7,
+          "score": 0
+        },
+        {
+          "d": 8,
+          "score": 0
+        },
+        {
+          "d": 9,
+          "score": 0
+        },
+        {
+          "d": 10,
+          "score": 0
+        },
+        {
+          "d": 11,
+          "score": 0
+        }
+      ],
+      "best": 8,
+      "sameBranches": [
+        "卯",
+        "辰",
+        "巳"
+      ],
+      "normalPeak": "子",
+      "soilPeak": "丑",
+      "soilBorn": "酉",
+      "previousElementPeak": "酉",
+      "soilBurial": "辰",
+      "normalBurial": "辰",
+      "followingSoil": "辰"
+    }
+  ],
+  "boundaries": [
+    {
+      "id": "辰",
+      "previousSoil": "葬",
+      "currentSoil": "王",
+      "nextSoil": "沐",
+      "oppositeSoil": "胎",
+      "previousElement": "葬",
+      "currentElement": "衰",
+      "nextElement": "冠",
+      "oppositeElement": "養"
+    },
+    {
+      "id": "未",
+      "previousSoil": "葬",
+      "currentSoil": "王",
+      "nextSoil": "沐",
+      "oppositeSoil": "胎",
+      "previousElement": "葬",
+      "currentElement": "衰",
+      "nextElement": "冠",
+      "oppositeElement": "養"
+    },
+    {
+      "id": "戌",
+      "previousSoil": "葬",
+      "currentSoil": "王",
+      "nextSoil": "沐",
+      "oppositeSoil": "胎",
+      "previousElement": "葬",
+      "currentElement": "衰",
+      "nextElement": "冠",
+      "oppositeElement": "養"
+    },
+    {
+      "id": "丑",
+      "previousSoil": "葬",
+      "currentSoil": "王",
+      "nextSoil": "沐",
+      "oppositeSoil": "胎",
+      "previousElement": "葬",
+      "currentElement": "衰",
+      "nextElement": "冠",
+      "oppositeElement": "養"
+    }
+  ],
+  "matrix": [
+    {
+      "b": "子",
+      "normal": [
+        "沐",
+        "胎",
+        "死",
+        "王"
+      ],
+      "soil": [
+        "生",
+        "受",
+        "死",
+        "臨"
+      ]
+    },
+    {
+      "b": "丑",
+      "normal": [
+        "冠",
+        "養",
+        "葬",
+        "衰"
+      ],
+      "soil": [
+        "沐",
+        "胎",
+        "葬",
+        "王"
+      ]
+    },
+    {
+      "b": "寅",
+      "normal": [
+        "臨",
+        "生",
+        "受",
+        "病"
+      ],
+      "soil": [
+        "冠",
+        "養",
+        "受",
+        "衰病"
+      ]
+    },
+    {
+      "b": "卯",
+      "normal": [
+        "王",
+        "沐",
+        "胎",
+        "死"
+      ],
+      "soil": [
+        "臨",
+        "生",
+        "受",
+        "死"
+      ]
+    },
+    {
+      "b": "辰",
+      "normal": [
+        "衰",
+        "冠",
+        "養",
+        "葬"
+      ],
+      "soil": [
+        "王",
+        "沐",
+        "胎",
+        "葬"
+      ]
+    },
+    {
+      "b": "巳",
+      "normal": [
+        "病",
+        "臨",
+        "生",
+        "受"
+      ],
+      "soil": [
+        "衰病",
+        "冠",
+        "養",
+        "受"
+      ]
+    },
+    {
+      "b": "午",
+      "normal": [
+        "死",
+        "王",
+        "沐",
+        "胎"
+      ],
+      "soil": [
+        "死",
+        "臨",
+        "生",
+        "受"
+      ]
+    },
+    {
+      "b": "未",
+      "normal": [
+        "葬",
+        "衰",
+        "冠",
+        "養"
+      ],
+      "soil": [
+        "葬",
+        "王",
+        "沐",
+        "胎"
+      ]
+    },
+    {
+      "b": "申",
+      "normal": [
+        "受",
+        "病",
+        "臨",
+        "生"
+      ],
+      "soil": [
+        "受",
+        "衰病",
+        "冠",
+        "養"
+      ]
+    },
+    {
+      "b": "酉",
+      "normal": [
+        "胎",
+        "死",
+        "王",
+        "沐"
+      ],
+      "soil": [
+        "受",
+        "死",
+        "臨",
+        "生"
+      ]
+    },
+    {
+      "b": "戌",
+      "normal": [
+        "養",
+        "葬",
+        "衰",
+        "冠"
+      ],
+      "soil": [
+        "胎",
+        "葬",
+        "王",
+        "沐"
+      ]
+    },
+    {
+      "b": "亥",
+      "normal": [
+        "生",
+        "受",
+        "病",
+        "臨"
+      ],
+      "soil": [
+        "養",
+        "受",
+        "衰病",
+        "冠"
+      ]
+    }
+  ],
+  "offsets": [
+    {
+      "d": 0,
+      "matches": 12
+    },
+    {
+      "d": 1,
+      "matches": 32
+    },
+    {
+      "d": 2,
+      "matches": 0
+    },
+    {
+      "d": 3,
+      "matches": 0
+    },
+    {
+      "d": 4,
+      "matches": 0
+    },
+    {
+      "d": 5,
+      "matches": 0
+    },
+    {
+      "d": 6,
+      "matches": 0
+    },
+    {
+      "d": 7,
+      "matches": 0
+    },
+    {
+      "d": 8,
+      "matches": 0
+    },
+    {
+      "d": 9,
+      "matches": 0
+    },
+    {
+      "d": 10,
+      "matches": 0
+    },
+    {
+      "d": 11,
+      "matches": 0
+    }
+  ],
+  "allocations": [
+    [
+      1,
+      11,
+      18
+    ],
+    [
+      2,
+      10,
+      18
+    ],
+    [
+      3,
+      9,
+      18
+    ],
+    [
+      4,
+      8,
+      18
+    ],
+    [
+      5,
+      7,
+      18
+    ],
+    [
+      6,
+      6,
+      18
+    ],
+    [
+      7,
+      5,
+      18
+    ],
+    [
+      8,
+      4,
+      18
+    ],
+    [
+      9,
+      3,
+      18
+    ],
+    [
+      10,
+      2,
+      18
+    ],
+    [
+      11,
+      1,
+      18
+    ]
+  ],
+  "checks": {
+    "rotatedHoldouts": true,
+    "sameInputDifferentState": true,
+    "pureRotationEquivalent": false,
+    "sameBranchFive": false,
+    "peakOneLater": true,
+    "birthAtPreviousPeak": true,
+    "burialAtNextPeak": true,
+    "boundaryFourRoles": true,
+    "boundaryOrdinaryRoles": true,
+    "oneSoilStateSufficient": false,
+    "uniqueHiddenStemAllocation": false
+  }
+}
