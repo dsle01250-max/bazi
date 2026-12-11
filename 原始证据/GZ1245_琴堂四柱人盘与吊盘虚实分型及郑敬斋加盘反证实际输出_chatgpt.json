@@ -1,0 +1,125 @@
+{
+  "head": "c89dcc6231ed320134157814762e7769311c1ea9",
+  "rows": [
+    {
+      "b": "子",
+      "filled": false,
+      "empty": true,
+      "mask": 2
+    },
+    {
+      "b": "丑",
+      "filled": false,
+      "empty": false,
+      "mask": 0
+    },
+    {
+      "b": "寅",
+      "filled": true,
+      "empty": false,
+      "mask": 1
+    },
+    {
+      "b": "卯",
+      "filled": false,
+      "empty": true,
+      "mask": 2
+    },
+    {
+      "b": "辰",
+      "filled": false,
+      "empty": true,
+      "mask": 2
+    },
+    {
+      "b": "巳",
+      "filled": false,
+      "empty": false,
+      "mask": 0
+    },
+    {
+      "b": "午",
+      "filled": false,
+      "empty": false,
+      "mask": 0
+    },
+    {
+      "b": "未",
+      "filled": true,
+      "empty": false,
+      "mask": 1
+    },
+    {
+      "b": "申",
+      "filled": true,
+      "empty": false,
+      "mask": 1
+    },
+    {
+      "b": "酉",
+      "filled": false,
+      "empty": false,
+      "mask": 0
+    },
+    {
+      "b": "戌",
+      "filled": true,
+      "empty": true,
+      "mask": 3
+    },
+    {
+      "b": "亥",
+      "filled": false,
+      "empty": false,
+      "mask": 0
+    }
+  ],
+  "counts": [
+    5,
+    3,
+    3,
+    1
+  ],
+  "zheng": [
+    {
+      "star": "土",
+      "b": 11,
+      "original": "亥",
+      "T": "丑",
+      "inverseT": "酉",
+      "K": "辰",
+      "opposition": "巳"
+    },
+    {
+      "star": "火",
+      "b": 7,
+      "original": "未",
+      "T": "酉",
+      "inverseT": "巳",
+      "K": "申",
+      "opposition": "丑"
+    }
+  ],
+  "gates": [
+    [
+      "本躔",
+      "本躔",
+      null
+    ],
+    [
+      "本躔",
+      "吊起",
+      true
+    ],
+    [
+      "吊起",
+      "本躔",
+      false
+    ],
+    [
+      "吊起",
+      "吊起",
+      null
+    ]
+  ]
+}
