@@ -1,0 +1,185 @@
+{
+  "scope": "fixed geocentric solar longitude from Swiss Ephemeris 2.10.03 Moshier at 930-10-03 Julian 12 UT, common tropical 24-degree obliquity, conditional latitudes and local apparent solar clock, no historical birthplace/clock or Futian li reconstructed; day-lodge label taken from manuscript not independently produced",
+  "sun": 194.8122430793956,
+  "jdUT": 2061016,
+  "eps": 24,
+  "ra": 193.58118950532446,
+  "decl": -5.968586183454458,
+  "testExample": "卯",
+  "out": [
+    {
+      "name": "Dunhuang conditional",
+      "phi": 40.14,
+      "rise": 6.337199630917249,
+      "dayKe": 47.190003075689596,
+      "windows": {
+        "Chen": {
+          "n": 120,
+          "geo": {
+            "7": 37,
+            "8": 83
+          },
+          "ind": {
+            "7": 37,
+            "8": 83
+          },
+          "china": {
+            "8": 120
+          },
+          "sun": {
+            "7": 120
+          },
+          "dayLodge": {
+            "8": 120
+          }
+        },
+        "Shen": {
+          "n": 120,
+          "geo": {
+            "11": 55,
+            "12": 65
+          },
+          "ind": {
+            "11": 55,
+            "12": 65
+          },
+          "china": {
+            "12": 120
+          },
+          "sun": {
+            "7": 120
+          },
+          "dayLodge": {
+            "8": 120
+          }
+        }
+      },
+      "wholeDay": {
+        "n": 1440,
+        "indGeoMismatch": 13,
+        "chinaGeoMismatch": 647,
+        "chinaIndMismatch": 636
+      },
+      "sunriseClosure": true
+    },
+    {
+      "name": "Lingzhou/Wuzhong conditional",
+      "phi": 37.99,
+      "rise": 6.312242861507345,
+      "dayKe": 47.39797615410546,
+      "windows": {
+        "Chen": {
+          "n": 120,
+          "geo": {
+            "7": 34,
+            "8": 86
+          },
+          "ind": {
+            "7": 34,
+            "8": 86
+          },
+          "china": {
+            "8": 120
+          },
+          "sun": {
+            "7": 120
+          },
+          "dayLodge": {
+            "8": 120
+          }
+        },
+        "Shen": {
+          "n": 120,
+          "geo": {
+            "11": 52,
+            "12": 68
+          },
+          "ind": {
+            "11": 52,
+            "12": 68
+          },
+          "china": {
+            "12": 120
+          },
+          "sun": {
+            "7": 120
+          },
+          "dayLodge": {
+            "8": 120
+          }
+        }
+      },
+      "wholeDay": {
+        "n": 1440,
+        "indGeoMismatch": 10,
+        "chinaGeoMismatch": 598,
+        "chinaIndMismatch": 592
+      },
+      "sunriseClosure": true
+    },
+    {
+      "name": "Poona control",
+      "phi": 18.52,
+      "rise": 6.133803475910984,
+      "dayKe": 48.88497103407513,
+      "windows": {
+        "Chen": {
+          "n": 120,
+          "geo": {
+            "7": 13,
+            "8": 107
+          },
+          "ind": {
+            "7": 12,
+            "8": 108
+          },
+          "china": {
+            "8": 120
+          },
+          "sun": {
+            "7": 120
+          },
+          "dayLodge": {
+            "8": 120
+          }
+        },
+        "Shen": {
+          "n": 120,
+          "geo": {
+            "11": 30,
+            "12": 90
+          },
+          "ind": {
+            "11": 30,
+            "12": 90
+          },
+          "china": {
+            "12": 120
+          },
+          "sun": {
+            "7": 120
+          },
+          "dayLodge": {
+            "8": 120
+          }
+        }
+      },
+      "wholeDay": {
+        "n": 1440,
+        "indGeoMismatch": 7,
+        "chinaGeoMismatch": 260,
+        "chinaIndMismatch": 257
+      },
+      "sunriseClosure": true
+    }
+  ],
+  "checks": {
+    "sanmingExample": true,
+    "shenChinaIsPisces": true,
+    "chenChinaIsScorpio": true,
+    "shenGeoContainsScorpio": false,
+    "chenGeoContainsScorpio": true,
+    "dayLodgeBothTimes": true,
+    "allSunriseClosure": true
+  }
+}
