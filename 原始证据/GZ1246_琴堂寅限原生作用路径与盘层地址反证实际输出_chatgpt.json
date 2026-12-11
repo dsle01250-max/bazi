@@ -1,0 +1,121 @@
+{
+  "head": "48a205b0a28a181d044f26626c296aa12ec550e1",
+  "p": {
+    "target": "寅",
+    "T": "巳",
+    "inverseT": "亥",
+    "K": "丑",
+    "T2": "申",
+    "opposition": "申"
+  },
+  "distinguish": [
+    {
+      "m": "子",
+      "T2Offset": 6,
+      "sameAsOpposition": true
+    },
+    {
+      "m": "丑",
+      "T2Offset": 4,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "寅",
+      "T2Offset": 2,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "卯",
+      "T2Offset": 0,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "辰",
+      "T2Offset": 10,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "巳",
+      "T2Offset": 8,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "午",
+      "T2Offset": 6,
+      "sameAsOpposition": true
+    },
+    {
+      "m": "未",
+      "T2Offset": 4,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "申",
+      "T2Offset": 2,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "酉",
+      "T2Offset": 0,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "戌",
+      "T2Offset": 10,
+      "sameAsOpposition": false
+    },
+    {
+      "m": "亥",
+      "T2Offset": 8,
+      "sameAsOpposition": false
+    }
+  ],
+  "rows": [
+    {
+      "condition": "寅限原有木气",
+      "additional": "未指定",
+      "result": "凶祸"
+    },
+    {
+      "condition": "寅限遇木气",
+      "additional": "加盘巳申火、通关丑罗",
+      "result": "化难反发达"
+    },
+    {
+      "condition": "寅限遇木气",
+      "additional": "二宫有金（指代待核）",
+      "result": "减灾"
+    },
+    {
+      "condition": "寅限遇木气",
+      "additional": "有水以助",
+      "result": "加重"
+    },
+    {
+      "condition": "巳木、丑气",
+      "additional": "寅金",
+      "result": "制恶而吉福"
+    },
+    {
+      "condition": "巳木、丑气",
+      "additional": "寅水",
+      "result": "助杀加重"
+    },
+    {
+      "condition": "巳木、丑气，寅水助杀",
+      "additional": "再得火星",
+      "result": "减轻"
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "scope": "conditional address expressions and source labels; not learned predictive model"
+}
