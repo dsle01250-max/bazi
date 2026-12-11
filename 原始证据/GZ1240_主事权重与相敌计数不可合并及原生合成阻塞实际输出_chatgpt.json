@@ -1,0 +1,163 @@
+{
+  "scope": "Conditional extension of one/two equal-strength ghost counts to four labeled slots; not native chart reachability or historical score",
+  "weights": [
+    2,
+    6,
+    8,
+    10
+  ],
+  "rows": [
+    {
+      "mask": 1,
+      "selected": [
+        "胎"
+      ],
+      "count": 1,
+      "score": 2,
+      "domain": 10,
+      "label": "一鬼候选"
+    },
+    {
+      "mask": 2,
+      "selected": [
+        "月"
+      ],
+      "count": 1,
+      "score": 6,
+      "domain": 10,
+      "label": "一鬼候选"
+    },
+    {
+      "mask": 3,
+      "selected": [
+        "胎",
+        "月"
+      ],
+      "count": 2,
+      "score": 8,
+      "domain": 20,
+      "label": "二鬼候选"
+    },
+    {
+      "mask": 4,
+      "selected": [
+        "日"
+      ],
+      "count": 1,
+      "score": 8,
+      "domain": 10,
+      "label": "一鬼候选"
+    },
+    {
+      "mask": 5,
+      "selected": [
+        "胎",
+        "日"
+      ],
+      "count": 2,
+      "score": 10,
+      "domain": 20,
+      "label": "二鬼候选"
+    },
+    {
+      "mask": 6,
+      "selected": [
+        "月",
+        "日"
+      ],
+      "count": 2,
+      "score": 14,
+      "domain": 20,
+      "label": "二鬼候选"
+    },
+    {
+      "mask": 8,
+      "selected": [
+        "时"
+      ],
+      "count": 1,
+      "score": 10,
+      "domain": 10,
+      "label": "一鬼候选"
+    },
+    {
+      "mask": 9,
+      "selected": [
+        "胎",
+        "时"
+      ],
+      "count": 2,
+      "score": 12,
+      "domain": 20,
+      "label": "二鬼候选"
+    },
+    {
+      "mask": 10,
+      "selected": [
+        "月",
+        "时"
+      ],
+      "count": 2,
+      "score": 16,
+      "domain": 20,
+      "label": "二鬼候选"
+    },
+    {
+      "mask": 12,
+      "selected": [
+        "日",
+        "时"
+      ],
+      "count": 2,
+      "score": 18,
+      "domain": 20,
+      "label": "二鬼候选"
+    }
+  ],
+  "equal": [
+    {
+      "one": [
+        "日"
+      ],
+      "two": [
+        "胎",
+        "月"
+      ],
+      "score": 8
+    },
+    {
+      "one": [
+        "时"
+      ],
+      "two": [
+        "胎",
+        "日"
+      ],
+      "score": 10
+    }
+  ],
+  "inversions": [
+    {
+      "one": [
+        "时"
+      ],
+      "oneScore": 10,
+      "two": [
+        "胎",
+        "月"
+      ],
+      "twoScore": 8
+    }
+  ],
+  "bound": 8,
+  "checks": {
+    "tenMasks": true,
+    "oneFour": true,
+    "twoSix": true,
+    "equalTwo": true,
+    "inversionOne": true,
+    "scalarCannotSeparate": true,
+    "domainsSeparate": true,
+    "monotonicThresholdImpossible": true
+  }
+}
