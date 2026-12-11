@@ -1,0 +1,868 @@
+{
+  "sources": [
+    {
+      "path": "原始证据/GZ1148_日本1113女奎宿与金星度主跨层判别输入_chatgpt.json",
+      "blob": "ef6c00045f0281db79954225c8ec845844813f94"
+    },
+    {
+      "path": "原始证据/GZ1025_七曜分野与末足取宫竞争及汉书宿度界留出实际输出_chatgpt.json",
+      "blob": "783aa0c08311b012bc5306e42c357c76066ab4c3"
+    },
+    {
+      "path": "原始证据/GZ1147_太阴约法同卷分宫歌与宿数角色判别实际输出_chatgpt.json",
+      "blob": "3bccbecec19820b6c5c45ef0c5d5ca97b6425812"
+    }
+  ],
+  "input": {
+    "record1113": [
+      [
+        "日",
+        "女",
+        5.19,
+        302.64
+      ],
+      [
+        "月",
+        "尾",
+        4.93,
+        245.08
+      ],
+      [
+        "木",
+        "井",
+        21.3,
+        103.79
+      ],
+      [
+        "火",
+        "翼",
+        0.93,
+        153.96
+      ],
+      [
+        "土",
+        "室",
+        9.32,
+        342.28
+      ],
+      [
+        "金",
+        "女",
+        9.95,
+        307.33
+      ],
+      [
+        "水",
+        "危",
+        4.1,
+        321.38
+      ],
+      [
+        "罗",
+        "奎",
+        1.14,
+        0.97
+      ],
+      [
+        "计",
+        "轸",
+        9.44,
+        181.16
+      ]
+    ],
+    "asc": "蝎",
+    "source": "Yano 1986 p32 Table3a; 女 for Sun based on mansion index24 and J39 transcription; literal romanization Niu retained as variant; Kotyk 2018 p64–68 separate text constraints"
+  },
+  "scope": "conditional display from transmitted positions; asc given, no native planetary producer; seven textual predicates not independent",
+  "table": [
+    {
+      "body": "日",
+      "h": "女",
+      "d": 5.19,
+      "projection": 302.64,
+      "song": "瓶",
+      "geo": "摩",
+      "foot": "摩",
+      "han": "摩",
+      "approx": "瓶"
+    },
+    {
+      "body": "月",
+      "h": "尾",
+      "d": 4.93,
+      "projection": 245.08,
+      "song": "弓",
+      "geo": "弓",
+      "foot": "弓",
+      "han": "蝎",
+      "approx": "弓"
+    },
+    {
+      "body": "木",
+      "h": "井",
+      "d": 21.3,
+      "projection": 103.79,
+      "song": "蟹",
+      "geo": "蟹",
+      "foot": "蟹",
+      "han": "蟹",
+      "approx": "蟹"
+    },
+    {
+      "body": "火",
+      "h": "翼",
+      "d": 0.93,
+      "projection": 153.96,
+      "song": "女",
+      "geo": "女",
+      "foot": "女",
+      "han": "女",
+      "approx": "女"
+    },
+    {
+      "body": "土",
+      "h": "室",
+      "d": 9.32,
+      "projection": 342.28,
+      "song": "鱼",
+      "geo": "鱼",
+      "foot": "鱼",
+      "han": "鱼",
+      "approx": "鱼"
+    },
+    {
+      "body": "金",
+      "h": "女",
+      "d": 9.95,
+      "projection": 307.33,
+      "song": "瓶",
+      "geo": "摩",
+      "foot": "摩",
+      "han": "瓶",
+      "approx": "瓶"
+    },
+    {
+      "body": "水",
+      "h": "危",
+      "d": 4.1,
+      "projection": 321.38,
+      "song": "瓶",
+      "geo": "瓶",
+      "foot": "瓶",
+      "han": "瓶",
+      "approx": "瓶"
+    },
+    {
+      "body": "罗",
+      "h": "奎",
+      "d": 1.14,
+      "projection": 0.97,
+      "song": "羊",
+      "geo": "羊",
+      "foot": "鱼",
+      "han": "鱼",
+      "approx": "羊"
+    },
+    {
+      "body": "计",
+      "h": "轸",
+      "d": 9.44,
+      "projection": 181.16,
+      "song": "女",
+      "geo": "女",
+      "foot": "女",
+      "han": "女",
+      "approx": "秤"
+    }
+  ],
+  "models": [
+    {
+      "mode": "song",
+      "p": {
+        "日": "瓶",
+        "月": "弓",
+        "木": "蟹",
+        "火": "女",
+        "土": "鱼",
+        "金": "瓶",
+        "水": "瓶",
+        "罗": "羊",
+        "计": "女"
+      },
+      "houses": [
+        {
+          "house": 1,
+          "sign": "蝎",
+          "ruler": "火",
+          "bodies": []
+        },
+        {
+          "house": 2,
+          "sign": "弓",
+          "ruler": "木",
+          "bodies": [
+            "月"
+          ]
+        },
+        {
+          "house": 3,
+          "sign": "摩",
+          "ruler": "土",
+          "bodies": []
+        },
+        {
+          "house": 4,
+          "sign": "瓶",
+          "ruler": "土",
+          "bodies": [
+            "日",
+            "金",
+            "水"
+          ]
+        },
+        {
+          "house": 5,
+          "sign": "鱼",
+          "ruler": "木",
+          "bodies": [
+            "土"
+          ]
+        },
+        {
+          "house": 6,
+          "sign": "羊",
+          "ruler": "火",
+          "bodies": [
+            "罗"
+          ]
+        },
+        {
+          "house": 7,
+          "sign": "牛",
+          "ruler": "金",
+          "bodies": []
+        },
+        {
+          "house": 8,
+          "sign": "婬",
+          "ruler": "水",
+          "bodies": []
+        },
+        {
+          "house": 9,
+          "sign": "蟹",
+          "ruler": "月",
+          "bodies": [
+            "木"
+          ]
+        },
+        {
+          "house": 10,
+          "sign": "狮",
+          "ruler": "日",
+          "bodies": []
+        },
+        {
+          "house": 11,
+          "sign": "女",
+          "ruler": "水",
+          "bodies": [
+            "火",
+            "计"
+          ]
+        },
+        {
+          "house": 12,
+          "sign": "秤",
+          "ruler": "金",
+          "bodies": []
+        }
+      ],
+      "checks": [
+        {
+          "t": "本主月宫人马",
+          "pass": true
+        },
+        {
+          "t": "金水同宫",
+          "pass": true
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": false
+        },
+        {
+          "t": "土罗同宫",
+          "pass": false
+        },
+        {
+          "t": "土计对冲",
+          "pass": true
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": false
+        }
+      ],
+      "score": 4
+    },
+    {
+      "mode": "geo",
+      "p": {
+        "日": "摩",
+        "月": "弓",
+        "木": "蟹",
+        "火": "女",
+        "土": "鱼",
+        "金": "摩",
+        "水": "瓶",
+        "罗": "羊",
+        "计": "女"
+      },
+      "houses": [
+        {
+          "house": 1,
+          "sign": "蝎",
+          "ruler": "火",
+          "bodies": []
+        },
+        {
+          "house": 2,
+          "sign": "弓",
+          "ruler": "木",
+          "bodies": [
+            "月"
+          ]
+        },
+        {
+          "house": 3,
+          "sign": "摩",
+          "ruler": "土",
+          "bodies": [
+            "日",
+            "金"
+          ]
+        },
+        {
+          "house": 4,
+          "sign": "瓶",
+          "ruler": "土",
+          "bodies": [
+            "水"
+          ]
+        },
+        {
+          "house": 5,
+          "sign": "鱼",
+          "ruler": "木",
+          "bodies": [
+            "土"
+          ]
+        },
+        {
+          "house": 6,
+          "sign": "羊",
+          "ruler": "火",
+          "bodies": [
+            "罗"
+          ]
+        },
+        {
+          "house": 7,
+          "sign": "牛",
+          "ruler": "金",
+          "bodies": []
+        },
+        {
+          "house": 8,
+          "sign": "婬",
+          "ruler": "水",
+          "bodies": []
+        },
+        {
+          "house": 9,
+          "sign": "蟹",
+          "ruler": "月",
+          "bodies": [
+            "木"
+          ]
+        },
+        {
+          "house": 10,
+          "sign": "狮",
+          "ruler": "日",
+          "bodies": []
+        },
+        {
+          "house": 11,
+          "sign": "女",
+          "ruler": "水",
+          "bodies": [
+            "火",
+            "计"
+          ]
+        },
+        {
+          "house": 12,
+          "sign": "秤",
+          "ruler": "金",
+          "bodies": []
+        }
+      ],
+      "checks": [
+        {
+          "t": "本主月宫人马",
+          "pass": true
+        },
+        {
+          "t": "金水同宫",
+          "pass": false
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": true
+        },
+        {
+          "t": "土罗同宫",
+          "pass": false
+        },
+        {
+          "t": "土计对冲",
+          "pass": true
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": false
+        }
+      ],
+      "score": 4
+    },
+    {
+      "mode": "foot",
+      "p": {
+        "日": "摩",
+        "月": "弓",
+        "木": "蟹",
+        "火": "女",
+        "土": "鱼",
+        "金": "摩",
+        "水": "瓶",
+        "罗": "鱼",
+        "计": "女"
+      },
+      "houses": [
+        {
+          "house": 1,
+          "sign": "蝎",
+          "ruler": "火",
+          "bodies": []
+        },
+        {
+          "house": 2,
+          "sign": "弓",
+          "ruler": "木",
+          "bodies": [
+            "月"
+          ]
+        },
+        {
+          "house": 3,
+          "sign": "摩",
+          "ruler": "土",
+          "bodies": [
+            "日",
+            "金"
+          ]
+        },
+        {
+          "house": 4,
+          "sign": "瓶",
+          "ruler": "土",
+          "bodies": [
+            "水"
+          ]
+        },
+        {
+          "house": 5,
+          "sign": "鱼",
+          "ruler": "木",
+          "bodies": [
+            "土",
+            "罗"
+          ]
+        },
+        {
+          "house": 6,
+          "sign": "羊",
+          "ruler": "火",
+          "bodies": []
+        },
+        {
+          "house": 7,
+          "sign": "牛",
+          "ruler": "金",
+          "bodies": []
+        },
+        {
+          "house": 8,
+          "sign": "婬",
+          "ruler": "水",
+          "bodies": []
+        },
+        {
+          "house": 9,
+          "sign": "蟹",
+          "ruler": "月",
+          "bodies": [
+            "木"
+          ]
+        },
+        {
+          "house": 10,
+          "sign": "狮",
+          "ruler": "日",
+          "bodies": []
+        },
+        {
+          "house": 11,
+          "sign": "女",
+          "ruler": "水",
+          "bodies": [
+            "火",
+            "计"
+          ]
+        },
+        {
+          "house": 12,
+          "sign": "秤",
+          "ruler": "金",
+          "bodies": []
+        }
+      ],
+      "checks": [
+        {
+          "t": "本主月宫人马",
+          "pass": true
+        },
+        {
+          "t": "金水同宫",
+          "pass": false
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": true
+        },
+        {
+          "t": "土罗同宫",
+          "pass": true
+        },
+        {
+          "t": "土计对冲",
+          "pass": true
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": true
+        }
+      ],
+      "score": 6
+    },
+    {
+      "mode": "han",
+      "p": {
+        "日": "摩",
+        "月": "蝎",
+        "木": "蟹",
+        "火": "女",
+        "土": "鱼",
+        "金": "瓶",
+        "水": "瓶",
+        "罗": "鱼",
+        "计": "女"
+      },
+      "houses": [
+        {
+          "house": 1,
+          "sign": "蝎",
+          "ruler": "火",
+          "bodies": [
+            "月"
+          ]
+        },
+        {
+          "house": 2,
+          "sign": "弓",
+          "ruler": "木",
+          "bodies": []
+        },
+        {
+          "house": 3,
+          "sign": "摩",
+          "ruler": "土",
+          "bodies": [
+            "日"
+          ]
+        },
+        {
+          "house": 4,
+          "sign": "瓶",
+          "ruler": "土",
+          "bodies": [
+            "金",
+            "水"
+          ]
+        },
+        {
+          "house": 5,
+          "sign": "鱼",
+          "ruler": "木",
+          "bodies": [
+            "土",
+            "罗"
+          ]
+        },
+        {
+          "house": 6,
+          "sign": "羊",
+          "ruler": "火",
+          "bodies": []
+        },
+        {
+          "house": 7,
+          "sign": "牛",
+          "ruler": "金",
+          "bodies": []
+        },
+        {
+          "house": 8,
+          "sign": "婬",
+          "ruler": "水",
+          "bodies": []
+        },
+        {
+          "house": 9,
+          "sign": "蟹",
+          "ruler": "月",
+          "bodies": [
+            "木"
+          ]
+        },
+        {
+          "house": 10,
+          "sign": "狮",
+          "ruler": "日",
+          "bodies": []
+        },
+        {
+          "house": 11,
+          "sign": "女",
+          "ruler": "水",
+          "bodies": [
+            "火",
+            "计"
+          ]
+        },
+        {
+          "house": 12,
+          "sign": "秤",
+          "ruler": "金",
+          "bodies": []
+        }
+      ],
+      "checks": [
+        {
+          "t": "本主月宫人马",
+          "pass": false
+        },
+        {
+          "t": "金水同宫",
+          "pass": true
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": true
+        },
+        {
+          "t": "土罗同宫",
+          "pass": true
+        },
+        {
+          "t": "土计对冲",
+          "pass": true
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": true
+        }
+      ],
+      "score": 6
+    },
+    {
+      "mode": "approx",
+      "p": {
+        "日": "瓶",
+        "月": "弓",
+        "木": "蟹",
+        "火": "女",
+        "土": "鱼",
+        "金": "瓶",
+        "水": "瓶",
+        "罗": "羊",
+        "计": "秤"
+      },
+      "houses": [
+        {
+          "house": 1,
+          "sign": "蝎",
+          "ruler": "火",
+          "bodies": []
+        },
+        {
+          "house": 2,
+          "sign": "弓",
+          "ruler": "木",
+          "bodies": [
+            "月"
+          ]
+        },
+        {
+          "house": 3,
+          "sign": "摩",
+          "ruler": "土",
+          "bodies": []
+        },
+        {
+          "house": 4,
+          "sign": "瓶",
+          "ruler": "土",
+          "bodies": [
+            "日",
+            "金",
+            "水"
+          ]
+        },
+        {
+          "house": 5,
+          "sign": "鱼",
+          "ruler": "木",
+          "bodies": [
+            "土"
+          ]
+        },
+        {
+          "house": 6,
+          "sign": "羊",
+          "ruler": "火",
+          "bodies": [
+            "罗"
+          ]
+        },
+        {
+          "house": 7,
+          "sign": "牛",
+          "ruler": "金",
+          "bodies": []
+        },
+        {
+          "house": 8,
+          "sign": "婬",
+          "ruler": "水",
+          "bodies": []
+        },
+        {
+          "house": 9,
+          "sign": "蟹",
+          "ruler": "月",
+          "bodies": [
+            "木"
+          ]
+        },
+        {
+          "house": 10,
+          "sign": "狮",
+          "ruler": "日",
+          "bodies": []
+        },
+        {
+          "house": 11,
+          "sign": "女",
+          "ruler": "水",
+          "bodies": [
+            "火"
+          ]
+        },
+        {
+          "house": 12,
+          "sign": "秤",
+          "ruler": "金",
+          "bodies": [
+            "计"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "t": "本主月宫人马",
+          "pass": true
+        },
+        {
+          "t": "金水同宫",
+          "pass": true
+        },
+        {
+          "t": "木土三合",
+          "pass": true
+        },
+        {
+          "t": "日木对冲",
+          "pass": false
+        },
+        {
+          "t": "土罗同宫",
+          "pass": false
+        },
+        {
+          "t": "土计对冲",
+          "pass": false
+        },
+        {
+          "t": "罗与命宫三合",
+          "pass": false
+        }
+      ],
+      "score": 3
+    }
+  ],
+  "targets": [
+    "本主月宫人马",
+    "金水同宫",
+    "木土三合",
+    "日木对冲",
+    "土罗同宫",
+    "土计对冲",
+    "罗与命宫三合"
+  ],
+  "checks": {
+    "nine": true,
+    "allAssigned": true,
+    "anchor": true,
+    "scores": true,
+    "sharedFailure": true
+  }
+}
