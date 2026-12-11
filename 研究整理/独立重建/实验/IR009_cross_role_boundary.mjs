@@ -1,0 +1,18 @@
+import {readFileSync} from 'node:fs';
+function run(a,b,c){
+const unit=7875,L=360*unit,mod=(x,n)=>(x%n+n)%n;
+const A=a.terms.map(x=>({...x,lo:x.start*9,hi:x.end*9,self:x.p===x.g,reset:x.j===0})).sort((x,y)=>x.lo-y.lo);
+const B=b.rows.map(x=>({...x,lo:(x.s*27+x.j*3+x.r)*8750,hi:(x.s*27+x.j*3+x.r+1)*8750,self:x.main===x.first,reset:x.r===0})).sort((x,y)=>x.lo-y.lo);
+const cover=x=>x[0].lo===0&&x.at(-1).hi===L&&x.every((r,i)=>r.hi>r.lo&&(i===0||r.lo===x[i-1].hi));
+const boundaries=(x,parents)=>new Set(x.filter(r=>!parents||r.reset).map(r=>r.lo));
+const overlap=(x,y)=>[...x].filter(v=>y.has(v));
+const counts={A:A.length,B:B.length,Aparent:boundaries(A,true).size,Bparent:boundaries(B,true).size,childOverlap:overlap(boundaries(A,false),boundaries(B,false)).length,parentOverlap:overlap(boundaries(A,true),boundaries(B,true)).length};
+const coords=[...new Set([...boundaries(A,false),...boundaries(B,false),L])].sort((x,y)=>x-y);
+const rows=[];let i=0,j=0;const mass={both:0,onlyA:0,onlyB:0,neither:0};for(let k=0;k<coords.length-1;k++){let lo=coords[k],hi=coords[k+1];while(A[i].hi<=lo)i++;while(B[j].hi<=lo)j++;let x=A[i],y=B[j],type=x.self?(y.self?'both':'onlyA'):(y.self?'onlyB':'neither');mass[type]+=hi-lo;rows.push({lo,hi,A:{z:x.z,p:x.p,g:x.g,j:x.j},B:{s:y.s,j:y.j,r:y.r,main:y.main,first:y.first},type})}
+const transitions=A.map((r,i)=>{const prev=A[mod(i-1,A.length)];return {lo:r.lo,reset:r.reset,prevHost:prev.p,host:r.p,prevGuest:prev.g,guest:r.g,continues:a.order[mod(a.order.indexOf(prev.g)+1,a.order.length)]===r.g,same:prev.g===r.g}});
+const aDyn={inside:transitions.filter(r=>!r.reset).length,insideContinue:transitions.filter(r=>!r.reset&&r.continues).length,parents:transitions.filter(r=>r.reset).length,parentContinue:transitions.filter(r=>r.reset&&r.continues).length,parentSame:transitions.filter(r=>r.reset&&r.same).length,continuedParents:transitions.filter(r=>r.reset&&r.continues),changedParents:transitions.filter(r=>r.reset&&r.prevHost!==r.host).length};
+const typed=c.fixed.map(r=>({host:r.host,addressCount:r.addresses.length,distinctRoles:new Set(r.roles).size,selfCount:r.roles.filter(v=>v===r.host).length,actual:r.roles,chronology:'not specified'}));
+const checks={cover:cover(A)&&cover(B),counts:counts.A===300&&counts.B===324&&counts.Aparent===60&&counts.Bparent===108,selfA:mass.both+mass.onlyA===L/5,selfB:mass.both+mass.onlyB===L/3,conservation:Object.values(mass).reduce((x,y)=>x+y,0)===L,union:rows.length===counts.A+counts.B-counts.childOverlap,inside:aDyn.insideContinue===240,parentReset:transitions.filter(r=>r.reset).every(r=>r.guest===r.host&&r.continues===(r.prevHost===r.host)),typed:typed.every(x=>x.distinctRoles===5&&x.selfCount===1),counterexample:mass.onlyA>0&&mass.onlyB>0};
+if(!Object.values(checks).every(Boolean))throw Error(JSON.stringify({checks,counts,aDyn,mass,typed}));return {scope:'common abstract angular coordinate, Indian equal-angular proxy, no common actual dated sky',unit,L,counts,sharedChild:overlap(boundaries(A,false),boundaries(B,false)),sharedParent:overlap(boundaries(A,true),boundaries(B,true)),mass,percent:Object.fromEntries(Object.entries(mass).map(([k,v])=>[k,100*v/L])),aDyn,typed,rows,checks,failedPrediction:{claim:'zero parent boundary continues the guest cycle',observed:2,reason:'same host across sign boundary; parent resets still occur, continuous label alone cannot observe them'}};
+}
+const [a,b,c]=["原始证据/GZ1044_五曜界限主客与七曜时权递归移植及联合取址实际输出_chatgpt.json","原始证据/GZ1077_印度九分三分主客移植与循环起相及升度权重实际输出_chatgpt.json","原始证据/GZ1045_五行体杂方位杂类型地址与五曜循环门控反证实际输出_chatgpt.json"].map(p=>JSON.parse(readFileSync(p,'utf8')));console.log(JSON.stringify(run(a,b,c),null,2));
