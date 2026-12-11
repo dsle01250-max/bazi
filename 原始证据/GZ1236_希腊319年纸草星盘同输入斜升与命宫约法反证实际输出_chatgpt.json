@@ -1,0 +1,94 @@
+{
+  "scope": "Greek paper table 2/3 data, modern geometry under inferred parameters, controlled synthetic times. Not historical Chinese chart.",
+  "eps": 23.855555555555558,
+  "p": 23.85,
+  "sun": 235,
+  "asc": 160.95,
+  "table": [
+    {
+      "lat": 16.45,
+      "f": 160.21666666666667,
+      "f0": 46.65,
+      "chi": 15.983333333333333,
+      "hours": 7.105318039624609,
+      "residualAt7": -1.6833333333333371
+    },
+    {
+      "lat": 23.85,
+      "f": 159.08333333333334,
+      "f0": 43.7,
+      "chi": 16.483333333333334,
+      "hours": 7,
+      "residualAt7": 0
+    },
+    {
+      "lat": 30.366666666666667,
+      "f": 158,
+      "f0": 40.75,
+      "chi": 16.966666666666665,
+      "hours": 6.910609037328095,
+      "residualAt7": 1.5166666666666515
+    }
+  ],
+  "sourceChi": 16.483333333333334,
+  "sourceF0": 43.7,
+  "sourceF": 159.08333333333334,
+  "tPaper": 1.098888888888889,
+  "night": 197.8600908941251,
+  "chi": 16.48834090784376,
+  "F0": 43.63172059147606,
+  "midnight": 142.56176603853862,
+  "rise": 6.595336363137504,
+  "rH": 3,
+  "J": 3,
+  "geoAtPaper": 160.90617372959457,
+  "boundary": 2.495882264097425,
+  "rows": [
+    {
+      "t": 1.098888888888889,
+      "lambda": 160.901640598624,
+      "interp10": 160.9053113266616,
+      "interp30": 160.99198808536227,
+      "sign": 5,
+      "actual": 5,
+      "h": 1,
+      "M": 5,
+      "dynamicM": 5
+    },
+    {
+      "t": 1.1,
+      "lambda": 160.91672825982187,
+      "interp10": 160.92045327975399,
+      "interp30": 161.00710627676767,
+      "sign": 5,
+      "actual": 5,
+      "h": 1,
+      "M": 5,
+      "dynamicM": 5
+    },
+    {
+      "t": 2.9,
+      "lambda": 185.5424482495875,
+      "interp10": 185.53867905517166,
+      "interp30": 185.49857635352487,
+      "sign": 6,
+      "actual": 4,
+      "h": 1,
+      "M": 5,
+      "dynamicM": 5
+    }
+  ],
+  "checks": {
+    "sourceClosure": true,
+    "syeneOnlyExact": true,
+    "geoWithinSixArcMin": true,
+    "nightComplement": true,
+    "riseAnchor": true,
+    "paperSameAddress": true,
+    "sameInputBin": true,
+    "distinctOutputs": true,
+    "boundaryInBin": true,
+    "interpRetainsSigns": true,
+    "dynamicCannotRestore": true
+  }
+}
