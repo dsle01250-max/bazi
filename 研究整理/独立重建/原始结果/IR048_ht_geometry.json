@@ -1,0 +1,71 @@
+{
+  "scope": "conditional geometric diagnostic, not an original-table producer",
+  "results": [
+    {
+      "planet": "Saturn",
+      "day": "497-10-28",
+      "R": 50.65162483531503,
+      "table_beta1": -34.52988454849199,
+      "table_beta2": -150,
+      "geometric_beta1": -32.71872651636468,
+      "geometric_beta2": -148.59280628612447,
+      "table_total": -184.529884548492,
+      "geometric_total": -181.31153280248915,
+      "table_minus_geometric": -3.2183517460028384,
+      "target_HT": -176,
+      "geometric_minus_HT": -5.311532802489154,
+      "table_minus_HT": -8.529884548491992
+    },
+    {
+      "planet": "Saturn",
+      "day": "497-11-07",
+      "R": 50.94652949056484,
+      "table_beta1": -32.15202000505478,
+      "table_beta2": -150,
+      "geometric_beta1": -30.126998732002658,
+      "geometric_beta2": -148.86234137959875,
+      "table_total": -182.1520200050548,
+      "geometric_total": -178.9893401116014,
+      "table_minus_geometric": -3.162679893453401,
+      "target_HT": -174,
+      "geometric_minus_HT": -4.989340111601393,
+      "table_minus_HT": -8.152020005054794
+    },
+    {
+      "planet": "Jupiter",
+      "day": "497-10-28",
+      "R": 67.26279161376766,
+      "table_beta1": -23.164521273708882,
+      "table_beta2": 77.604847900501,
+      "geometric_beta1": -21.969299090309462,
+      "geometric_beta2": 77.63008343043079,
+      "table_total": 54.440326626792114,
+      "geometric_total": 55.660784340121324,
+      "table_minus_geometric": -1.2204577133292105,
+      "target_HT": 55,
+      "geometric_minus_HT": 0.6607843401213245,
+      "table_minus_HT": -0.559673373207886
+    },
+    {
+      "planet": "Jupiter",
+      "day": "497-11-07",
+      "R": 65.61414378131828,
+      "table_beta1": -20.93776272089928,
+      "table_beta2": 79.01385588553285,
+      "geometric_beta1": -19.869946486731052,
+      "geometric_beta2": 78.72632311257497,
+      "table_total": 58.07609316463357,
+      "geometric_total": 58.85637662584392,
+      "table_minus_geometric": -0.7802834612103524,
+      "target_HT": 58,
+      "geometric_minus_HT": 0.8563766258439216,
+      "table_minus_HT": 0.07609316463356919
+    }
+  ],
+  "checks": {
+    "all_finite": true,
+    "direction_preserved": true,
+    "saturn_geometry_does_not_close_HT_gap": false,
+    "jupiter_geometric_within_3_arcmin": true
+  }
+}
