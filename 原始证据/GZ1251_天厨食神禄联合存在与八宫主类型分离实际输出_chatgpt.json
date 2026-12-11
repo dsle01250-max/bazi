@@ -1,0 +1,252 @@
+{
+  "head": "357cd143a9e5eaf47d9ea0e556ada4450fd750ea",
+  "rows": [
+    {
+      "s": "甲",
+      "food": "丙",
+      "lu": "巳",
+      "native": "巳",
+      "samePillarLegal": false
+    },
+    {
+      "s": "乙",
+      "food": "丁",
+      "lu": "午",
+      "native": "午",
+      "samePillarLegal": false
+    },
+    {
+      "s": "丙",
+      "food": "戊",
+      "lu": "巳",
+      "native": "巳",
+      "samePillarLegal": false
+    },
+    {
+      "s": "丁",
+      "food": "己",
+      "lu": "午",
+      "native": "午",
+      "samePillarLegal": false
+    },
+    {
+      "s": "戊",
+      "food": "庚",
+      "lu": "申",
+      "native": "申",
+      "samePillarLegal": true
+    },
+    {
+      "s": "己",
+      "food": "辛",
+      "lu": "酉",
+      "native": "酉",
+      "samePillarLegal": true
+    },
+    {
+      "s": "庚",
+      "food": "壬",
+      "lu": "亥",
+      "native": "亥",
+      "samePillarLegal": false
+    },
+    {
+      "s": "辛",
+      "food": "癸",
+      "lu": "子",
+      "native": "子",
+      "samePillarLegal": false
+    },
+    {
+      "s": "壬",
+      "food": "甲",
+      "lu": "寅",
+      "native": "寅",
+      "samePillarLegal": true
+    },
+    {
+      "s": "癸",
+      "food": "乙",
+      "lu": "卯",
+      "native": "卯",
+      "samePillarLegal": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "三車富鄭公",
+      "pillars": [
+        "甲辰",
+        "丙寅",
+        "辛巳",
+        "癸巳"
+      ],
+      "foodAt": [
+        1
+      ],
+      "luAt": [
+        2,
+        3
+      ],
+      "joint": true,
+      "samePillar": false,
+      "legal": true
+    },
+    {
+      "name": "三車史丞相",
+      "pillars": [
+        "甲申",
+        "丙寅",
+        "乙卯",
+        "辛巳"
+      ],
+      "foodAt": [
+        1
+      ],
+      "luAt": [
+        3
+      ],
+      "joint": true,
+      "samePillar": false,
+      "legal": true
+    },
+    {
+      "name": "五行精紀鄭富公",
+      "pillars": [
+        "甲辰",
+        "丙寅",
+        "乙巳",
+        "辛巳"
+      ],
+      "foodAt": [
+        1
+      ],
+      "luAt": [
+        2,
+        3
+      ],
+      "joint": true,
+      "samePillar": false,
+      "legal": true
+    }
+  ],
+  "ablation": [
+    {
+      "food": true,
+      "lu": true,
+      "joint": true
+    },
+    {
+      "food": true,
+      "lu": false,
+      "joint": false
+    },
+    {
+      "food": false,
+      "lu": true,
+      "joint": false
+    },
+    {
+      "food": false,
+      "lu": false,
+      "joint": false
+    }
+  ],
+  "variants": [
+    {
+      "ming": "子",
+      "eighthReverse": "巳",
+      "rulerReverse": "水",
+      "eighthForward": "未",
+      "rulerForward": "月"
+    },
+    {
+      "ming": "丑",
+      "eighthReverse": "午",
+      "rulerReverse": "日",
+      "eighthForward": "申",
+      "rulerForward": "水"
+    },
+    {
+      "ming": "寅",
+      "eighthReverse": "未",
+      "rulerReverse": "月",
+      "eighthForward": "酉",
+      "rulerForward": "金"
+    },
+    {
+      "ming": "卯",
+      "eighthReverse": "申",
+      "rulerReverse": "水",
+      "eighthForward": "戌",
+      "rulerForward": "火"
+    },
+    {
+      "ming": "辰",
+      "eighthReverse": "酉",
+      "rulerReverse": "金",
+      "eighthForward": "亥",
+      "rulerForward": "木"
+    },
+    {
+      "ming": "巳",
+      "eighthReverse": "戌",
+      "rulerReverse": "火",
+      "eighthForward": "子",
+      "rulerForward": "土"
+    },
+    {
+      "ming": "午",
+      "eighthReverse": "亥",
+      "rulerReverse": "木",
+      "eighthForward": "丑",
+      "rulerForward": "土"
+    },
+    {
+      "ming": "未",
+      "eighthReverse": "子",
+      "rulerReverse": "土",
+      "eighthForward": "寅",
+      "rulerForward": "木"
+    },
+    {
+      "ming": "申",
+      "eighthReverse": "丑",
+      "rulerReverse": "土",
+      "eighthForward": "卯",
+      "rulerForward": "火"
+    },
+    {
+      "ming": "酉",
+      "eighthReverse": "寅",
+      "rulerReverse": "木",
+      "eighthForward": "辰",
+      "rulerForward": "金"
+    },
+    {
+      "ming": "戌",
+      "eighthReverse": "卯",
+      "rulerReverse": "火",
+      "eighthForward": "巳",
+      "rulerForward": "水"
+    },
+    {
+      "ming": "亥",
+      "eighthReverse": "辰",
+      "rulerReverse": "金",
+      "eighthForward": "午",
+      "rulerForward": "日"
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "scope": "role addresses and explicit joint occurrence; eighth-palace direction is conditional; no historical dates or planet positions"
+}
