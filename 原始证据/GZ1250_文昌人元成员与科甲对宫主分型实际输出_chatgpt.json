@@ -1,0 +1,360 @@
+{
+  "head": "8ff78dccf45de9eb82f63eac305a79f76823dc94",
+  "rows": [
+    {
+      "s": "甲",
+      "food": "丙",
+      "source": "巳",
+      "lu": "寅",
+      "rotate": "巳",
+      "raw": [
+        "寅",
+        "巳"
+      ],
+      "eligible": [
+        "寅",
+        "巳"
+      ],
+      "member": true,
+      "memberAfterFilter": true,
+      "rotateMatch": true,
+      "oldWenchang": "巳",
+      "oldWenxing": "午",
+      "wenchangMatch": true,
+      "wenxingMatch": false
+    },
+    {
+      "s": "乙",
+      "food": "丁",
+      "source": "午",
+      "lu": "卯",
+      "rotate": "午",
+      "raw": [
+        "午",
+        "未",
+        "戌"
+      ],
+      "eligible": [
+        "午",
+        "戌"
+      ],
+      "member": true,
+      "memberAfterFilter": true,
+      "rotateMatch": true,
+      "oldWenchang": "亥",
+      "oldWenxing": "巳",
+      "wenchangMatch": false,
+      "wenxingMatch": false
+    },
+    {
+      "s": "丙",
+      "food": "戊",
+      "source": "申",
+      "lu": "巳",
+      "rotate": "申",
+      "raw": [
+        "寅",
+        "辰",
+        "巳",
+        "申",
+        "戌"
+      ],
+      "eligible": [
+        "寅",
+        "巳",
+        "申",
+        "戌"
+      ],
+      "member": true,
+      "memberAfterFilter": true,
+      "rotateMatch": true,
+      "oldWenchang": "戌",
+      "oldWenxing": "申",
+      "wenchangMatch": false,
+      "wenxingMatch": true
+    },
+    {
+      "s": "丁",
+      "food": "己",
+      "source": "酉",
+      "lu": "午",
+      "rotate": "酉",
+      "raw": [
+        "丑",
+        "午",
+        "未"
+      ],
+      "eligible": [
+        "午"
+      ],
+      "member": false,
+      "memberAfterFilter": false,
+      "rotateMatch": true,
+      "oldWenchang": "辰",
+      "oldWenxing": "酉",
+      "wenchangMatch": false,
+      "wenxingMatch": true
+    },
+    {
+      "s": "戊",
+      "food": "庚",
+      "source": "申",
+      "lu": "巳",
+      "rotate": "申",
+      "raw": [
+        "巳",
+        "申"
+      ],
+      "eligible": [
+        "巳",
+        "申"
+      ],
+      "member": true,
+      "memberAfterFilter": true,
+      "rotateMatch": true,
+      "oldWenchang": "申",
+      "oldWenxing": "申",
+      "wenchangMatch": true,
+      "wenxingMatch": true
+    },
+    {
+      "s": "己",
+      "food": "辛",
+      "source": "酉",
+      "lu": "午",
+      "rotate": "酉",
+      "raw": [
+        "丑",
+        "酉",
+        "戌"
+      ],
+      "eligible": [
+        "酉",
+        "戌"
+      ],
+      "member": true,
+      "memberAfterFilter": true,
+      "rotateMatch": true,
+      "oldWenchang": "午",
+      "oldWenxing": "酉",
+      "wenchangMatch": false,
+      "wenxingMatch": true
+    },
+    {
+      "s": "庚",
+      "food": "壬",
+      "source": "亥",
+      "lu": "申",
+      "rotate": "亥",
+      "raw": [
+        "申",
+        "亥"
+      ],
+      "eligible": [
+        "申",
+        "亥"
+      ],
+      "member": true,
+      "memberAfterFilter": true,
+      "rotateMatch": true,
+      "oldWenchang": "寅",
+      "oldWenxing": "戌",
+      "wenchangMatch": false,
+      "wenxingMatch": false
+    },
+    {
+      "s": "辛",
+      "food": "癸",
+      "source": "戌",
+      "lu": "酉",
+      "rotate": "子",
+      "raw": [
+        "子",
+        "丑",
+        "辰"
+      ],
+      "eligible": [],
+      "member": false,
+      "memberAfterFilter": false,
+      "rotateMatch": false,
+      "oldWenchang": "未",
+      "oldWenxing": "亥",
+      "wenchangMatch": false,
+      "wenxingMatch": false
+    },
+    {
+      "s": "壬",
+      "food": "甲",
+      "source": "寅",
+      "lu": "亥",
+      "rotate": "寅",
+      "raw": [
+        "寅",
+        "亥"
+      ],
+      "eligible": [
+        "寅",
+        "亥"
+      ],
+      "member": true,
+      "memberAfterFilter": true,
+      "rotateMatch": true,
+      "oldWenchang": "卯",
+      "oldWenxing": "寅",
+      "wenchangMatch": false,
+      "wenxingMatch": true
+    },
+    {
+      "s": "癸",
+      "food": "乙",
+      "source": "卯",
+      "lu": "子",
+      "rotate": "卯",
+      "raw": [
+        "卯",
+        "辰",
+        "未"
+      ],
+      "eligible": [
+        "卯"
+      ],
+      "member": true,
+      "memberAfterFilter": true,
+      "rotateMatch": true,
+      "oldWenchang": "丑",
+      "oldWenxing": "卯",
+      "wenchangMatch": false,
+      "wenxingMatch": true
+    }
+  ],
+  "k": [
+    {
+      "ming": "子",
+      "opposite": "午",
+      "kejia": "日",
+      "direct": "土"
+    },
+    {
+      "ming": "丑",
+      "opposite": "未",
+      "kejia": "月",
+      "direct": "土"
+    },
+    {
+      "ming": "寅",
+      "opposite": "申",
+      "kejia": "水",
+      "direct": "木"
+    },
+    {
+      "ming": "卯",
+      "opposite": "酉",
+      "kejia": "金",
+      "direct": "火"
+    },
+    {
+      "ming": "辰",
+      "opposite": "戌",
+      "kejia": "火",
+      "direct": "金"
+    },
+    {
+      "ming": "巳",
+      "opposite": "亥",
+      "kejia": "木",
+      "direct": "水"
+    },
+    {
+      "ming": "午",
+      "opposite": "子",
+      "kejia": "土",
+      "direct": "日"
+    },
+    {
+      "ming": "未",
+      "opposite": "丑",
+      "kejia": "土",
+      "direct": "月"
+    },
+    {
+      "ming": "申",
+      "opposite": "寅",
+      "kejia": "木",
+      "direct": "水"
+    },
+    {
+      "ming": "酉",
+      "opposite": "卯",
+      "kejia": "火",
+      "direct": "金"
+    },
+    {
+      "ming": "戌",
+      "opposite": "辰",
+      "kejia": "金",
+      "direct": "火"
+    },
+    {
+      "ming": "亥",
+      "opposite": "巳",
+      "kejia": "水",
+      "direct": "木"
+    }
+  ],
+  "cases": [
+    {
+      "year": "甲",
+      "ming": "寅",
+      "keming": "木",
+      "kejia": "水"
+    },
+    {
+      "year": "甲",
+      "ming": "申",
+      "keming": "木",
+      "kejia": "木"
+    },
+    {
+      "year": "丙",
+      "ming": "寅",
+      "keming": "火",
+      "kejia": "水"
+    }
+  ],
+  "counts": {
+    "membership": 8,
+    "nonExceptionMembership": 8,
+    "ambiguous": [
+      "甲",
+      "乙",
+      "丙",
+      "戊",
+      "己",
+      "庚",
+      "壬"
+    ],
+    "unique": [
+      "癸"
+    ],
+    "rotation": 9,
+    "oldWenchang": 2,
+    "oldWenxing": 6,
+    "kejiaRoles": 7,
+    "directMatches": 0
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "scope": "frozen conventional hidden stems, discrete roles and address rules; not historical chart prediction"
+}
