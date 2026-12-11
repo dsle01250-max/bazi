@@ -1,0 +1,555 @@
+{
+  "sources": [
+    {
+      "path": "原始证据/GZ1150_497希腊史盘多层度主双传本与端点复装输入_chatgpt.json",
+      "blob": "428e97618e0c22a0d6a96e8de4a6476f099c6930"
+    },
+    {
+      "path": "原始证据/GZ1151_497双历同日季节时与托勒密双表及前望复装输入_chatgpt.json",
+      "blob": "579a7ecb10e0462121fefe8a7931ee135c71f2c3"
+    },
+    {
+      "path": "原始证据/GZ1154_双历元均时差独立生成与太阴度主福灵点消费实际输出_chatgpt.json",
+      "blob": "cb7f1423f129196302845a9ebefe00f522a130ab"
+    },
+    {
+      "path": "原始证据/GZ1157_855四星均衡点生成及月龄朔日独立判别实际输出_chatgpt.json",
+      "blob": "13bac366c7b2f764ff3004afdfad03da23980dc7"
+    },
+    {
+      "path": "原始证据/GZ1158_水星活动偏心圆与古例497及855三重判别实际输出_chatgpt.json",
+      "blob": "2552b70eee393c18217d588aec2771e79459c57e"
+    }
+  ],
+  "tracks": [
+    {
+      "name": "observed_control",
+      "geometry": {
+        "ra": 212.02336523505608,
+        "ad": -7.896884074825794,
+        "day": 164.20623185034842,
+        "seasonal": 13.683852654195702,
+        "theta": 226.8475389437681,
+        "asc": 302.17278524019764,
+        "mc": 229.38989645932938,
+        "afterNoonMinutes": 59.29669483484802
+      },
+      "rows": [
+        {
+          "id": "日",
+          "pos": 214.36666666666667,
+          "obs": 214.36666666666667,
+          "residual": 0,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "月",
+          "pos": 48.166666666666664,
+          "obs": 48.166666666666664,
+          "residual": 0,
+          "sign": 1,
+          "originalSign": 1
+        },
+        {
+          "id": "土",
+          "pos": 24.466666666666665,
+          "obs": 24.466666666666665,
+          "residual": 0,
+          "sign": 0,
+          "originalSign": 0
+        },
+        {
+          "id": "木",
+          "pos": 154.2,
+          "obs": 154.2,
+          "residual": 0,
+          "sign": 5,
+          "originalSign": 5
+        },
+        {
+          "id": "火",
+          "pos": 137.58333333333334,
+          "obs": 137.58333333333334,
+          "residual": 0,
+          "sign": 4,
+          "originalSign": 4
+        },
+        {
+          "id": "金",
+          "pos": 231.96666666666667,
+          "obs": 231.96666666666667,
+          "residual": 0,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "水",
+          "pos": 224.53333333333333,
+          "obs": 224.53333333333333,
+          "residual": 0,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "交点",
+          "pos": 16.066666666666666,
+          "obs": 16.066666666666666,
+          "residual": 0,
+          "sign": 0,
+          "originalSign": 0
+        },
+        {
+          "id": "上升",
+          "pos": 302.17278524019764,
+          "obs": 302.2,
+          "residual": -1.6328855881374693,
+          "sign": 10,
+          "originalSign": 10
+        },
+        {
+          "id": "天顶",
+          "pos": 229.38989645932938,
+          "obs": 229.36666666666667,
+          "residual": 1.3937875597639504,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "福点",
+          "pos": 135.97278524019765,
+          "obs": 136,
+          "residual": -1.6328855881374693,
+          "sign": 4,
+          "originalSign": 4
+        },
+        {
+          "id": "灵点",
+          "pos": 108.37278524019763,
+          "obs": 108.4,
+          "residual": -1.6328855881442905,
+          "sign": 3,
+          "originalSign": 3
+        }
+      ],
+      "score": [
+        {
+          "quantized": false,
+          "n": 95,
+          "match": 93,
+          "baseline": 93,
+          "changes": [],
+          "mismatches": [
+            {
+              "id": "木",
+              "k": "ex",
+              "pred": "水",
+              "text": "木"
+            },
+            {
+              "id": "水",
+              "k": "p",
+              "pred": "金",
+              "text": "木"
+            }
+          ]
+        },
+        {
+          "quantized": true,
+          "n": 95,
+          "match": 93,
+          "baseline": 93,
+          "changes": [],
+          "mismatches": [
+            {
+              "id": "木",
+              "k": "ex",
+              "pred": "水",
+              "text": "木"
+            },
+            {
+              "id": "水",
+              "k": "p",
+              "pred": "金",
+              "text": "木"
+            }
+          ]
+        }
+      ],
+      "allSigns": true,
+      "lotInvariant": 0
+    },
+    {
+      "name": "jones_table",
+      "geometry": {
+        "ra": 212.02336523505608,
+        "ad": -7.896884074825794,
+        "day": 164.20623185034842,
+        "seasonal": 13.683852654195702,
+        "theta": 226.8475389437681,
+        "asc": 302.17278524019764,
+        "mc": 229.38989645932938,
+        "afterNoonMinutes": 59.29669483484802
+      },
+      "rows": [
+        {
+          "id": "日",
+          "pos": 214.36666666666667,
+          "obs": 214.36666666666667,
+          "residual": 0,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "月",
+          "pos": 48.15,
+          "obs": 48.166666666666664,
+          "residual": -0.9999999999990905,
+          "sign": 1,
+          "originalSign": 1
+        },
+        {
+          "id": "土",
+          "pos": 24.45,
+          "obs": 24.466666666666665,
+          "residual": -0.9999999999990905,
+          "sign": 0,
+          "originalSign": 0
+        },
+        {
+          "id": "木",
+          "pos": 154.2,
+          "obs": 154.2,
+          "residual": 0,
+          "sign": 5,
+          "originalSign": 5
+        },
+        {
+          "id": "火",
+          "pos": 137.6,
+          "obs": 137.58333333333334,
+          "residual": 0.9999999999990905,
+          "sign": 4,
+          "originalSign": 4
+        },
+        {
+          "id": "金",
+          "pos": 231.98333333333332,
+          "obs": 231.96666666666667,
+          "residual": 0.9999999999990905,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "水",
+          "pos": 224.45,
+          "obs": 224.53333333333333,
+          "residual": -5.000000000002274,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "交点",
+          "pos": 16.05,
+          "obs": 16.066666666666666,
+          "residual": -0.9999999999990905,
+          "sign": 0,
+          "originalSign": 0
+        },
+        {
+          "id": "上升",
+          "pos": 302.17278524019764,
+          "obs": 302.2,
+          "residual": -1.6328855881374693,
+          "sign": 10,
+          "originalSign": 10
+        },
+        {
+          "id": "天顶",
+          "pos": 229.38989645932938,
+          "obs": 229.36666666666667,
+          "residual": 1.3937875597639504,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "福点",
+          "pos": 135.95611857353094,
+          "obs": 136,
+          "residual": -2.632885588143381,
+          "sign": 4,
+          "originalSign": 4
+        },
+        {
+          "id": "灵点",
+          "pos": 108.38945190686434,
+          "obs": 108.4,
+          "residual": -0.6328855881383788,
+          "sign": 3,
+          "originalSign": 3
+        }
+      ],
+      "score": [
+        {
+          "quantized": false,
+          "n": 95,
+          "match": 93,
+          "baseline": 93,
+          "changes": [],
+          "mismatches": [
+            {
+              "id": "木",
+              "k": "ex",
+              "pred": "水",
+              "text": "木"
+            },
+            {
+              "id": "水",
+              "k": "p",
+              "pred": "金",
+              "text": "木"
+            }
+          ]
+        },
+        {
+          "quantized": true,
+          "n": 95,
+          "match": 93,
+          "baseline": 93,
+          "changes": [],
+          "mismatches": [
+            {
+              "id": "木",
+              "k": "ex",
+              "pred": "水",
+              "text": "木"
+            },
+            {
+              "id": "水",
+              "k": "p",
+              "pred": "金",
+              "text": "木"
+            }
+          ]
+        }
+      ],
+      "allSigns": true,
+      "lotInvariant": 0
+    },
+    {
+      "name": "model",
+      "geometry": {
+        "ra": 212.039083020614,
+        "ad": -7.90036959860401,
+        "day": 164.19926080279197,
+        "seasonal": 13.683271733565997,
+        "theta": 226.86262739864384,
+        "asc": 302.1899271007705,
+        "mc": 229.40483882763687,
+        "afterNoonMinutes": 59.29417751211931
+      },
+      "rows": [
+        {
+          "id": "日",
+          "pos": 214.3829565919632,
+          "obs": 214.36666666666667,
+          "residual": 0.9773955177911375,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "月",
+          "pos": 48.158291679070885,
+          "obs": 48.166666666666664,
+          "residual": -0.502499255744624,
+          "sign": 1,
+          "originalSign": 1
+        },
+        {
+          "id": "交点",
+          "pos": 16.060156008268677,
+          "obs": 16.066666666666666,
+          "residual": -0.3906395038757182,
+          "sign": 0,
+          "originalSign": 0
+        },
+        {
+          "id": "土",
+          "pos": 24.45953489690652,
+          "obs": 24.466666666666665,
+          "residual": -0.42790618560729854,
+          "sign": 0,
+          "originalSign": 0
+        },
+        {
+          "id": "木",
+          "pos": 154.21005450808173,
+          "obs": 154.2,
+          "residual": 0.6032704849076254,
+          "sign": 5,
+          "originalSign": 5
+        },
+        {
+          "id": "火",
+          "pos": 137.54427608816172,
+          "obs": 137.58333333333334,
+          "residual": -2.3434347102988795,
+          "sign": 4,
+          "originalSign": 4
+        },
+        {
+          "id": "金",
+          "pos": 231.9724821699341,
+          "obs": 231.96666666666667,
+          "residual": 0.34893019604396613,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "水",
+          "pos": 224.56886288875216,
+          "obs": 224.53333333333333,
+          "residual": 2.1317733251316895,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "上升",
+          "pos": 302.1899271007705,
+          "obs": 302.2,
+          "residual": -0.6043739537699366,
+          "sign": 10,
+          "originalSign": 10
+        },
+        {
+          "id": "天顶",
+          "pos": 229.40483882763687,
+          "obs": 229.36666666666667,
+          "residual": 2.2903296582080657,
+          "sign": 7,
+          "originalSign": 7
+        },
+        {
+          "id": "福点",
+          "pos": 135.96526218787818,
+          "obs": 136,
+          "residual": -2.0842687273125193,
+          "sign": 4,
+          "originalSign": 4
+        },
+        {
+          "id": "灵点",
+          "pos": 108.41459201366285,
+          "obs": 108.4,
+          "residual": 0.8755208197726461,
+          "sign": 3,
+          "originalSign": 3
+        }
+      ],
+      "score": [
+        {
+          "quantized": false,
+          "n": 95,
+          "match": 93,
+          "baseline": 93,
+          "changes": [],
+          "mismatches": [
+            {
+              "id": "木",
+              "k": "ex",
+              "pred": "水",
+              "text": "木"
+            },
+            {
+              "id": "水",
+              "k": "p",
+              "pred": "金",
+              "text": "木"
+            }
+          ]
+        },
+        {
+          "quantized": true,
+          "n": 95,
+          "match": 93,
+          "baseline": 93,
+          "changes": [],
+          "mismatches": [
+            {
+              "id": "木",
+              "k": "ex",
+              "pred": "水",
+              "text": "木"
+            },
+            {
+              "id": "水",
+              "k": "p",
+              "pred": "金",
+              "text": "木"
+            }
+          ]
+        }
+      ],
+      "allSigns": true,
+      "lotInvariant": 5.684341886080802e-14
+    }
+  ],
+  "controls": [
+    {
+      "id": "lowerEgypt",
+      "latitude": 30.366666666666667,
+      "hour": 7.083333333333333,
+      "ra": 212.039083020614,
+      "ad": -7.90036959860401,
+      "day": 164.19926080279197,
+      "seasonal": 13.683271733565997,
+      "theta": 226.86262739864384,
+      "asc": 302.1899271007705,
+      "mc": 229.40483882763687,
+      "afterNoonMinutes": 59.29417751211931,
+      "ascResidual": -0.6043739537699366,
+      "mcResidual": 2.2903296582080657
+    },
+    {
+      "id": "Alexandria31",
+      "latitude": 31,
+      "hour": 7.083333333333333,
+      "ra": 212.039083020614,
+      "ad": -8.103234270383464,
+      "day": 163.79353145923307,
+      "seasonal": 13.649460954936089,
+      "theta": 226.82599905512808,
+      "asc": 301.78402188165114,
+      "mc": 229.36856391490753,
+      "afterNoonMinutes": 59.14766413805637,
+      "ascResidual": -24.958687100934185,
+      "mcResidual": 0.11383489445279338
+    },
+    {
+      "id": "sexagesimal7;12",
+      "latitude": 30.366666666666667,
+      "hour": 7.2,
+      "ra": 212.039083020614,
+      "ad": -7.90036959860401,
+      "day": 164.19926080279197,
+      "seasonal": 13.683271733565997,
+      "theta": 228.45900910089318,
+      "asc": 304.0160397206018,
+      "mc": 230.98185365186487,
+      "afterNoonMinutes": 65.6797043211168,
+      "ascResidual": 108.9623832361076,
+      "mcResidual": 96.91121911189157
+    }
+  ],
+  "scope": "Assembly from existing generated outputs, common planar geometry with historical parameters; not actual ancient table lookup, no independent new observation; preceding Full Moon and planetary latitude not generated.",
+  "checks": {
+    "eight": true,
+    "twelve": true,
+    "lot": true,
+    "signs": true,
+    "roles": true,
+    "modelUnder3": true,
+    "timeNegative": true,
+    "retainedMismatch": true
+  }
+}
