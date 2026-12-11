@@ -1,0 +1,105 @@
+{
+  "eps": 23.525,
+  "rows": [
+    {
+      "n": 100,
+      "p": [
+        144.39,
+        0.5
+      ],
+      "s": [
+        144.47,
+        0.27
+      ],
+      "eqP": [
+        146.88023585051684,
+        13.910322961962558
+      ],
+      "eqS": [
+        146.87869695776504,
+        13.666812246023742
+      ],
+      "longitudeDiffArcmin": -4.80000000000075,
+      "raDiffArcmin": 0.09233356510776503,
+      "decDiffArcmin": 14.61064295632898,
+      "zeroLatRaDiffArcmin": -4.651830139839603,
+      "equalLatRaDiffArcmin": -4.656136044090999,
+      "requiredPlanetLat": 0.4955317548073688,
+      "latResidualArcmin": 0.26809471155787357,
+      "roundingCornerRangeArcmin": [
+        -0.6964475511085766,
+        0.8811147122753482
+      ],
+      "sphericalDistanceArcmin": 14.610918135871584,
+      "compensation": 0.980151131418795
+    },
+    {
+      "n": 60,
+      "p": [
+        144.65,
+        0.8333333333333334
+      ],
+      "s": [
+        144.78333333333333,
+        0.45
+      ],
+      "eqP": [
+        147.24782329627814,
+        14.137294179360863
+      ],
+      "eqS": [
+        147.24462880921445,
+        13.73144899541875
+      ],
+      "longitudeDiffArcmin": -7.999999999999545,
+      "raDiffArcmin": 0.19166922382169105,
+      "decDiffArcmin": 24.350711036526747,
+      "zeroLatRaDiffArcmin": -7.746884420448623,
+      "equalLatRaDiffArcmin": -7.758714299229723,
+      "requiredPlanetLat": 0.8241060395349921,
+      "latResidualArcmin": 0.5536376279004784,
+      "roundingCornerRangeArcmin": [
+        -1.1246874044559263,
+        1.508025994950799
+      ],
+      "sphericalDistanceArcmin": 24.351421612189224,
+      "compensation": 0.9752585409283038
+    }
+  ],
+  "follow": {
+    "old": -1.2000000000000002,
+    "new": 2.166666666666667,
+    "reported": "east"
+  },
+  "checks": [
+    {
+      "k": "both full coordinate residual < 1 arcminute",
+      "v": true
+    },
+    {
+      "k": "zero latitude residual > 4 arcminutes",
+      "v": true
+    },
+    {
+      "k": "equal latitude residual > 4 arcminutes",
+      "v": true
+    },
+    {
+      "k": "both rounding ranges include zero",
+      "v": true
+    },
+    {
+      "k": "nonzero spherical separation",
+      "v": true
+    },
+    {
+      "k": "inverse root closes",
+      "v": true
+    },
+    {
+      "k": "old versus new directional prediction",
+      "v": true
+    }
+  ],
+  "scope": "published coordinates conditional; no native planet production; no modern epoch/date conversion"
+}
