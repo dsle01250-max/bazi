@@ -1,0 +1,32 @@
+{
+  "scope": "Time unit 1/60 second (half-unit retained for half month); angles arcseconds; conditional shared native first-mean-conjunction root, not an independent absolute historical ephemeris. Sexagenary index uses source numbering.",
+  "M": 153086589,
+  "root": 195355260,
+  "rootB": 506395260,
+  "A": 1802764440,
+  "B": 2113804440,
+  "septemberModulo": 247564440,
+  "printedBResidualDays": 4,
+  "march": 884244910.5,
+  "marchResidualSeconds": -0.825,
+  "tenMonthResidualSeconds": -0.5,
+  "halfMonthResidualSeconds": 0.425,
+  "annualResidualSeconds": 0.2,
+  "moonAnomalyArcsec": 571576,
+  "moonBackFromSecondArcsec": 571566,
+  "moonStageResidualArcsec": 10,
+  "moonInterpolationResidualArcsec": -2.7911111111106948,
+  "checks": {
+    "rootCongruence": true,
+    "septemberA": true,
+    "septemberB": true,
+    "printedBConflict": true,
+    "sameSexagenary": true,
+    "tenMonthRounding": true,
+    "halfMonthRounding": true,
+    "marchWithinOneSecond": true,
+    "annualClosure": true,
+    "moonAnomaly": true,
+    "moonStageConflict": true
+  }
+}
