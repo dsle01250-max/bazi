@@ -1,0 +1,68 @@
+{
+  "scope": "conditional test, not original-table reconstruction; two geographic proxies not documented natal site; one common solar longitude only",
+  "source": {
+    "a": 253.38333333333333,
+    "c": 256.5833333333333,
+    "delta": 3.2000000000000455,
+    "deltaArcminutes": 192.00000000000273,
+    "sourceAsc": 255
+  },
+  "speedBound": 1.0284889862003126,
+  "gapTimeMinDays": 3.1113604938272044,
+  "genericTwoHourBound": 0.08570741551669271,
+  "remainingGapAfterTwoHours": 3.1142925844833527,
+  "rows": [
+    {
+      "latitudeProxy": 25.7,
+      "dayHours": 10.467548930106384,
+      "seasonalHourMinutes": 52.337744650531924,
+      "start": 168036.78192606397,
+      "end": 168036.81827171997,
+      "sunStart": 250.87045068261125,
+      "sunMid": 250.8891376633137,
+      "sunEnd": 250.90782461923675,
+      "solarSpan": 0.03737393662549948,
+      "bound": 0.0373811068997475,
+      "errA": -2.5128826507220765,
+      "errC": -5.712882650722122,
+      "sameHourUnexplainedLowerBound": 3.162618893100298
+    },
+    {
+      "latitudeProxy": 31.2,
+      "dayHours": 10.063826514934783,
+      "seasonalHourMinutes": 50.31913257467392,
+      "start": 168036.7903369476,
+      "end": 168036.82528078966,
+      "sunStart": 250.87909953330814,
+      "sunMid": 250.89706576618028,
+      "sunEnd": 250.9150319760273,
+      "solarSpan": 0.035932442719172286,
+      "bound": 0.03593935670014271,
+      "errA": -2.5042338000251902,
+      "errC": -5.704233800025122,
+      "sameHourUnexplainedLowerBound": 3.1640606432999028
+    }
+  ],
+  "termRows": [
+    {
+      "id": "ab",
+      "sun": 253.38333333333333,
+      "asc": 255,
+      "ascMinusSun": 1.6166666666666742
+    },
+    {
+      "id": "c",
+      "sun": 256.5833333333333,
+      "asc": null,
+      "ascMinusSun": null
+    }
+  ],
+  "checks": {
+    "gapArcminutes": true,
+    "sameZodiac": true,
+    "withinHourCannotExplain": true,
+    "twoHourCannotExplain": true,
+    "threeCivilDaysInsufficient": true,
+    "oneCommonCoordinatePairUnderdetermined": true
+  }
+}
