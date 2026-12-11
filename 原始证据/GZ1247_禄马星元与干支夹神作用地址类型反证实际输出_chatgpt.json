@@ -1,0 +1,103 @@
+{
+  "head": "1c07c4f7457328472f29a16f4f63a863bd8a0a01",
+  "rows": [
+    {
+      "year": "甲寅",
+      "L": 2,
+      "M": 8,
+      "Lrole": "木",
+      "Mrole": "水",
+      "target": 8,
+      "starL": 7,
+      "starM": 9,
+      "symbolic": false,
+      "stellar": true
+    },
+    {
+      "year": "甲寅",
+      "L": 2,
+      "M": 8,
+      "Lrole": "木",
+      "Mrole": "水",
+      "target": 8,
+      "starL": 7,
+      "starM": 10,
+      "symbolic": false,
+      "stellar": false
+    },
+    {
+      "year": "乙亥",
+      "L": 3,
+      "M": 5,
+      "Lrole": "火",
+      "Mrole": "水",
+      "target": 4,
+      "starL": 3,
+      "starM": 5,
+      "symbolic": true,
+      "stellar": true
+    },
+    {
+      "year": "乙亥",
+      "L": 3,
+      "M": 5,
+      "Lrole": "火",
+      "Mrole": "水",
+      "target": 4,
+      "starL": 3,
+      "starM": 6,
+      "symbolic": true,
+      "stellar": false
+    }
+  ],
+  "sourceCases": [
+    {
+      "year": "甲寅",
+      "center": "申",
+      "role1": "木",
+      "role2": "水",
+      "geometry": "左右夹",
+      "outcome": "原文贵格"
+    },
+    {
+      "year": "甲寅",
+      "center": "酉",
+      "role1": "土",
+      "role2": "金",
+      "geometry": "守命；土贵人兼生曜、季月居实",
+      "outcome": "一星满用"
+    },
+    {
+      "year": "六庚",
+      "sect": "昼",
+      "noble": "土",
+      "geometry": "申命、凶星未酉夹",
+      "outcome": "化贵为鬼"
+    },
+    {
+      "year": "六庚",
+      "sect": "夜",
+      "noble": "月",
+      "geometry": "午命、月躔未，木气吊起三合对照",
+      "outcome": "贵曜受制"
+    },
+    {
+      "year": "寅年",
+      "center": "戌",
+      "role1": "水",
+      "role2": "罗",
+      "geometry": "酉亥拱夹",
+      "outcome": "原文贱格"
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "scope": "synthetic discrete placements, not ephemerides; geometry only, not predictive validation"
+}
