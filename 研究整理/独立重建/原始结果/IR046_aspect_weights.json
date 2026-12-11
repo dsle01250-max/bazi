@@ -1,0 +1,660 @@
+{
+  "scope": "source score-to-duration examples; source aspect example; conditional cross-section recombination of anonymous 7.2 inputs with literal 2.3 formulas; not historical chart reconstruction",
+  "chart": [
+    {
+      "id": "Moon",
+      "a": 162850
+    },
+    {
+      "id": "Asc",
+      "a": 308450
+    },
+    {
+      "id": "Sun",
+      "a": 361540
+    },
+    {
+      "id": "Mercury",
+      "a": 442100
+    },
+    {
+      "id": "Venus",
+      "a": 498630
+    },
+    {
+      "id": "Jupiter",
+      "a": 678345
+    },
+    {
+      "id": "Saturn",
+      "a": 957055
+    },
+    {
+      "id": "Mars",
+      "a": 1080000
+    }
+  ],
+  "original": [
+    {
+      "level": "year",
+      "unit": "solar_day",
+      "T": 360,
+      "w": [
+        [
+          "Sun",
+          50
+        ],
+        [
+          "Moon",
+          40
+        ],
+        [
+          "Mercury",
+          30
+        ],
+        [
+          "Jupiter",
+          20
+        ],
+        [
+          "Saturn",
+          10
+        ]
+      ],
+      "expected": [
+        120,
+        96,
+        72,
+        48,
+        24
+      ],
+      "status": "OK",
+      "total": 150,
+      "periods": [
+        {
+          "id": "Sun",
+          "weight": 50,
+          "duration": 120,
+          "start": 0,
+          "end": 120
+        },
+        {
+          "id": "Moon",
+          "weight": 40,
+          "duration": 96,
+          "start": 120,
+          "end": 216
+        },
+        {
+          "id": "Mercury",
+          "weight": 30,
+          "duration": 72,
+          "start": 216,
+          "end": 288
+        },
+        {
+          "id": "Jupiter",
+          "weight": 20,
+          "duration": 48,
+          "start": 288,
+          "end": 336
+        },
+        {
+          "id": "Saturn",
+          "weight": 10,
+          "duration": 24,
+          "start": 336,
+          "end": 360
+        }
+      ]
+    },
+    {
+      "level": "month",
+      "unit": "solar_day",
+      "T": 30,
+      "w": [
+        [
+          "Sun",
+          40
+        ],
+        [
+          "Mars",
+          25
+        ],
+        [
+          "Venus",
+          15
+        ],
+        [
+          "Moon",
+          10
+        ]
+      ],
+      "expected": [
+        13.333333333333334,
+        8.333333333333334,
+        5,
+        3.3333333333333335
+      ],
+      "status": "OK",
+      "total": 90,
+      "periods": [
+        {
+          "id": "Sun",
+          "weight": 40,
+          "duration": 13.333333333333334,
+          "start": 0,
+          "end": 13.333333333333334
+        },
+        {
+          "id": "Mars",
+          "weight": 25,
+          "duration": 8.333333333333334,
+          "start": 13.333333333333334,
+          "end": 21.666666666666668
+        },
+        {
+          "id": "Venus",
+          "weight": 15,
+          "duration": 5,
+          "start": 21.666666666666668,
+          "end": 26.666666666666668
+        },
+        {
+          "id": "Moon",
+          "weight": 10,
+          "duration": 3.3333333333333335,
+          "start": 26.666666666666668,
+          "end": 30
+        }
+      ]
+    },
+    {
+      "level": "day",
+      "unit": "ghati",
+      "T": 60,
+      "w": [
+        [
+          "Moon",
+          45
+        ],
+        [
+          "Jupiter",
+          30
+        ],
+        [
+          "Venus",
+          20
+        ],
+        [
+          "Saturn",
+          15
+        ],
+        [
+          "Mars",
+          10
+        ]
+      ],
+      "expected": [
+        22.5,
+        15,
+        10,
+        7.5,
+        5
+      ],
+      "status": "OK",
+      "total": 120,
+      "periods": [
+        {
+          "id": "Moon",
+          "weight": 45,
+          "duration": 22.5,
+          "start": 0,
+          "end": 22.5
+        },
+        {
+          "id": "Jupiter",
+          "weight": 30,
+          "duration": 15,
+          "start": 22.5,
+          "end": 37.5
+        },
+        {
+          "id": "Venus",
+          "weight": 20,
+          "duration": 10,
+          "start": 37.5,
+          "end": 47.5
+        },
+        {
+          "id": "Saturn",
+          "weight": 15,
+          "duration": 7.5,
+          "start": 47.5,
+          "end": 55
+        },
+        {
+          "id": "Mars",
+          "weight": 10,
+          "duration": 5,
+          "start": 55,
+          "end": 60
+        }
+      ]
+    }
+  ],
+  "sourceExample": {
+    "difference": 160,
+    "linear": 20,
+    "balabhadra": 20,
+    "tuka": 0
+  },
+  "models": {
+    "linear": {
+      "rows": [
+        {
+          "id": "Moon",
+          "a": 162850,
+          "d": 145600,
+          "sector": 1,
+          "signDifference": 1,
+          "weight": 13.925925925925926
+        },
+        {
+          "id": "Sun",
+          "a": 361540,
+          "d": 1242910,
+          "sector": 11,
+          "signDifference": 11,
+          "weight": 30.505555555555556
+        },
+        {
+          "id": "Mercury",
+          "a": 442100,
+          "d": 1162350,
+          "sector": 10,
+          "signDifference": 10,
+          "weight": 2.375
+        },
+        {
+          "id": "Venus",
+          "a": 498630,
+          "d": 1105820,
+          "sector": 10,
+          "signDifference": 10,
+          "weight": 7.609259259259259
+        },
+        {
+          "id": "Jupiter",
+          "a": 678345,
+          "d": 926105,
+          "sector": 8,
+          "signDifference": 8,
+          "weight": 27.74861111111111
+        },
+        {
+          "id": "Saturn",
+          "a": 957055,
+          "d": 647395,
+          "sector": 5,
+          "signDifference": 6,
+          "weight": 59.66388888888889
+        },
+        {
+          "id": "Mars",
+          "a": 1080000,
+          "d": 524450,
+          "sector": 4,
+          "signDifference": 4,
+          "weight": 6.479166666666664
+        }
+      ],
+      "status": "OK",
+      "total": 148.3074074074074,
+      "periods": [
+        {
+          "id": "Saturn",
+          "weight": 59.66388888888889,
+          "duration": 144.82756037259946,
+          "start": 0,
+          "end": 144.82756037259946
+        },
+        {
+          "id": "Sun",
+          "weight": 30.505555555555556,
+          "duration": 74.0488974352571,
+          "start": 144.82756037259946,
+          "end": 218.87645780785658
+        },
+        {
+          "id": "Jupiter",
+          "weight": 27.74861111111111,
+          "duration": 67.35671652973055,
+          "start": 218.87645780785658,
+          "end": 286.2331743375871
+        },
+        {
+          "id": "Moon",
+          "weight": 13.925925925925926,
+          "duration": 33.803661064355815,
+          "start": 286.2331743375871,
+          "end": 320.03683540194294
+        },
+        {
+          "id": "Venus",
+          "weight": 7.609259259259259,
+          "duration": 18.47064405763804,
+          "start": 320.03683540194294,
+          "end": 338.50747945958096
+        },
+        {
+          "id": "Mars",
+          "weight": 6.479166666666664,
+          "duration": 15.72746797193017,
+          "start": 338.50747945958096,
+          "end": 354.23494743151116
+        },
+        {
+          "id": "Mercury",
+          "weight": 2.375,
+          "duration": 5.7650525684888745,
+          "start": 354.23494743151116,
+          "end": 360.00000000000006
+        }
+      ]
+    },
+    "tuka": {
+      "rows": [
+        {
+          "id": "Moon",
+          "a": 162850,
+          "d": 145600,
+          "sector": 1,
+          "signDifference": 1,
+          "weight": 0
+        },
+        {
+          "id": "Sun",
+          "a": 361540,
+          "d": 1242910,
+          "sector": 11,
+          "signDifference": 11,
+          "weight": 0
+        },
+        {
+          "id": "Mercury",
+          "a": 442100,
+          "d": 1162350,
+          "sector": 10,
+          "signDifference": 10,
+          "weight": 3.5625
+        },
+        {
+          "id": "Venus",
+          "a": 498630,
+          "d": 1105820,
+          "sector": 10,
+          "signDifference": 10,
+          "weight": 11.413888888888888
+        },
+        {
+          "id": "Jupiter",
+          "a": 678345,
+          "d": 926105,
+          "sector": 8,
+          "signDifference": 8,
+          "weight": 19.122916666666665
+        },
+        {
+          "id": "Saturn",
+          "a": 957055,
+          "d": 647395,
+          "sector": 5,
+          "signDifference": 6,
+          "weight": 0
+        },
+        {
+          "id": "Mars",
+          "a": 1080000,
+          "d": 524450,
+          "sector": 4,
+          "signDifference": 4,
+          "weight": 6.479166666666664
+        }
+      ],
+      "status": "OK",
+      "total": 40.57847222222222,
+      "periods": [
+        {
+          "id": "Jupiter",
+          "weight": 19.122916666666665,
+          "duration": 169.65276470487566,
+          "start": 0,
+          "end": 169.65276470487566
+        },
+        {
+          "id": "Venus",
+          "weight": 11.413888888888888,
+          "duration": 101.26058905070767,
+          "start": 169.65276470487566,
+          "end": 270.91335375558333
+        },
+        {
+          "id": "Mars",
+          "weight": 6.479166666666664,
+          "duration": 57.48121780500743,
+          "start": 270.91335375558333,
+          "end": 328.39457156059075
+        },
+        {
+          "id": "Mercury",
+          "weight": 3.5625,
+          "duration": 31.60542843940924,
+          "start": 328.39457156059075,
+          "end": 360
+        }
+      ]
+    }
+  },
+  "delta": [
+    {
+      "id": "Moon",
+      "weightBefore": 0,
+      "weightAfter": 0,
+      "durationBefore": 0,
+      "durationAfter": 0
+    },
+    {
+      "id": "Sun",
+      "weightBefore": 0,
+      "weightAfter": 0,
+      "durationBefore": 0,
+      "durationAfter": 0
+    },
+    {
+      "id": "Mercury",
+      "weightBefore": 3.5625,
+      "weightAfter": 3.5625,
+      "durationBefore": 31.60542843940924,
+      "durationAfter": 30.478768174541617
+    },
+    {
+      "id": "Venus",
+      "weightBefore": 11.413888888888888,
+      "weightAfter": 11.413888888888888,
+      "durationBefore": 101.26058905070767,
+      "durationAfter": 97.65088376545147
+    },
+    {
+      "id": "Jupiter",
+      "weightBefore": 19.122916666666665,
+      "weightAfter": 19.122916666666665,
+      "durationBefore": 169.65276470487566,
+      "durationAfter": 163.6050368854488
+    },
+    {
+      "id": "Saturn",
+      "weightBefore": 0,
+      "weightAfter": 0,
+      "durationBefore": 0,
+      "durationAfter": 0
+    },
+    {
+      "id": "Mars",
+      "weightBefore": 6.479166666666664,
+      "weightAfter": 7.979166666666664,
+      "durationBefore": 57.48121780500743,
+      "durationAfter": 68.26531117455811
+    }
+  ],
+  "after": {
+    "rows": [
+      {
+        "id": "Moon",
+        "a": 162850,
+        "d": 145600,
+        "sector": 1,
+        "signDifference": 1,
+        "weight": 0
+      },
+      {
+        "id": "Sun",
+        "a": 361540,
+        "d": 1242910,
+        "sector": 11,
+        "signDifference": 11,
+        "weight": 0
+      },
+      {
+        "id": "Mercury",
+        "a": 442100,
+        "d": 1162350,
+        "sector": 10,
+        "signDifference": 10,
+        "weight": 3.5625
+      },
+      {
+        "id": "Venus",
+        "a": 498630,
+        "d": 1105820,
+        "sector": 10,
+        "signDifference": 10,
+        "weight": 11.413888888888888
+      },
+      {
+        "id": "Jupiter",
+        "a": 678345,
+        "d": 926105,
+        "sector": 8,
+        "signDifference": 8,
+        "weight": 19.122916666666665
+      },
+      {
+        "id": "Saturn",
+        "a": 957055,
+        "d": 647395,
+        "sector": 5,
+        "signDifference": 6,
+        "weight": 0
+      },
+      {
+        "id": "Mars",
+        "a": 1083600,
+        "d": 520850,
+        "sector": 4,
+        "signDifference": 4,
+        "weight": 7.979166666666664
+      }
+    ],
+    "status": "OK",
+    "total": 42.07847222222222,
+    "periods": [
+      {
+        "id": "Jupiter",
+        "weight": 19.122916666666665,
+        "duration": 163.6050368854488,
+        "start": 0,
+        "end": 163.6050368854488
+      },
+      {
+        "id": "Venus",
+        "weight": 11.413888888888888,
+        "duration": 97.65088376545147,
+        "start": 163.6050368854488,
+        "end": 261.2559206509003
+      },
+      {
+        "id": "Mars",
+        "weight": 7.979166666666664,
+        "duration": 68.26531117455811,
+        "start": 261.2559206509003,
+        "end": 329.5212318254584
+      },
+      {
+        "id": "Mercury",
+        "weight": 3.5625,
+        "duration": 30.478768174541617,
+        "start": 329.5212318254584,
+        "end": 360.00000000000006
+      }
+    ]
+  },
+  "scale": {
+    "status": "OK",
+    "total": 450,
+    "periods": [
+      {
+        "id": "Sun",
+        "weight": 150,
+        "duration": 120,
+        "start": 0,
+        "end": 120
+      },
+      {
+        "id": "Moon",
+        "weight": 120,
+        "duration": 96,
+        "start": 120,
+        "end": 216
+      },
+      {
+        "id": "Mercury",
+        "weight": 90,
+        "duration": 72,
+        "start": 216,
+        "end": 288
+      },
+      {
+        "id": "Jupiter",
+        "weight": 60,
+        "duration": 48,
+        "start": 288,
+        "end": 336
+      },
+      {
+        "id": "Saturn",
+        "weight": 30,
+        "duration": 24,
+        "start": 336,
+        "end": 360
+      }
+    ]
+  },
+  "noAspect": {
+    "status": "ZERO_ASPECT_BUDGET",
+    "total": 0,
+    "periods": []
+  },
+  "checks": {
+    "all14": true,
+    "allClose": true,
+    "sourceExample": true,
+    "zeroBlocked": true,
+    "scaleInvariant": true,
+    "modelsClose": true,
+    "eligibilityDiff": true,
+    "onlyMarsWeightChanges": true,
+    "unchangedOthersReallocated": true,
+    "shiftedClose": true
+  }
+}
