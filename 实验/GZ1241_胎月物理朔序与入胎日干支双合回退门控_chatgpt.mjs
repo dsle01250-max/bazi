@@ -1,0 +1,3 @@
+// GZ1241: conditional physical-month search, independent of historical date or medical inference.
+const run=()=>{let hist=[0,0,0],stem={},byPair={},witness=[];for(let a of [29,30])for(let b of [29,30])for(let c of [29,30])for(let t=0;t<60;t++){let k=t<a?0:t<a+b?1:2;hist[k]++;let n=Array.from({length:a},(_,i)=>i).filter(i=>i%10===t%10).length;stem[n]=(stem[n]||0)+1;let p=`${a}+${b}`;byPair[p]??=[0,0,0];byPair[p][k]++;if(k===2&&c===29)witness.push({a,b,c,t});if(t>=a+b+c||n<2)throw Error("invariant");}if(hist.join()!=="236,236,8"||stem[2]!==24||stem[3]!==456)throw Error("count");return {cases:480,hist,stem,byPair,witness}};
+console.log(JSON.stringify(run(),null,2));
