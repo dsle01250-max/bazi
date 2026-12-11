@@ -1,0 +1,237 @@
+{
+  "scope": "published textual chart values and editor reconstructions, not independent ephemerides or predictive validation; selected endpoint-pair comparison not historical transmission proof",
+  "lots": [
+    {
+      "source": "text",
+      "s": 1825,
+      "l": 7320,
+      "plus": 1295,
+      "minus": 11905,
+      "plusResidual": -985,
+      "minusResidual": 9625
+    },
+    {
+      "source": "Mumtahan",
+      "s": 1835,
+      "l": 8327,
+      "plus": 2292,
+      "minus": 10908,
+      "plusResidual": 12,
+      "minusResidual": 8628
+    },
+    {
+      "source": "Battani",
+      "s": 1826,
+      "l": 8330,
+      "plus": 2304,
+      "minus": 10896,
+      "plusResidual": 24,
+      "minusResidual": 8616
+    },
+    {
+      "source": "direction lunar value + text solar",
+      "s": 1825,
+      "l": 9120,
+      "plus": 3095,
+      "minus": 10105,
+      "plusResidual": 815,
+      "minusResidual": 7825
+    }
+  ],
+  "radix": {
+    "A": 9,
+    "M": 7
+  },
+  "rows": [
+    {
+      "id": "6 A",
+      "year": 622,
+      "preEquinox": true,
+      "anchor": "A",
+      "observed": 11,
+      "n": 50,
+      "base": 9,
+      "predicted": 11,
+      "civilYear": 0,
+      "wrongAnchor": 9,
+      "reverse": 7,
+      "predictedName": "Pisces"
+    },
+    {
+      "id": "6 M",
+      "year": 622,
+      "preEquinox": true,
+      "anchor": "M",
+      "observed": 9,
+      "n": 50,
+      "base": 7,
+      "predicted": 9,
+      "civilYear": 10,
+      "wrongAnchor": 11,
+      "reverse": 5,
+      "predictedName": "Capricorn"
+    },
+    {
+      "id": "10 A",
+      "year": 630,
+      "preEquinox": false,
+      "anchor": "A",
+      "observed": 8,
+      "n": 59,
+      "base": 9,
+      "predicted": 8,
+      "civilYear": 8,
+      "wrongAnchor": 6,
+      "reverse": 10,
+      "predictedName": "Sagittarius"
+    },
+    {
+      "id": "10 M",
+      "year": 630,
+      "preEquinox": false,
+      "anchor": "M",
+      "observed": 6,
+      "n": 59,
+      "base": 7,
+      "predicted": 6,
+      "civilYear": 6,
+      "wrongAnchor": 8,
+      "reverse": 8,
+      "predictedName": "Libra"
+    },
+    {
+      "id": "12 A",
+      "year": 632,
+      "preEquinox": false,
+      "anchor": "A",
+      "observed": 10,
+      "n": 61,
+      "base": 9,
+      "predicted": 10,
+      "civilYear": 10,
+      "wrongAnchor": 8,
+      "reverse": 8,
+      "predictedName": "Aquarius"
+    }
+  ],
+  "global": [
+    {
+      "id": 4,
+      "year": 609,
+      "observed": 10,
+      "from571": 10,
+      "from6": 9,
+      "implied571": 8
+    },
+    {
+      "id": 6,
+      "year": 621,
+      "observed": 9,
+      "from571": 10,
+      "from6": 9,
+      "implied571": 7
+    },
+    {
+      "id": 8,
+      "year": 630,
+      "observed": 6,
+      "from571": 7,
+      "from6": 6,
+      "implied571": 7
+    }
+  ],
+  "china": {
+    "s": 0,
+    "h": 9,
+    "M": 6,
+    "operator": "s+3-h mod12",
+    "comparison": "fixed anchor plus signed displacement; distinct input clock and address convention"
+  },
+  "gateRows": [
+    {
+      "role": "brothers",
+      "from": "Saturn",
+      "to": "Jupiter",
+      "chinaReverse": false,
+      "arabReverse": false,
+      "dayPairMatch": true,
+      "nightPairMatch": true
+    },
+    {
+      "role": "wife/Hermes male marriage",
+      "from": "Saturn",
+      "to": "Venus",
+      "chinaReverse": false,
+      "arabReverse": false,
+      "dayPairMatch": true,
+      "nightPairMatch": true
+    },
+    {
+      "role": "husband/Hermes female marriage",
+      "from": "Venus",
+      "to": "Saturn",
+      "chinaReverse": false,
+      "arabReverse": false,
+      "dayPairMatch": true,
+      "nightPairMatch": true
+    },
+    {
+      "role": "children",
+      "from": "Jupiter",
+      "to": "Saturn",
+      "chinaReverse": false,
+      "arabReverse": true,
+      "dayPairMatch": true,
+      "nightPairMatch": false
+    },
+    {
+      "role": "property",
+      "from": "lord2",
+      "to": "cusp2",
+      "chinaReverse": false,
+      "arabReverse": true,
+      "dayPairMatch": true,
+      "nightPairMatch": false
+    },
+    {
+      "role": "father/parents Saturn branch",
+      "from": "Sun",
+      "to": "Saturn",
+      "chinaReverse": true,
+      "arabReverse": true,
+      "dayPairMatch": true,
+      "nightPairMatch": true
+    },
+    {
+      "role": "mother",
+      "from": "Venus",
+      "to": "Moon",
+      "chinaReverse": true,
+      "arabReverse": true,
+      "dayPairMatch": true,
+      "nightPairMatch": true
+    },
+    {
+      "role": "Spirit",
+      "from": "Moon",
+      "to": "Sun",
+      "chinaReverse": true,
+      "arabReverse": true,
+      "dayPairMatch": true,
+      "nightPairMatch": true
+    }
+  ],
+  "checks": {
+    "textFails": true,
+    "recomputedFitsWithinDegree": true,
+    "directionValueFails": true,
+    "reflection": true,
+    "radixAll": true,
+    "civilYearFails": true,
+    "anchorFails": true,
+    "reverseFails": true,
+    "globalConflict": true,
+    "china": true,
+    "gateNotUniversal": true
+  }
+}
