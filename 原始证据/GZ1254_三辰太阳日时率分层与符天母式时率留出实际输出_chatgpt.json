@@ -1,0 +1,526 @@
+{
+  "scope": "electronic transcription; equal duration qi and half-cycle reflection are conditional, not established native implementation; P61 day-rate matches are regression, hourly test new",
+  "D": [
+    105,
+    104,
+    103,
+    102,
+    101,
+    100,
+    100,
+    99,
+    98,
+    97,
+    96,
+    95,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "H": [
+    874,
+    876,
+    848,
+    849,
+    841,
+    823,
+    823,
+    824,
+    818,
+    808,
+    800,
+    796,
+    796,
+    800,
+    808,
+    818,
+    824,
+    823,
+    823,
+    841,
+    849,
+    848,
+    876,
+    874
+  ],
+  "e": [
+    -12,
+    112,
+    -124,
+    -12,
+    -8,
+    -124,
+    -124,
+    -12,
+    16,
+    -4,
+    0,
+    52,
+    52,
+    0,
+    -4,
+    16,
+    -12,
+    -124,
+    -124,
+    -8,
+    -12,
+    -124,
+    112,
+    -12
+  ],
+  "cum": [
+    0,
+    -12,
+    100,
+    -24,
+    -36,
+    -44,
+    -168,
+    -292,
+    -304,
+    -288,
+    -292,
+    -292,
+    -240,
+    -188,
+    -188,
+    -192,
+    -176,
+    -188,
+    -312,
+    -436,
+    -444,
+    -456,
+    -580,
+    -468,
+    -480
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "models": [
+    {
+      "Y": 365.245,
+      "dayMatches": 24,
+      "hourMatches": 0,
+      "rows": [
+        {
+          "i": 0,
+          "v": 1.0505398358585858,
+          "dExpected": 105,
+          "hExpected": 875,
+          "hActual": 874,
+          "hResidual": -1
+        },
+        {
+          "i": 1,
+          "v": 1.0413164772727272,
+          "dExpected": 104,
+          "hExpected": 868,
+          "hActual": 876,
+          "hResidual": 8
+        },
+        {
+          "i": 2,
+          "v": 1.0320931186868687,
+          "dExpected": 103,
+          "hExpected": 860,
+          "hActual": 848,
+          "hResidual": -12
+        },
+        {
+          "i": 3,
+          "v": 1.0228697601010102,
+          "dExpected": 102,
+          "hExpected": 852,
+          "hActual": 849,
+          "hResidual": -3
+        },
+        {
+          "i": 4,
+          "v": 1.0136464015151516,
+          "dExpected": 101,
+          "hExpected": 845,
+          "hActual": 841,
+          "hResidual": -4
+        },
+        {
+          "i": 5,
+          "v": 1.0044230429292929,
+          "dExpected": 100,
+          "hExpected": 837,
+          "hActual": 823,
+          "hResidual": -14
+        },
+        {
+          "i": 6,
+          "v": 0.9951996843434343,
+          "dExpected": 100,
+          "hExpected": 829,
+          "hActual": 823,
+          "hResidual": -6
+        },
+        {
+          "i": 7,
+          "v": 0.9859763257575758,
+          "dExpected": 99,
+          "hExpected": 822,
+          "hActual": 824,
+          "hResidual": 2
+        },
+        {
+          "i": 8,
+          "v": 0.9767529671717172,
+          "dExpected": 98,
+          "hExpected": 814,
+          "hActual": 818,
+          "hResidual": 4
+        },
+        {
+          "i": 9,
+          "v": 0.9675296085858586,
+          "dExpected": 97,
+          "hExpected": 806,
+          "hActual": 808,
+          "hResidual": 2
+        },
+        {
+          "i": 10,
+          "v": 0.95830625,
+          "dExpected": 96,
+          "hExpected": 799,
+          "hActual": 800,
+          "hResidual": 1
+        },
+        {
+          "i": 11,
+          "v": 0.9490828914141414,
+          "dExpected": 95,
+          "hExpected": 791,
+          "hActual": 796,
+          "hResidual": 5
+        },
+        {
+          "i": 12,
+          "v": 0.9490828914141414,
+          "dExpected": 95,
+          "hExpected": 791,
+          "hActual": 796,
+          "hResidual": 5
+        },
+        {
+          "i": 13,
+          "v": 0.95830625,
+          "dExpected": 96,
+          "hExpected": 799,
+          "hActual": 800,
+          "hResidual": 1
+        },
+        {
+          "i": 14,
+          "v": 0.9675296085858586,
+          "dExpected": 97,
+          "hExpected": 806,
+          "hActual": 808,
+          "hResidual": 2
+        },
+        {
+          "i": 15,
+          "v": 0.9767529671717172,
+          "dExpected": 98,
+          "hExpected": 814,
+          "hActual": 818,
+          "hResidual": 4
+        },
+        {
+          "i": 16,
+          "v": 0.9859763257575758,
+          "dExpected": 99,
+          "hExpected": 822,
+          "hActual": 824,
+          "hResidual": 2
+        },
+        {
+          "i": 17,
+          "v": 0.9951996843434343,
+          "dExpected": 100,
+          "hExpected": 829,
+          "hActual": 823,
+          "hResidual": -6
+        },
+        {
+          "i": 18,
+          "v": 1.0044230429292929,
+          "dExpected": 100,
+          "hExpected": 837,
+          "hActual": 823,
+          "hResidual": -14
+        },
+        {
+          "i": 19,
+          "v": 1.0136464015151516,
+          "dExpected": 101,
+          "hExpected": 845,
+          "hActual": 841,
+          "hResidual": -4
+        },
+        {
+          "i": 20,
+          "v": 1.0228697601010102,
+          "dExpected": 102,
+          "hExpected": 852,
+          "hActual": 849,
+          "hResidual": -3
+        },
+        {
+          "i": 21,
+          "v": 1.0320931186868687,
+          "dExpected": 103,
+          "hExpected": 860,
+          "hActual": 848,
+          "hResidual": -12
+        },
+        {
+          "i": 22,
+          "v": 1.0413164772727272,
+          "dExpected": 104,
+          "hExpected": 868,
+          "hActual": 876,
+          "hResidual": 8
+        },
+        {
+          "i": 23,
+          "v": 1.0505398358585858,
+          "dExpected": 105,
+          "hExpected": 875,
+          "hActual": 874,
+          "hResidual": -1
+        }
+      ]
+    },
+    {
+      "Y": 365.255,
+      "dayMatches": 24,
+      "hourMatches": 0,
+      "rows": [
+        {
+          "i": 0,
+          "v": 1.0505397095959597,
+          "dExpected": 105,
+          "hExpected": 875,
+          "hActual": 874,
+          "hResidual": -1
+        },
+        {
+          "i": 1,
+          "v": 1.0413160984848484,
+          "dExpected": 104,
+          "hExpected": 868,
+          "hActual": 876,
+          "hResidual": 8
+        },
+        {
+          "i": 2,
+          "v": 1.0320924873737374,
+          "dExpected": 103,
+          "hExpected": 860,
+          "hActual": 848,
+          "hResidual": -12
+        },
+        {
+          "i": 3,
+          "v": 1.0228688762626263,
+          "dExpected": 102,
+          "hExpected": 852,
+          "hActual": 849,
+          "hResidual": -3
+        },
+        {
+          "i": 4,
+          "v": 1.013645265151515,
+          "dExpected": 101,
+          "hExpected": 845,
+          "hActual": 841,
+          "hResidual": -4
+        },
+        {
+          "i": 5,
+          "v": 1.004421654040404,
+          "dExpected": 100,
+          "hExpected": 837,
+          "hActual": 823,
+          "hResidual": -14
+        },
+        {
+          "i": 6,
+          "v": 0.9951980429292929,
+          "dExpected": 100,
+          "hExpected": 829,
+          "hActual": 823,
+          "hResidual": -6
+        },
+        {
+          "i": 7,
+          "v": 0.9859744318181818,
+          "dExpected": 99,
+          "hExpected": 822,
+          "hActual": 824,
+          "hResidual": 2
+        },
+        {
+          "i": 8,
+          "v": 0.9767508207070708,
+          "dExpected": 98,
+          "hExpected": 814,
+          "hActual": 818,
+          "hResidual": 4
+        },
+        {
+          "i": 9,
+          "v": 0.9675272095959596,
+          "dExpected": 97,
+          "hExpected": 806,
+          "hActual": 808,
+          "hResidual": 2
+        },
+        {
+          "i": 10,
+          "v": 0.9583035984848485,
+          "dExpected": 96,
+          "hExpected": 799,
+          "hActual": 800,
+          "hResidual": 1
+        },
+        {
+          "i": 11,
+          "v": 0.9490799873737373,
+          "dExpected": 95,
+          "hExpected": 791,
+          "hActual": 796,
+          "hResidual": 5
+        },
+        {
+          "i": 12,
+          "v": 0.9490799873737373,
+          "dExpected": 95,
+          "hExpected": 791,
+          "hActual": 796,
+          "hResidual": 5
+        },
+        {
+          "i": 13,
+          "v": 0.9583035984848485,
+          "dExpected": 96,
+          "hExpected": 799,
+          "hActual": 800,
+          "hResidual": 1
+        },
+        {
+          "i": 14,
+          "v": 0.9675272095959596,
+          "dExpected": 97,
+          "hExpected": 806,
+          "hActual": 808,
+          "hResidual": 2
+        },
+        {
+          "i": 15,
+          "v": 0.9767508207070708,
+          "dExpected": 98,
+          "hExpected": 814,
+          "hActual": 818,
+          "hResidual": 4
+        },
+        {
+          "i": 16,
+          "v": 0.9859744318181818,
+          "dExpected": 99,
+          "hExpected": 822,
+          "hActual": 824,
+          "hResidual": 2
+        },
+        {
+          "i": 17,
+          "v": 0.9951980429292929,
+          "dExpected": 100,
+          "hExpected": 829,
+          "hActual": 823,
+          "hResidual": -6
+        },
+        {
+          "i": 18,
+          "v": 1.004421654040404,
+          "dExpected": 100,
+          "hExpected": 837,
+          "hActual": 823,
+          "hResidual": -14
+        },
+        {
+          "i": 19,
+          "v": 1.013645265151515,
+          "dExpected": 101,
+          "hExpected": 845,
+          "hActual": 841,
+          "hResidual": -4
+        },
+        {
+          "i": 20,
+          "v": 1.0228688762626263,
+          "dExpected": 102,
+          "hExpected": 852,
+          "hActual": 849,
+          "hResidual": -3
+        },
+        {
+          "i": 21,
+          "v": 1.0320924873737374,
+          "dExpected": 103,
+          "hExpected": 860,
+          "hActual": 848,
+          "hResidual": -12
+        },
+        {
+          "i": 22,
+          "v": 1.0413160984848484,
+          "dExpected": 104,
+          "hExpected": 868,
+          "hActual": 876,
+          "hResidual": 8
+        },
+        {
+          "i": 23,
+          "v": 1.0505397095959597,
+          "dExpected": 105,
+          "hExpected": 875,
+          "hActual": 874,
+          "hResidual": -1
+        }
+      ]
+    }
+  ],
+  "meanDay": 1,
+  "meanHour": 0.998,
+  "yearDay": 365.255,
+  "yearHour": 364.52449,
+  "yearDiff": -0.73051,
+  "min": -0.8826995833333333,
+  "max": 0.15218958333333332
+}
