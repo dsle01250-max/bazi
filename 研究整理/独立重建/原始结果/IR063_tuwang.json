@@ -1,0 +1,921 @@
+{
+  "scope": "native mean qi; Xinghe literal discrepancy retained; Yuanjia autumn conditional; dates are predictions, not attested calendars; common anchor only in normalized interval comparison",
+  "out": [
+    {
+      "name": "Jingchu",
+      "D": 22116,
+      "Y": 8077800,
+      "q": 336575,
+      "offset": 403890,
+      "anchor": "four starts",
+      "yearDays": 365.246880086815,
+      "stepDays": 15.218620003617291,
+      "effectiveDays": 18.262344004340747,
+      "idealDays": 18.262344004340747,
+      "errorSeconds": 0,
+      "exact": true,
+      "qiClosure": true,
+      "fiveEqual": true,
+      "nonEarthDays": 73.04937601736299,
+      "normalizedEarth": 18
+    },
+    {
+      "name": "Yuanjia",
+      "D": 7296,
+      "Y": 2664840,
+      "q": 111035,
+      "offset": 133242,
+      "anchor": "three starts explicit; fourth conditional",
+      "yearDays": 365.2467105263158,
+      "stepDays": 15.218612938596491,
+      "effectiveDays": 18.26233552631579,
+      "idealDays": 18.26233552631579,
+      "errorSeconds": 0,
+      "exact": true,
+      "qiClosure": true,
+      "fiveEqual": true,
+      "nonEarthDays": 73.04934210526316,
+      "normalizedEarth": 18
+    },
+    {
+      "name": "Xinghe",
+      "D": 2023200,
+      "Y": 738962040,
+      "q": 30790085,
+      "offset": 36948092,
+      "anchor": "four starts",
+      "yearDays": 365.24418742586005,
+      "stepDays": 15.218507809410834,
+      "effectiveDays": 18.262204428627918,
+      "idealDays": 18.262209371293,
+      "errorSeconds": -0.42704626334519574,
+      "exact": false,
+      "qiClosure": true,
+      "fiveEqual": false,
+      "nonEarthDays": 73.04884242783709,
+      "normalizedEarth": 17.999995128301855
+    },
+    {
+      "name": "Shoushi",
+      "D": 2000000,
+      "Y": 730485000,
+      "q": 30436875,
+      "offset": 6087375,
+      "anchor": "preceding middle qi",
+      "yearDays": 365.2425,
+      "stepDays": 15.2184375,
+      "effectiveDays": 18.262125,
+      "idealDays": 18.262125,
+      "errorSeconds": 0,
+      "exact": true,
+      "qiClosure": true,
+      "fiveEqual": true,
+      "nonEarthDays": 73.0485,
+      "normalizedEarth": 18
+    }
+  ],
+  "alt": {
+    "offsetDays": 27.393314056939502,
+    "quarterDays": 91.31104685646501,
+    "directVsWinterSeconds": 0.42704626334519574,
+    "winterVsIdealSeconds": 0,
+    "quarterExact": true
+  },
+  "summary": {
+    "boundaries": 76,
+    "explicit": 57,
+    "changed": 20,
+    "explicitChanged": 16
+  },
+  "dates": [
+    {
+      "year": 443,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "庚寅",
+      "soilLabel": "壬申",
+      "fixed18Label": "壬申",
+      "soilRemainder": 3715,
+      "changed": false
+    },
+    {
+      "year": 443,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "壬戌",
+      "soilLabel": "癸卯",
+      "fixed18Label": "甲辰",
+      "soilRemainder": 5989,
+      "changed": true
+    },
+    {
+      "year": 443,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "癸巳",
+      "soilLabel": "乙亥",
+      "fixed18Label": "乙亥",
+      "soilRemainder": 967,
+      "changed": false
+    },
+    {
+      "year": 443,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "甲子",
+      "soilLabel": "丙午",
+      "fixed18Label": "丙午",
+      "soilRemainder": 3241,
+      "changed": false
+    },
+    {
+      "year": 444,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "丙申",
+      "soilLabel": "丁丑",
+      "fixed18Label": "戊寅",
+      "soilRemainder": 5515,
+      "changed": true
+    },
+    {
+      "year": 444,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "丁卯",
+      "soilLabel": "己酉",
+      "fixed18Label": "己酉",
+      "soilRemainder": 493,
+      "changed": false
+    },
+    {
+      "year": 444,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "戊戌",
+      "soilLabel": "庚辰",
+      "fixed18Label": "庚辰",
+      "soilRemainder": 2767,
+      "changed": false
+    },
+    {
+      "year": 444,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "己巳",
+      "soilLabel": "辛亥",
+      "fixed18Label": "辛亥",
+      "soilRemainder": 5041,
+      "changed": false
+    },
+    {
+      "year": 445,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "辛丑",
+      "soilLabel": "癸未",
+      "fixed18Label": "癸未",
+      "soilRemainder": 19,
+      "changed": false
+    },
+    {
+      "year": 445,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "壬申",
+      "soilLabel": "甲寅",
+      "fixed18Label": "甲寅",
+      "soilRemainder": 2293,
+      "changed": false
+    },
+    {
+      "year": 445,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "癸卯",
+      "soilLabel": "乙酉",
+      "fixed18Label": "乙酉",
+      "soilRemainder": 4567,
+      "changed": false
+    },
+    {
+      "year": 445,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "乙亥",
+      "soilLabel": "丙辰",
+      "fixed18Label": "丁巳",
+      "soilRemainder": 6841,
+      "changed": true
+    },
+    {
+      "year": 446,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "丙午",
+      "soilLabel": "戊子",
+      "fixed18Label": "戊子",
+      "soilRemainder": 1819,
+      "changed": false
+    },
+    {
+      "year": 446,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "丁丑",
+      "soilLabel": "己未",
+      "fixed18Label": "己未",
+      "soilRemainder": 4093,
+      "changed": false
+    },
+    {
+      "year": 446,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "己酉",
+      "soilLabel": "庚寅",
+      "fixed18Label": "辛卯",
+      "soilRemainder": 6367,
+      "changed": true
+    },
+    {
+      "year": 446,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "庚辰",
+      "soilLabel": "壬戌",
+      "fixed18Label": "壬戌",
+      "soilRemainder": 1345,
+      "changed": false
+    },
+    {
+      "year": 447,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "辛亥",
+      "soilLabel": "癸巳",
+      "fixed18Label": "癸巳",
+      "soilRemainder": 3619,
+      "changed": false
+    },
+    {
+      "year": 447,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "癸未",
+      "soilLabel": "甲子",
+      "fixed18Label": "乙丑",
+      "soilRemainder": 5893,
+      "changed": true
+    },
+    {
+      "year": 447,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "甲寅",
+      "soilLabel": "丙申",
+      "fixed18Label": "丙申",
+      "soilRemainder": 871,
+      "changed": false
+    },
+    {
+      "year": 447,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "乙酉",
+      "soilLabel": "丁卯",
+      "fixed18Label": "丁卯",
+      "soilRemainder": 3145,
+      "changed": false
+    },
+    {
+      "year": 448,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "丁巳",
+      "soilLabel": "戊戌",
+      "fixed18Label": "己亥",
+      "soilRemainder": 5419,
+      "changed": true
+    },
+    {
+      "year": 448,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "戊子",
+      "soilLabel": "庚午",
+      "fixed18Label": "庚午",
+      "soilRemainder": 397,
+      "changed": false
+    },
+    {
+      "year": 448,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "己未",
+      "soilLabel": "辛丑",
+      "fixed18Label": "辛丑",
+      "soilRemainder": 2671,
+      "changed": false
+    },
+    {
+      "year": 448,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "庚寅",
+      "soilLabel": "壬申",
+      "fixed18Label": "壬申",
+      "soilRemainder": 4945,
+      "changed": false
+    },
+    {
+      "year": 449,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "壬戌",
+      "soilLabel": "癸卯",
+      "fixed18Label": "甲辰",
+      "soilRemainder": 7219,
+      "changed": true
+    },
+    {
+      "year": 449,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "癸巳",
+      "soilLabel": "乙亥",
+      "fixed18Label": "乙亥",
+      "soilRemainder": 2197,
+      "changed": false
+    },
+    {
+      "year": 449,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "甲子",
+      "soilLabel": "丙午",
+      "fixed18Label": "丙午",
+      "soilRemainder": 4471,
+      "changed": false
+    },
+    {
+      "year": 449,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "丙申",
+      "soilLabel": "丁丑",
+      "fixed18Label": "戊寅",
+      "soilRemainder": 6745,
+      "changed": true
+    },
+    {
+      "year": 450,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "丁卯",
+      "soilLabel": "己酉",
+      "fixed18Label": "己酉",
+      "soilRemainder": 1723,
+      "changed": false
+    },
+    {
+      "year": 450,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "戊戌",
+      "soilLabel": "庚辰",
+      "fixed18Label": "庚辰",
+      "soilRemainder": 3997,
+      "changed": false
+    },
+    {
+      "year": 450,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "庚午",
+      "soilLabel": "辛亥",
+      "fixed18Label": "壬子",
+      "soilRemainder": 6271,
+      "changed": true
+    },
+    {
+      "year": 450,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "辛丑",
+      "soilLabel": "癸未",
+      "fixed18Label": "癸未",
+      "soilRemainder": 1249,
+      "changed": false
+    },
+    {
+      "year": 451,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "壬申",
+      "soilLabel": "甲寅",
+      "fixed18Label": "甲寅",
+      "soilRemainder": 3523,
+      "changed": false
+    },
+    {
+      "year": 451,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "甲辰",
+      "soilLabel": "乙酉",
+      "fixed18Label": "丙戌",
+      "soilRemainder": 5797,
+      "changed": true
+    },
+    {
+      "year": 451,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "乙亥",
+      "soilLabel": "丁巳",
+      "fixed18Label": "丁巳",
+      "soilRemainder": 775,
+      "changed": false
+    },
+    {
+      "year": 451,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "丙午",
+      "soilLabel": "戊子",
+      "fixed18Label": "戊子",
+      "soilRemainder": 3049,
+      "changed": false
+    },
+    {
+      "year": 452,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "丁丑",
+      "soilLabel": "己未",
+      "fixed18Label": "己未",
+      "soilRemainder": 5323,
+      "changed": false
+    },
+    {
+      "year": 452,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "己酉",
+      "soilLabel": "辛卯",
+      "fixed18Label": "辛卯",
+      "soilRemainder": 301,
+      "changed": false
+    },
+    {
+      "year": 452,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "庚辰",
+      "soilLabel": "壬戌",
+      "fixed18Label": "壬戌",
+      "soilRemainder": 2575,
+      "changed": false
+    },
+    {
+      "year": 452,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "辛亥",
+      "soilLabel": "癸巳",
+      "fixed18Label": "癸巳",
+      "soilRemainder": 4849,
+      "changed": false
+    },
+    {
+      "year": 453,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "癸未",
+      "soilLabel": "甲子",
+      "fixed18Label": "乙丑",
+      "soilRemainder": 7123,
+      "changed": true
+    },
+    {
+      "year": 453,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "甲寅",
+      "soilLabel": "丙申",
+      "fixed18Label": "丙申",
+      "soilRemainder": 2101,
+      "changed": false
+    },
+    {
+      "year": 453,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "乙酉",
+      "soilLabel": "丁卯",
+      "fixed18Label": "丁卯",
+      "soilRemainder": 4375,
+      "changed": false
+    },
+    {
+      "year": 453,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "丁巳",
+      "soilLabel": "戊戌",
+      "fixed18Label": "己亥",
+      "soilRemainder": 6649,
+      "changed": true
+    },
+    {
+      "year": 454,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "戊子",
+      "soilLabel": "庚午",
+      "fixed18Label": "庚午",
+      "soilRemainder": 1627,
+      "changed": false
+    },
+    {
+      "year": 454,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "己未",
+      "soilLabel": "辛丑",
+      "fixed18Label": "辛丑",
+      "soilRemainder": 3901,
+      "changed": false
+    },
+    {
+      "year": 454,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "辛卯",
+      "soilLabel": "壬申",
+      "fixed18Label": "癸酉",
+      "soilRemainder": 6175,
+      "changed": true
+    },
+    {
+      "year": 454,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "壬戌",
+      "soilLabel": "甲辰",
+      "fixed18Label": "甲辰",
+      "soilRemainder": 1153,
+      "changed": false
+    },
+    {
+      "year": 455,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "癸巳",
+      "soilLabel": "乙亥",
+      "fixed18Label": "乙亥",
+      "soilRemainder": 3427,
+      "changed": false
+    },
+    {
+      "year": 455,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "乙丑",
+      "soilLabel": "丙午",
+      "fixed18Label": "丁未",
+      "soilRemainder": 5701,
+      "changed": true
+    },
+    {
+      "year": 455,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "丙申",
+      "soilLabel": "戊寅",
+      "fixed18Label": "戊寅",
+      "soilRemainder": 679,
+      "changed": false
+    },
+    {
+      "year": 455,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "丁卯",
+      "soilLabel": "己酉",
+      "fixed18Label": "己酉",
+      "soilRemainder": 2953,
+      "changed": false
+    },
+    {
+      "year": 456,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "戊戌",
+      "soilLabel": "庚辰",
+      "fixed18Label": "庚辰",
+      "soilRemainder": 5227,
+      "changed": false
+    },
+    {
+      "year": 456,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "庚午",
+      "soilLabel": "壬子",
+      "fixed18Label": "壬子",
+      "soilRemainder": 205,
+      "changed": false
+    },
+    {
+      "year": 456,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "辛丑",
+      "soilLabel": "癸未",
+      "fixed18Label": "癸未",
+      "soilRemainder": 2479,
+      "changed": false
+    },
+    {
+      "year": 456,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "壬申",
+      "soilLabel": "甲寅",
+      "fixed18Label": "甲寅",
+      "soilRemainder": 4753,
+      "changed": false
+    },
+    {
+      "year": 457,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "甲辰",
+      "soilLabel": "乙酉",
+      "fixed18Label": "丙戌",
+      "soilRemainder": 7027,
+      "changed": true
+    },
+    {
+      "year": 457,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "乙亥",
+      "soilLabel": "丁巳",
+      "fixed18Label": "丁巳",
+      "soilRemainder": 2005,
+      "changed": false
+    },
+    {
+      "year": 457,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "丙午",
+      "soilLabel": "戊子",
+      "fixed18Label": "戊子",
+      "soilRemainder": 4279,
+      "changed": false
+    },
+    {
+      "year": 457,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "戊寅",
+      "soilLabel": "己未",
+      "fixed18Label": "庚申",
+      "soilRemainder": 6553,
+      "changed": true
+    },
+    {
+      "year": 458,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "己酉",
+      "soilLabel": "辛卯",
+      "fixed18Label": "辛卯",
+      "soilRemainder": 1531,
+      "changed": false
+    },
+    {
+      "year": 458,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "庚辰",
+      "soilLabel": "壬戌",
+      "fixed18Label": "壬戌",
+      "soilRemainder": 3805,
+      "changed": false
+    },
+    {
+      "year": 458,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "壬子",
+      "soilLabel": "癸巳",
+      "fixed18Label": "甲午",
+      "soilRemainder": 6079,
+      "changed": true
+    },
+    {
+      "year": 458,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "癸未",
+      "soilLabel": "乙丑",
+      "fixed18Label": "乙丑",
+      "soilRemainder": 1057,
+      "changed": false
+    },
+    {
+      "year": 459,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "甲寅",
+      "soilLabel": "丙申",
+      "fixed18Label": "丙申",
+      "soilRemainder": 3331,
+      "changed": false
+    },
+    {
+      "year": 459,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "丙戌",
+      "soilLabel": "丁卯",
+      "fixed18Label": "戊辰",
+      "soilRemainder": 5605,
+      "changed": true
+    },
+    {
+      "year": 459,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "丁巳",
+      "soilLabel": "己亥",
+      "fixed18Label": "己亥",
+      "soilRemainder": 583,
+      "changed": false
+    },
+    {
+      "year": 459,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "戊子",
+      "soilLabel": "庚午",
+      "fixed18Label": "庚午",
+      "soilRemainder": 2857,
+      "changed": false
+    },
+    {
+      "year": 460,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "己未",
+      "soilLabel": "辛丑",
+      "fixed18Label": "辛丑",
+      "soilRemainder": 5131,
+      "changed": false
+    },
+    {
+      "year": 460,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "辛卯",
+      "soilLabel": "癸酉",
+      "fixed18Label": "癸酉",
+      "soilRemainder": 109,
+      "changed": false
+    },
+    {
+      "year": 460,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "壬戌",
+      "soilLabel": "甲辰",
+      "fixed18Label": "甲辰",
+      "soilRemainder": 2383,
+      "changed": false
+    },
+    {
+      "year": 460,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "癸巳",
+      "soilLabel": "乙亥",
+      "fixed18Label": "乙亥",
+      "soilRemainder": 4657,
+      "changed": false
+    },
+    {
+      "year": 461,
+      "k": 0,
+      "explicit": true,
+      "startLabel": "乙丑",
+      "soilLabel": "丙午",
+      "fixed18Label": "丁未",
+      "soilRemainder": 6931,
+      "changed": true
+    },
+    {
+      "year": 461,
+      "k": 1,
+      "explicit": true,
+      "startLabel": "丙申",
+      "soilLabel": "戊寅",
+      "fixed18Label": "戊寅",
+      "soilRemainder": 1909,
+      "changed": false
+    },
+    {
+      "year": 461,
+      "k": 2,
+      "explicit": false,
+      "startLabel": "丁卯",
+      "soilLabel": "己酉",
+      "fixed18Label": "己酉",
+      "soilRemainder": 4183,
+      "changed": false
+    },
+    {
+      "year": 461,
+      "k": 3,
+      "explicit": true,
+      "startLabel": "己亥",
+      "soilLabel": "庚辰",
+      "fixed18Label": "辛巳",
+      "soilRemainder": 6457,
+      "changed": true
+    }
+  ],
+  "candidates": [
+    [
+      1,
+      11,
+      18
+    ],
+    [
+      2,
+      10,
+      18
+    ],
+    [
+      3,
+      9,
+      18
+    ],
+    [
+      4,
+      8,
+      18
+    ],
+    [
+      5,
+      7,
+      18
+    ],
+    [
+      6,
+      6,
+      18
+    ],
+    [
+      7,
+      5,
+      18
+    ],
+    [
+      8,
+      4,
+      18
+    ],
+    [
+      9,
+      3,
+      18
+    ],
+    [
+      10,
+      2,
+      18
+    ],
+    [
+      11,
+      1,
+      18
+    ]
+  ],
+  "checks": {
+    "jingchuExact": true,
+    "yuanjiaExact": true,
+    "xingheExact": false,
+    "shoushiExact": true,
+    "allQiClosure": true,
+    "xingheAlternateExact": true,
+    "xingheQuarterExact": true,
+    "xingheDirectAlternateExact": false,
+    "fixed18AlwaysSame": false,
+    "hiddenStemUnique": false
+  }
+}
