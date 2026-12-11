@@ -1,0 +1,175 @@
+{
+  "scope": "old edition conditional axes; no second GH137c longitude; latitude inversion only if tropical geometric axes assumed",
+  "source": {
+    "asc": 255,
+    "mc": 158,
+    "desc": 75,
+    "ic": 338,
+    "sunAB": 253.38333333333333,
+    "sunC": 256.5833333333333,
+    "venusA": 249.9,
+    "venusB": 249.06666666666666,
+    "moon": 303.1
+  },
+  "nominal": {
+    "H": 93.9517327139788,
+    "declination": -22.98971727733758,
+    "latitude": -9.226377929679568,
+    "eastBranch": true
+  },
+  "geo": [
+    {
+      "latitude": 0,
+      "predictedMC": 162.23872889066865,
+      "residual": 4.2387288906686535
+    },
+    {
+      "latitude": 25.7,
+      "predictedMC": 175.03041809604815,
+      "residual": 17.03041809604815
+    },
+    {
+      "latitude": 31.2,
+      "predictedMC": 178.42553534038916,
+      "residual": 20.42553534038916
+    }
+  ],
+  "roundingControl": {
+    "asc": [
+      254,
+      256
+    ],
+    "mc": [
+      157,
+      159
+    ],
+    "epsilon": [
+      23,
+      25
+    ],
+    "Hmin": 91.62595904899274,
+    "Hmax": 96.18663991528274,
+    "corners": [
+      {
+        "A": 254,
+        "M": 157,
+        "e": 23,
+        "H": 94.03986237574611,
+        "declination": -22.061084030488164,
+        "latitude": -9.861592681863714,
+        "eastBranch": true
+      },
+      {
+        "A": 254,
+        "M": 157,
+        "e": 25,
+        "H": 93.48520158693987,
+        "declination": -23.96927834544651,
+        "latitude": -7.786082310679782,
+        "eastBranch": true
+      },
+      {
+        "A": 254,
+        "M": 159,
+        "e": 23,
+        "H": 92.15852309827994,
+        "declination": -22.061084030488164,
+        "latitude": -5.309664651881792,
+        "eastBranch": true
+      },
+      {
+        "A": 254,
+        "M": 159,
+        "e": 25,
+        "H": 91.62595904899274,
+        "declination": -23.96927834544651,
+        "latitude": -3.6517963438371996,
+        "eastBranch": true
+      },
+      {
+        "A": 256,
+        "M": 157,
+        "e": 23,
+        "H": 96.18663991528274,
+        "declination": -22.27947782975204,
+        "latitude": -14.73685551468199,
+        "eastBranch": true
+      },
+      {
+        "A": 256,
+        "M": 157,
+        "e": 25,
+        "H": 95.66023704559655,
+        "declination": -24.208898792262403,
+        "latitude": -12.372913558413968,
+        "eastBranch": true
+      },
+      {
+        "A": 256,
+        "M": 159,
+        "e": 23,
+        "H": 94.30530063781657,
+        "declination": -22.27947782975204,
+        "latitude": -10.383067061837842,
+        "eastBranch": true
+      },
+      {
+        "A": 256,
+        "M": 159,
+        "e": 25,
+        "H": 93.80099450764942,
+        "declination": -24.208898792262403,
+        "latitude": -8.387453253336702,
+        "eastBranch": true
+      }
+    ]
+  },
+  "shifts": [
+    {
+      "z": -3.2,
+      "H": 93.51363527584101,
+      "declination": -22.58881650054656,
+      "latitude": -8.380049473843634,
+      "eastBranch": true
+    },
+    {
+      "z": 0,
+      "H": 93.9517327139788,
+      "declination": -22.98971727733758,
+      "latitude": -9.226377929679568,
+      "eastBranch": true
+    },
+    {
+      "z": 3.2,
+      "H": 94.42784125751928,
+      "declination": -23.315799960475356,
+      "latitude": -10.155603147632958,
+      "eastBranch": true
+    }
+  ],
+  "lots": {
+    "reported": [
+      289,
+      101
+    ],
+    "dayFortune": 304.7166666666667,
+    "inverse": 205.2833333333333,
+    "relativeToOppositeAnchors": [
+      34,
+      26
+    ],
+    "lunarElongation": 49.7166666666667
+  },
+  "check": {
+    "oppositePairs": true,
+    "nominalSouth": true,
+    "eastBranch": true,
+    "cornersSouth": true,
+    "intervalHOver90": true,
+    "northProxyMismatch": true,
+    "shiftControlsSouth": true,
+    "sameCopyVenusDiff": true,
+    "solarGap": true,
+    "standardLotsNotExact": true
+  }
+}
