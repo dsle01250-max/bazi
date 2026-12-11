@@ -1,0 +1,22 @@
+import {readFileSync} from 'node:fs';
+import {up} from "../../../实验/GZ1144_丁卯距算至月食五限与日出入原生复装_chatgpt.mjs";
+function run(p,old,prior){
+const tr=(x,n)=>Math.floor(x*10**n+1e-7)/10**n,fix=(x,n=7)=>+x.toFixed(n),mod=(x,m)=>fix((x%m+m)%m);
+function core(k){const middle=fix(p.year*p.yearLength),winter=mod(middle+p.qi,60),leap=mod(middle+p.leapEpoch,p.lunation),base=mod(winter-leap,60),step=k*p.halfLunation;return {middle,winter,leap,base,mean:mod(base+step,60),solarPhase:mod(p.halfYear-leap+step,p.halfYear),turn:mod(middle+p.turnEpoch-leap+step,p.turnPeriod),node:mod(middle+p.nodeEpoch-leap+step,p.nodePeriod)}}
+function solar(l){const n=Math.floor(l),add=484.8473-(.0081*n+4.4281)*n,acc=(487.06-(.0027*n+2.21)*n)*n;return tr((acc+tr((l-n)*add,4))/10000,6)}
+function lunar(l){const n=Math.floor(l*12.1939),benefit=11.081575-(.000975*n+.057175)*n,deg=(11.11-(.000325*n+.0281)*n)*n/100,rate=n*.082008;return {n,benefit,deg,correction:tr(deg+tr((l-rate)*10000*benefit*100/820.08,2)/10000,6),vel:tr(1.09634094-benefit/100,6)}}
+const a=core(20),b=core(21);
+if(p.year!==3||a.solarPhase>93.712025||a.turn<=p.turnPeriod/2||a.turn-p.turnPeriod/2>=84/12.1939)throw Error('worked-example branch only');
+const s=solar(a.solarPhase),l=lunar(fix(a.turn-p.turnPeriod/2)),corr=tr((l.correction-s)*820.08/(l.vel-.082008),2),real=fix(a.mean+corr/10000),frac=fix(real%1*10000,2),after=fix(frac-5000,2),delay=tr(after*(5000-after)/9600,2),G=fix(frac+delay,2),noon=fix(G-5000,2),nodeAngle=tr(a.node*13.36875,6),fixedAngle=fix(nodeAngle-s,6);
+const phase=fix(a.solarPhase+Math.floor(real)+G/10000-a.mean,6),fixed=fix(phase-solar(phase),6),north=fix(4.46-tr(fixed**2/1870,6),6),night=fix(phase-G/10000,6),eclip=fix(night-solar(night),6);
+if(after<0||fixedAngle<342||fixed>91.314375||Math.floor(eclip)!==85||noon>2500)throw Error('worked-example downstream branch only');
+const sunrise=tr(1956.5+491.56+(eclip-85)*8.23,2),sunset=fix(10000-sunrise,2),ns=fix(north-tr(north*noon/(5000-sunrise),6),6),east=tr(fixed*(p.halfYear-fixed)/1870,6),ew=tr(east*noon/2500,6),limit=fix(357.64+ns-ew,6),dist=fix(limit-fixedAngle,6),M=tr((8-dist)/.8,4),lv=lunar(fix(a.turn-p.turnPeriod/2+corr/10000)),v=fix(lv.vel-.082008,6),U=tr(57.4/v*tr(Math.sqrt(M*(20-M)),4),2),three=[fix(G-U,2),G,fix(G+U,2)];
+const time=three.map(t=>{const z=Math.round(t*100)*12,half=Math.floor(z/500000),remainder=z%500000,k=Math.floor(remainder/120000);return{t,label:'子丑寅卯辰巳午未申酉戌亥'[Math.floor((half+1)/2)%12]+(half%2?'初':'正')+k+'刻',rem:(remainder%120000)/100}});
+if(!(sunset>G&&sunset<three[2]&&M>=8&&dist>=0&&M>0))throw Error('worked-example output branch only');
+const residual=fix(M-tr((sunset-G)*M/U,4),4),ra=fix(mod(a.middle+7.555,365.2575),6),lon=fix(6+tr((ra-6.513727)*.9231,6),6),raw=fix(fixed+p.halfYear+lon,6);let rest=raw;const ring=prior.widths.slice(6).concat(prior.widths.slice(0,6));let lodge;for(const [name,w] of ring){if(rest<w){lodge={name,degree:rest};break}rest=fix(rest-w,6)}
+const targets={s:2.392433,corr:2185.5,real:56.686909,nodeAngle:354.136142,fixedAngle:351.743709,G:7478.66,phase:88.811616,fixed:86.418276,north:.466354,night:88.06375,eclip:85.672837,sunrise:2453.59,ns:.012408,east:4.445826,ew:4.407876,limit:353.244532,dist:1.500823,M:8.1239,v:.978235,U:576.35,residual:7.169,raw:275.959185};
+const vals={s,corr,real,nodeAngle,fixedAngle,G,phase,fixed,north,night,eclip,sunrise,ns,east,ew,limit,dist,M,v,U,residual,raw};
+const checks={...Object.fromEntries(Object.keys(targets).map(k=>[k,Math.abs(vals[k]-targets[k])<1e-8])),oldCore:Object.keys(b).every(k=>Math.abs(b[k]-old[k])<1e-7),three:three.join()==='6902.31,7478.66,8055.01',time:time.map(x=>x.label).join()==='申正2刻,酉初3刻,戌初1刻',remainders:time.map(x=>x.rem).join()==='427.72,1143.92,460.12',sunset:sunset===7546.41,lodge:lodge?.name==='翼'&&lodge.degree===17.761685,anchor:ra===7.51&&lon===6.919659,solarInitial:a.mean===56.468359&&a.solarPhase===88.532109&&a.turn===18.762859&&a.node===26.489847};
+return {scope:'single native worked example per event, same text not independent observations',a,b,l,lv,vals,targets,three,time,sunset,lodge,ra,lon,direction:['正西','正东'],checks};
+}
+const d=JSON.parse(readFileSync("原始证据/GZ1144_丁卯距算至月食五限与日出入原生复装输入_chatgpt.json",'utf8')),prior=JSON.parse(readFileSync("研究整理/独立重建/原始结果/IR006_eclipse_native.json",'utf8'));const r=run(d.input,up(d.input),prior);console.log(JSON.stringify(r,null,2));if(!Object.values(r.checks).every(Boolean))process.exitCode=1;
