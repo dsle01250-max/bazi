@@ -1,0 +1,261 @@
+{
+  "scope": "P287 frozen modern equal tropical sector convention; 315/330/300 labels are distinct adapters. Clock-only DST sensitivity not physical local solar time; latitude experiment freezes solar longitude and reference h label, geometric horizon center at local apparent solar time, no refraction, no actual natal chart or real historical ascendant. Source Ming degree example already tested by P372/GZ821; no rerun or invented ruler.",
+  "rows": [
+    {
+      "utc": "1987-08-09T00:30Z",
+      "local": "1987-08-09T08:30+08",
+      "sun": 135.918678,
+      "moon": 310.098455,
+      "sector": 4,
+      "h": 4,
+      "source": "E1_MOSEPH",
+      "J": 6,
+      "mj": 7,
+      "mc": 6,
+      "ma": 7,
+      "standard": 8.5,
+      "wall": 9.5,
+      "hwall": 5,
+      "anchors": {
+        "lunar": 7,
+        "jie": 6,
+        "zhong330": 7,
+        "palace300": 6,
+        "solar": 6
+      },
+      "outputs": {
+        "lunar": {
+          "index": 6,
+          "branch": "午",
+          "deltaFromSun": 1
+        },
+        "jie": {
+          "index": 5,
+          "branch": "巳",
+          "deltaFromSun": 0
+        },
+        "zhong330": {
+          "index": 6,
+          "branch": "午",
+          "deltaFromSun": 1
+        },
+        "palace300": {
+          "index": 5,
+          "branch": "巳",
+          "deltaFromSun": 0
+        },
+        "solar": {
+          "index": 5,
+          "branch": "巳",
+          "deltaFromSun": 0
+        }
+      },
+      "dstClockOnly": {
+        "index": 4,
+        "branch": "辰",
+        "delta": 11
+      }
+    },
+    {
+      "utc": "1987-08-08T01:15Z",
+      "local": "1987-08-08T09:15+08",
+      "sun": 134.990537,
+      "moon": 295.326959,
+      "sector": 4,
+      "h": 5,
+      "source": "E1_MOSEPH",
+      "J": 6,
+      "mj": 6,
+      "mc": 6,
+      "ma": 7,
+      "standard": 9.25,
+      "wall": 10.25,
+      "hwall": 5,
+      "anchors": {
+        "lunar": 7,
+        "jie": 7,
+        "zhong330": 7,
+        "palace300": 6,
+        "solar": 6
+      },
+      "outputs": {
+        "lunar": {
+          "index": 5,
+          "branch": "巳",
+          "deltaFromSun": 1
+        },
+        "jie": {
+          "index": 5,
+          "branch": "巳",
+          "deltaFromSun": 1
+        },
+        "zhong330": {
+          "index": 5,
+          "branch": "巳",
+          "deltaFromSun": 1
+        },
+        "palace300": {
+          "index": 4,
+          "branch": "辰",
+          "deltaFromSun": 0
+        },
+        "solar": {
+          "index": 4,
+          "branch": "辰",
+          "deltaFromSun": 0
+        }
+      },
+      "dstClockOnly": {
+        "index": 4,
+        "branch": "辰",
+        "delta": 0
+      }
+    },
+    {
+      "utc": "1987-08-08T01:45Z",
+      "local": "1987-08-08T09:45+08",
+      "sun": 135.010495,
+      "moon": 295.644089,
+      "sector": 4,
+      "h": 5,
+      "source": "E1_MOSEPH",
+      "J": 6,
+      "mj": 7,
+      "mc": 6,
+      "ma": 7,
+      "standard": 9.75,
+      "wall": 10.75,
+      "hwall": 5,
+      "anchors": {
+        "lunar": 7,
+        "jie": 6,
+        "zhong330": 7,
+        "palace300": 6,
+        "solar": 6
+      },
+      "outputs": {
+        "lunar": {
+          "index": 5,
+          "branch": "巳",
+          "deltaFromSun": 1
+        },
+        "jie": {
+          "index": 4,
+          "branch": "辰",
+          "deltaFromSun": 0
+        },
+        "zhong330": {
+          "index": 5,
+          "branch": "巳",
+          "deltaFromSun": 1
+        },
+        "palace300": {
+          "index": 4,
+          "branch": "辰",
+          "deltaFromSun": 0
+        },
+        "solar": {
+          "index": 4,
+          "branch": "辰",
+          "deltaFromSun": 0
+        }
+      },
+      "dstClockOnly": {
+        "index": 4,
+        "branch": "辰",
+        "delta": 0
+      }
+    }
+  ],
+  "criticalLat": 41.94822296748809,
+  "geog": [
+    {
+      "lat": -55,
+      "declination": 16.06484390368678,
+      "rise": 7.618953350695776,
+      "r": 4,
+      "rBranch": "辰",
+      "proxy": 6,
+      "solar": 6,
+      "proxyBranch": "午",
+      "solarBranch": "午",
+      "error": 0,
+      "monthError": 1,
+      "riseError": 11,
+      "cancels": true
+    },
+    {
+      "lat": 0,
+      "declination": 16.06484390368678,
+      "rise": 6,
+      "r": 3,
+      "rBranch": "卯",
+      "proxy": 6,
+      "solar": 5,
+      "proxyBranch": "午",
+      "solarBranch": "巳",
+      "error": 1,
+      "monthError": 1,
+      "riseError": 0,
+      "cancels": false
+    },
+    {
+      "lat": 40,
+      "declination": 16.06484390368678,
+      "rise": 5.067792073201815,
+      "r": 3,
+      "rBranch": "卯",
+      "proxy": 6,
+      "solar": 5,
+      "proxyBranch": "午",
+      "solarBranch": "巳",
+      "error": 1,
+      "monthError": 1,
+      "riseError": 0,
+      "cancels": false
+    },
+    {
+      "lat": 55,
+      "declination": 16.06484390368678,
+      "rise": 4.381046649304223,
+      "r": 2,
+      "rBranch": "寅",
+      "proxy": 6,
+      "solar": 4,
+      "proxyBranch": "午",
+      "solarBranch": "辰",
+      "error": 2,
+      "monthError": 1,
+      "riseError": 1,
+      "cancels": false
+    }
+  ],
+  "priorNative": {
+    "source": "P372 / GZ821 frozen reported calculations, not rerun",
+    "sourceSun": "斗19",
+    "reportedLife": "张1",
+    "shoushiHalfPoint": {
+      "equatorial": "井23.97125",
+      "ecliptic": "井23.57125"
+    },
+    "halfResidualAncient": {
+      "equatorial": 32.12875,
+      "ecliptic": 29.87875
+    },
+    "trueDegreeRuler": "BLOCKED_NATIVE_INPUT"
+  },
+  "checks": {
+    "sourceThree": true,
+    "sourceSector": true,
+    "proxyIdentity": true,
+    "termBoundary": true,
+    "bothSameSolar": true,
+    "sourceHour": true,
+    "dstOneCase": true,
+    "nearFullMoonNoNewEphemeris": true,
+    "dynamicRise": true,
+    "cancellation": true,
+    "othersDifferent": true,
+    "critical": true
+  }
+}
