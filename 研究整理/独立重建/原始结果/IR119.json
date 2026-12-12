@@ -1,0 +1,109 @@
+{
+  "scope": "真实Python CLI stdout结构摘录，省略60行逐年表，原始stdout可由脚本重跑；非原stdout逐字复制",
+  "source_blob": "0d3e0dcb6eba4e32e545d54fdb6d0a1fe03e0f0f",
+  "stdout_blob": "b21ab594970d32de38560cd6acbd60bd160b4c88",
+  "version": "2.10.03",
+  "four": {
+    "癸亥": "水",
+    "甲子": "金",
+    "甲申": "水",
+    "乙亥": "火"
+  },
+  "before": {
+    "pillar": "癸丑",
+    "element": "木",
+    "controlling": [
+      "月"
+    ]
+  },
+  "after": {
+    "pillar": "乙丑",
+    "element": "金",
+    "controlling": [
+      "时"
+    ]
+  },
+  "years": [
+    {
+      "year": 1383,
+      "great_snow": "1383-12-07 09.03679h",
+      "winter_solstice": "1383-12-22 02.30695h",
+      "minor_cold": "1384-01-05 19.34060h",
+      "candidates": []
+    },
+    {
+      "year": 1443,
+      "great_snow": "1443-12-07 22.63985h",
+      "winter_solstice": "1443-12-22 15.99998h",
+      "minor_cold": "1444-01-06 09.01810h",
+      "candidates": [
+        {
+          "gregorian": "1444-01-02 21.00000h",
+          "julian": "1443-12-24 21.00000h",
+          "distance_from_solstice_hours": [
+            269.000019,
+            271.000019
+          ],
+          "solstice_policy": "after",
+          "minor_cold_policy": "before"
+        }
+      ]
+    },
+    {
+      "year": 1503,
+      "great_snow": "1503-12-08 12.22167h",
+      "winter_solstice": "1503-12-23 05.63129h",
+      "minor_cold": "1504-01-06 22.64917h",
+      "candidates": [
+        {
+          "gregorian": "1503-12-19 21.00000h",
+          "julian": "1503-12-09 21.00000h",
+          "distance_from_solstice_hours": [
+            -80.631288,
+            -78.631288
+          ],
+          "solstice_policy": "before",
+          "minor_cold_policy": "before"
+        }
+      ]
+    },
+    {
+      "year": 1563,
+      "great_snow": "1563-12-08 01.71523h",
+      "winter_solstice": "1563-12-22 19.17224h",
+      "minor_cold": "1564-01-06 12.24098h",
+      "candidates": []
+    },
+    {
+      "year": 1623,
+      "great_snow": "1623-12-07 15.41181h",
+      "winter_solstice": "1623-12-22 08.87451h",
+      "minor_cold": "1624-01-06 01.99601h",
+      "candidates": []
+    },
+    {
+      "year": 1983,
+      "great_snow": "1983-12-08 00.56104h",
+      "winter_solstice": "1983-12-22 18.49845h",
+      "minor_cold": "1984-01-06 11.68098h",
+      "candidates": [
+        {
+          "gregorian": "1983-12-22 21.00000h",
+          "julian": "1983-12-09 21.00000h",
+          "distance_from_solstice_hours": [
+            2.501554,
+            4.501554
+          ],
+          "solstice_policy": "after",
+          "minor_cold_policy": "before"
+        }
+      ]
+    }
+  ],
+  "year_flags": {
+    "gold_vs_none": 22,
+    "all_vs_gold": 50,
+    "gold_vs_none_binary": 22,
+    "all_vs_gold_binary": 22
+  }
+}
