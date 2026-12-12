@@ -1,0 +1,234 @@
+{
+  "scope": "1128 case8; Jiyuan substitute, qi interpolation not original daily algorithm; modern ephemeris external separately calculated; no historical location or physical hour claimed",
+  "inputBlobs": {
+    "case": "d96c064d8fa6d3410c996dc9c4f1e7243a892608",
+    "ordinary": "43edab3b995ea2bcc4a1e63542aa9b628a90ef81"
+  },
+  "calendar": {
+    "first": 2133241,
+    "target": 2133267,
+    "firstGz": "甲寅",
+    "targetGz": "庚辰",
+    "wrongGregorian": 2133260,
+    "wrongGz": "癸酉",
+    "winter": {
+      "y": 1127,
+      "n": 28613488,
+      "jdn": 2133043,
+      "f": 7158,
+      "dayFraction": 0.9818930041152263,
+      "gz": "丙申",
+      "t": 2133043.981893004,
+      "w": 2.4064917695473014
+    },
+    "nextWinter": {
+      "y": 1128,
+      "n": 28613489,
+      "jdn": 2133409,
+      "f": 1644,
+      "dayFraction": 0.22551440329218106,
+      "gz": "壬寅",
+      "t": 2133409.225514403,
+      "w": 2.3928823731138777
+    },
+    "winterChronicle": "1128 eleventh month Renyin winter solstice; candidate 1128 Dec15 Julian"
+  },
+  "closure": {
+    "C": 365.25723079561044,
+    "R": 365.2572,
+    "H": 365.2572
+  },
+  "sample": [
+    {
+      "t": 2133267,
+      "term": "大暑",
+      "x": 221.41221503150493,
+      "lodge": "柳",
+      "degree": 13.092923746127695,
+      "monthBuild": "未",
+      "jie": "午",
+      "principal": "午",
+      "stellar": "午"
+    },
+    {
+      "t": 2133267.125,
+      "term": "大暑",
+      "x": 221.53334107926307,
+      "lodge": "柳",
+      "degree": 13.214049793885835,
+      "monthBuild": "未",
+      "jie": "午",
+      "principal": "午",
+      "stellar": "午"
+    },
+    {
+      "t": 2133267.2083333335,
+      "term": "大暑",
+      "x": 221.6140917779189,
+      "lodge": "柳",
+      "degree": 13.294800492541668,
+      "monthBuild": "未",
+      "jie": "午",
+      "principal": "午",
+      "stellar": "午"
+    },
+    {
+      "t": 2133267.999999,
+      "term": "大暑",
+      "x": 222.38122244477995,
+      "lodge": "星",
+      "degree": 0.7492611065049175,
+      "monthBuild": "未",
+      "jie": "午",
+      "principal": "午",
+      "stellar": "午"
+    }
+  ],
+  "near": [
+    {
+      "l": "柳",
+      "d": 9,
+      "g": 6,
+      "x": 217.31929128537723,
+      "t": 2133262.776173022
+    },
+    {
+      "l": "张",
+      "d": 17,
+      "g": 5,
+      "x": 245.35533351104044,
+      "t": 2133291.5073274695
+    }
+  ],
+  "windows": [
+    {
+      "label": "大暑",
+      "t": 2133257.0406721532
+    },
+    {
+      "label": "柳9",
+      "t": 2133262.776173022
+    },
+    {
+      "label": "立秋",
+      "t": 2133272.2591563785
+    },
+    {
+      "label": "处暑",
+      "t": 2133287.477640603
+    },
+    {
+      "label": "张17",
+      "t": 2133291.5073274695
+    }
+  ],
+  "intervals": [
+    {
+      "from": "大暑",
+      "to": "柳9",
+      "days": 5.735500868875533,
+      "t": 2133259.9084225874,
+      "term": "大暑",
+      "x": 214.54041707666985,
+      "lodge": "柳",
+      "degree": 6.221125791292621,
+      "monthBuild": "未",
+      "jie": "午",
+      "principal": "午",
+      "stellar": "未"
+    },
+    {
+      "from": "柳9",
+      "to": "立秋",
+      "days": 9.48298335634172,
+      "t": 2133267.5176647003,
+      "term": "大暑",
+      "x": 221.91383646517636,
+      "lodge": "星",
+      "degree": 0.2818751269013262,
+      "monthBuild": "未",
+      "jie": "午",
+      "principal": "午",
+      "stellar": "午"
+    },
+    {
+      "from": "立秋",
+      "to": "处暑",
+      "days": 15.218484224751592,
+      "t": 2133279.868398491,
+      "term": "立秋",
+      "x": 233.9451010328708,
+      "lodge": "张",
+      "degree": 5.5897675218303675,
+      "monthBuild": "申",
+      "jie": "巳",
+      "principal": "午",
+      "stellar": "午"
+    },
+    {
+      "from": "处暑",
+      "to": "张17",
+      "days": 4.02968686632812,
+      "t": 2133289.4924840364,
+      "term": "处暑",
+      "x": 243.368576965948,
+      "lodge": "张",
+      "degree": 15.013243454907553,
+      "monthBuild": "申",
+      "jie": "巳",
+      "principal": "巳",
+      "stellar": "午"
+    }
+  ],
+  "case": {
+    "id": 8,
+    "g": "午",
+    "h": "寅",
+    "obs": "辰申子",
+    "day": "庚辰",
+    "d": 4,
+    "old": "辰申子",
+    "new": "辰申子",
+    "mode": "上克",
+    "lessons": [
+      "子/庚",
+      "辰/子",
+      "申/辰",
+      "子/申"
+    ],
+    "positions": [
+      8,
+      0,
+      4,
+      8
+    ],
+    "rawNew": "辰申子"
+  },
+  "counterfactual": {
+    "巳": "寅巳申",
+    "午": "辰申子",
+    "未": "寅未子"
+  },
+  "conclusion": "all three agree; cannot discriminate",
+  "modern": {
+    "engine": "Swiss Ephemeris 2.10.03 Moshier FLG_MOSEPH; actually executed in container Python separately",
+    "longitudeAssumption": [
+      100,
+      125
+    ],
+    "hourAssumption": [
+      3,
+      5
+    ],
+    "apparentGeocentricTropicalRange": [
+      128.61989653382273,
+      128.7667273148143
+    ],
+    "fullLocalDateRange": [
+      128.4997693511891,
+      129.5277294443422
+    ],
+    "julianNoon": 129.3140892665667,
+    "wrongGregorianNoon": 122.59489018455288
+  }
+}
