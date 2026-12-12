@@ -1,0 +1,243 @@
+{
+  "scope": "conditional text reconstruction, user transcription, no independently identified historical date or efficacy",
+  "rows": [
+    {
+      "id": "IR119-before",
+      "mountain": "乾",
+      "year": "癸亥",
+      "after": false,
+      "observed": "木",
+      "scope": "earlier recorded teaching example, not independently reverified in IR120",
+      "predictions": {
+        "none": {
+          "type": "金",
+          "tomb": "丑",
+          "reset": false,
+          "pillar": "癸丑",
+          "element": "木",
+          "match": true
+        },
+        "gold": {
+          "type": "金",
+          "tomb": "丑",
+          "reset": false,
+          "pillar": "癸丑",
+          "element": "木",
+          "match": true
+        },
+        "all": {
+          "type": "金",
+          "tomb": "丑",
+          "reset": false,
+          "pillar": "癸丑",
+          "element": "木",
+          "match": true
+        }
+      }
+    },
+    {
+      "id": "IR119-after",
+      "mountain": "乾",
+      "year": "癸亥",
+      "after": true,
+      "observed": "金",
+      "scope": "earlier recorded teaching example, not independently reverified in IR120",
+      "predictions": {
+        "none": {
+          "type": "金",
+          "tomb": "丑",
+          "reset": false,
+          "pillar": "癸丑",
+          "element": "木",
+          "match": false
+        },
+        "gold": {
+          "type": "金",
+          "tomb": "丑",
+          "reset": true,
+          "pillar": "乙丑",
+          "element": "金",
+          "match": true
+        },
+        "all": {
+          "type": "金",
+          "tomb": "丑",
+          "reset": true,
+          "pillar": "乙丑",
+          "element": "金",
+          "match": true
+        }
+      }
+    },
+    {
+      "id": "IR120-白玉源地",
+      "mountain": "未",
+      "year": "丙午",
+      "after": true,
+      "observed": "水",
+      "scope": "user transcription; after winter solstice conditional on 丑 month being solar-term month",
+      "predictions": {
+        "none": {
+          "type": "土",
+          "tomb": "辰",
+          "reset": false,
+          "pillar": "壬辰",
+          "element": "水",
+          "match": true
+        },
+        "gold": {
+          "type": "土",
+          "tomb": "辰",
+          "reset": false,
+          "pillar": "壬辰",
+          "element": "水",
+          "match": true
+        },
+        "all": {
+          "type": "土",
+          "tomb": "辰",
+          "reset": true,
+          "pillar": "甲辰",
+          "element": "火",
+          "match": false
+        }
+      }
+    }
+  ],
+  "score": {
+    "none": 2,
+    "gold": 3,
+    "all": 2
+  },
+  "four": [
+    {
+      "pillar": "丙午",
+      "element": "水"
+    },
+    {
+      "pillar": "辛丑",
+      "element": "土"
+    },
+    {
+      "pillar": "丁酉",
+      "element": "火"
+    },
+    {
+      "pillar": "壬寅",
+      "element": "金"
+    }
+  ],
+  "monthClock": {
+    "old": "己丑",
+    "next": "辛丑",
+    "observed": "辛丑",
+    "hour": "壬寅",
+    "observedHour": "壬寅"
+  },
+  "relations": {
+    "none": [
+      {
+        "role": "年",
+        "pillar": "丙午",
+        "element": "水",
+        "relation": "比和"
+      },
+      {
+        "role": "月",
+        "pillar": "辛丑",
+        "element": "土",
+        "relation": "克入"
+      },
+      {
+        "role": "日",
+        "pillar": "丁酉",
+        "element": "火",
+        "relation": "克出"
+      },
+      {
+        "role": "时",
+        "pillar": "壬寅",
+        "element": "金",
+        "relation": "生入"
+      }
+    ],
+    "gold": [
+      {
+        "role": "年",
+        "pillar": "丙午",
+        "element": "水",
+        "relation": "比和"
+      },
+      {
+        "role": "月",
+        "pillar": "辛丑",
+        "element": "土",
+        "relation": "克入"
+      },
+      {
+        "role": "日",
+        "pillar": "丁酉",
+        "element": "火",
+        "relation": "克出"
+      },
+      {
+        "role": "时",
+        "pillar": "壬寅",
+        "element": "金",
+        "relation": "生入"
+      }
+    ],
+    "all": [
+      {
+        "role": "年",
+        "pillar": "丙午",
+        "element": "水",
+        "relation": "克入"
+      },
+      {
+        "role": "月",
+        "pillar": "辛丑",
+        "element": "土",
+        "relation": "生出"
+      },
+      {
+        "role": "日",
+        "pillar": "丁酉",
+        "element": "火",
+        "relation": "比和"
+      },
+      {
+        "role": "时",
+        "pillar": "壬寅",
+        "element": "金",
+        "relation": "克出"
+      }
+    ]
+  },
+  "falseAddress": {
+    "none": {
+      "type": "木",
+      "tomb": "未",
+      "reset": false,
+      "pillar": "乙未",
+      "element": "金",
+      "match": false
+    },
+    "gold": {
+      "type": "木",
+      "tomb": "未",
+      "reset": false,
+      "pillar": "乙未",
+      "element": "金",
+      "match": false
+    },
+    "all": {
+      "type": "木",
+      "tomb": "未",
+      "reset": true,
+      "pillar": "丁未",
+      "element": "水",
+      "match": true
+    }
+  }
+}
