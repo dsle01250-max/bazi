@@ -1,0 +1,27 @@
+{
+  "schema":1,"batch":"SJ-V04-P","date":"2026-12-12","signed_by":"Codex",
+  "base_commit":"187608cbb43a1467ee45f001fe03d274b1d860ac",
+  "read_scope":{"start":"p152:L 喪魂卦第一百","end":"p153:L before 羅網題",
+    "chapters_read":2,"pdf_pages_touched_in_continuous_span":2,"new_to_continuous_span":[153],
+    "continuous_chapters_cumulative":101,"distinct_pdf_text_pages_in_continuous_span_cumulative":143,
+    "pdf_pages_exhaustively_collated":0,"next":"p153:L 羅網一百零二"},
+  "reference_batch":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-k/证据索引.json",
+  "flight_replay":"书籍/景祐六壬神定经/十卷影本_codex/逐篇核读/v04-o/actual-output.json",
+  "cases":[
+    {"id":"V04-100","title":"喪魂","range":"p152:L–p153:R","day":"乙亥","month":1,"hour":"卯",
+      "first":["未","亥"],"passes":"未卯亥","gate":"upper_over_lower","first_officer":"白虎",
+      "cycle":["未",-3],"cycle_words":"正月從未上逆行四季，周而復始","read_roles":["發用","日上","辰上","人年上"],
+      "personal_upper":null},
+    {"id":"V04-101","title":"伏殃","range":"p153:R–L","day":"戊午","month":1,"hour":"申",
+      "first":["酉","午"],"passes":"酉子卯","gate":"lower_over_upper","first_officer":null,
+      "cycle":["酉",-3],"cycle_words":"正月從酉上逆行四仲，周而復始","read_roles":["發用","日上","辰上","年命"],
+      "personal_upper":null}
+  ],
+  "synthetic":{"base_day_case":"V04-101","month":2,"hour":"未","scope":"same board but bare branch and branch upper give different reads; not an old case"},
+  "parallel":{"title":"六壬大全卷九，喪魂與伏殃","url":"https://zh.wikisource.org/wiki/六壬大全/9","scope":"month rules as later parallel, not separate verification of the named examples"},
+  "witnesses":[
+    {"file":"../v04-o/ms-152.jpg","page":152,"dpi":165,"box_px":null,"sha256":"84e5c8302f996a29e480f8c15ee72bed358f92ece95c1b3232c1940998f99c5e"},
+    {"file":"ms-153.jpg","page":153,"dpi":165,"box_px":null,"sha256":"1b1cd2f72c7f1fdf71ab3843e62d301442ca2957b670784783e0f483daa5cb85"}
+  ],
+  "source_sha256":"29fc7660c0d104a8c4379c543ea6e4d77cb832775f78b06bb6c0342a6fab81c6"
+}

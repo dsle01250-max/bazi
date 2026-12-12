@@ -1,0 +1,120 @@
+{
+  "native": {
+    "V04-100": {
+      "nominal_month_general": "亥",
+      "rotation": 8,
+      "lessons": [
+        "子乙",
+        "申子",
+        "未亥",
+        "卯未"
+      ],
+      "passes": "未卯亥",
+      "day_uppers": [
+        "子",
+        "未"
+      ],
+      "first_candidates": [
+        "未亥",
+        "卯未"
+      ],
+      "first_selected_from_text": true,
+      "monthly_marker": "未",
+      "hits": {
+        "first": true,
+        "stem_upper": false,
+        "branch_upper": true,
+        "personal_upper": null
+      },
+      "officer_as_written": "白虎",
+      "officer_candidates": [
+        {
+          "sky": "子",
+          "ground": "辰",
+          "direction": 1,
+          "first_officer": "白虎"
+        },
+        {
+          "sky": "申",
+          "ground": "子",
+          "direction": 1,
+          "first_officer": "天后"
+        }
+      ],
+      "officer_match": {
+        "sky": "子",
+        "ground": "辰",
+        "direction": 1,
+        "first_officer": "白虎"
+      },
+      "distinct_triggers_validated": false
+    },
+    "V04-101": {
+      "nominal_month_general": "亥",
+      "rotation": 3,
+      "lessons": [
+        "申戊",
+        "亥申",
+        "酉午",
+        "子酉"
+      ],
+      "passes": "酉子卯",
+      "day_uppers": [
+        "申",
+        "酉"
+      ],
+      "first_candidates": [
+        "酉午"
+      ],
+      "first_selected_from_text": false,
+      "monthly_marker": "酉",
+      "hits": {
+        "first": true,
+        "stem_upper": false,
+        "branch_upper": true,
+        "personal_upper": null
+      },
+      "officer_as_written": null,
+      "officer_candidates": [],
+      "officer_match": null,
+      "distinct_triggers_validated": false
+    }
+  },
+  "twelve_month_cycles": {
+    "V04-100": "未辰丑戌未辰丑戌未辰丑戌",
+    "V04-101": "酉午卯子酉午卯子酉午卯子"
+  },
+  "flight_coincidences": {
+    "V04-100": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "V04-101": []
+  },
+  "synthetic_same_chart": {
+    "nominal_month_general": "戌",
+    "rotation": 3,
+    "lessons": [
+      "申戊",
+      "亥申",
+      "酉午",
+      "子酉"
+    ],
+    "passes": "酉子卯",
+    "day_uppers": [
+      "申",
+      "酉"
+    ],
+    "first_candidates": [
+      "酉午"
+    ],
+    "first_selected_from_text": false,
+    "marker": "午",
+    "bare_branch_hit": true,
+    "upper_or_initial_hit": false,
+    "personal_upper": null,
+    "native_example": false
+  }
+}
