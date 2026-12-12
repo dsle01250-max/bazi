@@ -1,0 +1,16 @@
+// IR086: ordered lodge-coordinate comparison; no assumed widths or modern longitude.
+const br="子丑寅卯辰巳午未申酉戌亥",lodges="斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸角亢氐房心尾箕";
+const mod=(x,m=12)=>(x%m+m)%m,rank=(l,d)=>lodges.indexOf(l)*100000+Math.round(d*100);
+const boundaries=[["斗",12,1],["女",8,0],["危",16,11],["奎",5,10],["胃",7,9],["毕",12,8],["井",16,7],["柳",9,6],["张",17,5],["轸",12,4],["氐",5,3],["尾",10,2]];
+function stellar(l,d){if(!lodges.includes(l))throw Error("lodge");return (boundaries.findLast(([a,b])=>rank(a,b)<=rank(l,d))??boundaries.at(-1))[2]}
+const terms=[["冬至","斗",6.26],["小寒","斗",22.22],["大寒","女",6.77],["立春","危",.97],["雨水","危",16.53],["惊蛰","室",14.2],["春分","奎",2.5],["清明","娄",.4],["谷雨","胃",2.4],["立夏","昴",2.52],["小满","毕",6.28],["芒种","参",3.89],["夏至","井",9.13],["小暑","井",23.66],["大暑","柳",5.4],["立秋","星",5.98],["处暑","张",13.86],["白露","翼",10.12],["秋分","轸",6.01],["寒露","角",2.54],["霜降","亢",4.98],["立冬","氐",11.05],["小雪","尾",1.48],["大雪","箕",.3]];
+const rows=terms.map(([term,l,d],i)=>{const m=mod(Math.floor((i+1)/2)),h=mod(1-m),p=mod(1-Math.floor(i/2)),s=stellar(l,d);return {term,l,d,monthBuild:br[m],jie:br[h],principal:br[p],stellar:br[s],stellarEqualsJie:s===h,stellarEqualsPrincipal:s===p}});
+const names=["雨水","春分","谷雨","小满","夏至","大暑","处暑","秋分","霜降","小雪","冬至","大寒"];
+const offsets={dili:[-1,2,4,5,4,2,3,7,9,7,4,-1],wujing:[2,3,5,5,6,3,7,8,10,8,4,1],xuan:[-1,2,5,5,4,3,3,7,9,7,4,1],principal:Array(12).fill(0),observed1256:[null,2,5,5,4,3,4,7,8,8,3,1]};
+const compare=Object.fromEntries(Object.entries(offsets).filter(([k])=>k!=="observed1256").map(([k,a])=>{let e=offsets.observed1256.flatMap((x,i)=>x===null?[]:[a[i]-x]);return [k,{n:e.length,exact:e.filter(x=>x===0).length,within1:e.filter(x=>Math.abs(x)<=1).length,sumAbs:e.reduce((t,x)=>t+Math.abs(x),0),mae:e.reduce((t,x)=>t+Math.abs(x),0)/e.length,max:Math.max(...e.map(Math.abs)),errors:e}]}));
+const offRows=names.map((term,i)=>({term,...Object.fromEntries(Object.entries(offsets).map(([k,v])=>[k,v[i]]))}));
+const example=Array.from({length:9},(_,i)=>i+13).map(d=>{let J=1,P=d>=15?1:2,S=d>=21?1:2;return {lunarDay:d,jie:br[J],principal:br[P],stellar:br[S],plateAtWu:[J,P,S].map(g=>Array.from({length:12},(_,i)=>br[mod(i+g-6)]).join(""))}});
+const distinguish=example.flatMap((r,i)=>example.slice(i+1).flatMap(s=>{let sig=["jie","principal","stellar"].map(k=>r[k]+s[k]);return new Set(sig).size===3?[[r.lunarDay,s.lunarDay]]:[]}));
+const summary={jieAt24:rows.filter(r=>r.stellarEqualsJie).length,principalAt24:rows.filter(r=>r.stellarEqualsPrincipal).length,jieAtJie:rows.filter((r,i)=>i%2===1&&r.stellarEqualsJie).length,principalAtPrincipal:rows.filter((r,i)=>i%2===0&&r.stellarEqualsPrincipal).length,stellarOldAtPrincipal:rows.filter((r,i)=>i%2===0&&!r.stellarEqualsPrincipal).length,observed1256Nonzero:offsets.observed1256.filter(x=>x!==null&&x!==0).length,distinctPairCount:distinguish.length};
+if(summary.principalAtPrincipal!==1||summary.jieAtJie!==0||compare.principal.exact!==0||!distinguish.some(x=>x[0]===14&&x[1]===16))throw Error(JSON.stringify(summary));
+console.log(JSON.stringify({scope:"Jingyou text ordered lodge comparison at 24 solar terms; historical dates supplied by text; four-time class change offsets from Wu Yu, not independently generated longitude; no prediction of fortune",boundaries,rows,offRows,compare,example,distinguish,summary},null,2));
