@@ -1,0 +1,514 @@
+{
+  "scope": "electronic text rule reconstruction; categorical month index not historical solar term instant; no efficacy test",
+  "trig": [
+    {
+      "s": "甲",
+      "t": "乾",
+      "mask": 5,
+      "pred": "坎",
+      "observedTrig": "坎",
+      "observedElement": "水",
+      "pure": "水",
+      "contextual": "水",
+      "sanmingLiteral": "坎"
+    },
+    {
+      "s": "乙",
+      "t": "坤",
+      "mask": 5,
+      "pred": "离",
+      "observedTrig": "离",
+      "observedElement": "火",
+      "pure": "火",
+      "contextual": "火",
+      "sanmingLiteral": "坎"
+    },
+    {
+      "s": "丙",
+      "t": "艮",
+      "mask": 1,
+      "pred": "离",
+      "observedTrig": "离",
+      "observedElement": "火",
+      "pure": "火",
+      "contextual": "火",
+      "sanmingLiteral": "离"
+    },
+    {
+      "s": "丁",
+      "t": "兑",
+      "mask": 4,
+      "pred": "乾",
+      "observedTrig": "乾",
+      "observedElement": "金",
+      "pure": "金",
+      "contextual": "金",
+      "sanmingLiteral": "乾"
+    },
+    {
+      "s": "庚",
+      "t": "震",
+      "mask": 1,
+      "pred": "坤",
+      "observedTrig": "坤",
+      "observedElement": "土",
+      "pure": "土",
+      "contextual": "土",
+      "sanmingLiteral": "坤"
+    },
+    {
+      "s": "辛",
+      "t": "巽",
+      "mask": 4,
+      "pred": "坎",
+      "observedTrig": "坎",
+      "observedElement": "水",
+      "pure": "水",
+      "contextual": "水",
+      "sanmingLiteral": "坎"
+    },
+    {
+      "s": "壬",
+      "t": "离",
+      "mask": 2,
+      "pred": "乾",
+      "observedTrig": "乾",
+      "observedElement": "火",
+      "pure": "金",
+      "contextual": "火",
+      "sanmingLiteral": "乾"
+    },
+    {
+      "s": "癸",
+      "t": "坎",
+      "mask": 2,
+      "pred": "坤",
+      "observedTrig": "坤",
+      "observedElement": "土",
+      "pure": "土",
+      "contextual": "土",
+      "sanmingLiteral": "坤"
+    }
+  ],
+  "uniform": [
+    {
+      "mask": 0,
+      "intermediate": 0,
+      "element": 2
+    },
+    {
+      "mask": 1,
+      "intermediate": 2,
+      "element": 2
+    },
+    {
+      "mask": 2,
+      "intermediate": 2,
+      "element": 1
+    },
+    {
+      "mask": 3,
+      "intermediate": 0,
+      "element": 0
+    },
+    {
+      "mask": 4,
+      "intermediate": 2,
+      "element": 2
+    },
+    {
+      "mask": 5,
+      "intermediate": 2,
+      "element": 3
+    },
+    {
+      "mask": 6,
+      "intermediate": 0,
+      "element": 1
+    },
+    {
+      "mask": 7,
+      "intermediate": 0,
+      "element": 0
+    }
+  ],
+  "counts": {
+    "intermediate": 8,
+    "pure": 7,
+    "contextual": 8,
+    "sanmingLiteral": 7
+  },
+  "hongfanCounts": {
+    "水": 8,
+    "土": 5,
+    "火": 4,
+    "木": 3,
+    "金": 4
+  },
+  "rows": [
+    {
+      "g": "水土",
+      "b": "辰",
+      "y": 0,
+      "after": false,
+      "observed": "戊辰木",
+      "pred": "戊辰木",
+      "noReset": "戊辰木",
+      "prohibited": "金"
+    },
+    {
+      "g": "水土",
+      "b": "辰",
+      "y": 1,
+      "after": false,
+      "observed": "庚辰金",
+      "pred": "庚辰金",
+      "noReset": "庚辰金",
+      "prohibited": "火"
+    },
+    {
+      "g": "水土",
+      "b": "辰",
+      "y": 2,
+      "after": false,
+      "observed": "壬辰水",
+      "pred": "壬辰水",
+      "noReset": "壬辰水",
+      "prohibited": "土"
+    },
+    {
+      "g": "水土",
+      "b": "辰",
+      "y": 3,
+      "after": false,
+      "observed": "甲辰火",
+      "pred": "甲辰火",
+      "noReset": "甲辰火",
+      "prohibited": "水"
+    },
+    {
+      "g": "水土",
+      "b": "辰",
+      "y": 4,
+      "after": false,
+      "observed": "丙辰土",
+      "pred": "丙辰土",
+      "noReset": "丙辰土",
+      "prohibited": "木"
+    },
+    {
+      "g": "火",
+      "b": "戌",
+      "y": 0,
+      "after": false,
+      "observed": "甲戌火",
+      "pred": "甲戌火",
+      "noReset": "甲戌火",
+      "prohibited": "水"
+    },
+    {
+      "g": "火",
+      "b": "戌",
+      "y": 1,
+      "after": false,
+      "observed": "丙戌土",
+      "pred": "丙戌土",
+      "noReset": "丙戌土",
+      "prohibited": "木"
+    },
+    {
+      "g": "火",
+      "b": "戌",
+      "y": 2,
+      "after": false,
+      "observed": "戊戌木",
+      "pred": "戊戌木",
+      "noReset": "戊戌木",
+      "prohibited": "金"
+    },
+    {
+      "g": "火",
+      "b": "戌",
+      "y": 3,
+      "after": false,
+      "observed": "庚戌金",
+      "pred": "庚戌金",
+      "noReset": "庚戌金",
+      "prohibited": "火"
+    },
+    {
+      "g": "火",
+      "b": "戌",
+      "y": 4,
+      "after": false,
+      "observed": "壬戌水",
+      "pred": "壬戌水",
+      "noReset": "壬戌水",
+      "prohibited": "土"
+    },
+    {
+      "g": "木",
+      "b": "未",
+      "y": 0,
+      "after": false,
+      "observed": "辛未土",
+      "pred": "辛未土",
+      "noReset": "辛未土",
+      "prohibited": "木"
+    },
+    {
+      "g": "木",
+      "b": "未",
+      "y": 1,
+      "after": false,
+      "observed": "癸未木",
+      "pred": "癸未木",
+      "noReset": "癸未木",
+      "prohibited": "金"
+    },
+    {
+      "g": "木",
+      "b": "未",
+      "y": 2,
+      "after": false,
+      "observed": "乙未金",
+      "pred": "乙未金",
+      "noReset": "乙未金",
+      "prohibited": "火"
+    },
+    {
+      "g": "木",
+      "b": "未",
+      "y": 3,
+      "after": false,
+      "observed": "丁未水",
+      "pred": "丁未水",
+      "noReset": "丁未水",
+      "prohibited": "土"
+    },
+    {
+      "g": "木",
+      "b": "未",
+      "y": 4,
+      "after": false,
+      "observed": "己未火",
+      "pred": "己未火",
+      "noReset": "己未火",
+      "prohibited": "水"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 0,
+      "after": false,
+      "observed": "乙丑金",
+      "pred": "乙丑金",
+      "noReset": "乙丑金",
+      "prohibited": "火"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 0,
+      "after": true,
+      "observed": "丁丑水",
+      "pred": "丁丑水",
+      "noReset": "乙丑金",
+      "prohibited": "土"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 1,
+      "after": false,
+      "observed": "丁丑水",
+      "pred": "丁丑水",
+      "noReset": "丁丑水",
+      "prohibited": "土"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 1,
+      "after": true,
+      "observed": "己丑火",
+      "pred": "己丑火",
+      "noReset": "丁丑水",
+      "prohibited": "水"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 2,
+      "after": false,
+      "observed": "己丑火",
+      "pred": "己丑火",
+      "noReset": "己丑火",
+      "prohibited": "水"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 2,
+      "after": true,
+      "observed": "辛丑土",
+      "pred": "辛丑土",
+      "noReset": "己丑火",
+      "prohibited": "木"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 3,
+      "after": false,
+      "observed": "辛丑土",
+      "pred": "辛丑土",
+      "noReset": "辛丑土",
+      "prohibited": "木"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 3,
+      "after": true,
+      "observed": "癸丑木",
+      "pred": "癸丑木",
+      "noReset": "辛丑土",
+      "prohibited": "金"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 4,
+      "after": false,
+      "observed": "癸丑木",
+      "pred": "癸丑木",
+      "noReset": "癸丑木",
+      "prohibited": "金"
+    },
+    {
+      "g": "金",
+      "b": "丑",
+      "y": 4,
+      "after": true,
+      "observed": "乙丑金",
+      "pred": "乙丑金",
+      "noReset": "癸丑木",
+      "prohibited": "火"
+    }
+  ],
+  "stageMatches": 25,
+  "withoutReset": 20,
+  "monthly": [
+    {
+      "month": 1,
+      "pillar": "丙寅",
+      "element": "火",
+      "hit": "金",
+      "expected": "金",
+      "match": true
+    },
+    {
+      "month": 2,
+      "pillar": "丁卯",
+      "element": "火",
+      "hit": "金",
+      "expected": "金",
+      "match": true
+    },
+    {
+      "month": 3,
+      "pillar": "戊辰",
+      "element": "木",
+      "hit": "木",
+      "expected": "木",
+      "match": true
+    },
+    {
+      "month": 4,
+      "pillar": "己巳",
+      "element": "木",
+      "hit": "木",
+      "expected": "木",
+      "match": true
+    },
+    {
+      "month": 5,
+      "pillar": "庚午",
+      "element": "土",
+      "hit": "",
+      "expected": "",
+      "match": true
+    },
+    {
+      "month": 6,
+      "pillar": "辛未",
+      "element": "土",
+      "hit": "",
+      "expected": "",
+      "match": true
+    },
+    {
+      "month": 7,
+      "pillar": "壬申",
+      "element": "金",
+      "hit": "水土",
+      "expected": "水土",
+      "match": true
+    },
+    {
+      "month": 8,
+      "pillar": "癸酉",
+      "element": "金",
+      "hit": "水土",
+      "expected": "水土",
+      "match": true
+    },
+    {
+      "month": 9,
+      "pillar": "甲戌",
+      "element": "火",
+      "hit": "金",
+      "expected": "金",
+      "match": true
+    },
+    {
+      "month": 10,
+      "pillar": "乙亥",
+      "element": "火",
+      "hit": "金",
+      "expected": "金",
+      "match": true
+    },
+    {
+      "month": 11,
+      "pillar": "丙子",
+      "element": "水",
+      "hit": "火",
+      "expected": "火",
+      "match": true
+    },
+    {
+      "month": 12,
+      "pillar": "丁丑",
+      "element": "水",
+      "hit": "火",
+      "expected": "火",
+      "match": true
+    }
+  ],
+  "yearTests": [
+    {
+      "year": "甲子",
+      "yearElement": "金",
+      "before": "水土",
+      "after": "水土"
+    },
+    {
+      "year": "壬申",
+      "yearElement": "金",
+      "before": "",
+      "after": "金"
+    }
+  ]
+}
