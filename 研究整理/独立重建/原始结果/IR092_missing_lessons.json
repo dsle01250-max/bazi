@@ -1,0 +1,4948 @@
+{
+  "scope": "new 41 unresolved states only; historical table checks on visible cells, same book; no dated chart validation; prior 120 special states inherited from prior reports, not rerun",
+  "priorBlob": "43edab3b995ea2bcc4a1e63542aa9b628a90ef81",
+  "inheritedOrdinary": 559,
+  "inheritedFuyin": 60,
+  "inheritedReverse": 60,
+  "coverage": 720,
+  "counts": {
+    "虎视": 4,
+    "冬蛇掩目": 12,
+    "别责": 9,
+    "八专": 15,
+    "独足": 1
+  },
+  "bookCounts": {
+    "虎视": 4,
+    "冬蛇掩目": 12,
+    "别责": 9,
+    "八专": 15,
+    "独足": 1
+  },
+  "observed": [
+    {
+      "page": 31,
+      "day": "戊辰",
+      "upper": "午",
+      "d": 1,
+      "expected": "寅午午",
+      "constructing": false,
+      "pred": {
+        "book": "寅午午",
+        "bothForward": "寅午午",
+        "rotateTriad": "寅午午",
+        "exclusiveThree": "寅午午",
+        "ordinary": "寅卯辰"
+      }
+    },
+    {
+      "page": 31,
+      "day": "己巳",
+      "upper": "申",
+      "d": 1,
+      "expected": "申申午",
+      "constructing": false,
+      "pred": {
+        "book": "申申午",
+        "bothForward": "戌申午",
+        "rotateTriad": "申申午",
+        "exclusiveThree": "申申午",
+        "ordinary": "申酉戌"
+      }
+    },
+    {
+      "page": 31,
+      "day": "庚午",
+      "upper": "酉",
+      "d": 1,
+      "expected": "戌未酉",
+      "constructing": false,
+      "pred": {
+        "book": "戌未酉",
+        "bothForward": "戌未酉",
+        "rotateTriad": "戌未酉",
+        "exclusiveThree": "戌未酉",
+        "ordinary": "戌亥子"
+      }
+    },
+    {
+      "page": 31,
+      "day": "辛未",
+      "upper": "丑",
+      "d": 3,
+      "expected": "亥丑丑",
+      "constructing": false,
+      "pred": {
+        "book": "亥丑丑",
+        "bothForward": "亥丑丑",
+        "rotateTriad": "寅丑丑",
+        "exclusiveThree": "亥丑丑",
+        "ordinary": "亥寅巳"
+      }
+    },
+    {
+      "page": 31,
+      "day": "辛未",
+      "upper": "未",
+      "d": 9,
+      "expected": "亥未未",
+      "constructing": false,
+      "pred": {
+        "book": "亥未未",
+        "bothForward": "亥未未",
+        "rotateTriad": "申未未",
+        "exclusiveThree": "亥未未",
+        "ordinary": "亥申巳"
+      }
+    },
+    {
+      "page": 31,
+      "day": "辛未",
+      "upper": "亥",
+      "d": 1,
+      "expected": "申亥申",
+      "constructing": false,
+      "pred": {
+        "book": "申亥申",
+        "bothForward": "戌亥申",
+        "rotateTriad": "申亥申",
+        "exclusiveThree": "申亥申",
+        "ordinary": "申酉戌"
+      }
+    },
+    {
+      "page": 33,
+      "day": "丁丑",
+      "upper": "辰",
+      "d": 9,
+      "expected": "子辰戌",
+      "constructing": false,
+      "pred": {
+        "book": "子辰戌",
+        "bothForward": "午辰戌",
+        "rotateTriad": "子辰戌",
+        "exclusiveThree": "子辰戌",
+        "ordinary": "子酉午"
+      }
+    },
+    {
+      "page": 33,
+      "day": "丁丑",
+      "upper": "戌",
+      "d": 3,
+      "expected": "午戌辰",
+      "constructing": false,
+      "pred": {
+        "book": "午戌辰",
+        "bothForward": "子戌辰",
+        "rotateTriad": "午戌辰",
+        "exclusiveThree": "午戌辰",
+        "ordinary": "午酉子"
+      }
+    },
+    {
+      "page": 33,
+      "day": "戊寅",
+      "upper": "酉",
+      "d": 4,
+      "expected": "丑午酉",
+      "constructing": true,
+      "pred": {
+        "book": "丑午酉",
+        "bothForward": "丑午酉",
+        "rotateTriad": "丑午酉",
+        "exclusiveThree": "丑午酉",
+        "ordinary": "丑巳酉"
+      }
+    },
+    {
+      "page": 34,
+      "day": "癸未",
+      "upper": "寅",
+      "d": 1,
+      "expected": "申寅申",
+      "constructing": false,
+      "pred": {
+        "book": "申寅申",
+        "bothForward": "戌寅申",
+        "rotateTriad": "申寅申",
+        "exclusiveThree": "申寅申",
+        "ordinary": "申酉戌"
+      }
+    },
+    {
+      "page": 36,
+      "day": "丁亥",
+      "upper": "戌",
+      "d": 3,
+      "expected": "午戌寅",
+      "constructing": true,
+      "pred": {
+        "book": "午戌寅",
+        "bothForward": "子戌寅",
+        "rotateTriad": "午戌寅",
+        "exclusiveThree": "午戌寅",
+        "ordinary": "午酉子"
+      }
+    },
+    {
+      "page": 36,
+      "day": "戊子",
+      "upper": "丑",
+      "d": 8,
+      "expected": "巳申丑",
+      "constructing": false,
+      "pred": {
+        "book": "巳申丑",
+        "bothForward": "巳申丑",
+        "rotateTriad": "巳申丑",
+        "exclusiveThree": "巳申丑",
+        "ordinary": "巳丑酉"
+      }
+    },
+    {
+      "page": 36,
+      "day": "己丑",
+      "upper": "辰",
+      "d": 9,
+      "expected": "子辰戌",
+      "constructing": false,
+      "pred": {
+        "book": "子辰戌",
+        "bothForward": "午辰戌",
+        "rotateTriad": "子辰戌",
+        "exclusiveThree": "子辰戌",
+        "ordinary": "子酉午"
+      }
+    },
+    {
+      "page": 36,
+      "day": "己丑",
+      "upper": "戌",
+      "d": 3,
+      "expected": "午戌辰",
+      "constructing": false,
+      "pred": {
+        "book": "午戌辰",
+        "bothForward": "子戌辰",
+        "rotateTriad": "午戌辰",
+        "exclusiveThree": "午戌辰",
+        "ordinary": "午酉子"
+      }
+    },
+    {
+      "page": 37,
+      "day": "辛卯",
+      "upper": "未",
+      "d": 9,
+      "expected": "子未子",
+      "constructing": false,
+      "pred": {
+        "book": "子未子",
+        "bothForward": "午未子",
+        "rotateTriad": "子未子",
+        "exclusiveThree": "子未子",
+        "ordinary": "子酉午"
+      }
+    },
+    {
+      "page": 38,
+      "day": "乙未",
+      "upper": "寅",
+      "d": 10,
+      "expected": "亥寅巳",
+      "constructing": false,
+      "pred": {
+        "book": "亥寅巳",
+        "bothForward": "未寅巳",
+        "rotateTriad": "亥寅巳",
+        "exclusiveThree": "亥寅巳",
+        "ordinary": "亥酉未"
+      }
+    },
+    {
+      "page": 38,
+      "day": "乙未",
+      "upper": "卯",
+      "d": 11,
+      "expected": "戌卯午",
+      "constructing": false,
+      "pred": {
+        "book": "戌卯午",
+        "bothForward": "申卯午",
+        "rotateTriad": "戌卯午",
+        "exclusiveThree": "戌卯午",
+        "ordinary": "戌酉申"
+      }
+    },
+    {
+      "page": 38,
+      "day": "丁酉",
+      "upper": "巳",
+      "d": 10,
+      "expected": "丑巳巳",
+      "constructing": false,
+      "pred": {
+        "book": "丑巳巳",
+        "bothForward": "丑巳巳",
+        "rotateTriad": "亥巳巳",
+        "exclusiveThree": "丑巳巳",
+        "ordinary": "丑亥酉"
+      }
+    },
+    {
+      "page": 39,
+      "day": "辛丑",
+      "upper": "丑",
+      "d": 3,
+      "expected": "巳丑丑",
+      "constructing": false,
+      "pred": {
+        "book": "巳丑丑",
+        "bothForward": "巳丑丑",
+        "rotateTriad": "申丑丑",
+        "exclusiveThree": "巳丑丑",
+        "ordinary": "巳申亥"
+      }
+    },
+    {
+      "page": 39,
+      "day": "辛丑",
+      "upper": "未",
+      "d": 9,
+      "expected": "巳未未",
+      "constructing": false,
+      "pred": {
+        "book": "巳未未",
+        "bothForward": "巳未未",
+        "rotateTriad": "寅未未",
+        "exclusiveThree": "巳未未",
+        "ordinary": "巳寅亥"
+      }
+    },
+    {
+      "page": 41,
+      "day": "丁未",
+      "upper": "巳",
+      "d": 10,
+      "expected": "丑巳巳",
+      "constructing": false,
+      "pred": {
+        "book": "丑巳巳",
+        "bothForward": "丑巳巳",
+        "rotateTriad": "丑巳巳",
+        "exclusiveThree": "子巳巳",
+        "ordinary": "丑亥酉"
+      }
+    },
+    {
+      "page": 41,
+      "day": "丁未",
+      "upper": "午",
+      "d": 11,
+      "expected": "卯午午",
+      "constructing": false,
+      "pred": {
+        "book": "卯午午",
+        "bothForward": "卯午午",
+        "rotateTriad": "卯午午",
+        "exclusiveThree": "寅午午",
+        "ordinary": "卯寅丑"
+      }
+    },
+    {
+      "page": 41,
+      "day": "丁未",
+      "upper": "辰",
+      "d": 9,
+      "expected": "亥辰辰",
+      "constructing": false,
+      "pred": {
+        "book": "亥辰辰",
+        "bothForward": "亥辰辰",
+        "rotateTriad": "亥辰辰",
+        "exclusiveThree": "戌辰辰",
+        "ordinary": "亥申巳"
+      }
+    },
+    {
+      "page": 41,
+      "day": "丁未",
+      "upper": "戌",
+      "d": 3,
+      "expected": "亥戌戌",
+      "constructing": true,
+      "pred": {
+        "book": "亥戌戌",
+        "bothForward": "亥戌戌",
+        "rotateTriad": "亥戌戌",
+        "exclusiveThree": "戌戌戌",
+        "ordinary": "亥寅巳"
+      }
+    },
+    {
+      "page": 41,
+      "day": "戊申",
+      "upper": "午",
+      "d": 1,
+      "expected": "戌酉午",
+      "constructing": false,
+      "pred": {
+        "book": "戌酉午",
+        "bothForward": "戌酉午",
+        "rotateTriad": "戌酉午",
+        "exclusiveThree": "戌酉午",
+        "ordinary": "戌亥子"
+      }
+    },
+    {
+      "page": 42,
+      "day": "己酉",
+      "upper": "午",
+      "d": 11,
+      "expected": "戌午申",
+      "constructing": false,
+      "pred": {
+        "book": "戌午申",
+        "bothForward": "申午申",
+        "rotateTriad": "戌午申",
+        "exclusiveThree": "戌午申",
+        "ordinary": "戌酉申"
+      }
+    },
+    {
+      "page": 43,
+      "day": "甲寅",
+      "upper": "午",
+      "d": 4,
+      "expected": "申午午",
+      "constructing": false,
+      "pred": {
+        "book": "申午午",
+        "bothForward": "申午午",
+        "rotateTriad": "申午午",
+        "exclusiveThree": "酉午午",
+        "ordinary": "申子辰"
+      }
+    },
+    {
+      "page": 43,
+      "day": "甲寅",
+      "upper": "亥",
+      "d": 9,
+      "expected": "丑亥亥",
+      "constructing": true,
+      "pred": {
+        "book": "丑亥亥",
+        "bothForward": "丑亥亥",
+        "rotateTriad": "丑亥亥",
+        "exclusiveThree": "寅亥亥",
+        "ordinary": "丑戌未"
+      }
+    },
+    {
+      "page": 44,
+      "day": "丙辰",
+      "upper": "午",
+      "d": 1,
+      "expected": "亥午午",
+      "constructing": true,
+      "pred": {
+        "book": "亥午午",
+        "bothForward": "亥午午",
+        "rotateTriad": "亥午午",
+        "exclusiveThree": "亥午午",
+        "ordinary": "亥子丑"
+      }
+    },
+    {
+      "page": 44,
+      "day": "戊午",
+      "upper": "午",
+      "d": 1,
+      "expected": "寅午午",
+      "constructing": false,
+      "pred": {
+        "book": "寅午午",
+        "bothForward": "寅午午",
+        "rotateTriad": "寅午午",
+        "exclusiveThree": "寅午午",
+        "ordinary": "寅卯辰"
+      }
+    },
+    {
+      "page": 44,
+      "day": "己未",
+      "upper": "巳",
+      "d": 10,
+      "expected": "丑巳巳",
+      "constructing": false,
+      "pred": {
+        "book": "丑巳巳",
+        "bothForward": "丑巳巳",
+        "rotateTriad": "丑巳巳",
+        "exclusiveThree": "子巳巳",
+        "ordinary": "丑亥酉"
+      }
+    },
+    {
+      "page": 44,
+      "day": "己未",
+      "upper": "午",
+      "d": 11,
+      "expected": "卯午午",
+      "constructing": false,
+      "pred": {
+        "book": "卯午午",
+        "bothForward": "卯午午",
+        "rotateTriad": "卯午午",
+        "exclusiveThree": "寅午午",
+        "ordinary": "卯寅丑"
+      }
+    },
+    {
+      "page": 44,
+      "day": "己未",
+      "upper": "申",
+      "d": 1,
+      "expected": "未申申",
+      "constructing": false,
+      "pred": {
+        "book": "未申申",
+        "bothForward": "未申申",
+        "rotateTriad": "未申申",
+        "exclusiveThree": "午申申",
+        "ordinary": "未申酉"
+      }
+    },
+    {
+      "page": 44,
+      "day": "己未",
+      "upper": "酉",
+      "d": 2,
+      "expected": "酉酉酉",
+      "constructing": true,
+      "pred": {
+        "book": "酉酉酉",
+        "bothForward": "酉酉酉",
+        "rotateTriad": "酉酉酉",
+        "exclusiveThree": "申酉酉",
+        "ordinary": "酉亥丑"
+      }
+    },
+    {
+      "page": 44,
+      "day": "己未",
+      "upper": "辰",
+      "d": 9,
+      "expected": "亥辰辰",
+      "constructing": false,
+      "pred": {
+        "book": "亥辰辰",
+        "bothForward": "亥辰辰",
+        "rotateTriad": "亥辰辰",
+        "exclusiveThree": "戌辰辰",
+        "ordinary": "亥申巳"
+      }
+    },
+    {
+      "page": 44,
+      "day": "己未",
+      "upper": "戌",
+      "d": 3,
+      "expected": "亥戌戌",
+      "constructing": false,
+      "pred": {
+        "book": "亥戌戌",
+        "bothForward": "亥戌戌",
+        "rotateTriad": "亥戌戌",
+        "exclusiveThree": "戌戌戌",
+        "ordinary": "亥寅巳"
+      }
+    },
+    {
+      "page": 45,
+      "day": "庚申",
+      "upper": "丑",
+      "d": 5,
+      "expected": "卯丑丑",
+      "constructing": false,
+      "pred": {
+        "book": "卯丑丑",
+        "bothForward": "卯丑丑",
+        "rotateTriad": "卯丑丑",
+        "exclusiveThree": "辰丑丑",
+        "ordinary": "卯申丑"
+      }
+    },
+    {
+      "page": 45,
+      "day": "庚申",
+      "upper": "未",
+      "d": 11,
+      "expected": "酉未未",
+      "constructing": false,
+      "pred": {
+        "book": "酉未未",
+        "bothForward": "酉未未",
+        "rotateTriad": "酉未未",
+        "exclusiveThree": "戌未未",
+        "ordinary": "酉申未"
+      }
+    },
+    {
+      "page": 45,
+      "day": "庚申",
+      "upper": "酉",
+      "d": 1,
+      "expected": "亥酉酉",
+      "constructing": false,
+      "pred": {
+        "book": "亥酉酉",
+        "bothForward": "亥酉酉",
+        "rotateTriad": "亥酉酉",
+        "exclusiveThree": "子酉酉",
+        "ordinary": "亥子丑"
+      }
+    },
+    {
+      "page": 45,
+      "day": "庚申",
+      "upper": "亥",
+      "d": 3,
+      "expected": "丑亥亥",
+      "constructing": false,
+      "pred": {
+        "book": "丑亥亥",
+        "bothForward": "丑亥亥",
+        "rotateTriad": "丑亥亥",
+        "exclusiveThree": "寅亥亥",
+        "ordinary": "丑辰未"
+      }
+    },
+    {
+      "page": 45,
+      "day": "辛酉",
+      "upper": "酉",
+      "d": 11,
+      "expected": "丑酉酉",
+      "constructing": true,
+      "pred": {
+        "book": "丑酉酉",
+        "bothForward": "丑酉酉",
+        "rotateTriad": "子酉酉",
+        "exclusiveThree": "丑酉酉",
+        "ordinary": "丑子亥"
+      }
+    }
+  ],
+  "scores": {
+    "book": {
+      "match": 41,
+      "n": 41,
+      "held": 34,
+      "heldN": 34,
+      "errors": []
+    },
+    "bothForward": {
+      "match": 29,
+      "n": 41,
+      "held": 23,
+      "heldN": 34,
+      "errors": [
+        [
+          "己巳",
+          "申",
+          "申申午",
+          "戌申午"
+        ],
+        [
+          "辛未",
+          "亥",
+          "申亥申",
+          "戌亥申"
+        ],
+        [
+          "丁丑",
+          "辰",
+          "子辰戌",
+          "午辰戌"
+        ],
+        [
+          "丁丑",
+          "戌",
+          "午戌辰",
+          "子戌辰"
+        ],
+        [
+          "癸未",
+          "寅",
+          "申寅申",
+          "戌寅申"
+        ],
+        [
+          "丁亥",
+          "戌",
+          "午戌寅",
+          "子戌寅"
+        ],
+        [
+          "己丑",
+          "辰",
+          "子辰戌",
+          "午辰戌"
+        ],
+        [
+          "己丑",
+          "戌",
+          "午戌辰",
+          "子戌辰"
+        ],
+        [
+          "辛卯",
+          "未",
+          "子未子",
+          "午未子"
+        ],
+        [
+          "乙未",
+          "寅",
+          "亥寅巳",
+          "未寅巳"
+        ],
+        [
+          "乙未",
+          "卯",
+          "戌卯午",
+          "申卯午"
+        ],
+        [
+          "己酉",
+          "午",
+          "戌午申",
+          "申午申"
+        ]
+      ]
+    },
+    "rotateTriad": {
+      "match": 35,
+      "n": 41,
+      "held": 29,
+      "heldN": 34,
+      "errors": [
+        [
+          "辛未",
+          "丑",
+          "亥丑丑",
+          "寅丑丑"
+        ],
+        [
+          "辛未",
+          "未",
+          "亥未未",
+          "申未未"
+        ],
+        [
+          "丁酉",
+          "巳",
+          "丑巳巳",
+          "亥巳巳"
+        ],
+        [
+          "辛丑",
+          "丑",
+          "巳丑丑",
+          "申丑丑"
+        ],
+        [
+          "辛丑",
+          "未",
+          "巳未未",
+          "寅未未"
+        ],
+        [
+          "辛酉",
+          "酉",
+          "丑酉酉",
+          "子酉酉"
+        ]
+      ]
+    },
+    "exclusiveThree": {
+      "match": 25,
+      "n": 41,
+      "held": 21,
+      "heldN": 34,
+      "errors": [
+        [
+          "丁未",
+          "巳",
+          "丑巳巳",
+          "子巳巳"
+        ],
+        [
+          "丁未",
+          "午",
+          "卯午午",
+          "寅午午"
+        ],
+        [
+          "丁未",
+          "辰",
+          "亥辰辰",
+          "戌辰辰"
+        ],
+        [
+          "丁未",
+          "戌",
+          "亥戌戌",
+          "戌戌戌"
+        ],
+        [
+          "甲寅",
+          "午",
+          "申午午",
+          "酉午午"
+        ],
+        [
+          "甲寅",
+          "亥",
+          "丑亥亥",
+          "寅亥亥"
+        ],
+        [
+          "己未",
+          "巳",
+          "丑巳巳",
+          "子巳巳"
+        ],
+        [
+          "己未",
+          "午",
+          "卯午午",
+          "寅午午"
+        ],
+        [
+          "己未",
+          "申",
+          "未申申",
+          "午申申"
+        ],
+        [
+          "己未",
+          "酉",
+          "酉酉酉",
+          "申酉酉"
+        ],
+        [
+          "己未",
+          "辰",
+          "亥辰辰",
+          "戌辰辰"
+        ],
+        [
+          "己未",
+          "戌",
+          "亥戌戌",
+          "戌戌戌"
+        ],
+        [
+          "庚申",
+          "丑",
+          "卯丑丑",
+          "辰丑丑"
+        ],
+        [
+          "庚申",
+          "未",
+          "酉未未",
+          "戌未未"
+        ],
+        [
+          "庚申",
+          "酉",
+          "亥酉酉",
+          "子酉酉"
+        ],
+        [
+          "庚申",
+          "亥",
+          "丑亥亥",
+          "寅亥亥"
+        ]
+      ]
+    },
+    "ordinary": {
+      "match": 0,
+      "n": 41,
+      "held": 0,
+      "heldN": 34,
+      "errors": [
+        [
+          "戊辰",
+          "午",
+          "寅午午",
+          "寅卯辰"
+        ],
+        [
+          "己巳",
+          "申",
+          "申申午",
+          "申酉戌"
+        ],
+        [
+          "庚午",
+          "酉",
+          "戌未酉",
+          "戌亥子"
+        ],
+        [
+          "辛未",
+          "丑",
+          "亥丑丑",
+          "亥寅巳"
+        ],
+        [
+          "辛未",
+          "未",
+          "亥未未",
+          "亥申巳"
+        ],
+        [
+          "辛未",
+          "亥",
+          "申亥申",
+          "申酉戌"
+        ],
+        [
+          "丁丑",
+          "辰",
+          "子辰戌",
+          "子酉午"
+        ],
+        [
+          "丁丑",
+          "戌",
+          "午戌辰",
+          "午酉子"
+        ],
+        [
+          "戊寅",
+          "酉",
+          "丑午酉",
+          "丑巳酉"
+        ],
+        [
+          "癸未",
+          "寅",
+          "申寅申",
+          "申酉戌"
+        ],
+        [
+          "丁亥",
+          "戌",
+          "午戌寅",
+          "午酉子"
+        ],
+        [
+          "戊子",
+          "丑",
+          "巳申丑",
+          "巳丑酉"
+        ],
+        [
+          "己丑",
+          "辰",
+          "子辰戌",
+          "子酉午"
+        ],
+        [
+          "己丑",
+          "戌",
+          "午戌辰",
+          "午酉子"
+        ],
+        [
+          "辛卯",
+          "未",
+          "子未子",
+          "子酉午"
+        ],
+        [
+          "乙未",
+          "寅",
+          "亥寅巳",
+          "亥酉未"
+        ],
+        [
+          "乙未",
+          "卯",
+          "戌卯午",
+          "戌酉申"
+        ],
+        [
+          "丁酉",
+          "巳",
+          "丑巳巳",
+          "丑亥酉"
+        ],
+        [
+          "辛丑",
+          "丑",
+          "巳丑丑",
+          "巳申亥"
+        ],
+        [
+          "辛丑",
+          "未",
+          "巳未未",
+          "巳寅亥"
+        ],
+        [
+          "丁未",
+          "巳",
+          "丑巳巳",
+          "丑亥酉"
+        ],
+        [
+          "丁未",
+          "午",
+          "卯午午",
+          "卯寅丑"
+        ],
+        [
+          "丁未",
+          "辰",
+          "亥辰辰",
+          "亥申巳"
+        ],
+        [
+          "丁未",
+          "戌",
+          "亥戌戌",
+          "亥寅巳"
+        ],
+        [
+          "戊申",
+          "午",
+          "戌酉午",
+          "戌亥子"
+        ],
+        [
+          "己酉",
+          "午",
+          "戌午申",
+          "戌酉申"
+        ],
+        [
+          "甲寅",
+          "午",
+          "申午午",
+          "申子辰"
+        ],
+        [
+          "甲寅",
+          "亥",
+          "丑亥亥",
+          "丑戌未"
+        ],
+        [
+          "丙辰",
+          "午",
+          "亥午午",
+          "亥子丑"
+        ],
+        [
+          "戊午",
+          "午",
+          "寅午午",
+          "寅卯辰"
+        ],
+        [
+          "己未",
+          "巳",
+          "丑巳巳",
+          "丑亥酉"
+        ],
+        [
+          "己未",
+          "午",
+          "卯午午",
+          "卯寅丑"
+        ],
+        [
+          "己未",
+          "申",
+          "未申申",
+          "未申酉"
+        ],
+        [
+          "己未",
+          "酉",
+          "酉酉酉",
+          "酉亥丑"
+        ],
+        [
+          "己未",
+          "辰",
+          "亥辰辰",
+          "亥申巳"
+        ],
+        [
+          "己未",
+          "戌",
+          "亥戌戌",
+          "亥寅巳"
+        ],
+        [
+          "庚申",
+          "丑",
+          "卯丑丑",
+          "卯申丑"
+        ],
+        [
+          "庚申",
+          "未",
+          "酉未未",
+          "酉申未"
+        ],
+        [
+          "庚申",
+          "酉",
+          "亥酉酉",
+          "亥子丑"
+        ],
+        [
+          "庚申",
+          "亥",
+          "丑亥亥",
+          "丑辰未"
+        ],
+        [
+          "辛酉",
+          "酉",
+          "丑酉酉",
+          "丑子亥"
+        ]
+      ]
+    }
+  },
+  "examples": [
+    {
+      "day": "戊寅",
+      "upper": "酉",
+      "tr": "丑午酉",
+      "actual": "丑午酉"
+    },
+    {
+      "day": "丁亥",
+      "upper": "戌",
+      "tr": "午戌寅",
+      "actual": "午戌寅"
+    },
+    {
+      "day": "丙辰",
+      "upper": "午",
+      "tr": "亥午午",
+      "actual": "亥午午"
+    },
+    {
+      "day": "辛酉",
+      "upper": "酉",
+      "tr": "丑酉酉",
+      "actual": "丑酉酉"
+    },
+    {
+      "day": "甲寅",
+      "upper": "亥",
+      "tr": "丑亥亥",
+      "actual": "丑亥亥"
+    },
+    {
+      "day": "丁未",
+      "upper": "戌",
+      "tr": "亥戌戌",
+      "actual": "亥戌戌"
+    },
+    {
+      "day": "己未",
+      "upper": "酉",
+      "tr": "酉酉酉",
+      "actual": "酉酉酉"
+    }
+  ],
+  "unread": [],
+  "negativeDiff": {
+    "bothForward": 12,
+    "rotateTriad": 6,
+    "exclusiveThree": 16,
+    "ordinary": 41
+  },
+  "remoteSuppressed": [
+    {
+      "day": "甲寅",
+      "d": 4,
+      "upper": "午",
+      "kind": "八专",
+      "subtype": "八专",
+      "tr": "申午午",
+      "distinct": 2,
+      "remote": true,
+      "lessons": [
+        "午",
+        "戌",
+        "午",
+        "戌"
+      ]
+    },
+    {
+      "day": "甲寅",
+      "d": 9,
+      "upper": "亥",
+      "kind": "八专",
+      "subtype": "八专",
+      "tr": "丑亥亥",
+      "distinct": 2,
+      "remote": true,
+      "lessons": [
+        "亥",
+        "申",
+        "亥",
+        "申"
+      ]
+    },
+    {
+      "day": "己未",
+      "d": 2,
+      "upper": "酉",
+      "kind": "八专",
+      "subtype": "独足",
+      "tr": "酉酉酉",
+      "distinct": 2,
+      "remote": true,
+      "lessons": [
+        "酉",
+        "亥",
+        "酉",
+        "亥"
+      ]
+    },
+    {
+      "day": "己未",
+      "d": 10,
+      "upper": "巳",
+      "kind": "八专",
+      "subtype": "八专",
+      "tr": "丑巳巳",
+      "distinct": 2,
+      "remote": true,
+      "lessons": [
+        "巳",
+        "卯",
+        "巳",
+        "卯"
+      ]
+    },
+    {
+      "day": "庚申",
+      "d": 3,
+      "upper": "亥",
+      "kind": "八专",
+      "subtype": "八专",
+      "tr": "丑亥亥",
+      "distinct": 2,
+      "remote": true,
+      "lessons": [
+        "亥",
+        "寅",
+        "亥",
+        "寅"
+      ]
+    },
+    {
+      "day": "庚申",
+      "d": 5,
+      "upper": "丑",
+      "kind": "八专",
+      "subtype": "八专",
+      "tr": "卯丑丑",
+      "distinct": 2,
+      "remote": true,
+      "lessons": [
+        "丑",
+        "午",
+        "丑",
+        "午"
+      ]
+    },
+    {
+      "day": "庚申",
+      "d": 11,
+      "upper": "未",
+      "kind": "八专",
+      "subtype": "八专",
+      "tr": "酉未未",
+      "distinct": 2,
+      "remote": true,
+      "lessons": [
+        "未",
+        "午",
+        "未",
+        "午"
+      ]
+    }
+  ],
+  "gate": [
+    {
+      "day": "戊辰",
+      "d": 1,
+      "gap": 11,
+      "distinct": 3,
+      "pred": 3
+    },
+    {
+      "day": "己巳",
+      "d": 1,
+      "gap": 10,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "庚午",
+      "d": 1,
+      "gap": 10,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "辛未",
+      "d": 1,
+      "gap": 9,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "辛未",
+      "d": 3,
+      "gap": 9,
+      "distinct": 3,
+      "pred": 3
+    },
+    {
+      "day": "辛未",
+      "d": 9,
+      "gap": 9,
+      "distinct": 3,
+      "pred": 3
+    },
+    {
+      "day": "丁丑",
+      "d": 3,
+      "gap": 6,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "丁丑",
+      "d": 9,
+      "gap": 6,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "戊寅",
+      "d": 4,
+      "gap": 9,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "癸未",
+      "d": 1,
+      "gap": 6,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "丁亥",
+      "d": 3,
+      "gap": 4,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "戊子",
+      "d": 8,
+      "gap": 7,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "己丑",
+      "d": 3,
+      "gap": 6,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "己丑",
+      "d": 9,
+      "gap": 6,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "辛卯",
+      "d": 9,
+      "gap": 5,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "乙未",
+      "d": 10,
+      "gap": 3,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "乙未",
+      "d": 11,
+      "gap": 3,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "丁酉",
+      "d": 10,
+      "gap": 2,
+      "distinct": 3,
+      "pred": 3
+    },
+    {
+      "day": "辛丑",
+      "d": 3,
+      "gap": 3,
+      "distinct": 3,
+      "pred": 3
+    },
+    {
+      "day": "辛丑",
+      "d": 9,
+      "gap": 3,
+      "distinct": 3,
+      "pred": 3
+    },
+    {
+      "day": "丁未",
+      "d": 3,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "丁未",
+      "d": 9,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "丁未",
+      "d": 10,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "丁未",
+      "d": 11,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "戊申",
+      "d": 1,
+      "gap": 3,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "己酉",
+      "d": 11,
+      "gap": 2,
+      "distinct": 4,
+      "pred": 4
+    },
+    {
+      "day": "甲寅",
+      "d": 4,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "甲寅",
+      "d": 9,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "丙辰",
+      "d": 1,
+      "gap": 11,
+      "distinct": 3,
+      "pred": 3
+    },
+    {
+      "day": "戊午",
+      "d": 1,
+      "gap": 1,
+      "distinct": 3,
+      "pred": 3
+    },
+    {
+      "day": "己未",
+      "d": 1,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "己未",
+      "d": 2,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "己未",
+      "d": 3,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "己未",
+      "d": 9,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "己未",
+      "d": 10,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "己未",
+      "d": 11,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "庚申",
+      "d": 1,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "庚申",
+      "d": 3,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "庚申",
+      "d": 5,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "庚申",
+      "d": 11,
+      "gap": 0,
+      "distinct": 2,
+      "pred": 2
+    },
+    {
+      "day": "辛酉",
+      "d": 11,
+      "gap": 11,
+      "distinct": 3,
+      "pred": 3
+    }
+  ],
+  "rows": [
+    {
+      "book": {
+        "day": "戊辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      },
+      "bothForward": {
+        "day": "戊辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      },
+      "rotateTriad": {
+        "day": "戊辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "戊辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      },
+      "ordinary": {
+        "day": "戊辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅卯辰",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己巳",
+        "d": 1,
+        "upper": "申",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申申午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "午",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "己巳",
+        "d": 1,
+        "upper": "申",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌申午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "午",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己巳",
+        "d": 1,
+        "upper": "申",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申申午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "午",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己巳",
+        "d": 1,
+        "upper": "申",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申申午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "午",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "己巳",
+        "d": 1,
+        "upper": "申",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申酉戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "午",
+          "未"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "庚午",
+        "d": 1,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌未酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "未",
+          "申"
+        ]
+      },
+      "bothForward": {
+        "day": "庚午",
+        "d": 1,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌未酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "未",
+          "申"
+        ]
+      },
+      "rotateTriad": {
+        "day": "庚午",
+        "d": 1,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌未酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "未",
+          "申"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "庚午",
+        "d": 1,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌未酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "未",
+          "申"
+        ]
+      },
+      "ordinary": {
+        "day": "庚午",
+        "d": 1,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌亥子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "未",
+          "申"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "辛未",
+        "d": 1,
+        "upper": "亥",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申亥申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "亥",
+          "子",
+          "申",
+          "酉"
+        ]
+      },
+      "bothForward": {
+        "day": "辛未",
+        "d": 1,
+        "upper": "亥",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌亥申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "亥",
+          "子",
+          "申",
+          "酉"
+        ]
+      },
+      "rotateTriad": {
+        "day": "辛未",
+        "d": 1,
+        "upper": "亥",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申亥申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "亥",
+          "子",
+          "申",
+          "酉"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "辛未",
+        "d": 1,
+        "upper": "亥",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申亥申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "亥",
+          "子",
+          "申",
+          "酉"
+        ]
+      },
+      "ordinary": {
+        "day": "辛未",
+        "d": 1,
+        "upper": "亥",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申酉戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "亥",
+          "子",
+          "申",
+          "酉"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "辛未",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥丑丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "戌",
+          "丑"
+        ]
+      },
+      "bothForward": {
+        "day": "辛未",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥丑丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "戌",
+          "丑"
+        ]
+      },
+      "rotateTriad": {
+        "day": "辛未",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅丑丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "戌",
+          "丑"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "辛未",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥丑丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "戌",
+          "丑"
+        ]
+      },
+      "ordinary": {
+        "day": "辛未",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥寅巳",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "戌",
+          "丑"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "辛未",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥未未",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "辰",
+          "丑"
+        ]
+      },
+      "bothForward": {
+        "day": "辛未",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥未未",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "辰",
+          "丑"
+        ]
+      },
+      "rotateTriad": {
+        "day": "辛未",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "申未未",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "辰",
+          "丑"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "辛未",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥未未",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "辰",
+          "丑"
+        ]
+      },
+      "ordinary": {
+        "day": "辛未",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥申巳",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "辰",
+          "丑"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丁丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌辰",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "丁丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子戌辰",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丁丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌辰",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丁丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌辰",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "丁丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午酉子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丁丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子辰戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "丁丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午辰戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丁丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子辰戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丁丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子辰戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "丁丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子酉午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "戊寅",
+        "d": 4,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "丑午酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "丑",
+          "午",
+          "戌"
+        ]
+      },
+      "bothForward": {
+        "day": "戊寅",
+        "d": 4,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "丑午酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "丑",
+          "午",
+          "戌"
+        ]
+      },
+      "rotateTriad": {
+        "day": "戊寅",
+        "d": 4,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "丑午酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "丑",
+          "午",
+          "戌"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "戊寅",
+        "d": 4,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "丑午酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "丑",
+          "午",
+          "戌"
+        ]
+      },
+      "ordinary": {
+        "day": "戊寅",
+        "d": 4,
+        "upper": "酉",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "丑巳酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "丑",
+          "午",
+          "戌"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "癸未",
+        "d": 1,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申寅申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "卯",
+          "申",
+          "酉"
+        ]
+      },
+      "bothForward": {
+        "day": "癸未",
+        "d": 1,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌寅申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "卯",
+          "申",
+          "酉"
+        ]
+      },
+      "rotateTriad": {
+        "day": "癸未",
+        "d": 1,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申寅申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "卯",
+          "申",
+          "酉"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "癸未",
+        "d": 1,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申寅申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "卯",
+          "申",
+          "酉"
+        ]
+      },
+      "ordinary": {
+        "day": "癸未",
+        "d": 1,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申酉戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "卯",
+          "申",
+          "酉"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丁亥",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌寅",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "寅",
+          "巳"
+        ]
+      },
+      "bothForward": {
+        "day": "丁亥",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子戌寅",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "寅",
+          "巳"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丁亥",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌寅",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "寅",
+          "巳"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丁亥",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌寅",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "寅",
+          "巳"
+        ]
+      },
+      "ordinary": {
+        "day": "丁亥",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午酉子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "寅",
+          "巳"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "戊子",
+        "d": 8,
+        "upper": "丑",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "巳申丑",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "酉",
+          "申",
+          "辰"
+        ]
+      },
+      "bothForward": {
+        "day": "戊子",
+        "d": 8,
+        "upper": "丑",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "巳申丑",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "酉",
+          "申",
+          "辰"
+        ]
+      },
+      "rotateTriad": {
+        "day": "戊子",
+        "d": 8,
+        "upper": "丑",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "巳申丑",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "酉",
+          "申",
+          "辰"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "戊子",
+        "d": 8,
+        "upper": "丑",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "巳申丑",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "酉",
+          "申",
+          "辰"
+        ]
+      },
+      "ordinary": {
+        "day": "戊子",
+        "d": 8,
+        "upper": "丑",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "巳丑酉",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "酉",
+          "申",
+          "辰"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌辰",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "己丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子戌辰",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌辰",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午戌辰",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "己丑",
+        "d": 3,
+        "upper": "戌",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午酉子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "辰",
+          "未"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子辰戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "己丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午辰戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子辰戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子辰戌",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "己丑",
+        "d": 9,
+        "upper": "辰",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子酉午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "戌",
+          "未"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "辛卯",
+        "d": 9,
+        "upper": "未",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子未子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "子",
+          "酉"
+        ]
+      },
+      "bothForward": {
+        "day": "辛卯",
+        "d": 9,
+        "upper": "未",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "午未子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "子",
+          "酉"
+        ]
+      },
+      "rotateTriad": {
+        "day": "辛卯",
+        "d": 9,
+        "upper": "未",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子未子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "子",
+          "酉"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "辛卯",
+        "d": 9,
+        "upper": "未",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子未子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "子",
+          "酉"
+        ]
+      },
+      "ordinary": {
+        "day": "辛卯",
+        "d": 9,
+        "upper": "未",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "子酉午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "子",
+          "酉"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "乙未",
+        "d": 10,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "亥寅巳",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "子",
+          "巳",
+          "卯"
+        ]
+      },
+      "bothForward": {
+        "day": "乙未",
+        "d": 10,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "未寅巳",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "子",
+          "巳",
+          "卯"
+        ]
+      },
+      "rotateTriad": {
+        "day": "乙未",
+        "d": 10,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "亥寅巳",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "子",
+          "巳",
+          "卯"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "乙未",
+        "d": 10,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "亥寅巳",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "子",
+          "巳",
+          "卯"
+        ]
+      },
+      "ordinary": {
+        "day": "乙未",
+        "d": 10,
+        "upper": "寅",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "亥酉未",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "寅",
+          "子",
+          "巳",
+          "卯"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "乙未",
+        "d": 11,
+        "upper": "卯",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌卯午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "卯",
+          "寅",
+          "午",
+          "巳"
+        ]
+      },
+      "bothForward": {
+        "day": "乙未",
+        "d": 11,
+        "upper": "卯",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申卯午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "卯",
+          "寅",
+          "午",
+          "巳"
+        ]
+      },
+      "rotateTriad": {
+        "day": "乙未",
+        "d": 11,
+        "upper": "卯",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌卯午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "卯",
+          "寅",
+          "午",
+          "巳"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "乙未",
+        "d": 11,
+        "upper": "卯",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌卯午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "卯",
+          "寅",
+          "午",
+          "巳"
+        ]
+      },
+      "ordinary": {
+        "day": "乙未",
+        "d": 11,
+        "upper": "卯",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌酉申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "卯",
+          "寅",
+          "午",
+          "巳"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丁酉",
+        "d": 10,
+        "upper": "巳",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "丑巳巳",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "未",
+          "巳"
+        ]
+      },
+      "bothForward": {
+        "day": "丁酉",
+        "d": 10,
+        "upper": "巳",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "丑巳巳",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "未",
+          "巳"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丁酉",
+        "d": 10,
+        "upper": "巳",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥巳巳",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "未",
+          "巳"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丁酉",
+        "d": 10,
+        "upper": "巳",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "丑巳巳",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "未",
+          "巳"
+        ]
+      },
+      "ordinary": {
+        "day": "丁酉",
+        "d": 10,
+        "upper": "巳",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "丑亥酉",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "未",
+          "巳"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "辛丑",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "巳丑丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "辰",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "辛丑",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "巳丑丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "辰",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "辛丑",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "申丑丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "辰",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "辛丑",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "巳丑丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "辰",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "辛丑",
+        "d": 3,
+        "upper": "丑",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "巳申亥",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "丑",
+          "辰",
+          "辰",
+          "未"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "辛丑",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "巳未未",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "戌",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "辛丑",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "巳未未",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "戌",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "辛丑",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅未未",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "戌",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "辛丑",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "巳未未",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "戌",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "辛丑",
+        "d": 9,
+        "upper": "未",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "巳寅亥",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "未",
+          "辰",
+          "戌",
+          "未"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丁未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥戌戌",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      },
+      "bothForward": {
+        "day": "丁未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥戌戌",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丁未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥戌戌",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丁未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "独足",
+        "tr": "戌戌戌",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      },
+      "ordinary": {
+        "day": "丁未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥寅巳",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丁未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥辰辰",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      },
+      "bothForward": {
+        "day": "丁未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥辰辰",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丁未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥辰辰",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丁未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "戌辰辰",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      },
+      "ordinary": {
+        "day": "丁未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥申巳",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丁未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑巳巳",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      },
+      "bothForward": {
+        "day": "丁未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑巳巳",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丁未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑巳巳",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丁未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "子巳巳",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      },
+      "ordinary": {
+        "day": "丁未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑亥酉",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丁未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯午午",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      },
+      "bothForward": {
+        "day": "丁未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯午午",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丁未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯午午",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丁未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "寅午午",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      },
+      "ordinary": {
+        "day": "丁未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯寅丑",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "戊申",
+        "d": 1,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌酉午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "酉",
+          "戌"
+        ]
+      },
+      "bothForward": {
+        "day": "戊申",
+        "d": 1,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌酉午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "酉",
+          "戌"
+        ]
+      },
+      "rotateTriad": {
+        "day": "戊申",
+        "d": 1,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌酉午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "酉",
+          "戌"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "戊申",
+        "d": 1,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌酉午",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "酉",
+          "戌"
+        ]
+      },
+      "ordinary": {
+        "day": "戊申",
+        "d": 1,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "虎视",
+        "tr": "戌亥子",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "酉",
+          "戌"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己酉",
+        "d": 11,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌午申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "申",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "己酉",
+        "d": 11,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "申午申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "申",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己酉",
+        "d": 11,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌午申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "申",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己酉",
+        "d": 11,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌午申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "申",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "己酉",
+        "d": 11,
+        "upper": "午",
+        "kind": "昴星",
+        "subtype": "冬蛇掩目",
+        "tr": "戌酉申",
+        "distinct": 4,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "申",
+          "未"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "甲寅",
+        "d": 4,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "申午午",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "午",
+          "戌",
+          "午",
+          "戌"
+        ]
+      },
+      "bothForward": {
+        "day": "甲寅",
+        "d": 4,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "申午午",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "午",
+          "戌",
+          "午",
+          "戌"
+        ]
+      },
+      "rotateTriad": {
+        "day": "甲寅",
+        "d": 4,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "申午午",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "午",
+          "戌",
+          "午",
+          "戌"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "甲寅",
+        "d": 4,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "酉午午",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "午",
+          "戌",
+          "午",
+          "戌"
+        ]
+      },
+      "ordinary": {
+        "day": "甲寅",
+        "d": 4,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "申子辰",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "午",
+          "戌",
+          "午",
+          "戌"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "甲寅",
+        "d": 9,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑亥亥",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "申",
+          "亥",
+          "申"
+        ]
+      },
+      "bothForward": {
+        "day": "甲寅",
+        "d": 9,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑亥亥",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "申",
+          "亥",
+          "申"
+        ]
+      },
+      "rotateTriad": {
+        "day": "甲寅",
+        "d": 9,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑亥亥",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "申",
+          "亥",
+          "申"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "甲寅",
+        "d": 9,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "寅亥亥",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "申",
+          "亥",
+          "申"
+        ]
+      },
+      "ordinary": {
+        "day": "甲寅",
+        "d": 9,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑戌未",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "申",
+          "亥",
+          "申"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "丙辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      },
+      "bothForward": {
+        "day": "丙辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      },
+      "rotateTriad": {
+        "day": "丙辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "丙辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      },
+      "ordinary": {
+        "day": "丙辰",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "亥子丑",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "巳",
+          "午"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "戊午",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "未",
+          "申"
+        ]
+      },
+      "bothForward": {
+        "day": "戊午",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "未",
+          "申"
+        ]
+      },
+      "rotateTriad": {
+        "day": "戊午",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "未",
+          "申"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "戊午",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅午午",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "未",
+          "申"
+        ]
+      },
+      "ordinary": {
+        "day": "戊午",
+        "d": 1,
+        "upper": "午",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "寅卯辰",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "午",
+          "未",
+          "未",
+          "申"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己未",
+        "d": 1,
+        "upper": "申",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "未申申",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "申",
+          "酉"
+        ]
+      },
+      "bothForward": {
+        "day": "己未",
+        "d": 1,
+        "upper": "申",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "未申申",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "申",
+          "酉"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己未",
+        "d": 1,
+        "upper": "申",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "未申申",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "申",
+          "酉"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己未",
+        "d": 1,
+        "upper": "申",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "午申申",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "申",
+          "酉"
+        ]
+      },
+      "ordinary": {
+        "day": "己未",
+        "d": 1,
+        "upper": "申",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "未申酉",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "申",
+          "酉",
+          "申",
+          "酉"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己未",
+        "d": 2,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "独足",
+        "tr": "酉酉酉",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "酉",
+          "亥",
+          "酉",
+          "亥"
+        ]
+      },
+      "bothForward": {
+        "day": "己未",
+        "d": 2,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "独足",
+        "tr": "酉酉酉",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "酉",
+          "亥",
+          "酉",
+          "亥"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己未",
+        "d": 2,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "独足",
+        "tr": "酉酉酉",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "酉",
+          "亥",
+          "酉",
+          "亥"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己未",
+        "d": 2,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "申酉酉",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "酉",
+          "亥",
+          "酉",
+          "亥"
+        ]
+      },
+      "ordinary": {
+        "day": "己未",
+        "d": 2,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "酉亥丑",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "酉",
+          "亥",
+          "酉",
+          "亥"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥戌戌",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      },
+      "bothForward": {
+        "day": "己未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥戌戌",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥戌戌",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "独足",
+        "tr": "戌戌戌",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      },
+      "ordinary": {
+        "day": "己未",
+        "d": 3,
+        "upper": "戌",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥寅巳",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "戌",
+          "丑",
+          "戌",
+          "丑"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥辰辰",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      },
+      "bothForward": {
+        "day": "己未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥辰辰",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥辰辰",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "戌辰辰",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      },
+      "ordinary": {
+        "day": "己未",
+        "d": 9,
+        "upper": "辰",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥申巳",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "辰",
+          "丑",
+          "辰",
+          "丑"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑巳巳",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      },
+      "bothForward": {
+        "day": "己未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑巳巳",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑巳巳",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "子巳巳",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      },
+      "ordinary": {
+        "day": "己未",
+        "d": 10,
+        "upper": "巳",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑亥酉",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "巳",
+          "卯",
+          "巳",
+          "卯"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "己未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯午午",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      },
+      "bothForward": {
+        "day": "己未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯午午",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      },
+      "rotateTriad": {
+        "day": "己未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯午午",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "己未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "寅午午",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      },
+      "ordinary": {
+        "day": "己未",
+        "d": 11,
+        "upper": "午",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯寅丑",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "午",
+          "巳",
+          "午",
+          "巳"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "庚申",
+        "d": 1,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥酉酉",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "酉",
+          "戌"
+        ]
+      },
+      "bothForward": {
+        "day": "庚申",
+        "d": 1,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥酉酉",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "酉",
+          "戌"
+        ]
+      },
+      "rotateTriad": {
+        "day": "庚申",
+        "d": 1,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥酉酉",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "酉",
+          "戌"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "庚申",
+        "d": 1,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "子酉酉",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "酉",
+          "戌"
+        ]
+      },
+      "ordinary": {
+        "day": "庚申",
+        "d": 1,
+        "upper": "酉",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "亥子丑",
+        "distinct": 2,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "戌",
+          "酉",
+          "戌"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "庚申",
+        "d": 3,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑亥亥",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "寅",
+          "亥",
+          "寅"
+        ]
+      },
+      "bothForward": {
+        "day": "庚申",
+        "d": 3,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑亥亥",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "寅",
+          "亥",
+          "寅"
+        ]
+      },
+      "rotateTriad": {
+        "day": "庚申",
+        "d": 3,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑亥亥",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "寅",
+          "亥",
+          "寅"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "庚申",
+        "d": 3,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "寅亥亥",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "寅",
+          "亥",
+          "寅"
+        ]
+      },
+      "ordinary": {
+        "day": "庚申",
+        "d": 3,
+        "upper": "亥",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "丑辰未",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "亥",
+          "寅",
+          "亥",
+          "寅"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "庚申",
+        "d": 5,
+        "upper": "丑",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯丑丑",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "丑",
+          "午",
+          "丑",
+          "午"
+        ]
+      },
+      "bothForward": {
+        "day": "庚申",
+        "d": 5,
+        "upper": "丑",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯丑丑",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "丑",
+          "午",
+          "丑",
+          "午"
+        ]
+      },
+      "rotateTriad": {
+        "day": "庚申",
+        "d": 5,
+        "upper": "丑",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯丑丑",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "丑",
+          "午",
+          "丑",
+          "午"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "庚申",
+        "d": 5,
+        "upper": "丑",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "辰丑丑",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "丑",
+          "午",
+          "丑",
+          "午"
+        ]
+      },
+      "ordinary": {
+        "day": "庚申",
+        "d": 5,
+        "upper": "丑",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "卯申丑",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "丑",
+          "午",
+          "丑",
+          "午"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "庚申",
+        "d": 11,
+        "upper": "未",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "酉未未",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "未",
+          "午",
+          "未",
+          "午"
+        ]
+      },
+      "bothForward": {
+        "day": "庚申",
+        "d": 11,
+        "upper": "未",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "酉未未",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "未",
+          "午",
+          "未",
+          "午"
+        ]
+      },
+      "rotateTriad": {
+        "day": "庚申",
+        "d": 11,
+        "upper": "未",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "酉未未",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "未",
+          "午",
+          "未",
+          "午"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "庚申",
+        "d": 11,
+        "upper": "未",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "戌未未",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "未",
+          "午",
+          "未",
+          "午"
+        ]
+      },
+      "ordinary": {
+        "day": "庚申",
+        "d": 11,
+        "upper": "未",
+        "kind": "八专",
+        "subtype": "八专",
+        "tr": "酉申未",
+        "distinct": 2,
+        "remote": true,
+        "lessons": [
+          "未",
+          "午",
+          "未",
+          "午"
+        ]
+      }
+    },
+    {
+      "book": {
+        "day": "辛酉",
+        "d": 11,
+        "upper": "酉",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "丑酉酉",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "申",
+          "申",
+          "未"
+        ]
+      },
+      "bothForward": {
+        "day": "辛酉",
+        "d": 11,
+        "upper": "酉",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "丑酉酉",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "申",
+          "申",
+          "未"
+        ]
+      },
+      "rotateTriad": {
+        "day": "辛酉",
+        "d": 11,
+        "upper": "酉",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "子酉酉",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "申",
+          "申",
+          "未"
+        ]
+      },
+      "exclusiveThree": {
+        "day": "辛酉",
+        "d": 11,
+        "upper": "酉",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "丑酉酉",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "申",
+          "申",
+          "未"
+        ]
+      },
+      "ordinary": {
+        "day": "辛酉",
+        "d": 11,
+        "upper": "酉",
+        "kind": "别责",
+        "subtype": "别责",
+        "tr": "丑子亥",
+        "distinct": 3,
+        "remote": false,
+        "lessons": [
+          "酉",
+          "申",
+          "申",
+          "未"
+        ]
+      }
+    }
+  ]
+}
