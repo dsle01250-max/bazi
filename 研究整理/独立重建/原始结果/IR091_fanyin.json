@@ -1,0 +1,5183 @@
+{
+  "scope": "conditional reverse-transmission model; verified image readings from one book; inherited other modules not revalidated here",
+  "previousSource": "a1e27a6a0f6da17e3f0cffa069225914ac354702",
+  "previousResults": [
+    "43edab3b995ea2bcc4a1e63542aa9b628a90ef81",
+    "db7a5dae009bbc0343f9a1aa40c7d233c3e14f7b"
+  ],
+  "stats": {
+    "total": 60,
+    "hasKe": 54,
+    "noKe": 6,
+    "ordinaryResolved": 54,
+    "naiveNoKeResolved": 0,
+    "policyDiff": 0,
+    "rankDiff": 0,
+    "allDistinctNoKe": 4,
+    "allNoKeFirstNotPalindromic": 6,
+    "tableScore": {
+      "actual": 18,
+      "strict": 18,
+      "rank": 18,
+      "swap": 14,
+      "reverseHorse": 12,
+      "forceRecursion": 12
+    },
+    "newTable": 11,
+    "newMatch": 11
+  },
+  "coverage": {
+    "ordinary": 559,
+    "previousFuyin": 60,
+    "reverse": 60,
+    "total": 679,
+    "remaining": 41,
+    "remainingModes": {
+      "无克无遥待核": 25,
+      "八专待核": 16
+    }
+  },
+  "table": [
+    {
+      "page": 30,
+      "day": "甲子",
+      "upper": "申",
+      "expected": "寅申寅",
+      "construction": false,
+      "hasKe": true,
+      "actual": "寅申寅",
+      "strict": "寅申寅",
+      "rank": "寅申寅",
+      "swap": "寅申寅",
+      "reverseHorse": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "page": 30,
+      "day": "乙丑",
+      "upper": "戌",
+      "expected": "戌辰戌",
+      "construction": false,
+      "hasKe": true,
+      "actual": "戌辰戌",
+      "strict": "戌辰戌",
+      "rank": "戌辰戌",
+      "swap": "戌辰戌",
+      "reverseHorse": "戌辰戌",
+      "forceRecursion": "戌辰戌"
+    },
+    {
+      "page": 30,
+      "day": "丙寅",
+      "upper": "亥",
+      "expected": "寅申寅",
+      "construction": false,
+      "hasKe": true,
+      "actual": "寅申寅",
+      "strict": "寅申寅",
+      "rank": "寅申寅",
+      "swap": "寅申寅",
+      "reverseHorse": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "page": 30,
+      "day": "丁卯",
+      "upper": "丑",
+      "expected": "卯酉卯",
+      "construction": false,
+      "hasKe": true,
+      "actual": "卯酉卯",
+      "strict": "卯酉卯",
+      "rank": "卯酉卯",
+      "swap": "卯酉卯",
+      "reverseHorse": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "page": 31,
+      "day": "戊辰",
+      "upper": "亥",
+      "expected": "亥巳亥",
+      "construction": true,
+      "hasKe": true,
+      "actual": "亥巳亥",
+      "strict": "亥巳亥",
+      "rank": "亥巳亥",
+      "swap": "亥巳亥",
+      "reverseHorse": "亥巳亥",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "page": 31,
+      "day": "己巳",
+      "upper": "丑",
+      "expected": "巳亥巳",
+      "construction": false,
+      "hasKe": true,
+      "actual": "巳亥巳",
+      "strict": "巳亥巳",
+      "rank": "巳亥巳",
+      "swap": "巳亥巳",
+      "reverseHorse": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "page": 31,
+      "day": "庚午",
+      "upper": "寅",
+      "expected": "寅申寅",
+      "construction": false,
+      "hasKe": true,
+      "actual": "寅申寅",
+      "strict": "寅申寅",
+      "rank": "寅申寅",
+      "swap": "寅申寅",
+      "reverseHorse": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "page": 31,
+      "day": "辛未",
+      "upper": "辰",
+      "expected": "巳丑辰",
+      "construction": true,
+      "hasKe": false,
+      "actual": "巳丑辰",
+      "strict": "巳丑辰",
+      "rank": "巳丑辰",
+      "swap": "巳辰丑",
+      "reverseHorse": "亥丑辰",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "page": 33,
+      "day": "丁丑",
+      "upper": "丑",
+      "expected": "亥未丑",
+      "construction": false,
+      "hasKe": false,
+      "actual": "亥未丑",
+      "strict": "亥未丑",
+      "rank": "亥未丑",
+      "swap": "亥丑未",
+      "reverseHorse": "巳未丑",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "page": 36,
+      "day": "己丑",
+      "upper": "丑",
+      "expected": "亥未丑",
+      "construction": false,
+      "hasKe": false,
+      "actual": "亥未丑",
+      "strict": "亥未丑",
+      "rank": "亥未丑",
+      "swap": "亥丑未",
+      "reverseHorse": "巳未丑",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "page": 39,
+      "day": "辛丑",
+      "upper": "辰",
+      "expected": "亥未辰",
+      "construction": true,
+      "hasKe": false,
+      "actual": "亥未辰",
+      "strict": "亥未辰",
+      "rank": "亥未辰",
+      "swap": "亥辰未",
+      "reverseHorse": "巳未辰",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "page": 41,
+      "day": "丁未",
+      "upper": "丑",
+      "expected": "巳丑丑",
+      "construction": true,
+      "hasKe": false,
+      "actual": "巳丑丑",
+      "strict": "巳丑丑",
+      "rank": "巳丑丑",
+      "swap": "巳丑丑",
+      "reverseHorse": "亥丑丑",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "page": 44,
+      "day": "己未",
+      "upper": "丑",
+      "expected": "巳丑丑",
+      "construction": true,
+      "hasKe": false,
+      "actual": "巳丑丑",
+      "strict": "巳丑丑",
+      "rank": "巳丑丑",
+      "swap": "巳丑丑",
+      "reverseHorse": "亥丑丑",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "page": 42,
+      "day": "庚戌",
+      "upper": "寅",
+      "expected": "寅申寅",
+      "construction": true,
+      "hasKe": true,
+      "actual": "寅申寅",
+      "strict": "寅申寅",
+      "rank": "寅申寅",
+      "swap": "寅申寅",
+      "reverseHorse": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "page": 39,
+      "day": "戊戌",
+      "upper": "亥",
+      "expected": "亥巳亥",
+      "construction": true,
+      "hasKe": true,
+      "actual": "亥巳亥",
+      "strict": "亥巳亥",
+      "rank": "亥巳亥",
+      "swap": "亥巳亥",
+      "reverseHorse": "亥巳亥",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "page": 43,
+      "day": "甲寅",
+      "upper": "申",
+      "expected": "寅申寅",
+      "construction": false,
+      "hasKe": true,
+      "actual": "寅申寅",
+      "strict": "寅申寅",
+      "rank": "寅申寅",
+      "swap": "寅申寅",
+      "reverseHorse": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "page": 43,
+      "day": "癸丑",
+      "upper": "未",
+      "expected": "未丑未",
+      "construction": false,
+      "hasKe": true,
+      "actual": "未丑未",
+      "strict": "未丑未",
+      "rank": "未丑未",
+      "swap": "未丑未",
+      "reverseHorse": "未丑未",
+      "forceRecursion": "未丑未"
+    },
+    {
+      "page": 43,
+      "day": "乙卯",
+      "upper": "戌",
+      "expected": "卯酉卯",
+      "construction": false,
+      "hasKe": true,
+      "actual": "卯酉卯",
+      "strict": "卯酉卯",
+      "rank": "卯酉卯",
+      "swap": "卯酉卯",
+      "reverseHorse": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    }
+  ],
+  "noKe": [
+    {
+      "day": "辛未",
+      "upper": "辰",
+      "output": "巳丑辰",
+      "ordinary": null,
+      "samePalace": false,
+      "swap": "巳辰丑",
+      "reverseHorse": "亥丑辰",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "day": "丁丑",
+      "upper": "丑",
+      "output": "亥未丑",
+      "ordinary": null,
+      "samePalace": false,
+      "swap": "亥丑未",
+      "reverseHorse": "巳未丑",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "day": "己丑",
+      "upper": "丑",
+      "output": "亥未丑",
+      "ordinary": null,
+      "samePalace": false,
+      "swap": "亥丑未",
+      "reverseHorse": "巳未丑",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "day": "辛丑",
+      "upper": "辰",
+      "output": "亥未辰",
+      "ordinary": null,
+      "samePalace": false,
+      "swap": "亥辰未",
+      "reverseHorse": "巳未辰",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "day": "丁未",
+      "upper": "丑",
+      "output": "巳丑丑",
+      "ordinary": null,
+      "samePalace": true,
+      "swap": "巳丑丑",
+      "reverseHorse": "亥丑丑",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "day": "己未",
+      "upper": "丑",
+      "output": "巳丑丑",
+      "ordinary": null,
+      "samePalace": true,
+      "swap": "巳丑丑",
+      "reverseHorse": "亥丑丑",
+      "forceRecursion": "巳亥巳"
+    }
+  ],
+  "disagreement": [],
+  "rows": [
+    {
+      "n": 0,
+      "day": "甲子",
+      "upper": "申",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "甲子",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            2,
+            8,
+            0,
+            6
+          ],
+          "mode": "下贼比用涉害depth",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 2,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 1,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "甲子",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            2,
+            8,
+            0,
+            6
+          ],
+          "mode": "下贼比用涉害depth",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 4,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 2,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "甲子",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            2,
+            8,
+            0,
+            6
+          ],
+          "mode": "下贼比用涉害rank",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 2,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 1,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 1,
+      "day": "乙丑",
+      "upper": "戌",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "乙丑",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            4,
+            10,
+            1,
+            7
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "戌辰戌"
+        },
+        "inclusive": {
+          "day": "乙丑",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            4,
+            10,
+            1,
+            7
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "戌辰戌"
+        },
+        "rank": {
+          "day": "乙丑",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            4,
+            10,
+            1,
+            7
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "戌辰戌"
+        }
+      },
+      "output": "戌辰戌",
+      "kind": "无依",
+      "reverseHorse": "戌辰戌",
+      "swap": "戌辰戌",
+      "forceRecursion": "戌辰戌"
+    },
+    {
+      "n": 2,
+      "day": "丙寅",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丙寅",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            5,
+            11,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "丙寅",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            5,
+            11,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "丙寅",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            5,
+            11,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 3,
+      "day": "丁卯",
+      "upper": "丑",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丁卯",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            7,
+            1,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "丁卯",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            7,
+            1,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "丁卯",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            7,
+            1,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 4,
+      "day": "戊辰",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "戊辰",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            5,
+            11,
+            4,
+            10
+          ],
+          "mode": "下贼涉害depth",
+          "scores": [
+            {
+              "up": 11,
+              "from": 5,
+              "depth": 3,
+              "rank": 2
+            },
+            {
+              "up": 5,
+              "from": 11,
+              "depth": 2,
+              "rank": 2
+            }
+          ],
+          "tr": "亥巳亥"
+        },
+        "inclusive": {
+          "day": "戊辰",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            5,
+            11,
+            4,
+            10
+          ],
+          "mode": "下贼涉害depth+rank+先见",
+          "scores": [
+            {
+              "up": 11,
+              "from": 5,
+              "depth": 4,
+              "rank": 2
+            },
+            {
+              "up": 5,
+              "from": 11,
+              "depth": 4,
+              "rank": 2
+            }
+          ],
+          "tr": "亥巳亥"
+        },
+        "rank": {
+          "day": "戊辰",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            5,
+            11,
+            4,
+            10
+          ],
+          "mode": "下贼涉害rank+先见",
+          "scores": [
+            {
+              "up": 11,
+              "from": 5,
+              "depth": 3,
+              "rank": 2
+            },
+            {
+              "up": 5,
+              "from": 11,
+              "depth": 2,
+              "rank": 2
+            }
+          ],
+          "tr": "亥巳亥"
+        }
+      },
+      "output": "亥巳亥",
+      "kind": "无依",
+      "reverseHorse": "亥巳亥",
+      "swap": "亥巳亥",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "n": 5,
+      "day": "己巳",
+      "upper": "丑",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "己巳",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            7,
+            1,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "己巳",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            7,
+            1,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "己巳",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            7,
+            1,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 6,
+      "day": "庚午",
+      "upper": "寅",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "庚午",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            8,
+            2,
+            6,
+            0
+          ],
+          "mode": "下贼比用涉害depth",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 2,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 1,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "庚午",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            8,
+            2,
+            6,
+            0
+          ],
+          "mode": "下贼比用涉害depth",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 4,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 2,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "庚午",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            8,
+            2,
+            6,
+            0
+          ],
+          "mode": "下贼比用涉害rank",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 2,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 1,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 7,
+      "day": "辛未",
+      "upper": "辰",
+      "hasKe": false,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "辛未",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            10,
+            4,
+            7,
+            1
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        },
+        "inclusive": {
+          "day": "辛未",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            10,
+            4,
+            7,
+            1
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        },
+        "rank": {
+          "day": "辛未",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            10,
+            4,
+            7,
+            1
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        }
+      },
+      "output": "巳丑辰",
+      "kind": "无亲",
+      "reverseHorse": "亥丑辰",
+      "swap": "巳辰丑",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 8,
+      "day": "壬申",
+      "upper": "巳",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "壬申",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            11,
+            5,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "壬申",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            11,
+            5,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "壬申",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            11,
+            5,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 9,
+      "day": "癸酉",
+      "upper": "未",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "癸酉",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            1,
+            7,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "癸酉",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            1,
+            7,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "癸酉",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            1,
+            7,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 10,
+      "day": "甲戌",
+      "upper": "申",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "甲戌",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            2,
+            8,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "甲戌",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            2,
+            8,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "甲戌",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            2,
+            8,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 11,
+      "day": "乙亥",
+      "upper": "戌",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "乙亥",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            4,
+            10,
+            11,
+            5
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "乙亥",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            4,
+            10,
+            11,
+            5
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "乙亥",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            4,
+            10,
+            11,
+            5
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 12,
+      "day": "丙子",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丙子",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            5,
+            11,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "inclusive": {
+          "day": "丙子",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            5,
+            11,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "rank": {
+          "day": "丙子",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            5,
+            11,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        }
+      },
+      "output": "午子午",
+      "kind": "无依",
+      "reverseHorse": "午子午",
+      "swap": "午子午",
+      "forceRecursion": "午子午"
+    },
+    {
+      "n": 13,
+      "day": "丁丑",
+      "upper": "丑",
+      "hasKe": false,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丁丑",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            7,
+            1,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        },
+        "inclusive": {
+          "day": "丁丑",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            7,
+            1,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        },
+        "rank": {
+          "day": "丁丑",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            7,
+            1,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        }
+      },
+      "output": "亥未丑",
+      "kind": "无亲",
+      "reverseHorse": "巳未丑",
+      "swap": "亥丑未",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "n": 14,
+      "day": "戊寅",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "戊寅",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            5,
+            11,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "戊寅",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            5,
+            11,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "戊寅",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            5,
+            11,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 15,
+      "day": "己卯",
+      "upper": "丑",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "己卯",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            7,
+            1,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "己卯",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            7,
+            1,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "己卯",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            7,
+            1,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 16,
+      "day": "庚辰",
+      "upper": "寅",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "庚辰",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            8,
+            2,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "庚辰",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            8,
+            2,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "庚辰",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            8,
+            2,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 17,
+      "day": "辛巳",
+      "upper": "辰",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "辛巳",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            10,
+            4,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "辛巳",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            10,
+            4,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "辛巳",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            10,
+            4,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 18,
+      "day": "壬午",
+      "upper": "巳",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "壬午",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            11,
+            5,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "inclusive": {
+          "day": "壬午",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            11,
+            5,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "rank": {
+          "day": "壬午",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            11,
+            5,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        }
+      },
+      "output": "午子午",
+      "kind": "无依",
+      "reverseHorse": "午子午",
+      "swap": "午子午",
+      "forceRecursion": "午子午"
+    },
+    {
+      "n": 19,
+      "day": "癸未",
+      "upper": "未",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "癸未",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            1,
+            7,
+            7,
+            1
+          ],
+          "mode": "上克",
+          "scores": null,
+          "tr": "未丑未"
+        },
+        "inclusive": {
+          "day": "癸未",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            1,
+            7,
+            7,
+            1
+          ],
+          "mode": "上克",
+          "scores": null,
+          "tr": "未丑未"
+        },
+        "rank": {
+          "day": "癸未",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            1,
+            7,
+            7,
+            1
+          ],
+          "mode": "上克",
+          "scores": null,
+          "tr": "未丑未"
+        }
+      },
+      "output": "未丑未",
+      "kind": "无依",
+      "reverseHorse": "未丑未",
+      "swap": "未丑未",
+      "forceRecursion": "未丑未"
+    },
+    {
+      "n": 20,
+      "day": "甲申",
+      "upper": "申",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "甲申",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            2,
+            8,
+            8,
+            2
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "甲申",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            2,
+            8,
+            8,
+            2
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "甲申",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            2,
+            8,
+            8,
+            2
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 21,
+      "day": "乙酉",
+      "upper": "戌",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "乙酉",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            4,
+            10,
+            9,
+            3
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "乙酉",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            4,
+            10,
+            9,
+            3
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "乙酉",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            4,
+            10,
+            9,
+            3
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 22,
+      "day": "丙戌",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丙戌",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            5,
+            11,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "丙戌",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            5,
+            11,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "丙戌",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            5,
+            11,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 23,
+      "day": "丁亥",
+      "upper": "丑",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丁亥",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            7,
+            1,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "丁亥",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            7,
+            1,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "丁亥",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            7,
+            1,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 24,
+      "day": "戊子",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "戊子",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            5,
+            11,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "inclusive": {
+          "day": "戊子",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            5,
+            11,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "rank": {
+          "day": "戊子",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            5,
+            11,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        }
+      },
+      "output": "午子午",
+      "kind": "无依",
+      "reverseHorse": "午子午",
+      "swap": "午子午",
+      "forceRecursion": "午子午"
+    },
+    {
+      "n": 25,
+      "day": "己丑",
+      "upper": "丑",
+      "hasKe": false,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "己丑",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            7,
+            1,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        },
+        "inclusive": {
+          "day": "己丑",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            7,
+            1,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        },
+        "rank": {
+          "day": "己丑",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            7,
+            1,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        }
+      },
+      "output": "亥未丑",
+      "kind": "无亲",
+      "reverseHorse": "巳未丑",
+      "swap": "亥丑未",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "n": 26,
+      "day": "庚寅",
+      "upper": "寅",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "庚寅",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            8,
+            2,
+            2,
+            8
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "庚寅",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            8,
+            2,
+            2,
+            8
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "庚寅",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            8,
+            2,
+            2,
+            8
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 27,
+      "day": "辛卯",
+      "upper": "辰",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "辛卯",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            10,
+            4,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "辛卯",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            10,
+            4,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "辛卯",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            10,
+            4,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 28,
+      "day": "壬辰",
+      "upper": "巳",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "壬辰",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            11,
+            5,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "壬辰",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            11,
+            5,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "壬辰",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            11,
+            5,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 29,
+      "day": "癸巳",
+      "upper": "未",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "癸巳",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            1,
+            7,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "癸巳",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            1,
+            7,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "癸巳",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            1,
+            7,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 30,
+      "day": "甲午",
+      "upper": "申",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "甲午",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            2,
+            8,
+            6,
+            0
+          ],
+          "mode": "下贼比用涉害depth",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 2,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 1,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "甲午",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            2,
+            8,
+            6,
+            0
+          ],
+          "mode": "下贼比用涉害depth",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 4,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 2,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "甲午",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            2,
+            8,
+            6,
+            0
+          ],
+          "mode": "下贼比用涉害rank",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 2,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 1,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 31,
+      "day": "乙未",
+      "upper": "戌",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "乙未",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            4,
+            10,
+            7,
+            1
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "戌辰戌"
+        },
+        "inclusive": {
+          "day": "乙未",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            4,
+            10,
+            7,
+            1
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "戌辰戌"
+        },
+        "rank": {
+          "day": "乙未",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            4,
+            10,
+            7,
+            1
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "戌辰戌"
+        }
+      },
+      "output": "戌辰戌",
+      "kind": "无依",
+      "reverseHorse": "戌辰戌",
+      "swap": "戌辰戌",
+      "forceRecursion": "戌辰戌"
+    },
+    {
+      "n": 32,
+      "day": "丙申",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丙申",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            5,
+            11,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "丙申",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            5,
+            11,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "丙申",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            5,
+            11,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 33,
+      "day": "丁酉",
+      "upper": "丑",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丁酉",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            7,
+            1,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "丁酉",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            7,
+            1,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "丁酉",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            7,
+            1,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 34,
+      "day": "戊戌",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "戊戌",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            5,
+            11,
+            10,
+            4
+          ],
+          "mode": "下贼涉害depth",
+          "scores": [
+            {
+              "up": 11,
+              "from": 5,
+              "depth": 3,
+              "rank": 2
+            },
+            {
+              "up": 5,
+              "from": 11,
+              "depth": 2,
+              "rank": 2
+            }
+          ],
+          "tr": "亥巳亥"
+        },
+        "inclusive": {
+          "day": "戊戌",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            5,
+            11,
+            10,
+            4
+          ],
+          "mode": "下贼涉害depth+rank+先见",
+          "scores": [
+            {
+              "up": 11,
+              "from": 5,
+              "depth": 4,
+              "rank": 2
+            },
+            {
+              "up": 5,
+              "from": 11,
+              "depth": 4,
+              "rank": 2
+            }
+          ],
+          "tr": "亥巳亥"
+        },
+        "rank": {
+          "day": "戊戌",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            5,
+            11,
+            10,
+            4
+          ],
+          "mode": "下贼涉害rank+先见",
+          "scores": [
+            {
+              "up": 11,
+              "from": 5,
+              "depth": 3,
+              "rank": 2
+            },
+            {
+              "up": 5,
+              "from": 11,
+              "depth": 2,
+              "rank": 2
+            }
+          ],
+          "tr": "亥巳亥"
+        }
+      },
+      "output": "亥巳亥",
+      "kind": "无依",
+      "reverseHorse": "亥巳亥",
+      "swap": "亥巳亥",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "n": 35,
+      "day": "己亥",
+      "upper": "丑",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "己亥",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            7,
+            1,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "己亥",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            7,
+            1,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "己亥",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            7,
+            1,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 36,
+      "day": "庚子",
+      "upper": "寅",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "庚子",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            8,
+            2,
+            0,
+            6
+          ],
+          "mode": "下贼比用涉害depth",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 2,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 1,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "庚子",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            8,
+            2,
+            0,
+            6
+          ],
+          "mode": "下贼比用涉害depth",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 4,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 2,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "庚子",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            8,
+            2,
+            0,
+            6
+          ],
+          "mode": "下贼比用涉害rank",
+          "scores": [
+            {
+              "up": 2,
+              "from": 8,
+              "depth": 2,
+              "rank": 2
+            },
+            {
+              "up": 6,
+              "from": 0,
+              "depth": 1,
+              "rank": 1
+            }
+          ],
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 37,
+      "day": "辛丑",
+      "upper": "辰",
+      "hasKe": false,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "辛丑",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            10,
+            4,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        },
+        "inclusive": {
+          "day": "辛丑",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            10,
+            4,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        },
+        "rank": {
+          "day": "辛丑",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            10,
+            4,
+            1,
+            7
+          ],
+          "mode": "无克无遥待核",
+          "tr": null
+        }
+      },
+      "output": "亥未辰",
+      "kind": "无亲",
+      "reverseHorse": "巳未辰",
+      "swap": "亥辰未",
+      "forceRecursion": "亥巳亥"
+    },
+    {
+      "n": 38,
+      "day": "壬寅",
+      "upper": "巳",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "壬寅",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            11,
+            5,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "壬寅",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            11,
+            5,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "壬寅",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            11,
+            5,
+            2,
+            8
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 39,
+      "day": "癸卯",
+      "upper": "未",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "癸卯",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            1,
+            7,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "癸卯",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            1,
+            7,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "癸卯",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            1,
+            7,
+            3,
+            9
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 40,
+      "day": "甲辰",
+      "upper": "申",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "甲辰",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            2,
+            8,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "甲辰",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            2,
+            8,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "甲辰",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            2,
+            8,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 41,
+      "day": "乙巳",
+      "upper": "戌",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "乙巳",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            4,
+            10,
+            5,
+            11
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "乙巳",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            4,
+            10,
+            5,
+            11
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "乙巳",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            4,
+            10,
+            5,
+            11
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 42,
+      "day": "丙午",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丙午",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            5,
+            11,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "inclusive": {
+          "day": "丙午",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            5,
+            11,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "rank": {
+          "day": "丙午",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            5,
+            11,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        }
+      },
+      "output": "午子午",
+      "kind": "无依",
+      "reverseHorse": "午子午",
+      "swap": "午子午",
+      "forceRecursion": "午子午"
+    },
+    {
+      "n": 43,
+      "day": "丁未",
+      "upper": "丑",
+      "hasKe": false,
+      "samePalace": true,
+      "ordinary": {
+        "strict": {
+          "day": "丁未",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            7,
+            1,
+            7,
+            1
+          ],
+          "mode": "八专待核",
+          "tr": null
+        },
+        "inclusive": {
+          "day": "丁未",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            7,
+            1,
+            7,
+            1
+          ],
+          "mode": "八专待核",
+          "tr": null
+        },
+        "rank": {
+          "day": "丁未",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            7,
+            1,
+            7,
+            1
+          ],
+          "mode": "八专待核",
+          "tr": null
+        }
+      },
+      "output": "巳丑丑",
+      "kind": "无亲",
+      "reverseHorse": "亥丑丑",
+      "swap": "巳丑丑",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 44,
+      "day": "戊申",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "戊申",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            5,
+            11,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "戊申",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            5,
+            11,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "戊申",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            5,
+            11,
+            8,
+            2
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 45,
+      "day": "己酉",
+      "upper": "丑",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "己酉",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            7,
+            1,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "己酉",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            7,
+            1,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "己酉",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            7,
+            1,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 46,
+      "day": "庚戌",
+      "upper": "寅",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "庚戌",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            8,
+            2,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "庚戌",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            8,
+            2,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "庚戌",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            8,
+            2,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 47,
+      "day": "辛亥",
+      "upper": "辰",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "辛亥",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            10,
+            4,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "辛亥",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            10,
+            4,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "辛亥",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            10,
+            4,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 48,
+      "day": "壬子",
+      "upper": "巳",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "壬子",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            11,
+            5,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "inclusive": {
+          "day": "壬子",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            11,
+            5,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "rank": {
+          "day": "壬子",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "午/子",
+            "子/午"
+          ],
+          "positions": [
+            11,
+            5,
+            0,
+            6
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        }
+      },
+      "output": "午子午",
+      "kind": "无依",
+      "reverseHorse": "午子午",
+      "swap": "午子午",
+      "forceRecursion": "午子午"
+    },
+    {
+      "n": 49,
+      "day": "癸丑",
+      "upper": "未",
+      "hasKe": true,
+      "samePalace": true,
+      "ordinary": {
+        "strict": {
+          "day": "癸丑",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            1,
+            7,
+            1,
+            7
+          ],
+          "mode": "上克",
+          "scores": null,
+          "tr": "未丑未"
+        },
+        "inclusive": {
+          "day": "癸丑",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            1,
+            7,
+            1,
+            7
+          ],
+          "mode": "上克",
+          "scores": null,
+          "tr": "未丑未"
+        },
+        "rank": {
+          "day": "癸丑",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "未/丑",
+            "丑/未"
+          ],
+          "positions": [
+            1,
+            7,
+            1,
+            7
+          ],
+          "mode": "上克",
+          "scores": null,
+          "tr": "未丑未"
+        }
+      },
+      "output": "未丑未",
+      "kind": "无依",
+      "reverseHorse": "未丑未",
+      "swap": "未丑未",
+      "forceRecursion": "未丑未"
+    },
+    {
+      "n": 50,
+      "day": "甲寅",
+      "upper": "申",
+      "hasKe": true,
+      "samePalace": true,
+      "ordinary": {
+        "strict": {
+          "day": "甲寅",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            2,
+            8,
+            2,
+            8
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "甲寅",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            2,
+            8,
+            2,
+            8
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "甲寅",
+          "offset": 6,
+          "lessons": [
+            "申/甲",
+            "寅/申",
+            "申/寅",
+            "寅/申"
+          ],
+          "positions": [
+            2,
+            8,
+            2,
+            8
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 51,
+      "day": "乙卯",
+      "upper": "戌",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "乙卯",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            4,
+            10,
+            3,
+            9
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "乙卯",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            4,
+            10,
+            3,
+            9
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "乙卯",
+          "offset": 6,
+          "lessons": [
+            "戌/乙",
+            "辰/戌",
+            "酉/卯",
+            "卯/酉"
+          ],
+          "positions": [
+            4,
+            10,
+            3,
+            9
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 52,
+      "day": "丙辰",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丙辰",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            5,
+            11,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "丙辰",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            5,
+            11,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "丙辰",
+          "offset": 6,
+          "lessons": [
+            "亥/丙",
+            "巳/亥",
+            "戌/辰",
+            "辰/戌"
+          ],
+          "positions": [
+            5,
+            11,
+            4,
+            10
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 53,
+      "day": "丁巳",
+      "upper": "丑",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "丁巳",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            7,
+            1,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "丁巳",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            7,
+            1,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "丁巳",
+          "offset": 6,
+          "lessons": [
+            "丑/丁",
+            "未/丑",
+            "亥/巳",
+            "巳/亥"
+          ],
+          "positions": [
+            7,
+            1,
+            5,
+            11
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 54,
+      "day": "戊午",
+      "upper": "亥",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "戊午",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            5,
+            11,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "inclusive": {
+          "day": "戊午",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            5,
+            11,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        },
+        "rank": {
+          "day": "戊午",
+          "offset": 6,
+          "lessons": [
+            "亥/戊",
+            "巳/亥",
+            "子/午",
+            "午/子"
+          ],
+          "positions": [
+            5,
+            11,
+            6,
+            0
+          ],
+          "mode": "下贼比用",
+          "scores": null,
+          "tr": "午子午"
+        }
+      },
+      "output": "午子午",
+      "kind": "无依",
+      "reverseHorse": "午子午",
+      "swap": "午子午",
+      "forceRecursion": "午子午"
+    },
+    {
+      "n": 55,
+      "day": "己未",
+      "upper": "丑",
+      "hasKe": false,
+      "samePalace": true,
+      "ordinary": {
+        "strict": {
+          "day": "己未",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            7,
+            1,
+            7,
+            1
+          ],
+          "mode": "八专待核",
+          "tr": null
+        },
+        "inclusive": {
+          "day": "己未",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            7,
+            1,
+            7,
+            1
+          ],
+          "mode": "八专待核",
+          "tr": null
+        },
+        "rank": {
+          "day": "己未",
+          "offset": 6,
+          "lessons": [
+            "丑/己",
+            "未/丑",
+            "丑/未",
+            "未/丑"
+          ],
+          "positions": [
+            7,
+            1,
+            7,
+            1
+          ],
+          "mode": "八专待核",
+          "tr": null
+        }
+      },
+      "output": "巳丑丑",
+      "kind": "无亲",
+      "reverseHorse": "亥丑丑",
+      "swap": "巳丑丑",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 56,
+      "day": "庚申",
+      "upper": "寅",
+      "hasKe": true,
+      "samePalace": true,
+      "ordinary": {
+        "strict": {
+          "day": "庚申",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            8,
+            2,
+            8,
+            2
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "inclusive": {
+          "day": "庚申",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            8,
+            2,
+            8,
+            2
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        },
+        "rank": {
+          "day": "庚申",
+          "offset": 6,
+          "lessons": [
+            "寅/庚",
+            "申/寅",
+            "寅/申",
+            "申/寅"
+          ],
+          "positions": [
+            8,
+            2,
+            8,
+            2
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "寅申寅"
+        }
+      },
+      "output": "寅申寅",
+      "kind": "无依",
+      "reverseHorse": "寅申寅",
+      "swap": "寅申寅",
+      "forceRecursion": "寅申寅"
+    },
+    {
+      "n": 57,
+      "day": "辛酉",
+      "upper": "辰",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "辛酉",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            10,
+            4,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "inclusive": {
+          "day": "辛酉",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            10,
+            4,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        },
+        "rank": {
+          "day": "辛酉",
+          "offset": 6,
+          "lessons": [
+            "辰/辛",
+            "戌/辰",
+            "卯/酉",
+            "酉/卯"
+          ],
+          "positions": [
+            10,
+            4,
+            9,
+            3
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "卯酉卯"
+        }
+      },
+      "output": "卯酉卯",
+      "kind": "无依",
+      "reverseHorse": "卯酉卯",
+      "swap": "卯酉卯",
+      "forceRecursion": "卯酉卯"
+    },
+    {
+      "n": 58,
+      "day": "壬戌",
+      "upper": "巳",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "壬戌",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            11,
+            5,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "壬戌",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            11,
+            5,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "壬戌",
+          "offset": 6,
+          "lessons": [
+            "巳/壬",
+            "亥/巳",
+            "辰/戌",
+            "戌/辰"
+          ],
+          "positions": [
+            11,
+            5,
+            10,
+            4
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    },
+    {
+      "n": 59,
+      "day": "癸亥",
+      "upper": "未",
+      "hasKe": true,
+      "samePalace": false,
+      "ordinary": {
+        "strict": {
+          "day": "癸亥",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            1,
+            7,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "inclusive": {
+          "day": "癸亥",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            1,
+            7,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        },
+        "rank": {
+          "day": "癸亥",
+          "offset": 6,
+          "lessons": [
+            "未/癸",
+            "丑/未",
+            "巳/亥",
+            "亥/巳"
+          ],
+          "positions": [
+            1,
+            7,
+            11,
+            5
+          ],
+          "mode": "下贼",
+          "scores": null,
+          "tr": "巳亥巳"
+        }
+      },
+      "output": "巳亥巳",
+      "kind": "无依",
+      "reverseHorse": "巳亥巳",
+      "swap": "巳亥巳",
+      "forceRecursion": "巳亥巳"
+    }
+  ],
+  "horseMap": [
+    {
+      "triad": "子辰申",
+      "horse": "寅"
+    },
+    {
+      "triad": "丑巳酉",
+      "horse": "亥"
+    },
+    {
+      "triad": "寅午戌",
+      "horse": "申"
+    },
+    {
+      "triad": "卯未亥",
+      "horse": "巳"
+    }
+  ],
+  "unresolved": [
+    [
+      "戊辰",
+      1,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "己巳",
+      1,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "庚午",
+      1,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "辛未",
+      1,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "辛未",
+      3,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "辛未",
+      9,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "丁丑",
+      3,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "丁丑",
+      9,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "戊寅",
+      4,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "癸未",
+      1,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "丁亥",
+      3,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "戊子",
+      8,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "己丑",
+      3,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "己丑",
+      9,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "辛卯",
+      9,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "乙未",
+      10,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "乙未",
+      11,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "丁酉",
+      10,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "辛丑",
+      3,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "辛丑",
+      9,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "丁未",
+      3,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "丁未",
+      9,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "丁未",
+      10,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "丁未",
+      11,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "戊申",
+      1,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "己酉",
+      11,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "甲寅",
+      4,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "甲寅",
+      9,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "丙辰",
+      1,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "戊午",
+      1,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ],
+    [
+      "己未",
+      1,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "己未",
+      2,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "己未",
+      3,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "己未",
+      9,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "己未",
+      10,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "己未",
+      11,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "庚申",
+      1,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "庚申",
+      3,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "庚申",
+      5,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "庚申",
+      11,
+      null,
+      null,
+      null,
+      "八专待核"
+    ],
+    [
+      "辛酉",
+      11,
+      null,
+      null,
+      null,
+      "无克无遥待核"
+    ]
+  ]
+}
