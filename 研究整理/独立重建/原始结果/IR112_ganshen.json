@@ -1,0 +1,690 @@
+{
+  "scope": "conditional Shoushi 54 lodge widths and two boundary schemes with Ming vol2 terminal marks; no historical Ming epoch or chart reconstructed",
+  "inputs": {
+    "H": "角亢氐房心尾箕斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸",
+    "w": [
+      12.87,
+      9.56,
+      16.4,
+      5.48,
+      6.27,
+      17.95,
+      9.59,
+      23.47,
+      6.9,
+      11.12,
+      9.0075,
+      15.95,
+      18.32,
+      9.34,
+      17.87,
+      12.36,
+      15.81,
+      11.08,
+      16.5,
+      0.05,
+      10.28,
+      31.03,
+      2.11,
+      13,
+      6.31,
+      17.79,
+      20.09,
+      18.75
+    ],
+    "exact": [
+      [
+        "女",
+        2.0638
+      ],
+      [
+        "斗",
+        3.7685
+      ],
+      [
+        "尾",
+        3.0115
+      ],
+      [
+        "氐",
+        1.1452
+      ],
+      [
+        "轸",
+        10.0797
+      ],
+      [
+        "张",
+        15.2606
+      ],
+      [
+        "柳",
+        3.868
+      ],
+      [
+        "井",
+        8.3494
+      ],
+      [
+        "毕",
+        6.8805
+      ],
+      [
+        "胃",
+        3.7456
+      ],
+      [
+        "奎",
+        1.7363
+      ],
+      [
+        "危",
+        12.6491
+      ]
+    ],
+    "approx": [
+      1,
+      3,
+      3,
+      1,
+      9,
+      14,
+      3,
+      8,
+      6,
+      3,
+      1,
+      12
+    ],
+    "stated": [
+      31.5,
+      27.75,
+      28.5,
+      29.5,
+      30.75,
+      30,
+      30,
+      27.5,
+      28,
+      27.5,
+      32,
+      32.5
+    ],
+    "half": [
+      [
+        "危",
+        6,
+        "女",
+        8
+      ],
+      [
+        "牛",
+        2,
+        "斗",
+        10
+      ],
+      [
+        "箕",
+        6,
+        "尾",
+        9
+      ],
+      [
+        "心",
+        0,
+        "氐",
+        7
+      ],
+      [
+        "亢",
+        3,
+        "轸",
+        16
+      ],
+      [
+        "轸",
+        1,
+        "翼",
+        4
+      ],
+      [
+        "张",
+        1,
+        "柳",
+        11
+      ],
+      [
+        "鬼",
+        1,
+        "井",
+        15
+      ],
+      [
+        "井",
+        2,
+        "毕",
+        13
+      ],
+      [
+        "毕",
+        0,
+        "胃",
+        11
+      ],
+      [
+        "娄",
+        7,
+        "奎",
+        9
+      ],
+      [
+        "壁",
+        2,
+        "室",
+        4
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "branch": "子",
+      "endBoundary": "女2.0638",
+      "statedWidth": 31.5,
+      "width": 30.7128,
+      "difference": 0.7872,
+      "leftRole": "壬",
+      "rightRole": "癸",
+      "leftLength": 6.6491,
+      "rightLength": 5.9362,
+      "branchCore": 18.1275,
+      "quarterResidual": [
+        -1.0291,
+        -1.742
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -1.0638
+    },
+    {
+      "branch": "丑",
+      "endBoundary": "斗3.7685",
+      "statedWidth": 27.75,
+      "width": 28.6653,
+      "difference": -0.9153,
+      "leftRole": "癸",
+      "rightRole": "艮",
+      "leftLength": 6.9638,
+      "rightLength": 6.2315,
+      "branchCore": 15.47,
+      "quarterResidual": [
+        -0.202525,
+        -0.934825
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.7685
+    },
+    {
+      "branch": "寅",
+      "endBoundary": "尾3.0115",
+      "statedWidth": 28.5,
+      "width": 28.297,
+      "difference": 0.203,
+      "leftRole": "艮",
+      "rightRole": "甲",
+      "leftLength": 7.3585,
+      "rightLength": 5.9885,
+      "branchCore": 14.95,
+      "quarterResidual": [
+        0.28425,
+        -1.08575
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.0115
+    },
+    {
+      "branch": "卯",
+      "endBoundary": "氐1.1452",
+      "statedWidth": 29.5,
+      "width": 30.0163,
+      "difference": -0.5163,
+      "leftRole": "甲",
+      "rightRole": "乙",
+      "leftLength": 9.2815,
+      "rightLength": 5.8548,
+      "branchCore": 14.88,
+      "quarterResidual": [
+        1.777425,
+        -1.649275
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.1452
+    },
+    {
+      "branch": "辰",
+      "endBoundary": "轸10.0797",
+      "statedWidth": 30.75,
+      "width": 32.2455,
+      "difference": -1.4955,
+      "leftRole": "乙",
+      "rightRole": "巽",
+      "leftLength": 7.7052,
+      "rightLength": 5.9203,
+      "branchCore": 18.62,
+      "quarterResidual": [
+        -0.356175,
+        -2.141075
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -1.0797
+    },
+    {
+      "branch": "巳",
+      "endBoundary": "张15.2606",
+      "statedWidth": 30,
+      "width": 32.6991,
+      "difference": -2.6991,
+      "leftRole": "巽",
+      "rightRole": "丙",
+      "leftLength": 9.0797,
+      "rightLength": 6.5294,
+      "branchCore": 17.09,
+      "quarterResidual": [
+        0.904925,
+        -1.645375
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -1.2606
+    },
+    {
+      "branch": "午",
+      "endBoundary": "柳3.868",
+      "statedWidth": 30,
+      "width": 30.7026,
+      "difference": -0.7026,
+      "leftRole": "丙",
+      "rightRole": "丁",
+      "leftLength": 14.2606,
+      "rightLength": 7.132,
+      "branchCore": 9.31,
+      "quarterResidual": [
+        6.58495,
+        -0.54365
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.868
+    },
+    {
+      "branch": "未",
+      "endBoundary": "井8.3494",
+      "statedWidth": 27.5,
+      "width": 28.6586,
+      "difference": -1.1586,
+      "leftRole": "丁",
+      "rightRole": "坤",
+      "leftLength": 4.978,
+      "rightLength": 6.6506,
+      "branchCore": 17.03,
+      "quarterResidual": [
+        -2.18665,
+        -0.51405
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.3494
+    },
+    {
+      "branch": "申",
+      "endBoundary": "毕6.8805",
+      "statedWidth": 28,
+      "width": 28.2989,
+      "difference": -0.2989,
+      "leftRole": "坤",
+      "rightRole": "庚",
+      "leftLength": 6.3494,
+      "rightLength": 6.1195,
+      "branchCore": 15.83,
+      "quarterResidual": [
+        -0.725325,
+        -0.955225
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.8805
+    },
+    {
+      "branch": "酉",
+      "endBoundary": "胃3.7456",
+      "statedWidth": 27.5,
+      "width": 30.0249,
+      "difference": -2.5249,
+      "leftRole": "庚",
+      "rightRole": "辛",
+      "leftLength": 6.8805,
+      "rightLength": 7.2544,
+      "branchCore": 15.89,
+      "quarterResidual": [
+        -0.625725,
+        -0.251825
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.7456
+    },
+    {
+      "branch": "戌",
+      "endBoundary": "奎1.7363",
+      "statedWidth": 32,
+      "width": 32.2393,
+      "difference": -0.2393,
+      "leftRole": "辛",
+      "rightRole": "乾",
+      "leftLength": 9.1056,
+      "rightLength": 7.2637,
+      "branchCore": 15.87,
+      "quarterResidual": [
+        1.045775,
+        -0.796125
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.7363
+    },
+    {
+      "branch": "亥",
+      "endBoundary": "危12.6491",
+      "statedWidth": 32.5,
+      "width": 32.6972,
+      "difference": -0.1972,
+      "leftRole": "乾",
+      "rightRole": "壬",
+      "leftLength": 9.0763,
+      "rightLength": 7.3009,
+      "branchCore": 16.32,
+      "quarterResidual": [
+        0.902,
+        -0.8734
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.6491
+    }
+  ],
+  "rounded": [
+    {
+      "branch": "子",
+      "endBoundary": "女2.0638",
+      "statedWidth": 31.5,
+      "width": 31.1275,
+      "difference": 0.3725,
+      "leftRole": "壬",
+      "rightRole": "癸",
+      "leftLength": 6,
+      "rightLength": 7,
+      "branchCore": 18.1275,
+      "quarterResidual": [
+        -1.781875,
+        -0.781875
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -1.0638
+    },
+    {
+      "branch": "丑",
+      "endBoundary": "斗3.7685",
+      "statedWidth": 27.75,
+      "width": 28.37,
+      "difference": -0.62,
+      "leftRole": "癸",
+      "rightRole": "艮",
+      "leftLength": 5.9,
+      "rightLength": 7,
+      "branchCore": 15.47,
+      "quarterResidual": [
+        -1.1925,
+        -0.0925
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.7685
+    },
+    {
+      "branch": "寅",
+      "endBoundary": "尾3.0115",
+      "statedWidth": 28.5,
+      "width": 27.54,
+      "difference": 0.96,
+      "leftRole": "艮",
+      "rightRole": "甲",
+      "leftLength": 6.59,
+      "rightLength": 6,
+      "branchCore": 14.95,
+      "quarterResidual": [
+        -0.295,
+        -0.885
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.0115
+    },
+    {
+      "branch": "卯",
+      "endBoundary": "氐1.1452",
+      "statedWidth": 29.5,
+      "width": 30.15,
+      "difference": -0.65,
+      "leftRole": "甲",
+      "rightRole": "乙",
+      "leftLength": 9.27,
+      "rightLength": 6,
+      "branchCore": 14.88,
+      "quarterResidual": [
+        1.7325,
+        -1.5375
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.1452
+    },
+    {
+      "branch": "辰",
+      "endBoundary": "轸10.0797",
+      "statedWidth": 30.75,
+      "width": 33.18,
+      "difference": -2.43,
+      "leftRole": "乙",
+      "rightRole": "巽",
+      "leftLength": 7.56,
+      "rightLength": 7,
+      "branchCore": 18.62,
+      "quarterResidual": [
+        -0.735,
+        -1.295
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -1.0797
+    },
+    {
+      "branch": "巳",
+      "endBoundary": "张15.2606",
+      "statedWidth": 30,
+      "width": 32.88,
+      "difference": -2.88,
+      "leftRole": "巽",
+      "rightRole": "丙",
+      "leftLength": 8,
+      "rightLength": 7.79,
+      "branchCore": 17.09,
+      "quarterResidual": [
+        -0.22,
+        -0.43
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -1.2606
+    },
+    {
+      "branch": "午",
+      "endBoundary": "柳3.868",
+      "statedWidth": 30,
+      "width": 30.31,
+      "difference": -0.31,
+      "leftRole": "丙",
+      "rightRole": "丁",
+      "leftLength": 13,
+      "rightLength": 8,
+      "branchCore": 9.31,
+      "quarterResidual": [
+        5.4225,
+        0.4225
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.868
+    },
+    {
+      "branch": "未",
+      "endBoundary": "井8.3494",
+      "statedWidth": 27.5,
+      "width": 28.14,
+      "difference": -0.64,
+      "leftRole": "丁",
+      "rightRole": "坤",
+      "leftLength": 4.11,
+      "rightLength": 7,
+      "branchCore": 17.03,
+      "quarterResidual": [
+        -2.925,
+        -0.035
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.3494
+    },
+    {
+      "branch": "申",
+      "endBoundary": "毕6.8805",
+      "statedWidth": 28,
+      "width": 28.83,
+      "difference": -0.83,
+      "leftRole": "坤",
+      "rightRole": "庚",
+      "leftLength": 6,
+      "rightLength": 7,
+      "branchCore": 15.83,
+      "quarterResidual": [
+        -1.2075,
+        -0.2075
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.8805
+    },
+    {
+      "branch": "酉",
+      "endBoundary": "胃3.7456",
+      "statedWidth": 27.5,
+      "width": 29.89,
+      "difference": -2.39,
+      "leftRole": "庚",
+      "rightRole": "辛",
+      "leftLength": 6,
+      "rightLength": 8,
+      "branchCore": 15.89,
+      "quarterResidual": [
+        -1.4725,
+        0.5275
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.7456
+    },
+    {
+      "branch": "戌",
+      "endBoundary": "奎1.7363",
+      "statedWidth": 32,
+      "width": 32.23,
+      "difference": -0.23,
+      "leftRole": "辛",
+      "rightRole": "乾",
+      "leftLength": 8.36,
+      "rightLength": 8,
+      "branchCore": 15.87,
+      "quarterResidual": [
+        0.3025,
+        -0.0575
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.7363
+    },
+    {
+      "branch": "亥",
+      "endBoundary": "危12.6491",
+      "statedWidth": 32.5,
+      "width": 32.61,
+      "difference": -0.11,
+      "leftRole": "乾",
+      "rightRole": "壬",
+      "leftLength": 8.34,
+      "rightLength": 7.95,
+      "branchCore": 16.32,
+      "quarterResidual": [
+        0.1875,
+        -0.2025
+      ],
+      "valid": true,
+      "approxBoundaryResidual": -0.6491
+    }
+  ],
+  "summary": {
+    "circumference": 365.2575,
+    "statedSum": 355.5,
+    "missing": 9.7575,
+    "equalVol1Declared": 365.205,
+    "equalVol1Computed": 365.255,
+    "widthMAE": 0.978158,
+    "quarterMAE": 1.239892,
+    "quarterMax": 6.58495,
+    "validRows": 12,
+    "roundedValidRows": 12,
+    "unchangedCores": 12,
+    "unchangedMergedRoles": 12,
+    "spanSum": 365.2575,
+    "boundaryRoles": [
+      {
+        "role": "癸",
+        "length": 12.9
+      },
+      {
+        "role": "艮",
+        "length": 13.59
+      },
+      {
+        "role": "甲",
+        "length": 15.27
+      },
+      {
+        "role": "乙",
+        "length": 13.56
+      },
+      {
+        "role": "巽",
+        "length": 15
+      },
+      {
+        "role": "丙",
+        "length": 20.79
+      },
+      {
+        "role": "丁",
+        "length": 12.11
+      },
+      {
+        "role": "坤",
+        "length": 13
+      },
+      {
+        "role": "庚",
+        "length": 13
+      },
+      {
+        "role": "辛",
+        "length": 16.36
+      },
+      {
+        "role": "乾",
+        "length": 16.34
+      },
+      {
+        "role": "壬",
+        "length": 13.95
+      }
+    ],
+    "ideal24Width": 15.219062
+  }
+}
