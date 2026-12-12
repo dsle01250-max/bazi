@@ -1,0 +1,241 @@
+{
+  "scope": "actual container stdout compact transcription; original stdout hash recorded, not byte-identical",
+  "version": "2.10.03",
+  "source_blob": "1fe709fc0afc368a4184415a66ad80261b518534",
+  "stdout_blob": "aee991cc1a997308581816c1ba7fbf27d87b92a7",
+  "columns": [
+    "planet",
+    "month",
+    "day",
+    "target",
+    "tropical_deg",
+    "sidereal_deg",
+    "speed_deg_day",
+    "tropical_match",
+    "sidereal_match",
+    "edge_residual_deg",
+    "wide_tropical",
+    "wide_sidereal"
+  ],
+  "rows": [
+    [
+      "木",
+      1,
+      4,
+      "寅",
+      252.217107,
+      240.989449,
+      0.1707,
+      true,
+      true,
+      12.217107,
+      true,
+      true
+    ],
+    [
+      "火",
+      1,
+      29,
+      "未",
+      94.52383,
+      83.295143,
+      0.123356,
+      true,
+      false,
+      4.52383,
+      true,
+      false
+    ],
+    [
+      "日",
+      2,
+      29,
+      "戌",
+      3.48203,
+      352.25244,
+      0.982829,
+      true,
+      false,
+      3.48203,
+      true,
+      false
+    ],
+    [
+      "金",
+      2,
+      6,
+      "戌",
+      358.623254,
+      347.394449,
+      1.238474,
+      false,
+      false,
+      -1.376746,
+      true,
+      false
+    ],
+    [
+      "金",
+      3,
+      25,
+      "酉",
+      57.131005,
+      45.90058,
+      1.205232,
+      true,
+      true,
+      27.131005,
+      true,
+      true
+    ],
+    [
+      "金",
+      3,
+      28,
+      "申",
+      60.742905,
+      49.512435,
+      1.202693,
+      true,
+      false,
+      0.742905,
+      true,
+      false
+    ],
+    [
+      "水",
+      1,
+      18,
+      "丑",
+      297.652811,
+      286.424589,
+      0.387976,
+      true,
+      true,
+      -2.347189,
+      true,
+      true
+    ],
+    [
+      "水",
+      1,
+      25,
+      "子",
+      302.368684,
+      291.140296,
+      0.884147,
+      true,
+      false,
+      2.368684,
+      true,
+      false
+    ],
+    [
+      "水",
+      2,
+      20,
+      "亥",
+      335.734957,
+      324.505769,
+      1.648211,
+      true,
+      false,
+      5.734957,
+      true,
+      false
+    ],
+    [
+      "水",
+      3,
+      7,
+      "戌",
+      4.28542,
+      353.055677,
+      2.016357,
+      true,
+      false,
+      4.28542,
+      true,
+      false
+    ],
+    [
+      "水",
+      3,
+      20,
+      "酉",
+      33.124388,
+      21.894259,
+      2.065883,
+      true,
+      false,
+      3.124388,
+      true,
+      false
+    ]
+  ],
+  "counts": {
+    "tropical_match": 10,
+    "sidereal_match": 3
+  },
+  "wide_counts": {
+    "tropical": 11,
+    "sidereal": 3
+  },
+  "rotation_scan": {
+    "max": 11,
+    "best_offsets_deg": [
+      -2.3,
+      -2.2,
+      -2.1,
+      -2,
+      -1.9,
+      -1.8,
+      -1.7,
+      -1.6,
+      -1.5,
+      -1.4
+    ]
+  },
+  "stations": [
+    {
+      "planet": "木",
+      "month": 3,
+      "day": 5,
+      "target": "station",
+      "speed": 0.021348,
+      "delta_days": 6.829648,
+      "from": "direct",
+      "to": "retro"
+    },
+    {
+      "planet": "木",
+      "month": 4,
+      "day": 3,
+      "target": "retro",
+      "speed": -0.064141,
+      "delta_days": -21.170352,
+      "from": "direct",
+      "to": "retro"
+    },
+    {
+      "planet": "土",
+      "month": 2,
+      "day": 19,
+      "target": "station",
+      "speed": -0.045486,
+      "delta_days": 26.705154,
+      "from": "retro",
+      "to": "direct"
+    },
+    {
+      "planet": "土",
+      "month": 3,
+      "day": 28,
+      "target": "direct",
+      "speed": 0.019964,
+      "delta_days": -11.294846,
+      "from": "retro",
+      "to": "direct"
+    }
+  ]
+}
