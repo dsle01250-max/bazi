@@ -1,0 +1,967 @@
+{
+  "scope": "source rule comparison, not independent historical observations; source ambiguities retained",
+  "anchors": {
+    "冬至": [
+      1,
+      1
+    ],
+    "立春": [
+      8,
+      1
+    ],
+    "春分": [
+      3,
+      1
+    ],
+    "立夏": [
+      4,
+      1
+    ],
+    "夏至": [
+      9,
+      -1
+    ],
+    "立秋": [
+      2,
+      -1
+    ],
+    "秋分": [
+      7,
+      -1
+    ],
+    "立冬": [
+      6,
+      -1
+    ]
+  },
+  "rows": [
+    {
+      "id": "冬至庚午",
+      "season": "冬至",
+      "year": "庚午",
+      "first": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second": [
+        7,
+        8,
+        9,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source": "選擇要略中 L716",
+      "models": {
+        "reversePalace": {
+          "yearPalace": 7,
+          "tigerStart": "戊寅",
+          "first": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "second": [
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 7
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "reverseLabels": {
+          "yearPalace": 7,
+          "tigerStart": "戊寅",
+          "first": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "second": [
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 7
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "reverseBoth": {
+          "yearPalace": 7,
+          "tigerStart": "戊寅",
+          "first": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "second": [
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 7
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "alwaysForward": {
+          "yearPalace": 7,
+          "tigerStart": "戊寅",
+          "first": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "second": [
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 7
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "noReseed": {
+          "yearPalace": 7,
+          "tigerStart": "戊寅",
+          "first": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "second": [
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 7
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "夏至辛未",
+      "season": "夏至",
+      "year": "辛未",
+      "first": [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "second": [
+        2,
+        1,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        9
+      ],
+      "source": "選擇要略中 L718",
+      "models": {
+        "reversePalace": {
+          "yearPalace": 2,
+          "tigerStart": "庚寅",
+          "first": [
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2
+          ],
+          "second": [
+            2,
+            1,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            9
+          ],
+          "firstScore": {
+            "n": 8,
+            "match": 8
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "reverseLabels": {
+          "yearPalace": 8,
+          "tigerStart": "庚寅",
+          "first": [
+            9,
+            5,
+            4,
+            3,
+            2,
+            1,
+            9,
+            8
+          ],
+          "second": [
+            8,
+            4,
+            3,
+            2,
+            1,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3
+          ],
+          "firstScore": {
+            "n": 8,
+            "match": 1
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 0
+          }
+        },
+        "reverseBoth": {
+          "yearPalace": 1,
+          "tigerStart": "庚寅",
+          "first": [
+            9,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            1
+          ],
+          "second": [
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "firstScore": {
+            "n": 8,
+            "match": 2
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 1
+          }
+        },
+        "alwaysForward": {
+          "yearPalace": 7,
+          "tigerStart": "庚寅",
+          "first": [
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "second": [
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "firstScore": {
+            "n": 8,
+            "match": 1
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 2
+          }
+        },
+        "noReseed": {
+          "yearPalace": 2,
+          "tigerStart": "庚寅",
+          "first": [
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2
+          ],
+          "second": [
+            1,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            9,
+            8
+          ],
+          "firstScore": {
+            "n": 8,
+            "match": 8
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "立春庚午",
+      "season": "立春",
+      "year": "庚午",
+      "first": [
+        8,
+        9,
+        1,
+        2,
+        3,
+        null,
+        5
+      ],
+      "second": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source": "筮篋理數日抄卷15 L794",
+      "models": {
+        "reversePalace": {
+          "yearPalace": 5,
+          "tigerStart": "戊寅",
+          "first": [
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "second": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "firstScore": {
+            "n": 6,
+            "match": 6
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "reverseLabels": {
+          "yearPalace": 5,
+          "tigerStart": "戊寅",
+          "first": [
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "second": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "firstScore": {
+            "n": 6,
+            "match": 6
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "reverseBoth": {
+          "yearPalace": 5,
+          "tigerStart": "戊寅",
+          "first": [
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "second": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "firstScore": {
+            "n": 6,
+            "match": 6
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "alwaysForward": {
+          "yearPalace": 5,
+          "tigerStart": "戊寅",
+          "first": [
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "second": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "firstScore": {
+            "n": 6,
+            "match": 6
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "noReseed": {
+          "yearPalace": 5,
+          "tigerStart": "戊寅",
+          "first": [
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "second": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "firstScore": {
+            "n": 6,
+            "match": 6
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "立秋庚午",
+      "season": "立秋",
+      "year": "庚午",
+      "first": [
+        2,
+        1,
+        9,
+        8,
+        7,
+        6,
+        5
+      ],
+      "second": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      "source": "筮篋理數日抄卷15 L797; year inherited from preceding example",
+      "models": {
+        "reversePalace": {
+          "yearPalace": 5,
+          "tigerStart": "戊寅",
+          "first": [
+            2,
+            1,
+            9,
+            8,
+            7,
+            6,
+            5
+          ],
+          "second": [
+            5,
+            4,
+            3,
+            2,
+            1,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 7
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 12
+          }
+        },
+        "reverseLabels": {
+          "yearPalace": 2,
+          "tigerStart": "戊寅",
+          "first": [
+            2,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2
+          ],
+          "second": [
+            2,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            9,
+            8,
+            7,
+            6
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 1
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 0
+          }
+        },
+        "reverseBoth": {
+          "yearPalace": 2,
+          "tigerStart": "戊寅",
+          "first": [
+            2,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2
+          ],
+          "second": [
+            2,
+            6,
+            7,
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 2
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 1
+          }
+        },
+        "alwaysForward": {
+          "yearPalace": 8,
+          "tigerStart": "戊寅",
+          "first": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "second": [
+            8,
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            1
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 1
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 1
+          }
+        },
+        "noReseed": {
+          "yearPalace": 5,
+          "tigerStart": "戊寅",
+          "first": [
+            2,
+            1,
+            9,
+            8,
+            7,
+            6,
+            5
+          ],
+          "second": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4
+          ],
+          "firstScore": {
+            "n": 7,
+            "match": 7
+          },
+          "secondScore": {
+            "n": 12,
+            "match": 0
+          }
+        }
+      }
+    }
+  ],
+  "scores": {
+    "reversePalace": {
+      "all": {
+        "n": 76,
+        "match": 76
+      },
+      "development": {
+        "n": 39,
+        "match": 39
+      },
+      "additional": {
+        "n": 37,
+        "match": 37
+      },
+      "summer": {
+        "n": 39,
+        "match": 39
+      }
+    },
+    "reverseLabels": {
+      "all": {
+        "n": 76,
+        "match": 39
+      },
+      "development": {
+        "n": 39,
+        "match": 20
+      },
+      "additional": {
+        "n": 37,
+        "match": 19
+      },
+      "summer": {
+        "n": 39,
+        "match": 2
+      }
+    },
+    "reverseBoth": {
+      "all": {
+        "n": 76,
+        "match": 43
+      },
+      "development": {
+        "n": 39,
+        "match": 22
+      },
+      "additional": {
+        "n": 37,
+        "match": 21
+      },
+      "summer": {
+        "n": 39,
+        "match": 6
+      }
+    },
+    "alwaysForward": {
+      "all": {
+        "n": 76,
+        "match": 42
+      },
+      "development": {
+        "n": 39,
+        "match": 22
+      },
+      "additional": {
+        "n": 37,
+        "match": 20
+      },
+      "summer": {
+        "n": 39,
+        "match": 5
+      }
+    },
+    "noReseed": {
+      "all": {
+        "n": 76,
+        "match": 28
+      },
+      "development": {
+        "n": 39,
+        "match": 15
+      },
+      "additional": {
+        "n": 37,
+        "match": 13
+      },
+      "summer": {
+        "n": 39,
+        "match": 15
+      }
+    }
+  },
+  "reflection": {
+    "year": 240,
+    "month": 2880,
+    "yearTotal": 240,
+    "monthTotal": 2880
+  }
+}
