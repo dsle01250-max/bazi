@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const src=JSON.parse(fs.readFileSync(new URL('../原始结果/IR097_daji_lodges.json',import.meta.url),'utf8'));
+const L='昴畢觜參井鬼柳星張翼軫角亢氐房心尾箕斗牛女虛危室壁奎婁胃',R=L.replace('牛',''),mod=(x,n)=>(x%n+n)%n;
+const anchors='翼角氐心箕女室婁昴觜鬼星',upper9='畢參鬼星翼角氐心箕牛虛室',upper15='星翼角氐心箕牛虛室奎胃畢';
+const offsets=Array.from({length:12},(_,k)=>({offset:k,matches:Array.from(anchors,(a,i)=>src.textRows[mod(i+k,12)+1][1].split(' ').at(-1)===a).filter(Boolean).length}));
+const rows=Array.from(anchors,(a,i)=>{const m=i+1,daji=mod(i-1,12)+1,w=src.textRows[daji][1].split(' '),b=src.textRows[daji][0].split(' '),pred=Array.from({length:15},(_,j)=>R[mod(R.indexOf(a)+j-14,27)]);return {m,daji,anchor:a,white15:w[14],white9:w[8],black9:b[8],lower9:pred[8],upper9:upper9[i],upper15:upper15[i],sameNumberWhite9:src.textRows[m][1].split(' ')[8],sameNumberBlack9:src.textRows[m][0].split(' ')[8],exact15:w.filter((x,j)=>x===pred[j]).length,normalized15:w.filter((x,j)=>x.replace('牛','')===pred[j]).length,dayRows:w.map((x,j)=>({day:j+1,observed:x,pred:pred[j]}))}});
+const sum=(rs,k)=>rs.reduce((s,r)=>s+r[k],0),strict=rows.filter(r=>r.daji!==8);
+const out={offsets,rows,whiteExact:sum(rows,'exact15'),whiteNormalized:sum(rows,'normalized15'),explicitWhiteExact:sum(strict,'exact15'),explicitWhiteNormalized:sum(strict,'normalized15'),case930:{...rows[8],manuscriptMoon:'翼',manuscriptDayLodge:'房',modernElongationJulian:294.8749825684261-194.6875403437467,modernElongationGregorian:232.66787152248827-189.70560075654808}};
+if(offsets[11].matches!==12||out.case930.white9!=='危'||out.case930.lower9!=='危'||out.case930.sameNumberBlack9!=='翼')throw Error('anchor mismatch');
+console.log(JSON.stringify(out,null,2));
