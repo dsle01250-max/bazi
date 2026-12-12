@@ -1,0 +1,623 @@
+{
+  "scope": "text reconstruction, same-work explanations are not independent prediction; Jie Ding printed variant is a separate work",
+  "rows": [
+    {
+      "m": "子",
+      "input": "水",
+      "observed": "水",
+      "role": "本",
+      "canonical": "水",
+      "jieDingVariant": "水"
+    },
+    {
+      "m": "癸",
+      "input": "水",
+      "observed": "木",
+      "role": "子",
+      "canonical": "木",
+      "jieDingVariant": "木"
+    },
+    {
+      "m": "丑",
+      "input": "土",
+      "observed": "土",
+      "role": "本",
+      "canonical": "土",
+      "jieDingVariant": "土"
+    },
+    {
+      "m": "艮",
+      "input": "土",
+      "observed": "木",
+      "role": "官",
+      "canonical": "木",
+      "jieDingVariant": "木"
+    },
+    {
+      "m": "寅",
+      "input": "木",
+      "observed": "水",
+      "role": "父",
+      "canonical": "水",
+      "jieDingVariant": "水"
+    },
+    {
+      "m": "甲",
+      "input": "木",
+      "observed": "木",
+      "role": "本",
+      "canonical": "木",
+      "jieDingVariant": "木"
+    },
+    {
+      "m": "卯",
+      "input": "木",
+      "observed": "金",
+      "role": "官",
+      "canonical": "金",
+      "jieDingVariant": "金"
+    },
+    {
+      "m": "乙",
+      "input": "木",
+      "observed": "火",
+      "role": "子",
+      "canonical": "火",
+      "jieDingVariant": "火"
+    },
+    {
+      "m": "辰",
+      "input": "土",
+      "observed": "水",
+      "role": "财",
+      "canonical": "水",
+      "jieDingVariant": "水"
+    },
+    {
+      "m": "巽",
+      "input": "木",
+      "observed": "水",
+      "role": "父",
+      "canonical": "水",
+      "jieDingVariant": "水"
+    },
+    {
+      "m": "巳",
+      "input": "火",
+      "observed": "水",
+      "role": "官",
+      "canonical": "水",
+      "jieDingVariant": "水"
+    },
+    {
+      "m": "丙",
+      "input": "火",
+      "observed": "火",
+      "role": "本",
+      "canonical": "火",
+      "jieDingVariant": "火"
+    },
+    {
+      "m": "午",
+      "input": "火",
+      "observed": "金",
+      "role": "官",
+      "canonical": "水",
+      "jieDingVariant": "金"
+    },
+    {
+      "m": "丁",
+      "input": "火",
+      "observed": "火",
+      "role": "本",
+      "canonical": "火",
+      "jieDingVariant": "火"
+    },
+    {
+      "m": "未",
+      "input": "土",
+      "observed": "土",
+      "role": "本",
+      "canonical": "土",
+      "jieDingVariant": "土"
+    },
+    {
+      "m": "坤",
+      "input": "土",
+      "observed": "金",
+      "role": "子",
+      "canonical": "金",
+      "jieDingVariant": "金"
+    },
+    {
+      "m": "申",
+      "input": "金",
+      "observed": "水",
+      "role": "子",
+      "canonical": "水",
+      "jieDingVariant": "水"
+    },
+    {
+      "m": "庚",
+      "input": "金",
+      "observed": "土",
+      "role": "母",
+      "canonical": "土",
+      "jieDingVariant": "土"
+    },
+    {
+      "m": "酉",
+      "input": "金",
+      "observed": "火",
+      "role": "官",
+      "canonical": "火",
+      "jieDingVariant": "火"
+    },
+    {
+      "m": "辛",
+      "input": "金",
+      "observed": "水",
+      "role": "子",
+      "canonical": "水",
+      "jieDingVariant": "水"
+    },
+    {
+      "m": "戌",
+      "input": "土",
+      "observed": "土",
+      "role": "本",
+      "canonical": "土",
+      "jieDingVariant": "土"
+    },
+    {
+      "m": "乾",
+      "input": "金",
+      "observed": "金",
+      "role": "本",
+      "canonical": "金",
+      "jieDingVariant": "金"
+    },
+    {
+      "m": "亥",
+      "input": "水",
+      "observed": "木",
+      "role": "子",
+      "canonical": "木",
+      "jieDingVariant": "木"
+    },
+    {
+      "m": "壬",
+      "input": "水",
+      "observed": "水",
+      "role": "本",
+      "canonical": "水",
+      "jieDingVariant": "水"
+    }
+  ],
+  "staticCounts": {
+    "木": 5,
+    "火": 4,
+    "土": 6,
+    "金": 5,
+    "水": 4
+  },
+  "targetCounts": {
+    "木": 4,
+    "火": 4,
+    "土": 4,
+    "金": 4,
+    "水": 8
+  },
+  "roleCounts": {
+    "本": 9,
+    "子": 6,
+    "父": 2,
+    "母": 1,
+    "官": 5,
+    "财": 1
+  },
+  "canonical": 23,
+  "crossWorkVariant": 24,
+  "errors": [
+    {
+      "m": "午",
+      "input": "火",
+      "observed": "金",
+      "role": "官",
+      "canonical": "水",
+      "jieDingVariant": "金"
+    }
+  ],
+  "bounds": {
+    "fixedElementWater": {
+      "keys": 5,
+      "maximum": 11,
+      "groups": {
+        "水水": {
+          "水": 2,
+          "木": 2
+        },
+        "土水": {
+          "土": 3,
+          "木": 1,
+          "水": 1,
+          "金": 1
+        },
+        "木水": {
+          "水": 2,
+          "木": 1,
+          "金": 1,
+          "火": 1
+        },
+        "火水": {
+          "水": 1,
+          "火": 2,
+          "金": 1
+        },
+        "金水": {
+          "水": 2,
+          "土": 1,
+          "火": 1,
+          "金": 1
+        }
+      }
+    },
+    "elementAndNeighbors": {
+      "keys": 20,
+      "maximum": 21,
+      "groups": {
+        "水水水": {
+          "水": 2
+        },
+        "水水土": {
+          "木": 1
+        },
+        "水土土": {
+          "土": 1
+        },
+        "土土木": {
+          "木": 1
+        },
+        "土木木": {
+          "水": 1
+        },
+        "木木木": {
+          "木": 1,
+          "金": 1
+        },
+        "木木土": {
+          "火": 1
+        },
+        "木土木": {
+          "水": 1
+        },
+        "土木火": {
+          "水": 1
+        },
+        "木火火": {
+          "水": 1
+        },
+        "火火火": {
+          "火": 1,
+          "金": 1
+        },
+        "火火土": {
+          "火": 1
+        },
+        "火土土": {
+          "土": 1
+        },
+        "土土金": {
+          "金": 1
+        },
+        "土金金": {
+          "水": 1
+        },
+        "金金金": {
+          "土": 1,
+          "火": 1
+        },
+        "金金土": {
+          "水": 1
+        },
+        "金土金": {
+          "土": 1
+        },
+        "土金水": {
+          "金": 1
+        },
+        "金水水": {
+          "木": 1
+        }
+      }
+    }
+  },
+  "partial": {
+    "rows": [
+      {
+        "m": "丑",
+        "rule": "four storage sites",
+        "condition": "金",
+        "prediction": "土",
+        "observed": "土",
+        "match": true
+      },
+      {
+        "m": "辰",
+        "rule": "four storage sites",
+        "condition": "水",
+        "prediction": "水",
+        "observed": "水",
+        "match": true
+      },
+      {
+        "m": "未",
+        "rule": "four storage sites",
+        "condition": "木",
+        "prediction": "土",
+        "observed": "土",
+        "match": true
+      },
+      {
+        "m": "戌",
+        "rule": "four storage sites",
+        "condition": "火",
+        "prediction": "土",
+        "observed": "土",
+        "match": true
+      },
+      {
+        "m": "乙",
+        "rule": "same tomb pair; generating relation only",
+        "mate": "丙",
+        "tomb": "戌",
+        "prediction": "火",
+        "observed": "火",
+        "match": true
+      },
+      {
+        "m": "丁",
+        "rule": "same tomb pair; generating relation only",
+        "mate": "庚",
+        "tomb": "丑",
+        "prediction": "火",
+        "observed": "火",
+        "match": true
+      },
+      {
+        "m": "辛",
+        "rule": "same tomb pair; generating relation only",
+        "mate": "壬",
+        "tomb": "辰",
+        "prediction": "水",
+        "observed": "水",
+        "match": true
+      },
+      {
+        "m": "癸",
+        "rule": "same tomb pair; generating relation only",
+        "mate": "甲",
+        "tomb": "未",
+        "prediction": "木",
+        "observed": "木",
+        "match": true
+      },
+      {
+        "m": "甲",
+        "rule": "birth host supports or controls",
+        "host": "水",
+        "at": "亥",
+        "prediction": "木",
+        "observed": "木",
+        "match": true
+      },
+      {
+        "m": "丙",
+        "rule": "birth host supports or controls",
+        "host": "木",
+        "at": "寅",
+        "prediction": "火",
+        "observed": "火",
+        "match": true
+      },
+      {
+        "m": "庚",
+        "rule": "birth host supports or controls",
+        "host": "火",
+        "at": "巳",
+        "prediction": "土",
+        "observed": "土",
+        "match": true
+      },
+      {
+        "m": "壬",
+        "rule": "birth host supports or controls",
+        "host": "金",
+        "at": "申",
+        "prediction": "水",
+        "observed": "水",
+        "match": true
+      },
+      {
+        "m": "寅",
+        "rule": "four birth sites under water; excess water becomes child",
+        "prediction": "水",
+        "observed": "水",
+        "match": true
+      },
+      {
+        "m": "申",
+        "rule": "four birth sites under water; excess water becomes child",
+        "prediction": "水",
+        "observed": "水",
+        "match": true
+      },
+      {
+        "m": "巳",
+        "rule": "four birth sites under water; excess water becomes child",
+        "prediction": "水",
+        "observed": "水",
+        "match": true
+      },
+      {
+        "m": "亥",
+        "rule": "four birth sites under water; excess water becomes child",
+        "prediction": "木",
+        "observed": "木",
+        "match": true
+      }
+    ],
+    "match": 16,
+    "uncovered": [
+      "子",
+      "艮",
+      "卯",
+      "巽",
+      "午",
+      "坤",
+      "酉",
+      "乾"
+    ]
+  },
+  "downstream": {
+    "xuanIn": {
+      "match": 24,
+      "falsePositive": [],
+      "falseNegative": [],
+      "positive": [
+        "子",
+        "癸",
+        "艮",
+        "寅",
+        "甲",
+        "辰",
+        "巽",
+        "巳",
+        "申",
+        "辛",
+        "亥",
+        "壬"
+      ]
+    },
+    "staticIn": {
+      "match": 17,
+      "falsePositive": [
+        "卯",
+        "乙"
+      ],
+      "falseNegative": [
+        "艮",
+        "辰",
+        "巳",
+        "申",
+        "辛"
+      ],
+      "positive": [
+        "子",
+        "癸",
+        "寅",
+        "甲",
+        "卯",
+        "乙",
+        "巽",
+        "亥",
+        "壬"
+      ]
+    },
+    "xuanOut": {
+      "match": 4,
+      "falsePositive": [
+        "丑",
+        "卯",
+        "午",
+        "未",
+        "坤",
+        "庚",
+        "戌",
+        "乾"
+      ],
+      "falseNegative": [
+        "子",
+        "癸",
+        "艮",
+        "寅",
+        "甲",
+        "辰",
+        "巽",
+        "巳",
+        "申",
+        "辛",
+        "亥",
+        "壬"
+      ],
+      "positive": [
+        "丑",
+        "卯",
+        "午",
+        "未",
+        "坤",
+        "庚",
+        "戌",
+        "乾"
+      ]
+    },
+    "symmetric": {
+      "match": 16,
+      "falsePositive": [
+        "丑",
+        "卯",
+        "午",
+        "未",
+        "坤",
+        "庚",
+        "戌",
+        "乾"
+      ],
+      "falseNegative": [],
+      "positive": [
+        "子",
+        "癸",
+        "丑",
+        "艮",
+        "寅",
+        "甲",
+        "卯",
+        "辰",
+        "巽",
+        "巳",
+        "午",
+        "未",
+        "坤",
+        "申",
+        "庚",
+        "辛",
+        "戌",
+        "乾",
+        "亥",
+        "壬"
+      ]
+    },
+    "canonicalRoleIn": {
+      "match": 23,
+      "falsePositive": [
+        "午"
+      ],
+      "falseNegative": [],
+      "positive": [
+        "子",
+        "癸",
+        "艮",
+        "寅",
+        "甲",
+        "辰",
+        "巽",
+        "巳",
+        "午",
+        "申",
+        "辛",
+        "亥",
+        "壬"
+      ]
+    }
+  }
+}
