@@ -1,0 +1,248 @@
+{
+  "units": "1/60000 local day; integer part is JDN date label, not UT JD",
+  "records": [
+    {
+      "year": 1164,
+      "rain": 2146254,
+      "winter": 2146558,
+      "source": "NAOJ 1164 table",
+      "scope": "calibration rain; winter consistency"
+    },
+    {
+      "year": 1240,
+      "rain": 2174012,
+      "winter": 2174317,
+      "source": "NAOJ 1240 table",
+      "scope": "external date-level holdout, not original manuscript"
+    }
+  ],
+  "tests": [
+    {
+      "name": "counterZero",
+      "epochLocalDay": "1962168.000000000",
+      "rows": [
+        {
+          "year": 1164,
+          "event": "rain",
+          "predictedLocalDay": "2146251.480000000",
+          "observedDay": 2146254,
+          "predictedLabel": "甲辰",
+          "observedLabel": "丁未",
+          "residualCivilDays": -3
+        },
+        {
+          "year": 1164,
+          "event": "winter",
+          "predictedLocalDay": "2146555.850833334",
+          "observedDay": 2146558,
+          "predictedLabel": "戊申",
+          "observedLabel": "辛亥",
+          "residualCivilDays": -3
+        },
+        {
+          "year": 1240,
+          "event": "rain",
+          "predictedLocalDay": "2174010.100000000",
+          "observedDay": 2174012,
+          "predictedLabel": "癸未",
+          "observedLabel": "乙酉",
+          "residualCivilDays": -2
+        },
+        {
+          "year": 1240,
+          "event": "winter",
+          "predictedLocalDay": "2174314.470833333",
+          "observedDay": 2174317,
+          "predictedLabel": "丁亥",
+          "observedLabel": "庚寅",
+          "residualCivilDays": -3
+        }
+      ],
+      "holdout1240": 0
+    },
+    {
+      "name": "lunarFirst",
+      "epochLocalDay": "1962169.000000000",
+      "rows": [
+        {
+          "year": 1164,
+          "event": "rain",
+          "predictedLocalDay": "2146252.480000000",
+          "observedDay": 2146254,
+          "predictedLabel": "乙巳",
+          "observedLabel": "丁未",
+          "residualCivilDays": -2
+        },
+        {
+          "year": 1164,
+          "event": "winter",
+          "predictedLocalDay": "2146556.850833334",
+          "observedDay": 2146558,
+          "predictedLabel": "己酉",
+          "observedLabel": "辛亥",
+          "residualCivilDays": -2
+        },
+        {
+          "year": 1240,
+          "event": "rain",
+          "predictedLocalDay": "2174011.100000000",
+          "observedDay": 2174012,
+          "predictedLabel": "甲申",
+          "observedLabel": "乙酉",
+          "residualCivilDays": -1
+        },
+        {
+          "year": 1240,
+          "event": "winter",
+          "predictedLocalDay": "2174315.470833333",
+          "observedDay": 2174317,
+          "predictedLabel": "戊子",
+          "observedLabel": "庚寅",
+          "residualCivilDays": -2
+        }
+      ],
+      "holdout1240": 0
+    },
+    {
+      "name": "nominalRain",
+      "epochLocalDay": "1962171.000000000",
+      "rows": [
+        {
+          "year": 1164,
+          "event": "rain",
+          "predictedLocalDay": "2146254.480000000",
+          "observedDay": 2146254,
+          "predictedLabel": "丁未",
+          "observedLabel": "丁未",
+          "residualCivilDays": 0
+        },
+        {
+          "year": 1164,
+          "event": "winter",
+          "predictedLocalDay": "2146558.850833334",
+          "observedDay": 2146558,
+          "predictedLabel": "辛亥",
+          "observedLabel": "辛亥",
+          "residualCivilDays": 0
+        },
+        {
+          "year": 1240,
+          "event": "rain",
+          "predictedLocalDay": "2174013.100000000",
+          "observedDay": 2174012,
+          "predictedLabel": "丙戌",
+          "observedLabel": "乙酉",
+          "residualCivilDays": 1
+        },
+        {
+          "year": 1240,
+          "event": "winter",
+          "predictedLocalDay": "2174317.470833333",
+          "observedDay": 2174317,
+          "predictedLabel": "庚寅",
+          "observedLabel": "庚寅",
+          "residualCivilDays": 0
+        }
+      ],
+      "holdout1240": 1
+    },
+    {
+      "name": "solarRaw",
+      "epochLocalDay": "1962170.851500000",
+      "rows": [
+        {
+          "year": 1164,
+          "event": "rain",
+          "predictedLocalDay": "2146254.331500000",
+          "observedDay": 2146254,
+          "predictedLabel": "丁未",
+          "observedLabel": "丁未",
+          "residualCivilDays": 0
+        },
+        {
+          "year": 1164,
+          "event": "winter",
+          "predictedLocalDay": "2146558.702333333",
+          "observedDay": 2146558,
+          "predictedLabel": "辛亥",
+          "observedLabel": "辛亥",
+          "residualCivilDays": 0
+        },
+        {
+          "year": 1240,
+          "event": "rain",
+          "predictedLocalDay": "2174012.951500000",
+          "observedDay": 2174012,
+          "predictedLabel": "乙酉",
+          "observedLabel": "乙酉",
+          "residualCivilDays": 0
+        },
+        {
+          "year": 1240,
+          "event": "winter",
+          "predictedLocalDay": "2174317.322333334",
+          "observedDay": 2174317,
+          "predictedLabel": "庚寅",
+          "observedLabel": "庚寅",
+          "residualCivilDays": 0
+        }
+      ],
+      "holdout1240": 2
+    },
+    {
+      "name": "solarEmended",
+      "epochLocalDay": "1962170.853500000",
+      "rows": [
+        {
+          "year": 1164,
+          "event": "rain",
+          "predictedLocalDay": "2146254.333500000",
+          "observedDay": 2146254,
+          "predictedLabel": "丁未",
+          "observedLabel": "丁未",
+          "residualCivilDays": 0
+        },
+        {
+          "year": 1164,
+          "event": "winter",
+          "predictedLocalDay": "2146558.704333333",
+          "observedDay": 2146558,
+          "predictedLabel": "辛亥",
+          "observedLabel": "辛亥",
+          "residualCivilDays": 0
+        },
+        {
+          "year": 1240,
+          "event": "rain",
+          "predictedLocalDay": "2174012.953500000",
+          "observedDay": 2174012,
+          "predictedLabel": "乙酉",
+          "observedLabel": "乙酉",
+          "residualCivilDays": 0
+        },
+        {
+          "year": 1240,
+          "event": "winter",
+          "predictedLocalDay": "2174317.324333333",
+          "observedDay": 2174317,
+          "predictedLabel": "庚寅",
+          "observedLabel": "庚寅",
+          "residualCivilDays": 0
+        }
+      ],
+      "holdout1240": 2
+    }
+  ],
+  "delta": {
+    "solarEmendedVsCounterZeroDays": 2.8535,
+    "solarRawVsCounterZeroDays": 2.8515,
+    "emendmentMinutes": 2.88
+  },
+  "p4071": {
+    "birth": 2061016,
+    "reportedCount": 22073,
+    "spanEpochChoiceDays": 3,
+    "impliedZero": 2038943,
+    "scope": "reuse IR078 failure magnitude; no fit or new origin proposed"
+  }
+}
