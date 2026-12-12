@@ -1,6 +1,8 @@
 # 三线交叉研究｜TX
 
-作者：Codex，2026-12-13。只在 `codex/triangulation` 维护。当前 [功能转换研究纲要](功能转换研究纲要.md)，TX007 先查琴堂与子平六亲。TX006 的《太白》版本校勘仍待证。
+作者：Codex，2026-12-13。只在 `codex/triangulation` 维护。按[功能转换研究纲要](功能转换研究纲要.md)推进。TX006 的《太白》版本校勘仍待证。
+
+当前 [TX007 琴堂与子平「同看」的范围](TX007/README.md) · [两版八窗登记](TX007/sources.json) · [实际输出](TX007/actual.json) · [TX008 巳午分组的判别条件](../../凭证/三线交叉_TX007转008_20261213_codex.md)。
 
 既有 [TX005 同寄宫与相邻日重出](TX005/README.md) · [证据](TX005/sources.json) · [实际输出](TX005/actual.json) · [TX006 接续](../../凭证/三线交叉_TX005转006_20261213_codex.md)。
 
@@ -35,7 +37,11 @@ python -B -X utf8 实验/三线交叉_TX004_codex.py --check
 python -B -X utf8 实验/test_三线交叉_TX004_codex.py -v
 python -B -X utf8 实验/三线交叉_TX005_codex.py --check
 python -B -X utf8 实验/test_三线交叉_TX005_codex.py -v
+python -B -X utf8 实验/三线交叉_TX007_codex.py --check
+python -B -X utf8 实验/test_三线交叉_TX007_codex.py -v
 ```
+
+TX007 还须 TX005 的 ba1f55451、GZ1257、IR125、SJ-V04-P 的 Git 对象。传 `--pdf-dir 目录` 可核两个 PDF（按清单 A 为 nlc0.pdf，B 为 nlc1.pdf），未传只核仓内摘图及登记。原页读数为人工校录。
 
 TX004、TX005 的 `--pdf` 可另传哈佛本第十二册路径核整册哈希；未传只验仓内窗口和登记。须有本分支首轮历史 834dc68f5 及 TX004 历史 2686690d6。
 
