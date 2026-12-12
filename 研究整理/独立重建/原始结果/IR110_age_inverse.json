@@ -1,0 +1,192 @@
+{
+  "scope": "Yuan four dated instructional cases, not ancient historical observations; HKO dates; source hours, not independently verified ancient/modern solar term times; nearest-year rule conditional",
+  "rows": [
+    {
+      "id": "阳男",
+      "birth": "1912-02-26",
+      "bh": 8,
+      "term": "1912-03-06",
+      "th": 6,
+      "observed": "1915-02-12",
+      "literalYear": 3,
+      "literalDeficit": 10,
+      "termSource": "source 惊蛰 卯时",
+      "gapHours": 214,
+      "normalizedDays": 1070,
+      "nearestYear": 3,
+      "residualDays": -10,
+      "lunarAnniversary": "1915-02-22",
+      "actualElapsed": 1082,
+      "predictions": {
+        "fixed360": {
+          "date": "1915-01-31",
+          "residual": -12
+        },
+        "meanSolar": {
+          "date": "1915-02-15",
+          "residual": 3
+        },
+        "GregorianAnniversary": {
+          "date": "1915-02-16",
+          "residual": 4
+        },
+        "lunarNearestAnniversary": {
+          "date": "1915-02-12",
+          "residual": 0
+        },
+        "lunarLiteralDeficit": {
+          "date": "1915-02-12",
+          "residual": 0
+        }
+      }
+    },
+    {
+      "id": "阴女",
+      "birth": "1913-02-04",
+      "bh": 20,
+      "term": "1913-03-06",
+      "th": 12,
+      "observed": "1923-01-05",
+      "literalYear": 10,
+      "literalDeficit": 40,
+      "termSource": "source 惊蛰 午时",
+      "gapHours": 712,
+      "normalizedDays": 3560,
+      "nearestYear": 10,
+      "residualDays": -40,
+      "lunarAnniversary": "1923-02-14",
+      "actualElapsed": 3622,
+      "predictions": {
+        "fixed360": {
+          "date": "1922-11-04",
+          "residual": -62
+        },
+        "meanSolar": {
+          "date": "1922-12-26",
+          "residual": -10
+        },
+        "GregorianAnniversary": {
+          "date": "1922-12-26",
+          "residual": -10
+        },
+        "lunarNearestAnniversary": {
+          "date": "1923-01-05",
+          "residual": 0
+        },
+        "lunarLiteralDeficit": {
+          "date": "1923-01-05",
+          "residual": 0
+        }
+      }
+    },
+    {
+      "id": "阴男",
+      "birth": "1913-02-04",
+      "bh": 20,
+      "term": "1913-02-04",
+      "th": 18,
+      "observed": "1913-02-14",
+      "literalYear": 1,
+      "literalDeficit": 350,
+      "termSource": "source 立春 酉时",
+      "gapHours": 2,
+      "normalizedDays": 10,
+      "nearestYear": 0,
+      "residualDays": 10,
+      "lunarAnniversary": "1913-02-04",
+      "actualElapsed": 10,
+      "predictions": {
+        "fixed360": {
+          "date": "1913-02-14",
+          "residual": 0
+        },
+        "meanSolar": {
+          "date": "1913-02-14",
+          "residual": 0
+        },
+        "GregorianAnniversary": {
+          "date": "1913-02-14",
+          "residual": 0
+        },
+        "lunarNearestAnniversary": {
+          "date": "1913-02-14",
+          "residual": 0
+        },
+        "lunarLiteralDeficit": {
+          "date": "1913-02-08",
+          "residual": -6
+        }
+      }
+    },
+    {
+      "id": "阳女",
+      "birth": "1912-02-26",
+      "bh": 8,
+      "term": "1912-02-05",
+      "th": 12,
+      "observed": "1919-01-20",
+      "literalYear": 7,
+      "literalDeficit": 20,
+      "termSource": "source 立春 午时",
+      "gapHours": 500,
+      "normalizedDays": 2500,
+      "nearestYear": 7,
+      "residualDays": -20,
+      "lunarAnniversary": "1919-02-09",
+      "actualElapsed": 2520,
+      "predictions": {
+        "fixed360": {
+          "date": "1918-12-31",
+          "residual": -20
+        },
+        "meanSolar": {
+          "date": "1919-02-05",
+          "residual": 16
+        },
+        "GregorianAnniversary": {
+          "date": "1919-02-06",
+          "residual": 17
+        },
+        "lunarNearestAnniversary": {
+          "date": "1919-01-20",
+          "residual": 0
+        },
+        "lunarLiteralDeficit": {
+          "date": "1919-01-20",
+          "residual": 0
+        }
+      }
+    }
+  ],
+  "counts": {
+    "fixed360": 1,
+    "meanSolar": 1,
+    "GregorianAnniversary": 1,
+    "lunarNearestAnniversary": 4,
+    "lunarLiteralDeficit": 3
+  },
+  "synthetic": {
+    "first12": {
+      "n": 1848,
+      "exact": 1848
+    },
+    "all13": {
+      "n": 1716,
+      "exact": 924,
+      "offsets": {
+        "0": 924,
+        "1": 792
+      }
+    }
+  },
+  "leap": {
+    "year": 1914,
+    "first": "1914-01-26",
+    "twelfthMonthStart": "1915-01-15",
+    "nextYear": "1915-02-14",
+    "first12Months": 354,
+    "fullYear": 384,
+    "plusSix": "1915-01-21",
+    "elapsedWithCorrection": 360
+  }
+}
