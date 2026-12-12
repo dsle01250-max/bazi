@@ -22,7 +22,8 @@ def flower(g,day):
 
 # Annual source examples; 巽 and 乙 use explicitly stated seat, not generated seats.
 annual=[('宗鏡乾寅',seat('亥','寅'),6,'庚'),('筮篋乾丑',seat('亥','丑'),6,'乙'),
-        ('陳氏巽丑初爻',4,1,'乙'),('陳氏巽丑上爻',4,6,'庚'),('陳氏乙山寅年',4,1,'乙'),('三台艮巳',3,6,'乙'),('三台巳山巳年',2,6,'丙')]
+        ('陳氏巽丑初爻',4,1,'乙'),('陳氏巽丑上爻',4,6,'庚'),
+        ('陳氏乙山寅年',4,1,'乙'),('三台艮巳',3,6,'乙'),('三台巳山巳年',2,6,'丙')]
 annual_rows=[dict(example=n,seat=a,target=t,text=v,reverse=gold(a,t),forward=gold(a,t,1)) for n,a,t,v in annual]
 assert all(r['reverse']==r['text'] for r in annual_rows)
 # Chen's six 5-day windows explicitly enumerated. Two full rows are development, not blind tests.
