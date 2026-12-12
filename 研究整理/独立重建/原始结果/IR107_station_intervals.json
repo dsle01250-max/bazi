@@ -1,0 +1,50 @@
+{
+  "version": "2.10.03",
+  "scope": "editorial X37 labels, conditional local noon UT+7; stage duration comparison, not native ephemeris",
+  "rows": [
+    {
+      "planet": "木",
+      "span_days": 28,
+      "root_offset_days": 6.829641,
+      "root_before_next_days": 21.170359,
+      "speed_start": 0.021348344,
+      "speed_end": -0.064140911,
+      "point_matches_day": 0,
+      "interval_contains_root": true,
+      "models": {
+        "Zhengyuan": {
+          "nominal_days": 26,
+          "residual_days": 2,
+          "root_in_nominal_window": true
+        },
+        "Xuanming": {
+          "nominal_days": 25,
+          "residual_days": 3,
+          "root_in_nominal_window": true
+        }
+      }
+    },
+    {
+      "planet": "土",
+      "span_days": 38,
+      "root_offset_days": 26.70517,
+      "root_before_next_days": 11.29483,
+      "speed_start": -0.04548613,
+      "speed_end": 0.019964453,
+      "point_matches_day": 0,
+      "interval_contains_root": true,
+      "models": {
+        "Zhengyuan": {
+          "nominal_days": 36,
+          "residual_days": 2,
+          "root_in_nominal_window": true
+        },
+        "Xuanming": {
+          "nominal_days": 36,
+          "residual_days": 2,
+          "root_in_nominal_window": true
+        }
+      }
+    }
+  ]
+}
