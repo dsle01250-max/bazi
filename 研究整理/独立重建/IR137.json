@@ -1,0 +1,243 @@
+{
+  "center_separate": 100,
+  "expanded_branch_sum": 530,
+  "named_example": {
+    "branches": "巳申申巳",
+    "sum": 140,
+    "weights": [
+      41,
+      29,
+      29,
+      41
+    ],
+    "zongjing_metal_prediction": 116
+  },
+  "negative_example": {
+    "branches": "巳寅",
+    "weights": [
+      41,
+      64
+    ]
+  },
+  "outer_sum": 360,
+  "scope": "direction lookup and arithmetic only; stage gating, textual variants, center and origins unresolved",
+  "sectors": [
+    [
+      "北",
+      "子",
+      81
+    ],
+    [
+      "東北",
+      "丑寅",
+      64
+    ],
+    [
+      "東",
+      "卯",
+      34
+    ],
+    [
+      "東南",
+      "辰巳",
+      41
+    ],
+    [
+      "南",
+      "午",
+      49
+    ],
+    [
+      "西南",
+      "未申",
+      29
+    ],
+    [
+      "西",
+      "酉",
+      26
+    ],
+    [
+      "西北",
+      "戌亥",
+      36
+    ]
+  ],
+  "tomb_half_diagnostic": [
+    {
+      "branch": "辰",
+      "full": 41,
+      "half_floor": 20,
+      "root": "水土",
+      "text": 20
+    },
+    {
+      "branch": "戌",
+      "full": 36,
+      "half_floor": 18,
+      "root": "火",
+      "text": 18
+    },
+    {
+      "branch": "丑",
+      "full": 64,
+      "half_floor": 32,
+      "root": "金",
+      "text": 32
+    },
+    {
+      "branch": "未",
+      "full": 29,
+      "half_floor": 14,
+      "root": "木",
+      "text": 29
+    }
+  ],
+  "wujia": {
+    "branches": "丑丑寅寅",
+    "sum": 256,
+    "weights": [
+      64,
+      64,
+      64,
+      64
+    ]
+  },
+  "zhouhou_40_variant": {
+    "exceptions": [
+      {
+        "branch": "辰",
+        "direction": 41,
+        "root": "水土",
+        "text": 20
+      },
+      {
+        "branch": "戌",
+        "direction": 36,
+        "root": "火",
+        "text": 18
+      },
+      {
+        "branch": "辰",
+        "direction": 41,
+        "root": "金",
+        "text": 40
+      },
+      {
+        "branch": "巳",
+        "direction": 41,
+        "root": "金",
+        "text": 40
+      },
+      {
+        "branch": "丑",
+        "direction": 64,
+        "root": "金",
+        "text": 32
+      }
+    ],
+    "matches": 23,
+    "n": 28
+  },
+  "zhouhou_41_variant": {
+    "exceptions": [
+      {
+        "branch": "辰",
+        "direction": 41,
+        "root": "水土",
+        "text": 20
+      },
+      {
+        "branch": "戌",
+        "direction": 36,
+        "root": "火",
+        "text": 18
+      },
+      {
+        "branch": "丑",
+        "direction": 64,
+        "root": "金",
+        "text": 32
+      }
+    ],
+    "matches": 25,
+    "n": 28
+  },
+  "zhouhou_negative_clear": {
+    "exceptions": [],
+    "matches": 17,
+    "n": 17
+  },
+  "zongjing": {
+    "exceptions": [
+      {
+        "branch": "亥",
+        "direction": 36,
+        "root": "木",
+        "text": 26
+      },
+      {
+        "branch": "戌",
+        "direction": 36,
+        "root": "火",
+        "text": 39
+      },
+      {
+        "branch": "子",
+        "direction": 81,
+        "root": "火",
+        "text": 36
+      },
+      {
+        "branch": "巳",
+        "direction": 41,
+        "root": "金",
+        "text": 29
+      },
+      {
+        "branch": "辰",
+        "direction": 41,
+        "root": "金",
+        "text": 29
+      }
+    ],
+    "matches": 30,
+    "n": 35
+  },
+  "zongjing_without_duplicate_earth": {
+    "exceptions": [
+      {
+        "branch": "亥",
+        "direction": 36,
+        "root": "木",
+        "text": 26
+      },
+      {
+        "branch": "戌",
+        "direction": 36,
+        "root": "火",
+        "text": 39
+      },
+      {
+        "branch": "子",
+        "direction": 81,
+        "root": "火",
+        "text": 36
+      },
+      {
+        "branch": "巳",
+        "direction": 41,
+        "root": "金",
+        "text": 29
+      },
+      {
+        "branch": "辰",
+        "direction": 41,
+        "root": "金",
+        "text": 29
+      }
+    ],
+    "matches": 23,
+    "n": 28
+  }
+}
