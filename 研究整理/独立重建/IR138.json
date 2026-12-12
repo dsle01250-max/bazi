@@ -1,0 +1,270 @@
+{
+  "lodge_intersections": {
+    "土": {
+      "木": 3,
+      "水": 0,
+      "火": 1,
+      "金": 0
+    },
+    "木": {
+      "木": 0,
+      "水": 2,
+      "火": 2,
+      "金": 0
+    },
+    "水": {
+      "木": 0,
+      "水": 0,
+      "火": 2,
+      "金": 2
+    },
+    "火": {
+      "木": 0,
+      "水": 3,
+      "火": 0,
+      "金": 1
+    },
+    "金": {
+      "木": 2,
+      "水": 0,
+      "火": 0,
+      "金": 2
+    }
+  },
+  "prior_weight_check": {
+    "permutations_preserving_sum": 40320,
+    "sum": 360
+  },
+  "same_element_lodge_denominator": 16,
+  "same_element_lodge_overlap": 2,
+  "scope": "conditional textual reconstruction; no historical transmission or empirical efficacy claim",
+  "scores": {
+    "element_forward": {
+      "exact": 3,
+      "subset": 5
+    },
+    "yin_yang": {
+      "exact": 7,
+      "subset": 9
+    }
+  },
+  "stem_rows": [
+    {
+      "element_forward": {
+        "exact": false,
+        "extra": "",
+        "missing": "未",
+        "prediction": "亥卯未",
+        "subset": true
+      },
+      "observed": "亥卯",
+      "stem": "甲",
+      "yin_yang": {
+        "exact": false,
+        "extra": "",
+        "missing": "未",
+        "prediction": "亥卯未",
+        "subset": true
+      }
+    },
+    {
+      "element_forward": {
+        "exact": false,
+        "extra": "午寅戌",
+        "missing": "亥卯未",
+        "prediction": "亥卯未",
+        "subset": false
+      },
+      "observed": "午寅戌",
+      "stem": "乙",
+      "yin_yang": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "午寅戌",
+        "subset": true
+      }
+    },
+    {
+      "element_forward": {
+        "exact": false,
+        "extra": "",
+        "missing": "午",
+        "prediction": "寅午戌",
+        "subset": true
+      },
+      "observed": "寅戌",
+      "stem": "丙",
+      "yin_yang": {
+        "exact": false,
+        "extra": "",
+        "missing": "午",
+        "prediction": "寅午戌",
+        "subset": true
+      }
+    },
+    {
+      "element_forward": {
+        "exact": false,
+        "extra": "酉巳丑",
+        "missing": "寅午戌",
+        "prediction": "寅午戌",
+        "subset": false
+      },
+      "observed": "酉巳丑",
+      "stem": "丁",
+      "yin_yang": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "酉巳丑",
+        "subset": true
+      }
+    },
+    {
+      "element_forward": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "寅午戌",
+        "subset": true
+      },
+      "observed": "寅午戌",
+      "stem": "戊",
+      "yin_yang": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "寅午戌",
+        "subset": true
+      }
+    },
+    {
+      "element_forward": {
+        "exact": false,
+        "extra": "未巳",
+        "missing": "",
+        "prediction": "寅午戌",
+        "subset": false
+      },
+      "observed": "寅午戌未巳",
+      "stem": "己",
+      "yin_yang": {
+        "exact": false,
+        "extra": "寅午戌未",
+        "missing": "酉丑",
+        "prediction": "酉巳丑",
+        "subset": false
+      }
+    },
+    {
+      "element_forward": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "巳酉丑",
+        "subset": true
+      },
+      "observed": "巳酉丑",
+      "stem": "庚",
+      "yin_yang": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "巳酉丑",
+        "subset": true
+      }
+    },
+    {
+      "element_forward": {
+        "exact": false,
+        "extra": "申子辰",
+        "missing": "巳酉丑",
+        "prediction": "巳酉丑",
+        "subset": false
+      },
+      "observed": "申子辰",
+      "stem": "辛",
+      "yin_yang": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "子申辰",
+        "subset": true
+      }
+    },
+    {
+      "element_forward": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "申子辰",
+        "subset": true
+      },
+      "observed": "申子辰",
+      "stem": "壬",
+      "yin_yang": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "申子辰",
+        "subset": true
+      }
+    },
+    {
+      "element_forward": {
+        "exact": false,
+        "extra": "亥卯未",
+        "missing": "申子辰",
+        "prediction": "申子辰",
+        "subset": false
+      },
+      "observed": "亥卯未",
+      "stem": "癸",
+      "yin_yang": {
+        "exact": true,
+        "extra": "",
+        "missing": "",
+        "prediction": "卯亥未",
+        "subset": true
+      }
+    }
+  ],
+  "stem_union": {
+    "土": {
+      "exact": true,
+      "extra": "",
+      "missing": "",
+      "prediction": "甲己戊",
+      "subset": true
+    },
+    "木": {
+      "exact": true,
+      "extra": "",
+      "missing": "",
+      "prediction": "丁壬甲乙",
+      "subset": true
+    },
+    "水": {
+      "exact": true,
+      "extra": "",
+      "missing": "",
+      "prediction": "丙辛壬癸",
+      "subset": true
+    },
+    "火": {
+      "exact": true,
+      "extra": "",
+      "missing": "",
+      "prediction": "戊癸丙丁",
+      "subset": true
+    },
+    "金": {
+      "exact": true,
+      "extra": "",
+      "missing": "",
+      "prediction": "乙庚辛",
+      "subset": true
+    }
+  }
+}
