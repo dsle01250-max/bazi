@@ -1,0 +1,565 @@
+{
+  "scope": "electronic text only; day offsets not independently dated; no corrected yujing normalization",
+  "staticNormalization": "巳→己 in three contexts only, conditional",
+  "first": {
+    "rows": [
+      {
+        "branch": "寅",
+        "staticRaw": "甲丙戊",
+        "staticConditional": "甲丙戊",
+        "roles": [
+          "艮5",
+          "丙5",
+          "甲20"
+        ],
+        "days": 30,
+        "rawRoleSet": "丙甲艮",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 5
+      },
+      {
+        "branch": "卯",
+        "staticRaw": "乙",
+        "staticConditional": "乙",
+        "roles": [
+          "甲7",
+          "乙23"
+        ],
+        "days": 30,
+        "rawRoleSet": "乙甲",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 7
+      },
+      {
+        "branch": "辰",
+        "staticRaw": "乙癸戊",
+        "staticConditional": "乙癸戊",
+        "roles": [
+          "乙7",
+          "壬5",
+          "戊18"
+        ],
+        "days": 30,
+        "rawRoleSet": "乙壬戊",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 5
+      },
+      {
+        "branch": "巳",
+        "staticRaw": "丙戊庚",
+        "staticConditional": "丙戊庚",
+        "roles": [
+          "戊7",
+          "庚5",
+          "丙18"
+        ],
+        "days": 30,
+        "rawRoleSet": "丙庚戊",
+        "rawExact": true,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 0
+      },
+      {
+        "branch": "午",
+        "staticRaw": "丁巳",
+        "staticConditional": "丁己",
+        "roles": [
+          "丙7",
+          "丁23"
+        ],
+        "days": 30,
+        "rawRoleSet": "丁丙",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 0,
+        "elementMissing": "土",
+        "stemOutside": 7
+      },
+      {
+        "branch": "未",
+        "staticRaw": "乙丁巳",
+        "staticConditional": "乙丁己",
+        "roles": [
+          "丁7",
+          "甲5",
+          "己18"
+        ],
+        "days": 30,
+        "rawRoleSet": "丁己甲",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 5
+      },
+      {
+        "branch": "申",
+        "staticRaw": "庚壬",
+        "staticConditional": "庚壬",
+        "roles": [
+          "坤5",
+          "壬5",
+          "庚20"
+        ],
+        "days": 30,
+        "rawRoleSet": "坤壬庚",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 5,
+        "elementMissing": "",
+        "stemOutside": 5
+      },
+      {
+        "branch": "酉",
+        "staticRaw": "辛",
+        "staticConditional": "辛",
+        "roles": [
+          "庚7",
+          "辛23"
+        ],
+        "days": 30,
+        "rawRoleSet": "庚辛",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 7
+      },
+      {
+        "branch": "戌",
+        "staticRaw": "辛丁戊",
+        "staticConditional": "辛丁戊",
+        "roles": [
+          "辛7",
+          "丙5",
+          "戊18"
+        ],
+        "days": 30,
+        "rawRoleSet": "丙戊辛",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 5
+      },
+      {
+        "branch": "亥",
+        "staticRaw": "壬甲",
+        "staticConditional": "壬甲",
+        "roles": [
+          "戊5",
+          "甲5",
+          "壬20"
+        ],
+        "days": 30,
+        "rawRoleSet": "壬戊甲",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 5,
+        "elementMissing": "",
+        "stemOutside": 5
+      },
+      {
+        "branch": "子",
+        "staticRaw": "癸",
+        "staticConditional": "癸",
+        "roles": [
+          "壬7",
+          "癸23"
+        ],
+        "days": 30,
+        "rawRoleSet": "壬癸",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 7
+      },
+      {
+        "branch": "丑",
+        "staticRaw": "巳癸辛",
+        "staticConditional": "己癸辛",
+        "roles": [
+          "癸7",
+          "庚5",
+          "己18"
+        ],
+        "days": 30,
+        "rawRoleSet": "己庚癸",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 5
+      }
+    ],
+    "summary": {
+      "totalDays": 360,
+      "exactRawRoles": 1,
+      "exactElements": 9,
+      "outsideElementDays": 10,
+      "outsideRoleDays": 63,
+      "non30": []
+    }
+  },
+  "yujing": {
+    "rows": [
+      {
+        "branch": "寅",
+        "staticRaw": "甲丙戊",
+        "staticConditional": "甲丙戊",
+        "roles": [
+          "己7",
+          "丙5",
+          "甲18"
+        ],
+        "days": 30,
+        "rawRoleSet": "丙己甲",
+        "rawExact": false,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 7
+      },
+      {
+        "branch": "卯",
+        "staticRaw": "乙",
+        "staticConditional": "乙",
+        "roles": [
+          "乙18",
+          "甲9",
+          "癸3"
+        ],
+        "days": 30,
+        "rawRoleSet": "乙甲癸",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 3,
+        "elementMissing": "",
+        "stemOutside": 12
+      },
+      {
+        "branch": "辰",
+        "staticRaw": "乙癸戊",
+        "staticConditional": "乙癸戊",
+        "roles": [
+          "戊18",
+          "乙9",
+          "癸3"
+        ],
+        "days": 30,
+        "rawRoleSet": "乙戊癸",
+        "rawExact": true,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 0
+      },
+      {
+        "branch": "巳",
+        "staticRaw": "丙戊庚",
+        "staticConditional": "丙戊庚",
+        "roles": [
+          "丙18",
+          "戊7",
+          "庚5"
+        ],
+        "days": 30,
+        "rawRoleSet": "丙庚戊",
+        "rawExact": true,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 0
+      },
+      {
+        "branch": "午",
+        "staticRaw": "丁巳",
+        "staticConditional": "丁己",
+        "roles": [
+          "丁18",
+          "丙9",
+          "乙3"
+        ],
+        "days": 30,
+        "rawRoleSet": "丁丙乙",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 3,
+        "elementMissing": "土",
+        "stemOutside": 12
+      },
+      {
+        "branch": "未",
+        "staticRaw": "乙丁巳",
+        "staticConditional": "乙丁己",
+        "roles": [
+          "己18",
+          "乙5",
+          "丁7"
+        ],
+        "days": 30,
+        "rawRoleSet": "丁乙己",
+        "rawExact": true,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 0
+      },
+      {
+        "branch": "申",
+        "staticRaw": "庚壬",
+        "staticConditional": "庚壬",
+        "roles": [
+          "庚17",
+          "己7",
+          "戊3",
+          "壬3"
+        ],
+        "days": 30,
+        "rawRoleSet": "壬己庚戊",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 10,
+        "elementMissing": "",
+        "stemOutside": 10
+      },
+      {
+        "branch": "酉",
+        "staticRaw": "辛",
+        "staticConditional": "辛",
+        "roles": [
+          "辛20",
+          "庚7",
+          "丁5"
+        ],
+        "days": 32,
+        "rawRoleSet": "丁庚辛",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 5,
+        "elementMissing": "",
+        "stemOutside": 12
+      },
+      {
+        "branch": "戌",
+        "staticRaw": "辛丁戊",
+        "staticConditional": "辛丁戊",
+        "roles": [
+          "戊18",
+          "辛7",
+          "丁5"
+        ],
+        "days": 30,
+        "rawRoleSet": "丁戊辛",
+        "rawExact": true,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 0
+      },
+      {
+        "branch": "亥",
+        "staticRaw": "壬甲",
+        "staticConditional": "壬甲",
+        "roles": [
+          "壬18",
+          "甲5",
+          "戊7"
+        ],
+        "days": 30,
+        "rawRoleSet": "壬戊甲",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 7,
+        "elementMissing": "",
+        "stemOutside": 7
+      },
+      {
+        "branch": "子",
+        "staticRaw": "癸",
+        "staticConditional": "癸",
+        "roles": [
+          "癸18",
+          "壬5",
+          "辛3"
+        ],
+        "days": 26,
+        "rawRoleSet": "壬癸辛",
+        "rawExact": false,
+        "elementExact": false,
+        "elementOutside": 3,
+        "elementMissing": "",
+        "stemOutside": 8
+      },
+      {
+        "branch": "丑",
+        "staticRaw": "巳癸辛",
+        "staticConditional": "己癸辛",
+        "roles": [
+          "己18",
+          "癸7",
+          "辛5"
+        ],
+        "days": 30,
+        "rawRoleSet": "己癸辛",
+        "rawExact": true,
+        "elementExact": true,
+        "elementOutside": 0,
+        "elementMissing": "",
+        "stemOutside": 0
+      }
+    ],
+    "summary": {
+      "totalDays": 358,
+      "exactRawRoles": 5,
+      "exactElements": 6,
+      "outsideElementDays": 31,
+      "outsideRoleDays": 68,
+      "non30": [
+        [
+          "酉",
+          32
+        ],
+        [
+          "子",
+          26
+        ]
+      ]
+    },
+    "declaredStemTotal": 380,
+    "declaredYear": 360
+  },
+  "examples": [
+    {
+      "id": "甲戌丙寅戊辰庚申",
+      "observed": "戊",
+      "offsets": [
+        5,
+        5.5,
+        6,
+        6.5
+      ],
+      "scope": "sixth day / after six days sensitivity",
+      "models": {
+        "first": {
+          "predictions": [
+            "丙",
+            "丙",
+            "丙",
+            "丙"
+          ],
+          "exactAll": false,
+          "elementAll": false,
+          "scope": "monthly selector"
+        },
+        "yujing": {
+          "predictions": [
+            "己",
+            "己",
+            "己",
+            "己"
+          ],
+          "exactAll": false,
+          "elementAll": true,
+          "scope": "monthly selector"
+        },
+        "ditian": {
+          "predictions": [
+            "戊",
+            "戊",
+            "戊",
+            "戊"
+          ],
+          "exactAll": true,
+          "elementAll": true,
+          "scope": "monthly selector"
+        },
+        "host": {
+          "predictions": [
+            "甲",
+            "甲",
+            "甲",
+            "甲"
+          ],
+          "exactAll": false,
+          "elementAll": false,
+          "scope": "main seasonal role, not guest selector"
+        }
+      }
+    },
+    {
+      "id": "甲戌丙寅戊寅丙辰",
+      "observed": "甲",
+      "offsets": [
+        15,
+        16,
+        17,
+        20,
+        29
+      ],
+      "scope": "after fifteenth day; not exact offset",
+      "models": {
+        "first": {
+          "predictions": [
+            "甲",
+            "甲",
+            "甲",
+            "甲",
+            "甲"
+          ],
+          "exactAll": true,
+          "elementAll": true,
+          "scope": "monthly selector"
+        },
+        "yujing": {
+          "predictions": [
+            "甲",
+            "甲",
+            "甲",
+            "甲",
+            "甲"
+          ],
+          "exactAll": true,
+          "elementAll": true,
+          "scope": "monthly selector"
+        },
+        "ditian": {
+          "predictions": [
+            "甲",
+            "甲",
+            "甲",
+            "甲",
+            "甲"
+          ],
+          "exactAll": true,
+          "elementAll": true,
+          "scope": "monthly selector"
+        },
+        "host": {
+          "predictions": [
+            "甲",
+            "甲",
+            "甲",
+            "甲",
+            "甲"
+          ],
+          "exactAll": true,
+          "elementAll": true,
+          "scope": "main seasonal role, not guest selector"
+        }
+      }
+    }
+  ]
+}
