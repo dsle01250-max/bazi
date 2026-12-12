@@ -1,0 +1,105 @@
+{
+  "jiuzhi": {
+    "day_interval": 692,
+    "end": {
+      "d": 692,
+      "lunar": 703,
+      "solar": 682
+    },
+    "phase_scores": {
+      "lunar": {
+        "7": {
+          "best_any_offset": 126,
+          "zero": 126
+        },
+        "60": {
+          "best_any_offset": 63,
+          "zero": 63
+        }
+      },
+      "solar": {
+        "7": {
+          "best_any_offset": 150,
+          "zero": 76
+        },
+        "60": {
+          "best_any_offset": 75,
+          "zero": 1
+        }
+      }
+    },
+    "steps": {
+      "lunar": {
+        "1": 681,
+        "2": 11
+      },
+      "solar": {
+        "0": 10,
+        "1": 682
+      }
+    },
+    "symbolic_period": 420
+  },
+  "ming": {
+    "examples": [
+      {
+        "gap": 0,
+        "lunar_elapsed": 0,
+        "lunar_phase": 6,
+        "n": 0,
+        "solar_elapsed": 0,
+        "solar_phase": 5
+      },
+      {
+        "gap": 11,
+        "lunar_elapsed": 354,
+        "lunar_phase": 3,
+        "n": 1,
+        "solar_elapsed": 365,
+        "solar_phase": 6
+      },
+      {
+        "gap": 206,
+        "lunar_elapsed": 6733,
+        "lunar_phase": 5,
+        "n": 19,
+        "solar_elapsed": 6939,
+        "solar_phase": 0
+      },
+      {
+        "gap": 326,
+        "lunar_elapsed": 10631,
+        "lunar_phase": 4,
+        "n": 30,
+        "solar_elapsed": 10957,
+        "solar_phase": 0
+      },
+      {
+        "gap": 1392,
+        "lunar_elapsed": 45359,
+        "lunar_phase": 5,
+        "n": 128,
+        "solar_elapsed": 46751,
+        "solar_phase": 3
+      }
+    ],
+    "lunar_30_days": 10631,
+    "normalized_year_start_checks": 129,
+    "raw_initial_phases": [
+      5,
+      6
+    ],
+    "same_day_checks": 46751,
+    "solar_128_days": 46751,
+    "wrong_equal_year_number": {
+      "0": 22,
+      "1": 17,
+      "2": 18,
+      "3": 19,
+      "4": 17,
+      "5": 21,
+      "6": 15
+    }
+  },
+  "scope": "source quotient identities and synthetic common-day controls; no historical epoch or phase fitted"
+}
