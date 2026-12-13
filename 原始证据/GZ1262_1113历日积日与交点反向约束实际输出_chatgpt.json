@@ -1,0 +1,75 @@
+{
+  "test": "GZ1262 1113 calendar/count reconciliation and node-antipode check",
+  "method": "Julian-calendar JDN arithmetic; inclusive accumulated-day convention; no ephemeris refit",
+  "epoch": {
+    "date": "0660-02-16 Julian",
+    "jdn": 1962169
+  },
+  "date_candidates": [
+    {
+      "label": "Ten-ei 3 / 12 / 25 candidate",
+      "date": "1113-01-14 Julian",
+      "jdn": 2127595,
+      "day_pillar": "戊申"
+    },
+    {
+      "label": "next civil day",
+      "date": "1113-01-15 Julian",
+      "jdn": 2127596,
+      "day_pillar": "己酉"
+    }
+  ],
+  "accumulated_days": [
+    {
+      "count": 165427,
+      "jdn": 2127595,
+      "date": "1113-01-14",
+      "day_pillar": "戊申"
+    },
+    {
+      "count": 165428,
+      "jdn": 2127596,
+      "date": "1113-01-15",
+      "day_pillar": "己酉"
+    },
+    {
+      "count": 222245,
+      "jdn": 2184413,
+      "date": "1268-08-06",
+      "control": "1268-08-06 Julian"
+    }
+  ],
+  "discrepancy": {
+    "source_date_plus_day_pillar_candidate": "1113-01-14 Julian / 戊申",
+    "published_accumulated_count": "165428 -> 1113-01-15 Julian / 己酉",
+    "difference_days": 1,
+    "interpretation": "The arithmetic mismatch is real; whether the source count, source date, or secondary conversion is responsible remains unresolved pending direct inspection of printed pp.429-438."
+  },
+  "node_pair_secondary_transcription": {
+    "source": "The Paper, 2025-04-13; secondary transcription only",
+    "rahu": 0.97,
+    "ketu": 181.16,
+    "separation_degrees": 180.19,
+    "residual_from_180_degrees": 0.19,
+    "reading_assessment": "The transcription 軫宿 for 蝕神尾 is structurally more coherent than the OCR-like 參宿 reading, but original print must decide."
+  },
+  "tests": {
+    "epoch_jdn": "PASS",
+    "jan14_jdn": "PASS",
+    "jan15_jdn": "PASS",
+    "jan14_day_pillar": "PASS",
+    "jan15_day_pillar": "PASS",
+    "165427_to_jan14": "PASS",
+    "165428_to_jan15": "PASS",
+    "222245_to_1268_aug06": "PASS",
+    "control_date_roundtrip": "PASS",
+    "node_antipode_residual": "PASS",
+    "assertion_count": 10
+  },
+  "limitations": [
+    "No original pp.429-438 page image was accessed in this run.",
+    "The 1113 date conversion is not independently validated by the secondary sources.",
+    "Node longitudes are taken from a secondary article and are not recalculated from the primary table.",
+    "No new planetary ephemeris fitting was performed."
+  ]
+}
