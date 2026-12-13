@@ -1,2 +1,2 @@
 # GZ443 状态与日志增量
-2026-12-02｜前驱 4be42c5b78b06e8e1dfa40ff5f1a655dc5dbfcb7。Python实际运行Moshier 948日地组合；月出0/916、月落428/916、误差≤1时辰867/916、混合160/940、tithi替换342/916；真实相位日期窗口仅部分符合。证据、源码、实跑汇总JSON、研究稿及接续齐备：凭证/GZ443转GZ444_月日时钟与日月格局边界_chatgpt.md。无原影、未独立历史身宫留出，E4无新增/E5 OPEN，CLI/CI NOT_RUN，GZ208–230未全补账。
+2026-12-02｜前驱 4be42c5b78b06e8e1dfa40ff5f1a655dc5dbfcb7。Python实际运行Moshier 948日地组合；月出0/916、月落428/916、误差≤1时辰867/916、混合160/940、tithi替换342/916；真实相位日期窗口仅部分符合。证据、源码、实跑汇总JSON、研究稿及接续齐备：[历史接续原件（固定提交，可恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ443%E8%BD%ACGZ444_%E6%9C%88%E6%97%A5%E6%97%B6%E9%92%9F%E4%B8%8E%E6%97%A5%E6%9C%88%E6%A0%BC%E5%B1%80%E8%BE%B9%E7%95%8C_chatgpt.md)。无原影、未独立历史身宫留出，E4无新增/E5 OPEN，CLI/CI NOT_RUN，GZ208–230未全补账。

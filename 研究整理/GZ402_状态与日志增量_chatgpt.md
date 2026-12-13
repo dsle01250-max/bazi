@@ -1,3 +1,3 @@
 # GZ402 增量
 前驱 09712fa5ac6991ddeecddcda815ab6a7d2c62c6b。实查Indian Calendar 34–37电子L96–118、Fleet1910 L392–419、Sewell81 L96–109、Govinda IA11/EI33、Rudra IA11/EI7#584、Kielhorn#71/104/105/108、Kakatiya两例、NASA三日食目录。V8 SS省年表19/19，J前一步19/19但到达名17/19、实际跳过名0/19，1169/1510数字名冲突；BS下一跳16/19跳名14/19，J/BS 1875年19地址异。SS南北907/908同1/2，909北4南3、1900北46南34。Govinda804北17南18原17；1191/1249/1253三晚南3/3北0/3，1213/1273补充南2/2；Rudra current1084 S15 vs原16，expired敏感性才合，Radhanpur808岁首21与日食当日旧平宫矛盾，均保留；7儒略星期实算，NASA三全球日食非地方可见性。非原碑/独立历史样本，未新Swiss。
-接续：凭证/GZ402转GZ403_岁星太岁与干支纪年脱耦_chatgpt.md。根状态日志未覆盖。
+接续：[历史接续原件（固定提交，可恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ402%E8%BD%ACGZ403_%E5%B2%81%E6%98%9F%E5%A4%AA%E5%B2%81%E4%B8%8E%E5%B9%B2%E6%94%AF%E7%BA%AA%E5%B9%B4%E8%84%B1%E8%80%A6_chatgpt.md)。根状态日志未覆盖。
