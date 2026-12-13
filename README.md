@@ -16,7 +16,7 @@
 - [当前活动研究状态指针](研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md)
 - [Actions artifact清理脚本](工具/维护/prune_research_acceptance_artifacts.mjs)：默认dry-run，删除需额外确认。
 
-本ChatGPT研究分支的全量验收仅由 \`.ci/full-acceptance.trigger\` 专用路径触发；普通研究push不再运行全量Actions。
+本ChatGPT研究分支的全量验收仅由 `.ci/full-acceptance.trigger` 专用路径触发；普通研究push不再运行全量Actions。
 
 ## 当前强制规则：资产复用与研究预检（2026-12-03）
 

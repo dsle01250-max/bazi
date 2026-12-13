@@ -1,6 +1,8 @@
 # 项目长期记忆与执行总入口（ChatGPT研究分支）
 
-**2026-12-13 存储治理与无损接续（ACTIVE）：** 本ChatGPT研究分支停止按每次push运行全量Actions。普通研究检查点仍原子提交；全量验收仅由\`.ci/full-acceptance.trigger\`专用路径触发，成功不上传artifact，失败仅留3天最小诊断。唯一活动状态指针为\`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md\`；每次接续先读取远端HEAD和该指针，不依赖对话记忆。现有Actions artifacts清理需先dry-run，删除须用户显式确认；Git历史、研究资料和所有分支不删、不重写。详见\`凭证/项目存储治理与无损接续协议_20261213_chatgpt.md\`及\`研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md\`。仅适用\`chatgpt/astrology-lineage\`，不改main/master或其他分支。\n\n
+**2026-12-13 存储治理与无损接续（ACTIVE）：** 本ChatGPT研究分支停止按每次push运行全量Actions。普通研究检查点仍原子提交；全量验收仅由`.ci/full-acceptance.trigger`专用路径触发，成功不上传artifact，失败仅留3天最小诊断。唯一活动状态指针为`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`；每次接续先读取远端HEAD和该指针，不依赖对话记忆。现有Actions artifacts清理需先dry-run，删除须用户显式确认；Git历史、研究资料和所有分支不删、不重写。详见`凭证/项目存储治理与无损接续协议_20261213_chatgpt.md`及`研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md`。仅适用`chatgpt/astrology-lineage`，不改main/master或其他分支。
+
+
 **2026-12-10 用户补充共同天文起点及同历法天文受控比较（GZ1143，ACTIVE）：** 跨地区/文明研究并列原生运行与共同输入反事实实验：A同物理时刻各自原生历法；B同物理时刻、同历法天文状态输入，比较术式/输出生成；C同物理时刻、同天文/坐标状态，仅换地域及地方时；D同物理历元及完整初始天文状态，仅换运动/校正及递推算法，以相同经过时间作留出。分别固定时标、物理地点、参考系、角度、精度、原点与输入角色，声明必要转换；不同地域不能同时固定地平输出。共同输入不是宣称历史上共用同历，不任意补齐缺失变量；不以现代对照替代古历原生输入，不用目标回填。根据实际原题需要选可判别组，不为四组形式全部跑无用实验。见 `凭证/20261210_用户补充_共同天文起点与同历法受控比较_chatgpt.md`。继续目标驱动资产复装、功能语义及历史独立取证，仅本ChatGPT分支。
 
 

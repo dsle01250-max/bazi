@@ -2,12 +2,12 @@
 
 ## 2026-12-13 ChatGPT研究分支存储治理（ACTIVE）
 
-仅对 \`dsle01250-max/bazi\` 的 \`chatgpt/astrology-lineage\` 生效；不覆盖Codex/Claude各自分支规则，也不修改main/master或其他分支。
+仅对 `dsle01250-max/bazi` 的 `chatgpt/astrology-lineage` 生效；不覆盖Codex/Claude各自分支规则，也不修改main/master或其他分支。
 
-- 必读：\`凭证/项目存储治理与无损接续协议_20261213_chatgpt.md\`。
-- 唯一活动状态指针：\`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md\`。新会话先读远端HEAD，再读该指针和它指向的唯一接续凭证。
+- 必读：`凭证/项目存储治理与无损接续协议_20261213_chatgpt.md`。
+- 唯一活动状态指针：`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`。新会话先读远端HEAD，再读该指针和它指向的唯一接续凭证。
 - 不按聊天消息/工具调用建立新GZ或commit；只在真实研究检查点或中断保护点原子提交。
-- 完整Actions验收不再由普通push触发；只有更新\`.ci/full-acceptance.trigger\`才运行。不得在普通研究提交中改动该触发文件。
+- 完整Actions验收不再由普通push触发；只有更新`.ci/full-acceptance.trigger`才运行。不得在普通研究提交中改动该触发文件。
 - 成功CI不上传artifact；失败只保留最小诊断3天。清理既有artifact先dry-run，删除必须显式确认。
 - 不删除原证、失败/反例、研究历史、Git提交、分支；不压平历史、不强推、不运行历史重写工具。
 - 这项治理提交不构成研究结论，不得冒称全仓CI已重新通过。
