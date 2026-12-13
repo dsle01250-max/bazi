@@ -148,3 +148,15 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 ### 滚动接续检查器纳入后续全量验收
 
 已将 `python -X utf8 工具/research_handoff_codex.py` 加入全量验收工作流。下一次因共享代码合同变化而触发全量CI时，会验证活动摘要章节、下一步动作、关键资产路径、Git blob SHA和SHA-256。本次没有为验证该步骤而强行启动全量CI；真实runner结果仍标记为NOT_RUN。
+
+
+## 9. 滚动接续机制修订后的回读（2026-12-13）
+
+- 最新ChatGPT研究分支HEAD：\`3c1aeb74d5d9d508c830e6f7f060947cd13de235\`。
+- 仓库可见性仍为public。
+- Actions workflow runs总数仍为\`1079\`；最新Run ID为\`49067155033\`，其head_sha仍为治理前研究锚点\`556a2a30a2ba20d94f8659977722cea6b089d6f8\`。滚动接续文档提交没有触发全量Actions。
+- 新增/更新的连续接续资产：滚动协议、唯一活动摘要、README、AGENTS、项目长期入口、接续检查器、全量验收workflow中的检查器步骤。
+- 活动摘要引用的6个关键资产路径均已通过GitHub远端逐项回读，均存在；包括GZ1262状态、实验源码、实际输出、项目入口、治理协议和本审计文件。
+- 接续检查器已静态核对：优先验证滚动摘要；没有活动摘要的旧快照才回退到历史GZ状态+凭证机制；输出活动摘要及引用资产的Git blob SHA和SHA-256。
+- **尚未执行真实本地端到端检查或全量CI**；workflow已加入检查步骤，等待下一次有真实共享代码合同变化时执行，不为测试接续摘要而单独启动全量CI。
+
