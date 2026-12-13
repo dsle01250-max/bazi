@@ -1,15 +1,16 @@
 {
   "status": "PASS",
   "evidenceBasis": {
-    "Kotyk2017": "Moon 4.93° in Wei; the 724-era Table 4.9 places the Sagittarius boundary at 6° Wei; the 1113 diagram and 本主宮 label place it in Sagittarius; Kotyk notes possible precession updates by the 12th century.",
+    "Kotyk2017": "724 solar table; 999 Japanese note reports a 3.84 zodiac-degree discrepancy after 275 years and recommends a new table; Qiyao Rangzaijue gives 1 Chinese degree / 83 years; Wujing Zongyao gives 1 Chinese degree / 85 years; Kotyk states Japanese astrologers employed a tropical zodiac and corrected older tables to the vernal equinox.",
     "Kobayashi2019": "Huihui Lifa image-longitude correction: add 4 arcminutes every 5 years; same palace-branch correspondence appears in the 1113 and 1268 Japanese horoscopes.",
-    "limitation": "The Huihui rate is a comparative control. It does not establish that the Japanese horoscope compiler used that rate or that this exact boundary was corrected in this way."
+    "limitation": "Rates are comparison controls, not proof that the 1113 chart used any single listed rule. The 999 observation is extrapolated linearly only for this conditional test."
   },
   "assumptions": {
     "relativeMotion": "For this conditional test, the tropical sign boundary is projected westward relative to fixed lunar-station coordinates as epoch advances.",
     "baseBoundary": "Sagittarius begins at 6° Wei in the 724 parameter table.",
     "moonPosition": "Moon at 4.93° Wei.",
-    "boundaryUnits": "Degrees measured from the beginning of the Wei lunar station."
+    "boundaryUnits": "Degrees measured from the beginning of the Wei lunar station.",
+    "unitConversion": "Rates expressed in Chinese degrees are converted to 360-degree zodiac degrees by multiplying by 360/365.25."
   },
   "elapsedYears": 389,
   "huihuiRateControl": {
@@ -102,6 +103,51 @@
       "branch": "辰"
     }
   ],
-  "interpretation": "Both historical-rate and modern-rate controls place 4.93° Wei inside Sagittarius if the 724 boundary is shifted by the stated precession amount. This is a quantitative compatibility result, not proof of the Japanese chart's actual parameter source.",
-  "assertions": "all passed"
+  "interpretation": "All documented historical-rate controls and the modern control move the projected Sagittarius boundary before 4.93° Wei, making the Moon sign Sagittarius conditionally compatible with the 1113 本主宮 label and chart. Kotyk also documents Japanese correction practice by 999, but the exact 1113 parameter remains unverified.",
+  "assertions": "all passed",
+  "minimumShiftToEnterSagittariusDeg": 1.07,
+  "maximumYearsPerDegreeStillSufficient": 363.551402,
+  "chineseDegreeToZodiacDegree": 0.985626283,
+  "scenarios": [
+    {
+      "name": "Qiyao Rangzaijue",
+      "basis": "1 Chinese degree / 83 years, converted by 360/365.25",
+      "shiftDegrees": 4.619381,
+      "projectedBoundaryWeiDegrees": 1.380619,
+      "moonBeyondBoundaryDegrees": 3.549381,
+      "conditionalSign": "Sagittarius"
+    },
+    {
+      "name": "Wujing Zongyao",
+      "basis": "1 Chinese degree / 85 years, converted by 360/365.25",
+      "shiftDegrees": 4.51069,
+      "projectedBoundaryWeiDegrees": 1.48931,
+      "moonBeyondBoundaryDegrees": 3.44069,
+      "conditionalSign": "Sagittarius"
+    },
+    {
+      "name": "Huihui Lifa",
+      "basis": "4 ecliptic arcminutes / 5 years = 1 ecliptic degree / 75 years",
+      "shiftDegrees": 5.186667,
+      "projectedBoundaryWeiDegrees": 0.813333,
+      "moonBeyondBoundaryDegrees": 4.116667,
+      "conditionalSign": "Sagittarius"
+    },
+    {
+      "name": "Japanese 999 observed correction",
+      "basis": "3.84 zodiac degrees / 275 years (reported Japanese note; extrapolated to 1113)",
+      "shiftDegrees": 5.431855,
+      "projectedBoundaryWeiDegrees": 0.568145,
+      "moonBeyondBoundaryDegrees": 4.361855,
+      "conditionalSign": "Sagittarius"
+    },
+    {
+      "name": "Modern mean precession",
+      "basis": "50.29 arcseconds / year",
+      "shiftDegrees": 5.434114,
+      "projectedBoundaryWeiDegrees": 0.565886,
+      "moonBeyondBoundaryDegrees": 4.364114,
+      "conditionalSign": "Sagittarius"
+    }
+  ]
 }
