@@ -1,0 +1,266 @@
+{
+  "provenance": {
+    "manifest": "89f532a251df57813212f8c1886b89ade7ed41f70b4232c83e41e93089fa78b0",
+    "blobs": {
+      "g875": "d8ed0b0af063b5bc04c7e533f05ce8cefc2895d8",
+      "ir138": "fc9eb01a480a6846765bc46da2524cd1b3dd3814",
+      "ir126": "157191c483762505cd3c94ee413b243dc87765eb",
+      "scope": "b3976bedf5dc1fb369d216299a3224bd1603d5cc",
+      "previous": "d88f354923e522cadf0218f10ec00aad0e67c0ee",
+      "book7": "e338eede4904575e7e3066c2e6dc062c0ff773ee",
+      "A68": "752995022a841979cfa0e9edfe682628fc538eeb",
+      "B44": "64d085f2c3f9b9b18903ad7c9a371833fd9f3c19",
+      "y6": "997264875740a4208aa157e55fd7f497f22c55b6",
+      "y16": "3f401c26259fdc5429f0c4a7a3f0507af0aa360b",
+      "y58": "bc0fddb0c5b314f2794d635461c035e4222b91fd",
+      "y62": "659cb5ab59ec5b09108b4ce5a739f0dbe00d34b7",
+      "y75": "6dbda979b12bdfe7b184232e8158ac95c070dbbb",
+      "y76": "368167b9c88e0b33ea54e7944cd6235c6cb48f95",
+      "sf": "b52c379cb3e92470462465d5cfbb706c1077d12b",
+      "yy": "03bb8ee77d1aeac7934fecd332334e2bcb33d000",
+      "z": "591771281aac05e4eb3ed0bd834a1636276e498c"
+    },
+    "crops": {
+      "A33": "72e8d858a5a706b789dd1a8798821678db2c50fcbc6f9f498aa16e06172fff44",
+      "B15": "255d63a447465d417b07976213b6bcbc3e78f94ef3861003b03ab15f5ded6de1",
+      "A70": "4888c7ae934c67e6bc68f59944df30dd2b54db524b35103e4d6345084e804cad",
+      "B45": "65b98a29e31707c9e18d28cc86a595c076ea28e447e977dc729e77f26eed48bb",
+      "B46": "24dcafd9306eb8785b83ed2840db61649c7b4f13509572033f8917e1b2715fd9",
+      "B6": "0ad6eb64b35385204377361dad3ec6eaaa0c43444b7a306bf0a7c967ce1fe4f1",
+      "S111": "6b3ac7d93274835b01b660137325254192057a5ebc0bbbfae3d75c310f521cbf",
+      "S113": "46338c5e2d5af52de588ef8ab8a18d5fea60f1f5db4ed4a6e000e321eb0ad28b",
+      "B52": "e5814626017575c13bb64925fd7bcc2cb890182065b5290c80a6a3be3f984368",
+      "A80": "dc1a32cdf29443c1b59ffcb5e289be136f8d1b608c7e938c4f44745d0a8e50eb"
+    },
+    "commits": {
+      "GZ": "e8e8d74e2e7623cb2c1af9279f73b6c9538f9300",
+      "IR": "01765121029bb38b2c2ab42c6f64bf143871c2a1",
+      "TX": "2fb307f7a0e27d9777dd9a08d5937eea4963ce83"
+    }
+  },
+  "fire": {
+    "month_text": {
+      "酉": "死",
+      "戌": "墓",
+      "亥": "绝",
+      "子": "胎"
+    },
+    "hour_text": [
+      "午",
+      "丁",
+      "建禄",
+      "戌亥子",
+      "金水",
+      "火绝"
+    ],
+    "named_stem": "丁",
+    "candidates": {
+      "丙": {
+        "months": {
+          "酉": "死",
+          "戌": "墓",
+          "亥": "绝",
+          "子": "胎"
+        },
+        "month_match": true,
+        "noon": "帝旺",
+        "noon_stage_match": false,
+        "hours": {
+          "戌": "墓",
+          "亥": "绝",
+          "子": "胎"
+        },
+        "literal_matches": [
+          "亥"
+        ]
+      },
+      "丁": {
+        "months": {
+          "酉": "长生",
+          "戌": "养",
+          "亥": "胎",
+          "子": "绝"
+        },
+        "month_match": false,
+        "noon": "建禄",
+        "noon_stage_match": true,
+        "hours": {
+          "戌": "养",
+          "亥": "胎",
+          "子": "绝"
+        },
+        "literal_matches": [
+          "子"
+        ]
+      }
+    },
+    "ir_projections": {
+      "丙": "寅午戌",
+      "丁": "酉巳丑"
+    }
+  },
+  "addressing": {
+    "方位": {
+      "group": "金水水",
+      "both_and_only": true,
+      "noon": "火",
+      "shen": "金",
+      "extra": "丑申酉"
+    },
+    "支元": {
+      "group": "土水水",
+      "both_and_only": false,
+      "noon": "火",
+      "shen": "金",
+      "extra": "申酉"
+    },
+    "三合": {
+      "group": "火木水",
+      "both_and_only": false,
+      "noon": "火",
+      "shen": "水",
+      "extra": "丑辰巳申酉"
+    }
+  },
+  "geng": {
+    "子": {
+      "stage": "死",
+      "positions": {
+        "方位": "水",
+        "支元": "水",
+        "三合": "水"
+      },
+      "yuan": "少",
+      "sf_few": true
+    },
+    "丑": {
+      "stage": "墓",
+      "positions": {
+        "方位": "水",
+        "支元": "土",
+        "三合": "金"
+      },
+      "yuan": "少",
+      "sf_few": true
+    },
+    "寅": {
+      "stage": "绝",
+      "positions": {
+        "方位": "木",
+        "支元": "木",
+        "三合": "火"
+      },
+      "yuan": "少",
+      "sf_few": true
+    },
+    "卯": {
+      "stage": "胎",
+      "positions": {
+        "方位": "木",
+        "支元": "木",
+        "三合": "木"
+      },
+      "yuan": "少",
+      "sf_few": true
+    },
+    "辰": {
+      "stage": "养",
+      "positions": {
+        "方位": "木",
+        "支元": "土",
+        "三合": "水"
+      },
+      "yuan": null,
+      "sf_few": true
+    },
+    "巳": {
+      "stage": "长生",
+      "positions": {
+        "方位": "火",
+        "支元": "火",
+        "三合": "金"
+      },
+      "yuan": "少",
+      "sf_few": true
+    },
+    "午": {
+      "stage": "沐浴",
+      "positions": {
+        "方位": "火",
+        "支元": "火",
+        "三合": "火"
+      },
+      "yuan": "少",
+      "sf_few": true
+    },
+    "未": {
+      "stage": "冠带",
+      "positions": {
+        "方位": "火",
+        "支元": "土",
+        "三合": "木"
+      },
+      "yuan": null,
+      "sf_few": false
+    },
+    "申": {
+      "stage": "建禄",
+      "positions": {
+        "方位": "金",
+        "支元": "金",
+        "三合": "水"
+      },
+      "yuan": "多",
+      "sf_few": false
+    },
+    "酉": {
+      "stage": "帝旺",
+      "positions": {
+        "方位": "金",
+        "支元": "金",
+        "三合": "金"
+      },
+      "yuan": null,
+      "sf_few": false
+    },
+    "戌": {
+      "stage": "衰",
+      "positions": {
+        "方位": "金",
+        "支元": "土",
+        "三合": "火"
+      },
+      "yuan": null,
+      "sf_few": false
+    },
+    "亥": {
+      "stage": "病",
+      "positions": {
+        "方位": "水",
+        "支元": "水",
+        "三合": "木"
+      },
+      "yuan": null,
+      "sf_few": false
+    }
+  },
+  "split_within_yi": {
+    "方位": [],
+    "支元": [],
+    "三合": [
+      "水"
+    ]
+  },
+  "sf_additional": [
+    "辰"
+  ],
+  "fire_coverage": {
+    "方位": "巳午未",
+    "支元": "巳午",
+    "三合": "寅午戌"
+  },
+  "conflicts": [
+    "巳",
+    "午"
+  ]
+}
