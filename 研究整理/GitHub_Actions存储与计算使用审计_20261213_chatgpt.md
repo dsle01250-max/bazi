@@ -143,3 +143,8 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 公开仓库artifact保留：https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository
 
 所以保留路径过滤和artifact最小化的目的从“防止耗尽私有仓库计算额度”调整为“减少重复全仓扫描、减少临时产物和噪声”；标准runner免费不代表无限制。
+
+
+### 滚动接续检查器纳入后续全量验收
+
+已将 `python -X utf8 工具/research_handoff_codex.py` 加入全量验收工作流。下一次因共享代码合同变化而触发全量CI时，会验证活动摘要章节、下一步动作、关键资产路径、Git blob SHA和SHA-256。本次没有为验证该步骤而强行启动全量CI；真实runner结果仍标记为NOT_RUN。

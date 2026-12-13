@@ -78,6 +78,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate rolling research continuity capsule
+        shell: bash
+        run: python -X utf8 '工具/research_handoff_codex.py'
       - name: Install pinned legacy runtime
         shell: bash
         run: python -m pip install -r '工具/研究资产_chatgpt/legacy_requirements.txt'
