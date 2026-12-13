@@ -114,7 +114,7 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 
 ## 7. 治理提交后的远端回读
 
-- 最新分支HEAD：\`e425a10e451541912cd9b90413e1cc8f74c33cad\`。
+- 最新分支HEAD：`e425a10e451541912cd9b90413e1cc8f74c33cad`。
 - 8个治理文件均已从远端重新读取；路径、内容和GitHub blob均存在。
 - Actions Runs总数仍为1079；最新Run仍是49067155033，head_sha仍为治理前研究锚点556a2a30a2ba20d94f8659977722cea6b089d6f8。
 - 因而本次治理提交没有触发新的全量验收；专用触发文件尚未创建/更新。

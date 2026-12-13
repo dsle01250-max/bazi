@@ -31,19 +31,19 @@
 
 ## 接续 ChatGPT 的历法研究：滚动摘要机制
 
-新Chat首先读取\`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md\`。该文件是唯一持续更新的自包含接续摘要，记录当前研究目标、已确认结果、未决问题、禁止重复事项、最后完成的真实操作、下一步唯一动作及关键资产路径。
+新Chat首先读取`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`。该文件是唯一持续更新的自包含接续摘要，记录当前研究目标、已确认结果、未决问题、禁止重复事项、最后完成的真实操作、下一步唯一动作及关键资产路径。
 
-不再要求每个GZ节点创建一份\`GZnnn转GZ(n+1)\`接续凭证。GZ状态文件用于保存独立研究成果；活动摘要跨GZ持续滚动。准备换Chat或上下文接近上限时，将本轮增量并入永久研究资产，原位更新活动摘要，验证后一次原子提交；之后才清理已被正式资产吸收的临时草稿。
+不再要求每个GZ节点创建一份`GZnnn转GZ(n+1)`接续凭证。GZ状态文件用于保存独立研究成果；活动摘要跨GZ持续滚动。准备换Chat或上下文接近上限时，将本轮增量并入永久研究资产，原位更新活动摘要，验证后一次原子提交；之后才清理已被正式资产吸收的临时草稿。
 
 旧GZ接续凭证仅作历史材料。新会话不必从最近一份旧凭证开始，也不必遍历全部GZ历史。
 
 本地在研究分支运行：
 
-\`\`\`powershell
+```powershell
 python -X utf8 工具/research_handoff_codex.py
 python -X utf8 工具/research_handoff_codex.py origin/chatgpt/astrology-lineage
 python -X utf8 工具/preflight_mingli.py --memo "研究整理/<本轮研究稿>.md"
-\`\`\`
+```
 
 新版解析器优先校验滚动活动摘要及其引用资产；对没有活动摘要的旧Git快照，保留旧GZ状态+凭证解析兼容。
 
