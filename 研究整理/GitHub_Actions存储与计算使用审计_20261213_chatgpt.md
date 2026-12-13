@@ -119,3 +119,27 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - Actions Runs总数仍为1079；最新Run仍是49067155033，head_sha仍为治理前研究锚点556a2a30a2ba20d94f8659977722cea6b089d6f8。
 - 因而本次治理提交没有触发新的全量验收；专用触发文件尚未创建/更新。
 - 清理脚本已通过JavaScript语法检查，但未连接用户本地gh认证，也未执行删除；删除仍需用户本地dry-run和显式确认。
+
+
+## 8. 仓库公开后的计费与限制补充（2026-12-13）
+
+本次通过GitHub API再次核实：
+- `private=false`
+- `visibility=public`
+- 默认分支仍为`main`
+- ChatGPT研究分支仍为`chatgpt/astrology-lineage`
+
+影响：
+1. GitHub官方当前计费文档明确：公开仓库使用标准GitHub-hosted runners不消耗月度included compute额度；因此标准`ubuntu-latest`计算不再是原先$12 included compute预算的同类瓶颈。
+2. Larger runners在公开仓库仍可能收费；公开Actions过度使用也受GitHub使用政策约束。
+3. Actions artifact/log retention在公开仓库可设1–90天；不能将临时artifact当作永久档案。
+4. Public不等于Git仓库无限：单次push硬限制2GB、普通Git单对象100MiB硬限制、仓库大小/目录结构/读取频率/push速率仍有平台限制和健康建议。
+5. 公开分支及Git历史可被公众读取；从当前工作树删除文件不会清除历史commit中的旧内容。
+
+本次依据：
+- Actions计费：https://docs.github.com/en/billing/concepts/product-billing/github-actions
+- 仓库限制：https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits
+- 大文件限制：https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github
+- 公开仓库artifact保留：https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository
+
+所以保留路径过滤和artifact最小化的目的从“防止耗尽私有仓库计算额度”调整为“减少重复全仓扫描、减少临时产物和噪声”；标准runner免费不代表无限制。

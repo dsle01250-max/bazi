@@ -1,11 +1,26 @@
 # AGENTS.md —— Codex / 多智能体入口协议
 
-## 2026-12-13 ChatGPT研究分支存储治理（ACTIVE）
+## 2026-12-13 ChatGPT研究分支：滚动接续机制（ACTIVE，覆盖旧的逐GZ凭证要求）
+
+仅对本ChatGPT研究分支生效；不改变Codex/Claude其他分支的独立规范。
+
+- 唯一活动上下文文件：`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`。它是自包含滚动摘要，不是只指向某份GZ凭证的目录。
+- 不再要求每个GZ节点/每个Chat都创建`GZnnn转GZ(n+1)`接续凭证；GZ状态文件仍用于记录独立研究成果。
+- 上下文交接时：汇总增量→保存永久研究资产→原位更新活动摘要→运行`工具/research_handoff_codex.py`核验→一次原子提交→删除已被吸收的纯临时草稿。
+- 不按消息、工具调用、每个GZ节点或固定轮数提交；仅在实质进展、上下文交接或中断风险时提交。
+- 新会话先读远端HEAD和活动摘要，再按摘要资产索引按需读取；不默认遍历所有历史GZ或旧凭证。
+- 旧GZ接续凭证保留为历史材料，不再是新会话必需入口。
+- 公共仓库的标准GitHub-hosted runner计算免费，但Git仓库大小、单次push、文件大小、push速率和Actions使用政策仍有限制。
+- 不删除研究原证、实验输入输出、失败/反例或其他分支成果；不擅自重写Git历史。
+
+- 必读协议：`凭证/项目存储治理与无损接续协议_20261213_chatgpt.md`。
+
+## 2026-12-13 ChatGPT研究分支存储治理（历史规则，按上方滚动接续修订）
 
 仅对 `dsle01250-max/bazi` 的 `chatgpt/astrology-lineage` 生效；不覆盖Codex/Claude各自分支规则，也不修改main/master或其他分支。
 
 - 必读：`凭证/项目存储治理与无损接续协议_20261213_chatgpt.md`。
-- 唯一活动状态指针：`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`。新会话先读远端HEAD，再读该指针和它指向的唯一接续凭证。
+- 唯一活动状态文件：`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`。新会话先读远端HEAD，再读该自包含滚动摘要及其资产索引；不要求逐GZ接续凭证。
 - 不按聊天消息/工具调用建立新GZ或commit；只在真实研究检查点或中断保护点原子提交。
 - 完整Actions验收不再由普通push触发；只有更新`.ci/full-acceptance.trigger`才运行。不得在普通研究提交中改动该触发文件。
 - 成功CI不上传artifact；失败只保留最小诊断3天。清理既有artifact先dry-run，删除必须显式确认。
