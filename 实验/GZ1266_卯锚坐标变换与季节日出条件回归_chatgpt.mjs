@@ -77,13 +77,22 @@ function branchForSolarHour(hour) {
   return 'outside_YinMaoChen';
 }
 const sunriseControls = [];
-for (const [label, day] of [['1113_nominal_Gregorian_Jan22',22], ['1268_nominal_Gregorian_Aug13',225]]) {
+for (const [label, day] of [['1113_candidate_Gregorian_Jan21',21], ['1113_candidate_Gregorian_Jan22',22]]) {
   const dec = declinationApprox(day);
   for (const latitude of [25,30,35,36,40]) {
     const hour = sunriseLocalSolarHour(latitude, dec);
     sunriseControls.push({label, dayOfYear:day, latitude, declinationDeg:+dec.toFixed(3), sunriseLocalApparentHour:+hour.toFixed(4), branch:branchForSolarHour(hour)});
   }
 }
+function criticalLatitudeForSunriseHour(hour, declinationDeg) {
+  const hourAngle = (12 - hour) * 15 * Math.PI / 180;
+  const dec = declinationDeg * Math.PI / 180;
+  return Math.atan(-Math.cos(hourAngle) / Math.tan(dec)) * 180 / Math.PI;
+}
+const criticalLatitudeAtSeven = {
+  jan21: +criticalLatitudeForSunriseHour(7, declinationApprox(21)).toFixed(4),
+  jan22: +criticalLatitudeForSunriseHour(7, declinationApprox(22)).toFixed(4)
+};
 const seasonalMidLatitude = {
   latitude:35,
   winterSunrise:+sunriseLocalSolarHour(35,-23.44).toFixed(4),
@@ -106,10 +115,11 @@ const result = {
   fixedMao1113:{Aquarius:fixedAquarius,Pisces:fixedPisces},
   seasonal1113,
   sunriseControls,
+  criticalLatitudeAtSeven,
   seasonalMidLatitude,
   priorError:'The earlier GZ1265 script added the branch-coordinate offset (Mao - birthHour) directly to the zodiac-sign index. The You→Mao six-step example was symmetric and did not expose this. The non-symmetric Chen examples resolve the orientation; prior Aries/Taurus outputs are superseded.',
   limits:[
-    'The 1113 and 1268 Gregorian dates are provisional conversions from Julian dates; the existing one-day source discrepancy remains OPEN.',
+    'The 1113 Gregorian candidate dates are provisional conversions from the two competing Julian dates; the existing one-day source discrepancy remains OPEN. The 1268-08-06 Julian date in GZ1262 is a calendar control and is not yet proven to be the 1268 chart birth date.',
     'Sunrise values are approximate spherical-geometry controls in local apparent solar time; no refraction, terrain, elevation, historical clock realization, or confirmed birthplace is included.',
     'A seasonal Chen anchor would reproduce 1113 Scorpio only under the Aquarius solar-sign hypothesis; the actual 1113 solar sign and birthplace remain unverified.'
   ]
