@@ -92,18 +92,19 @@
     "birth_record": "930-10-03; 庚寅丙戌己巳; 房日兔; 申时",
     "reported_minggong": "Scorpio / 天蝎宫 / 卯",
     "reported_shengong": "Taurus / 金牛宫 / 酉 (Ge 2025 reconstruction as opposite of 命宫)",
-    "moon_location": "Wing / 翼宿; Virgo / 双女宫",
     "computed_opposite": "酉",
-    "moon_sign_branch": "巳",
-    "body_is_not_direct_moon_sign": true,
-    "evidence": "Ge 2025 P.4071 study; manuscript contains one client's 命宫日 and 身宫日 sections; identity as Cao Yanguong remains a hypothesis."
+    "evidence": "Ge 2025 P.4071 study; first, second and fourth clauses point to Fang/Scorpio; the separate third Wing/Virgo clause is hypothesized to derive from Daji Jing. Identity as Cao Yanguong remains a hypothesis.",
+    "birth_lodge_anchor": "Fang / 房宿 (first, second, fourth clauses)",
+    "alternate_moon_clause": "Wing / 翼宿; Virgo / 双女宫 (third clause; Ge suggests a Daji Jing-derived entry, not a secure same-moment lunar position)",
+    "third_clause_sign_branch": "巳",
+    "body_is_not_third_clause_sign": true
   },
   "assertions": {
     "sun_to_mao_matches_1113_asc": true,
     "direct_moon_body_matches_1113_presiding_sign": true,
     "three_body_operators_distinct": true,
     "p4071_opposite_matches_reported_body": true,
-    "p4071_opposite_differs_from_moon_sign": true
+    "p4071_opposite_differs_from_third_clause_sign": true
   },
   "verdict": {
     "three_distinct_registers_in_one_chart": true,
