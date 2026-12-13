@@ -1,0 +1,541 @@
+{
+  "manifest": "bfd3fa7da4d8e69ed1a6c659eb8a2decefaaffbe7979faaaea1d7ec63dc8617f",
+  "blobs": {
+    "hours": "9cda6ef58813ce88be60c79908caf5c6e3ebec72",
+    "prev": "99c2351d054fe737c74dbed8a770bc783249cbbb",
+    "prevSource": "a11026386da0e8fb91c00289b3224daf2acd5f0c",
+    "triad": "2ca8490e7753426ddae4dcf9c6de849ce8271469",
+    "opposition": "b343752a10fc80f81a3cb8a1fd1197db8ff19382",
+    "cross": "1c03c7c7a25bf20102a83f84fe1b55accc9a36fb",
+    "months": "216f60fb753e325f0532d1bc6de4680e0eff1ca9",
+    "canopy": "aef5598621e73ff4a2208110db9a4dc8b8b6832b",
+    "void": "6bc646d4dba48ba5f8c2e22c0bb08db47074fbaf"
+  },
+  "month_starts": {
+    "甲": "丙寅",
+    "己": "丙寅",
+    "乙": "戊寅",
+    "庚": "戊寅",
+    "丙": "庚寅",
+    "辛": "庚寅",
+    "丁": "壬寅",
+    "壬": "壬寅",
+    "戊": "甲寅",
+    "癸": "甲寅"
+  },
+  "calibration": {
+    "甲子": {
+      "pair": "戌亥",
+      "parity": "戌",
+      "half": "戌"
+    },
+    "乙丑": {
+      "pair": "戌亥",
+      "parity": "亥",
+      "half": "戌"
+    },
+    "丙寅": {
+      "pair": "戌亥",
+      "parity": "戌",
+      "half": "戌"
+    },
+    "丁卯": {
+      "pair": "戌亥",
+      "parity": "亥",
+      "half": "戌"
+    },
+    "戊辰": {
+      "pair": "戌亥",
+      "parity": "戌",
+      "half": "戌"
+    },
+    "己巳": {
+      "pair": "戌亥",
+      "parity": "亥",
+      "half": "亥"
+    },
+    "庚午": {
+      "pair": "戌亥",
+      "parity": "戌",
+      "half": "亥"
+    },
+    "辛未": {
+      "pair": "戌亥",
+      "parity": "亥",
+      "half": "亥"
+    },
+    "壬申": {
+      "pair": "戌亥",
+      "parity": "戌",
+      "half": "亥"
+    },
+    "癸酉": {
+      "pair": "戌亥",
+      "parity": "亥",
+      "half": "亥"
+    }
+  },
+  "alignment": {
+    "A": {
+      "rows": [
+        "戊戌庚申",
+        "壬戌己酉",
+        "甲申丙子",
+        "丁亥庚辰",
+        "丁酉丙午",
+        "庚辰己丑",
+        "癸丑癸亥"
+      ],
+      "expected": [
+        "庚申",
+        "己酉",
+        "丙子",
+        "甲辰",
+        "丙午",
+        "己丑",
+        "癸亥"
+      ],
+      "allowed": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "printed_ok": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "permutations": 5040,
+      "matches": []
+    },
+    "B": {
+      "rows": [
+        "戊戌庚申",
+        "壬戌己酉",
+        "甲申丙子",
+        "乙亥庚辰",
+        "丁酉丙午"
+      ],
+      "expected": [
+        "庚申",
+        "己酉",
+        "丙子",
+        "庚辰",
+        "丙午"
+      ],
+      "allowed": [
+        [
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "printed_ok": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "permutations": 120,
+      "matches": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          3,
+          4,
+          2
+        ]
+      ]
+    },
+    "A_if_B4": {
+      "rows": [
+        "戊戌庚申",
+        "壬戌己酉",
+        "甲申丙子",
+        "乙亥庚辰",
+        "丁酉丙午",
+        "庚辰己丑",
+        "癸丑癸亥"
+      ],
+      "expected": [
+        "庚申",
+        "己酉",
+        "丙子",
+        "庚辰",
+        "丙午",
+        "己丑",
+        "癸亥"
+      ],
+      "allowed": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "printed_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "permutations": 5040,
+      "matches": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          5,
+          4,
+          7
+        ],
+        [
+          1,
+          5,
+          3,
+          4,
+          2,
+          6,
+          7
+        ],
+        [
+          1,
+          5,
+          3,
+          6,
+          2,
+          4,
+          7
+        ],
+        [
+          7,
+          2,
+          3,
+          4,
+          5,
+          6,
+          1
+        ],
+        [
+          7,
+          2,
+          3,
+          6,
+          5,
+          4,
+          1
+        ],
+        [
+          7,
+          5,
+          3,
+          4,
+          2,
+          6,
+          1
+        ],
+        [
+          7,
+          5,
+          3,
+          6,
+          2,
+          4,
+          1
+        ]
+      ]
+    }
+  },
+  "v8_main": {
+    "text": "乙亥日甲申時時落空亡主少子",
+    "day_hour": {
+      "host": "乙亥",
+      "guest": "甲申",
+      "head": "甲戌",
+      "ordinal": 2,
+      "selected": {
+        "pair": "申酉",
+        "parity": "酉",
+        "half": "申"
+      },
+      "hits": {
+        "pair": true,
+        "parity": false,
+        "half": true
+      }
+    },
+    "day_hour_cross": true,
+    "year": null
+  },
+  "v8_first_group": {
+    "text": "戊戌庚申乙亥甲申無子",
+    "reading": {
+      "pillars": {
+        "年": "戊戌",
+        "月": "庚申",
+        "日": "乙亥",
+        "时": "甲申"
+      },
+      "checks": {
+        "日时": {
+          "host": "乙亥",
+          "guest": "甲申",
+          "head": "甲戌",
+          "ordinal": 2,
+          "selected": {
+            "pair": "申酉",
+            "parity": "酉",
+            "half": "申"
+          },
+          "hits": {
+            "pair": true,
+            "parity": false,
+            "half": true
+          }
+        },
+        "时日": {
+          "host": "甲申",
+          "guest": "乙亥",
+          "head": "甲申",
+          "ordinal": 1,
+          "selected": {
+            "pair": "午未",
+            "parity": "午",
+            "half": "午"
+          },
+          "hits": {
+            "pair": false,
+            "parity": false,
+            "half": false
+          }
+        },
+        "年时": {
+          "host": "戊戌",
+          "guest": "甲申",
+          "head": "甲午",
+          "ordinal": 5,
+          "selected": {
+            "pair": "辰巳",
+            "parity": "辰",
+            "half": "辰"
+          },
+          "hits": {
+            "pair": false,
+            "parity": false,
+            "half": false
+          }
+        },
+        "日月": {
+          "host": "乙亥",
+          "guest": "庚申",
+          "head": "甲戌",
+          "ordinal": 2,
+          "selected": {
+            "pair": "申酉",
+            "parity": "酉",
+            "half": "申"
+          },
+          "hits": {
+            "pair": true,
+            "parity": false,
+            "half": true
+          }
+        }
+      },
+      "crosses": [
+        "月日",
+        "日时"
+      ],
+      "opposes": [],
+      "canopy_if_other": {
+        "年": {
+          "target": "戌",
+          "other": []
+        },
+        "日": {
+          "target": "未",
+          "other": []
+        }
+      },
+      "fire_set": false
+    }
+  },
+  "v9_note": {
+    "text": "丙戌丙申時落空亡少子",
+    "reading": {
+      "pillars": {
+        "年": "丙戌",
+        "月": "丙申",
+        "日": "庚寅",
+        "时": "壬午"
+      },
+      "checks": {
+        "日时": {
+          "host": "庚寅",
+          "guest": "壬午",
+          "head": "甲申",
+          "ordinal": 7,
+          "selected": {
+            "pair": "午未",
+            "parity": "午",
+            "half": "未"
+          },
+          "hits": {
+            "pair": true,
+            "parity": true,
+            "half": false
+          }
+        },
+        "时日": {
+          "host": "壬午",
+          "guest": "庚寅",
+          "head": "甲戌",
+          "ordinal": 9,
+          "selected": {
+            "pair": "申酉",
+            "parity": "申",
+            "half": "酉"
+          },
+          "hits": {
+            "pair": false,
+            "parity": false,
+            "half": false
+          }
+        },
+        "年时": {
+          "host": "丙戌",
+          "guest": "壬午",
+          "head": "甲申",
+          "ordinal": 3,
+          "selected": {
+            "pair": "午未",
+            "parity": "午",
+            "half": "午"
+          },
+          "hits": {
+            "pair": true,
+            "parity": true,
+            "half": true
+          }
+        },
+        "日月": {
+          "host": "庚寅",
+          "guest": "丙申",
+          "head": "甲申",
+          "ordinal": 7,
+          "selected": {
+            "pair": "午未",
+            "parity": "午",
+            "half": "未"
+          },
+          "hits": {
+            "pair": false,
+            "parity": false,
+            "half": false
+          }
+        }
+      },
+      "crosses": [],
+      "opposes": [
+        "月日"
+      ],
+      "canopy_if_other": {
+        "年": {
+          "target": "戌",
+          "other": []
+        },
+        "日": {
+          "target": "戌",
+          "other": [
+            "年"
+          ]
+        }
+      },
+      "fire_set": true
+    }
+  },
+  "tx008_direction_checks": 8
+}
