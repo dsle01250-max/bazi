@@ -4,4 +4,4 @@
 原始证据/GZ947_禄马交驰双向约束与夹神地址复装实际输出_chatgpt.json
 实验/GZ947_禄马交驰双向约束与夹神地址复装_chatgpt.mjs
 研究整理/GZ947_禄马交驰双向约束与夹神地址复装_chatgpt.md
-凭证/GZ947转GZ948_背禄逐马与向背坐标及孤孀门控_chatgpt.md
+[历史原件（固定快照）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ947%E8%BD%ACGZ948_%E8%83%8C%E7%A6%84%E9%80%90%E9%A9%AC%E4%B8%8E%E5%90%91%E8%83%8C%E5%9D%90%E6%A0%87%E5%8F%8A%E5%AD%A4%E5%AD%80%E9%97%A8%E6%8E%A7_chatgpt.md)

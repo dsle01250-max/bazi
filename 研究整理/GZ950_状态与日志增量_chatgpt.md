@@ -4,4 +4,4 @@
 原始证据/GZ950_移换贵人生旺停止与禄元互取分层实际输出_chatgpt.json
 实验/GZ950_移换贵人生旺停止与禄元互取分层_chatgpt.mjs
 研究整理/GZ950_移换贵人生旺停止与禄元互取分层_chatgpt.md
-凭证/GZ950转GZ951_禄元三会与暗禄藏干取用分层_chatgpt.md
+[历史原件（固定快照）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ950%E8%BD%ACGZ951_%E7%A6%84%E5%85%83%E4%B8%89%E4%BC%9A%E4%B8%8E%E6%9A%97%E7%A6%84%E8%97%8F%E5%B9%B2%E5%8F%96%E7%94%A8%E5%88%86%E5%B1%82_chatgpt.md)

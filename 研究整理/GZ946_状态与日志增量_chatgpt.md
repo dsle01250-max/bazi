@@ -4,4 +4,4 @@
 原始证据/GZ946_五官异本补行与生成官及夹官禄隐址实际输出_chatgpt.json
 实验/GZ946_五官异本补行与生成官及夹官禄隐址_chatgpt.mjs
 研究整理/GZ946_五官异本补行与生成官及夹官禄隐址_chatgpt.md
-凭证/GZ946转GZ947_禄马交驰遁干取址与夹神作用域_chatgpt.md
+[历史原件（固定快照）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ946%E8%BD%ACGZ947_%E7%A6%84%E9%A9%AC%E4%BA%A4%E9%A9%B0%E9%81%81%E5%B9%B2%E5%8F%96%E5%9D%80%E4%B8%8E%E5%A4%B9%E7%A5%9E%E4%BD%9C%E7%94%A8%E5%9F%9F_chatgpt.md)

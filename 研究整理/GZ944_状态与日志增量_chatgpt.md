@@ -4,4 +4,4 @@
 原始证据/GZ944_反鬼作官与三层链式发用及同前缀门控实际输出_chatgpt.json
 实验/GZ944_反鬼作官与三层链式发用及同前缀门控_chatgpt.mjs
 研究整理/GZ944_反鬼作官与三层链式发用及同前缀门控_chatgpt.md
-凭证/GZ944转GZ945_官库源歌与克我墓库坐标分账_chatgpt.md
+[历史原件（固定快照）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ944%E8%BD%ACGZ945_%E5%AE%98%E5%BA%93%E6%BA%90%E6%AD%8C%E4%B8%8E%E5%85%8B%E6%88%91%E5%A2%93%E5%BA%93%E5%9D%90%E6%A0%87%E5%88%86%E8%B4%A6_chatgpt.md)

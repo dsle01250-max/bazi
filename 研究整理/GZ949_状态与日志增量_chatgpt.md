@@ -4,4 +4,4 @@
 原始证据/GZ949_六壬移换固定支位与干置换及历法非守恒实际输出_chatgpt.json
 实验/GZ949_六壬移换固定支位与干置换及历法非守恒_chatgpt.mjs
 研究整理/GZ949_六壬移换固定支位与干置换及历法非守恒_chatgpt.md
-凭证/GZ949转GZ950_移换贵人停止条件与禄刃官印作用域_chatgpt.md
+[历史原件（固定快照）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ949%E8%BD%ACGZ950_%E7%A7%BB%E6%8D%A2%E8%B4%B5%E4%BA%BA%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6%E4%B8%8E%E7%A6%84%E5%88%83%E5%AE%98%E5%8D%B0%E4%BD%9C%E7%94%A8%E5%9F%9F_chatgpt.md)

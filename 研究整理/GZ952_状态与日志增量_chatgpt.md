@@ -4,4 +4,4 @@
 原始证据/GZ952_火局共土与五种司令表及主客时间门控实际输出_chatgpt.json
 实验/GZ952_火局共土与五种司令表及主客时间门控_chatgpt.mjs
 研究整理/GZ952_火局共土与五种司令表及主客时间门控_chatgpt.md
-凭证/GZ952转GZ953_支干合全格与六合补位作用域_chatgpt.md
+[历史原件（固定快照）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ952%E8%BD%ACGZ953_%E6%94%AF%E5%B9%B2%E5%90%88%E5%85%A8%E6%A0%BC%E4%B8%8E%E5%85%AD%E5%90%88%E8%A1%A5%E4%BD%8D%E4%BD%9C%E7%94%A8%E5%9F%9F_chatgpt.md)

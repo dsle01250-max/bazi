@@ -4,4 +4,4 @@
 原始证据/GZ948_背禄逐马方向竞争与孤孀阴阳半环实际输出_chatgpt.json
 实验/GZ948_背禄逐马方向竞争与孤孀阴阳半环_chatgpt.mjs
 研究整理/GZ948_背禄逐马方向竞争与孤孀阴阳半环_chatgpt.md
-凭证/GZ948转GZ949_六壬移换与禄命位置角色重写_chatgpt.md
+[历史原件（固定快照）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ948%E8%BD%ACGZ949_%E5%85%AD%E5%A3%AC%E7%A7%BB%E6%8D%A2%E4%B8%8E%E7%A6%84%E5%91%BD%E4%BD%8D%E7%BD%AE%E8%A7%92%E8%89%B2%E9%87%8D%E5%86%99_chatgpt.md)
