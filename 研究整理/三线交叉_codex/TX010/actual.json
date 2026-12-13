@@ -1,0 +1,146 @@
+{
+  "manifest": "11e8d96c597370220400998b6be9f98d355418c3127ecf344515f307aaf41187",
+  "blobs": {
+    "rulers": "726c9ffe7283430796d195facab2ffd2e07d87ba",
+    "hours": "9cda6ef58813ce88be60c79908caf5c6e3ebec72",
+    "leaf": "4ec5c7b536a576f01f7fa277e2c361e5da1be799",
+    "inputs": "7ae783746cb26d274c98e0644c673ab7b672fef2",
+    "models": "6c4a27e4d9a6f3b2a4cf06292aa69504624002dc",
+    "ir": "75c99071bfe0d736ad0f92e324418e44900124fe",
+    "display": "a185d81b853b9c8b6fc4d4894b276f3f7b813181",
+    "sj": "42f5c332550a4cc045e35bce1cd04e89b523d817",
+    "ms": "e351af7c97a87775219f25317d4ec44ac822556d",
+    "x6": "5e94326fd74094f06f04983555d45120e10f9eab",
+    "x9": "b5a05f218e78decd82583d42c74bcb02abf9b96f",
+    "x11": "566db6e161b11652703fd2c691d09e27c9c3896b",
+    "x13": "0e11cd259e07cc8b604f05f865478f9fe827100b",
+    "x14": "fa79d2e216191cc686ba858626f0e313af8d89d3",
+    "x15": "47f817dc7f4054a19a5ecee42743b90c46ee4cbd",
+    "y6": "997264875740a4208aa157e55fd7f497f22c55b6",
+    "y20": "489ddff6af030db3e1a4fd3182fed6beba508aec",
+    "y48": "6bc646d4dba48ba5f8c2e22c0bb08db47074fbaf",
+    "y84": "3e629059aca7d19811dbb5401f8f234323c2d717",
+    "z": "591771281aac05e4eb3ed0bd834a1636276e498c"
+  },
+  "source_date": [
+    "庚寅",
+    "丙戌月",
+    "己巳日",
+    "申時"
+  ],
+  "four": "寅戌巳申",
+  "by_day": {
+    "address": "巳",
+    "star": "水",
+    "place": "巳",
+    "on_four": true
+  },
+  "masked_day": {
+    "address": "巳",
+    "star": "水",
+    "place": null,
+    "on_four": null
+  },
+  "candidates": [
+    {
+      "model": "DAY_LODGE_OPPOSITE",
+      "fate": {
+        "branch": "卯",
+        "conditionalZodiac": "天蝎"
+      },
+      "matches_context": true,
+      "seventh": {
+        "address": "酉",
+        "star": "金",
+        "place": "辰",
+        "on_four": false
+      },
+      "masked": {
+        "address": "酉",
+        "star": "金",
+        "place": null,
+        "on_four": null
+      },
+      "same_selector_output": false
+    },
+    {
+      "model": "ASC_DESC",
+      "fate": {
+        "branch": "亥",
+        "conditionalZodiac": "双鱼"
+      },
+      "matches_context": false,
+      "seventh": {
+        "address": "巳",
+        "star": "水",
+        "place": "巳",
+        "on_four": true
+      },
+      "masked": {
+        "address": "巳",
+        "star": "水",
+        "place": null,
+        "on_four": null
+      },
+      "same_selector_output": true
+    }
+  ],
+  "time_change": {
+    "申": {
+      "derived": "壬申",
+      "stems": "庚丙己壬",
+      "day_ruler": "水",
+      "ren_visible": true,
+      "visible_water": [
+        "壬"
+      ]
+    },
+    "辰": {
+      "derived": "戊辰",
+      "stems": "庚丙己戊",
+      "day_ruler": "水",
+      "ren_visible": false,
+      "visible_water": []
+    }
+  },
+  "native_controls": {
+    "v4": {
+      "乙巳": "水"
+    },
+    "v9": {
+      "anchor": "申",
+      "seat": "亥",
+      "rows": [
+        {
+          "day": "癸亥",
+          "text": "实地",
+          "fixed_if_shared": "木",
+          "by_day": "木",
+          "hits_day": true,
+          "in_day_void": false
+        },
+        {
+          "day": "甲子",
+          "text": "虚",
+          "fixed_if_shared": "木",
+          "by_day": "土",
+          "hits_day": false,
+          "in_day_void": true
+        }
+      ]
+    }
+  },
+  "sj": {
+    "branches": "寅卯辰",
+    "native": [
+      "兄弟",
+      "兄弟",
+      "妻財"
+    ],
+    "changed_stem_only": [
+      "官鬼",
+      "官鬼",
+      "兄弟"
+    ]
+  }
+}

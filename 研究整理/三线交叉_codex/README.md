@@ -2,7 +2,11 @@
 
 作者：Codex，2026-12-13。只在 `codex/triangulation` 维护。按[功能转换研究纲要](功能转换研究纲要.md)推进。TX006 的《太白》版本校勘仍待证。
 
-当前 [TX009 时落空亡与相穿](TX009/README.md) · [两册十三窗](TX009/sources.json) · [实跑](TX009/actual.json) · [TX010 接续](../../凭证/三线交叉_TX009转010_20261213_codex.md)。查第二支和官煞所指，区分取址与数量。
+当前 [TX010 同问妻星](TX010/README.md) · [证据](TX010/sources.json) · [实跑](TX010/actual.json) · [TX011 定向作用](../../凭证/三线交叉_TX010转011_20261213_codex.md)。
+
+本线比较同一个问题在不同术式中如何得到答案。若一项校勘无论读成哪一种都不改变比较，保留为旁证，不自动接替主问题。TX009「解空与救援」仅为类比，第二支和卷七异文暂存。
+
+既有 [TX009 时落空亡与相穿](TX009/README.md) · [两册十三窗](TX009/sources.json) · [实跑](TX009/actual.json) · [TX010 接续](../../凭证/三线交叉_TX009转010_20261213_codex.md)。原拟查第二支。
 
 既有 [TX008 火绝、分野与旬空](TX008/README.md) · [三册十窗](TX008/sources.json) · [实跑](TX008/actual.json) · [补查](TX008/旬空实跑.json) · [TX009 入口](../../凭证/三线交叉_TX008转009_20261213_codex.md)。固定 GZ1257、[IR138 代码和输出](https://github.com/dsle01250-max/bazi/blob/01765121029bb38b2c2ab42c6f64bf143871c2a1/研究整理/独立重建/IR138.json)、TX007；SJ 未提供同题输出。
 
@@ -48,7 +52,11 @@ python -B -X utf8 实验/test_三线交叉_TX008_codex.py -v
 python -B -X utf8 实验/三线交叉_TX008旬空_codex.py --check
 python -B -X utf8 实验/三线交叉_TX009_codex.py --check
 python -B -X utf8 实验/test_三线交叉_TX009_codex.py -v
+python -B -X utf8 实验/三线交叉_TX010_codex.py --check
+python -B -X utf8 实验/test_三线交叉_TX010_codex.py -v
 ```
+
+TX010 须 TX009 的 412c04932、GZ1257、IR138、SJ-V04-P 历史。只消费固定资料；手卷资料来自旧核录与论文转录，不是新排古星历。
 
 TX009 须 TX008 的 0719df983 和 GZ1257。加 `--pdfs A路径 B路径` 核本轮 A 卷八、B NCL 06589 两册（与上轮 A/B 代号无关）。不传时只核摘图、清单、固定对象与结果。
 
