@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "sourceBasis": {
+    "primary": "Taisho 1308, vol.21, 452b1-9: 長保元年三月五日 note; 三方主 day/night clause; 以所生時所在宮、充後卯時上宮、以則為本命宮.",
+    "secondary": "Kotyk 2017 pp.229-230 transcribes 1113 本命位三方主=火金月, 榮祿位三方主=木日土, 福德位三方主=月金火; identifies 本命宮 as Scorpio rising and 本主宮 as Moon sign Sagittarius.",
+    "laterGloss": "Later transmitted Zhang Guo Xing Zong formula: 以生时加太阳宫，顺数遇卯，即是命宫也. This is a later interpretive gloss, not proven identical to the 999 note."
+  },
+  "triplicityMatches": [
+    {
+      "field": "本命位三方主",
+      "sign": "Scorpio",
+      "element": "Water",
+      "actual": [
+        "Mars",
+        "Venus",
+        "Moon"
+      ],
+      "expectedNocturnal": [
+        "Mars",
+        "Venus",
+        "Moon"
+      ],
+      "match": true
+    },
+    {
+      "field": "榮祿位三方主",
+      "sign": "Leo",
+      "element": "Fire",
+      "actual": [
+        "Jupiter",
+        "Sun",
+        "Saturn"
+      ],
+      "expectedNocturnal": [
+        "Jupiter",
+        "Sun",
+        "Saturn"
+      ],
+      "match": true
+    },
+    {
+      "field": "福德位三方主",
+      "sign": "Virgo",
+      "element": "Earth",
+      "actual": [
+        "Moon",
+        "Venus",
+        "Mars"
+      ],
+      "expectedNocturnal": [
+        "Moon",
+        "Venus",
+        "Mars"
+      ],
+      "match": true
+    }
+  ],
+  "natalPresidingSign": {
+    "sign": "Sagittarius",
+    "nocturnalTriplicity": [
+      "Jupiter",
+      "Sun",
+      "Saturn"
+    ],
+    "sameAsTenthPlaceLeoTriplicity": true,
+    "interpretation": "Sagittarius and Leo share the fire triplicity; this is a functional correspondence, not proof that 本主宮 and 榮祿位 are the same field."
+  },
+  "maoAnchorTest": {
+    "birthHour": "丑",
+    "targetAnchor": "卯",
+    "forwardSteps": 2,
+    "reverseSteps": 10,
+    "chartAscendant": "Scorpio",
+    "solarSignScenarios": [
+      {
+        "basis": "unadjusted 724 Table 4.9",
+        "sunSign": "Aquarius"
+      },
+      {
+        "basis": "precession-updated 724 boundary (historical rates)",
+        "sunSign": "Pisces"
+      }
+    ],
+    "results": [
+      {
+        "basis": "unadjusted 724 Table 4.9",
+        "sunSign": "Aquarius",
+        "forwardSteps": 2,
+        "forwardResult": "Aries",
+        "reverseSteps": 10,
+        "reverseResult": "Sagittarius"
+      },
+      {
+        "basis": "precession-updated 724 boundary (historical rates)",
+        "sunSign": "Pisces",
+        "forwardSteps": 2,
+        "forwardResult": "Taurus",
+        "reverseSteps": 10,
+        "reverseResult": "Capricorn"
+      }
+    ],
+    "interpretation": "Under the later Ming formula, neither the unadjusted Aquarius nor the precession-updated Pisces Sun-sign scenario yields the 1113 Scorpio ascendant for 丑時. This is a conditional mismatch; the 999 phrase may not be identical to the later formula, and the actual 1113 solar-sign parameter remains unverified."
+  },
+  "assertions": "all passed"
+}
