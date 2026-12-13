@@ -2,7 +2,9 @@
 
 作者：Codex，2026-12-13。只在 `codex/triangulation` 维护。按[功能转换研究纲要](功能转换研究纲要.md)推进。TX006 的《太白》版本校勘仍待证。
 
-当前 [TX010 同问妻星](TX010/README.md) · [证据](TX010/sources.json) · [实跑](TX010/actual.json) · [TX011 定向作用](../../凭证/三线交叉_TX010转011_20261213_codex.md)。
+当前 [TX011 作用是否一起停](TX011/README.md) · [证据](TX011/sources.json) · [实跑](TX011/actual.json) · [TX012 救援与受制](../../凭证/三线交叉_TX011转012_20261213_codex.md)。
+
+既有 [TX010 同问妻星](TX010/README.md) · [证据](TX010/sources.json) · [实跑](TX010/actual.json) · [TX011 定向作用](../../凭证/三线交叉_TX010转011_20261213_codex.md)。
 
 本线比较同一个问题在不同术式中如何得到答案。若一项校勘无论读成哪一种都不改变比较，保留为旁证，不自动接替主问题。TX009「解空与救援」仅为类比，第二支和卷七异文暂存。
 
@@ -54,7 +56,11 @@ python -B -X utf8 实验/三线交叉_TX009_codex.py --check
 python -B -X utf8 实验/test_三线交叉_TX009_codex.py -v
 python -B -X utf8 实验/三线交叉_TX010_codex.py --check
 python -B -X utf8 实验/test_三线交叉_TX010_codex.py -v
+python -B -X utf8 实验/三线交叉_TX011_codex.py --check
+python -B -X utf8 实验/test_三线交叉_TX011_codex.py -v
 ```
+
+TX011 须 TX010 的 014128cc9、GZ1257、IR138、SJ-V04-P 历史。加 `--pdf 路径` 另验《星命溯源》卷四至五整件；不传只核本地摘图与清单。数字化转录和人工释读不能替代原版鉴定。
 
 TX010 须 TX009 的 412c04932、GZ1257、IR138、SJ-V04-P 历史。只消费固定资料；手卷资料来自旧核录与论文转录，不是新排古星历。
 

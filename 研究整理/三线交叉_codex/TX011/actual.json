@@ -1,0 +1,235 @@
+{
+  "manifest": "04f90f8a94528c4ebe089d433084e629922ff3dd31b035c40cea9849ceda236a",
+  "blobs": {
+    "old": "f3acd41bcf59823428e437f3c74d151eea285c23",
+    "res": "adec4066da394073a5e03a3d6157b2862b6df6c2",
+    "ir": "75c99071bfe0d736ad0f92e324418e44900124fe",
+    "sj": "9cce84edb58be1da89d7363ac6b2cab960ea5eb3",
+    "x": "600a0c0a22c4a8ad309914b0e1505f5c4e96ca3b",
+    "xs": "47f817dc7f4054a19a5ecee42743b90c46ee4cbd",
+    "zmetal": "41d81b99bd3bb0cfc1d0096b2e48b15cd5c0c205",
+    "moon": "cd9910ab684e137f61470419d6337b3a9a9a8fb2",
+    "zp8": "fe885a5b595e9e14128696fd39f1c1b1951e048d",
+    "zp16": "cb405b45c2aa05134c5cc0efe817348188dbfa38",
+    "zp17": "fdb08271d21476e36d8933fd83f53b0fc5d18dfb",
+    "zp23": "7e145db692ed81b314c63a0cc411cb33f02c47a4"
+  },
+  "inherited": {
+    "rescue": {
+      "victim": "土",
+      "attacker": "木",
+      "child": "金",
+      "childRestrainsAttacker": true,
+      "indianChildToAttacker": 0
+    },
+    "nested": [
+      {
+        "secondRescue": false,
+        "firstRescuerInitiallyBlocked": true,
+        "firstRescuerActive": false,
+        "originalRescueAvailable": false
+      },
+      {
+        "secondRescue": true,
+        "firstRescuerInitiallyBlocked": true,
+        "firstRescuerActive": true,
+        "originalRescueAvailable": true
+      }
+    ],
+    "changing_reference": [
+      {
+        "actor": "火",
+        "literal": "被生",
+        "root": "土",
+        "root_relative": "生",
+        "target": "木",
+        "text": "生"
+      },
+      {
+        "actor": "火",
+        "literal": "克",
+        "root": "土",
+        "root_relative": "生",
+        "target": "金",
+        "text": "生"
+      }
+    ],
+    "sj": "v02-f p063:L 水救已起之用；未说火仍能对另一目标施用"
+  },
+  "local": [
+    {
+      "ref": "x:15",
+      "edges": [
+        {
+          "reading": "火克金",
+          "relation": "火克金",
+          "active": true
+        },
+        {
+          "reading": "火生土",
+          "relation": "火生土",
+          "active": false
+        }
+      ],
+      "refutes_shared_switch": true
+    },
+    {
+      "ref": "zmetal:83",
+      "edges": [
+        {
+          "reading": "金克木",
+          "relation": "金克木",
+          "active": false
+        },
+        {
+          "reading": "金助水",
+          "relation": "金助水",
+          "active": true
+        }
+      ],
+      "refutes_shared_switch": true
+    },
+    {
+      "ref": "zp16:9",
+      "edges": [
+        {
+          "reading": "壬克丙",
+          "relation": "壬克丙",
+          "active": false
+        },
+        {
+          "reading": "壬泄辛",
+          "relation": "辛生壬",
+          "active": true
+        }
+      ],
+      "refutes_shared_switch": true
+    },
+    {
+      "ref": "zp23:15",
+      "edges": [
+        {
+          "reading": "戊合癸",
+          "relation": "戊与癸合",
+          "active": false
+        },
+        {
+          "reading": "戊泄丙",
+          "relation": "丙生戊",
+          "active": true
+        }
+      ],
+      "refutes_shared_switch": true
+    }
+  ],
+  "assist_unknown": {
+    "ref": "zmetal:83",
+    "edges": [
+      {
+        "reading": "金克木",
+        "relation": "金克木",
+        "active": false
+      },
+      {
+        "reading": "金助水",
+        "relation": "金助水",
+        "active": null
+      }
+    ],
+    "refutes_shared_switch": false
+  },
+  "priority_failures": {
+    "assist_read": {
+      "克": [
+        "zmetal:83"
+      ],
+      "生助": [
+        "x:15"
+      ]
+    },
+    "assist_unknown": {
+      "克": [],
+      "生助": [
+        "x:15"
+      ]
+    }
+  },
+  "groups": [
+    {
+      "line": 15,
+      "rows": [
+        {
+          "order": "癸甲丙戊",
+          "between": "甲丙",
+          "adjacent": false,
+          "not_endpoints": false,
+          "specific": false,
+          "text": false
+        },
+        {
+          "order": "戊癸丙甲",
+          "between": "",
+          "adjacent": true,
+          "not_endpoints": true,
+          "specific": true,
+          "text": true
+        },
+        {
+          "order": "甲癸丙戊",
+          "between": "丙",
+          "adjacent": false,
+          "not_endpoints": true,
+          "specific": true,
+          "text": true
+        }
+      ],
+      "set_only_possible": false,
+      "mismatches": {
+        "adjacent": [
+          "甲癸丙戊"
+        ],
+        "not_endpoints": [],
+        "specific": []
+      },
+      "location_and_specific_indistinguishable": true
+    },
+    {
+      "line": 19,
+      "rows": [
+        {
+          "order": "壬戊辛丙",
+          "between": "戊辛",
+          "adjacent": false,
+          "not_endpoints": false,
+          "specific": false,
+          "text": false
+        },
+        {
+          "order": "丙壬辛戊",
+          "between": "",
+          "adjacent": true,
+          "not_endpoints": true,
+          "specific": true,
+          "text": true
+        },
+        {
+          "order": "戊丙辛壬",
+          "between": "辛",
+          "adjacent": false,
+          "not_endpoints": true,
+          "specific": true,
+          "text": true
+        }
+      ],
+      "set_only_possible": false,
+      "mismatches": {
+        "adjacent": [
+          "戊丙辛壬"
+        ],
+        "not_endpoints": [],
+        "specific": []
+      },
+      "location_and_specific_indistinguishable": true
+    }
+  ]
+}
