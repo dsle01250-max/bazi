@@ -109,7 +109,7 @@ const output = {
     computed_opposite: BR[p4071B],
     third_clause_sign_branch: BR[p4071ThirdClauseMoonSign],
     body_is_not_third_clause_sign: p4071B !== p4071ThirdClauseMoonSign,
-    evidence: "Ge 2025 P.4071 study; manuscript contains one client's 命宫日 and 身宫日 sections; identity as Cao Yanguong remains a hypothesis."
+    evidence: "Ge 2025 P.4071 study; first, second and fourth clauses point to Fang/Scorpio; the separate third Wing/Virgo clause is hypothesized to derive from Daji Jing. Identity as Cao Yanguong remains a hypothesis."
   },
   assertions: {
     sun_to_mao_matches_1113_asc: M_sun_to_mao === A,
