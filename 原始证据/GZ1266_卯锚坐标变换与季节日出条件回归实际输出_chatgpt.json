@@ -1,0 +1,239 @@
+{
+  "status": "PASS",
+  "operator": {
+    "branchCoordinate": "M_branch = (SunBranch + EastAnchor - BirthHour) mod 12",
+    "zodiacCoordinate": "M_sign = (SunSign + BirthHour - EastAnchor) mod 12",
+    "signBranchMapping": "Aries=戌, Taurus=酉, Gemini=申, Cancer=未, Leo=午, Virgo=巳, Libra=辰, Scorpio=卯, Sagittarius=寅, Capricorn=丑, Aquarius=子, Pisces=亥",
+    "interpretation": "The apparent direction reversal is a coordinate-basis issue: branch labels and zodiac-sign labels run in opposite directions in this mapping."
+  },
+  "independentExamples": {
+    "yusiChen": {
+      "sunSign": "Gemini",
+      "sunBranch": "申",
+      "birthHour": "辰",
+      "anchor": "卯",
+      "branchShift": 11,
+      "zodiacShift": 1,
+      "resultBranch": "未",
+      "resultSign": "Cancer"
+    },
+    "xixiaChen": {
+      "sunSign": "Scorpio",
+      "sunBranch": "卯",
+      "birthHour": "辰",
+      "anchor": "卯",
+      "branchShift": 11,
+      "zodiacShift": 1,
+      "resultBranch": "寅",
+      "resultSign": "Sagittarius"
+    },
+    "zhangGuoYou": {
+      "sunSign": "Aquarius",
+      "sunBranch": "子",
+      "birthHour": "酉",
+      "anchor": "卯",
+      "branchShift": 6,
+      "zodiacShift": 6,
+      "resultBranch": "午",
+      "resultSign": "Leo"
+    },
+    "maoBirth": {
+      "sunSign": "Aquarius",
+      "sunBranch": "子",
+      "birthHour": "卯",
+      "anchor": "卯",
+      "branchShift": 0,
+      "zodiacShift": 0,
+      "resultBranch": "子",
+      "resultSign": "Aquarius"
+    }
+  },
+  "fixedMao1113": {
+    "Aquarius": {
+      "sunSign": "Aquarius",
+      "sunBranch": "子",
+      "birthHour": "丑",
+      "anchor": "卯",
+      "branchShift": 2,
+      "zodiacShift": 10,
+      "resultBranch": "寅",
+      "resultSign": "Sagittarius"
+    },
+    "Pisces": {
+      "sunSign": "Pisces",
+      "sunBranch": "亥",
+      "birthHour": "丑",
+      "anchor": "卯",
+      "branchShift": 2,
+      "zodiacShift": 10,
+      "resultBranch": "丑",
+      "resultSign": "Capricorn"
+    }
+  },
+  "seasonal1113": [
+    {
+      "anchor": "寅",
+      "Aquarius": {
+        "sunSign": "Aquarius",
+        "sunBranch": "子",
+        "birthHour": "丑",
+        "anchor": "寅",
+        "branchShift": 1,
+        "zodiacShift": 11,
+        "resultBranch": "丑",
+        "resultSign": "Capricorn"
+      },
+      "Pisces": {
+        "sunSign": "Pisces",
+        "sunBranch": "亥",
+        "birthHour": "丑",
+        "anchor": "寅",
+        "branchShift": 1,
+        "zodiacShift": 11,
+        "resultBranch": "子",
+        "resultSign": "Aquarius"
+      }
+    },
+    {
+      "anchor": "卯",
+      "Aquarius": {
+        "sunSign": "Aquarius",
+        "sunBranch": "子",
+        "birthHour": "丑",
+        "anchor": "卯",
+        "branchShift": 2,
+        "zodiacShift": 10,
+        "resultBranch": "寅",
+        "resultSign": "Sagittarius"
+      },
+      "Pisces": {
+        "sunSign": "Pisces",
+        "sunBranch": "亥",
+        "birthHour": "丑",
+        "anchor": "卯",
+        "branchShift": 2,
+        "zodiacShift": 10,
+        "resultBranch": "丑",
+        "resultSign": "Capricorn"
+      }
+    },
+    {
+      "anchor": "辰",
+      "Aquarius": {
+        "sunSign": "Aquarius",
+        "sunBranch": "子",
+        "birthHour": "丑",
+        "anchor": "辰",
+        "branchShift": 3,
+        "zodiacShift": 9,
+        "resultBranch": "卯",
+        "resultSign": "Scorpio"
+      },
+      "Pisces": {
+        "sunSign": "Pisces",
+        "sunBranch": "亥",
+        "birthHour": "丑",
+        "anchor": "辰",
+        "branchShift": 3,
+        "zodiacShift": 9,
+        "resultBranch": "寅",
+        "resultSign": "Sagittarius"
+      }
+    }
+  ],
+  "sunriseControls": [
+    {
+      "label": "1113_nominal_Gregorian_Jan22",
+      "dayOfYear": 22,
+      "latitude": 25,
+      "declinationDeg": -19.92,
+      "sunriseLocalApparentHour": 6.6486,
+      "branch": "卯"
+    },
+    {
+      "label": "1113_nominal_Gregorian_Jan22",
+      "dayOfYear": 22,
+      "latitude": 30,
+      "declinationDeg": -19.92,
+      "sunriseLocalApparentHour": 6.8051,
+      "branch": "卯"
+    },
+    {
+      "label": "1113_nominal_Gregorian_Jan22",
+      "dayOfYear": 22,
+      "latitude": 35,
+      "declinationDeg": -19.92,
+      "sunriseLocalApparentHour": 6.9799,
+      "branch": "卯"
+    },
+    {
+      "label": "1113_nominal_Gregorian_Jan22",
+      "dayOfYear": 22,
+      "latitude": 36,
+      "declinationDeg": -19.92,
+      "sunriseLocalApparentHour": 7.0177,
+      "branch": "辰"
+    },
+    {
+      "label": "1113_nominal_Gregorian_Jan22",
+      "dayOfYear": 22,
+      "latitude": 40,
+      "declinationDeg": -19.92,
+      "sunriseLocalApparentHour": 7.1802,
+      "branch": "辰"
+    },
+    {
+      "label": "1268_nominal_Gregorian_Aug13",
+      "dayOfYear": 225,
+      "latitude": 25,
+      "declinationDeg": 14.422,
+      "sunriseLocalApparentHour": 5.5408,
+      "branch": "卯"
+    },
+    {
+      "label": "1268_nominal_Gregorian_Aug13",
+      "dayOfYear": 225,
+      "latitude": 30,
+      "declinationDeg": 14.422,
+      "sunriseLocalApparentHour": 5.4308,
+      "branch": "卯"
+    },
+    {
+      "label": "1268_nominal_Gregorian_Aug13",
+      "dayOfYear": 225,
+      "latitude": 35,
+      "declinationDeg": 14.422,
+      "sunriseLocalApparentHour": 5.3084,
+      "branch": "卯"
+    },
+    {
+      "label": "1268_nominal_Gregorian_Aug13",
+      "dayOfYear": 225,
+      "latitude": 36,
+      "declinationDeg": 14.422,
+      "sunriseLocalApparentHour": 5.2821,
+      "branch": "卯"
+    },
+    {
+      "label": "1268_nominal_Gregorian_Aug13",
+      "dayOfYear": 225,
+      "latitude": 40,
+      "declinationDeg": 14.422,
+      "sunriseLocalApparentHour": 5.1692,
+      "branch": "卯"
+    }
+  ],
+  "seasonalMidLatitude": {
+    "latitude": 35,
+    "winterSunrise": 7.1782,
+    "winterBranch": "辰",
+    "summerSunrise": 4.8218,
+    "summerBranch": "寅"
+  },
+  "priorError": "The earlier GZ1265 script added the branch-coordinate offset (Mao - birthHour) directly to the zodiac-sign index. The You→Mao six-step example was symmetric and did not expose this. The non-symmetric Chen examples resolve the orientation; prior Aries/Taurus outputs are superseded.",
+  "limits": [
+    "The 1113 and 1268 Gregorian dates are provisional conversions from Julian dates; the existing one-day source discrepancy remains OPEN.",
+    "Sunrise values are approximate spherical-geometry controls in local apparent solar time; no refraction, terrain, elevation, historical clock realization, or confirmed birthplace is included.",
+    "A seasonal Chen anchor would reproduce 1113 Scorpio only under the Aquarius solar-sign hypothesis; the actual 1113 solar sign and birthplace remain unverified."
+  ]
+}
