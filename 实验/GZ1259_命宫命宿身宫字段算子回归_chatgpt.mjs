@@ -18,7 +18,7 @@ const B_opposite_asc = mod(A + 6);
 
 const p4071M = BR.indexOf(branchOfSign("Scorpio"));
 const p4071B = mod(p4071M + 6);
-const p4071Moon = BR.indexOf(branchOfSign("Virgo"));
+const p4071ThirdClauseMoonSign = BR.indexOf(branchOfSign("Virgo"));
 
 const output = {
   experiment: "GZ1259 minimal field/operator discrimination; no new ephemeris",
@@ -104,10 +104,11 @@ const output = {
     birth_record: "930-10-03; 庚寅丙戌己巳; 房日兔; 申时",
     reported_minggong: "Scorpio / 天蝎宫 / 卯",
     reported_shengong: "Taurus / 金牛宫 / 酉 (Ge 2025 reconstruction as opposite of 命宫)",
-    moon_location: "Wing / 翼宿; Virgo / 双女宫",
+    birth_lodge_anchor: "Fang / 房宿 (first, second, fourth clauses)",
+    alternate_moon_clause: "Wing / 翼宿; Virgo / 双女宫 (third clause; Ge suggests a Daji Jing-derived entry, not a secure same-moment lunar position)",
     computed_opposite: BR[p4071B],
-    moon_sign_branch: BR[p4071Moon],
-    body_is_not_direct_moon_sign: p4071B !== p4071Moon,
+    third_clause_sign_branch: BR[p4071ThirdClauseMoonSign],
+    body_is_not_third_clause_sign: p4071B !== p4071ThirdClauseMoonSign,
     evidence: "Ge 2025 P.4071 study; manuscript contains one client's 命宫日 and 身宫日 sections; identity as Cao Yanguong remains a hypothesis."
   },
   assertions: {
@@ -115,7 +116,7 @@ const output = {
     direct_moon_body_matches_1113_presiding_sign: B_moon_direct === L,
     three_body_operators_distinct: new Set([B_moon_direct, B_moon_to_you, B_opposite_asc]).size === 3,
     p4071_opposite_matches_reported_body: p4071B === BR.indexOf("酉"),
-    p4071_opposite_differs_from_moon_sign: p4071B !== p4071Moon
+    p4071_opposite_differs_from_third_clause_sign: p4071B !== p4071ThirdClauseMoonSign
   },
   verdict: {
     three_distinct_registers_in_one_chart: true,
