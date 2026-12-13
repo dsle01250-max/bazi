@@ -1,2 +1,0 @@
-# GZ714→GZ715
-2026-12-06 GZ714｜MAGIC_72_18_MAINLINE / DIRECT_RESEARCH_EXECUTED / CONDITIONAL_E1_E2：前驱c7ca8a786ecea83388efd8e4c31c588480b0a62f CI47554856563初查in_progress。实读稽览图L198–222、繁体全文检索非太平、灵枢L7–14及黄帝陵L66–108，汗/旱异文；复用GZ713/711/710。V8 541 checks；消息12四正4杂48，整块/一辰观测预算京80.7俞81.05均77.05日，非驻留；土交界及三上类型、八风合成移日3×3矩阵保存。GZ715追三上爻强弱及具名候气，原影/全库查重/九筹仍BLOCKED，E3/E4/E5不升，main/master冻结。原始证据/GZ714_杂卦一辰尽日与八风移日观测门控反证_chatgpt.md、实验/GZ714_杂卦一辰尽日与八风移日观测门控反证_chatgpt.mjs、原始证据/GZ714_杂卦一辰尽日与八风移日观测门控反证实际输出_chatgpt.json。
