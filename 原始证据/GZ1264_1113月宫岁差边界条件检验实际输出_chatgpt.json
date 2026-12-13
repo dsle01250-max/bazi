@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "evidenceBasis": {
+    "Kotyk2017": "Moon 4.93° in Wei; the 724-era Table 4.9 places the Sagittarius boundary at 6° Wei; the 1113 diagram and 本主宮 label place it in Sagittarius; Kotyk notes possible precession updates by the 12th century.",
+    "Kobayashi2019": "Huihui Lifa image-longitude correction: add 4 arcminutes every 5 years; same palace-branch correspondence appears in the 1113 and 1268 Japanese horoscopes.",
+    "limitation": "The Huihui rate is a comparative control. It does not establish that the Japanese horoscope compiler used that rate or that this exact boundary was corrected in this way."
+  },
+  "assumptions": {
+    "relativeMotion": "For this conditional test, the tropical sign boundary is projected westward relative to fixed lunar-station coordinates as epoch advances.",
+    "baseBoundary": "Sagittarius begins at 6° Wei in the 724 parameter table.",
+    "moonPosition": "Moon at 4.93° Wei.",
+    "boundaryUnits": "Degrees measured from the beginning of the Wei lunar station."
+  },
+  "elapsedYears": 389,
+  "huihuiRateControl": {
+    "correction": "4 arcminutes / 5 years = 0.8 arcminute / year = 1 degree / 75 years",
+    "shiftDegrees": 5.186667,
+    "adjustedBoundaryWeiDegrees": 0.813333,
+    "moonBeyondBoundaryDegrees": 4.116667,
+    "conditionalSign": "Sagittarius"
+  },
+  "modernRateControl": {
+    "meanPrecessionArcsecondsPerYear": 50.29,
+    "shiftDegrees": 5.434114,
+    "adjustedBoundaryWeiDegrees": 0.565886,
+    "moonBeyondBoundaryDegrees": 4.364114,
+    "conditionalSign": "Sagittarius"
+  },
+  "signBranchMapping": {
+    "Aries": "戌",
+    "Taurus": "酉",
+    "Gemini": "申",
+    "Cancer": "未",
+    "Leo": "午",
+    "Virgo": "巳",
+    "Libra": "辰",
+    "Scorpio": "卯",
+    "Sagittarius": "寅",
+    "Capricorn": "丑",
+    "Aquarius": "子",
+    "Pisces": "亥"
+  },
+  "conditionalHouseSequence": [
+    {
+      "house": "I",
+      "sign": "Scorpio",
+      "branch": "卯"
+    },
+    {
+      "house": "II",
+      "sign": "Sagittarius",
+      "branch": "寅"
+    },
+    {
+      "house": "III",
+      "sign": "Capricorn",
+      "branch": "丑"
+    },
+    {
+      "house": "IV",
+      "sign": "Aquarius",
+      "branch": "子"
+    },
+    {
+      "house": "V",
+      "sign": "Pisces",
+      "branch": "亥"
+    },
+    {
+      "house": "VI",
+      "sign": "Aries",
+      "branch": "戌"
+    },
+    {
+      "house": "VII",
+      "sign": "Taurus",
+      "branch": "酉"
+    },
+    {
+      "house": "VIII",
+      "sign": "Gemini",
+      "branch": "申"
+    },
+    {
+      "house": "IX",
+      "sign": "Cancer",
+      "branch": "未"
+    },
+    {
+      "house": "X",
+      "sign": "Leo",
+      "branch": "午"
+    },
+    {
+      "house": "XI",
+      "sign": "Virgo",
+      "branch": "巳"
+    },
+    {
+      "house": "XII",
+      "sign": "Libra",
+      "branch": "辰"
+    }
+  ],
+  "interpretation": "Both historical-rate and modern-rate controls place 4.93° Wei inside Sagittarius if the 724 boundary is shifted by the stated precession amount. This is a quantitative compatibility result, not proof of the Japanese chart's actual parameter source.",
+  "assertions": "all passed"
+}
