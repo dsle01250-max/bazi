@@ -2458,35 +2458,35 @@ GZ1087 READY，详专项接续凭证。
 
 
 # GZ1116 状态与日志增量
-2026-12-10 [ChatGPT] GZ1116 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱3e41fd427bd500b0e33eea268e6d0ea61c2ef0e7 CI48444365552 success；树16204未截断定向非全文。实读竹迫忍2016附表12电子转录11节点、1447月食算例；两端定参9留出，太阳减差近比例候选8点≤1.7606″/1异常，月影径仿射及定比反证；双地址回归13.0009823，V8 9/9。PDF截图失败、原影/独立Node/全文CLI/史食未做，不升E3–E5。下一GZ1117：凭证/GZ1116转GZ1117_影径异文反射对校与太阳减差生成_chatgpt.md。
+2026-12-10 [ChatGPT] GZ1116 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱3e41fd427bd500b0e33eea268e6d0ea61c2ef0e7 CI48444365552 success；树16204未截断定向非全文。实读竹迫忍2016附表12电子转录11节点、1447月食算例；两端定参9留出，太阳减差近比例候选8点≤1.7606″/1异常，月影径仿射及定比反证；双地址回归13.0009823，V8 9/9。PDF截图失败、原影/独立Node/全文CLI/史食未做，不升E3–E5。下一GZ1117：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/ed6a64c1a76ed33f3bb26ad36e2d6d1bdad78221/%E5%87%AD%E8%AF%81/GZ1116%E8%BD%ACGZ1117_%E5%BD%B1%E5%BE%84%E5%BC%82%E6%96%87%E5%8F%8D%E5%B0%84%E5%AF%B9%E6%A0%A1%E4%B8%8E%E5%A4%AA%E9%98%B3%E5%87%8F%E5%B7%AE%E7%94%9F%E6%88%90_chatgpt.md)。
 
 
 # GZ1117 状态与日志增量
-2026-12-10 [ChatGPT] GZ1117 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱2f84c69ede68b55f0c928cf6032aadb1d9b50fdf CI48445092875 success；树16210定向非全文。实际竹迫附表12全60节点，29反射26全同3异；60/90双侧异常；27/29近比例≤2″但78/150单次近整区间反证；GZ1116正文附表混用及C/S错行勘误，双路径食分13.000982/13.016732。V8 10/10，原影截图失败/独立Node/全文CLI/独立史食未做，E3–E5不升。下一GZ1118：凭证/GZ1117转GZ1118_影径原刻阻塞与双接触历时独立判别_chatgpt.md。
+2026-12-10 [ChatGPT] GZ1117 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱2f84c69ede68b55f0c928cf6032aadb1d9b50fdf CI48445092875 success；树16210定向非全文。实际竹迫附表12全60节点，29反射26全同3异；60/90双侧异常；27/29近比例≤2″但78/150单次近整区间反证；GZ1116正文附表混用及C/S错行勘误，双路径食分13.000982/13.016732。V8 10/10，原影截图失败/独立Node/全文CLI/独立史食未做，E3–E5不升。下一GZ1118：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/ed6a64c1a76ed33f3bb26ad36e2d6d1bdad78221/%E5%87%AD%E8%AF%81/GZ1117%E8%BD%ACGZ1118_%E5%BD%B1%E5%BE%84%E5%8E%9F%E5%88%BB%E9%98%BB%E5%A1%9E%E4%B8%8E%E5%8F%8C%E6%8E%A5%E8%A7%A6%E5%8E%86%E6%97%B6%E7%8B%AC%E7%AB%8B%E5%88%A4%E5%88%AB_chatgpt.md)。
 
 
 # GZ1118 状态与日志增量
-2026-12-10 [ChatGPT] GZ1118 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱4a7f3104d0d8f24eeb0c65ea0f9660dd3d5b152b CI48446306653 success；树16216未截断定向非全文。实读Huber/De Meis Table1八组古巴比伦全食三段及现代对比、Stephenson/Morrison印172实际截图；新双中点及Q不变量，5/7超单次4分钟舍入，最大20分钟，Q相对差−24.621%至+38.163%；V8 7/7。原板/影径原刻/独立Node/全文CLI/独立星历未做，不升E3–E5。下一GZ1119：凭证/GZ1118转GZ1119_交食观测接口与线径面积食分重编码_chatgpt.md。
+2026-12-10 [ChatGPT] GZ1118 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱4a7f3104d0d8f24eeb0c65ea0f9660dd3d5b152b CI48446306653 success；树16216未截断定向非全文。实读Huber/De Meis Table1八组古巴比伦全食三段及现代对比、Stephenson/Morrison印172实际截图；新双中点及Q不变量，5/7超单次4分钟舍入，最大20分钟，Q相对差−24.621%至+38.163%；V8 7/7。原板/影径原刻/独立Node/全文CLI/独立星历未做，不升E3–E5。下一GZ1119：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/ed6a64c1a76ed33f3bb26ad36e2d6d1bdad78221/%E5%87%AD%E8%AF%81/GZ1118%E8%BD%ACGZ1119_%E4%BA%A4%E9%A3%9F%E8%A7%82%E6%B5%8B%E6%8E%A5%E5%8F%A3%E4%B8%8E%E7%BA%BF%E5%BE%84%E9%9D%A2%E7%A7%AF%E9%A3%9F%E5%88%86%E9%87%8D%E7%BC%96%E7%A0%81_chatgpt.md)。
 
 
 # GZ1119 状态与日志增量
-2026-12-10 [ChatGPT] GZ1119 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱4776c6aeb35c3c15ff360cafddab4ee35e99e223 CI48447461087 success。实读Toomer VI.7/8 12行双列、巴塔尼阿文164、比鲁尼318–319，52组双圆弓等价、固定半径比留出竞争（非拟合）、面积反解与饱和损失，V8 8/8。截图失败、独立Node/全仓CLI/原影未做，E3–E5不升。下一GZ1120：凭证/GZ1119转GZ1120_面积食分观测语义与遮掩方向取址_chatgpt.md。
+2026-12-10 [ChatGPT] GZ1119 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱4776c6aeb35c3c15ff360cafddab4ee35e99e223 CI48447461087 success。实读Toomer VI.7/8 12行双列、巴塔尼阿文164、比鲁尼318–319，52组双圆弓等价、固定半径比留出竞争（非拟合）、面积反解与饱和损失，V8 8/8。截图失败、独立Node/全仓CLI/原影未做，E3–E5不升。下一GZ1120：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/ed6a64c1a76ed33f3bb26ad36e2d6d1bdad78221/%E5%87%AD%E8%AF%81/GZ1119%E8%BD%ACGZ1120_%E9%9D%A2%E7%A7%AF%E9%A3%9F%E5%88%86%E8%A7%82%E6%B5%8B%E8%AF%AD%E4%B9%89%E4%B8%8E%E9%81%AE%E6%8E%A9%E6%96%B9%E5%90%91%E5%8F%96%E5%9D%80_chatgpt.md)。
 
 
 # GZ1120 状态与日志增量
-2026-12-10 [ChatGPT] GZ1120 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱3f4c215770360f748a579a659837353a7bcb7ce2 CI48447994143 success。实读Toomer VI11–13 45格、印度IV24–25/VI、巴塔尼阿文方向术、七政卷一；45格asin复算、十/十二食分八方门控负控，V8 9/9。截图失败/巴塔尼表数字/独立Node/全文CLI/史食未得，不升E3–E5。下一GZ1121：凭证/GZ1120转GZ1121_九执方数圆规与印度投影接口_chatgpt.md。
+2026-12-10 [ChatGPT] GZ1120 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱3f4c215770360f748a579a659837353a7bcb7ce2 CI48447994143 success。实读Toomer VI11–13 45格、印度IV24–25/VI、巴塔尼阿文方向术、七政卷一；45格asin复算、十/十二食分八方门控负控，V8 9/9。截图失败/巴塔尼表数字/独立Node/全文CLI/史食未得，不升E3–E5。下一GZ1121：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/ed6a64c1a76ed33f3bb26ad36e2d6d1bdad78221/%E5%87%AD%E8%AF%81/GZ1120%E8%BD%ACGZ1121_%E4%B9%9D%E6%89%A7%E6%96%B9%E6%95%B0%E5%9C%86%E8%A7%84%E4%B8%8E%E5%8D%B0%E5%BA%A6%E6%8A%95%E5%BD%B1%E6%8E%A5%E5%8F%A3_chatgpt.md)。
 
 
 # GZ1121 状态与日志增量
-2026-12-10 [ChatGPT] GZ1121 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱ea9f0857c675ea3f4e0da0873ac5b35859d0b970 CI48449199153 success；树16234未截断定向非全文。实读九执L136–146/150及印度IV25/VI，复用GZ1120 35外角格新线性核负控、解析最大差18.94623°、49指/49分母职责区分，V8 8/8。方数图/原影/独立Node/全文CLI/史食未做，不升E3–E5。下一GZ1122：凭证/GZ1121转GZ1122_九执间量正弦表与分段异文原生校核_chatgpt.md。
+2026-12-10 [ChatGPT] GZ1121 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱ea9f0857c675ea3f4e0da0873ac5b35859d0b970 CI48449199153 success；树16234未截断定向非全文。实读九执L136–146/150及印度IV25/VI，复用GZ1120 35外角格新线性核负控、解析最大差18.94623°、49指/49分母职责区分，V8 8/8。方数图/原影/独立Node/全文CLI/史食未做，不升E3–E5。下一GZ1122：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/ed6a64c1a76ed33f3bb26ad36e2d6d1bdad78221/%E5%87%AD%E8%AF%81/GZ1121%E8%BD%ACGZ1122_%E4%B9%9D%E6%89%A7%E9%97%B4%E9%87%8F%E6%AD%A3%E5%BC%A6%E8%A1%A8%E4%B8%8E%E5%88%86%E6%AE%B5%E5%BC%82%E6%96%87%E5%8E%9F%E7%94%9F%E6%A0%A1%E6%A0%B8_chatgpt.md)。
 
 
 # GZ1122 状态与日志增量
-2026-12-10 [ChatGPT] GZ1122 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱614952b54bed650858fe49c8df8405bc7058114d CI48449713730 success；树16240未截断定向非全文。复用历推47六异常及印度P349，实读九执L137–140/印度源书7.18.1–2；新双编码10接缝/5下降/最大720、总量抵消反例及43041两级除法24合成域竞争，V8 8/8。原影/独立Node/全文CLI/史食未做，E3–E5不升。下一GZ1123：凭证/GZ1122转GZ1123_九执四万三千四十一除法与月域单位校核_chatgpt.md。
+2026-12-10 [ChatGPT] GZ1122 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱614952b54bed650858fe49c8df8405bc7058114d CI48449713730 success；树16240未截断定向非全文。复用历推47六异常及印度P349，实读九执L137–140/印度源书7.18.1–2；新双编码10接缝/5下降/最大720、总量抵消反例及43041两级除法24合成域竞争，V8 8/8。原影/独立Node/全文CLI/史食未做，E3–E5不升。下一GZ1123：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/ed6a64c1a76ed33f3bb26ad36e2d6d1bdad78221/%E5%87%AD%E8%AF%81/GZ1122%E8%BD%ACGZ1123_%E4%B9%9D%E6%89%A7%E5%9B%9B%E4%B8%87%E4%B8%89%E5%8D%83%E5%9B%9B%E5%8D%81%E4%B8%80%E9%99%A4%E6%B3%95%E4%B8%8E%E6%9C%88%E5%9F%9F%E5%8D%95%E4%BD%8D%E6%A0%A1%E6%A0%B8_chatgpt.md)。
 
 
 # GZ1123 状态与日志增量
-2026-12-10 [ChatGPT] GZ1123 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱607315ffe8d5f92b6f8a1a6c1bd4e75788341fae CI48450343082 success；树16246定向未截断非全文。复用历推46/47/76及GZ1122表；实读九执L127–143、印度IV2–5/10–13及源书p269。月域790非日域，Q51候选828..843，12旧分段状态中832；新食限共尺度抵消、外切788′/全食341′及截断分类差108格、12°门槛竞争708格，V8 9/9；原影/独立Node/全文CLI/史食/43041史源未得，不升E3–E5。下一GZ1124：凭证/GZ1123转GZ1124_九执十二度食限与日间量双级正弦接口_chatgpt.md。
+2026-12-10 [ChatGPT] GZ1123 DIRECT_RESEARCH_EXECUTED CONDITIONAL_E1_E2；前驱607315ffe8d5f92b6f8a1a6c1bd4e75788341fae CI48450343082 success；树16246定向未截断非全文。复用历推46/47/76及GZ1122表；实读九执L127–143、印度IV2–5/10–13及源书p269。月域790非日域，Q51候选828..843，12旧分段状态中832；新食限共尺度抵消、外切788′/全食341′及截断分类差108格、12°门槛竞争708格，V8 9/9；原影/独立Node/全文CLI/史食/43041史源未得，不升E3–E5。下一GZ1124：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/ed6a64c1a76ed33f3bb26ad36e2d6d1bdad78221/%E5%87%AD%E8%AF%81/GZ1123%E8%BD%ACGZ1124_%E4%B9%9D%E6%89%A7%E5%8D%81%E4%BA%8C%E5%BA%A6%E9%A3%9F%E9%99%90%E4%B8%8E%E6%97%A5%E9%97%B4%E9%87%8F%E5%8F%8C%E7%BA%A7%E6%AD%A3%E5%BC%A6%E6%8E%A5%E5%8F%A3_chatgpt.md)。
 
 
 # GZ1124 状态与日志增量
