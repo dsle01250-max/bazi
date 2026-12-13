@@ -1,0 +1,21 @@
+name: Targeted read-only redundancy audit
+on:
+  push:
+    branches: [chatgpt/astrology-lineage]
+    paths: ['.ci/redundancy-audit.trigger']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Scan Git objects without checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=1 --no-tags origin "$GITHUB_SHA"
+          git show "$GITHUB_SHA:工具/维护/audit_research_redundancy.py" > "$RUNNER_TEMP/audit.py"
+          python3 -X utf8 "$RUNNER_TEMP/audit.py" "$GITHUB_SHA"
