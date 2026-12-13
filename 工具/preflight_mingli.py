@@ -321,8 +321,12 @@ def p7():
     try:
         handoff = inspect(REPO)
     except HandoffError as exc:
-        print('   GZ 接续检查失败:%s' % exc)
+        print('   接续检查失败:%s' % exc)
         return False
+    if handoff and handoff.get('mode') == 'rolling_capsule':
+        print('   %s 滚动接续（%s）：%s，%d 项关键资产' % (
+            handoff['branch'], handoff['snapshot'][:12], handoff['state_file'], len(handoff['assets'])))
+        return judge_git(status_result)
     if handoff is not None:
         print('   %s → %s（%s）：%s' % (
             handoff['round'], handoff['next_round'], handoff['snapshot'][:12], handoff['receipt']))
