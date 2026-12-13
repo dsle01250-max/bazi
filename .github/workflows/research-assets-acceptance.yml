@@ -1,11 +1,21 @@
 name: Research assets full-checkout acceptance
+
+# Full checkout is intentionally opt-in by a dedicated path.
+# Ordinary research commits must not consume a full Actions run.
 on:
   push:
     branches:
       - chatgpt/astrology-lineage
-  workflow_dispatch:
+    paths:
+      - '.ci/full-acceptance.trigger'
+
 permissions:
   contents: read
+
+concurrency:
+  group: research-assets-full-checkout-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   acceptance:
     runs-on: ubuntu-latest
@@ -90,11 +100,13 @@ jobs:
         if: always()
         shell: bash
         run: node '工具/研究资产_chatgpt/semantic_context_packets.mjs' "$RUNNER_TEMP/research-acceptance"
-      - name: Preserve all results and complete search paths
-        if: always()
+      - name: Preserve minimal diagnostics only on failure
+        if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: research-acceptance-${{ github.sha }}
-          path: ${{ runner.temp }}/research-acceptance/
-          if-no-files-found: error
-          retention-days: 90
+          name: research-acceptance-diagnostics-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/research-acceptance/acceptance-report.json
+            ${{ runner.temp }}/research-acceptance/checkout-manifest.json
+          if-no-files-found: ignore
+          retention-days: 3
