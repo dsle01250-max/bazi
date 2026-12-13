@@ -1,0 +1,78 @@
+{
+  "epoch": {
+    "preferred_julian_date": "660-02-16",
+    "jdn": 1962169,
+    "weekday": "Sunday",
+    "source": "Yiengpruksawan 2018 citing Nakayama; Julian day 1962169",
+    "literature_conflict": {
+      "alternative_date": "660-02-18",
+      "source": "Isahaya & Lin 2017 footnote 41",
+      "status": "unresolved; 16 Feb fits both Japanese horoscope accumulated-day controls"
+    }
+  },
+  "horoscope_1113": {
+    "original_record_date": "Ten'ei 3/12/25, 戊申 day, 丑時",
+    "record_calendar_date": "1113-01-14 Julian",
+    "record_proleptic_gregorian": {
+      "year": 1113,
+      "month": 1,
+      "day": 21
+    },
+    "record_weekday": "Tuesday",
+    "record_sexagenary_day": "戊申",
+    "accumulated_days": 165428,
+    "count_implied_julian_date": {
+      "year": 1113,
+      "month": 1,
+      "day": 15
+    },
+    "count_implied_jdn": 2127596,
+    "count_implied_weekday": "Wednesday",
+    "count_implied_sexagenary_day": "己酉",
+    "count_for_literal_record_date_inclusive": 165427,
+    "offset_days": 1,
+    "source": "Kotyk 2018 p.64; Yano 1986 Table 3a gives Jan 15, Wednesday, Julian Day 2127596"
+  },
+  "horoscope_1268_control": {
+    "original_record_date": "Bunei 5/6/26",
+    "record_calendar_date": "1268-08-06 Julian",
+    "record_proleptic_gregorian": {
+      "year": 1268,
+      "month": 8,
+      "day": 13
+    },
+    "record_weekday": "Monday",
+    "record_sexagenary_day": "丙午",
+    "accumulated_days": 222245,
+    "count_implied_julian_date": {
+      "year": 1268,
+      "month": 8,
+      "day": 6
+    },
+    "count_implied_jdn": 2184413,
+    "count_implied_weekday": "Monday",
+    "count_for_literal_record_date_inclusive": 222245,
+    "offset_days": 0,
+    "source": "Kotyk 2018 p.64; Yano 1986 Table 3b gives Aug 6, Monday, Julian Day 2184413; Bunei 5/6/26 is Aug 13 proleptic Gregorian"
+  },
+  "frozen_p27_moon_check": {
+    "julian_1113_01_14_0200_lmt_longitude": 228.088,
+    "sign_on_record_date": "Scorpio",
+    "julian_1113_01_15_0200_lmt_longitude": 240.7532,
+    "sign_on_count_implied_date": "Sagittarius",
+    "historical_chart_moon_sign": "Sagittarius",
+    "interpretation": "Frozen P27 values; no new ephemeris run."
+  },
+  "assertions": {
+    "epoch_jdn_matches_published_value": true,
+    "count_165428_maps_to_1113_jan15": true,
+    "count_222245_maps_to_1268_aug6": true,
+    "1113_record_date_is_wushen": true,
+    "1113_technical_date_is_jiyou": true,
+    "1113_offset_one_day": true,
+    "1268_count_matches_record_date": true,
+    "yano_1113_wednesday": true,
+    "yano_1268_monday": true
+  },
+  "verdict": "The inclusive epoch-day convention is cross-validated by the 1268 control: 222245 maps exactly to Aug 6, 1268 Julian. The 1113 count 165428 maps to Jan 15, 1113 Julian, one day after the literal Ten'ei 3/12/25 date Jan 14. Thus the 1113 discrepancy is case-specific, not a universal inclusive-count artifact. The existence of two date registers is supported; the mechanism of the one-day offset remains OPEN."
+}
