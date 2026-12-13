@@ -176,7 +176,7 @@ def inspect_legacy(root, snapshot):
 def inspect(root=ROOT, ref="HEAD"):
     snapshot = git(root, "rev-parse", "--verify", "--end-of-options",
                    ref + "^{commit}").strip()
-    names = git(root, "ls-tree", "-r", "--name-only", snapshot).splitlines()
+    names = git(root, "ls-tree", "-r", "--name-only", "-z", snapshot).split("\0")
     if ACTIVE in names:
         return inspect_rolling(root, snapshot)
     return inspect_legacy(root, snapshot)
