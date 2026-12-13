@@ -24,12 +24,13 @@ const output = {
   experiment: "GZ1259 minimal field/operator discrimination; no new ephemeris",
   branch_order: BR.join(""),
   inputs_1113: {
-    birth_record: "1113-01-15, 01:00–03:00 (丑时)",
+    birth_record: "Ten'ei 3, 12/25, 01:00–03:00 (丑时); published conversion 1113-01-15 not independently revalidated",
+    source_witness: "Zoku Gunsho Ruiju vol.908; 1927 edition vol.31 upper, printed p.429 start; manuscript copy status and image access unresolved",
     historical_ascendant: "Scorpio / 蝎虫宫 / 卯",
     historical_moon_sign: "Sagittarius / 人马宫 / 寅",
     historical_moon_station: "Tail / 尾宿 4.93° / Mūla",
     conditional_sun_sign: "Capricorn / 丑",
-    note: "Sun sign and true ASC are frozen from P88's conditional Swiss/Moshier reconstruction; birth location remains unverified."
+    note: "Sun sign and true ASC are frozen from P88's conditional Swiss/Moshier reconstruction using the published date conversion and assumed Kyoto coordinates; birth location, time standard and date conversion remain unverified."
   },
   operators_1113: {
     ascendant_natal_palace: {
