@@ -51,6 +51,17 @@ Compute截图一处显示$11.20，明细按1959分钟计算为$11.75。截图没
 
 Actions API显示当前所有未过期artifact的字节数；账单明细显示本周期累计GB-hour。318.56 GB-hour若按30天/720小时折算，平均约0.442 GB。不能把0.4 GB Included usage当作当前所有artifact压缩包总字节数。
 
+
+### 保留最新2份时的清理量估算
+
+按本次API快照中创建时间最新的两份：
+
+- 保留artifact：16656765866（2,912,277 bytes）、16654746454（2,911,918 bytes），合计5,824,195 bytes；
+- 删除候选：1,076份；
+- 可释放artifact字节：2,619,862,312 bytes，约2.440 GiB。
+
+这是按当前API size_in_bytes计算的预估释放量；实际释放量以删除后GitHub重新统计为准。
+
 ## 3. 触发链与产物来源
 
 原workflow：`.github/workflows/research-assets-acceptance.yml`
@@ -99,3 +110,12 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 ```
 
 删除不可恢复；脚本不删除Git提交、研究资料、分支或workflow runs。此操作本轮未执行。
+
+
+## 7. 治理提交后的远端回读
+
+- 最新分支HEAD：\`e425a10e451541912cd9b90413e1cc8f74c33cad\`。
+- 8个治理文件均已从远端重新读取；路径、内容和GitHub blob均存在。
+- Actions Runs总数仍为1079；最新Run仍是49067155033，head_sha仍为治理前研究锚点556a2a30a2ba20d94f8659977722cea6b089d6f8。
+- 因而本次治理提交没有触发新的全量验收；专用触发文件尚未创建/更新。
+- 清理脚本已通过JavaScript语法检查，但未连接用户本地gh认证，也未执行删除；删除仍需用户本地dry-run和显式确认。
