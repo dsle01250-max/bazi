@@ -13,7 +13,7 @@
 
 - [存储治理协议](凭证/项目存储治理与无损接续协议_20261213_chatgpt.md)
 - [Actions使用审计](研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md)
-- [当前活动研究状态指针](研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md)
+- [当前滚动接续摘要](研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md)
 - [Actions artifact清理脚本](工具/维护/prune_research_acceptance_artifacts.mjs)：默认dry-run，删除需额外确认。
 
 本ChatGPT研究分支的全量验收仅由 `.ci/full-acceptance.trigger` 专用路径触发；普通研究push不再运行全量Actions。
@@ -29,19 +29,23 @@
 ## 有限任务验收与增量预检（2026-12-04 用户要求修正）
 必读[防复发规范](凭证/研究方法长期记忆_有限任务验收与增量预检防复发_20261204_chatgpt.md)。AGENTS仅保留规范，历史原件无损归档。先核活动请求、完整固定HEAD的精确预检；`rebase-preflight`同计划按对象增量迁移真实审核，不放宽发布门禁。终结BLOCKED与PASS分账，独立后续不受无关史料缺失阻塞，禁止长期以旁支代替验收。机器状态、CI和主接续优先于旧静态快照。
 
-## 接续 ChatGPT 的 GZ 研究
+## 接续 ChatGPT 的历法研究：滚动摘要机制
 
-在研究分支的提交页打开最近一轮的 `状态与日志增量`，再读同一轮 `凭证/` 下的接续稿。证据位于 `原始证据/`，分析位于 `研究整理/` 或 `备忘/`，独立程序和结果位于 `实验/`。最新一轮如果只提交了部分文件，等状态增量和接续稿齐备后再接下一轮。根 `状态.md` 和 `research-log.md` 可追溯早期记录。
+新Chat首先读取\`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md\`。该文件是唯一持续更新的自包含接续摘要，记录当前研究目标、已确认结果、未决问题、禁止重复事项、最后完成的真实操作、下一步唯一动作及关键资产路径。
 
-本地在研究分支运行下列命令。解析器读取指定 Git 快照，检查最新 GZ 一轮的状态、接续凭证、证据和研究稿。
+不再要求每个GZ节点创建一份\`GZnnn转GZ(n+1)\`接续凭证。GZ状态文件用于保存独立研究成果；活动摘要跨GZ持续滚动。准备换Chat或上下文接近上限时，将本轮增量并入永久研究资产，原位更新活动摘要，验证后一次原子提交；之后才清理已被正式资产吸收的临时草稿。
 
-```powershell
+旧GZ接续凭证仅作历史材料。新会话不必从最近一份旧凭证开始，也不必遍历全部GZ历史。
+
+本地在研究分支运行：
+
+\`\`\`powershell
 python -X utf8 工具/research_handoff_codex.py
 python -X utf8 工具/research_handoff_codex.py origin/chatgpt/astrology-lineage
 python -X utf8 工具/preflight_mingli.py --memo "研究整理/<本轮研究稿>.md"
-```
+\`\`\`
 
-天文跨实现检查需要 `ephem`、`skyfield` 和本地 JPL 星历核。可以用 `--ephemeris <本地路径>` 指定已有文件。预检退出码 0 表示全过，1 表示有红灯，2 表示有未测项或参数错误，原因以日志为准。
+新版解析器优先校验滚动活动摘要及其引用资产；对没有活动摘要的旧Git快照，保留旧GZ状态+凭证解析兼容。
 
 ## 长期强制参考系规范（2026-12-02 用户确认）
 

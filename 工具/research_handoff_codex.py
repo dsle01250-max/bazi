@@ -23,12 +23,12 @@ REQUIRED_HEADINGS = (
     "## 关键资产（按需读取）",
 )
 PREFIX = re.compile(
-    r"^(?:(?:研究整理|原始证据|凭证|实验)/|备忘/增量备忘_\\d{8}_)"
-    r"GZ(\\d+)(?=[_转])"
+    r"^(?:(?:研究整理|原始证据|凭证|实验)/|备忘/增量备忘_\d{8}_)"
+    r"GZ(\d+)(?=[_转])"
 )
-STATE = re.compile(r"^研究整理/(GZ\\d+)_状态(?:与)?日志增量_chatgpt\\.md$")
-NEXT = re.compile(r"^凭证/(GZ\\d+)转(GZ\\d+)_.+_chatgpt\\.md$")
-RECEIPT = re.compile(r"(?:接续凭证/|凭证/)(GZ\\d+转GZ\\d+_[^\\s。；]+?_chatgpt\\.md)")
+STATE = re.compile(r"^研究整理/(GZ\d+)_状态(?:与)?日志增量_chatgpt\.md$")
+NEXT = re.compile(r"^凭证/(GZ\d+)转(GZ\d+)_.+_chatgpt\.md$")
+RECEIPT = re.compile(r"(?:接续凭证/|凭证/)(GZ\d+转GZ\d+_[^\s。；]+?_chatgpt\.md)")
 
 
 class HandoffError(ValueError):
@@ -58,7 +58,7 @@ def git_bytes(root, *args):
 
 
 def section(body, heading):
-    pattern = r"(?ms)^" + re.escape(heading) + r"\\s*\\n(.*?)(?=^## |\\Z)"
+    pattern = r"(?ms)^" + re.escape(heading) + r"\s*\n(.*?)(?=^## |\Z)"
     match = re.search(pattern, body)
     return match.group(1).strip() if match else ""
 
@@ -76,7 +76,7 @@ def inspect_rolling(root, snapshot):
     asset_section = section(body, "## 关键资产（按需读取）")
     paths = []
     for line in asset_section.splitlines():
-        for candidate in re.findall(r"`([^`]+)`", line):
+        for candidate in re.findall(r"\u0060([^\u0060]+)\u0060", line):
             if "/" in candidate and not candidate.startswith(("http://", "https://")):
                 if candidate not in paths:
                     paths.append(candidate)
@@ -114,7 +114,7 @@ def inspect_rolling(root, snapshot):
 def inspect_legacy(root, snapshot):
     """Read old snapshots that predate the rolling active-state capsule."""
     files = git(root, "ls-tree", "-rz", "--name-only", snapshot, "--",
-                "研究整理", "原始证据", "凭证", "备忘", "实验").split("\\0")
+                "研究整理", "原始证据", "凭证", "备忘", "实验").split("\0")
     states = {}
     for path in files:
         match = STATE.fullmatch(path)
@@ -134,7 +134,7 @@ def inspect_legacy(root, snapshot):
         raise HandoffError(f"GZ{completed} 有多个状态增量。")
     status = states[completed][0]
     body = git(root, "show", f"{snapshot}:{status}")
-    if not re.search(rf"^# GZ{completed}(?:\\s|$)", body, re.M):
+    if not re.search(rf"^# GZ{completed}(?:\s|$)", body, re.M):
         raise HandoffError(f"状态增量的标题缺少正确轮次：{status}")
     receipts = [path for path in files if (match := NEXT.fullmatch(path))
                 and int(match[1][2:]) == completed]
@@ -149,7 +149,7 @@ def inspect_legacy(root, snapshot):
 
     evidence = [path for path in files if path.startswith(f"原始证据/GZ{completed}_")
                 and path.endswith(("_chatgpt.md", "_codex.md"))]
-    memo = re.compile(rf"^备忘/增量备忘_\\d{{8}}_GZ{completed}_.+_chatgpt\\.md$")
+    memo = re.compile(rf"^备忘/增量备忘_\d{{8}}_GZ{completed}_.+_chatgpt\.md$")
     analysis = [path for path in files if path != status
                 and (memo.fullmatch(path) or (path.startswith(f"研究整理/GZ{completed}_")
                      and path.endswith("_chatgpt.md")))]
@@ -191,7 +191,7 @@ def main():
         if result is None:
             raise HandoffError("该Git快照既没有滚动活动摘要，也没有旧版GZ接续记录。")
     except HandoffError as exc:
-        parser.exit(1, f"{exc}\\n")
+        parser.exit(1, f"{exc}\n")
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0
 
