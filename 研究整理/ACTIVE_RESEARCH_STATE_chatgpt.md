@@ -2,18 +2,18 @@
 
 - 状态：ACTIVE
 - 更新日期：2026-12-13
-- 仓库：\`dsle01250-max/bazi\`
-- 分支：\`chatgpt/astrology-lineage\`
+- 仓库：`dsle01250-max/bazi`
+- 分支：`chatgpt/astrology-lineage`
 - 本文件用途：唯一活动状态指针；只指向当前研究锚点，不复制历史报告。
 
 ## 当前研究锚点
 
 - 最近完成研究节点：GZ1262
-- 研究锚点commit：\`556a2a30a2ba20d94f8659977722cea6b089d6f8\`
-- GZ1262状态：\`研究整理/GZ1262_状态与日志增量_chatgpt.md\`
-- 唯一接续凭证：\`凭证/GZ1262转GZ1263_原版面访问审计与日期错位复核_chatgpt.md\`
-- 核心实验：\`实验/GZ1262_1113历日积日与交点反向约束_chatgpt.mjs\`
-- 实际输出：\`原始证据/GZ1262_1113历日积日与交点反向约束实际输出_chatgpt.json\`
+- 研究锚点commit：`556a2a30a2ba20d94f8659977722cea6b089d6f8`
+- GZ1262状态：`研究整理/GZ1262_状态与日志增量_chatgpt.md`
+- 唯一接续凭证：`凭证/GZ1262转GZ1263_原版面访问审计与日期错位复核_chatgpt.md`
+- 核心实验：`实验/GZ1262_1113历日积日与交点反向约束_chatgpt.mjs`
+- 实际输出：`原始证据/GZ1262_1113历日积日与交点反向约束实际输出_chatgpt.json`
 
 本次存储治理属于项目运维，不构成新的历法/命理研究节点；治理提交不会改变GZ1262的研究结论或证据等级。恢复研究时仍须动态读取远端最新HEAD，不能把上面的研究锚点误当成仓库最新HEAD。
 
@@ -47,6 +47,6 @@
 
 ## 存储治理入口
 
-- 治理协议：\`凭证/项目存储治理与无损接续协议_20261213_chatgpt.md\`
-- 现状审计：\`研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md\`
-- 本地artifact清理脚本：\`工具/维护/prune_research_acceptance_artifacts.mjs\`
+- 治理协议：`凭证/项目存储治理与无损接续协议_20261213_chatgpt.md`
+- 现状审计：`研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md`
+- 本地artifact清理脚本：`工具/维护/prune_research_acceptance_artifacts.mjs`
