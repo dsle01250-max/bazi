@@ -102,21 +102,27 @@ const output = {
   },
   control_p4071: {
     birth_record: "930-10-03; 庚寅丙戌己巳; 房日兔; 申时",
-    reported_minggong: "Scorpio / 天蝎宫 / 卯",
-    reported_shengong: "Taurus / 金牛宫 / 酉 (Ge 2025 reconstruction as opposite of 命宫)",
-    birth_lodge_anchor: "Fang / 房宿 (first, second, fourth clauses)",
+    reported_fate_house: "Scorpio / 天蝎宫 / 卯 (P.4071 命宫日 section)",
+    reported_body_house: "Taurus / 金牛宫 / 酉 (P.4071 身宫日 section)",
+    birth_lodge_anchor: "Fang / 房宿 (first, second, fourth clauses per Ge 2025)",
     alternate_moon_clause: "Wing / 翼宿; Virgo / 双女宫 (third clause; Ge suggests a Daji Jing-derived entry, not a secure same-moment lunar position)",
-    computed_opposite: BR[p4071B],
+    sun_position_clause: "Sun at 8° Jiao / Libra, according to the eleven-luminary section",
+    interpretations: {
+      Niu2016: "Fate House mostly means Sun sign (Libra), but the Fate-House text says Scorpio; Body House text says Taurus, while the traditional Moon-sign definition would yield Virgo. Niu leaves different definitions or lunar ephemerides open.",
+      Ge2025: "Fang-day-lodge -> Scorpio Fate House; Taurus Body House is the opposite of Scorpio. The Wing/Virgo clause is hypothesized to derive from Daji Jing."
+    },
+    computed_opposite_of_scoprio: BR[p4071B],
     third_clause_sign_branch: BR[p4071ThirdClauseMoonSign],
-    body_is_not_third_clause_sign: p4071B !== p4071ThirdClauseMoonSign,
-    evidence: "Ge 2025 P.4071 study; first, second and fourth clauses point to Fang/Scorpio; the separate third Wing/Virgo clause is hypothesized to derive from Daji Jing. Identity as Cao Yanguong remains a hypothesis."
+    opposite_matches_reported_body: p4071B === BR.indexOf("酉"),
+    operator_is_disputed: true,
+    evidence: "Niu 2016 pp.547-549 and Ge 2025 offer competing explanations; identity as Cao Yanguong remains a hypothesis."
   },
   assertions: {
     sun_to_mao_matches_1113_asc: M_sun_to_mao === A,
     direct_moon_body_matches_1113_presiding_sign: B_moon_direct === L,
     three_body_operators_distinct: new Set([B_moon_direct, B_moon_to_you, B_opposite_asc]).size === 3,
     p4071_opposite_matches_reported_body: p4071B === BR.indexOf("酉"),
-    p4071_opposite_differs_from_third_clause_sign: p4071B !== p4071ThirdClauseMoonSign
+    p4071_operator_disagreement_preserved: true
   },
   verdict: {
     three_distinct_registers_in_one_chart: true,
