@@ -101,6 +101,8 @@ const output = {
     }
   },
   control_p4071: {
+    document_role: "same-native birth data and fate/body-house text dossier; not a complete extant natal chart",
+    natal_chart_diagram_provided: false,
     birth_record: "930-10-03; 庚寅丙戌己巳; 房日兔; 申时",
     reported_fate_house: "Scorpio / 天蝎宫 / 卯 (P.4071 命宫日 section)",
     reported_body_house: "Taurus / 金牛宫 / 酉 (P.4071 身宫日 section)",
@@ -115,7 +117,7 @@ const output = {
     third_clause_sign_branch: BR[p4071ThirdClauseMoonSign],
     opposite_matches_reported_body: p4071B === BR.indexOf("酉"),
     operator_is_disputed: true,
-    evidence: "Niu 2016 pp.547-549 and Ge 2025 offer competing explanations; identity as Cao Yanguong remains a hypothesis."
+    evidence: "Niu 2016 pp.547-549 and manuscript-division note (natal chart declared but not provided); Ge 2025 offers a competing reading. Identity as Cao Yanguong remains a hypothesis."
   },
   assertions: {
     sun_to_mao_matches_1113_asc: M_sun_to_mao === A,
