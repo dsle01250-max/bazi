@@ -465,3 +465,14 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 剩余246份：`NO_UNIQUE_STATE=244`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。
 - 后续保护项：GZ179–190、GZ192–197的状态备忘仍被历史AGENTS/research-log引用；GZ69受正式preflight保护；GZ360–367、GZ456–479、GZ936–943共40份存在同GZ专题稿，需单独审查其状态承载能力；其余候选不盲删。
 - 无新增GZ研究节点；GZ1266主线不变。固定inventory、正式preflight、迁移保护、专题稿、原始证据、实验、研究正文、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。
+
+
+## 48. 第三十七批：GZ456–479旧凭证归并至研究专题稿（2026-12-15）
+
+- 前驱HEAD：`ca69eaf785bdef7a79cdedcacd2d3888669cc79f`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`；候选分类来源：Run `49205653784` / Job `151373283745`（SUCCESS）。
+- 处理范围：GZ456–479，共24份。24/24原凭证路径及blob在固定快照中逐项核验；24/24存在同GZ的`研究整理/GZxxx_...`专题稿。专题稿含研究证据、可复算代码/实际输出和状态，作为canonical_path。
+- 引用闭包：24份候选的外部引用仅落在固定`existing_data_index.json`及inventory；无活动研究日志、preflight或其他动态引用。GZ456同名原始证据文件存在；其余23个GZ前缀未发现额外原始证据/实验文件，专题稿本身保留代码与输出。
+- 处理结果：删除24个旧`凭证/`路径，保留24个专题稿。原凭证文件长度合计 **53,456 bytes**；此为当前树路径整理量，Git历史与固定快照仍持有原blob，不代表物理存储回收。
+- 剩余222份：`NO_UNIQUE_STATE=220`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。
+- 后续保护项：GZ360–367、GZ936–943共16份专题稿存在活动引用，需先审查并更新引用；GZ179–190、GZ192–197共18份状态备忘仍被历史AGENTS/research-log引用；GZ69受正式preflight保护；其余候选不盲删。
+- 无新增GZ研究节点；GZ1266主线不变。固定inventory、专题稿、原始证据、实验、正式preflight、迁移保护、研究正文、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。
