@@ -118,4 +118,5 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 - 本批当前树名义移除 **203,959 bytes**；这不等于释放Git历史对象或服务器物理存储。9份原始证据仅改旧凭证链接，证据正文不变；专题稿、实验与实际输出保持原blob。GZ844方向方法、GZ852语义检索/触发链方法、GZ891电子异文补核、GZ897用户疑问及GZ898方法修订均有固定快照或独立永久文件承载。
 - 当前剩余 **408份**：`NO_UNIQUE_STATE=406`；`SEMANTIC_REVIEW=1`（GZ783，仍被`migration_status.json`引用）；`RECEIPT_LINES_SUBSET=1`（GZ584，仍被正式发布preflight及固定审核inventory引用）。GZ783与GZ584均为保护项，不得直接删除或改写发布账。
 - 固定基线inventory、GZ583历史审核manifest、`migration_status.json`、GZ584发布preflight、正式研究资产及Git历史均未改写；未重写历史、未改main/master或其他分支。本批未运行本地handoff checker或全仓CI，不将未运行事项记为PASS。
-- 下一步：先回读本提交触发的只读语义审计结果，核对剩余408项及引用闭包；随后只对无唯一规范状态的406项做状态归属调查，不盲删。GZ584/GZ783继续保持保护，直至各自释放条件被单独证明。
+- 后验审计已完成：Run `49205653784` / Job `151373283745` SUCCESS，测试HEAD为 `ca9d97c656c868d56860dc27815618d244fd69ae`；扫描 `tracked_blobs=16001`、`unique_blobs=15917`、`binary_blobs=34`，候选408，分类为 `NO_UNIQUE_STATE=406`、`SEMANTIC_REVIEW=1`（GZ783）、`RECEIPT_LINES_SUBSET=1`（GZ584），`no_literal_ref=0`。GZ584的preflight/inventory保护引用与GZ783的migration_status/审计账保护引用均已回读确认。10个动态审查文件与第31批清单完全一致，且本批blob均未变化，复用此前逐项审阅。
+- 下一步：只对406份 `NO_UNIQUE_STATE` 候选进行状态归属调查，先判断是否存在可唯一映射的规范状态；无唯一状态者继续保留，不盲删。GZ584/GZ783保持保护，直至各自释放条件被单独证明。

@@ -402,5 +402,5 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 引用闭包：66处规范状态旧路径、迁移总入口66处旧路径、9处原始证据引用、1处用户疑问文档引用均已固定快照化；GZ849→GZ850跨凭证引用随同批两个旧凭证删除。共142处仍存文件中的引用完成固定化；无固定基线inventory引用。固定基线inventory、GZ583历史审核manifest及发布preflight均未改。
 - 索引新增66条恢复映射，逐条记录原凭证blob、固定快照、规范状态前后blob、专题稿及4项永久资产路径；GZ844正式方向确认、GZ852语义检索/触发链方法、GZ891电子异文补核、GZ897用户疑问、GZ898证据驱动方法更新均保留在固定快照及相应永久文件中。
 - 删除66个旧接续路径，当前树名义移除 **203,959 bytes**；不代表Git历史对象或物理存储释放。GZ584仍为`RECEIPT_LINES_SUBSET`并被正式发布preflight/inventory保护；GZ783仍为`SEMANTIC_REVIEW`并被`migration_status.json`保护，均不删除。
-- 本批后剩余 **408份**：`NO_UNIQUE_STATE=406`、`SEMANTIC_REVIEW=1`（GZ783保护）、`RECEIPT_LINES_SUBSET=1`（GZ584保护）。本提交将触发新的只读语义审计；后验Run/Job结果待回读后补记。
+- 后验只读审计 Run `49205653784` / Job `151373283745` SUCCESS，测试HEAD为本批提交；扫描 `tracked_blobs=16001`、`unique_blobs=15917`、`binary_blobs=34`，候选408，分类 `NO_UNIQUE_STATE=406`、`SEMANTIC_REVIEW=1`（GZ783）、`RECEIPT_LINES_SUBSET=1`（GZ584），`no_literal_ref=0`。GZ584仍由正式发布preflight及inventory保护；GZ783仍由`migration_status.json`及审计账保护。动态审查10个文件与第31批清单一致，且本批blob均未变化，复用此前审阅。
 - 无新增GZ研究节点；GZ1266主研究任务不变；未改原始研究正文、固定inventory、正式发布账、Git历史、main/master或其他分支；未运行本地handoff checker或全仓CI，不将未运行事项记为PASS。
