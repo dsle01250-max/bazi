@@ -1,3 +1,3 @@
 # GZ531 状态与日志增量
 2026-12-03 前驱fe562a10c46b9c332778c9c2e4bee27fd33df104。实际核宋史79 L30–41/103–115/169–230。Python Fraction精确C=Y+r，期实×80+岁差=周天分；公布C0与精确C分离。626年度接缝625同宿全精确闭合，跨1304→1305统一前宿原点闭合、混原点残.950014古度，符合原文加前宿规则的条件解释。三全周候选1095774往返max2.28e−13，七年宿度MAE差小无法裁唯一。末宿补精度余量仅试算；无新原刻/星历/古命例，民日未组装。I50部分，E4不升/E5 OPEN，CLI/CI/P1–P8 NOT_RUN，main/master冻结。
-接续：凭证/GZ531转GZ532_精确尺度合同及五星绝对宿度_chatgpt.md
+接续：[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ531%E8%BD%ACGZ532_%E7%B2%BE%E7%A1%AE%E5%B0%BA%E5%BA%A6%E5%90%88%E5%90%8C%E5%8F%8A%E4%BA%94%E6%98%9F%E7%BB%9D%E5%AF%B9%E5%AE%BF%E5%BA%A6_chatgpt.md)
