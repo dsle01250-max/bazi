@@ -616,3 +616,12 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - `research-log.md`与`状态.md`仍引用旧凭证路径，故原路径改为兼容stub，不修改引用文档；完整原件可由固定快照与original_blob恢复。历史下一步（印度Aṃśa-cakra、al-Mālaqī、铜人图经/普济方及丁易东等原图）完整登记于归并索引。
 - 原文2634 bytes，stub 569 bytes，当前树净减少2065 bytes；这不是Git历史对象物理回收。新增1个兼容stub，索引1249条；累计1056移除、107 stub、54未治理，原始1217份总数不变；当前文件数15754。
 - 未新扫全仓引用；已知旧路径引用继续由stub兼容，未知动态/外部引用不保证全覆盖。未运行本地CLI、handoff checker或CI（NOT_RUN）；未修改main/master及其他分支，不重写Git历史，不触发全量Actions。下一步跳过受保护GZ314，从GZ315继续；GZ1266研究主线不变。
+
+
+## 2026-12-15 第44批第十四段：GZ315历史凭证归并
+
+- 前驱HEAD：`5df4c02e42adb1a5269171fe065e645ab1c10b49`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`。
+- GZ315原凭证、规范备忘及3项永久资产（原始证据、实验脚本、实际输出）共5项当前/固定快照blob一致性核验通过；研究摘要与实验结论相符，永久资产保持。规范备忘独有的递归内核公式、方向反证和结构充分条件不变。
+- `research-log.md`与`状态.md`仍引用旧凭证路径，故原路径改为兼容stub，不修改引用文档；历史下一步（杨辉/丁易东原图、Sesiano、夏鼐、元中都/上海玉器、al-Mālaqī及Narapati）完整登记于归并索引。
+- 原文2283 bytes，stub 578 bytes，当前树净减少1705 bytes；这不是Git历史对象物理回收。新增1个兼容stub，索引1250条；累计1056移除、108 stub、53未治理，原始1217份总数不变；当前文件数15754。
+- 未新扫全仓引用；已知旧路径引用继续由stub兼容，未知动态/外部引用不保证全覆盖。未运行本地CLI、handoff checker或CI（NOT_RUN）；未修改main/master及其他分支，不重写Git历史，不触发全量Actions。下一步GZ316起继续；GZ1266研究主线不变。
