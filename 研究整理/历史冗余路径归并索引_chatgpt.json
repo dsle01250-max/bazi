@@ -27613,6 +27613,85 @@
           "compatibility_stub_blob": "45a2b20a3a5a1b63f1a5f90cbb22050e5f1ba5dd"
         }
       ]
+    },
+    {
+      "baseline": "ce4a8f2ab3784fca1a7df1aa657f3d82373a00fa",
+      "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+      "method": "第44批第二十九段：GZ349–350两组历史凭证全文语义审核、10项当前/固定快照blob逐项一致；research-log.md与状态.md各保留两条旧路径引用，故保留兼容stub；未新扫全仓引用",
+      "entries": [
+        {
+          "original_path": "凭证/GZ349转GZ350_律数取整与六十律生成层_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ349_律数取整与44中点反例_chatgpt.md",
+          "original_blob": "a937dccca64c862a2994a6b37b994dc44ef9f726",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 3024,
+          "canonical_prior_blob": "085885b250ea1287739b1194aaa0f31179e59aee",
+          "canonical_current_blob": "085885b250ea1287739b1194aaa0f31179e59aee",
+          "permanent_asset_paths": [
+            "原始证据/GZ349_应钟红外校勘与律数取整_chatgpt.md",
+            "实验/历推GZ349_律数取整负控_chatgpt.js",
+            "实验/历推GZ349_实际输出_chatgpt.json"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "原始证据/GZ349_应钟红外校勘与律数取整_chatgpt.md",
+              "current_blob": "fd09e1e88ba0ffb8a202aecf549d35371f555cb2",
+              "snapshot_blob": "fd09e1e88ba0ffb8a202aecf549d35371f555cb2"
+            },
+            {
+              "path": "实验/历推GZ349_律数取整负控_chatgpt.js",
+              "current_blob": "1a58c66ac09fabf03312449ded531058bae95631",
+              "snapshot_blob": "1a58c66ac09fabf03312449ded531058bae95631"
+            },
+            {
+              "path": "实验/历推GZ349_实际输出_chatgpt.json",
+              "current_blob": "05c4d9a78b7f81660a4ac83c726f6bc60aada3db",
+              "snapshot_blob": "05c4d9a78b7f81660a4ac83c726f6bc60aada3db"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ349转GZ350_律数取整与六十律生成层_chatgpt.md",
+          "compatibility_stub_blob": "16080c7b63e83ee78db28c77afac51df6991a599",
+          "stub_bytes": 765,
+          "preserved_unique_content": "GZ349重要校勘：Kalinowski 2011 pp.120/121/133/134截图实际读取；注61称晏昌贵复核红外照片，秦简283应钟43而非42，简190亦43，夷则51为编者补文；淮南42保留为版本差异，不冒本轮亲校原简。简293三合日辰星、奇偶再三取钟；简283记66旦/68夕/64、75→76、44→43，44是输入而非律径长度。方建军2010与程蒋2009对简193/199及仲吕再生存在竞争释读。大数12项÷2187六种取整匹配5/5/11/12/12/6，最终ceil与逐步round均12/12，无法唯一识别内部取整。42–81整数分类下，43/42仅N=44夕枝不同；精确大数最近点与43表在44/62/66/70/74夕五点不同；冻结300组中43/42分类相同，精确与43表旦0差、夕38差（均66），不把精确值替代量化层。60步有理数延展比例0.986540368545，44在floor/round/ceil步序10/22、22/34、34/46，均落无射，与简283的44→应钟不符；这只否定直接同一律位生成，不排除先算标量再经小律表归类。陈伟全文、简321/338/345/355、真实宿度、周家寨四方五音仍OPEN；GZ350当时下一步为对照简193/199/333及后汉书京房六十律原表，后续GZ350记录已推进，作为历史计划保留。",
+          "canonical_change": "规范备忘优先秦简应钟43（淮南42另版本），明确44→43而非无条件夕规则；区分输入、精确律数、整数量化、归类和生律序号。形式取整与60步延展不构成京房历史生成算法证明；E1已跑、E2学者释文，原简S1及E4/E5未闭。"
+        },
+        {
+          "original_path": "凭证/GZ350转GZ351_六十律值日与月令中气接口_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ350_六十律相生排序与值日_chatgpt.md",
+          "original_blob": "2f78e44894348b670ad975535c050aee58a3a697",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 2885,
+          "canonical_prior_blob": "62ce5a9ee12d50980471a1a77cd84f5522ddb14d",
+          "canonical_current_blob": "62ce5a9ee12d50980471a1a77cd84f5522ddb14d",
+          "permanent_asset_paths": [
+            "原始证据/GZ350_京房六十律与律实准数_chatgpt.md",
+            "实验/历推GZ350_六十律原表回归_chatgpt.js",
+            "实验/历推GZ350_实际输出_chatgpt.json"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "原始证据/GZ350_京房六十律与律实准数_chatgpt.md",
+              "current_blob": "2c26bd161fc650f1c68a20c6e69921f453a7c6c5",
+              "snapshot_blob": "2c26bd161fc650f1c68a20c6e69921f453a7c6c5"
+            },
+            {
+              "path": "实验/历推GZ350_六十律原表回归_chatgpt.js",
+              "current_blob": "9c0e0c85a1c990e63fb684a330ea9d3fca731d41",
+              "snapshot_blob": "9c0e0c85a1c990e63fb684a330ea9d3fca731d41"
+            },
+            {
+              "path": "实验/历推GZ350_实际输出_chatgpt.json",
+              "current_blob": "a67a3f3a8018e49d2b5ab0710b686fc27e94fafd",
+              "snapshot_blob": "a67a3f3a8018e49d2b5ab0710b686fc27e94fafd"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ350转GZ351_六十律值日与月令中气接口_chatgpt.md",
+          "compatibility_stub_blob": "86c13ee5fd44485ad9cf53e719120648509019eb",
+          "stub_bytes": 769,
+          "preserved_unique_content": "GZ350以《后汉书》卷91固定电子版L115–125/127–357/359–369人工转录60律；相生链黄钟→仲吕→执始→…→南事全60，固定八度有理数相生的数值降序60/60。准数V=(19683q+r)/10，原律实与准反推53/60相同；南授、南事、离宫、解形、白吕、未卯、分乌七异完整保留，ctext《五经算术》异本与四库校语对离宫/解形有不同支持，未目校原刻。六种取整最终floor/round/ceil为42/40/21，逐步为15/21/12；最终floor最佳MAE=1/3、最大差2，非唯一算法。原电子表值日1×7+5×4+6×21+7×11+8×17=366，不擅改为360/365.25。按12本律起点分组，律数[6,4,6,4,6,4,5,6,4,6,4,5]，日数[31,30,31,30,31,30,30,30,31,31,31,30]，距366/12等分最大1日；非已证中气/朔望月。i生律→B=7i mod12、k=floor(i/12)全60键，每支5；数值排序本律邻域归属仅53/60同B。纳音五音用60相位×双方向、每轮k自由查表最高20/60，否定简单生律轮次=纳音五类，不否定其他转换；366日律序与积日mod60固定平移最佳9/366，非历史历元。张文智2016已讨论六十律/纳音关系，非独家。隋书四库卷16检索提示钱乐之300律、沈重360律按各部数量及中气日数分配，作为GZ351入口；后续GZ351实际研究记录推进。S1原刻、真实岁相/44/周家寨/投数与GZ208–230未全补账仍开放。",
+          "canonical_change": "规范备忘保留60律转录、数值排序、准反推异文、366日分配与纳音映射负控；区分律序/日数/相生生成/纳音接口。20/60只否定简单轮次映射，不否定其他纳甲转换；原刻S1、真实天文、E4/E5保持OPEN。"
+        }
+      ]
     }
   ]
 }
