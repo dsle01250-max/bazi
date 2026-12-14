@@ -27922,6 +27922,85 @@
           "canonical_change": "保留纪元算法原文支持、大衍常数冲突双型、宣明/明天竞争外推及offset越界反例。未独立复算外部998历例，不将其作为本轮验证。"
         }
       ]
+    },
+    {
+      "baseline": "ab1a2c585af905023c25c0437709a9e737b2a841",
+      "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+      "method": "第44批第三十二段：GZ358–359两组历史凭证全文语义审核，10项当前/固定快照blob逐项一致；research-log.md与状态.md已知引用由兼容stub承接；GZ360研究整理及原始证据保留原blob；未新扫全仓引用",
+      "entries": [
+        {
+          "original_path": "凭证/GZ358转GZ359_宣明跨年留出与定朔接口_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ358_双日序与历元验证_chatgpt.md",
+          "original_blob": "7d41e788d8c62b64f58d3eb1f4858b40c4dfd35f",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 2310,
+          "canonical_prior_blob": "161ada3644ac30ca847cae72fa33cf76668e24ae",
+          "canonical_current_blob": "161ada3644ac30ca847cae72fa33cf76668e24ae",
+          "permanent_asset_paths": [
+            "原始证据/GZ358_北魏建除与宣明998历日_chatgpt.md",
+            "实验/历推GZ358_北魏建除与宣明历元_chatgpt.js",
+            "实验/历推GZ358_实际输出_chatgpt.json"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "原始证据/GZ358_北魏建除与宣明998历日_chatgpt.md",
+              "current_blob": "4cbcf6c06b9882099c8d5cc05983e8b2b6a26eb3",
+              "snapshot_blob": "4cbcf6c06b9882099c8d5cc05983e8b2b6a26eb3"
+            },
+            {
+              "path": "实验/历推GZ358_北魏建除与宣明历元_chatgpt.js",
+              "current_blob": "de3103a924fabb90df41c708a883196a546d5e39",
+              "snapshot_blob": "de3103a924fabb90df41c708a883196a546d5e39"
+            },
+            {
+              "path": "实验/历推GZ358_实际输出_chatgpt.json",
+              "current_blob": "f26564a70d5e2a4ca7bd78c63887eb470ec65554",
+              "snapshot_blob": "f26564a70d5e2a4ca7bd78c63887eb470ec65554"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ358转GZ359_宣明跨年留出与定朔接口_chatgpt.md",
+          "compatibility_stub_blob": "a64c1d6089368a48b409b1d71888ebdfac065756",
+          "stub_bytes": 761,
+          "preserved_unique_content": "北魏450/451共25月首、24相邻月长及大小月24/24吻合（非逐日原表）；水规范癸但保留原读，451七月水未开/苏作水未用为反例，451十二月辛亥开以截图为据。J=(日支−实际节令月建)mod12为24/25，农历月份同名映射17/25；交节日J增0而干支增1，不能将建除/日支改用没日压缩日序。998表6以七月初一为0，宣明积7070138+176=7070314，立秋j15、余19305/(24D=201600)，只以立秋=7作单一民日锚，origin=2582394533 mod60=53；未拟合没灭及其他11气。GZ357纪元候选节气12/12（11留出）、没0/70/139全3/3、灭3/65/128中2/3；七月初四复现须贺预测，古历初三反例保留。平均朔月首预测与史月首两处差1日，未实现定朔/进朔。无历元201600相位遍历，12气全中18675相位，仅1053同时三没全中，说明气日不足以唯一决定没日；自由相位拟合反例132/8400匹配首灭2，其中108再匹配65/128，仅证明拟合不唯一，不是史历元。原卷/宣明原术页/湯浅全文未取得，绝对日独立校验未完成，E4无新增/E5 OPEN，CLI/CI NOT_RUN。历史下一步：扩展须贺表7–19跨年留出，逐年一气日锚相对验证；查NAOJ历日数据库与原历朔干支核绝对日；实现宣明定朔盈缩/迟疾、进朔及人为改历竞争；区分经朔索引与定朔历日，并核十二建除与七曜/二十八宿日序。",
+          "canonical_change": "保留北魏建除与真实节令月建的连续干支关系、998单锚和自由相位非唯一性反例。只用一个气日锚，不把样本对齐升级为独立绝对历元或完整宣明算法。"
+        },
+        {
+          "original_path": "凭证/GZ359转GZ360_定朔近点相位与符天竞争_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ359_跨年没灭与定朔分层_chatgpt.md",
+          "original_blob": "e675c71bb269c6934a13ea6ca9a1fd2a7b8951e4",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 1678,
+          "canonical_prior_blob": "ed58b49f9cca6e1d04d07b1acf4771347f186701",
+          "canonical_current_blob": "ed58b49f9cca6e1d04d07b1acf4771347f186701",
+          "permanent_asset_paths": [
+            "原始证据/GZ359_宣明跨年留出与太阳改正_chatgpt.md",
+            "实验/历推GZ359_宣明七表与太阳单改正_chatgpt.js",
+            "实验/历推GZ359_实际输出_chatgpt.json"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "原始证据/GZ359_宣明跨年留出与太阳改正_chatgpt.md",
+              "current_blob": "471fde887a7b14f5263ff0b37657d8f930413f76",
+              "snapshot_blob": "471fde887a7b14f5263ff0b37657d8f930413f76"
+            },
+            {
+              "path": "实验/历推GZ359_宣明七表与太阳单改正_chatgpt.js",
+              "current_blob": "8a0bf9cd2b4d96c6b44b63781a088cd0bf1437e2",
+              "snapshot_blob": "8a0bf9cd2b4d96c6b44b63781a088cd0bf1437e2"
+            },
+            {
+              "path": "实验/历推GZ359_实际输出_chatgpt.json",
+              "current_blob": "74186a255334ffa9f1fb8110ee6d13148f8f9a55",
+              "snapshot_blob": "74186a255334ffa9f1fb8110ee6d13148f8f9a55"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ359转GZ360_定朔近点相位与符天竞争_chatgpt.md",
+          "compatibility_stub_blob": "42f7da212b60af712f8c5c40363f895004c987f6",
+          "stub_bytes": 770,
+          "preserved_unique_content": "相马充等2019《御堂関白記》表6–11/17实际截图纠正GZ357–358误归，七表用822积年+年差、每表第一气日唯一民日锚（相对验证，非独立绝对历元）：节气85/85（78留出），没19/19无多报，灭17/19，另1005正月1预测灭而未记；998七月3→4、1018二月28→27重现论文脚注。新增六表节气73/73（67留出）、没16/16、灭15/16；积年±1负控节气55/85、58/85，没灭均0。经朔50月界38中、12差1日；太阳单改正三点插值38/50，未拟合月球初相，未实现完整定朔/进朔。1018数据库8朔起点/干支与表17相对日序一致，JDN2092902，origin=2582401651 mod60=31乙未；JDN偏置−2580308749由样本锚推出，不是独立全历元验证。1018十月人为改朔据NAOJ；符天/宿曜协作只摘要入口。新唐书30上记定朔进朔与太阳定气修正；相马太阳插值可读但截图404，月球近点月表未实现。89973原读未重新定位见证，降为未核异读/负控；今本新唐书28上揲法89773与朔策/朔虚一致。E4无新增/E5 OPEN，原术原刻、其余表、998绝对日、CLI/CI未完成。历史下一步：复原宣明定朔相位、月球朓朒、近点月与半周期边界、相马校正、进朔门限及1018人工移朔；扩展表12–16/18–19跨年留出；核符天历与宿曜师协作，但不从改朔直接推出命理谱系。",
+          "canonical_change": "保留七表跨年留出、太阳单改正负控、经朔/定朔/进朔/行政改历分层和符天竞争入口。89973降级，89773保留为今本原读；不宣称完整定朔算法或绝对历元已验证。"
+        }
+      ]
     }
   ]
 }
