@@ -476,3 +476,15 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 剩余222份：`NO_UNIQUE_STATE=220`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。
 - 后续保护项：GZ360–367、GZ936–943共16份专题稿存在活动引用，需先审查并更新引用；GZ179–190、GZ192–197共18份状态备忘仍被历史AGENTS/research-log引用；GZ69受正式preflight保护；其余候选不盲删。
 - 无新增GZ研究节点；GZ1266主线不变。固定inventory、专题稿、原始证据、实验、正式preflight、迁移保护、研究正文、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。
+
+
+## 49. 第三十八批：GZ360–367、GZ936–943专题稿归属与32处引用修订（2026-12-15）
+
+- 前驱HEAD：`a69fa26b62ff2ffa8f83bc73739d471474d53728`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`；候选分类来源：Run `49205653784` / Job `151373283745`（SUCCESS）。
+- 处理范围：GZ360–367、GZ936–943，共16份。16/16原凭证路径及blob在固定快照中逐项核验；16/16存在同GZ专题稿。
+- 引用闭包：GZ360–367在`research-log.md`、`状态.md`、`协作看板_多智能体.md`各有一处旧路径引用；GZ936–943在`凭证/研究资产迁移接续_chatgpt.md`各有一处旧路径引用。共32处全部改为固定快照链接，并附当前规范专题稿路径。四份活动文档仅改这些引用，不改研究正文。
+- 永久资产：GZ360–367同名原始证据文件存在；GZ936–943每项均保留同名原始证据、实际输出JSON及实验脚本。专题稿、原始证据、实验均未修改。
+- 处理结果：删除16个旧`凭证/`路径，保留16个专题稿及永久资产。原凭证文件长度合计 **33,367 bytes**；此为当前树路径整理量，Git历史与固定快照仍持有原blob，不代表物理存储回收。
+- 剩余206份：`NO_UNIQUE_STATE=204`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。
+- 后续保护项：GZ179–190、GZ192–197共18份状态备忘仍被历史AGENTS/research-log引用；GZ69受正式preflight保护；其余候选无同GZ状态/专题稿者不盲删。
+- 无新增GZ研究节点；GZ1266主线不变。固定inventory、专题稿、原始证据、实验、正式preflight、迁移保护、研究正文（仅四份活动文档中的链接修订除外）、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。
