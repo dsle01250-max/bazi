@@ -498,3 +498,10 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 体积：原凭证合计 **23,511 bytes**；新stub合计 **6,913 bytes**；当前树净减少 **16,598 bytes**。原始blob仍在固定快照及Git历史，不宣称物理存储回收。
 - 剩余188份：`NO_UNIQUE_STATE=186`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。GZ69仍因正式preflight引用保留。
 - 无新增GZ研究节点；GZ1266主线不变。历史AGENTS归档、research-log、固定inventory、正式preflight、状态备忘、专题稿、原始证据、实验、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。
+
+
+## 第40批：GZ01–17早期增量备忘归属（2026-12-15）
+
+- 前驱HEAD `130fc46f2af1a43cdfbe39673ee1c2dce27393d7`；固定恢复快照 `4c08792fabb460db1400fd6a1d41b3c2e247d18e`。17/17旧路径及blob与快照和历史审计一致，17/17对应同编号增量备忘全文已对照，保留主要成果、反例和限制。GZ10历史计划获取877 S.P.6由旧快照及GZ11后续研究保留，不重新激活。
+- 历史全仓审计 Run 49205653784 / Job 151373283745：17份旧凭证仅由固定inventory引用；审计HEAD至前驱HEAD比较10次提交、238条变化路径，其中36个现存变化文件已补扫常见字面及URL编码，未发现新增引用。固定inventory只读保留。未知动态/任意编码/外部引用不声称全覆盖。
+- 本批17项删除、恢复索引、活动摘要及本审计账一次原子提交；原文合计10078 bytes，非物理容量释放。保留所有规范备忘及关联原证/实验。剩余171份（原NO_UNIQUE_STATE 169份，GZ584/GZ783保护；GZ69亦保护）。未运行全量CI或本地handoff checker；GZ1266主线、正式发布账、其他分支及Git历史不改。
