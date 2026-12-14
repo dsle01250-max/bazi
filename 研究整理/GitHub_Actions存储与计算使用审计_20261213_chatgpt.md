@@ -453,3 +453,15 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 处理结果：删除29个旧`凭证/`路径，保留29个同GZ备忘状态副本。原凭证文件长度合计 **67,577 bytes**；此为当前树路径整理量，Git历史与固定快照仍持有原blob，不代表物理存储回收。
 - 剩余293份：`NO_UNIQUE_STATE=291`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。GZ69仍因正式preflight引用保留。
 - 无新增GZ研究节点；GZ1266主线不变。固定inventory、GZ69/GZ584 preflight、GZ783迁移保护、研究正文、实验脚本、原始证据、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。
+
+
+## 47. 第三十六批：47份旧凭证归并至状态增量备忘（2026-12-15）
+
+- 前驱HEAD：`2bd7bdc6c6d6fe8d50965cbc2c39b5baad953d24`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`；候选分类来源：Run `49205653784` / Job `151373283745`（SUCCESS）。
+- 处理范围：GZ134–178（不含GZ145）、GZ198–200，共47份。47/47原凭证路径及blob在固定快照中逐项核验；47/47存在同GZ的`备忘/状态增量_GZxx_chatgpt.md`。
+- 引用闭包：47份候选的引用仅落在固定`existing_data_index.json`及inventory；未发现活动`research-log.md`、历史AGENTS归档、专题稿或实验脚本对这些旧路径的动态依赖。固定索引只读保留。
+- 规范归属：备忘状态增量作为当前状态摘要；原凭证未被摘要重复承载的全部细节仍由固定快照及`original_path + original_blob`精确恢复。历史下一步保留为档案，不自动成为当前执行计划。
+- 处理结果：删除47个旧`凭证/`路径，保留47个同GZ状态增量备忘。原凭证文件长度合计 **136,810 bytes**；此为当前树路径整理量，不代表释放Git历史或服务器物理存储。
+- 剩余246份：`NO_UNIQUE_STATE=244`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。
+- 后续保护项：GZ179–190、GZ192–197的状态备忘仍被历史AGENTS/research-log引用；GZ69受正式preflight保护；GZ360–367、GZ456–479、GZ936–943共40份存在同GZ专题稿，需单独审查其状态承载能力；其余候选不盲删。
+- 无新增GZ研究节点；GZ1266主线不变。固定inventory、正式preflight、迁移保护、专题稿、原始证据、实验、研究正文、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。
