@@ -404,3 +404,17 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 删除66个旧接续路径，当前树名义移除 **203,959 bytes**；不代表Git历史对象或物理存储释放。GZ584仍为`RECEIPT_LINES_SUBSET`并被正式发布preflight/inventory保护；GZ783仍为`SEMANTIC_REVIEW`并被`migration_status.json`保护，均不删除。
 - 后验只读审计 Run `49205653784` / Job `151373283745` SUCCESS，测试HEAD为本批提交；扫描 `tracked_blobs=16001`、`unique_blobs=15917`、`binary_blobs=34`，候选408，分类 `NO_UNIQUE_STATE=406`、`SEMANTIC_REVIEW=1`（GZ783）、`RECEIPT_LINES_SUBSET=1`（GZ584），`no_literal_ref=0`。GZ584仍由正式发布preflight及inventory保护；GZ783仍由`migration_status.json`及审计账保护。动态审查10个文件与第31批清单一致，且本批blob均未变化，复用此前审阅。
 - 无新增GZ研究节点；GZ1266主研究任务不变；未改原始研究正文、固定inventory、正式发布账、Git历史、main/master或其他分支；未运行本地handoff checker或全仓CI，不将未运行事项记为PASS。
+
+
+## 43. 2026-12-14 GitHub存储只读审计：Actions artifacts与Git refs分账
+
+- 审计基准：分支 `chatgpt/astrology-lineage`，HEAD `e20107313ad32ab4a12b71744afaf38ef279360c`；仓库当前为public。GitHub Repository API的`size=343050 KB`，约335 MiB。此值是Git仓库大小口径，不包含Actions artifacts。
+- 当前分支树：16,134个tree entries、16,001个文件、15,917个不同blob；文件原始长度合计302,896,256 bytes，不同blob长度合计302,572,719 bytes；84个路径复用了已有blob。main树为5,680 entries、5,572个文件、5,555个不同blob，原始文件长度146,693,072 bytes。
+- 只读遍历12个现存分支的HEAD树：合并后18,466个不同blob，未压缩文件长度合计368,799,054 bytes。此值是分支当前树的文件长度并集，不等于Git pack实际占用，也不包含已从所有当前树删除但仍被历史commit引用的blob；不得据此推算历史压缩收益。12个分支均未修改，main/master未修改。
+- **Actions artifacts是当前已确认的主要短期存储压力源。** 对`/actions/artifacts`全部11页逐页回读，共1,078份artifact，合计2,625,686,507 bytes（2.626 GB / 2.445 GiB），平均2.436 MB；1,078/1,078的digest均不同；全部属于`chatgpt/astrology-lineage`分支，均未过期。创建时间范围为2026-12-03 11:32:10Z至2026-12-13 04:34:08Z；到期时间范围为2027-03-03 11:31:42Z至2027-03-13 04:33:01Z。当前尚无7日内到期项。
+- 按创建日计数：12-03为175份/275,435,382 bytes；12-04为231份/541,221,028 bytes；12-05为80份/194,858,618 bytes；12-06为89份/223,092,999 bytes；12-07为77份/200,977,627 bytes；12-08为91份/243,952,636 bytes；12-09为118份/325,194,680 bytes；12-10为117份/330,304,268 bytes；12-11为38份/110,166,848 bytes；12-13为62份/180,482,421 bytes。12-12无新增artifact。
+- 根因已由工作流版本直接确认：历史版本（基准文件快照`a03d601cdc4b7453d49d020cd206a036cba714e2`）的`.github/workflows/research-assets-acceptance.yml`对该分支每次push均触发，并在`if: always()`下上传整个`$RUNNER_TEMP/research-acceptance/`目录，名称为`research-acceptance-${{ github.sha }}`，保留90天。当前HEAD的工作流已改为仅当`.ci/full-acceptance.trigger`变化时触发；仅失败时上传最小诊断文件，`retention-days: 3`。普通研究提交不再触发全量验收，也不再生成成功运行的完整artifact。
+- GitHub官方规则：public repository的artifact/log保留期可设1–90天；仓库级保留设置只影响新artifact，不会追溯修改既有artifact。GitHub Actions artifact storage额度按计划区分（Free 500 MB、Pro 1 GB、Team 2 GB、Enterprise Cloud 50 GB），并与GitHub Packages共享；public runner计算免费不等于artifact storage无限。官方文档：`https://docs.github.com/en/billing/concepts/product-billing/github-actions`、`https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository`。
+- 因此，当前2.445 GiB的旧artifact不会因工作流修复而立即消失；若不手动删除，将按各自90天到期日于2027-03-03至2027-03-13自动过期。GitHub官方说明，删除artifact可提前回收Actions存储，但删除不可恢复：`https://docs.github.com/en/actions/how-tos/manage-workflow-runs/remove-workflow-artifacts`。
+- 本轮仅做只读审计：未删除artifact、未删除分支、未改写Git历史、未修改main/master或其他分支。由于既有artifact删除不可恢复，且当前GitHub连接没有artifact删除操作，本轮不执行删除。若用户决定立即释放这2.445 GiB，需在GitHub Actions界面明确选择旧的`research-acceptance-*` artifacts并删除；否则等待自动到期。
+- 结论：继续删除当前树中的旧接续凭证，只能整理工作树、不能回收旧Git历史blob，也不能减少Actions artifact storage。现阶段应将“历史凭证归并”与“Actions artifact保留/删除”作为两个独立治理对象处理。

@@ -120,3 +120,12 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 - 固定基线inventory、GZ583历史审核manifest、`migration_status.json`、GZ584发布preflight、正式研究资产及Git历史均未改写；未重写历史、未改main/master或其他分支。本批未运行本地handoff checker或全仓CI，不将未运行事项记为PASS。
 - 后验审计已完成：Run `49205653784` / Job `151373283745` SUCCESS，测试HEAD为 `ca9d97c656c868d56860dc27815618d244fd69ae`；扫描 `tracked_blobs=16001`、`unique_blobs=15917`、`binary_blobs=34`，候选408，分类为 `NO_UNIQUE_STATE=406`、`SEMANTIC_REVIEW=1`（GZ783）、`RECEIPT_LINES_SUBSET=1`（GZ584），`no_literal_ref=0`。GZ584的preflight/inventory保护引用与GZ783的migration_status/审计账保护引用均已回读确认。10个动态审查文件与第31批清单完全一致，且本批blob均未变化，复用此前逐项审阅。
 - 下一步：只对406份 `NO_UNIQUE_STATE` 候选进行状态归属调查，先判断是否存在可唯一映射的规范状态；无唯一状态者继续保留，不盲删。GZ584/GZ783保持保护，直至各自释放条件被单独证明。
+
+
+### 2026-12-14 GitHub存储只读审计（基准HEAD e20107313ad32ab4a12b71744afaf38ef279360c）
+
+- GitHub Repository API报告仓库大小343050 KB（约335 MiB）；当前研究分支树16,001个文件、15,917个不同blob，12个分支HEAD树合计18,466个不同blob。树统计不等于Git历史对象清单；未重写历史。
+- Actions artifacts全量分页盘点：1,078份、合计2,625,686,507 bytes（2.445 GiB），全部来自`chatgpt/astrology-lineage`，digest均不同、均未过期；创建于2026-12-03至12-13，到期于2027-03-03至03-13。
+- 根因：旧全量验收工作流每次push均上传整个runner目录，保留90天。当前HEAD已修复为专用触发路径`.ci/full-acceptance.trigger`，仅失败时上传最小诊断，保留3天；普通研究提交不再产生完整成功artifact。
+- 既有artifact不受新工作流/保留期设置追溯影响。当前未删除artifact（删除不可恢复），未改分支或Git历史。详见`研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md`第43节。
+- 需要立即回收2.445 GiB时，须单独明确授权删除旧`research-acceptance-*` artifacts；否则按原到期日自动清除。GitHub官方说明：artifact删除不可恢复，且保留期调整只作用于新artifact。
