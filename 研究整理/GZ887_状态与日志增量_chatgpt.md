@@ -4,4 +4,4 @@
 
 原始证据/GZ887_崇天昏晓中星与六千分昼夜门控双表对照_chatgpt.md
 原始证据/GZ887_崇天昏晓中星与六千分昼夜门控双表对照实际输出_chatgpt.json
-凭证/GZ887转GZ888_崇天步晷漏距子距中与冬至壁宿残差_chatgpt.md
+[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ887%E8%BD%ACGZ888_%E5%B4%87%E5%A4%A9%E6%AD%A5%E6%99%B7%E6%BC%8F%E8%B7%9D%E5%AD%90%E8%B7%9D%E4%B8%AD%E4%B8%8E%E5%86%AC%E8%87%B3%E5%A3%81%E5%AE%BF%E6%AE%8B%E5%B7%AE_chatgpt.md)

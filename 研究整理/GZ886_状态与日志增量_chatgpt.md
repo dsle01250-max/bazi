@@ -4,4 +4,4 @@
 
 原始证据/GZ886_天门地户固定动态分层与昏晓中星原生接口_chatgpt.md
 原始证据/GZ886_天门地户固定动态分层与昏晓中星原生接口实际输出_chatgpt.json
-凭证/GZ886转GZ887_景祐崇天历昏晓中星与贵神实际时界_chatgpt.md
+[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ886%E8%BD%ACGZ887_%E6%99%AF%E7%A5%90%E5%B4%87%E5%A4%A9%E5%8E%86%E6%98%8F%E6%99%93%E4%B8%AD%E6%98%9F%E4%B8%8E%E8%B4%B5%E7%A5%9E%E5%AE%9E%E9%99%85%E6%97%B6%E7%95%8C_chatgpt.md)

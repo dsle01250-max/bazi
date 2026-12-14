@@ -8,4 +8,4 @@ T为方向门控，不是无向配对。五行生序木火土金水，目标减�
 ## 输出
 实验/GZ851_纳音主客双门控与三刑方向不可交换_chatgpt.mjs
 原始证据/GZ851_纳音主客双门控与三刑方向不可交换实际输出_chatgpt.json
-凭证/GZ851转GZ852_藏汉禄命多层角色与关系算子判别_chatgpt.md
+[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ851%E8%BD%ACGZ852_%E8%97%8F%E6%B1%89%E7%A6%84%E5%91%BD%E5%A4%9A%E5%B1%82%E8%A7%92%E8%89%B2%E4%B8%8E%E5%85%B3%E7%B3%BB%E7%AE%97%E5%AD%90%E5%88%A4%E5%88%AB_chatgpt.md)

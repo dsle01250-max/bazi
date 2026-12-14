@@ -4,4 +4,4 @@
 
 原始证据/GZ883_午丑申递生跨边克与墓位依赖反证_chatgpt.md
 原始证据/GZ883_午丑申递生跨边克与墓位依赖反证实际输出_chatgpt.json
-凭证/GZ883转GZ884_三传角色目标制伏与排盘异例有限综合_chatgpt.md
+[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ883%E8%BD%ACGZ884_%E4%B8%89%E4%BC%A0%E8%A7%92%E8%89%B2%E7%9B%AE%E6%A0%87%E5%88%B6%E4%BC%8F%E4%B8%8E%E6%8E%92%E7%9B%98%E5%BC%82%E4%BE%8B%E6%9C%89%E9%99%90%E7%BB%BC%E5%90%88_chatgpt.md)

@@ -393,3 +393,14 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 后验全量只读审计 Run `49201180193` / Job `151358876268` SUCCESS，审计HEAD为本批提交；当前候选474份，分类为 `NO_UNIQUE_STATE=406`、`SEMANTIC_REVIEW=67`、`RECEIPT_LINES_SUBSET=1`，`no_literal_ref=0`，与归并索引及活动摘要统计一致。
 - 对审计标记的10个动态代码/入口文件完成定向阅读：GZ509脚本只将GZ508/509旧凭证作为格式回归夹具；handoff检查器当前分支优先使用滚动活动摘要，只有无活动摘要的历史快照才走旧GZ凭证检查；其余脚本无本批50条路径的运行时依赖。当前活动摘要7个必需章节、下一步唯一动作及15个反引号资产路径均已核对；资产路径全部存在。**本轮未运行本地 `research_handoff_codex.py`、Python回归测试或全量CI，不将未运行事项记为PASS。**
 - 无新增GZ研究节点；主研究内容、GZ1266及main/master/其他分支未改；未重写Git历史，未删除Actions artifacts。
+
+
+## 42. 第三十二批：GZ834–899共66份SEMANTIC_REVIEW归并（2026-12-14）
+
+- 前驱：`f2142ee5ef83ae31a5c99d7731c98e142019a852`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`；候选来源：Run `49201180193` / Job `151358876268`，审计HEAD `1d26388050428bf7412482a21a5961ee76581b13`。
+- 逐项核验：66/66原凭证blob与固定快照一致；66/66均存在唯一规范状态，状态原blob与审计记录一致；264项原证、实验、实际输出及专题研究稿在修改前均与固定快照对象SHA一致。专题稿、实验、实际输出保持原blob；GZ851及GZ883–890共9份原始证据仅将旧接续路径改为固定快照链接，证据正文不变。
+- 引用闭包：66处规范状态旧路径、迁移总入口66处旧路径、9处原始证据引用、1处用户疑问文档引用均已固定快照化；GZ849→GZ850跨凭证引用随同批两个旧凭证删除。共142处仍存文件中的引用完成固定化；无固定基线inventory引用。固定基线inventory、GZ583历史审核manifest及发布preflight均未改。
+- 索引新增66条恢复映射，逐条记录原凭证blob、固定快照、规范状态前后blob、专题稿及4项永久资产路径；GZ844正式方向确认、GZ852语义检索/触发链方法、GZ891电子异文补核、GZ897用户疑问、GZ898证据驱动方法更新均保留在固定快照及相应永久文件中。
+- 删除66个旧接续路径，当前树名义移除 **203,959 bytes**；不代表Git历史对象或物理存储释放。GZ584仍为`RECEIPT_LINES_SUBSET`并被正式发布preflight/inventory保护；GZ783仍为`SEMANTIC_REVIEW`并被`migration_status.json`保护，均不删除。
+- 本批后剩余 **408份**：`NO_UNIQUE_STATE=406`、`SEMANTIC_REVIEW=1`（GZ783保护）、`RECEIPT_LINES_SUBSET=1`（GZ584保护）。本提交将触发新的只读语义审计；后验Run/Job结果待回读后补记。
+- 无新增GZ研究节点；GZ1266主研究任务不变；未改原始研究正文、固定inventory、正式发布账、Git历史、main/master或其他分支；未运行本地handoff checker或全仓CI，不将未运行事项记为PASS。

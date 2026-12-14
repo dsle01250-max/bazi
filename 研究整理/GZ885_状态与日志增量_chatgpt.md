@@ -4,4 +4,4 @@
 
 原始证据/GZ885_武经总要伏吟别责异文与贵人双层方向_chatgpt.md
 原始证据/GZ885_武经总要伏吟别责异文与贵人双层方向实际输出_chatgpt.json
-凭证/GZ885转GZ886_早期六壬贵人天门地户与星出隐门控_chatgpt.md
+[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ885%E8%BD%ACGZ886_%E6%97%A9%E6%9C%9F%E5%85%AD%E5%A3%AC%E8%B4%B5%E4%BA%BA%E5%A4%A9%E9%97%A8%E5%9C%B0%E6%88%B7%E4%B8%8E%E6%98%9F%E5%87%BA%E9%9A%90%E9%97%A8%E6%8E%A7_chatgpt.md)

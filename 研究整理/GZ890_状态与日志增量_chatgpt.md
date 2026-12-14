@@ -4,4 +4,4 @@
 
 原始证据/GZ890_九服漏刻地方缩放与早期六壬天文接口有限综合_chatgpt.md
 原始证据/GZ890_九服漏刻地方缩放与早期六壬天文接口有限综合实际输出_chatgpt.json
-凭证/GZ890转GZ891_纪元九服去赤道度与消息曲线转换_chatgpt.md
+[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ890%E8%BD%ACGZ891_%E7%BA%AA%E5%85%83%E4%B9%9D%E6%9C%8D%E5%8E%BB%E8%B5%A4%E9%81%93%E5%BA%A6%E4%B8%8E%E6%B6%88%E6%81%AF%E6%9B%B2%E7%BA%BF%E8%BD%AC%E6%8D%A2_chatgpt.md)

@@ -4,4 +4,4 @@
 
 原始证据/GZ889_景祐甲戌四锚赤道加时夜半与黄赤双合同_chatgpt.md
 原始证据/GZ889_景祐甲戌四锚赤道加时夜半与黄赤双合同实际输出_chatgpt.json
-凭证/GZ889转GZ890_九服漏刻纬地转换与固定时支门控有限综合_chatgpt.md
+[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ889%E8%BD%ACGZ890_%E4%B9%9D%E6%9C%8D%E6%BC%8F%E5%88%BB%E7%BA%AC%E5%9C%B0%E8%BD%AC%E6%8D%A2%E4%B8%8E%E5%9B%BA%E5%AE%9A%E6%97%B6%E6%94%AF%E9%97%A8%E6%8E%A7%E6%9C%89%E9%99%90%E7%BB%BC%E5%90%88_chatgpt.md)

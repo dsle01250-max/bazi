@@ -4,4 +4,4 @@
 
 原始证据/GZ884_三传初选竞争与目标制伏有限综合_chatgpt.md
 原始证据/GZ884_三传初选竞争与目标制伏有限综合实际输出_chatgpt.json
-凭证/GZ884转GZ885_武经总要早期六壬月将取用与寄宫原生接口_chatgpt.md
+[历史接续原件（固定提交，可完整恢复）](https://github.com/dsle01250-max/bazi/blob/4c08792fabb460db1400fd6a1d41b3c2e247d18e/%E5%87%AD%E8%AF%81/GZ884%E8%BD%ACGZ885_%E6%AD%A6%E7%BB%8F%E6%80%BB%E8%A6%81%E6%97%A9%E6%9C%9F%E5%85%AD%E5%A3%AC%E6%9C%88%E5%B0%86%E5%8F%96%E7%94%A8%E4%B8%8E%E5%AF%84%E5%AE%AB%E5%8E%9F%E7%94%9F%E6%8E%A5%E5%8F%A3_chatgpt.md)
