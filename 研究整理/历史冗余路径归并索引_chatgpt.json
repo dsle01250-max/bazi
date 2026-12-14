@@ -26538,6 +26538,49 @@
           "canonical_change": "规范备忘、原始证据、实验脚本和实际输出均不改；核心结果和原证据状态保留。"
         }
       ]
+    },
+    {
+      "baseline": "27e1db507add7235fc276b8b6dce3fccc914e8cd",
+      "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+      "method": "第44批第十六段：GZ320全文语义审核、规范备忘核心摘要/实验结果对照、5项当前/固定快照blob核验；保留旧路径兼容stub；未新扫全仓引用",
+      "entries": [
+        {
+          "original_path": "凭证/GZ320转GZ321_积余用事与干支双时钟留出_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261130_GZ320_积余双时钟与换母_chatgpt.md",
+          "original_blob": "f5334c106d1935cf05f97fbf839563b9ce04b503",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 1947,
+          "canonical_prior_blob": "9840c379bf79afaf60ff6a86f39509fb7f5e4ef2",
+          "canonical_current_blob": "9840c379bf79afaf60ff6a86f39509fb7f5e4ef2",
+          "permanent_asset_paths": [
+            "原始证据/GZ320_张行成余分干支日时原例_chatgpt.md",
+            "实验/历推GZ320_余分与干支双时钟_chatgpt.js",
+            "实验/历推GZ320_实际输出_chatgpt.json"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "原始证据/GZ320_张行成余分干支日时原例_chatgpt.md",
+              "current_blob": "2ba9fd376bd278392ef54e2ce88f403df870e924",
+              "snapshot_blob": "2ba9fd376bd278392ef54e2ce88f403df870e924"
+            },
+            {
+              "path": "实验/历推GZ320_余分与干支双时钟_chatgpt.js",
+              "current_blob": "f7c71c38cec2098953bd01c2f8dc14ef0580ed1f",
+              "snapshot_blob": "f7c71c38cec2098953bd01c2f8dc14ef0580ed1f"
+            },
+            {
+              "path": "实验/历推GZ320_实际输出_chatgpt.json",
+              "current_blob": "53744f7b1d7ec6f3b67ad388ea60acbbfc302a23",
+              "snapshot_blob": "53744f7b1d7ec6f3b67ad388ea60acbbfc302a23"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ320转GZ321_积余用事与干支双时钟留出_chatgpt.md",
+          "compatibility_stub_blob": "88cf86cd2fba909095e77e83e02f3befa27528e9",
+          "stub_bytes": 603,
+          "preserved_unique_content": "GZ321优先《易通变》卷31余分数原刻/宋本、永乐大典/明费宏本及卷29–32平行例，解释己丑/乙丑年与丙寅/丁卯时反例，查73后其余不用事日期以裁6日/72日批兑现及年界携余。找独立历史历日、干支用事、卦气图映射与实际天文留出（不混预测、形式锚与史历元）；四分4560/三统92340的相位与星曜周期连接。继续验证五运六气和人元司令的独立规则，72/81虚实中实际变换、丁四宫/蔡筮例及全球幻方宫宿案例未闭，E5 OPEN。",
+          "canonical_change": "不改规范备忘；核心摘要与原凭证一致，规范备忘独有的余分换算、72/81数层次及年界负控分析保留。原凭证下一步已迁入索引。"
+        }
+      ]
     }
   ]
 }
