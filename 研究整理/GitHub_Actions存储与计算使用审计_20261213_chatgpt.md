@@ -418,3 +418,15 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 因此，当前2.445 GiB的旧artifact不会因工作流修复而立即消失；若不手动删除，将按各自90天到期日于2027-03-03至2027-03-13自动过期。GitHub官方说明，删除artifact可提前回收Actions存储，但删除不可恢复：`https://docs.github.com/en/actions/how-tos/manage-workflow-runs/remove-workflow-artifacts`。
 - 本轮仅做只读审计：未删除artifact、未删除分支、未改写Git历史、未修改main/master或其他分支。由于既有artifact删除不可恢复，且当前GitHub连接没有artifact删除操作，本轮不执行删除。若用户决定立即释放这2.445 GiB，需在GitHub Actions界面明确选择旧的`research-acceptance-*` artifacts并删除；否则等待自动到期。
 - 结论：继续删除当前树中的旧接续凭证，只能整理工作树、不能回收旧Git历史blob，也不能减少Actions artifact storage。现阶段应将“历史凭证归并”与“Actions artifact保留/删除”作为两个独立治理对象处理。
+
+
+## 44. 第三十三批：29份旧接续凭证由备忘状态副本接管（2026-12-15）
+
+- 前驱HEAD：`0009bd3be61d7859c03bb9bd2f37ad31f1e6d94e`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`；候选分类来源：Run `49205653784` / Job `151373283745`（SUCCESS，测试HEAD `ca9d97c656c868d56860dc27815618d244fd69ae`）。
+- 处理范围：GZ86–94、GZ96–106、GZ113–121，共29份原先标记为`NO_UNIQUE_STATE`的候选。
+- 状态归属核验：29/29均存在`备忘/GZxx_状态增量_chatgpt.md`；29/29备忘状态文件blob与旧凭证blob完全相同；29/29旧凭证路径在固定快照中的blob也与该值相同。原文、历史下一步、限制条件及研究结果均未改写。
+- 引用闭包：29份候选的所有引用只落在70个固定基线索引文件（`工具/研究资产_chatgpt/existing_data_index.json` 1个、`工具/研究资产_chatgpt/inventory/` 69个）；未发现`research-log.md`、`状态.md`、活动接续摘要、实验脚本、专题稿、原始证据或其他活动路径引用。固定基线索引只读保留，旧路径引用继续作为历史记录；恢复索引逐项登记原路径、blob、固定快照、规范备忘路径及引用文件。
+- 规范化处理：将现有`备忘/GZxx_状态增量_chatgpt.md`指定为`canonical_path`，不复制、不改写、不移动该文件；删除29个重复的`凭证/`路径。组内其他同blob备忘别名全部保留，未作额外删除。
+- 当前树名义文件长度减少 **57,597 bytes**。由于29个blob仍由规范备忘路径保留，且Git历史未重写，**unique blob字节与Git历史存储不会因此减少**；本批是路径/树结构整理，不是物理存储回收。
+- 剩余379份：`NO_UNIQUE_STATE=377`；`SEMANTIC_REVIEW=1`（GZ783，仍受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，仍受正式发布preflight及固定inventory保护）。GZ584/GZ783均不删除。
+- 无新增GZ研究节点；GZ1266主研究任务不变。固定inventory、`migration_status.json`、GZ584发布preflight、原始研究正文、专题稿、实验、原始证据、实际输出、main/master、其他分支及Git历史均未改。未触发全量CI或Actions artifact生成；本批未运行本地handoff checker，不将未运行事项记为PASS。
