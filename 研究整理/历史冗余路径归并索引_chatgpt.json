@@ -27692,6 +27692,121 @@
           "canonical_change": "规范备忘保留60律转录、数值排序、准反推异文、366日分配与纳音映射负控；区分律序/日数/相生生成/纳音接口。20/60只否定简单轮次映射，不否定其他纳甲转换；原刻S1、真实天文、E4/E5保持OPEN。"
         }
       ]
+    },
+    {
+      "baseline": "490f948ca156d311717578622b067254b50d0d25",
+      "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+      "method": "第44批第三十段：GZ351、GZ353、GZ354三组历史凭证全文语义审核，15项当前/固定快照blob逐项一致；GZ352属于保护项，凭证、原始证据、脚本及输出均不触碰；research-log.md与状态.md已知引用由兼容stub承接；未新扫全仓引用",
+      "entries": [
+        {
+          "original_path": "凭证/GZ351转GZ352_三百六十律中气与六日七分接口_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ351_末律修正与中气分日_chatgpt.md",
+          "original_blob": "7aa823c4f80e1b2dca4438648ede5f5ef3a67acb",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 2450,
+          "canonical_prior_blob": "bec92068fdc3b60c39d2a491fab54fe5f2b4b5f6",
+          "canonical_current_blob": "bec92068fdc3b60c39d2a491fab54fe5f2b4b5f6",
+          "permanent_asset_paths": [
+            "原始证据/GZ351_沈重三百六十律与中气分部_chatgpt.md",
+            "实验/历推GZ351_三百六十律与中气分部_chatgpt.js",
+            "实验/历推GZ351_实际输出_chatgpt.json"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "原始证据/GZ351_沈重三百六十律与中气分部_chatgpt.md",
+              "current_blob": "c6a96172cfb02138e88fec2a048dcf75602eb6e2",
+              "snapshot_blob": "c6a96172cfb02138e88fec2a048dcf75602eb6e2"
+            },
+            {
+              "path": "实验/历推GZ351_三百六十律与中气分部_chatgpt.js",
+              "current_blob": "82cc98bfe1b1402c598cbddc87f1e240d3bf610e",
+              "snapshot_blob": "82cc98bfe1b1402c598cbddc87f1e240d3bf610e"
+            },
+            {
+              "path": "实验/历推GZ351_实际输出_chatgpt.json",
+              "current_blob": "ece58213583505ed8ca520ae045e10601196deb4",
+              "snapshot_blob": "ece58213583505ed8ca520ae045e10601196deb4"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ351转GZ352_三百六十律中气与六日七分接口_chatgpt.md",
+          "compatibility_stub_blob": "74959f628105cf93f507295194ad838f0bd2891d",
+          "stub_bytes": 782,
+          "preserved_unique_content": "《隋书》律直日L6–31及四库卷16 L20：钱乐之续300律；沈重按本律划部，以部律数为母、中气日数为子；下生150、上生209，末安运不生，末长四寸四分有奇。精确BigInt候选A标准八度359步，149下210上，末8.990412寸，12部仅10/12吻合；候选B前358步不变、末步强制2/3，150下209上，末4.495206寸，12部全中[34,27,34,27,34,27,27,34,27,34,27,28]。B是按传世约束重构，不是独立盲验，不能宣称古人明确采用此算法。复用GZ350清楚名位18处，B命中18/18，但不等于360律全名校订。360等长与365.25平气年中气等分边界最大差6.0875日；GZ350旧366日表边界与366/12最大1日、与365.25/12最大1.1875日；同冬至锚仅为形式模型，未作真实定气。钱乐之一日一管与沈重按中气分部是不同政策。原刻未目校，E4无新增/E5 OPEN，独立Node/CI NOT_RUN。历史下一步：四分平气与真实太阳冬至起30度区间、月将/月建节中不同起相；对照六日七分、72候、五运六气相位；另查何承天新率、刘焯竞争模型，并保留秦简321/44、真实宿度、周家寨、全球骰占及GZ208–230补账。",
+          "canonical_change": "规范备忘、原始证据、BigInt实验及实际输出全部原blob保留。旧凭证仅作接续入口；历史下一步与A/B模型边界已写入归并索引。"
+        },
+        {
+          "original_path": "凭证/GZ353转GZ354_强弱率中盈朔虚与八卦纪法_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ353_闭合策略与元嘉历_chatgpt.md",
+          "original_blob": "e1f4afa8cb03e0cc5456fc63388d2ec29680b4f1",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 2522,
+          "canonical_prior_blob": "023fa406b2eae5b4301c75f7830635e2c9183905",
+          "canonical_current_blob": "023fa406b2eae5b4301c75f7830635e2c9183905",
+          "permanent_asset_paths": [
+            "原始证据/GZ353_何承天新律与强弱率_chatgpt.md",
+            "实验/历推GZ353_律吕闭合与积日相位_chatgpt.js",
+            "实验/历推GZ353_实际输出_chatgpt.json"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "原始证据/GZ353_何承天新律与强弱率_chatgpt.md",
+              "current_blob": "bd0cc89275745c4474a7d6acdb287d1899652c35",
+              "snapshot_blob": "bd0cc89275745c4474a7d6acdb287d1899652c35"
+            },
+            {
+              "path": "实验/历推GZ353_律吕闭合与积日相位_chatgpt.js",
+              "current_blob": "062552e38ccd846db34311fe1a1351a4752c7745",
+              "snapshot_blob": "062552e38ccd846db34311fe1a1351a4752c7745"
+            },
+            {
+              "path": "实验/历推GZ353_实际输出_chatgpt.json",
+              "current_blob": "2b847ceb15ffe410d3e039b089dff7bc1d62cc96",
+              "snapshot_blob": "2b847ceb15ffe410d3e039b089dff7bc1d62cc96"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ353转GZ354_强弱率中盈朔虚与八卦纪法_chatgpt.md",
+          "compatibility_stub_blob": "2b8c26dcae57e4f231b3a4c715261604b6d434ed",
+          "stub_bytes": 761,
+          "preserved_unique_content": "《宋书》卷11新律L'_i=L_i+i×7153/36，闭合差7153/3；电子校勘本节点12/13，仲吕原本23读数13/13，但其余校勘依赖校者计算，不能当全原本独立外验。十二唯一音位相对十二平均律最大旧21.505010、新15.093176音分，非严格十二平均律。纯五度链12/53/60/359/360步近八度残差23.460010/3.615046/117.300052/1.845311/−496.199688音分；359近回归与GZ351末位约束可比较，不能据此断言有意寻优。刘焯长度(63−3r)/7，四原例符合，十二音位最大误差184.467193音分，线性延到r12为27/7而非半长31.5/7，延拓仅负控。历法强弱率(26k+9)/(49k+17)，k=15为399/752，29+399/752=22207/752，行列式1；与律吕差额补偿不是同一计算式。四分六气步487/8日，民日余相8步循环、24步1461日；元嘉岁111035/304、步111035/1824，24步1460.986842日，四年差1/76日；元嘉与四分差1/304日/年=284.210526秒。独立复核GZ352固定C七组零相与最大相重合一致，但未复核GZ352天文实验。共同零锚及理想均分，不是颁历或五运六气历史历元。E4无新增/E5 OPEN，原刻/CLI/CI未校未跑。历史下一步：明天历调日法、中盈朔虚、闰余、八卦九六七八合60；对照元嘉/四分/刘焯连续相位与民日取整；全球比较印度kuṭṭaka、巴比伦周期，仅算法结构比较，不推传播。",
+          "canonical_change": "何承天新率、刘焯竞争模型、强弱率和元嘉/四分相位结果保持原样；保留校勘依赖与非颁历限制。GZ352保护项未触碰。"
+        },
+        {
+          "original_path": "凭证/GZ354转GZ355_卦气土王与月令接口_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ354_明天历与五行比例_chatgpt.md",
+          "original_blob": "ac9fbb140a081c59b59d153ef607b93f2d618341",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 2521,
+          "canonical_prior_blob": "cec5a07e31e138d7373f7c32c7d1d73af29b1f90",
+          "canonical_current_blob": "cec5a07e31e138d7373f7c32c7d1d73af29b1f90",
+          "permanent_asset_paths": [
+            "原始证据/GZ354_明天历调日法与发敛术_chatgpt.md",
+            "实验/历推GZ354_调日法发敛与置闰_chatgpt.js",
+            "实验/历推GZ354_实际输出_chatgpt.json"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "原始证据/GZ354_明天历调日法与发敛术_chatgpt.md",
+              "current_blob": "fd1b937033ff5a5e2a0c5018463435a5adb75038",
+              "snapshot_blob": "fd1b937033ff5a5e2a0c5018463435a5adb75038"
+            },
+            {
+              "path": "实验/历推GZ354_调日法发敛与置闰_chatgpt.js",
+              "current_blob": "a522001f151a5ed9ccc5702d6f4248e2958d0fb8",
+              "snapshot_blob": "a522001f151a5ed9ccc5702d6f4248e2958d0fb8"
+            },
+            {
+              "path": "实验/历推GZ354_实际输出_chatgpt.json",
+              "current_blob": "a2e33454568c29be813699622159b32fc122682e",
+              "snapshot_blob": "a2e33454568c29be813699622159b32fc122682e"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ354转GZ355_卦气土王与月令接口_chatgpt.md",
+          "compatibility_stub_blob": "487712eed91fe9fc5433f039a8dea46cf7add020",
+          "stub_bytes": 752,
+          "preserved_unique_content": "《宋史》卷74调日法：H=6240000、C=2279200447、V=12H+2301000=77181000；U=C−29V=40951447，E=30V−C=36229553，gcd=1979，U/g=20693、E/g=18307，和39000，30U/g+29E/g=1151693，C−160Y=80447，5/5精合。秒母18下中盈、朔虚、月闰、气候卦、土王余及闰限八项0残差；原文中盈17040/17041、卦策3486/3408秒6异文保留，不擅改。400零基与711760岁积冬至均57余17000；711760经朔34余30110，401/711761直接计不合。Y=28489/78日，M=1151693/39000日，年首相位78年、六气468步；太阳冬至日干支与朔相位共同零锚复归5389923240年，仅形式周期非历史历元。发敛：候Y/72、卦Y/60、土王Y/120，季末中气前Y/120至下一四立Y/20=18.262179日，四行各Y/5，不能直接推固定藏干司令18日或真实定气。760年共同零锚平朔平气比较四分/元嘉/皇极/明天，完整月数9400/9400/9399/9399，无中气连续280/280/279/279；民日同总数但逐月差280/276/296/306，非实际颁历，未实现定朔进朔/首月特殊规则。八卦权w=6+popcount(b)，总和60，8!排列有1120种不同权序，不含六十干支标签，不能反推唯一配对。E4无新增/E5 OPEN，独立CLI/CI NOT_RUN，原刻/历史留出/全球原典未核。历史下一步：宋史74六十四卦公卦/外卦与四正，比较唐一行/京孟型实际序、六日七分、土王Y/120→Y/20与藏干18日竞争；解闰限阈值、民日定朔/进朔及月将月建不同起点；对照宋史卷75、《五行精纪》、印度kuṭṭaka和巴比伦闰月，但算法同构不等于传播。",
+          "canonical_change": "规范备忘、原始证据、BigInt调日法/发敛/置闰脚本及输出保持原blob；异文、量纲、形式周期与历史颁历边界均保留。"
+        }
+      ]
     }
   ]
 }
