@@ -24283,6 +24283,210 @@
           "canonical_change": "规范备忘不改写；仅删除旧路径。"
         }
       ]
+    },
+    {
+      "baseline": "74a58b15ed58bdbae69dc7d27325e423f4d7508f",
+      "audit_run": "49205653784",
+      "audit_job": "151373283745",
+      "method": "第43批第一段：GZ201–207七份旧凭证核心段落全文核对，原blob与固定快照及历史审计一致。历史审计及当前三份文档（research-log.md、状态.md、历史AGENTS原件）各有7处旧路径引用，故采用第39批兼容stub方案而非删除；固定inventory不改。原文11988 bytes，新stub 2967 bytes，当前树净减9021 bytes，非物理存储回收。7份规范备忘和21份原证/实验/输出路径保留。未进行新全仓引用扫描，原路径仍可达；CLI/CI NOT_RUN。累计1056移除、25 stub、136未治理；文件总数15754不变。下一步GZ231–265现存凭证按同编号增量备忘分类，先检查历史引用以决定stub或移除；GZ69/122/314/352/584/783暂保护。GZ1266主线不变。",
+      "entries": [
+        {
+          "original_path": "凭证/GZ201转GZ202_三元禄卦气与职元异文_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261129_GZ201_五虎遁与三元禄共享算子_chatgpt.md",
+          "original_blob": "e0cb4fb375f5dcb4218d3da4be992d703d39229e",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 1047,
+          "canonical_prior_blob": "4de4983a68ee45ad8f6532a4afd8d52ce54e0329",
+          "canonical_current_blob": "4de4983a68ee45ad8f6532a4afd8d52ce54e0329",
+          "inventory_baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+          "fixed_index_reference_paths": [
+            "工具/研究资产_chatgpt/inventory/凭证.json"
+          ],
+          "additional_reference_paths": [
+            "research-log.md",
+            "状态.md",
+            "原证/AGENTS_历史接续原件_20261204_chatgpt.md"
+          ],
+          "permanent_asset_paths": [
+            "原始证据/GZ201_星宗三元禄与五虎遁_chatgpt.md",
+            "实验/GZ201_月将抬升三元禄交换审计_chatgpt.js",
+            "实验/GZ201_月将抬升三元禄实际输出_chatgpt.json"
+          ],
+          "compatibility_stub_path": "凭证/GZ201转GZ202_三元禄卦气与职元异文_chatgpt.md",
+          "compatibility_stub_blob": "d32337929ec8846a88db0a7347127a422c6fb641",
+          "stub_bytes": 417,
+          "preserved_unique_content": "核心段落及历史计划由规范备忘承载，完整原文及额外限制由固定快照恢复。",
+          "canonical_change": "规范备忘不改写；原路径保留兼容stub。"
+        },
+        {
+          "original_path": "凭证/GZ202转GZ203_派生命宫纳音与古禄命源流_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261129_GZ202_古禄命三元与天经地纬_chatgpt.md",
+          "original_blob": "6ec34f0577c29c335aa39de483a97c01bd712611",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 1452,
+          "canonical_prior_blob": "0a5bfed4ead55d3aa74d610da3adae9f7489cbce",
+          "canonical_current_blob": "0a5bfed4ead55d3aa74d610da3adae9f7489cbce",
+          "inventory_baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+          "fixed_index_reference_paths": [
+            "工具/研究资产_chatgpt/inventory/凭证.json"
+          ],
+          "additional_reference_paths": [
+            "research-log.md",
+            "状态.md",
+            "原证/AGENTS_历史接续原件_20261204_chatgpt.md"
+          ],
+          "permanent_asset_paths": [
+            "原始证据/GZ202_三元禄禄命法与职元异文_chatgpt.md",
+            "实验/GZ202_三元禄与古禄命三元碰撞_chatgpt.js",
+            "实验/GZ202_三元禄古禄命实际输出_chatgpt.json"
+          ],
+          "compatibility_stub_path": "凭证/GZ202转GZ203_派生命宫纳音与古禄命源流_chatgpt.md",
+          "compatibility_stub_blob": "b02aee05ba9dca32022a4d63c885b6611c62a53d",
+          "stub_bytes": 420,
+          "preserved_unique_content": "核心段落及历史计划由规范备忘承载，完整原文及额外限制由固定快照恢复。",
+          "canonical_change": "规范备忘不改写；原路径保留兼容stub。"
+        },
+        {
+          "original_path": "凭证/GZ203转GZ204_天禄天马递归地址与月序_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261129_GZ203_古禄命功能地址遁干纳音与安命_chatgpt.md",
+          "original_blob": "6ad94a951c6b99c07ed3da74bd7de35f1e526bd1",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 1887,
+          "canonical_prior_blob": "17e1efb529060818ecc563d8c758b910f3e8ea52",
+          "canonical_current_blob": "17e1efb529060818ecc563d8c758b910f3e8ea52",
+          "inventory_baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+          "fixed_index_reference_paths": [
+            "工具/研究资产_chatgpt/inventory/凭证.json"
+          ],
+          "additional_reference_paths": [
+            "research-log.md",
+            "状态.md",
+            "原证/AGENTS_历史接续原件_20261204_chatgpt.md"
+          ],
+          "permanent_asset_paths": [
+            "原始证据/GZ203_五行精纪五音妙旨与五星捷论_chatgpt.md",
+            "实验/GZ203_禄位遁干与五星捷论安命接口_chatgpt.js",
+            "实验/GZ203_禄位遁干与安命实际输出_chatgpt.json"
+          ],
+          "compatibility_stub_path": "凭证/GZ203转GZ204_天禄天马递归地址与月序_chatgpt.md",
+          "compatibility_stub_blob": "28fcba5c8a6e323482c3206ecd68f7f07a066dd3",
+          "stub_bytes": 429,
+          "preserved_unique_content": "核心段落及历史计划由规范备忘承载，完整原文及额外限制由固定快照恢复。",
+          "canonical_change": "规范备忘不改写；原路径保留兼容stub。"
+        },
+        {
+          "original_path": "凭证/GZ204转GZ205_年纳音生旺与实际星曜落宫_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261129_GZ204_禄马功能地址递归与星命双轨_chatgpt.md",
+          "original_blob": "6cbd3ba8bd76dc91d05405eb80324e61e9478fc5",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 1721,
+          "canonical_prior_blob": "8bf1f085adcecfced0a59ffd8c01ab8ee945fc6e",
+          "canonical_current_blob": "8bf1f085adcecfced0a59ffd8c01ab8ee945fc6e",
+          "inventory_baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+          "fixed_index_reference_paths": [
+            "工具/研究资产_chatgpt/inventory/凭证.json"
+          ],
+          "additional_reference_paths": [
+            "research-log.md",
+            "状态.md",
+            "原证/AGENTS_历史接续原件_20261204_chatgpt.md"
+          ],
+          "permanent_asset_paths": [
+            "原始证据/GZ204_禄盈天府天马地驿与纳音生旺_chatgpt.md",
+            "实验/GZ204_禄马递归与双套天马地驿_chatgpt.js",
+            "实验/GZ204_禄马递归实际输出_chatgpt.json"
+          ],
+          "compatibility_stub_path": "凭证/GZ204转GZ205_年纳音生旺与实际星曜落宫_chatgpt.md",
+          "compatibility_stub_blob": "aa5b3b76c80c7464d122c551db6374d310dce94f",
+          "stub_bytes": 429,
+          "preserved_unique_content": "核心段落及历史计划由规范备忘承载，完整原文及额外限制由固定快照恢复。",
+          "canonical_change": "规范备忘不改写；原路径保留兼容stub。"
+        },
+        {
+          "original_path": "凭证/GZ205转GZ206_四长生析因与早期三合源流_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261129_GZ205_纳音长生与星历联合信息反例_chatgpt.md",
+          "original_blob": "25831b89b10a0e1cd6c158443228a46960bee869",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 1589,
+          "canonical_prior_blob": "667f7c41f216242df420539cfd60833a2954f1e1",
+          "canonical_current_blob": "667f7c41f216242df420539cfd60833a2954f1e1",
+          "inventory_baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+          "fixed_index_reference_paths": [
+            "工具/研究资产_chatgpt/inventory/凭证.json"
+          ],
+          "additional_reference_paths": [
+            "research-log.md",
+            "状态.md",
+            "原证/AGENTS_历史接续原件_20261204_chatgpt.md"
+          ],
+          "permanent_asset_paths": [
+            "原始证据/GZ205_纳音长生水土同宫与年禄主_chatgpt.md",
+            "实验/GZ205_年纳音长生与星历联合判别_chatgpt.js",
+            "实验/GZ205_纳音星历联合实际输出_chatgpt.json"
+          ],
+          "compatibility_stub_path": "凭证/GZ205转GZ206_四长生析因与早期三合源流_chatgpt.md",
+          "compatibility_stub_blob": "1ea0c05d53aa448abfa861e675f74d0b40faa24a",
+          "stub_bytes": 429,
+          "preserved_unique_content": "核心段落及历史计划由规范备忘承载，完整原文及额外限制由固定快照恢复。",
+          "canonical_change": "规范备忘不改写；原路径保留兼容stub。"
+        },
+        {
+          "original_path": "凭证/GZ206转GZ207_五合真五行与七政变曜分层_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261129_GZ206_四长生析因与五虎遁化气_chatgpt.md",
+          "original_blob": "724e6bb6b828c6e88c55523552683b409fc809cc",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 2135,
+          "canonical_prior_blob": "871d1599c006f508fb135eca72c1b6378d0a407d",
+          "canonical_current_blob": "871d1599c006f508fb135eca72c1b6378d0a407d",
+          "inventory_baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+          "fixed_index_reference_paths": [
+            "工具/研究资产_chatgpt/inventory/凭证.json"
+          ],
+          "additional_reference_paths": [
+            "research-log.md",
+            "状态.md",
+            "原证/AGENTS_历史接续原件_20261204_chatgpt.md"
+          ],
+          "permanent_asset_paths": [
+            "原始证据/GZ206_秦汉三合五行大义与五合化气_chatgpt.md",
+            "实验/GZ206_四长生五合实际输出_chatgpt.json",
+            "实验/GZ206_四长生析因与五合遁辰_chatgpt.js"
+          ],
+          "compatibility_stub_path": "凭证/GZ206转GZ207_五合真五行与七政变曜分层_chatgpt.md",
+          "compatibility_stub_blob": "8154e47f6a46a749a9dbdfd0641d3082c2e2787b",
+          "stub_bytes": 423,
+          "preserved_unique_content": "核心段落及历史计划由规范备忘承载，完整原文及额外限制由固定快照恢复。",
+          "canonical_change": "规范备忘不改写；原路径保留兼容stub。"
+        },
+        {
+          "original_path": "凭证/GZ207转GZ208_真五行与藏干通根接口_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261129_GZ207_真五行合干禄位与变曜分层_chatgpt.md",
+          "original_blob": "ef5d3934bb8940e18ee9d685d9d5a3a8387240df",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 2157,
+          "canonical_prior_blob": "e6a83f3a06b10effa0e3a73aea9a9595c27d43ba",
+          "canonical_current_blob": "e6a83f3a06b10effa0e3a73aea9a9595c27d43ba",
+          "inventory_baseline": "71931f60a8a1369cb6b4945e9077ccc806631b69",
+          "fixed_index_reference_paths": [
+            "工具/研究资产_chatgpt/inventory/凭证.json"
+          ],
+          "additional_reference_paths": [
+            "research-log.md",
+            "状态.md",
+            "原证/AGENTS_历史接续原件_20261204_chatgpt.md"
+          ],
+          "permanent_asset_paths": [
+            "原始证据/GZ207_玉霄宝鉴真五行与化禄五合_chatgpt.md",
+            "实验/GZ207_真五行五合禄位交互_chatgpt.js",
+            "实验/GZ207_真五行交互实际输出_chatgpt.json"
+          ],
+          "compatibility_stub_path": "凭证/GZ207转GZ208_真五行与藏干通根接口_chatgpt.md",
+          "compatibility_stub_blob": "93ba5a1d3a09bdd34a52155af7ea53d26196dad9",
+          "stub_bytes": 420,
+          "preserved_unique_content": "核心段落及历史计划由规范备忘承载，完整原文及额外限制由固定快照恢复。",
+          "canonical_change": "规范备忘不改写；原路径保留兼容stub。"
+        }
+      ]
     }
   ]
 }
