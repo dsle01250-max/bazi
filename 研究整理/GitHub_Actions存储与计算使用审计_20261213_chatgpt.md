@@ -518,3 +518,9 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 前驱 `f0aff7fa8c81ab66b28b0ee633e5aa2a9a294ecf`；固定快照 `4c08792fabb460db1400fd6a1d41b3c2e247d18e`。GZ127/128/132/133/145原路径、原blob、规范备忘及实验已核验；GZ145正文段落同文。保留原件、反例、历史方向及证据等级。
 - Git data REST GET恢复非默认分支完整树读取：当前15899 tree entries/15766 blobs，truncated=false；历史审计Run 49205653784 / Job 151373283745候选引用仅固定inventory。按审计HEAD与当前树差分补扫38个现存变化文件，常见字面及URL编码无新增命中；动态/外部引用不保证全覆盖。
 - 原子移除5条旧路径，原文6026 bytes；剩150份未治理，兼容stub 18，累计移除1049。固定inventory、规范备忘、实验、正式发布账、其他分支和历史不改。未运行本地handoff checker/全量CI。GZ1266保持不变。
+
+## 第42批第二段：7份早期凭证归并及UNKNOWN读取恢复
+
+- 前驱 `f60b872791d754840db29ef37fc9dfc8f87060ac`；固定快照 `4c08792fabb460db1400fd6a1d41b3c2e247d18e`。GZ123–126、129–131七组全文对照、当前/快照/历史审计blob一致，规范备忘与实验保留，GZ129原转差错误及GZ130勘误不抹除。
+- 上轮读取返回UNKNOWN: Action failed，本轮独立HEAD检查及2份、4份顺序读取成功，后续树、审计、文件读取正常；根因未定，不能认定平台限流。历史审计Run 49205653784 / Job 151373283745仅固定inventory引用，38个现存变化文件补扫无新增字面或常见URL编码引用；动态/外部引用不保证。
+- 原子移除7条旧路径，原文8765 bytes，累计1056移除、18 stub、143未治理，非物理存储释放。第42批累计12份，GZ122/69/584/783保护。GZ1266主线不变；固定inventory、实验、正式发布账、其他分支及历史不改；CLI/CI NOT_RUN。
