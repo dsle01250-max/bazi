@@ -488,3 +488,13 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 剩余206份：`NO_UNIQUE_STATE=204`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。
 - 后续保护项：GZ179–190、GZ192–197共18份状态备忘仍被历史AGENTS/research-log引用；GZ69受正式preflight保护；其余候选无同GZ状态/专题稿者不盲删。
 - 无新增GZ研究节点；GZ1266主线不变。固定inventory、专题稿、原始证据、实验、正式preflight、迁移保护、研究正文（仅四份活动文档中的链接修订除外）、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。
+
+
+## 50. 第三十九批：18份旧凭证替换为历史引用兼容stub（2026-12-15）
+
+- 前驱HEAD：`cdfb1946af98b65687cc969207aa9dfdfde6c64d`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`；候选分类来源：Run `49205653784` / Job `151373283745`（SUCCESS）。
+- 处理范围：GZ179–190、GZ192–197，共18份。18/18原凭证blob在固定快照中核验；18/18同GZ状态增量备忘存在。
+- 引用约束：18份原凭证仍被历史`原证/AGENTS_历史接续原件_20261204_chatgpt.md`引用，GZ192–197还被`research-log.md`引用。为保留历史文件原样及旧链接可达性，不改写这两份引用文档；在18个原路径上以兼容stub替换全文。每个stub提供固定快照原件链接和当前规范状态备忘路径。
+- 体积：原凭证合计 **23,511 bytes**；新stub合计 **6,913 bytes**；当前树净减少 **16,598 bytes**。原始blob仍在固定快照及Git历史，不宣称物理存储回收。
+- 剩余188份：`NO_UNIQUE_STATE=186`；`SEMANTIC_REVIEW=1`（GZ783，受`migration_status.json`保护）；`RECEIPT_LINES_SUBSET=1`（GZ584，受正式发布preflight及固定inventory保护）。GZ69仍因正式preflight引用保留。
+- 无新增GZ研究节点；GZ1266主线不变。历史AGENTS归档、research-log、固定inventory、正式preflight、状态备忘、专题稿、原始证据、实验、main/master、其他分支及Git历史均未改；未触发全量CI或Actions artifact生成，未运行的检查不记为PASS。

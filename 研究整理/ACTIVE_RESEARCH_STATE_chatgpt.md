@@ -113,13 +113,13 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 
 ## 并行存储治理（用户明确要求）
 
-- 唯一恢复索引：`研究整理/历史冗余路径归并索引_chatgpt.json`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`；逐批审计账：`研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md`。第1–38批的范围、blob与资产明细以索引和审计账为准，活动摘要不重复堆叠历史。
+- 唯一恢复索引：`研究整理/历史冗余路径归并索引_chatgpt.json`；固定恢复快照：`4c08792fabb460db1400fd6a1d41b3c2e247d18e`；逐批审计账：`研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md`。第1–39批的范围、blob与资产明细以索引和审计账为准，活动摘要不重复堆叠历史。
 - 第32批已整理GZ834–899共66份 `SEMANTIC_REVIEW`：66/66原凭证blob与固定快照一致；66/66均有唯一规范状态；264项永久资产在修改前逐项与固定快照blob一致。66份规范状态、66处迁移总入口引用、9处原始证据引用及1处用户疑问引用均已固定快照化；GZ849→GZ850内部引用随同批删除。新增66条恢复映射，66个旧凭证路径从当前树移除。
 - 本批当前树名义移除 **203,959 bytes**；这不等于释放Git历史对象或服务器物理存储。9份原始证据仅改旧凭证链接，证据正文不变；专题稿、实验与实际输出保持原blob。GZ844方向方法、GZ852语义检索/触发链方法、GZ891电子异文补核、GZ897用户疑问及GZ898方法修订均有固定快照或独立永久文件承载。
-- 当前剩余 **206份**：`NO_UNIQUE_STATE=204`；`SEMANTIC_REVIEW=1`（GZ783，仍被`migration_status.json`引用）；`RECEIPT_LINES_SUBSET=1`（GZ584，仍被正式发布preflight及固定审核inventory引用）。GZ783与GZ584均为保护项，不得直接删除或改写发布账。
+- 当前剩余 **188份**：`NO_UNIQUE_STATE=186`；`SEMANTIC_REVIEW=1`（GZ783，仍被`migration_status.json`引用）；`RECEIPT_LINES_SUBSET=1`（GZ584，仍被正式发布preflight及固定审核inventory引用）。GZ783与GZ584均为保护项，不得直接删除或改写发布账。
 - 固定基线inventory、GZ583历史审核manifest、`migration_status.json`、GZ584发布preflight、正式研究资产及Git历史均未改写；未重写历史、未改main/master或其他分支。本批未运行本地handoff checker或全仓CI，不将未运行事项记为PASS。
 - 后验审计已完成：Run `49205653784` / Job `151373283745` SUCCESS，测试HEAD为 `ca9d97c656c868d56860dc27815618d244fd69ae`；扫描 `tracked_blobs=16001`、`unique_blobs=15917`、`binary_blobs=34`，候选408，分类为 `NO_UNIQUE_STATE=406`、`SEMANTIC_REVIEW=1`（GZ783）、`RECEIPT_LINES_SUBSET=1`（GZ584），`no_literal_ref=0`。GZ584的preflight/inventory保护引用与GZ783的migration_status/审计账保护引用均已回读确认。10个动态审查文件与第31批清单完全一致，且本批blob均未变化，复用此前逐项审阅。
-- 下一步：继续对204份尚未解决的 `NO_UNIQUE_STATE` 候选进行状态归属调查，优先检查同GZ状态副本及专题状态归属；只有固定快照、blob一致性、引用闭包和规范状态四项均通过，才允许归并；其余继续保留，不盲删。GZ584/GZ783保持保护，直至各自释放条件被单独证明。
+- 下一步：继续对186份尚未解决的 `NO_UNIQUE_STATE` 候选进行状态归属调查，优先检查同GZ状态副本及专题状态归属；只有固定快照、blob一致性、引用闭包和规范状态四项均通过，才允许归并；其余继续保留，不盲删。GZ584/GZ783保持保护，直至各自释放条件被单独证明。
 
 
 ### 2026-12-14 GitHub存储只读审计（基准HEAD e20107313ad32ab4a12b71744afaf38ef279360c）
@@ -188,5 +188,14 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 - GZ360–367的同名原始证据文件保留；GZ936–943的原始证据、实际输出JSON及实验脚本均保留。专题稿不改写，旧接续凭证完整保存在固定快照。
 - 删除16个旧`凭证/`路径；原凭证文件长度合计33,367 bytes，仅代表当前树路径整理量，不代表回收Git历史对象或服务器物理存储。
 - 当前剩余206份：`NO_UNIQUE_STATE=204`、`SEMANTIC_REVIEW=1`（GZ783保护）、`RECEIPT_LINES_SUBSET=1`（GZ584保护）。
-- 尚待处理：GZ179–190、GZ192–197共18份状态备忘仍被历史AGENTS/research-log引用；GZ69受正式preflight保护；其余候选无同GZ状态/专题稿者继续保留，不盲删。
+- 尚待处理：GZ179–190、GZ192–197共18份已改为兼容stub，历史AGENTS/research-log链接保持可用；GZ69仍受正式preflight保护；其余候选无同GZ状态/专题稿者继续保留，不盲删。
 - 本批索引、审计账、活动摘要、四份活动文档的32处链接修订及16项删除合并为一次原子提交；未改固定inventory、专题稿、原始证据、实验、正式发布账、main/master、其他分支或Git历史；未触发全量CI，不将未运行检查记为PASS。
+
+
+### 2026-12-15 第三十九批：18份历史引用兼容stub
+
+- 处理GZ179–190、GZ192–197共18份。18/18原凭证完整blob均在固定快照`4c08792fabb460db1400fd6a1d41b3c2e247d18e`核实，18/18同GZ状态增量备忘存在。
+- 这18份仍被`原证/AGENTS_历史接续原件_20261204_chatgpt.md`引用，其中GZ192–197还被`research-log.md`引用。为避免改写历史AGENTS归档或破坏旧链接，本批不删除路径，而是在原路径将全文替换为轻量兼容stub；stub同时指向固定快照原件和当前规范状态备忘。
+- 原凭证共23,511 bytes，stub共6,913 bytes，当前树净减少16,598 bytes；原文仍由固定快照和索引中的original_blob完整保存。
+- 当前剩余188份：`NO_UNIQUE_STATE=186`、`SEMANTIC_REVIEW=1`（GZ783保护）、`RECEIPT_LINES_SUBSET=1`（GZ584保护）。GZ69仍因正式preflight引用保留。
+- 本批索引、审计账、活动摘要及18个兼容stub合并为一次原子提交；历史AGENTS归档、research-log、固定inventory、正式preflight、研究正文、实验、原始证据、main/master、其他分支及Git历史均未改；未触发全量CI，不将未运行检查记为PASS。
