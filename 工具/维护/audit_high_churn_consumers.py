@@ -14,11 +14,11 @@ TARGETS = {
     "AGENTS.md": r"AGENTS\.md",
 }
 TARGET_SELF_PATHS = {
-    "research-log.md": {"research-log.md", "工具/维护/audit_high_churn_consumers.py"},
-    "状态.md": {"状态.md", "工具/维护/audit_high_churn_consumers.py"},
-    "凭证/研究资产迁移接续_chatgpt.md": {"凭证/研究资产迁移接续_chatgpt.py", "工具/维护/audit_high_churn_consumers.py"},
-    "协作看板_多智能体.md": {"协作看板_多智能体.md", "工具/维护/audit_high_churn_consumers.py"},
-    "AGENTS.md": {"AGENTS.md", "工具/维护/audit_high_churn_consumers.py"},
+    "research-log.md": {"research-log.md", "工具/维护/audit_high_churn_consumers.py", "工具/维护/test_audit_high_churn_consumers.py"},
+    "状态.md": {"状态.md", "工具/维护/audit_high_churn_consumers.py", "工具/维护/test_audit_high_churn_consumers.py"},
+    "凭证/研究资产迁移接续_chatgpt.md": {"凭证/研究资产迁移接续_chatgpt.md", "工具/维护/audit_high_churn_consumers.py", "工具/维护/test_audit_high_churn_consumers.py"},
+    "协作看板_多智能体.md": {"协作看板_多智能体.md", "工具/维护/audit_high_churn_consumers.py", "工具/维护/test_audit_high_churn_consumers.py"},
+    "AGENTS.md": {"AGENTS.md", "工具/维护/audit_high_churn_consumers.py", "工具/维护/test_audit_high_churn_consumers.py"},
 }
 CODE_GLOBS = [
     "*.py", "*.js", "*.mjs", "*.ts", "*.sh", "*.yml", "*.yaml", "*.ps1",
@@ -69,6 +69,9 @@ def grep_files(pattern, sha, globs=None):
 
 
 def classify(path):
+    name = path.rsplit("/", 1)[-1]
+    if name.startswith("test_") or name.endswith(("_test.py", ".test.js", ".spec.js")) or "/tests/" in path:
+        return "test"
     if path.startswith(".github/workflows/") or path.startswith(".ci/"):
         return "workflow"
     if path in {"AGENTS.md", "CLAUDE.md", "GEMINI.md"} or path.startswith((".claude/", ".codex/")):
@@ -102,7 +105,7 @@ def main():
             "referencing_file_count": len(files),
             "files_by_class": {
                 kind: sum(classify(path) == kind for path in files)
-                for kind in ("code", "workflow", "agent_contract", "documentation_or_data")
+                for kind in ("code", "workflow", "agent_contract", "test", "documentation_or_data")
             },
             "files": [
                 {"path": path, "matches": counts[path]}
@@ -118,7 +121,7 @@ def main():
     dynamic_candidates = sorted(
         path for path in dynamic_files & root_files
         if path.startswith(("工具/", ".github/", ".ci/"))
-        and path != "工具/维护/audit_high_churn_consumers.py"
+        and path not in {"工具/维护/audit_high_churn_consumers.py", "工具/维护/test_audit_high_churn_consumers.py"}
     )
 
     workflow_paths = [
@@ -160,7 +163,7 @@ def main():
         for row in item["files"]:
             path = row["path"]
             kind = classify(path)
-            if kind in ("code", "workflow", "agent_contract"):
+            if kind in ("code", "workflow", "agent_contract", "test"):
                 print("CONSUMER " + label + " " + kind + " " + path)
     print("DYNAMIC_READER_CANDIDATES " + json.dumps(dynamic_candidates, ensure_ascii=False))
     print("WORKFLOW_FILES " + json.dumps(workflow_paths, ensure_ascii=False))
