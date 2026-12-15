@@ -1095,3 +1095,12 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - Actions run `49446714942` 实际运行intake脚本，得到10个文件、410个单元，KCI规范论文仍为28个单元；生成器本身成功退出。
 - 首次失败在文件版本质量审计TSV第3行与手工生成记录的备注字段不一致。按脚本`FILES`字典的实际备注修正，未涉及原论文Blob、stub指针、单元索引或内容。
 - 同时将审计脚本临时文件路径列表分隔修正为NUL字节解析；下一次既有workflow将执行该嵌入式smoke test并逐字节比较4个输出。
+
+
+### 7. KCI别名最终回归验收（2026-12-15）
+
+- 最终Actions run：`49447256826`，commit `44da8c7aa924265a2ddde1ccf1f621d4056978cf`，success。
+- 全仓对象审计：15,754个跟踪路径、15,700个唯一Blob、34个二进制Blob；161条接续凭证候选分类为159条`NO_UNIQUE_STATE`、1条`RECEIPT_LINES_SUBSET`、1条`SEMANTIC_REVIEW`，没有据此自动删除。
+- 全树别名闭包：33组备忘重复Blob/71路径/38额外路径，KCI兼容对2路径；73条别名路径全部有可记录引用，涉及86个唯一引用路径。
+- `KCI_INTAKE_SMOKE_TEST success`；脚本从Git对象恢复输入并运行，10个文件/410个单元；4个生成输出（文件版本质量TSV、单元索引、北斗功能表、专题报告）与提交Blob逐字节一致。
+- 之前两次CI失败已纠正：`49446714942`为质量TSV备注行不一致；`49447065856`为临时树路径NUL分隔解析错误。最终run全部通过。

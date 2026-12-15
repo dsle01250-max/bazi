@@ -28254,17 +28254,21 @@
           "preserved_unique_content": "韩文论文《조선조 命課學 試取書 『徐子平』에 관한 연구》原文72,591 bytes、原文本SHA-256 678700f3f985a9121036191edfa97fcd98461e1f9d9086ae6d3f76e87647d787、28个单元；规范路径完整保留原Blob，旧韩文文件名路径改为445字节兼容stub。",
           "canonical_change": "规范论文路径原Blob不变；旧别名路径保留并指向规范路径。intake脚本改为验证stub合同及规范原文SHA；文件版本质量审计和专题报告同步更新。原论文正文未删除，Git历史不重写。",
           "reference_closure": {
-            "scan_commit": "96ab58d36a13c53dddfafcbe46ad96caaa6e9c7b",
+            "scan_commit": "44da8c7aa924265a2ddde1ccf1f621d4056978cf",
             "tracked_paths": 15754,
-            "unique_blobs": 15699,
+            "unique_blobs": 15700,
             "binary_blobs": 34,
             "memo_duplicate_groups": 33,
             "memo_alias_paths": 71,
             "memo_extra_paths": 38,
-            "unique_reference_paths": 84,
-            "canonical_reference_paths": 6,
-            "alias_reference_paths": 4,
-            "status": "COMPLETE"
+            "kci_pair_paths": 2,
+            "alias_paths": 73,
+            "unique_reference_paths": 86,
+            "status": "COMPLETE",
+            "validation_run_id": 49447256826,
+            "validation_conclusion": "success",
+            "intake_smoke_test": "success",
+            "generated_outputs_match": true
           }
         }
       ]
