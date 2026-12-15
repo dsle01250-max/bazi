@@ -260,6 +260,35 @@ def audit(ref):
     if len(chapter_meta) != 30:
         raise RuntimeError("Kaiyuan chapter path count drift: " + str(len(chapter_meta)))
 
+    cross_category_specs = [
+        ("书籍/_蒸馏总索引_20260826_hermes.tsv","book_distillation_index"),
+        ("工具/skills/mingli-paipan/references/技法蒸馏表.tsv","skill_local_reference"),
+    ]
+    cross_paths = [x[0] for x in cross_category_specs]
+    if any(path not in rows for path in cross_paths) or rows[cross_paths[0]][1] != rows[cross_paths[1]][1]:
+        raise RuntimeError("cross-category same-Blob pair drift")
+    cross_blob = rows[cross_paths[0]][1]
+    for path, role in cross_category_specs:
+        alias_meta[path] = {"kind":"cross_category_same_blob_pair","blob":cross_blob,
+                            "group_paths":cross_paths,"path_role":role}
+
+    all_blob_groups = defaultdict(list)
+    for path, (mode, blob) in rows.items():
+        if mode == "100644":
+            all_blob_groups[blob].append(path)
+    global_duplicate_groups = {blob: sorted(paths) for blob, paths in all_blob_groups.items() if len(paths) > 1}
+    expected_duplicate_blobs = set(memo_groups) | set(chapter_duplicate_groups) | {cross_blob}
+    expected_duplicate_paths = {p for paths in global_duplicate_groups.values() for p in paths}
+    if set(global_duplicate_groups) != expected_duplicate_blobs or len(global_duplicate_groups) != 49:
+        raise RuntimeError("global duplicate Blob group drift: groups=%d expected=49" % len(global_duplicate_groups))
+    global_extra_paths = sum(len(paths)-1 for paths in global_duplicate_groups.values())
+    if global_extra_paths != 54 or len(expected_duplicate_paths) != 103:
+        raise RuntimeError("global duplicate Blob path drift: extra=%d paths=%d" % (global_extra_paths,len(expected_duplicate_paths)))
+    print("GLOBAL_DUPLICATE_BLOB_SUMMARY " + json.dumps(dict(groups=len(global_duplicate_groups),
+        paths=len(expected_duplicate_paths),extra_paths=global_extra_paths,memo_groups=len(memo_groups),
+        memo_paths=sum(len(x) for x in memo_groups.values()),kaiyuan_groups=len(chapter_duplicate_groups),
+        kaiyuan_paths=len(chapter_meta),cross_category_groups=1,cross_category_paths=2),ensure_ascii=False))
+
     alias_variants = defaultdict(set)
     for path in alias_meta:
         for val in (path, PurePosixPath(path).name, PurePosixPath(path).stem):
@@ -369,10 +398,10 @@ def audit(ref):
         refs_for_path = (alias_refs[path] | alias_path_refs[path]) - {path}
         refs_for_path = {p for p in refs_for_path if rows[p][1] != meta["blob"]}
         row = dict(path=path, kind=meta["kind"], blob=meta["blob"], group_paths=meta["group_paths"],
-                   source_folio=meta.get("source_folio"), reference_paths=sorted(refs_for_path), reference_count=len(refs_for_path))
+                   source_folio=meta.get("source_folio"), path_role=meta.get("path_role"), reference_paths=sorted(refs_for_path), reference_count=len(refs_for_path))
         alias_rows.append(row)
     print("ALIAS_CLOSURE_SUMMARY " + json.dumps(dict(head=sha, memo_groups=len(memo_groups), memo_paths=sum(len(x) for x in memo_groups.values()),
-        memo_extra_paths=memo_extra, kci_groups=kci_group_count, kci_paths=len(kci_paths), kci_status="COMPATIBILITY_STUB", kaiyuan_duplicate_pairs=len(chapter_pair_specs), kaiyuan_paths=len(chapter_meta),
+        memo_extra_paths=memo_extra, kci_groups=kci_group_count, kci_paths=len(kci_paths), kci_status="COMPATIBILITY_STUB", kaiyuan_duplicate_pairs=len(chapter_pair_specs), kaiyuan_paths=len(chapter_meta), cross_category_groups=1, cross_category_paths=2, global_duplicate_groups=49, global_duplicate_extra_paths=54,
         alias_paths=len(alias_meta), paths_with_references=sum(bool(x["reference_count"]) for x in alias_rows),
         unique_reference_paths=len({p for x in alias_rows for p in x["reference_paths"]}), dynamic_code_review=sorted(alias_dynamic)),ensure_ascii=False))
     for row in alias_rows:
@@ -381,6 +410,7 @@ def audit(ref):
     print("KAIYUAN_DYNAMIC_REVIEW " + json.dumps(sorted(kaiyuan_dynamic),ensure_ascii=False))
     for canonical_id, alias_id, folio in chapter_pair_specs:
         print("KAIYUAN_SOURCE_MAP " + json.dumps(dict(canonical=canonical_id,alias=alias_id,source_folio=folio),ensure_ascii=False))
+    print("CROSS_CATEGORY_ALIAS_MAP " + json.dumps([dict(path=p,role=role,blob=cross_blob) for p,role in cross_category_specs],ensure_ascii=False))
     validate_intake(sha)
     validate_kaiyuan_alias_helper(sha)
     return result
