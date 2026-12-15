@@ -93,20 +93,32 @@ def audit(ref):
     memo_extra = sum(len(paths)-1 for paths in memo_groups.values())
     if len(memo_groups) != 33 or memo_extra != 38:
         raise RuntimeError("memo duplicate baseline drift: groups=%d extra=%d" % (len(memo_groups), memo_extra))
-    kci_by_blob = defaultdict(list)
-    for path, (mode, blob) in rows.items():
-        if mode == "100644" and PurePosixPath(path).name.startswith("KCI_"):
-            kci_by_blob[blob].append(path)
-    kci_groups = {blob: sorted(paths) for blob, paths in kci_by_blob.items() if len(paths) > 1}
-    if len(kci_groups) != 1 or sum(len(paths) for paths in kci_groups.values()) != 2:
-        raise RuntimeError("KCI duplicate baseline drift: " + repr(kci_groups))
+    kci_canonical = "书籍/_道经北斗南斗+开普勒_intake/KCI_徐子平_命课学_论文.txt"
+    kci_alias = "书籍/_道经北斗南斗+开普勒_intake/KCI_조선命課學徐子平_论文.txt"
+    kci_paths = [kci_canonical, kci_alias]
+    if any(path not in rows or rows[path][0] != "100644" for path in kci_paths):
+        raise RuntimeError("KCI canonical/alias paths missing")
+    kci_group_paths = sorted(kci_paths)
+    canonical_blob = rows[kci_canonical][1]
+    alias_blob = rows[kci_alias][1]
+    if canonical_blob != "8405577fbfd509c1efbe51507dbe10da6741a4bb" or canonical_blob == alias_blob:
+        raise RuntimeError("KCI canonical blob or alias stub state drift")
+    alias_text = git("cat-file", "blob", alias_blob).decode("utf-8")
+    if any(token not in alias_text for token in (
+        "# 兼容别名：KCI《徐子平》论文",
+        "KCI_徐子平_命课学_论文.txt",
+        "8405577fbfd509c1efbe51507dbe10da6741a4bb",
+        "678700f3f985a9121036191edfa97fcd98461e1f9d9086ae6d3f76e87647d787",
+        "不含论文正文",
+    )):
+        raise RuntimeError("KCI compatibility stub contract drift")
+    kci_group_count = 1
     alias_meta = {}
     for blob, paths in memo_groups.items():
         for path in paths:
             alias_meta[path] = {"kind":"memo_same_blob","blob":blob,"group_paths":paths}
-    for blob, paths in kci_groups.items():
-        for path in paths:
-            alias_meta[path] = {"kind":"KCI_paper_same_blob","blob":blob,"group_paths":paths}
+    for path in kci_paths:
+        alias_meta[path] = {"kind":"KCI_paper_compatibility_pair","blob":rows[path][1],"group_paths":kci_group_paths}
     alias_variants = defaultdict(set)
     for path in alias_meta:
         for val in (path, PurePosixPath(path).name, PurePosixPath(path).stem):
@@ -208,7 +220,7 @@ def audit(ref):
                    reference_paths=sorted(refs_for_path), reference_count=len(refs_for_path))
         alias_rows.append(row)
     print("ALIAS_CLOSURE_SUMMARY " + json.dumps(dict(head=sha, memo_groups=len(memo_groups), memo_paths=sum(len(x) for x in memo_groups.values()),
-        memo_extra_paths=memo_extra, kci_groups=len(kci_groups), kci_paths=sum(len(x) for x in kci_groups.values()),
+        memo_extra_paths=memo_extra, kci_groups=kci_group_count, kci_paths=len(kci_paths), kci_status="COMPATIBILITY_STUB",
         alias_paths=len(alias_meta), paths_with_references=sum(bool(x["reference_count"]) for x in alias_rows),
         unique_reference_paths=len({p for x in alias_rows for p in x["reference_paths"]}), dynamic_code_review=sorted(alias_dynamic)),ensure_ascii=False))
     for row in alias_rows:

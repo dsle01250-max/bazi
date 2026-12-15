@@ -25,7 +25,7 @@ FILES = {
     "南斗六司延寿经B.txt": ("daoist_scripture_version", "南斗六司经含序包装B"),
     "世界的和谐_开普勒.txt": ("science_history_primary_translation", "开普勒1619著作中译电子本"),
     "KCI_徐子平_命课学_论文.txt": ("modern_article", "朝鲜命课学论文OCR"),
-    "KCI_조선命課學徐子平_论文.txt": ("exact_duplicate", "与KCI中文文件名版本字节完全相同"),
+    "KCI_조선命課學徐子平_论文.txt": ("compatibility_alias", "旧文件名兼容stub；原论文保留于KCI_徐子平_命课学_论文.txt（原Git blob 8405577fbfd509c1efbe51507dbe10da6741a4bb；原文本SHA-256 678700f3f985a9121036191edfa97fcd98461e1f9d9086ae6d3f76e87647d787）"),
 }
 
 TOPICS = {
@@ -87,7 +87,13 @@ def main() -> None:
     assert {p.name for p in paths} == set(FILES), "intake文件集合变化，须重做身份审计"
     texts = {p.name: p.read_text(encoding="utf-8-sig") for p in paths}
     hashes = {name: hashlib.sha256(text.encode("utf-8")).hexdigest() for name, text in texts.items()}
-    assert hashes["KCI_徐子平_命课学_论文.txt"] == hashes["KCI_조선命課學徐子平_论文.txt"]
+    assert hashes["KCI_徐子平_命课学_论文.txt"] == "678700f3f985a9121036191edfa97fcd98461e1f9d9086ae6d3f76e87647d787"
+    alias_stub = texts["KCI_조선命課學徐子平_论文.txt"]
+    assert alias_stub.startswith("# 兼容别名：KCI《徐子平》论文")
+    assert "KCI_徐子平_命课学_论文.txt" in alias_stub
+    assert "8405577fbfd509c1efbe51507dbe10da6741a4bb" in alias_stub
+    assert "678700f3f985a9121036191edfa97fcd98461e1f9d9086ae6d3f76e87647d787" in alias_stub
+    assert "不含论文正文" in alias_stub
 
     japan = texts["密教占星法と源氏物語_大久保健治.txt"]
     japan_pages = re.findall(r"(?m)^===== p(\d+) =====$", japan)
@@ -188,7 +194,7 @@ def main() -> None:
 
 ## 一、覆盖、重复与文本质量
 
-- 10/10文件登记，共9个不同SHA-256字节流；两个KCI文件完全相同，只算一份论文见证。再把南斗A/B按同一作品的两个包装版本合并后，共8个作品级单元。
+- 10/10路径登记：9份原始内容资产 + 1份兼容别名stub；KCI论文正文仅保留在规范路径，韩文文件名路径只作旧引用入口。再把南斗A/B按同一作品的两个包装版本合并后，共8个作品级单元。
 - 南斗A/B不是独立传统：A为单正文短包装，B增加序；规范化主体相似度{south_similarity:.5f}，两本共同支持同一六司表，但不因文件数而把证据翻倍。
 - 页/章闭合：北斗本命经1正文、九晨玉经1正文、老子中经55正文章（文件另含aux/nav/toc）、北斗论文44页、KCI论文28页、开普勒22个EPUB分段。
 - 日文《密教占星法と源氏物語》有p0—p240共241个连续页框；p0—p239正文为空，p240只有Anna's Archive/杜秀文件生成元数据，**没有论文OCR文本**。这是文本层提取失败，不是“论文没有内容”。当前只能登记书目，不能声称完整阅读或引用其论点。

@@ -28224,6 +28224,50 @@
           "canonical_change": "规范备忘、原始证据与JS实验脚本保持原blob；旧接续凭证改为兼容stub，原文由固定快照+original_blob恢复。GZ374的藏汉文本对读与原图核验仍是下一步；未完成来源竞争、正从马及30图核验不标为已完成。"
         }
       ]
+    },
+    {
+      "baseline": "96ab58d36a13c53dddfafcbe46ad96caaa6e9c7b",
+      "original_snapshot": "96ab58d36a13c53dddfafcbe46ad96caaa6e9c7b",
+      "method": "2026-12-15：KCI论文双路径全仓引用闭包、intake消费者重构与兼容stub；Git对象级只读扫描确认路径引用后才替换别名",
+      "entries": [
+        {
+          "original_path": "书籍/_道经北斗南斗+开普勒_intake/KCI_조선命課學徐子平_论文.txt",
+          "canonical_path": "书籍/_道经北斗南斗+开普勒_intake/KCI_徐子平_命课学_论文.txt",
+          "original_blob": "8405577fbfd509c1efbe51507dbe10da6741a4bb",
+          "original_snapshot": "96ab58d36a13c53dddfafcbe46ad96caaa6e9c7b",
+          "bytes": 72591,
+          "canonical_prior_blob": "8405577fbfd509c1efbe51507dbe10da6741a4bb",
+          "canonical_current_blob": "8405577fbfd509c1efbe51507dbe10da6741a4bb",
+          "permanent_asset_paths": [
+            "书籍/_道经北斗南斗+开普勒_intake/KCI_徐子平_命课学_论文.txt"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "书籍/_道经北斗南斗+开普勒_intake/KCI_徐子平_命课学_论文.txt",
+              "current_blob": "8405577fbfd509c1efbe51507dbe10da6741a4bb",
+              "snapshot_blob": "8405577fbfd509c1efbe51507dbe10da6741a4bb"
+            }
+          ],
+          "compatibility_stub_path": "书籍/_道经北斗南斗+开普勒_intake/KCI_조선命課學徐子平_论文.txt",
+          "compatibility_stub_blob": "0bd48337be49efe08cc0b531c2de2df7c47ef0ae",
+          "stub_bytes": 445,
+          "preserved_unique_content": "韩文论文《조선조 命課學 試取書 『徐子平』에 관한 연구》原文72,591 bytes、原文本SHA-256 678700f3f985a9121036191edfa97fcd98461e1f9d9086ae6d3f76e87647d787、28个单元；规范路径完整保留原Blob，旧韩文文件名路径改为445字节兼容stub。",
+          "canonical_change": "规范论文路径原Blob不变；旧别名路径保留并指向规范路径。intake脚本改为验证stub合同及规范原文SHA；文件版本质量审计和专题报告同步更新。原论文正文未删除，Git历史不重写。",
+          "reference_closure": {
+            "scan_commit": "96ab58d36a13c53dddfafcbe46ad96caaa6e9c7b",
+            "tracked_paths": 15754,
+            "unique_blobs": 15699,
+            "binary_blobs": 34,
+            "memo_duplicate_groups": 33,
+            "memo_alias_paths": 71,
+            "memo_extra_paths": 38,
+            "unique_reference_paths": 84,
+            "canonical_reference_paths": 6,
+            "alias_reference_paths": 4,
+            "status": "COMPLETE"
+          }
+        }
+      ]
     }
   ]
 }
