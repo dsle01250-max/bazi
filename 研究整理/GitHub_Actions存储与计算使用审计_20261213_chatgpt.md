@@ -1178,3 +1178,12 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - `KAIYUAN_ALIAS_DEDUP_TEST success`：15组映射测试通过，四个动态读取器通过Python编译检查。
 - 全仓扫描：15,757个跟踪路径、15,703个唯一Blob、34个二进制Blob；103条别名路径全部有引用，94个唯一引用路径。
 - 开元占经15组/30条章节路径保留原文和路径；分析层按别名映射去重，不制造新Stub Blob。影印DjVu尚未逐页目视核验，转录叶码证据等级不变。
+
+
+## 2026-12-15：33组备忘同Blob路径引用闭包与保留决策
+
+- CI run `49450218104`的完整闭包结果：33组、71条路径、38条额外路径；33个唯一Blob共108,924 bytes，路径展开总量240,872 bytes，重复路径在工作树的展开量131,948 bytes。Git对象库只存每个Blob一次，因此Stub化不能释放这131,948 bytes，反而会新增Stub对象。
+- 角色分布包含`status_increment`、`raw_evidence`、`incremental_memo`等。GZ103、GZ88、GZ90、GZ91、GZ92各为三路径组；其余为双路径组。
+- 高引用组：GZ106（69引用）、GZ107（69/76引用）、GZ93（68/67引用）、GZ94（68/67引用），均被GZ583 full-search/review-contract/search-delta库存大量引用；GZ198被research-log与历史接续原件引用。其余组主要见于existing_data_index、inventory/备忘.json和治理审计。
+- 13个动态代码候选逐项审查后，没有发现需要改写这些 memo 路径的自动批量读取器：handoff按角色正则选状态/凭证；preflight只扫描显式传入的memo；key_form_probe是用户指定语料的搜索工具；CLI textsearch保留路径级结果。其他候选为非备忘语料读取或排除派生文件的工具。
+- 决策：保留全部71条路径与33个Blob组，不Stub、不删除。新增`备忘同Blob路径映射`，并由CI校验其路径、角色、Blob与当前Git树一致。

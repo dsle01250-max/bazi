@@ -75,6 +75,41 @@ def validate_kaiyuan_alias_helper(sha):
     print("KAIYUAN_ALIAS_DEDUP_TEST success")
 
 
+def validate_memo_alias_map(sha, tree_rows, memo_groups):
+    """Ensure the durable memo alias map matches the current 33 same-Blob groups."""
+    mapping_path = "研究整理/备忘同Blob路径映射_20261215_chatgpt.tsv"
+    text = git("show",f"{sha}:{mapping_path}").decode("utf-8")
+    lines = [line for line in text.splitlines() if line]
+    if not lines:
+        raise RuntimeError("memo alias map is empty")
+    header = lines[0].split("\\t")
+    expected_columns = ["group_id","shared_blob_sha","unique_blob_bytes","path","path_role",
+                        "reference_count","reference_class","disposition"]
+    if header != expected_columns:
+        raise RuntimeError("memo alias map schema drift: " + repr(header))
+    actual = {}
+    group_paths = defaultdict(set)
+    for line in lines[1:]:
+        fields = line.split("\\t")
+        if len(fields) != len(header):
+            raise RuntimeError("memo alias map malformed row")
+        row = dict(zip(header,fields))
+        path = row["path"]
+        if path in actual:
+            raise RuntimeError("memo alias map duplicate path: " + path)
+        actual[path] = row["shared_blob_sha"]
+        group_paths[row["group_id"]].add(path)
+        if row["disposition"] != "RETAIN_PATH_ROLE_NO_STUB" or not row["path_role"]:
+            raise RuntimeError("memo alias map disposition/role drift: " + path)
+        if path not in tree_rows or tree_rows[path][1] != row["shared_blob_sha"]:
+            raise RuntimeError("memo alias map blob mismatch: " + path)
+    expected = {path: blob for blob, paths in memo_groups.items() for path in paths}
+    if actual != expected or len(group_paths) != 33 or len(actual) != 71:
+        raise RuntimeError("memo alias map closure drift: groups=%d paths=%d expected=%d" %
+                           (len(group_paths),len(actual),len(expected)))
+    print("MEMO_ALIAS_MAP_TEST success: 33 groups / 71 role paths; all blobs match")
+
+
 def audit(ref):
     sha = git("rev-parse", "--verify", ref+"^{commit}").decode().strip()
     mode_setting = git("show", f"{sha}:.ci/redundancy-audit.trigger").decode("utf-8").strip()
@@ -157,6 +192,7 @@ def audit(ref):
     memo_extra = sum(len(paths)-1 for paths in memo_groups.values())
     if len(memo_groups) != 33 or memo_extra != 38:
         raise RuntimeError("memo duplicate baseline drift: groups=%d extra=%d" % (len(memo_groups), memo_extra))
+    validate_memo_alias_map(sha, rows, memo_groups)
     kci_canonical = "书籍/_道经北斗南斗+开普勒_intake/KCI_徐子平_命课学_论文.txt"
     kci_alias = "书籍/_道经北斗南斗+开普勒_intake/KCI_조선命課學徐子平_论文.txt"
     kci_paths = [kci_canonical, kci_alias]
