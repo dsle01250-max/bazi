@@ -1169,3 +1169,12 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 
 - 将统一别名映射测试纳入既有只读审计工作流：从Git对象临时恢复映射模块、测试脚本和4个动态读取器，执行`py_compile`及15组别名映射断言。
 - 不运行整套天文实验，仅验证读取器语法、别名映射方向和章节编号归一化；KCI intake与全仓对象扫描仍在同一工作流中执行。
+
+
+## 2026-12-15：开元占经别名统计去重最终CI验收
+
+- Actions run `49450218104`（commit `a9054853408ab41bce925fe50e0500fe9d4eaec7`）success。
+- `KCI_INTAKE_SMOKE_TEST success`：10个文件、410个单元，四个intake输出逐字节一致。
+- `KAIYUAN_ALIAS_DEDUP_TEST success`：15组映射测试通过，四个动态读取器通过Python编译检查。
+- 全仓扫描：15,757个跟踪路径、15,703个唯一Blob、34个二进制Blob；103条别名路径全部有引用，94个唯一引用路径。
+- 开元占经15组/30条章节路径保留原文和路径；分析层按别名映射去重，不制造新Stub Blob。影印DjVu尚未逐页目视核验，转录叶码证据等级不变。
