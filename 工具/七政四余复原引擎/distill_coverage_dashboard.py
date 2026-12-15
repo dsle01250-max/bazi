@@ -38,6 +38,7 @@ import glob
 import io
 import os
 import re
+from kaiyuan_duplicate_aliases import is_kaiyuan_alias_filename
 import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
@@ -77,6 +78,8 @@ BIG = 20000          # 只对原文 > 该字数的书做 L3 排序(小书比值�
 
 def sources(d):
     fs = glob.glob(os.path.join(d, 'ch*.txt'))
+    if os.path.basename(os.path.normpath(d)) == '开元占经':
+        fs = [path for path in fs if not is_kaiyuan_alias_filename(path)]
     if not fs:
         fs = [os.path.join(d, f) for f in os.listdir(d)
               if f.endswith('.txt') and not f.startswith((DIST_PREFIX, '_'))]

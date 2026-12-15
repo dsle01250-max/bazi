@@ -10,8 +10,12 @@ from __future__ import annotations
 import argparse
 import csv
 import re
+import sys
 from dataclasses import asdict, dataclass
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / '七政四余复原引擎'))
+from kaiyuan_duplicate_aliases import canonical_chapter_number, is_kaiyuan_alias_filename
 
 
 MAINLINE_TERMS = (
@@ -175,6 +179,7 @@ def inspect_book(book_dir: Path, distill_root: Path | None = None) -> BookRow:
     source_files = [
         path for path in book_dir.rglob("*")
         if path.is_file() and path.suffix.lower() in SOURCE_SUFFIXES and "蒸馏_" not in path.name
+        and not (book_dir.name == "开元占经" and is_kaiyuan_alias_filename(path.name))
     ]
     chapter_paths = [path for path in source_files if chapter_number(path) is not None]
     textual = [path for path in source_files if path.suffix.lower() in TEXT_SUFFIXES]
@@ -198,6 +203,8 @@ def inspect_book(book_dir: Path, distill_root: Path | None = None) -> BookRow:
     refs: set[int] = set()
     for text in distill_texts:
         refs |= substantive_chapter_refs(text)
+    if book_dir.name == '开元占经':
+        refs = {canonical_chapter_number(number) for number in refs}
     actual_chapters = {chapter_number(path) for path in chapter_paths}
     actual_chapters.discard(None)
     cited = len(refs & actual_chapters)

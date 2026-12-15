@@ -25,6 +25,7 @@
 ★守 §4(原文直引 + 版本/年代取自项目已有考订,不用我的记忆) · §5 · 缺席两前提。
 """
 import io, os, re, sys
+from kaiyuan_duplicate_aliases import is_kaiyuan_alias_filename
 
 XIU28 = ['角木蛟', '亢金龙', '氐土貉', '房日兔', '心月狐', '尾火虎', '箕水豹',
          '斗木獬', '牛金牛', '女土蝠', '虚日鼠', '危月燕', '室火猪', '壁水貐',
@@ -37,6 +38,8 @@ def load(d):
     t = ''
     for dp, _, fs in os.walk(os.path.join('书籍', d)):
         for f in sorted(fs):
+            if d == '开元占经' and is_kaiyuan_alias_filename(f):
+                continue
             if f.lower().endswith(('.txt', '.md')):
                 t += io.open(os.path.join(dp, f), encoding='utf-8', errors='ignore').read()
     return re.sub(r'\s+', '', re.sub(r'<[^>]+>', '', t))
