@@ -10,19 +10,80 @@ permissions:
 jobs:
   export:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.sha }}
-          fetch-depth: 1
-      - name: Create repository snapshot archive
+      - name: Fetch all Git refs without checking out long paths
+        shell: bash
         run: |
-          git archive --format=tar.gz --prefix=bazi/ HEAD > "${RUNNER_TEMP}/bazi-drive-export.tar.gz"
-          sha256sum "${RUNNER_TEMP}/bazi-drive-export.tar.gz" > "${RUNNER_TEMP}/bazi-drive-export.tar.gz.sha256"
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/bazi-export"
+          git init -q "$RUNNER_TEMP/bazi-git"
+          cd "$RUNNER_TEMP/bazi-git"
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --force origin '+refs/heads/*:refs/remotes/origin/*'
+          git fetch --force origin '+refs/tags/*:refs/tags/*'
+          # Exclude this temporary export branch from the backup itself.
+          git update-ref -d refs/remotes/origin/drive-export/2026-12-15 || true
+          while read -r remote_ref sha; do
+            branch="${remote_ref#refs/remotes/origin/}"
+            git update-ref "refs/heads/$branch" "$sha"
+          done < <(git for-each-ref --format='%(refname) %(objectname)' refs/remotes/origin)
+          test "$(git rev-parse --is-shallow-repository)" = "false"
+          git bundle create "$RUNNER_TEMP/bazi-export/bazi-all-branches-history.bundle" --all
+          git bundle verify "$RUNNER_TEMP/bazi-export/bazi-all-branches-history.bundle" > "$RUNNER_TEMP/bazi-export/bundle-verify.txt" 2>&1
+          git archive --format=tar.gz --prefix=bazi-chatgpt-astrology-lineage/ refs/heads/chatgpt/astrology-lineage > "$RUNNER_TEMP/bazi-export/bazi-research-branch.tar.gz"
+          git archive --format=tar.gz --prefix=bazi-main/ refs/heads/main > "$RUNNER_TEMP/bazi-export/bazi-main-branch.tar.gz"
+          git for-each-ref --format='%(refname:short) %(objectname)' refs/heads > "$RUNNER_TEMP/bazi-export/branches.txt"
+          git for-each-ref --format='%(refname:short) %(objectname)' refs/tags > "$RUNNER_TEMP/bazi-export/tags.txt"
+      - name: Include Git LFS objects when the repository uses LFS
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y git-lfs
+          cd "$RUNNER_TEMP/bazi-git"
+          git config lfs.storage "$RUNNER_TEMP/bazi-lfs"
+          git lfs install --local --skip-smudge
+          git lfs fetch --all origin
+          git lfs ls-files --all > "$RUNNER_TEMP/bazi-export/lfs-files.txt"
+          if [ -s "$RUNNER_TEMP/bazi-export/lfs-files.txt" ]; then
+            if [ -d "$RUNNER_TEMP/bazi-lfs/objects" ]; then
+              tar -czf "$RUNNER_TEMP/bazi-export/bazi-lfs-objects.tar.gz" -C "$RUNNER_TEMP/bazi-lfs" objects
+            fi
+          else
+            printf 'No Git LFS-tracked files were found.\n' > "$RUNNER_TEMP/bazi-export/lfs-files.txt"
+          fi
+      - name: Write repository manifest and checksums
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess, datetime
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'bazi-git'
+          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'bazi-export'
+          def read(name):
+              p=out/name
+              return p.read_text(encoding='utf-8').splitlines() if p.exists() else []
+          manifest={
+            'repository':os.environ['GITHUB_REPOSITORY'],
+            'exported_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            'source_branch':'chatgpt/astrology-lineage',
+            'source_commit':subprocess.check_output(['git','-C',str(root),'rev-parse','refs/heads/chatgpt/astrology-lineage'],text=True).strip(),
+            'default_branch':'main',
+            'branches':read('branches.txt'),
+            'tags':read('tags.txt'),
+            'git_history_bundle':'bazi-all-branches-history.bundle',
+            'branch_snapshots':['bazi-research-branch.tar.gz','bazi-main-branch.tar.gz'],
+            'git_lfs_files':read('lfs-files.txt'),
+            'notes':'Complete Git history bundle contains all fetched branches and tags except the temporary drive-export branch. Tar snapshots preserve the complete tracked file trees without checkout path-length limitations.'
+          }
+          (out/'repository-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          PY
+          cd "$RUNNER_TEMP/bazi-export"
+          sha256sum * > SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: bazi-drive-export
-          path: |
-            ${{ runner.temp }}/bazi-drive-export.tar.gz
-            ${{ runner.temp }}/bazi-drive-export.tar.gz.sha256
+          name: bazi-complete-repository-backup
+          path: ${{ runner.temp }}/bazi-export/*
+          if-no-files-found: error
           retention-days: 3
