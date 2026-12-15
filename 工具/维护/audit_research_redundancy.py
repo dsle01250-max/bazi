@@ -46,6 +46,35 @@ def validate_intake(sha):
     print("KCI_INTAKE_SMOKE_TEST success; all four generated outputs match committed blobs")
 
 
+def validate_kaiyuan_alias_helper(sha):
+    """Compile all four corpus readers and test the shared Kaiyuan alias map."""
+    helper_path = "工具/七政四余复原引擎/kaiyuan_duplicate_aliases.py"
+    test_path = "工具/七政四余复原引擎/test_kaiyuan_duplicate_aliases.py"
+    scripts = [
+        helper_path, test_path,
+        "工具/七政四余复原引擎/dian_28xiu_sevenluminary_origin.py",
+        "工具/七政四余复原引擎/dian_lower_bound_tang_chain.py",
+        "工具/七政四余复原引擎/distill_coverage_dashboard.py",
+        "工具/蒸馏覆盖矩阵_codex.py",
+    ]
+    with tempfile.TemporaryDirectory(prefix="kaiyuan-alias-test-") as tmp:
+        root = Path(tmp)
+        for path in scripts:
+            dest = root / path
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(git("show",f"{sha}:{path}"))
+        py_files = [str(root / path) for path in scripts]
+        compiled = subprocess.run([sys.executable,"-m","py_compile",*py_files],cwd=root,
+                                   stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+        if compiled.returncode:
+            raise RuntimeError("Kaiyuan reader py_compile failed: "+compiled.stdout[-2000:]+compiled.stderr[-2000:])
+        tested = subprocess.run([sys.executable,str(root / test_path)],cwd=root,
+                                stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+        if tested.returncode:
+            raise RuntimeError("Kaiyuan alias mapping test failed: "+tested.stdout[-2000:]+tested.stderr[-2000:])
+    print("KAIYUAN_ALIAS_DEDUP_TEST success")
+
+
 def audit(ref):
     sha = git("rev-parse", "--verify", ref+"^{commit}").decode().strip()
     mode_setting = git("show", f"{sha}:.ci/redundancy-audit.trigger").decode("utf-8").strip()
@@ -317,6 +346,7 @@ def audit(ref):
     for canonical_id, alias_id, folio in chapter_pair_specs:
         print("KAIYUAN_SOURCE_MAP " + json.dumps(dict(canonical=canonical_id,alias=alias_id,source_folio=folio),ensure_ascii=False))
     validate_intake(sha)
+    validate_kaiyuan_alias_helper(sha)
     return result
 
 if __name__=="__main__":
