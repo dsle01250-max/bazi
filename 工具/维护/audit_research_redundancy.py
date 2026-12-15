@@ -84,6 +84,49 @@ def audit(ref):
     refs = defaultdict(set)
     binary = 0
     dynamic = set()
+    # Full-tree alias closure for the 33 memo duplicate-blob groups and KCI paper alias.
+    memo_by_blob = defaultdict(list)
+    for path, (mode, blob) in rows.items():
+        if mode == "100644" and path.startswith("备忘/"):
+            memo_by_blob[blob].append(path)
+    memo_groups = {blob: sorted(paths) for blob, paths in memo_by_blob.items() if len(paths) > 1}
+    memo_extra = sum(len(paths)-1 for paths in memo_groups.values())
+    if len(memo_groups) != 33 or memo_extra != 38:
+        raise RuntimeError("memo duplicate baseline drift: groups=%d extra=%d" % (len(memo_groups), memo_extra))
+    kci_by_blob = defaultdict(list)
+    for path, (mode, blob) in rows.items():
+        if mode == "100644" and PurePosixPath(path).name.startswith("KCI_"):
+            kci_by_blob[blob].append(path)
+    kci_groups = {blob: sorted(paths) for blob, paths in kci_by_blob.items() if len(paths) > 1}
+    if len(kci_groups) != 1 or sum(len(paths) for paths in kci_groups.values()) != 2:
+        raise RuntimeError("KCI duplicate baseline drift: " + repr(kci_groups))
+    alias_meta = {}
+    for blob, paths in memo_groups.items():
+        for path in paths:
+            alias_meta[path] = {"kind":"memo_same_blob","blob":blob,"group_paths":paths}
+    for blob, paths in kci_groups.items():
+        for path in paths:
+            alias_meta[path] = {"kind":"KCI_paper_same_blob","blob":blob,"group_paths":paths}
+    alias_variants = defaultdict(set)
+    for path in alias_meta:
+        for val in (path, PurePosixPath(path).name, PurePosixPath(path).stem):
+            encodings = {val, urllib.parse.quote(val,safe=""), urllib.parse.quote(val,safe="/"),
+                         urllib.parse.quote(val,safe="").lower(), urllib.parse.quote(val,safe="/").lower(),
+                         json.dumps(val,ensure_ascii=True)[1:-1]}
+            for variant in encodings:
+                alias_variants[variant.encode("utf-8")].add(path)
+    alias_pattern = re.compile(b"|".join(re.escape(v) for v in sorted(alias_variants,key=len,reverse=True)))
+    alias_refs = defaultdict(set)
+    alias_path_refs = defaultdict(set)
+    alias_dynamic = set()
+    for target in alias_meta:
+        vals = {target, PurePosixPath(target).name, PurePosixPath(target).stem}
+        vals.update(urllib.parse.quote(v,safe="") for v in list(vals))
+        vals.update(urllib.parse.quote(v,safe="/") for v in list(vals))
+        vals.update(json.dumps(v,ensure_ascii=True)[1:-1] for v in list(vals))
+        for other_path in rows:
+            if other_path != target and any(v and v in other_path for v in vals):
+                alias_path_refs[target].add(other_path)
     proc = subprocess.Popen(["git","cat-file","--batch"],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
     for blob, paths in by_blob.items():
         proc.stdin.write((blob+"\n").encode());proc.stdin.flush()
@@ -108,6 +151,15 @@ def audit(ref):
             else:
                 for target in variants[hit.group()]:
                     refs[target].update(paths)
+        for hit in alias_pattern.finditer(data):
+            for target in alias_variants[hit.group()]:
+                alias_refs[target].update(paths)
+        for p in paths:
+            if p.endswith((".py",".mjs",".js",".ts",".sh",".yml",".yaml",".ps1")):
+                if any(marker in data for marker in ("KCI_".encode(), "徐子平".encode(), "命課學".encode(), "命课学".encode())):
+                    alias_dynamic.add(p)
+                if "备忘".encode() in data and any(marker in data for marker in (b"glob",b"readdir",b"ls-tree",b"walk",b"rglob")):
+                    alias_dynamic.add(p)
         for p in paths:
             if p.endswith((".py",".mjs",".js",".ts",".sh",".yml",".yaml",".ps1")) and (
                 ("转GZ".encode() in data or "接续凭证".encode() in data) or
@@ -147,6 +199,21 @@ def audit(ref):
         dynamic_review=sorted(dynamic)),ensure_ascii=False))
     for x in result:
         print("AUDIT_CANDIDATE "+json.dumps(x,ensure_ascii=False))
+    alias_rows = []
+    for path in sorted(alias_meta):
+        meta = alias_meta[path]
+        refs_for_path = (alias_refs[path] | alias_path_refs[path]) - {path}
+        refs_for_path = {p for p in refs_for_path if rows[p][1] != meta["blob"]}
+        row = dict(path=path, kind=meta["kind"], blob=meta["blob"], group_paths=meta["group_paths"],
+                   reference_paths=sorted(refs_for_path), reference_count=len(refs_for_path))
+        alias_rows.append(row)
+    print("ALIAS_CLOSURE_SUMMARY " + json.dumps(dict(head=sha, memo_groups=len(memo_groups), memo_paths=sum(len(x) for x in memo_groups.values()),
+        memo_extra_paths=memo_extra, kci_groups=len(kci_groups), kci_paths=sum(len(x) for x in kci_groups.values()),
+        alias_paths=len(alias_meta), paths_with_references=sum(bool(x["reference_count"]) for x in alias_rows),
+        unique_reference_paths=len({p for x in alias_rows for p in x["reference_paths"]}), dynamic_code_review=sorted(alias_dynamic)),ensure_ascii=False))
+    for row in alias_rows:
+        print("ALIAS_CLOSURE " + json.dumps(row,ensure_ascii=False))
+    print("ALIAS_DYNAMIC_REVIEW " + json.dumps(sorted(alias_dynamic),ensure_ascii=False))
     return result
 
 if __name__=="__main__":
