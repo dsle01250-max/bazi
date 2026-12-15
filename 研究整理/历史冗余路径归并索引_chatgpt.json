@@ -28138,6 +28138,49 @@
           "canonical_change": "规范研究稿、原始证据与JS实验脚本保持原blob；旧接续凭证改为兼容stub，原文由固定快照+original_blob恢复。GZ372后续已推进；未完成的Henning/Dunhuang直接核验、苯教绝对年卦与彭2017/2019全文继续标OPEN。无独立JSON输出，不补造。"
         }
       ]
+    },
+    {
+      "baseline": "541a763eb8a96eceb41c0f169df6338a6366690d",
+      "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+      "method": "第44批第三十五段：GZ372一份历史凭证全文语义审核；原凭证、规范备忘、原始证据、实验脚本4项当前/固定快照blob逐项一致；research-log.md与状态.md已知引用由同路径兼容stub承接；AGENTS.md/CLAUDE.md无命中；未新扫全仓引用",
+      "entries": [
+        {
+          "original_path": "凭证/GZ372转GZ373_藏五元素与禄命三元_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ372_双日钟与纳音身元素桥_chatgpt.md",
+          "original_blob": "01ce416606efafc03358cd981c96d409879504c4",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 1027,
+          "canonical_prior_blob": "0a706d43d6ab632a02348aa2da2a66cca8026d44",
+          "canonical_current_blob": "0a706d43d6ab632a02348aa2da2a66cca8026d44",
+          "permanent_asset_paths": [
+            "备忘/增量备忘_20261201_GZ372_双日钟与纳音身元素桥_chatgpt.md",
+            "原始证据/GZ372_藏历双日钟与身元素_chatgpt.md",
+            "实验/历推GZ372_藏历双日序与纳音身元素_chatgpt.js"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "备忘/增量备忘_20261201_GZ372_双日钟与纳音身元素桥_chatgpt.md",
+              "current_blob": "0a706d43d6ab632a02348aa2da2a66cca8026d44",
+              "snapshot_blob": "0a706d43d6ab632a02348aa2da2a66cca8026d44"
+            },
+            {
+              "path": "原始证据/GZ372_藏历双日钟与身元素_chatgpt.md",
+              "current_blob": "be147521504d401379327dd6e00d8c1464f28d6f",
+              "snapshot_blob": "be147521504d401379327dd6e00d8c1464f28d6f"
+            },
+            {
+              "path": "实验/历推GZ372_藏历双日序与纳音身元素_chatgpt.js",
+              "current_blob": "dba564e4c23182b06cacd8c362169c61fc445886",
+              "snapshot_blob": "dba564e4c23182b06cacd8c362169c61fc445886"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ372转GZ373_藏五元素与禄命三元_chatgpt.md",
+          "compatibility_stub_blob": "32fb941417a9c37e7a565ea952bad52dd8eee5ea",
+          "stub_bytes": 770,
+          "preserved_unique_content": "前驱47b84938fccc97c67cfdb351be591951b41ab24。Janson E3：L=D+30(A−3)，太阴日卦/数取L mod8/mod9，生肖另用(D+6M+8) mod12；E4历日卦/九宫/生肖取(J+2) mod8、−J mod9、(J+2) mod12；Phugpa月动物A=(M+4) mod12，不能混两种日钟。Rabten 2024-07 31日缺2重1，30步太阴增量(+1,+1,+1)27次、(+2,+2,+2)2次、(0,0,0)1次；历日(1,8,1)30/30；站点不给卦宫实测，卦0/31、数3/31只是模型比较。7/6与8/5同名六月首差30日，太阴卦数同、历日卦数不同，闰月标签异说保留。2520日形式域：干支+曜日唯一，加入日卦、九宫后扩至2520，日宿附加无增；不证历史共同历元。年/月九宫对协纪1864锚条件180/180、2160/2160；Phugpa/Tsurphu月元素生肖对齐仅144/720。Tsurphu二至后甲子冬5顺夏4逆，对现代中国日紫白1/9说法条件恒差+4 mod9；真实交节时刻未算，不能升级为古法互证。Janson身元素表20/21代数与表22、纳音五行60/60无调整；仅证五行层桥，不证30种纳音细名或历史传承。GZ373任务：分解藏五元素srog/lus/dbang thang/rlung rta/bla与干禄、支命、纳音身、十二生旺/纳甲、《五行精纪》；查Henning 2007、Tseng 2005、早期敦煌藏文历算与纳音原典，做算子拆解及负控，不按“身”字直接匹配；并追中国早期日紫白原典、藏二至实际甲子、苯教年卦、彭2017/2019及8085。V8核心曾执行两次，但组合入口脚本未独立复跑；无独立JSON输出。E4历史留出无新增/E5 OPEN，GZ208–230未全补账，CLI/CI NOT_RUN，main/master冻结。",
+          "canonical_change": "规范备忘、原始证据与JS实验脚本保持原blob；旧接续凭证改为兼容stub，原文由固定快照+original_blob恢复。GZ373后续研究已另有资产；藏五元素与禄命层的历史传承仍须逐算子验证，未完成原典与负控不得升级结论。"
+        }
+      ]
     }
   ]
 }
