@@ -28095,6 +28095,49 @@
           "canonical_change": "保留宋历实际月界与西夏闰位反事实分层；LFS指针不等于取得数据，第三方总录不等于原始西夏88年实算。"
         }
       ]
+    },
+    {
+      "baseline": "a78f1b4c972d9cb12ab8db50416cf4c91494c321",
+      "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+      "method": "第44批第三十四段：GZ371一份历史凭证全文语义审核；原凭证、规范备忘、原始证据、实验脚本4项当前/固定快照blob逐项一致；research-log.md与状态.md已知引用由同路径兼容stub承接；AGENTS.md/CLAUDE.md无命中；未新扫全仓引用",
+      "entries": [
+        {
+          "original_path": "凭证/GZ371转GZ372_藏历日卦与九宫重置接口_chatgpt.md",
+          "canonical_path": "备忘/增量备忘_20261201_GZ371_游年跳角与九宫性别选择器反证_chatgpt.md",
+          "original_blob": "2565221c387c1c7ffd0f924e972c5774d3127401",
+          "original_snapshot": "4c08792fabb460db1400fd6a1d41b3c2e247d18e",
+          "bytes": 929,
+          "canonical_prior_blob": "7f379b3c96e1d36f7f811054f61b232c4dc7d89c",
+          "canonical_current_blob": "7f379b3c96e1d36f7f811054f61b232c4dc7d89c",
+          "permanent_asset_paths": [
+            "备忘/增量备忘_20261201_GZ371_游年跳角与九宫性别选择器反证_chatgpt.md",
+            "原始证据/GZ371_西夏年卦与藏传游年九宫_chatgpt.md",
+            "实验/历推GZ371_藏传游年与九宫竞争_chatgpt.js"
+          ],
+          "permanent_asset_blob_checks": [
+            {
+              "path": "备忘/增量备忘_20261201_GZ371_游年跳角与九宫性别选择器反证_chatgpt.md",
+              "current_blob": "7f379b3c96e1d36f7f811054f61b232c4dc7d89c",
+              "snapshot_blob": "7f379b3c96e1d36f7f811054f61b232c4dc7d89c"
+            },
+            {
+              "path": "原始证据/GZ371_西夏年卦与藏传游年九宫_chatgpt.md",
+              "current_blob": "30f716855120cf32548c3170eac26084fad779cd",
+              "snapshot_blob": "30f716855120cf32548c3170eac26084fad779cd"
+            },
+            {
+              "path": "实验/历推GZ371_藏传游年与九宫竞争_chatgpt.js",
+              "current_blob": "1014acf9f7867bed6c9529786c4ae7fbb20b5cb2",
+              "snapshot_blob": "1014acf9f7867bed6c9529786c4ae7fbb20b5cb2"
+            }
+          ],
+          "compatibility_stub_path": "凭证/GZ371转GZ372_藏历日卦与九宫重置接口_chatgpt.md",
+          "compatibility_stub_blob": "16a683941ad0823a042318266acd473b4ee615da",
+          "stub_bytes": 845,
+          "preserved_unique_content": "前驱b7fba178ef1caf25bd093250c4a22c9725f499b1。Drungtso 2002 OCR：男环[离坤兑乾坎艮震巽]、女环[坎乾兑坤离巽震艮]；A=(a−1)mod8，十进捷算F=(2q−1+r)mod8（q≥1）与A严格等价，120/120；34个原书年龄/卦字段全中。旧中国特殊B/C候选仅2/34，A/B在1–120同7、A/C同9；藏传35岁兑、藤原京旧例35岁乾。九宫P/Q由个人性别或出生年阴阳选择方向，二者非仿射（最佳仿射P 3/9、Q 5/9）；3240组合中同2160，1978阳年例符合Drungtso。不能混同本人性别、生肖年阴阳、年卦，也不据形式吻合宣称传播。西夏第三年卦未得；苯教年卦仅二手线索无数表。GZ371原下一步要求：核真实藏传年/月/日九宫与日卦，参照Janson Appendix E、Henning tibcalendar及敦煌历注，判日界、闰月、冬至十一月重置；追苯教绝对年卦原典及彭2017/2019全文，并先回读旧藏历工作。GZ372已完成Janson E3/E4、Rabten 2024-07日例、年/月九宫、2520日联合周期及身元素—纳音五行桥；但Rabten不提供卦宫独立实测，Henning/Dunhuang直接核验未见记录，苯教绝对年卦与彭全文仍OPEN。E4无新增/E5 OPEN；GZ208–230未全补账；CLI/CI NOT_RUN；不改main/master。",
+          "canonical_change": "规范研究稿、原始证据与JS实验脚本保持原blob；旧接续凭证改为兼容stub，原文由固定快照+original_blob恢复。GZ372后续已推进；未完成的Henning/Dunhuang直接核验、苯教绝对年卦与彭2017/2019全文继续标OPEN。无独立JSON输出，不补造。"
+        }
+      ]
     }
   ]
 }
