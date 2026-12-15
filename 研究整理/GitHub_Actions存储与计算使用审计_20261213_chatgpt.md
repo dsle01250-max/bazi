@@ -1023,3 +1023,33 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 本轮17组均不删除、不Stub、不改索引。技能运行时路径必须保留；KCI第二文件名列为优先引用闭包候选；《开元占经》15对进入底本页码/卷次核验队列。
 - 这些相同Blob路径已经共享同一Git对象，移除额外路径不会按文件字节数释放历史Git对象空间。此项治理目标是消除路径歧义、降低当前树的冗余，而非宣称回收Git历史存储。
 - 下一步优先核验KCI别名的全仓消费者；随后查《开元占经》原始影像/底本分段。若无法取得原叶，保留原路径并将其标为“同Blob待源本核验”，不以工程整洁替代史料完整性。
+
+
+## 2026-12-15：GitHub Actions 历史Artifacts只读Dry-run
+
+### 1. 盘点结果
+
+- 查询端点：`GET /repos/dsle01250-max/bazi/actions/artifacts?per_page=100&page=1..11`，11页全部读取。
+- 总数：**1,078个Artifacts**；已过期0，未过期1,078。
+- 累计大小：**2,625,686,507 bytes = 2,504.05 MiB ≈ 2.445 GiB**。
+- 单件大小：最小591,825 bytes，中位数2,507,089 bytes，最大2,912,277 bytes。
+- 创建区间：2026-12-03 11:32:10Z 至 2026-12-13 04:34:08Z；最早到期2027-03-03 11:31:42Z，最晚到期2027-03-13 04:33:01Z。
+- 1,078个Artifacts对应1,078个不同的workflow head SHA，无同一head SHA重复Artifact；全部归属 `chatgpt/astrology-lineage`，名称均为 `research-acceptance-<SHA>`。
+- 日创建量：12-03 175、12-04 231、12-05 80、12-06 89、12-07 77、12-08 91、12-09 118、12-10 117、12-11 38、12-13 62。
+
+### 2. 根因已定位
+
+- 当前分支 `.github/workflows/research-assets-acceptance.yml` 已改为：仅失败时上传最小诊断文件，`retention-days: 3`；成功运行不上传Artifact。
+- 回读两个历史成功运行（2026-12-10与2026-12-13）对应提交中的历史workflow文件，均确认旧版本存在无失败条件的 `actions/upload-artifact@v4`，名称 `research-acceptance-${{ github.sha }}`，上传整个 `$RUNNER_TEMP/research-acceptance/`，`retention-days: 90`。两个抽样run均为success。
+- 因此这1,078份约2.445 GiB的附件是旧workflow按每个不同提交保存的完整验收目录；不是当前Git树的重复Blob，也不是当前版本仍在持续上传的成功Artifact。当前workflow已阻断未来成功附件继续累积。
+
+### 3. 删除Dry-run范围与限制
+
+- 候选范围严格限定：本仓库、分支 `chatgpt/astrology-lineage`、名称前缀 `research-acceptance-` 的1,078个未过期Artifacts。
+- 不包括失败诊断附件、其他分支、Git提交、分支、源文件、研究原证或实验输入输出。
+- **本轮只读盘点，实际删除0。** 按 `AGENTS.md`，既有Artifacts清理必须先dry-run并取得用户显式确认；本节即dry-run记录。
+- 当前连接的GitHub工具提供Artifact列表/下载读取，但未提供Artifact删除操作；即使用户确认，也不能谎称可由当前写入接口直接完成删除。届时需使用具备仓库Actions权限的GitHub UI或认证CLI/API执行，再回读核验数量与容量。
+
+### 4. 结论
+
+历史Artifacts是目前已量化的主要可清理对象（约2.445 GiB）；同Blob路径清理不能释放对应Git历史对象，而Artifacts删除可直接移除附件存储。当前workflow已修复未来增长；历史附件仍在90天保留期内，待显式授权后清理。未运行CI/CLI。
