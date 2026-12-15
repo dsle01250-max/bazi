@@ -249,7 +249,7 @@ def audit(ref):
                     alias_dynamic.add(p)
                 if "备忘".encode() in data and any(marker in data for marker in (b"glob",b"readdir",b"ls-tree",b"walk",b"rglob")):
                     alias_dynamic.add(p)
-                if not p.endswith("audit_research_redundancy.py") and b"开元占经" in data and any(
+                if not p.endswith("audit_research_redundancy.py") and "开元占经".encode("utf-8") in data and any(
                     marker in data for marker in (b"glob",b"rglob",b"read_text",b"open(",b"iterdir",b"ls-tree")
                 ):
                     kaiyuan_dynamic.add(p)

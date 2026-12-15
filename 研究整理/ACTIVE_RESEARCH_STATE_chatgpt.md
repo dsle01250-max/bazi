@@ -253,3 +253,9 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 - 本轮只完成底本转录与叶码核验；尚未把任何ch文件改为stub。下一步正在进行30条路径的全仓引用闭包与动态读取器审查，完成前不改写。
 - 影印底本定位到《四库全书》史部第807册《唐开元占经》120卷DjVu（886页）；本轮已核文渊阁转录叶码，尚未逐张目视核对DjVu页图，故不宣称完成影像级验收。
 - 来源：`https://www.manticarts.com/texts/KR3g0018`；全文及叶码：`https://www.manticarts.com/texts-data/kanripo-20261207/KR3g0018/complete.txt`；上游Kanripo提交：`https://github.com/kanripo/KR3g0018/tree/eb17a11a6a8a40922ccff01f727e2b5df7f3e734`；文渊阁影印DjVu元数据：`https://xiaocuihuating.cn/index.php?title=File:唐開元占經_一百二十卷_(唐)_瞿曇悉達撰_-_四庫全書史部第807冊_.djvu`。
+
+
+### 任务16 CI语法纠正
+
+- Actions run `49448710534` 在Python解析阶段失败：动态读取器扫描条件把非ASCII中文直接写成bytes literal，导致SyntaxError；未进入全仓扫描，也未执行任何文件修改。
+- 已改为显式UTF-8编码比较（`"开元占经".encode("utf-8")`），并更新专用trigger重新执行。此前KCI intake smoke test的通过结果仍有效；本轮开元章节引用闭包以新run为准。

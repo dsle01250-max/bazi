@@ -1147,3 +1147,9 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - `https://www.manticarts.com/texts-data/kanripo-20261207/KR3g0018/complete.txt`
 - `https://github.com/kanripo/KR3g0018/tree/eb17a11a6a8a40922ccff01f727e2b5df7f3e734`
 - `https://xiaocuihuating.cn/index.php?title=File:唐開元占經_一百二十卷_(唐)_瞿曇悉達撰_-_四庫全書史部第807冊_.djvu`
+
+
+### 8. 开元占经引用闭包CI语法纠正（2026-12-15）
+
+- Actions run `49448710534` 在审计脚本解析阶段失败，原因是Python不允许中文直接写入bytes literal；因此该run未执行扫描，不产生任何清理或删除动作。
+- 已将动态代码匹配改为显式UTF-8编码，并重新触发既有只读审计工作流。
