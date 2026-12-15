@@ -3,3 +3,4 @@ post-cross-category-same-blob-map-validator batch44
 baseline 4c08792fabb460db1400fd6a1d41b3c2e247d18e
 # 2026-12-15: full-ancestry unique-Blob and history-growth audit
 # 2026-12-15: add pack-size and historical path concentration metrics
+# 2026-12-15: high-churn reader closure and rolling-capsule validation
