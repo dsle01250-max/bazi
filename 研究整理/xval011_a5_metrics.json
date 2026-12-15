@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "input_rows": 114,
+  "nonleap_rows": 112,
+  "cases": 40,
+  "input_sha256": "33386f57c9ef65681621c62bbf76c3076b0fc358990f2c8edfb7329dfd0c914e",
+  "results": [
+    {
+      "nayin_source": "N_Y",
+      "group": "isolated_moon_positive",
+      "candidate_rows": 5,
+      "yellow_hits": 1,
+      "black_hits": 1,
+      "either_hits": 2,
+      "yellow_black_coincident_rows": 0,
+      "prior_selected_rows": 2,
+      "prior_selected_yellow_hits": 0,
+      "prior_selected_black_hits": 1
+    },
+    {
+      "nayin_source": "N_Y",
+      "group": "contrast_not_control",
+      "candidate_rows": 3,
+      "yellow_hits": 1,
+      "black_hits": 0,
+      "either_hits": 1,
+      "yellow_black_coincident_rows": 0,
+      "prior_selected_rows": 1,
+      "prior_selected_yellow_hits": 0,
+      "prior_selected_black_hits": 0
+    },
+    {
+      "nayin_source": "N_M",
+      "group": "isolated_moon_positive",
+      "candidate_rows": 5,
+      "yellow_hits": 0,
+      "black_hits": 1,
+      "either_hits": 1,
+      "yellow_black_coincident_rows": 0,
+      "prior_selected_rows": 2,
+      "prior_selected_yellow_hits": 0,
+      "prior_selected_black_hits": 0
+    },
+    {
+      "nayin_source": "N_M",
+      "group": "contrast_not_control",
+      "candidate_rows": 3,
+      "yellow_hits": 0,
+      "black_hits": 0,
+      "either_hits": 0,
+      "yellow_black_coincident_rows": 3,
+      "prior_selected_rows": 1,
+      "prior_selected_yellow_hits": 0,
+      "prior_selected_black_hits": 0
+    },
+    {
+      "nayin_source": "N_D",
+      "group": "isolated_moon_positive",
+      "candidate_rows": 5,
+      "yellow_hits": 0,
+      "black_hits": 1,
+      "either_hits": 1,
+      "yellow_black_coincident_rows": 0,
+      "prior_selected_rows": 2,
+      "prior_selected_yellow_hits": 0,
+      "prior_selected_black_hits": 0
+    },
+    {
+      "nayin_source": "N_D",
+      "group": "contrast_not_control",
+      "candidate_rows": 3,
+      "yellow_hits": 0,
+      "black_hits": 0,
+      "either_hits": 0,
+      "yellow_black_coincident_rows": 0,
+      "prior_selected_rows": 1,
+      "prior_selected_yellow_hits": 0,
+      "prior_selected_black_hits": 0
+    },
+    {
+      "nayin_source": "N_H",
+      "group": "isolated_moon_positive",
+      "candidate_rows": 5,
+      "yellow_hits": 1,
+      "black_hits": 1,
+      "either_hits": 1,
+      "yellow_black_coincident_rows": 5,
+      "prior_selected_rows": 2,
+      "prior_selected_yellow_hits": 0,
+      "prior_selected_black_hits": 0
+    },
+    {
+      "nayin_source": "N_H",
+      "group": "contrast_not_control",
+      "candidate_rows": 3,
+      "yellow_hits": 0,
+      "black_hits": 0,
+      "either_hits": 0,
+      "yellow_black_coincident_rows": 0,
+      "prior_selected_rows": 1,
+      "prior_selected_yellow_hits": 0,
+      "prior_selected_black_hits": 0
+    }
+  ],
+  "limits": [
+    "Only two positive labeled cases; alternatives are not independent observations.",
+    "Case 14 is not a true negative control.",
+    "No checked case explicitly reports a computed yellow/black branch."
+  ]
+}
