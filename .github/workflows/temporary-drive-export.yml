@@ -1,0 +1,28 @@
+name: Temporary Drive repository export
+on:
+  push:
+    branches:
+      - drive-export/2026-12-15
+    paths:
+      - '.ci/drive-export.trigger'
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Create repository snapshot archive
+        run: |
+          git archive --format=tar.gz --prefix=bazi/ HEAD > "${RUNNER_TEMP}/bazi-drive-export.tar.gz"
+          sha256sum "${RUNNER_TEMP}/bazi-drive-export.tar.gz" > "${RUNNER_TEMP}/bazi-drive-export.tar.gz.sha256"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bazi-drive-export
+          path: |
+            ${{ runner.temp }}/bazi-drive-export.tar.gz
+            ${{ runner.temp }}/bazi-drive-export.tar.gz.sha256
+          retention-days: 3
