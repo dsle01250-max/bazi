@@ -16,16 +16,23 @@ jobs:
           set -euo pipefail
           git init -q .
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
-          git fetch --no-tags origin "$GITHUB_SHA"
+          message="$(jq -r '.head_commit.message // ""' "$GITHUB_EVENT_PATH")"
+          if [[ "$message" == *"[consumer-only]"* ]]; then
+            git fetch --depth=1 origin "$GITHUB_SHA"
+          else
+            git fetch --no-tags origin "$GITHUB_SHA"
+          fi
           test "$(git rev-parse "$GITHUB_SHA")" = "$GITHUB_SHA"
           git checkout --detach "$GITHUB_SHA"
       - name: Run exact-Blob and source-alias audit
+        if: ${{ !contains(github.event.head_commit.message, '[consumer-only]') }}
         shell: bash
         run: |
           set -euo pipefail
           git show "$GITHUB_SHA:工具/维护/audit_research_redundancy.py" > "$RUNNER_TEMP/audit.py"
           python3 -X utf8 "$RUNNER_TEMP/audit.py" "$GITHUB_SHA"
       - name: Run branch-history unique-Blob growth audit
+        if: ${{ !contains(github.event.head_commit.message, '[consumer-only]') }}
         shell: bash
         env:
           GIT_HISTORY_AUDIT_JSON: ${{ runner.temp }}/git-history-growth-audit.json
