@@ -210,3 +210,9 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 - `da349993b633718f932188390e11aab106d8002a`提交更新了分支workflow定义，但GitHub未为该提交生成Actions run；不能把“workflow文件已改”误报成“CI已执行”。
 - 已将KCI intake smoke test移入既有 `audit_research_redundancy.py`：从Git对象临时恢复10份TXT和脚本，执行生成器，并逐字节比较4个生成输出；无需全仓checkout。
 - 分支workflow文件恢复为原先已激活定义，单独更新 `.ci/redundancy-audit.trigger`，以复用已确认可触发的工作流。当前等待该新提交的run结果。
+
+
+### 任务16 CI回归修正记录
+
+- Actions run `49446714942` 已实际执行intake生成器，统计结果为10个文件、410个单元、KCI规范论文28个单元；首次失败发生在生成的文件版本质量TSV与手工记录行不一致（仅备注字段），不是论文正文或单元索引丢失。
+- 已按生成器 `FILES` 元数据修正TSV备注；同时修复审计脚本临时恢复文件列表时的NUL分隔解析，下一次既有workflow将执行完整Git对象扫描及4个生成输出逐字节回归。

@@ -24,7 +24,7 @@ def validate_intake(sha):
     ]
     with tempfile.TemporaryDirectory(prefix="kci-intake-") as tmp:
         root = Path(tmp)
-        paths = [p.decode("utf-8") for p in git("ls-tree","-r","-z","--name-only",sha,"--",base).split(b"\\0") if p]
+        paths = [p.decode("utf-8") for p in git("ls-tree","-r","-z","--name-only",sha,"--",base).split(bytes([0])) if p]
         for path in paths:
             if not path.endswith(".txt"):
                 continue

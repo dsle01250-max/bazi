@@ -1088,3 +1088,10 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - `da349993b633718f932188390e11aab106d8002a`修改了分支workflow定义并更新trigger，但GitHub Actions未生成对应run；因此该提交只完成文件写入，不能记作CI通过。
 - 为避免依赖非默认分支workflow发现时序，将KCI intake smoke test移入被既有workflow直接调用的只读审计脚本：从Git对象临时恢复10份TXT和脚本，运行生成器，逐字节比对4个生成输出。
 - 分支workflow文件恢复为原已激活定义；更新trigger再次触发既有workflow。验收结果以新run为准。
+
+
+### 6. KCI intake回归首次运行与修正（2026-12-15）
+
+- Actions run `49446714942` 实际运行intake脚本，得到10个文件、410个单元，KCI规范论文仍为28个单元；生成器本身成功退出。
+- 首次失败在文件版本质量审计TSV第3行与手工生成记录的备注字段不一致。按脚本`FILES`字典的实际备注修正，未涉及原论文Blob、stub指针、单元索引或内容。
+- 同时将审计脚本临时文件路径列表分隔修正为NUL字节解析；下一次既有workflow将执行该嵌入式smoke test并逐字节比较4个输出。
