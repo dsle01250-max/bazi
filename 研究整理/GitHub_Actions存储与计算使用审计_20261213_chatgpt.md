@@ -1193,3 +1193,12 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 
 - 首次CI校验器使用字面`\\t`分割，未按真实TAB拆分TSV；此为校验器实现错误，不涉及映射数据或原始备忘文件。
 - 已统一改为`split(chr(9))`并重新触发验收。
+
+
+## 2026-12-15：备忘同Blob映射表最终CI验收
+
+- Actions run `49451460617`（commit `e1d1f670f617a261ae7698d78e4ac98bca1a04c6`）success。
+- `MEMO_ALIAS_MAP_TEST success`：33组/71条路径，全部Blob SHA与Git树一致；没有缺项、重复路径或Stub处置。
+- 全仓最终统计：15,758个跟踪路径、15,704个唯一Blob、34个二进制Blob；103条别名路径全部有引用，95个唯一引用路径。
+- 同轮CI同时通过KCI intake四输出逐字节回归和开元占经15组映射/四个读取器编译测试。
+- 备忘路径保持不变；角色映射仅作为治理索引，不覆盖既有状态、原始证据、增量备忘或GZ583引用。

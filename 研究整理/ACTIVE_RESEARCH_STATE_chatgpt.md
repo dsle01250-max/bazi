@@ -300,3 +300,11 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 
 - 新增的备忘别名映射校验器初版把TSV分隔符写成字面反斜杠+t，而不是制表符；会导致schema校验失败，未触及任何备忘正文。
 - 已改为`split(chr(9))`，避免转义歧义；更新trigger重新执行33组/71路径映射一致性验收。
+
+
+### 任务16：33组备忘同Blob映射CI验收完成
+
+- Actions run `49451460617`（commit `e1d1f670f617a261ae7698d78e4ac98bca1a04c6`）success。
+- `MEMO_ALIAS_MAP_TEST success`：33组、71条路径全部与当前Git树Blob一致；路径角色和保留策略校验通过。
+- 最终全仓统计：15,758个跟踪路径、15,704个唯一Blob、34个二进制Blob；别名闭包103条路径全部有引用，涉及95个唯一引用路径。
+- 同一CI还通过`KCI_INTAKE_SMOKE_TEST`与`KAIYUAN_ALIAS_DEDUP_TEST`。当前没有删除或Stub化任何备忘/开元占经原文路径。
