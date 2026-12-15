@@ -110,6 +110,35 @@ def validate_memo_alias_map(sha, tree_rows, memo_groups):
     print("MEMO_ALIAS_MAP_TEST success: 33 groups / 71 role paths; all blobs match")
 
 
+def validate_cross_category_alias_map(sha, tree_rows, cross_specs):
+    """Validate the intentional book-index / skill-reference same-Blob pair."""
+    mapping_path = "研究整理/跨目录同Blob路径映射_20261215_chatgpt.tsv"
+    text = git("show",f"{sha}:{mapping_path}").decode("utf-8")
+    lines = [line for line in text.splitlines() if line]
+    if not lines:
+        raise RuntimeError("cross-category alias map is empty")
+    header = lines[0].split(chr(9))
+    expected_header = ["group_id","shared_blob_sha","bytes","path","path_role",
+                       "reference_count","reference_paths","reference_scan_commit","disposition"]
+    if header != expected_header:
+        raise RuntimeError("cross-category map schema drift: " + repr(header))
+    actual = {}
+    for line in lines[1:]:
+        fields = line.split(chr(9))
+        if len(fields) != len(header):
+            raise RuntimeError("cross-category map malformed row")
+        row = dict(zip(header,fields))
+        actual[row["path"]] = (row["shared_blob_sha"],row["path_role"])
+        if row["disposition"] != "RETAIN_PATH_ROLE_NO_STUB":
+            raise RuntimeError("cross-category path disposition drift: " + row["path"])
+        if row["path"] not in tree_rows or tree_rows[row["path"]][1] != row["shared_blob_sha"]:
+            raise RuntimeError("cross-category path Blob mismatch: " + row["path"])
+    expected = {path:(tree_rows[path][1],role) for path,role in cross_specs}
+    if actual != expected or len(actual) != 2:
+        raise RuntimeError("cross-category alias map closure drift")
+    print("CROSS_CATEGORY_ALIAS_MAP_TEST success: book index and skill-local reference remain same Blob")
+
+
 def audit(ref):
     sha = git("rev-parse", "--verify", ref+"^{commit}").decode().strip()
     mode_setting = git("show", f"{sha}:.ci/redundancy-audit.trigger").decode("utf-8").strip()
@@ -268,6 +297,7 @@ def audit(ref):
     if any(path not in rows for path in cross_paths) or rows[cross_paths[0]][1] != rows[cross_paths[1]][1]:
         raise RuntimeError("cross-category same-Blob pair drift")
     cross_blob = rows[cross_paths[0]][1]
+    validate_cross_category_alias_map(sha, rows, cross_category_specs)
     for path, role in cross_category_specs:
         alias_meta[path] = {"kind":"cross_category_same_blob_pair","blob":cross_blob,
                             "group_paths":cross_paths,"path_role":role}

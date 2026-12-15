@@ -30200,6 +30200,62 @@
           }
         }
       ]
+    },
+    {
+      "baseline": "1ff43560a1209c004135a1e784752d1980dd5458",
+      "original_snapshot": "1ff43560a1209c004135a1e784752d1980dd5458",
+      "method": "2026-12-15：全仓同Blob最后一组跨目录副本引用闭包；保留书籍索引路径与技能本地引用路径，CI验证同Blob和路径角色",
+      "entries": [
+        {
+          "group_id": "CROSS-001",
+          "original_blob": "e082bab42bad3d1e43e5bc1531ecfc150e12ee5f",
+          "bytes": 9713,
+          "path_count": 2,
+          "extra_paths": 1,
+          "paths": [
+            {
+              "path": "书籍/_蒸馏总索引_20260826_hermes.tsv",
+              "role": "book_distillation_index",
+              "reference_count": 9,
+              "reference_paths": [
+                "书籍/_蒸馏总索引_20260826_hermes.md",
+                "书籍/星命总括/蒸馏_20260827_星命总括_codex.md",
+                "协作看板_多智能体.md",
+                "备忘/增量备忘_20260826_蒸馏Tier1跨书观察裁级_hermes.md",
+                "工具/skills/mingli-paipan/references/技法表说明.md",
+                "工具/研究资产_chatgpt/inventory/书籍.json",
+                "工具/维护/audit_research_redundancy.py",
+                "研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md",
+                "研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md"
+              ]
+            },
+            {
+              "path": "工具/skills/mingli-paipan/references/技法蒸馏表.tsv",
+              "role": "skill_local_reference",
+              "reference_count": 9,
+              "reference_paths": [
+                "协作看板_多智能体.md",
+                "工具/skills/mingli-paipan/SKILL.md",
+                "工具/skills/mingli-paipan/references/技法表说明.md",
+                "工具/skills/mingli-paipan/scripts/paipan.py",
+                "工具/研究资产_chatgpt/existing_data_index.json",
+                "工具/研究资产_chatgpt/inventory/工具.json",
+                "工具/维护/audit_research_redundancy.py",
+                "研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md",
+                "研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md"
+              ]
+            }
+          ],
+          "status": "RETAIN_PATH_ROLE_NO_STUB",
+          "preserved_unique_content": "书籍总索引与mingli-paipan技能引用表同一Git Blob，正文只存一份。",
+          "canonical_change": "无文件内容变更；书籍目录路径与技能本地references路径均保留。",
+          "reference_closure": {
+            "scan_commit": "1ff43560a1209c004135a1e784752d1980dd5458",
+            "all_paths_referenced": true,
+            "unique_reference_paths": 13
+          }
+        }
+      ]
     }
   ]
 }

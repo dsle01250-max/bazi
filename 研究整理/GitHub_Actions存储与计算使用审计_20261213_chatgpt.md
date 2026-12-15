@@ -1209,3 +1209,11 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 对当前Git tree按Blob SHA全量分组：49组重复Blob、103条路径、54条额外路径。已知分组完全闭合为：备忘33组/71路径/38额外；开元占经15组/30路径/15额外；跨目录1组/2路径/1额外。除这49组外没有其他同Blob路径组。
 - 最后一组：`书籍/_蒸馏总索引_20260826_hermes.tsv`与`工具/skills/mingli-paipan/references/技法蒸馏表.tsv`，Blob `e082bab42bad3d1e43e5bc1531ecfc150e12ee5f`，9,713 bytes。技能的`paipan.py`直接从技能本地references路径读取；书籍Markdown索引从同目录读取总索引TSV。两条路径角色不同，保留。
 - 已把该对纳入全仓引用闭包和全局重复Blob数量断言；本轮尚未做路径变更。
+
+
+## 2026-12-15：最后一组跨目录同Blob副本引用闭包
+
+- Actions run `49452250785`成功；全局49组/103路径/54额外路径，分类完全闭合为备忘33组、开元占经15组、跨目录1组，没有未分类同Blob组。
+- 跨目录副本Blob `e082bab42bad3d1e43e5bc1531ecfc150e12ee5f`（9,713 bytes）：`书籍/_蒸馏总索引_20260826_hermes.tsv`与`工具/skills/mingli-paipan/references/技法蒸馏表.tsv`。
+- 书籍Markdown索引引用前者；技能`SKILL.md`与`paipan.py`引用后者。两者是书籍总索引和技能自包含引用，路径角色均有实际用途，不做Stub化。
+- 两条路径各9条可见引用；明细已写入`跨目录同Blob路径映射_20261215_chatgpt.tsv`。本轮不改原TSV正文。
