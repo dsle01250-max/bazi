@@ -1,4 +1,4 @@
-name: Targeted read-only redundancy audit
+name: Targeted read-only redundancy and Git history audit
 on:
   push:
     branches: [chatgpt/astrology-lineage]
@@ -8,14 +8,27 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
-      - name: Scan Git objects without checkout
+      - name: Fetch only the selected branch commit and its full ancestry
         shell: bash
         run: |
           set -euo pipefail
           git init -q .
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
-          git fetch --depth=1 --no-tags origin "$GITHUB_SHA"
+          git fetch --no-tags origin "$GITHUB_SHA"
+          test "$(git rev-parse "$GITHUB_SHA")" = "$GITHUB_SHA"
+      - name: Run exact-Blob and source-alias audit
+        shell: bash
+        run: |
+          set -euo pipefail
           git show "$GITHUB_SHA:工具/维护/audit_research_redundancy.py" > "$RUNNER_TEMP/audit.py"
           python3 -X utf8 "$RUNNER_TEMP/audit.py" "$GITHUB_SHA"
+      - name: Run branch-history unique-Blob growth audit
+        shell: bash
+        env:
+          GIT_HISTORY_AUDIT_JSON: ${{ runner.temp }}/git-history-growth-audit.json
+        run: |
+          set -euo pipefail
+          git show "$GITHUB_SHA:工具/维护/audit_git_history_growth.py" > "$RUNNER_TEMP/history_audit.py"
+          python3 -X utf8 "$RUNNER_TEMP/history_audit.py" "$GITHUB_SHA"
