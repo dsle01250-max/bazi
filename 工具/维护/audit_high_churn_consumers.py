@@ -9,7 +9,7 @@ from collections import defaultdict
 TARGETS = {
     "research-log.md": r"research-log\.md",
     "状态.md": r"状态\.md",
-    "凭证/研究资产迁移接续_chatgpt.md": r"(?:凭证/)?研究资产迁移接续_chatgpt\.md",
+    "凭证/研究资产迁移接续_chatgpt.md": r"研究资产迁移接续_chatgpt\.md",
     "协作看板_多智能体.md": r"协作看板_多智能体\.md",
     "AGENTS.md": r"AGENTS\.md",
 }
