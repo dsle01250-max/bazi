@@ -1217,3 +1217,13 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 跨目录副本Blob `e082bab42bad3d1e43e5bc1531ecfc150e12ee5f`（9,713 bytes）：`书籍/_蒸馏总索引_20260826_hermes.tsv`与`工具/skills/mingli-paipan/references/技法蒸馏表.tsv`。
 - 书籍Markdown索引引用前者；技能`SKILL.md`与`paipan.py`引用后者。两者是书籍总索引和技能自包含引用，路径角色均有实际用途，不做Stub化。
 - 两条路径各9条可见引用；明细已写入`跨目录同Blob路径映射_20261215_chatgpt.tsv`。本轮不改原TSV正文。
+
+
+## 2026-12-15：全仓49组精确重复Blob最终验收
+
+- Actions run `49452702964`（commit `638fce45670c45222e49c341e513cd20e79bd03d`）success。
+- Git tree全局分组：49组/103路径/54额外路径；分类为备忘33组/71路径、开元占经15组/30路径、跨目录1组/2路径，未发现其他同Blob组。
+- 别名引用闭包105条路径全部有引用，覆盖104个唯一引用路径（含KCI兼容对，不等同于重复Blob组）。
+- `MEMO_ALIAS_MAP_TEST`、`CROSS_CATEGORY_ALIAS_MAP_TEST`、`KAIYUAN_ALIAS_DEDUP_TEST`、`KCI_INTAKE_SMOKE_TEST`全部success。
+- 处置原则：同Blob路径不因内容重复而Stub/删除；Git对象库只保存一份Blob。路径角色和历史引用保留，分析工具在需要统计唯一源内容时按映射去重。
+- 后续存储优化应审计唯一大Blob、历史版本增量和提交树增长；单纯删除同Blob路径不会释放已存储Blob。
