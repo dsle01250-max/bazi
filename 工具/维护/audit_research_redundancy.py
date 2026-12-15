@@ -154,6 +154,47 @@ def audit(ref):
             alias_meta[path] = {"kind":"memo_same_blob","blob":blob,"group_paths":paths}
     for path in kci_paths:
         alias_meta[path] = {"kind":"KCI_paper_compatibility_pair","blob":rows[path][1],"group_paths":kci_group_paths}
+
+    chapter_pair_specs = [
+        ("ch583","ch584","WYG_043-7a–043-7b"),
+        ("ch1112","ch1113","WYG_069-8a"),
+        ("ch1256","ch1257","WYG_072-2b"),
+        ("ch1656","ch1666","WYG_090-1a–090-1b"),
+        ("ch1657","ch1667","WYG_090-1b–090-2a"),
+        ("ch1658","ch1668","WYG_090-2b"),
+        ("ch1659","ch1669","WYG_090-2b–090-3a"),
+        ("ch1660","ch1670","WYG_090-3a"),
+        ("ch1661","ch1671","WYG_090-3a–090-3b"),
+        ("ch1662","ch1672","WYG_090-3b"),
+        ("ch1663","ch1673","WYG_090-3b–090-4a"),
+        ("ch1664","ch1674","WYG_090-4a"),
+        ("ch1665","ch1675","WYG_090-4a"),
+        ("ch2043","ch2044","WYG_113-28b"),
+        ("ch2201","ch2202","WYG_120-3b–120-4a"),
+    ]
+    chapter_blob_groups = defaultdict(list)
+    for path, (mode, blob) in rows.items():
+        if mode == "100644" and re.fullmatch(r"书籍/开元占经/ch\d+\.txt", path):
+            chapter_blob_groups[blob].append(path)
+    chapter_duplicate_groups = {blob: sorted(paths) for blob, paths in chapter_blob_groups.items() if len(paths) > 1}
+    if len(chapter_duplicate_groups) != 15 or sum(len(paths)-1 for paths in chapter_duplicate_groups.values()) != 15:
+        raise RuntimeError("Kaiyuan chapter duplicate baseline drift: groups=%d extra=%d" %
+                           (len(chapter_duplicate_groups), sum(len(paths)-1 for paths in chapter_duplicate_groups.values())))
+    chapter_meta = {}
+    for canonical_id, alias_id, folio in chapter_pair_specs:
+        canonical_path = "书籍/开元占经/" + canonical_id + ".txt"
+        alias_path = "书籍/开元占经/" + alias_id + ".txt"
+        if canonical_path not in rows or alias_path not in rows or rows[canonical_path][1] != rows[alias_path][1]:
+            raise RuntimeError("Kaiyuan chapter pair blob drift: " + canonical_id + "/" + alias_id)
+        pair_paths = sorted([canonical_path, alias_path])
+        for path in pair_paths:
+            meta = {"kind":"kaiyuan_exact_duplicate_pair","blob":rows[path][1],
+                    "group_paths":pair_paths,"source_folio":folio}
+            alias_meta[path] = meta
+            chapter_meta[path] = meta
+    if len(chapter_meta) != 30:
+        raise RuntimeError("Kaiyuan chapter path count drift: " + str(len(chapter_meta)))
+
     alias_variants = defaultdict(set)
     for path in alias_meta:
         for val in (path, PurePosixPath(path).name, PurePosixPath(path).stem):
@@ -166,6 +207,7 @@ def audit(ref):
     alias_refs = defaultdict(set)
     alias_path_refs = defaultdict(set)
     alias_dynamic = set()
+    kaiyuan_dynamic = set()
     for target in alias_meta:
         vals = {target, PurePosixPath(target).name, PurePosixPath(target).stem}
         vals.update(urllib.parse.quote(v,safe="") for v in list(vals))
@@ -207,6 +249,16 @@ def audit(ref):
                     alias_dynamic.add(p)
                 if "备忘".encode() in data and any(marker in data for marker in (b"glob",b"readdir",b"ls-tree",b"walk",b"rglob")):
                     alias_dynamic.add(p)
+                if not p.endswith("audit_research_redundancy.py") and b"开元占经" in data and any(
+                    marker in data for marker in (b"glob",b"rglob",b"read_text",b"open(",b"iterdir",b"ls-tree")
+                ):
+                    kaiyuan_dynamic.add(p)
+                if not p.endswith("audit_research_redundancy.py") and any(
+                    marker in data for marker in (b"ch583.txt",b"ch584.txt",b"ch1112.txt",b"ch1113.txt",
+                        b"ch1256.txt",b"ch1257.txt",b"ch1656.txt",b"ch1666.txt",b"ch2043.txt",b"ch2044.txt",
+                        b"ch2201.txt",b"ch2202.txt")
+                ):
+                    kaiyuan_dynamic.add(p)
         for p in paths:
             if p.endswith((".py",".mjs",".js",".ts",".sh",".yml",".yaml",".ps1")) and (
                 ("转GZ".encode() in data or "接续凭证".encode() in data) or
@@ -252,15 +304,18 @@ def audit(ref):
         refs_for_path = (alias_refs[path] | alias_path_refs[path]) - {path}
         refs_for_path = {p for p in refs_for_path if rows[p][1] != meta["blob"]}
         row = dict(path=path, kind=meta["kind"], blob=meta["blob"], group_paths=meta["group_paths"],
-                   reference_paths=sorted(refs_for_path), reference_count=len(refs_for_path))
+                   source_folio=meta.get("source_folio"), reference_paths=sorted(refs_for_path), reference_count=len(refs_for_path))
         alias_rows.append(row)
     print("ALIAS_CLOSURE_SUMMARY " + json.dumps(dict(head=sha, memo_groups=len(memo_groups), memo_paths=sum(len(x) for x in memo_groups.values()),
-        memo_extra_paths=memo_extra, kci_groups=kci_group_count, kci_paths=len(kci_paths), kci_status="COMPATIBILITY_STUB",
+        memo_extra_paths=memo_extra, kci_groups=kci_group_count, kci_paths=len(kci_paths), kci_status="COMPATIBILITY_STUB", kaiyuan_duplicate_pairs=len(chapter_pair_specs), kaiyuan_paths=len(chapter_meta),
         alias_paths=len(alias_meta), paths_with_references=sum(bool(x["reference_count"]) for x in alias_rows),
         unique_reference_paths=len({p for x in alias_rows for p in x["reference_paths"]}), dynamic_code_review=sorted(alias_dynamic)),ensure_ascii=False))
     for row in alias_rows:
         print("ALIAS_CLOSURE " + json.dumps(row,ensure_ascii=False))
     print("ALIAS_DYNAMIC_REVIEW " + json.dumps(sorted(alias_dynamic),ensure_ascii=False))
+    print("KAIYUAN_DYNAMIC_REVIEW " + json.dumps(sorted(kaiyuan_dynamic),ensure_ascii=False))
+    for canonical_id, alias_id, folio in chapter_pair_specs:
+        print("KAIYUAN_SOURCE_MAP " + json.dumps(dict(canonical=canonical_id,alias=alias_id,source_folio=folio),ensure_ascii=False))
     validate_intake(sha)
     return result
 
