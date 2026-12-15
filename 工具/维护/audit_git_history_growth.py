@@ -193,8 +193,28 @@ def main():
     history_blob_bytes = sum(value["size"] for value in history_blobs.values())
     history_only = set(history_blobs) - current_unique
     history_only_bytes = sum(history_blobs[oid]["size"] for oid in history_only)
+    history_only_by_hint = defaultdict(lambda: {"count": 0, "bytes": 0})
+    for oid in history_only:
+        hint = path_hints.get(oid, "(no path hint)")
+        history_only_by_hint[hint]["count"] += 1
+        history_only_by_hint[hint]["bytes"] += history_blobs[oid]["size"]
+    top_history_only_path_hints = sorted(
+        ({"path_hint": path, **value} for path, value in history_only_by_hint.items()),
+        key=lambda item: item["bytes"], reverse=True
+    )[:40]
+    pack_stats = {}
+    for line in git("count-objects", "-v").decode("utf-8", "replace").splitlines():
+        if ": " in line:
+            key, value = line.split(": ", 1)
+            try:
+                pack_stats[key] = int(value)
+            except ValueError:
+                pack_stats[key] = value
 
     commits, first_parent_seen, reconstructed_tree_bytes = first_parent_timeline(sha, metadata)
+    first_parent_blob_bytes = sum(metadata[oid]["size"] for oid in first_parent_seen)
+    history_not_first_parent = set(history_blobs) - first_parent_seen
+    history_not_first_parent_bytes = sum(history_blobs[oid]["size"] for oid in history_not_first_parent)
     if reconstructed_tree_bytes != current_expanded_bytes:
         raise RuntimeError(
             "first-parent tree reconstruction mismatch: "
@@ -253,6 +273,8 @@ def main():
             "unique_blob_bytes_uncompressed": history_blob_bytes,
             "history_only_blob_count_not_in_head_tree": len(history_only),
             "history_only_blob_bytes_not_in_head_tree": history_only_bytes,
+            "history_only_blob_path_hint_groups": top_history_only_path_hints,
+            "git_count_objects": pack_stats,
             "current_tree_blob_bytes_share_of_history": (
                 round(current_unique_blob_bytes / history_blob_bytes, 6)
                 if history_blob_bytes else None
@@ -271,13 +293,9 @@ def main():
             "commit_count": len(commits),
             "first_parent_tree_bytes_reconstructed": reconstructed_tree_bytes,
             "unique_blob_count_introduced_on_first_parent_diffs": len(first_parent_seen),
-            "unique_blob_bytes_introduced_on_first_parent_diffs": sum(
-                metadata[oid]["size"] for oid in first_parent_seen
-            ),
-            "history_blob_count_not_attributed_to_first_parent_diff": len(set(history_blobs) - first_parent_seen),
-            "history_blob_bytes_not_attributed_to_first_parent_diff": sum(
-                history_blobs[oid]["size"] for oid in set(history_blobs) - first_parent_seen
-            ),
+            "unique_blob_bytes_introduced_on_first_parent_diffs": first_parent_blob_bytes,
+            "history_blob_count_not_attributed_to_first_parent_diff": len(history_not_first_parent),
+            "history_blob_bytes_not_attributed_to_first_parent_diff": history_not_first_parent_bytes,
             "top_commits_by_new_unique_blob_bytes": top_new_blob_commits,
             "top_commits_by_net_tree_growth_bytes": top_tree_growth_commits,
             "latest_commit_timeline_row": newest,
@@ -300,13 +318,19 @@ def main():
           + str(len(history_blobs)) + " blobs; " + human_bytes(history_blob_bytes)
           + " uncompressed blob bytes")
     print("All reachable object bytes: " + human_bytes(sum(type_bytes.values())))
+    print("Git pack stats: " + json.dumps(pack_stats, ensure_ascii=False))
     print("History-only blobs: " + str(len(history_only)) + " / " + human_bytes(history_only_bytes))
+    print("First-parent blob attribution: " + str(len(first_parent_seen)) + " / " + human_bytes(first_parent_blob_bytes)
+          + "; not attributed to first-parent diffs: " + str(len(history_not_first_parent)) + " / " + human_bytes(history_not_first_parent_bytes))
     print("First-parent commits: " + str(len(commits)))
     print("First-parent tree reconstruction: PASS")
     print("Blob thresholds: " + json.dumps(thresholds, ensure_ascii=False))
     print("TOP_CURRENT_FILES")
     for row in largest_current[:20]:
         print(f'{row["size"]}\t{row["path"]}')
+    print("TOP_HISTORY_ONLY_PATH_HINTS")
+    for item in top_history_only_path_hints[:30]:
+        print("{}\t{}\t{}".format(item["bytes"], item["count"], item["path_hint"]))
     print("TOP_HISTORY_ONLY_BLOBS")
     for oid, info in largest_history_only[:20]:
         print(f'{info["size"]}\t{oid}\t{path_hints.get(oid, "")}')
@@ -329,6 +353,9 @@ def main():
             f"- Branch-history unique blobs: {len(history_blobs):,}; {human_bytes(history_blob_bytes)} uncompressed bytes.",
             f"- History-only blobs absent from HEAD tree: {len(history_only):,}; {human_bytes(history_only_bytes)}.",
             f"- Reachable Git objects: {len(metadata):,}; {human_bytes(sum(type_bytes.values()))} uncompressed object bytes.",
+            f"- Git pack stats (runner clone): {pack_stats}.",
+            f"- History-only blobs absent from HEAD: {len(history_only):,}; {human_bytes(history_only_bytes)}.",
+            f"- First-parent blob attribution: {len(first_parent_seen):,}; {human_bytes(first_parent_blob_bytes)}; unattributed: {len(history_not_first_parent):,}; {human_bytes(history_not_first_parent_bytes)}.",
             f"- First-parent commits: {len(commits):,}; tree reconstruction PASS.",
             "",
             "## Largest current-tree files",
