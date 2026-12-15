@@ -40,7 +40,7 @@ def git(*args):
 
 
 def grep_lines(pattern, sha, globs=None):
-    command = ["grep", "-n", "-I", "-E", pattern, sha, "--"]
+    command = ["-c", "core.quotePath=false", "grep", "-n", "-I", "-E", pattern, sha, "--"]
     if globs:
         command.extend(globs)
     raw = git(*command)
@@ -57,7 +57,7 @@ def grep_lines(pattern, sha, globs=None):
 
 
 def grep_files(pattern, sha, globs=None):
-    command = ["grep", "-l", "-I", "-E", pattern, sha, "--"]
+    command = ["-c", "core.quotePath=false", "grep", "-l", "-I", "-E", pattern, sha, "--"]
     if globs:
         command.extend(globs)
     raw = git(*command)
@@ -113,11 +113,13 @@ def main():
 
     dynamic_files = grep_files(DYNAMIC_PATTERN, sha, CODE_GLOBS)
     root_files = grep_files(ROOT_PATTERN, sha, CODE_GLOBS)
-    dynamic_candidates = sorted(dynamic_files & root_files)
-    dynamic_candidates = [
-        path for path in dynamic_candidates
-        if path != "工具/维护/audit_high_churn_consumers.py"
-    ]
+    # Keep candidates focused on shared tools/workflows; one-off experiment
+    # scripts often read their own experiment directories.
+    dynamic_candidates = sorted(
+        path for path in dynamic_files & root_files
+        if path.startswith(("工具/", ".github/", ".ci/"))
+        and path != "工具/维护/audit_high_churn_consumers.py"
+    )
 
     workflow_paths = [
         path for path in tree_paths
@@ -139,7 +141,7 @@ def main():
         "agent_contract_files": agent_contract_paths,
         "limitations": [
             "Literal reference search is over the current snapshot's text blobs, not every historical commit.",
-            "Dynamic-reader candidates are file-level intersections of filesystem/Git enumeration APIs and repository-root/path markers; each requires code review before being treated as a confirmed consumer.",
+            "Dynamic-reader candidates are restricted to shared tools/workflows; they are file-level intersections of filesystem/Git enumeration APIs and repository-root/path markers, so each still requires code review before being treated as a confirmed consumer.",
             "References in external tools, private branches not reachable from this snapshot, or connected services are outside this scan.",
         ],
     }
@@ -155,6 +157,10 @@ def main():
         }, ensure_ascii=False))
         for row in item["files"][:50]:
             print("REF " + label + " " + str(row["matches"]) + "\t" + row["path"])
+        for path in item["files"]:
+            kind = classify(path)
+            if kind in ("code", "workflow", "agent_contract"):
+                print("CONSUMER " + label + " " + kind + " " + path)
     print("DYNAMIC_READER_CANDIDATES " + json.dumps(dynamic_candidates, ensure_ascii=False))
     print("WORKFLOW_FILES " + json.dumps(workflow_paths, ensure_ascii=False))
     print("AGENT_CONTRACT_FILES " + json.dumps(agent_contract_paths, ensure_ascii=False))
