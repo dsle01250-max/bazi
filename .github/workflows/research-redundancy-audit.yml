@@ -40,6 +40,11 @@ jobs:
           set -euo pipefail
           git show "$GITHUB_SHA:工具/维护/audit_git_history_growth.py" > "$RUNNER_TEMP/history_audit.py"
           python3 -X utf8 "$RUNNER_TEMP/history_audit.py" "$GITHUB_SHA"
+      - name: Regression-test UTF-8 paths and dynamic-reader classification
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -X utf8 -m unittest discover -s 工具/维护 -p 'test_audit_high_churn_consumers.py' -v
       - name: Audit consumers of high-churn continuity files
         shell: bash
         run: |

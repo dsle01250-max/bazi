@@ -14,16 +14,16 @@ TARGETS = {
     "AGENTS.md": r"AGENTS\.md",
 }
 TARGET_SELF_PATHS = {
-    "research-log.md": {"research-log.md"},
-    "状态.md": {"状态.md"},
-    "凭证/研究资产迁移接续_chatgpt.md": {"凭证/研究资产迁移接续_chatgpt.md"},
-    "协作看板_多智能体.md": {"协作看板_多智能体.md"},
-    "AGENTS.md": {"AGENTS.md"},
+    "research-log.md": {"research-log.md", "工具/维护/audit_high_churn_consumers.py"},
+    "状态.md": {"状态.md", "工具/维护/audit_high_churn_consumers.py"},
+    "凭证/研究资产迁移接续_chatgpt.md": {"凭证/研究资产迁移接续_chatgpt.py", "工具/维护/audit_high_churn_consumers.py"},
+    "协作看板_多智能体.md": {"协作看板_多智能体.md", "工具/维护/audit_high_churn_consumers.py"},
+    "AGENTS.md": {"AGENTS.md", "工具/维护/audit_high_churn_consumers.py"},
 }
 CODE_GLOBS = [
     "*.py", "*.js", "*.mjs", "*.ts", "*.sh", "*.yml", "*.yaml", "*.ps1",
 ]
-DYNAMIC_PATTERN = r"(glob|rglob|os\.walk|Path\.walk|iterdir|readdir|read_text|readFile|open\(|ls-tree|git show|git grep)"
+DYNAMIC_PATTERN = r"(glob\(|rglob\(|os\.walk|Path\.walk|iterdir\(|readdir\(|ls-tree|git show|git grep)"
 ROOT_PATTERN = r"(research-log\.md|状态\.md|研究资产迁移接续|协作看板|AGENTS\.md|研究整理|凭证|备忘|实验)"
 
 
