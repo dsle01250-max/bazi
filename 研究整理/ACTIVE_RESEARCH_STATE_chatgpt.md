@@ -332,3 +332,15 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 - 四项回归全部通过：`MEMO_ALIAS_MAP_TEST`、`CROSS_CATEGORY_ALIAS_MAP_TEST`、`KAIYUAN_ALIAS_DEDUP_TEST`、`KCI_INTAKE_SMOKE_TEST`。
 - 所有49组同Blob原文路径均保留；开元占经统计层去重；跨目录技能引用保持自包含。没有删除研究正文，没有Stub化这49组。
 - 精确重复路径审计已完成。下一步转向真正影响GitHub仓库体积的唯一大Blob与历史提交增长审计，而不是继续处理已经由Git对象去重的同Blob路径。
+
+## 2026-12-15 仓库整理任务16：唯一Blob与历史增长审计完成
+
+- 审计快照：`b4104103fea5cca613c2d0008c51219ae1ca706e`；Actions run `49497076664` success。审计只fetch本分支指定commit及祖先，无其他分支写入。
+- 当前tree：15,760路径、15,706唯一Blob、49组同Blob/54额外路径；路径展开289.37 MiB，唯一Blob 289.23 MiB；最大文件11.20 MiB，无Blob达到25 MiB。
+- 分支历史：55,524个可达对象、25,609个Blob；对象未压缩逻辑大小4,778.40 MiB，Blob 3,703.40 MiB；HEAD不再引用的历史Blob 9,903个/3,414.17 MiB。runner完整fetch pack为239,314 KiB（约233.70 MiB）；first-parent 8,262提交，tree字节重建PASS。
+- 历史增长热点按Git对象路径提示聚合：research-log.md 1,851个Blob/1,133.49 MiB；状态.md 1,647/931.67 MiB；研究资产迁移接续 841/530.33 MiB；协作看板 1,118/449.38 MiB；AGENTS.md 405/148.27 MiB。前五项约3,193.13 MiB，占历史-only Blob逻辑字节约93.5%。这是定位提示，不是完整逐路径归属证明。
+- ACTIVE滚动摘要128个历史Blob提示合计仅2.48 MiB，说明滚动摘要本身不是主要增长源；归并索引96个历史Blob提示合计118.21 MiB，列为次级热点。
+- 同轮既有重复路径审计、KCI intake与开元占经映射回归全部PASS；161份旧凭证仍按159无唯一状态/1行子集/1需语义复核分类，不因此删除。
+- 未删文件、未删Artifacts、未重写历史；GitHub仓库API size 376,251 KB（约367.43 MiB，覆盖13个分支引用），main/master未动。
+- 下一步唯一动作：对research-log.md、状态.md、迁移接续、协作看板、AGENTS.md做全树引用闭包与动态消费者审计；在完成兼容性评估前不移动、不Stub、不删除，也不改共享规则。详细数据见`研究整理/Git仓库唯一Blob与历史增长审计_20261215_chatgpt.md`。
+
