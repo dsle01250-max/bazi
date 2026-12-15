@@ -157,7 +157,8 @@ def main():
         }, ensure_ascii=False))
         for row in item["files"][:50]:
             print("REF " + label + " " + str(row["matches"]) + "\t" + row["path"])
-        for path in item["files"]:
+        for row in item["files"]:
+            path = row["path"]
             kind = classify(path)
             if kind in ("code", "workflow", "agent_contract"):
                 print("CONSUMER " + label + " " + kind + " " + path)
