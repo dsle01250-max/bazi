@@ -4,7 +4,7 @@
 
 - 仓库：`dsle01250-max/bazi`
 - 仅审计分支：`chatgpt/astrology-lineage`
-- 完整历史审计快照：`1925fe4041ea4b665ca569b7e7158b1408bfb987`；当前分支HEAD：`3c3125eb527fb4b2e2f5eeccec26b82e9d333dc1`。
+- 完整历史审计快照：`1925fe4041ea4b665ca569b7e7158b1408bfb987`；消费者审计复核快照：`3c3125eb527fb4b2e2f5eeccec26b82e9d333dc1`；结果记录提交：`f31dedcad0e17c7f48e68e4d12ed95ad2dccda5e`。
 - Actions：完整审计run `49501331245` **success**；最新消费者/回归/接续复核run `49502691388` **success**。两次均无Artifacts；完整历史对象指标以`1925fe`快照为准，当前HEAD只增加维护脚本/测试/工作流文件。
 - 审计程序：`工具/维护/audit_git_history_growth.py`；既有精确重复/引用闭包审计：`工具/维护/audit_research_redundancy.py`。
 - 方法：runner只fetch指定commit及其完整祖先，不fetch其他分支；Git对象层枚举所有可达对象、读取对象类型/未压缩大小；对当前HEAD tree逐Blob分组；沿first-parent重建逐提交tree字节增减，并以当前tree总字节交叉校验。

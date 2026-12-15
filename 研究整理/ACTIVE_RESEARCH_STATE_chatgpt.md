@@ -342,11 +342,11 @@ GZ1259–1265的有效研究增量分别保留在永久状态/专题研究稿中
 - ACTIVE滚动摘要128个历史Blob提示合计仅2.48 MiB，说明滚动摘要本身不是主要增长源；归并索引96个历史Blob提示合计118.21 MiB，列为次级热点。
 - 同轮既有重复路径审计、KCI intake与开元占经映射回归全部PASS；161份旧凭证仍按159无唯一状态/1行子集/1需语义复核分类，不因此删除。
 - 未删文件、未删Artifacts、未重写历史；GitHub仓库API size 376,251 KB（约367.43 MiB，覆盖13个分支引用），main/master未动。
-- 下一步唯一动作：对research-log.md、状态.md、迁移接续、协作看板、AGENTS.md做全树引用闭包与动态消费者审计；在完成兼容性评估前不移动、不Stub、不删除，也不改共享规则。详细数据见`研究整理/Git仓库唯一Blob与历史增长审计_20261215_chatgpt.md`。
+- 当时的下一步是对research-log.md、状态.md、迁移接续、协作看板、AGENTS.md做全树引用闭包与动态消费者审计；该动作已在下节完成，五个根路径仍未移动、Stub或删除。详细数据见`研究整理/Git仓库唯一Blob与历史增长审计_20261215_chatgpt.md`。
 
 ### 任务16：高 churn 文档消费者闭包完成
 
-- 完整审计Actions run `49501331245` success；最新消费者/回归/接续复核run `49502691388` success。完整历史快照为`1925fe4041ea4b665ca569b7e7158b1408bfb987`，当前HEAD为`3c3125eb527fb4b2e2f5eeccec26b82e9d333dc1`。
+- 完整审计Actions run `49501331245` success；最新消费者/回归/接续复核run `49502691388` success。完整历史快照为`1925fe4041ea4b665ca569b7e7158b1408bfb987`，消费者复核快照为`3c3125eb527fb4b2e2f5eeccec26b82e9d333dc1`。
 - 当前tree：15,763条路径、15,709个唯一Blob、49组重复Blob/54条额外路径；路径展开289.39 MiB，唯一Blob 289.25 MiB。仓库API size仍为367.43 MiB，main/master未改动。
 - 消费者闭包完成：research-log 85个外部引用文件；状态.md 164个；迁移接续75个；协作看板37个；AGENTS.md 58个。审计器和测试夹具自引用已排除。
 - 生产/合同依赖：setup_repo.sh初始化research-log；preflight_mingli.py保留legacy P7读取；key_form_probe.py检查状态.md行尾；GZ596实验使用状态.md作输入；full_repo_acceptance.mjs读取AGENTS.md；AGENTS/CLAUDE合同要求读取相应根文件。迁移接续和协作看板没有确认到生产代码硬读者，但仍是agent合同入口。
