@@ -1187,3 +1187,9 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 - 高引用组：GZ106（69引用）、GZ107（69/76引用）、GZ93（68/67引用）、GZ94（68/67引用），均被GZ583 full-search/review-contract/search-delta库存大量引用；GZ198被research-log与历史接续原件引用。其余组主要见于existing_data_index、inventory/备忘.json和治理审计。
 - 13个动态代码候选逐项审查后，没有发现需要改写这些 memo 路径的自动批量读取器：handoff按角色正则选状态/凭证；preflight只扫描显式传入的memo；key_form_probe是用户指定语料的搜索工具；CLI textsearch保留路径级结果。其他候选为非备忘语料读取或排除派生文件的工具。
 - 决策：保留全部71条路径与33个Blob组，不Stub、不删除。新增`备忘同Blob路径映射`，并由CI校验其路径、角色、Blob与当前Git树一致。
+
+
+### 10. 备忘映射表校验器分隔符修正
+
+- 首次CI校验器使用字面`\\t`分割，未按真实TAB拆分TSV；此为校验器实现错误，不涉及映射数据或原始备忘文件。
+- 已统一改为`split(chr(9))`并重新触发验收。

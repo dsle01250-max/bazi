@@ -82,7 +82,7 @@ def validate_memo_alias_map(sha, tree_rows, memo_groups):
     lines = [line for line in text.splitlines() if line]
     if not lines:
         raise RuntimeError("memo alias map is empty")
-    header = lines[0].split("\\t")
+    header = lines[0].split(chr(9))
     expected_columns = ["group_id","shared_blob_sha","unique_blob_bytes","path","path_role",
                         "reference_count","reference_class","disposition"]
     if header != expected_columns:
@@ -90,7 +90,7 @@ def validate_memo_alias_map(sha, tree_rows, memo_groups):
     actual = {}
     group_paths = defaultdict(set)
     for line in lines[1:]:
-        fields = line.split("\\t")
+        fields = line.split(chr(9))
         if len(fields) != len(header):
             raise RuntimeError("memo alias map malformed row")
         row = dict(zip(header,fields))
