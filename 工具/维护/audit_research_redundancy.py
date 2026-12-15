@@ -4,12 +4,47 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import urllib.parse
 from collections import defaultdict, Counter
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 
 def git(*args):
     return subprocess.check_output(["git", *args])
+
+def validate_intake(sha):
+    """Run the KCI intake generator from Git objects in a temp tree and compare outputs."""
+    base = "书籍/_道经北斗南斗+开普勒_intake"
+    script_path = "工具/道经北斗南斗开普勒intake完整蒸馏_codex.py"
+    outputs = [
+        f"{base}/文件版本质量审计_20260829_道经北斗南斗开普勒_codex.tsv",
+        f"{base}/单元索引_20260829_道经北斗南斗开普勒_codex.tsv",
+        f"{base}/北斗九星南斗六司功能表_20260829_codex.tsv",
+        f"{base}/蒸馏_20260829_道经北斗南斗开普勒专题intake_codex.md",
+    ]
+    with tempfile.TemporaryDirectory(prefix="kci-intake-") as tmp:
+        root = Path(tmp)
+        paths = [p.decode("utf-8") for p in git("ls-tree","-r","-z","--name-only",sha,"--",base).split(b"\\0") if p]
+        for path in paths:
+            if not path.endswith(".txt"):
+                continue
+            dest = root / path
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(git("show",f"{sha}:{path}"))
+        script = root / script_path
+        script.parent.mkdir(parents=True, exist_ok=True)
+        script.write_bytes(git("show",f"{sha}:{script_path}"))
+        run = subprocess.run([sys.executable,"-X","utf8",str(script)],cwd=root,
+                             stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+        if run.returncode:
+            raise RuntimeError("KCI intake smoke test failed: "+run.stdout[-2000:]+run.stderr[-2000:])
+        for path in outputs:
+            generated = (root / path).read_bytes()
+            expected = git("show",f"{sha}:{path}")
+            if generated != expected:
+                raise RuntimeError("KCI intake generated output differs from committed blob: "+path)
+    print("KCI_INTAKE_SMOKE_TEST success; all four generated outputs match committed blobs")
+
 
 def audit(ref):
     sha = git("rev-parse", "--verify", ref+"^{commit}").decode().strip()
@@ -226,6 +261,7 @@ def audit(ref):
     for row in alias_rows:
         print("ALIAS_CLOSURE " + json.dumps(row,ensure_ascii=False))
     print("ALIAS_DYNAMIC_REVIEW " + json.dumps(sorted(alias_dynamic),ensure_ascii=False))
+    validate_intake(sha)
     return result
 
 if __name__=="__main__":

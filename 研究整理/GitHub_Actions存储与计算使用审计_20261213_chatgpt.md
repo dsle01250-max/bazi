@@ -1081,3 +1081,10 @@ node 工具/维护/prune_research_acceptance_artifacts.mjs --keep-latest 2 --del
 
 - 《开元占经》15组同Blob章节仍全部保留，先核原始底本页码/卷次与分段。
 - 33组“备忘”重复路径的全仓闭包已经完成初扫，但仍须结合索引、动态脚本及每组内容角色选规范路径；不得仅凭零命中或同Blob直接删除。
+
+
+### 5. CI触发纠偏（2026-12-15）
+
+- `da349993b633718f932188390e11aab106d8002a`修改了分支workflow定义并更新trigger，但GitHub Actions未生成对应run；因此该提交只完成文件写入，不能记作CI通过。
+- 为避免依赖非默认分支workflow发现时序，将KCI intake smoke test移入被既有workflow直接调用的只读审计脚本：从Git对象临时恢复10份TXT和脚本，运行生成器，逐字节比对4个生成输出。
+- 分支workflow文件恢复为原已激活定义；更新trigger再次触发既有workflow。验收结果以新run为准。

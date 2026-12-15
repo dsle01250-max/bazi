@@ -1,4 +1,4 @@
-name: Targeted read-only redundancy and intake audit
+name: Targeted read-only redundancy audit
 on:
   push:
     branches: [chatgpt/astrology-lineage]
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Scan Git objects and smoke-test KCI intake compatibility
+      - name: Scan Git objects without checkout
         shell: bash
         run: |
           set -euo pipefail
@@ -19,24 +19,3 @@ jobs:
           git fetch --depth=1 --no-tags origin "$GITHUB_SHA"
           git show "$GITHUB_SHA:工具/维护/audit_research_redundancy.py" > "$RUNNER_TEMP/audit.py"
           python3 -X utf8 "$RUNNER_TEMP/audit.py" "$GITHUB_SHA"
-
-          work="$RUNNER_TEMP/kci-intake-check"
-          mkdir -p "$work/工具" "$work/书籍/_道经北斗南斗+开普勒_intake"
-          git show "$GITHUB_SHA:工具/道经北斗南斗开普勒intake完整蒸馏_codex.py" > "$work/工具/道经北斗南斗开普勒intake完整蒸馏_codex.py"
-          while IFS= read -r -d '' p; do
-            mkdir -p "$work/$(dirname "$p")"
-            git show "$GITHUB_SHA:$p" > "$work/$p"
-          done < <(git ls-tree -r -z --name-only "$GITHUB_SHA" -- "书籍/_道经北斗南斗+开普勒_intake")
-
-          python3 -X utf8 "$work/工具/道经北斗南斗开普勒intake完整蒸馏_codex.py"
-          outputs=(
-            "书籍/_道经北斗南斗+开普勒_intake/文件版本质量审计_20260829_道经北斗南斗开普勒_codex.tsv"
-            "书籍/_道经北斗南斗+开普勒_intake/单元索引_20260829_道经北斗南斗开普勒_codex.tsv"
-            "书籍/_道经北斗南斗+开普勒_intake/北斗九星南斗六司功能表_20260829_codex.tsv"
-            "书籍/_道经北斗南斗+开普勒_intake/蒸馏_20260829_道经北斗南斗开普勒专题intake_codex.md"
-          )
-          for p in "${outputs[@]}"; do
-            git show "$GITHUB_SHA:$p" > "$RUNNER_TEMP/expected-$(basename "$p")"
-            cmp "$work/$p" "$RUNNER_TEMP/expected-$(basename "$p")"
-          done
-          echo "KCI_INTAKE_OUTPUTS_MATCH_COMMITTED"
