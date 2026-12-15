@@ -4,8 +4,8 @@
 
 - 仓库：`dsle01250-max/bazi`
 - 仅审计分支：`chatgpt/astrology-lineage`
-- 固定审计快照：`b4104103fea5cca613c2d0008c51219ae1ca706e`
-- Actions：run `49497076664`，workflow `Targeted read-only redundancy and Git history audit`，结论 **success**。
+- 完整历史审计快照：`1925fe4041ea4b665ca569b7e7158b1408bfb987`；当前分支HEAD：`3c3125eb527fb4b2e2f5eeccec26b82e9d333dc1`。
+- Actions：完整审计run `49501331245` **success**；最新消费者/回归/接续复核run `49502691388` **success**。两次均无Artifacts；完整历史对象指标以`1925fe`快照为准，当前HEAD只增加维护脚本/测试/工作流文件。
 - 审计程序：`工具/维护/audit_git_history_growth.py`；既有精确重复/引用闭包审计：`工具/维护/audit_research_redundancy.py`。
 - 方法：runner只fetch指定commit及其完整祖先，不fetch其他分支；Git对象层枚举所有可达对象、读取对象类型/未压缩大小；对当前HEAD tree逐Blob分组；沿first-parent重建逐提交tree字节增减，并以当前tree总字节交叉校验。
 - 本轮没有下载或删除Git历史、没有删除研究文件、没有删除Actions artifacts、没有执行历史重写；没有触发全量研究验收workflow。
@@ -14,12 +14,12 @@
 
 | 指标 | 实测 |
 |---|---:|
-| 当前tree文件路径 | 15,760 |
-| 当前唯一Blob | 15,706 |
+| 当前tree文件路径 | 15,763 |
+| 当前唯一Blob | 15,709 |
 | 同Blob重复组 | 49组 |
 | 重复路径额外数 | 54 |
-| 当前路径展开字节 | 289.37 MiB |
-| 当前唯一Blob字节 | 289.23 MiB |
+| 当前路径展开字节 | 289.39 MiB |
+| 当前唯一Blob字节 | 289.25 MiB |
 | 当前二进制Blob | 34 |
 | 最大单文件 | 11.20 MiB |
 | 大于等于5 MiB | 7个，合计55.53 MiB |
@@ -66,9 +66,9 @@ first-parent增量归因得到23,417个Blob、3,101.61 MiB；另有2,192个Blob�
 - `研究整理/历史冗余路径归并索引_chatgpt.json`：96个历史Blob提示，118.21 MiB。
 - `研究整理/GitHub_Actions存储与计算使用审计_20261213_chatgpt.md`：117个，10.11 MiB。
 - `工具/研究资产_chatgpt/migration_status.json`：418个，9.11 MiB。
-- `研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`：128个，合计仅2.48 MiB。
+- `研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`：129个，合计仅2.52 MiB。
 
-**关键判断：滚动活动摘要机制的历史成本很低。** ACTIVE摘要虽然有128个历史版本，但其Blob合计只有2.48 MiB；真正放大历史对象的是数个长期保持在约1 MiB级、又反复整体改写的长文档。下一轮应优先治理这些文档的更新边界，而不是再继续清理已确认只在当前tree重复路径上的49组Blob。
+**关键判断：滚动活动摘要机制的历史成本很低。** ACTIVE摘要虽然有129个历史版本，但其Blob合计只有2.52 MiB；真正放大历史对象的是数个长期保持在约1 MiB级、又反复整体改写的长文档。下一轮应优先治理这些文档的更新边界，而不是再继续清理已确认只在当前tree重复路径上的49组Blob。
 
 ## 5. 提交增长节点：树扩张不等于新对象增长
 
@@ -90,7 +90,7 @@ first-parent差分中新增唯一Blob字节较大的提交包括：
 
 同一Actions run还重跑既有只读审计，结果：
 
-- 全仓跟踪Blob路径15,760、唯一Blob 15,706、二进制Blob 34。
+- 完整审计快照`1925fe`：15,762条Blob路径、15,708个唯一Blob、34个二进制Blob；当前HEAD`3c3125`的树为15,763条路径、15,709个唯一Blob。
 - 语义接续凭证候选161项：159项无唯一规范状态、1项凭证行子集、1项需语义复核；这些分类是机械分流结果，不构成删除授权。
 - 49组全局同Blob闭合：备忘33组、开元占经15组、跨目录1组；105条别名治理路径全部有引用，覆盖104个唯一引用路径。
 - `KCI_INTAKE_SMOKE_TEST`成功：10个文件、410个单元，4项生成输出与提交Blob逐字节一致。
@@ -115,7 +115,37 @@ first-parent差分中新增唯一Blob字节较大的提交包括：
 
 ### 下一步唯一动作
 
-对上述五个高 churn 文档做**当前分支全树引用闭包与动态消费者审计**：逐项区分静态链接、脚本硬编码、目录遍历、CI/workflow、其他智能体共享约定和历史恢复用途。先确定哪些文档可分片归档、哪些必须保留兼容入口，再设计“短活动文件＋不可变分段归档”的未来写入机制。审计完成前不移动、不Stub、不删除这五个文件，也不修改共享AGENTS/协作看板合同。
+先处理共享入口`AGENTS.md`的现有CI门槛冲突：当前文件为26,749 bytes，而`full_repo_acceptance.mjs`要求严格小于24,000 bytes，超出2,749 bytes。本轮没有触发完整`research-assets-acceptance.yml`，因此该门禁尚未实跑。下一步先提出**不改变规则语义的保义压缩diff**并取得授权，再运行完整acceptance；通过后才评估其他高 churn 文件的兼容性归档。未经授权不修改共享AGENTS/CLAUDE合同，不移动、不Stub、不删除五个根路径文件。
+
+
+## 8. 高 churn 文档的消费者闭包（2026-12-15）
+
+完整历史审计run `49501331245`包含消费者闭包扫描；最新消费者-only复核run `49502691388`再次执行回归测试、消费者扫描和`research_handoff_codex.py`。均为success。消费者扫描已正确处理UTF-8路径，并把测试夹具与生产代码分开；审计器自身引用已排除。
+
+| 目标文件 | 外部引用文件数 | 已确认的直接消费者/约束 |
+|---|---:|---|
+| `research-log.md` | 85 | `工具/setup_repo.sh`负责根文件初始化；`工具/preflight_mingli.py`的legacy P7路径读取日志尾部；`AGENTS.md`与`CLAUDE.md`规定读取/追加约定 |
+| `状态.md` | 164 | `工具/preflight_mingli.py`的legacy P7路径；`工具/七政四余复原引擎/key_form_probe.py`检查行尾格式；`实验/GZ596_司令72候与坐标变换不变量_chatgpt.mjs`把它作为实验输入；`工具/test_research_handoff_codex.py`只在测试夹具中使用；两份agent合同要求读取/更新 |
+| `凭证/研究资产迁移接续_chatgpt.md` | 75 | 没有确认到生产代码直接读取；由`AGENTS.md`作为跨会话迁移接续材料要求读取 |
+| `协作看板_多智能体.md` | 37 | 没有确认到生产代码直接读取；一个研究脚本仅在注释中提及；`AGENTS.md`与`CLAUDE.md`要求开工前读取 |
+| `AGENTS.md` | 58 | `工具/研究资产_chatgpt/full_repo_acceptance.mjs`直接读取并执行大小/内容断言；`CLAUDE.md`把它作为共享指令入口 |
+
+### 动态读取候选复核
+
+- 共筛出10个共享工具候选。确认的直接根文档依赖已列在上表；其他候选主要是全文检索、全树清点、滚动接续/legacy资产枚举和重复路径审计，不等于把五份根文档作为语义输入。
+- `preflight_mingli.py`在rolling-capsule模式下由`research_handoff_codex.py`提前返回，不再走旧P7日志/状态读取；但legacy模式仍保留该读取路径，其他智能体合同也仍依赖根文件。
+- `setup_repo.sh`只负责确保`research-log.md`存在；`key_form_probe.py`对`状态.md`有行尾格式检查；GZ596实验脚本确实把`状态.md`作为输入，不能在未迁移该实验输入前缩短或替换它。
+- `full_repo_acceptance.mjs`对`AGENTS.md`执行`Buffer.byteLength(AGENTS.md) < 24000`断言。当前`AGENTS.md`实际大小为**26,749 bytes**，比门槛多2,749 bytes；完整acceptance workflow本轮未触发。这是一个已存在的CI门槛不一致，不是推测。
+
+### 接续校验
+
+- `research_handoff_codex.py`以`rolling_capsule`模式成功；15个关键资产路径全部存在并回读到Blob SHA与SHA-256，缺失资产为0。
+- ACTIVE中的必需章节齐全，唯一下一步动作非空；当前接续入口仍为`研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md`。
+- 消费者扫描回归测试通过：UTF-8路径分类正确、动态读取候选过滤正确、审计器与测试夹具不会被当作生产消费者。
+
+### 消费者审计结论
+
+五份文档不能直接移动或Stub化。尤其`状态.md`仍被GZ596实验当作输入，`AGENTS.md`被CI直接读取，`research-log.md`仍服务legacy P7与其他智能体合同。迁移接续与协作看板虽然缺少生产代码硬读者，仍是共享agent合同要求的入口。安全路线是保留五个根路径，先修复AGENTS的24,000-byte门禁，再对可归档部分设计保留原路径的兼容方案；所有共享合同变更需先审查并获授权。
 
 ---
 
