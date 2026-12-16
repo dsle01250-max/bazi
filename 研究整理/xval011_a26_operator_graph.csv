@@ -1,0 +1,13 @@
+edge,typed_input,typed_output,normal_form,domain,image_or_fiber,interpretation
+A26-01,A:C5^2,A:C5^2,"A=[[1,1],[1,-1]], A^2=2I",25,25,"Order-8 linear automorphism"
+A26-02,A:C5^2,centralizer,"uI+vA; (u,v)!=(0,0)",GL2(F5),24,"Centralizer is F25^*"
+A26-03,<A>,normalizer,"PAP^-1=-A; P=[[0,1],[4,0]]",GL2(F5),48,"Normalizer quotient over centralizer has order 2"
+A26-04,(S1,S2),pair_normalizer,"preserve unordered {S1,S2} while normalizing <A>",GL2(F5),8,"Four scalars plus four anti-diagonal swaps"
+A26-05,(b,c):F5^2,r:F5^*,"r=c/b; common scalar (b,c)->(kb,kc)",16 nonzero pairs,4 ratios,"Common scalar CRT lift preserves joint semigroup class"
+A26-06,r:F5^*,r':F5^*,"r'=4/r=-1/r",4,orbits {1,4},{2},{3},"C5 pair-normalizer orbit relation"
+A26-07,T_bc subset S12 x G5,(s,g):"mu_bc(s)=|{g:(s,g) in T_bc}|",6336 x 800,"Rank-stratified fibers","Exact paired-word relation; not a uniform Cartesian product"
+A26-08,C60^2,rank12-fiber,"rank144/72/36/18/9 -> fibers",6336,"r-dependent multiplicities","Explains the three joint semigroup orders"
+A26-09,C60^2,paired_minus_A,"(-A12,-A5) with zero translation",16 nonzero pairs,0 present,"C5 anti-diagonal normalizer does not lift as a joint semigroup element"
+A26-10,C60^2,A8_stable_image,"Im(16I)=4Z60^2",3600,225,"Stable image identified with C15^2"
+A26-11,C60_semigroup,stable_preserving_submonoid,"tY=tD=0 mod4",36 pair classes,"filtered submonoid","Only these maps can be restricted to A8 stable image"
+A26-12,stable_preserving_C60_maps,C15_CRT_group,"x=4u; restrict and deduplicate",36 pair classes,"exact set equality 36/36","Actual restrictions equal independently generated C15 group"

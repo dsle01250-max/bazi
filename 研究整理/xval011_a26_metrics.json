@@ -1,0 +1,209 @@
+{
+  "node": "XVAL-011-A26",
+  "date": "2026-12-16",
+  "protocol": "MFP-v1.0",
+  "status": "PASS",
+  "scope": "finite affine algebra and CRT operator relations only; no ephemeris, semantic search, historical-transmission claim, or XVAL-015 work",
+  "F5_linear_algebra": {
+    "A": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "S1": [
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "S2": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "A_squared": "2I",
+    "A_order": 8,
+    "A_determinant": 3,
+    "A_trace": 0,
+    "characteristic_polynomial": "x^2-2 = x^2+3; irreducible over F5",
+    "GL2_F5_order": 480,
+    "centralizer_order": 24,
+    "centralizer_formula": "{uI+vA | (u,v)!=(0,0)}",
+    "determinant_formula": "u^2-2v^2",
+    "normalizer_of_cyclic_A_order": 48,
+    "pair_normalizer_order": 8,
+    "pair_normalizer_scalar_subgroup_order": 4,
+    "pair_normalizer_anti_diagonal_coset_order": 4,
+    "witness_P": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "witness_action": "PAP^-1=-A; PS1P^-1=S2; PS2P^-1=S1",
+    "ratio_action": "r -> 4/r = -1/r mod5",
+    "ratio_orbits": [
+      [
+        1,
+        4
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ]
+  },
+  "offset_normalization": {
+    "nonzero_ordered_pairs": 16,
+    "common_scalar_lift": "s=1 mod12 and s=k mod5 scales (b,c) to (kb,kc)",
+    "invariant": "r=c/b mod5",
+    "pairs_per_ratio": 4,
+    "semigroup_order_by_ratio": {
+      "1": 267840,
+      "2": 267840,
+      "3": 258624,
+      "4": 263808
+    },
+    "c5_normalizer_orbits_are_not_joint_semigroup_isomorphism_classes": true,
+    "r1_vs_r4": "C5-conjugate under P but joint C60 semigroup cardinalities differ",
+    "r1_vs_r2": "same cardinality and rank-fiber profile; isomorphism not established",
+    "paired_minus_A_zero_translation_present_in_any_of_16": false
+  },
+  "rank_stratified_fiber_relation": {
+    "C12_projection_order": 6336,
+    "C5_projection_order": 800,
+    "C12_rank_counts": {
+      "9": 2304,
+      "18": 1152,
+      "36": 1152,
+      "72": 1152,
+      "144": 576
+    },
+    "profiles": {
+      "r=1,2": {
+        "semigroup_order": 267840,
+        "rank_fibers": {
+          "9": "100x2304",
+          "18": "22x1152",
+          "36": "8x1152",
+          "72": "2x1152",
+          "144": "1x576"
+        },
+        "reverse_C5_fibers": {
+          "288": 540,
+          "432": 260
+        }
+      },
+      "r=3": {
+        "semigroup_order": 258624,
+        "rank_fibers": {
+          "9": "100x2304",
+          "18": "16x1152",
+          "36": "6x1152",
+          "72": "2x1152",
+          "144": "1x576"
+        },
+        "reverse_C5_fibers": {
+          "288": 604,
+          "432": 196
+        }
+      },
+      "r=4": {
+        "semigroup_order": 263808,
+        "rank_fibers": {
+          "9": "100x2304",
+          "18": "20x1152",
+          "36": "5x576 + 8x576",
+          "72": "2x1152",
+          "144": "1x576"
+        },
+        "reverse_C5_fibers": {
+          "288": 568,
+          "432": 232
+        }
+      }
+    },
+    "interpretation": "Exact rank-stratified subdirect relation; nonuniform fibers; a smallest common quotient Q has not yet been identified"
+  },
+  "A8_stable_image": {
+    "A8": "16I mod60; idempotent",
+    "stable_image": "4 Z60^2; 225 states; identified with Z15^2 by x=4u",
+    "affine_preservation_iff": "both translation coordinates divisible by4",
+    "A16_generator_condition": "C=0 mod4; C=0,4,8",
+    "all_36_pair_classes_checked": true,
+    "actual_restriction_equals_independent_C15_group": "36/36",
+    "extra_restrictions": 0,
+    "missing_generated": 0,
+    "restriction_fibers": "each C15 map has 1 or 2 C60 stable-preserving preimages",
+    "compressed_classes": {
+      "I/I or R0/R0": {
+        "stable_preserving": 828,
+        "C15_order": 576,
+        "fibers": "1:324;2:252"
+      },
+      "I/R0 or R0/I": {
+        "stable_preserving": 3384,
+        "C15_order": 2304,
+        "fibers": "1:1224;2:1080"
+      },
+      "I/Rb or Rb/I, b!=0": {
+        "stable_preserving": 59364,
+        "C15_order": 57600,
+        "fibers": "1:55836;2:1764"
+      },
+      "R0/Rb or Rb/R0, b!=0": {
+        "stable_preserving": 15948,
+        "C15_order": 14400,
+        "fibers": "1:12852;2:1548"
+      },
+      "Rb/Rc, r=1 or2": {
+        "stable_preserving": 16740,
+        "C15_order": 14400,
+        "fibers": "1:12060;2:2340"
+      },
+      "Rb/Rc, r=3": {
+        "stable_preserving": 16164,
+        "C15_order": 14400,
+        "fibers": "1:12636;2:1764"
+      },
+      "Rb/Rc, r=4": {
+        "stable_preserving": 16488,
+        "C15_order": 14400,
+        "fibers": "1:12312;2:2088"
+      }
+    }
+  },
+  "evidence": {
+    "F5_GL_enumeration": "PASS_480",
+    "centralizer_normalizer": "PASS_24_48_8",
+    "nonzero_offset_pairs": "PASS_16_OF_16",
+    "C12_C5_fiber_enumeration": "PASS_16_OF_16",
+    "A8_stable_restriction": "PASS_36_OF_36",
+    "local_python_audit": "PASS",
+    "remote_CI": "NOT_RUN",
+    "ephemeris": "NOT_RUN",
+    "semantic_search": "NOT_RUN",
+    "historical_transmission": "SUSPENDED_BY_DESIGN",
+    "XVAL_015": "UNTOUCHED"
+  }
+}

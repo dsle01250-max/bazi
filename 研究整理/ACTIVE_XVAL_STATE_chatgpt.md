@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A25
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; A24_A16_C60_PHASE_PRESERVING_LIFT; A24_A17_TYPED_QUOTIENT; A24_A15_A16_AFFINE_SEMIGROUP; A24_49_SLOT_EPSILON_ETA_SPLIT; A24_QUOTIENT_SECTION_SENSITIVITY; A25_C5_AFFINE_INVOLUTION_CLASSIFICATION; A25_72_C60_CRT_LIFTS; A25_49_SLOT_EPSILON_SELECTOR_DEPENDENCE; A25_A15_COMMUTATOR; A25_A17_QUOTIENT_DESCENT; A25_A8_MOD4_COMPATIBILITY; A25_36_PAIR_SEMIGROUPS; A25_C5_AFFINE_ORBIT_PARTITIONS; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A26
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; A24_A16_C60_PHASE_PRESERVING_LIFT; A24_A17_TYPED_QUOTIENT; A24_A15_A16_AFFINE_SEMIGROUP; A24_49_SLOT_EPSILON_ETA_SPLIT; A24_QUOTIENT_SECTION_SENSITIVITY; A25_C5_AFFINE_INVOLUTION_CLASSIFICATION; A25_72_C60_CRT_LIFTS; A25_49_SLOT_EPSILON_SELECTOR_DEPENDENCE; A25_A15_COMMUTATOR; A25_A17_QUOTIENT_DESCENT; A25_A8_MOD4_COMPATIBILITY; A25_36_PAIR_SEMIGROUPS; A25_C5_AFFINE_ORBIT_PARTITIONS; A26_F5_CENTRALIZER_NORMALIZER; A26_RELATIVE_OFFSET_RATIO; A26_RANK_STRATIFIED_CRT_FIBERS; A26_A8_STABLE_IMAGE_RESTRICTION_EXACT; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -208,8 +208,17 @@ Assets: 研究整理/XVAL-011-A25_C5仿射involution全枚举与C60提升半群_
 14. Continue term-blind affine/reflection/quotient operator inventory across XVAL-003—XVAL-012 before semantic search.
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
+## XVAL-011-A26 summary (2026-12-16; MFP-v1.0)
+- Over F5, A=[[1,1],[1,-1]] has A²=2I, order 8, irreducible characteristic polynomial x²-2. Its centralizer has order 24 and is {uI+vA:(u,v)!=(0,0)}; the normalizer of <A> has order 48. The normalizer preserving the unordered coordinate reflection pair {S1,S2} has order 8.
+- The anti-diagonal witness P=[[0,1],[4,0]] sends A to -A and swaps S1/S2. On nonzero offsets, the induced ratio action is r=c/b -> 4/r; C5 normalizer orbits are {1,4},{2},{3}.
+- Common scalar CRT lifts normalize the 16 nonzero (b,c) pairs to four ratios r, each occurring four times. Exhaustive C++17 enumeration gives joint C60 semigroup orders: r=1,2 -> 267840; r=3 -> 258624; r=4 -> 263808. Thus C5 conjugacy {1,4} does not lift to joint C60 semigroup isomorphism; the paired zero-translation element (-A12,-A5) is absent in all 16 cases. r=1 and r=2 share counts/fiber histograms, but isomorphism is not established.
+- Exact joint relation T_bc subset S12 x G5: |S12|=6336, |G5|=800. The C12 rank strata have sizes 576/1152/1152/1152/2304 at ranks 144/72/36/18/9. Fiber multiplicities are rank-stratified and r-dependent; reverse C5 fiber profiles are also recorded. This is an exact explicit subdirect relation, not a uniform Cartesian product; a smallest common quotient Q remains open.
+- A8=16I mod60 has stable image 4Z60² ≅ Z15². Filtering the full C60 semigroup for maps whose two translations are 0 mod4, then restricting and deduplicating, yields exactly the independently generated C15_CRT group for all 36 stem-class pairs; extra and missing restrictions are both zero. The C60-to-C15 restriction is many-to-one (each C15 map has one or two stable-preserving C60 preimages).
+- Python audit PASS; C++17 16 nonzero-offset fiber enumerations PASS; C++17 36 A8 stable-image restriction comparisons PASS. Remote CI_NOT_RUN; no ephemeris/semantic/history search; XVAL-015 untouched.
+Assets: A26 report, F5 algebra audit, C++17 fiber enumerator, C++17 stable-restriction enumerator, metrics JSON, 16-pair fiber CSV, 36-pair stable-restriction CSV, operator graph CSV.
+
 ## Next action
-A26: classify the relative nonzero offsets b_D/b_Y under the centralizer/normalizer of A15 over F5; derive why the C60 semigroup sizes split into 267840/258624/263808; compute the exact fiber-product relation between C12 and C5 projections; and compare C15 quotient actions with restrictions to the A8 stable image under the C=0 mod4 closure condition. Keep historical work suspended and XVAL-015 untouched.
+A27: derive the minimal common quotient (or prove why a standard semigroup pullback cannot express the relation); explain fiber multiplicities 100, 22/16/20, 8/6/5 algebraically; compare Green L/R/J/D relations and idempotents for r=1 versus r=2; and identify the smallest cocycle obstruction preventing the C5 anti-diagonal normalizer from lifting to the C60 joint semigroup. Keep historical work suspended and XVAL-015 untouched.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -282,3 +291,9 @@ Scope: typed C60/C15 lifts, quotient-section sensitivity, 49-slot epsilon/eta sp
 GitHub: 研究整理/XVAL-011-A25_C5仿射involution全枚举与C60提升半群_chatgpt.md
 Method: MFP-v1.0
 Scope: all C5 affine involutions, 72 C60 lifts, 49-slot selector audit, A15/A17/A8 compatibility, 36 C60 semigroups, 36 C15 groups and SCCs; historical transmission suspended.
+
+
+## XVAL-011-A26 durable record
+GitHub: 研究整理/XVAL-011-A26_F5中心化子相对偏移与CRT纤维关系_chatgpt.md
+Method: MFP-v1.0
+Scope: F5 centralizer/normalizer, 16 nonzero offset pairs, exact rank-stratified C12×C5 fibers, and 36 A8 stable-image restriction comparisons; historical transmission suspended.
