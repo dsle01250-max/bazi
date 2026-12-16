@@ -1898,3 +1898,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-3 / 2026-12-16] 旅行择时跨传统规则原子化与星历求根器。四类结构分离：Greek具体起始星盘；Indian Yātrā 112偈多层算法；Chinese Xieji将出行/般移/远回/乘船渡水分开，远回与乘船渡水采用blacklist-only；Arabic Ikhtiyarat四类算法家族，Or5591 ff3r-18r仅登记目录、未转录。实现pyswisseph Moshier事件边界求根：Tithi/Karana/Nakshatra/Yoga/Q28/星座/上升/相位/日出/午夜；印度日出换Vara、中国北京时间UTC+8换日、Greek宫位按地点计算。48h北京样本48 roots/43 segments，Tithi根最大残差1.58e-5度，13项回归PASS。GitHub Actions NOT_RUN；历史传承暂停，XVAL-015未触碰。
+
+
+[ChatGPT XVAL-011-A29-EXT-3-CORR-1 / 2026-12-16] 规则原子登记数量复核：实际JSON共32条，分布Greek 7、Indian 15、Chinese 7、Arabic 3。指标JSON同步修正；规则内容与研究结论不变。

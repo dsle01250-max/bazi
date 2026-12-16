@@ -391,3 +391,6 @@ Engine: 实验/xval011_a29_ext3_ephemeris_window_engine.py
 Tests: 实验/test_xval011_a29_ext3_ephemeris_window_engine.py
 Dependency: 实验/requirements_xval011_a29_ext3.txt
 A29-EXT-3 extracts travel as distinct event subtypes: departure, return, relocation, voyage, military march and royal progress. Greek Dorotheus, Indian Muhurta Chintamani Yatra, Chinese Xieji vol.11 and Arabic Ikhtiyarat are separately typed. Chinese Xieji distinguishes outbound, relocation, return and voyage; some are blacklist-only with no positive day list. Engine uses pyswisseph Moshier, UT1 JD, Lahiri test ayanamsa, local sunrise for Indian Vara, Beijing UTC+8 for Chinese day cycle, geographic Ascendant for Greek. 48h Beijing sample: 48 boundary roots / 43 intervals; Tithi root residual max 1.58e-5 degrees; 13 regression tests PASS in model Python runtime. GitHub Actions NOT_RUN. Arabic Or 5591 travel rows not yet transcribed; Greek combustion/orbs and Chinese day-god formulas incomplete. Historical transmission paused; XVAL-015 untouched.
+
+
+XVAL-011-A29-EXT-3 register count audit: 32 rule atoms total (Greek 7, Indian 15, Chinese 7, Arabic 3). Metrics JSON corrected to match the rule registry; no research result changed.
