@@ -1,12 +1,12 @@
 {
-  "schema_version": "XVAL-011-A29-EXT-3-YATRA-EXTENSION-1.0",
-  "node": "XVAL-011-A29-EXT-3-CORR-2",
-  "base_registry_atoms": 32,
+  "schema_version": "XVAL-011-A29-EXT-3-YATRA-EXTENSION-1.1",
+  "node": "XVAL-011-A29-EXT-3-CORR-3",
+  "base_registry_atoms": 34,
   "added_atoms": 29,
-  "aggregate_atoms": 61,
+  "aggregate_atoms": 63,
   "aggregate_by_tradition": {
     "Greek": 7,
-    "Indian": 44,
+    "Indian": 46,
     "Chinese": 7,
     "Arabic": 3
   },
@@ -184,6 +184,98 @@
       "entering_place",
       "battle",
       "search_lost"
+    ],
+    "yatra_daypart_bans": {
+      "forenoon": [
+        "DHRUVA",
+        "MISHRA"
+      ],
+      "midday": [
+        "TIKSHNA"
+      ],
+      "afternoon": [
+        "LAGHU"
+      ],
+      "first_night": [
+        "MITRA"
+      ],
+      "midnight": [
+        "UGRA"
+      ],
+      "end_night": [
+        "CHARA"
+      ]
+    },
+    "yatra_all_time_good": [
+      "Shravana",
+      "Hasta",
+      "Pushya",
+      "Mrigashira"
+    ],
+    "nadi_forbidden_counts": {
+      "Purva Phalguni": 16,
+      "Purva Ashadha": 16,
+      "Purva Bhadrapada": 16,
+      "Krittika": 21,
+      "Magha": 11,
+      "Bharani": 7,
+      "Swati": 14,
+      "Vishakha": 14,
+      "Jyeshtha": 14,
+      "Ashlesha": 14
+    },
+    "pada_forbidden_main": {
+      "Krittika": [
+        1,
+        2
+      ],
+      "Magha": [
+        1,
+        2
+      ],
+      "Swati": [
+        1,
+        2
+      ],
+      "Chitra": [
+        3,
+        4
+      ],
+      "Ashlesha": [
+        3,
+        4
+      ],
+      "Bharani": [
+        3,
+        4
+      ]
+    },
+    "pada_forbidden_ushanas": [
+      "Swati",
+      "Magha"
+    ],
+    "birth_tara_bad_positions": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "tithi_excluded_travel": [
+      1,
+      4,
+      6,
+      8,
+      9,
+      12,
+      14,
+      15,
+      19,
+      21,
+      23,
+      24,
+      27,
+      29,
+      30
     ]
   },
   "rules": [
@@ -201,9 +293,9 @@
       "subtype": "DEPARTURE",
       "source": "11.12-13",
       "operator": "STAR_SUBDIVISION_FILTER",
-      "predicate": "Certain Nakshatras barred by Nadi fraction or half/Pada boundaries",
+      "predicate": "11.12 lists Nadi counts for 10 stars (16 for the three Purvas; 21 Krittika; 11 Magha; 7 Bharani; 14 each Swati/Vishakha/Jyeshtha/Ashlesha). 11.13 main half-Pada bans and Uśanas whole-star Swati/Magha variant are now explicit; Nadi interval origin remains open.",
       "effect": "SUB_NAKSHATRA_TIME_FILTER",
-      "status": "FORMULA_PENDING"
+      "status": "PADA_EXHAUSTIVE; NADI_INTERVAL_ORIGIN_OPEN"
     },
     {
       "id": "IN-MC-11-14-15-RAHU-SIDES",

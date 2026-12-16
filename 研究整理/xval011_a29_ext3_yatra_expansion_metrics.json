@@ -1,11 +1,11 @@
 {
-  "node": "XVAL-011-A29-EXT-3-CORR-2",
-  "base_rule_atoms": 32,
+  "node": "XVAL-011-A29-EXT-3-CORR-3",
+  "base_rule_atoms": 34,
   "added_rule_atoms": 29,
-  "aggregate_rule_atoms": 61,
+  "aggregate_rule_atoms": 63,
   "aggregate_by_tradition": {
     "Greek": 7,
-    "Indian": 44,
+    "Indian": 46,
     "Chinese": 7,
     "Arabic": 3
   },
@@ -31,18 +31,145 @@
     "contextual_polarity_inversion_contexts": 5
   },
   "validation": {
-    "model_python_regression_tests": 23,
-    "status": "PASS",
-    "github_actions": "NOT_RUN"
+    "model_python_regression_tests": 29,
+    "status": "PENDING_GITHUB_ACTIONS",
+    "github_actions": "PENDING"
   },
   "open_items": [
-    "Nadi/Pada boundaries",
     "48-cell table indexing",
     "Sun/Moon north-south course definition",
     "Venus direction and blind interval",
     "door-sign mapping",
     "Lālāṭī complete table",
     "21 royal yoga patterns",
-    "full omen species and direction table"
-  ]
+    "full omen species and direction table",
+    "11.12 Nadi interval origin/clock convention; 48-cell 11.20-23 table order; 11.39-42 astronomy; 11.47 and 11.49-51 mapping; royal yoga and omen tables"
+  ],
+  "yatra_discrete_audit": {
+    "v11_9_tithi_filter": {
+      "excluded": [
+        1,
+        4,
+        6,
+        8,
+        9,
+        12,
+        14,
+        15,
+        19,
+        21,
+        23,
+        24,
+        27,
+        29,
+        30
+      ],
+      "excluded_count": 15,
+      "allowed_count": 15
+    },
+    "v11_8_birth_tara": {
+      "domain_states": 729,
+      "forbidden_states": 324,
+      "allowed_states": 405,
+      "bad_tara_positions": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "travel_candidate_stars_per_birth_chart": {
+        "4": 6,
+        "5": 15,
+        "6": 6
+      },
+      "candidate_pair_states": 243,
+      "candidate_pairs_allowed": 135
+    },
+    "v11_11_daypart": {
+      "domain_states": 162,
+      "forbidden_states": 23,
+      "allowed_states": 139,
+      "forbidden_by_daypart": {
+        "forenoon": 6,
+        "midday": 4,
+        "afternoon": 1,
+        "first_night": 3,
+        "midnight": 5,
+        "end_night": 4
+      },
+      "all_time_good_exceptions": [
+        "Shravana",
+        "Hasta",
+        "Pushya",
+        "Mrigashira"
+      ]
+    },
+    "v11_12_nadi": {
+      "covered_nakshatras": 10,
+      "listed_nadi_units_sum": 143,
+      "status": "INTERVAL_ORIGIN_AND_CLOCK_CONTRACT_OPEN"
+    },
+    "v11_13_pada": {
+      "domain_states": 108,
+      "main_authority_forbidden": 12,
+      "ushanas_authority_forbidden": 16
+    },
+    "v11_24_residue": {
+      "domain_states": 5670,
+      "all_nonzero": 2789,
+      "mod7_only": 513,
+      "mod8_only": 436,
+      "mod3_only": 1404,
+      "mod7_and_mod8": 42,
+      "mod7_and_mod3": 255,
+      "mod8_and_mod3": 231,
+      "all_three_zero": 0
+    },
+    "v11_25_mod7": {
+      "domain_states": 729,
+      "remainder_counts_1_to_7": {
+        "1": 108,
+        "2": 108,
+        "3": 108,
+        "4": 108,
+        "5": 108,
+        "6": 108,
+        "7": 81
+      },
+      "mahādala_unfavourable": 189,
+      "wandering": 216,
+      "not_flagged_by_verse": 324,
+      "status": "SOURCE_LABEL_CONVENTION_PROVISIONAL"
+    },
+    "v11_26_himvara_mod9": {
+      "domain_states": 76545,
+      "remainder_counts_euclidean_0_to_8": {
+        "0": 8505,
+        "1": 8505,
+        "2": 8505,
+        "3": 8505,
+        "4": 8505,
+        "5": 8505,
+        "6": 8505,
+        "7": 8505,
+        "8": 8505
+      },
+      "remainder_counts_one_based_1_to_9": {
+        "1": 8505,
+        "2": 8505,
+        "3": 8505,
+        "4": 8505,
+        "5": 8505,
+        "6": 8505,
+        "7": 8505,
+        "8": 8505,
+        "9": 8505
+      },
+      "euclidean_remainder_7_favourable": 8505,
+      "one_based_remainder_7_favourable": 8505,
+      "remainder_7_hit_intersection": 8505,
+      "remainder_7_mask_invariant": true,
+      "status": "FULL_LABEL_ORIGIN_OPEN; TARGET_7_MASK_INVARIANT"
+    }
+  }
 }

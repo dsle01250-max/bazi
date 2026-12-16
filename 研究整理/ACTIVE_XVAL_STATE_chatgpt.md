@@ -402,3 +402,12 @@ Additional rules: 研究整理/xval011_a29_ext3_yatra_expanded_rule_atoms.json
 Source extension: 研究整理/xval011_a29_ext3_yatra_extended_source_registry.json
 Aggregate metrics: 研究整理/xval011_a29_ext3_yatra_expansion_metrics.json
 Engine extended with Ghata 12-state lookups, Rahu 13+1+13 partition, four-path relation matrix, Kula/Akula classifier, Navamsa/Vargottama boat candidate, partial Yatra chart filter, departure-trigger authority variants, stay limits, direction-to-vehicle lookup, omen polarity inversion and 11.108 finite-state delay/abort. Added 29 Indian Yatra rule atoms; aggregate four-tradition registry 61 (Greek 7, Indian 44, Chinese 7, Arabic 3). Regression tests 23 PASS in model Python runtime. Open: Nadi/Pada boundaries, 48-cell direction/Tithi indexing, north/south course, Venus direction, royal yoga full patterns and omen species table. Historical transmission paused; XVAL-015 untouched.
+
+## XVAL-011-A29-EXT-3-CORR-3 durable record｜Yātrā 11.8–13、11.24–26
+Report: 研究整理/XVAL-011-A29-EXT-3-CORR-3_Yatra11_8_13_24_26数学盲检校正_chatgpt.md
+Engine: 实验/xval011_a29_ext3_ephemeris_window_engine.py
+Tests: 实验/test_xval011_a29_ext3_ephemeris_window_engine.py
+Base rules: 研究整理/xval011_a29_ext3_travel_rule_atoms.json
+Expanded rules: 研究整理/xval011_a29_ext3_yatra_expanded_rule_atoms.json
+Metrics: 研究整理/xval011_a29_ext3_yatra_expansion_metrics.json
+Corrections: full-paksha Tithi exclusions (15/30), birth-Tara 27×27, 11.11 daypart×Nakshatra 162 states, 11.13 main/Uśanas Pada branches, 11.24 5,670 states, 11.25 729 states with 1..7 residue labels (provisional), 11.26 76,545 states; target remainder-7 mask invariant across 0..8/1..9 labelings. Six new regression tests; total 29. GitHub Actions pending. Historical transmission paused; XVAL-015 untouched.

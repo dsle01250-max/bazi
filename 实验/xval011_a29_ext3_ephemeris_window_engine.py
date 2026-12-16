@@ -3,6 +3,7 @@
 """XVAL-011-A29-EXT-3 event-boundary engine. Inputs to calc_ut are UT1 JD."""
 from __future__ import annotations
 from datetime import date,datetime,timedelta,timezone
+from collections import Counter
 import json,math
 try:
  import swisseph as swe
@@ -11,9 +12,27 @@ except ImportError as exc:
 EPHE_FLAGS=swe.FLG_MOSEPH|swe.FLG_SPEED
 SIDEREAL_MODE=swe.SIDM_LAHIRI
 NAKSHATRAS=("Ashwini","Bharani","Krittika","Rohini","Mrigashira","Ardra","Punarvasu","Pushya","Ashlesha","Magha","Purva Phalguni","Uttara Phalguni","Hasta","Chitra","Swati","Vishakha","Anuradha","Jyeshtha","Mula","Purva Ashadha","Uttara Ashadha","Shravana","Dhanishtha","Shatabhisha","Purva Bhadrapada","Uttara Bhadrapada","Revati")
-TITHI_EXCLUDED_TRAVEL=frozenset((1,4,6,8,9,12,14,15,30))
+TITHI_EXCLUDED_TRAVEL=frozenset((1,4,6,8,9,12,14,15,19,21,23,24,27,29,30))
 TRAVEL_NAKSHATRAS=frozenset(("Ashwini","Punarvasu","Anuradha","Mrigashira","Pushya","Revati","Hasta","Shravana","Dhanishtha"))
 MOON_SIGN_QUALITY={0:"BEST",4:"BEST",8:"BEST",1:"MIDDLE",2:"MIDDLE",5:"MIDDLE",6:"MIDDLE",9:"MIDDLE",10:"MIDDLE",3:"LONG",7:"LONG",11:"LONG"}
+# Muhurta Cintamani 11.11 classes; membership cross-checked against ch.2.2-8.
+NAKSHATRA_GROUPS={
+ "DHRUVA":frozenset(("Rohini","Uttara Phalguni","Uttara Ashadha","Uttara Bhadrapada")),
+ "MISHRA":frozenset(("Krittika","Vishakha")),
+ "TIKSHNA":frozenset(("Ardra","Ashlesha","Jyeshtha","Mula")),
+ "LAGHU":frozenset(("Ashwini","Pushya","Hasta")),
+ "MITRA":frozenset(("Mrigashira","Chitra","Anuradha","Revati")), # Mridu/Maitra class
+ "UGRA":frozenset(("Bharani","Magha","Purva Phalguni","Purva Ashadha","Purva Bhadrapada")),
+ "CHARA":frozenset(("Punarvasu","Swati","Shravana","Dhanishtha","Shatabhisha"))}
+YATRA_DAYPART_BANS={"forenoon":frozenset(("DHRUVA","MISHRA")),"midday":frozenset(("TIKSHNA",)),
+ "afternoon":frozenset(("LAGHU",)),"first_night":frozenset(("MITRA",)),
+ "midnight":frozenset(("UGRA",)),"end_night":frozenset(("CHARA",))}
+YATRA_ALL_TIME_GOOD=frozenset(("Shravana","Hasta","Pushya","Mrigashira"))
+NADI_FORBIDDEN_COUNTS={"Purva Phalguni":16,"Purva Ashadha":16,"Purva Bhadrapada":16,
+ "Krittika":21,"Magha":11,"Bharani":7,"Swati":14,"Vishakha":14,"Jyeshtha":14,"Ashlesha":14}
+PADA_FORBIDDEN_MAIN={"Krittika":frozenset((1,2)),"Magha":frozenset((1,2)),"Swati":frozenset((1,2)),
+ "Chitra":frozenset((3,4)),"Ashlesha":frozenset((3,4)),"Bharani":frozenset((3,4))}
+PADA_FORBIDDEN_USANAS=frozenset(("Swati","Magha"))
 JIANCHU=("建","除","满","平","定","执","破","危","成","收","开","闭")
 JIANCHU_POS=frozenset(("建","开")); JIANCHU_NEG=frozenset(("平","收","闭","破"))
 def wrap360(x): return x%360.0
@@ -125,14 +144,88 @@ def indian_v54_daypart_allowed(direction,daypart):
  if d not in barred: raise ValueError("direction must be east/south/west/north")
  return daypart.lower()!=barred[d]
 def indian_v24_residues(t,nak,weekday):
- n=t+nak+1+weekday+1; return {"sum_1based":n,"mod7":n%7,"mod8":n%8,"mod3":n%3}
-def indian_v25_sun_moon_star_residue(sun_nak,moon_nak): return ((moon_nak-sun_nak)%27+1)%7
+ if not 1<=t<=30 or not 0<=nak<27 or not 0<=weekday<7: raise ValueError("V24 expects Tithi 1..30, Nakshatra index 0..26, weekday index 0..6")
+ n=t+(nak+1)+(weekday+1); r7,r8,r3=n%7,n%8,n%3
+ return {"sum_1based":n,"mod7":r7,"mod8":r8,"mod3":r3,"great_grief":r7==0,"wealth_loss":r8==0,"death":r3==0,"all_three_nonzero":r7!=0 and r8!=0 and r3!=0}
+def indian_v25_sun_moon_star_residue(sun_nak,moon_nak):
+ if not 0<=sun_nak<27 or not 0<=moon_nak<27: raise ValueError("Nakshatra indices must be 0..26")
+ count=(moon_nak-sun_nak)%27+1
+ return (count-1)%7+1 # source labels 1..7; exact multiples are labelled 7
+def indian_v25_classify(sun_nak,moon_nak):
+ r=indian_v25_sun_moon_star_residue(sun_nak,moon_nak)
+ return {"remainder_1_to_7":r,"class":"MAHADALA_UNFAVOURABLE" if r in (2,7) else "WANDERING" if r in (3,6) else "NOT_FLAGGED_BY_VERSE"}
 def indian_v26_himvara_remainder(sun_nak,moon_nak,tithi,weekday):
- return ((moon_nak-sun_nak)%27+1+(tithi-1)%15+1+weekday+1)%9
-def indian_travel_state(jd,lat,lon,tz,direction=None):
+ if not 0<=sun_nak<27 or not 0<=moon_nak<27 or not 1<=tithi<=15 or not 0<=weekday<7: raise ValueError("V26 expects Nakshatra indices 0..26, Paksha Tithi 1..15 and weekday index 0..6")
+ return ((moon_nak-sun_nak)%27+1+tithi+weekday+1)%9
+def indian_v26_himvara_remainder_one_based(sun_nak,moon_nak,tithi,weekday):
+ return (indian_v26_himvara_remainder(sun_nak,moon_nak,tithi,weekday)-1)%9+1
+def indian_v26_classify(sun_nak,moon_nak,tithi,weekday,variant="euclidean_0_to_8"):
+ r=indian_v26_himvara_remainder(sun_nak,moon_nak,tithi,weekday)
+ if variant=="one_based_1_to_9": r=(r-1)%9+1
+ elif variant!="euclidean_0_to_8": raise ValueError("unknown V26 remainder convention")
+ return {"remainder":r,"variant":variant,"himvara_very_favourable":r==7}
+def indian_birth_tara(birth_nak_index0,current_nak_index0):
+ if not 0<=birth_nak_index0<27 or not 0<=current_nak_index0<27: raise ValueError("Nakshatra indices must be 0..26")
+ distance=(current_nak_index0-birth_nak_index0)%27+1; tara=((distance-1)%9)+1
+ return {"inclusive_distance":distance,"tara_position":tara,"allowed_by_v11_8":tara not in (1,3,5,7)}
+def indian_nakshatra_group(nak):
+ for group,stars in NAKSHATRA_GROUPS.items():
+  if nak in stars:return group
+ raise ValueError("Nakshatra is not in the source-typed 27-star group table: "+str(nak))
+def indian_yatra_daypart_allowed(nak,daypart):
+ d=daypart.lower().replace(" ","_")
+ if d not in YATRA_DAYPART_BANS: raise ValueError("unknown daypart: "+str(daypart))
+ if nak in YATRA_ALL_TIME_GOOD:return True
+ return indian_nakshatra_group(nak) not in YATRA_DAYPART_BANS[d]
+def indian_yatra_pada_allowed(nak,pada,authority="main"):
+ if not 1<=pada<=4: raise ValueError("Pada must be 1..4")
+ a=authority.lower()
+ if a not in ("main","ushanas"): raise ValueError("authority must be main or ushanas")
+ if a=="ushanas" and nak in PADA_FORBIDDEN_USANAS:return False
+ return pada not in PADA_FORBIDDEN_MAIN.get(nak,frozenset())
+def audit_yatra_discrete_rules():
+ daypart_rows={d:sum(not indian_yatra_daypart_allowed(n,d) for n in NAKSHATRAS) for d in YATRA_DAYPART_BANS}
+ birth_counts=Counter(); birth_candidate_counts=Counter()
+ for b in range(27):
+  for c in range(27): birth_counts[indian_birth_tara(b,c)["allowed_by_v11_8"]]+=1
+  birth_candidate_counts[sum(indian_birth_tara(b,NAKSHATRAS.index(n))["allowed_by_v11_8"] for n in TRAVEL_NAKSHATRAS)]+=1
+ v24=Counter()
+ for t in range(1,31):
+  for n in range(27):
+   for w in range(7):
+    r=indian_v24_residues(t,n,w); v24[(r["great_grief"],r["wealth_loss"],r["death"])]+=1
+ v25=Counter()
+ for s in range(27):
+  for m in range(27):v25[indian_v25_sun_moon_star_residue(s,m)]+=1
+ v26_zero=Counter(); v26_one=Counter(); v26_target_intersection=0
+ for s in range(27):
+  for m in range(27):
+   for t in range(1,16):
+    for w in range(7):
+     r=indian_v26_himvara_remainder(s,m,t,w); r1=(r-1)%9+1
+     v26_zero[r]+=1; v26_one[r1]+=1
+     if r==7 and r1==7:v26_target_intersection+=1
+ main_pada=sum(not indian_yatra_pada_allowed(n,p,"main") for n in NAKSHATRAS for p in range(1,5))
+ ushanas_pada=sum(not indian_yatra_pada_allowed(n,p,"ushanas") for n in NAKSHATRAS for p in range(1,5))
+ return {
+  "v11_9_tithi_filter":{"domain":30,"excluded":sorted(TITHI_EXCLUDED_TRAVEL),"excluded_count":len(TITHI_EXCLUDED_TRAVEL),"allowed_count":30-len(TITHI_EXCLUDED_TRAVEL),"dark_pratipada_16_allowed":16 not in TITHI_EXCLUDED_TRAVEL},
+  "v11_8_birth_tara":{"domain_states":729,"allowed_states":birth_counts[True],"forbidden_states":birth_counts[False],"bad_tara_positions":[1,3,5,7],"travel_candidate_stars_per_birth_chart":{str(k):v for k,v in sorted(birth_candidate_counts.items())},"candidate_pair_states":27*len(TRAVEL_NAKSHATRAS),"candidate_pairs_allowed":sum(k*v for k,v in birth_candidate_counts.items())},
+  "v11_11_daypart":{"domain_states":27*len(YATRA_DAYPART_BANS),"forbidden_states":sum(daypart_rows.values()),"allowed_states":27*len(YATRA_DAYPART_BANS)-sum(daypart_rows.values()),"forbidden_by_daypart":daypart_rows,"all_time_good_exceptions":sorted(YATRA_ALL_TIME_GOOD)},
+  "v11_12_nadi":{"source_count_by_nakshatra":NADI_FORBIDDEN_COUNTS,"covered_nakshatras":len(NADI_FORBIDDEN_COUNTS),"sum_of_listed_nadi_counts":sum(NADI_FORBIDDEN_COUNTS.values()),"status":"INTERVAL_ORIGIN_AND_NADI_CLOCK_CONTRACT_OPEN"},
+  "v11_13_pada":{"domain_states":27*4,"main_authority_forbidden":main_pada,"ushanas_authority_forbidden":ushanas_pada,"main_forbidden_map":{k:sorted(v) for k,v in PADA_FORBIDDEN_MAIN.items()},"ushanas_full_star_veto":sorted(PADA_FORBIDDEN_USANAS)},
+  "v11_24_residue":{"domain_states":30*27*7,"pattern_counts":{"all_nonzero":v24[(False,False,False)],"mod7_only":v24[(True,False,False)],"mod8_only":v24[(False,True,False)],"mod3_only":v24[(False,False,True)],"mod7_and_mod8":v24[(True,True,False)],"mod7_and_mod3":v24[(True,False,True)],"mod8_and_mod3":v24[(False,True,True)],"all_three_zero":v24[(True,True,True)]}},
+  "v11_25_mod7":{"domain_states":27*27,"remainder_counts_1_to_7":{str(k):v25[k] for k in range(1,8)},"mahādala_unfavourable":v25[2]+v25[7],"wandering":v25[3]+v25[6],"not_flagged_by_verse":v25[1]+v25[4]+v25[5]},
+  "v11_26_himvara_mod9":{"domain_states":27*27*15*7,"remainder_counts_euclidean_0_to_8":{str(k):v26_zero[k] for k in range(9)},"remainder_counts_one_based_1_to_9":{str(k):v26_one[k] for k in range(1,10)},"euclidean_remainder_7_favourable":v26_zero[7],"one_based_remainder_7_favourable":v26_one[7],"remainder_7_hit_intersection":v26_target_intersection,"remainder_7_mask_invariant":v26_zero[7]==v26_one[7]==v26_target_intersection,"status":"FULL_LABEL_ORIGIN_OPEN; TARGET_7_MASK_INVARIANT"}
+ }def indian_travel_state(jd,lat,lon,tz,direction=None,birth_nakshatra=None,daypart=None):
  s=state_at(jd); day=panchanga_day(jd,lat,lon,tz); t=s["tithi"]; nak=s["nakshatra27"]
  out={"tithi":t,"tithi_allowed_by_v11_9":t not in TITHI_EXCLUDED_TRAVEL,"nakshatra":nak,"nakshatra_allowed_by_v11_9":nak in TRAVEL_NAKSHATRAS,"v11_9_base_candidate":t not in TITHI_EXCLUDED_TRAVEL and nak in TRAVEL_NAKSHATRAS,"moon_sidereal_sign0":s["moon_sidereal_sign0"],"moon_sign_quality_v11_8":MOON_SIGN_QUALITY[s["moon_sidereal_sign0"]],"panchanga_day":day}
  if day and direction: out.update({"direction":direction,"disha_shula_v11_10":indian_disha_shula(direction,day["weekday_sunday0"],nak)})
+ if birth_nakshatra is not None:
+  b=NAKSHATRAS.index(birth_nakshatra); bt=indian_birth_tara(b,s["nakshatra27_index0"])
+  out.update({"birth_nakshatra":birth_nakshatra,"birth_tara_v11_8":bt,
+              "nakshatra_allowed_by_v11_8_9":out["nakshatra_allowed_by_v11_9"] and bt["allowed_by_v11_8"]})
+ if daypart is not None:
+  out.update({"daypart":daypart,"daypart_allowed_by_v11_11":indian_yatra_daypart_allowed(nak,daypart)})
  return out
 def greek_travel_partial_state(jd,lat,lon):
  s=state_at(jd,lat,lon)

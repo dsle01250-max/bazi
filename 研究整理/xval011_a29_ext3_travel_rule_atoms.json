@@ -1,6 +1,6 @@
 {
-  "schema_version": "XVAL-011-A29-EXT-3-RULE-ATOM-1.0",
-  "node": "XVAL-011-A29-EXT-3",
+  "schema_version": "XVAL-011-A29-EXT-3-RULE-ATOM-1.1",
+  "node": "XVAL-011-A29-EXT-3-CORR-3",
   "event_family": "TRAVEL",
   "rules": [
     {
@@ -127,10 +127,10 @@
         "Tithi",
         "Nakshatra"
       ],
-      "operator": "INTERSECTION_FILTER",
-      "predicate": "Exclude 6,12,8, bright 1, Purnima, Amavasya, Rikta 4/9/14; prefer Ashwini/Punarvasu/Anuradha/Mrigashira/Pushya/Revati/Hasta/Shravana/Dhanishtha",
+      "operator": "FULL_PAKSHA_TITHI_AND_NAKSHATRA_INTERSECTION",
+      "predicate": "Exclude Shukla Pratipada, 6th/8th/12th Tithis in both pakshas, Purnima, Amavasya and Rikta 4/9/14 in both pakshas; apply nine Nakshatra positive list",
       "effect": "HARD_VETO_PLUS_PREFERENCE",
-      "status": "PARTIAL_COMPUTABLE"
+      "status": "EXHAUSTIVE_FINITE_DOMAIN"
     },
     {
       "id": "IN-MC-11-10-DISHA",
@@ -156,10 +156,10 @@
         "daypart",
         "Nakshatra class"
       ],
-      "operator": "TIME_CLASS_CROSS_LOOKUP",
-      "predicate": "Nakshatra classes are barred in specific dayparts; Shravana/Hasta/Pushya/Mrigashira all-time exceptions",
+      "operator": "NAKSHATRA_CLASS_X_DAYPART_FILTER",
+      "predicate": "Six time blocks veto Dhruva/Mishra, Tikshna, Laghu, Mitra (Mridu/Maitra), Ugra and Chara classes respectively; Shravana/Hasta/Pushya/Mrigashira are all-time exceptions",
       "effect": "TIME_WINDOW_FILTER",
-      "status": "FORMULA_PENDING"
+      "status": "EXHAUSTIVE_FINITE_DOMAIN"
     },
     {
       "id": "IN-MC-11-24-TRIPLE-RESIDUE",
@@ -172,9 +172,9 @@
         "Vara"
       ],
       "operator": "THREE_MODULAR_RESIDUES",
-      "predicate": "N=T+Nak+V; N mod7/8/3; zero residues map to grief/wealth-loss/death; all nonzero to happiness/victory",
+      "predicate": "Normalize Tithi/Nakshatra/Vara to 1-based ordinals; test modulo 7/8/3 separately; zero remainders map to grief/wealth-loss/death",
       "effect": "COMPOSITE_CLASSIFIER",
-      "status": "INDEXING_PENDING"
+      "status": "EXHAUSTIVE_5670_STATE_DOMAIN"
     },
     {
       "id": "IN-MC-11-25-MOD7",
@@ -186,9 +186,9 @@
         "Moon Nakshatra"
       ],
       "operator": "CYCLIC_DISTANCE_MOD7",
-      "predicate": "Inclusive Moon-star count from Sun; residues 2/7 bad, 3/6 wandering",
+      "predicate": "Inclusive Sun-to-Moon star count; preserve source remainder labels 1..7 so exact multiples are represented as remainder 7; 2/7 Mahadala, 3/6 wandering",
       "effect": "COMPOSITE_CLASSIFIER",
-      "status": "INDEXING_PENDING"
+      "status": "EXHAUSTIVE_729_STATE_DOMAIN; RESIDUE_ORIGIN_PROVISIONAL"
     },
     {
       "id": "IN-MC-11-26-HIMVARA",
@@ -202,9 +202,9 @@
         "weekday"
       ],
       "operator": "SUM_MOD9",
-      "predicate": "Star count + paksha Tithi + Vara; remainder 7 is Hiṃvara, very favourable",
+      "predicate": "Inclusive Sun-to-Moon star count + Paksha Tithi 1..15 + weekday; modulo 9. Full residue labels differ under 0..8 vs 1..9, but the target remainder-7 set is invariant.",
       "effect": "SOFT_PREFERENCE",
-      "status": "INDEXING_PENDING"
+      "status": "EXHAUSTIVE_76545_STATE_DOMAIN; TARGET_7_MASK_INVARIANT"
     },
     {
       "id": "IN-MC-11-27-29-GHATA",
@@ -552,6 +552,35 @@
       "predicate": "General good-operation Moon gate; travel applicability not yet proven",
       "effect": "CROSS_EVENT_CANDIDATE",
       "status": "NOT_TRAVEL_SPECIFIC"
+    },
+    {
+      "id": "IN-MC-11-8-BIRTH-TARA",
+      "tradition": "INDIAN",
+      "subtype": "PERSONALIZED_DEPARTURE",
+      "source": "Muhurta Cintamani 11.8",
+      "inputs": [
+        "birth Nakshatra",
+        "departure Nakshatra"
+      ],
+      "operator": "INCLUSIVE_TARA_DISTANCE_FILTER",
+      "predicate": "Count inclusively from the birth star; Janma, 3rd, 5th and 7th Tara positions are not desired for travel",
+      "effect": "NATAL_STAR_VETO",
+      "status": "EXHAUSTIVE_FINITE_DOMAIN"
+    },
+    {
+      "id": "IN-MC-11-13-USANAS-ALT",
+      "tradition": "INDIAN",
+      "subtype": "ROYAL_PROGRESS",
+      "source": "Muhurta Cintamani 11.13 (Uśanas authority)",
+      "inputs": [
+        "departure Nakshatra",
+        "Pada",
+        "authority"
+      ],
+      "operator": "ALTERNATIVE_WHOLE_STAR_VETO",
+      "predicate": "Uśanas variant avoids all of Swati and Magha; main reading only avoids their first halves",
+      "effect": "PARALLEL_AUTHORITY_VETO",
+      "status": "EXHAUSTIVE_FINITE_DOMAIN"
     }
   ],
   "event_subtypes": [
@@ -564,7 +593,8 @@
   ],
   "unresolved": [
     "Or 5591 folio transcription",
-    "Indian v24-v26 indexing",
+    "Indian Nadi interval origin/clock contract",
+    "Indian v20-v23 48-cell table indexing",
     "Indian v34 compass convention",
     "Xieji day-god formulas",
     "Greek combustion/orb/falling semantics",

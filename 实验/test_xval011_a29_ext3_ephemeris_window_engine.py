@@ -124,4 +124,38 @@ class TestYatraExtendedOperators(unittest.TestCase):
   self.assertTrue(all(1<=h<=12 for h in c["planet_houses"].values()))
   self.assertIn("partial_pass",c)
 
+ def test_v11_9_tithi_filter_covers_both_pakshas(self):
+  self.assertEqual(sorted(e.TITHI_EXCLUDED_TRAVEL),[1,4,6,8,9,12,14,15,19,21,23,24,27,29,30])
+  self.assertNotIn(16,e.TITHI_EXCLUDED_TRAVEL)
+  self.assertEqual(e.audit_yatra_discrete_rules()["v11_9_tithi_filter"]["allowed_count"],15)
+ def test_v11_8_birth_tara_full_27_by_27(self):
+  m=e.audit_yatra_discrete_rules()["v11_8_birth_tara"]
+  self.assertEqual(m["domain_states"],729)
+  self.assertEqual((m["forbidden_states"],m["allowed_states"]),(324,405))
+  self.assertEqual(m["travel_candidate_stars_per_birth_chart"],{"4":6,"5":15,"6":6})
+ def test_v11_11_daypart_full_162_state_table(self):
+  m=e.audit_yatra_discrete_rules()["v11_11_daypart"]
+  self.assertEqual((m["domain_states"],m["forbidden_states"],m["allowed_states"]),(162,23,139))
+  self.assertEqual(m["forbidden_by_daypart"],{"forenoon":6,"midday":4,"afternoon":1,"first_night":3,"midnight":5,"end_night":4})
+  self.assertTrue(all(e.indian_yatra_daypart_allowed(n,"midday") for n in e.YATRA_ALL_TIME_GOOD))
+ def test_v11_13_pada_authority_variants(self):
+  m=e.audit_yatra_discrete_rules()["v11_13_pada"]
+  self.assertEqual((m["main_authority_forbidden"],m["ushanas_authority_forbidden"]),(12,16))
+  self.assertFalse(e.indian_yatra_pada_allowed("Swati",4,"ushanas"))
+  self.assertTrue(e.indian_yatra_pada_allowed("Swati",4,"main"))
+  self.assertFalse(e.indian_yatra_pada_allowed("Chitra",3,"main"))
+ def test_v11_24_full_5670_residue_domain(self):
+  m=e.audit_yatra_discrete_rules()["v11_24_residue"]
+  self.assertEqual(m["domain_states"],5670)
+  self.assertEqual(m["pattern_counts"],{"all_nonzero":2789,"mod7_only":513,"mod8_only":436,"mod3_only":1404,"mod7_and_mod8":42,"mod7_and_mod3":255,"mod8_and_mod3":231,"all_three_zero":0})
+ def test_v11_25_and_v11_26_full_residue_domains(self):
+  m=e.audit_yatra_discrete_rules()
+  self.assertEqual(m["v11_25_mod7"]["remainder_counts_1_to_7"],{"1":108,"2":108,"3":108,"4":108,"5":108,"6":108,"7":81})
+  self.assertEqual(m["v11_25_mod7"]["mahādala_unfavourable"],189)
+  self.assertEqual(m["v11_25_mod7"]["wandering"],216)
+  self.assertEqual(m["v11_26_himvara_mod9"]["domain_states"],76545)
+  self.assertEqual(set(m["v11_26_himvara_mod9"]["remainder_counts_euclidean_0_to_8"].values()),{8505})
+  self.assertEqual(m["v11_26_himvara_mod9"]["euclidean_remainder_7_favourable"],8505)
+  self.assertEqual(m["v11_26_himvara_mod9"]["one_based_remainder_7_favourable"],8505)
+  self.assertTrue(m["v11_26_himvara_mod9"]["remainder_7_mask_invariant"])
 if __name__=="__main__": unittest.main()
