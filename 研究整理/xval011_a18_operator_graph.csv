@@ -1,0 +1,11 @@
+edge_id,layer,input,output,normal_form,domain,image,fiber,signature,control_or_note
+A18-01,solar_phase,apparent solar longitude lambda_app,k in C24,floor(((lambda_app-315deg) mod360)/15deg),continuous circle,24,variable,"15-degree bins; actual duration 14.7220-15.7309 d in 2026","angle quantizer; not equal-time quantizer"
+A18-02,interleaved_quantizers,k in C24,(J,Q) in C12xC12,"J=-floor(k/2); Q=-floor((k+1)/2)",24,24,1,"24 ordered pairs; Jie and Zhongqi update alternately","24/24 transition checks"
+A18-03,local_apparent_time,UT and longitude and EOT,LAST,"UT_hour + longitude/15 + EOT/60",continuous time,24h,continuous,"EOT range -14.175 to +16.447 min","civil UTC offset is a separate layer"
+A18-04,hour_quantizer,LAST,H in C12,"floor(((LAST+1) mod24)/2)",24h,12,variable,"Zi=[23:00,01:00)","two-hour branch register"
+A18-05,relative_phase,(Q,H),B in C12,"B=Q+3-H mod12",144,12,12,"diagonal C12 kernel; common-mode shift cancels","same quotient form as A17"
+A18-06,physical_product,(k,H),(J,Q,B),"(J,Q,B) recovers (k,H)",288,288,1,"all 288 states observed at seven locations","10-minute sweep; 52,595 samples per cycle"
+A18-07,mean_apparent_control,(lambda_mean,lambda_app),phase labels,"same 15deg thresholds, different event times",continuous,24,variable,"max angular gap 1.9173deg; crossing offset up to 46.6h","8.0844% phase-bin mismatch in 2026 sweep"
+A18-08,day_rollover,(D,H=Zi),day pillar and hour stem,"ZiChu vs ZiZheng day offset",60 day pillars,60,1,"Five Rat hour stem delta +2 mod10","60/60 checks; branch label unchanged"
+A18-09,calendar_day_containment,(Zhongqi instant,new moon instant),lunar month owner,"compare instant interval vs local civil date",event pair,2,2,"2025-08-23 HKT: same civil date, term 9.5449h before conjunction","HKO source cross-check"
+A18-10,timezone_longitude,(UT,longitude,UTC offset),H and civil label,"LAST vs civil time",seven sites,7,site-dependent,"Urumqi: 24/24 term-boundary branch differences","no DST; fixed standard offsets"

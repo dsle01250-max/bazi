@@ -1,0 +1,272 @@
+{
+  "node": "XVAL-011-A18",
+  "status": "PASS",
+  "protocol": "MFP-v1.0",
+  "ephemeris": {
+    "engine": "Swiss Ephemeris",
+    "version": "2.10.03",
+    "backend": "Moshier",
+    "flags": "FLG_MOSEPH|FLG_SPEED",
+    "time_input": "UT; UTC proxy for modern dates"
+  },
+  "solar_year_2026": {
+    "li_chun_start_utc": "2026-02-03T20:02:08",
+    "next_li_chun_utc": "2027-02-04T01:46:18",
+    "same_apparent_longitude_cycle_days": 365.23900559265167,
+    "apparent_15deg_days_min": 14.72202971111983,
+    "apparent_15deg_days_max": 15.730869020335376,
+    "apparent_15deg_days_mean": 15.218291899693819,
+    "mean_15deg_days_min": 15.218424497172236,
+    "mean_15deg_days_max": 15.218424557708204,
+    "mean_15deg_days_mean": 15.218424541099617,
+    "mean_minus_apparent_crossing_hours_min": -46.632982693612576,
+    "mean_minus_apparent_crossing_hours_max": 46.28246343880892,
+    "max_abs_apparent_minus_mean_deg": 1.9172739659425417,
+    "phase_bin_mismatch_samples": 4252,
+    "sample_count_10min": 52595,
+    "phase_bin_mismatch_pct": 8.084418670976328,
+    "EOT_min_minutes": -14.174868807673192,
+    "EOT_max_minutes": 16.447224152360604,
+    "beijing_2h_transitions_per_solar_bin": [
+      178,
+      179,
+      180,
+      182,
+      184,
+      185,
+      186,
+      188,
+      188,
+      189,
+      188,
+      189,
+      187,
+      186,
+      185,
+      183,
+      182,
+      180,
+      179,
+      177,
+      177,
+      177,
+      177,
+      177
+    ],
+    "beijing_2h_transitions_total": 4383
+  },
+  "decadal_1900_2100_sample": {
+    "years": [
+      1900,
+      1910,
+      1920,
+      1930,
+      1940,
+      1950,
+      1960,
+      1970,
+      1980,
+      1990,
+      2000,
+      2010,
+      2020,
+      2030,
+      2040,
+      2050,
+      2060,
+      2070,
+      2080,
+      2090,
+      2100
+    ],
+    "apparent_15deg_days_min": 14.714705251157284,
+    "apparent_15deg_days_max": 15.735307291150093
+  },
+  "physical_state_coverage": {
+    "Beijing": {
+      "observed_k_H_states": 288,
+      "expected": 288,
+      "min_H_per_k": 12,
+      "max_H_per_k": 12
+    },
+    "Urumqi": {
+      "observed_k_H_states": 288,
+      "expected": 288,
+      "min_H_per_k": 12,
+      "max_H_per_k": 12
+    },
+    "Shanghai": {
+      "observed_k_H_states": 288,
+      "expected": 288,
+      "min_H_per_k": 12,
+      "max_H_per_k": 12
+    },
+    "Lhasa": {
+      "observed_k_H_states": 288,
+      "expected": 288,
+      "min_H_per_k": 12,
+      "max_H_per_k": 12
+    },
+    "New_York_standard": {
+      "observed_k_H_states": 288,
+      "expected": 288,
+      "min_H_per_k": 12,
+      "max_H_per_k": 12
+    },
+    "London_standard": {
+      "observed_k_H_states": 288,
+      "expected": 288,
+      "min_H_per_k": 12,
+      "max_H_per_k": 12
+    },
+    "Tokyo_standard": {
+      "observed_k_H_states": 288,
+      "expected": 288,
+      "min_H_per_k": 12,
+      "max_H_per_k": 12
+    }
+  },
+  "operator_code": {
+    "observed_Beijing_k_H_states": 288,
+    "formal_J_B_image": 144,
+    "formal_J_B_fiber_values": [
+      2
+    ],
+    "formal_J_Q_B_image": 288,
+    "observed_J_Q_B_image": 288,
+    "sample_count_per_k_H_min": 168,
+    "sample_count_per_k_H_max": 192
+  },
+  "site_term_summary": {
+    "Beijing": {
+      "longitude_deg": 116.4074,
+      "utc_offset_hours": 8,
+      "apparent_vs_mean_branch_differences": 0,
+      "apparent_vs_civil_branch_differences": 1,
+      "mean_vs_civil_branch_differences": 1,
+      "nearest_term_boundary_minutes": 4.598838155341838,
+      "nearest_term_detail": [
+        23,
+        15.07664730258903,
+        "2027-01-20T07:29:51"
+      ]
+    },
+    "Urumqi": {
+      "longitude_deg": 87.6168,
+      "utc_offset_hours": 8,
+      "apparent_vs_mean_branch_differences": 1,
+      "apparent_vs_civil_branch_differences": 24,
+      "mean_vs_civil_branch_differences": 24,
+      "nearest_term_boundary_minutes": 2.9536072747433195,
+      "nearest_term_detail": [
+        11,
+        0.9507732120876113,
+        "2026-07-22T19:13:05"
+      ]
+    },
+    "Shanghai": {
+      "longitude_deg": 121.4737,
+      "utc_offset_hours": 8,
+      "apparent_vs_mean_branch_differences": 1,
+      "apparent_vs_civil_branch_differences": 1,
+      "mean_vs_civil_branch_differences": 0,
+      "nearest_term_boundary_minutes": 2.1098678920829883,
+      "nearest_term_detail": [
+        21,
+        4.96483553513195,
+        "2026-12-21T20:50:14"
+      ]
+    },
+    "Lhasa": {
+      "longitude_deg": 91.1322,
+      "utc_offset_hours": 8,
+      "apparent_vs_mean_branch_differences": 1,
+      "apparent_vs_civil_branch_differences": 23,
+      "mean_vs_civil_branch_differences": 24,
+      "nearest_term_boundary_minutes": 3.4758678920831443,
+      "nearest_term_detail": [
+        21,
+        2.942068868465281,
+        "2026-12-21T20:50:14"
+      ]
+    },
+    "New_York_standard": {
+      "longitude_deg": -74.006,
+      "utc_offset_hours": -5,
+      "apparent_vs_mean_branch_differences": 4,
+      "apparent_vs_civil_branch_differences": 2,
+      "mean_vs_civil_branch_differences": 2,
+      "nearest_term_boundary_minutes": 2.427206692823276,
+      "nearest_term_detail": [
+        17,
+        4.959546555119613,
+        "2026-10-23T09:37:56"
+      ]
+    },
+    "London_standard": {
+      "longitude_deg": -0.1276,
+      "utc_offset_hours": 0,
+      "apparent_vs_mean_branch_differences": 1,
+      "apparent_vs_civil_branch_differences": 1,
+      "mean_vs_civil_branch_differences": 0,
+      "nearest_term_boundary_minutes": 0.7561656292738661,
+      "nearest_term_detail": [
+        20,
+        3.012602760487897,
+        "2026-12-07T02:52:32"
+      ]
+    },
+    "Tokyo_standard": {
+      "longitude_deg": 139.6917,
+      "utc_offset_hours": 9,
+      "apparent_vs_mean_branch_differences": 3,
+      "apparent_vs_civil_branch_differences": 6,
+      "mean_vs_civil_branch_differences": 7,
+      "nearest_term_boundary_minutes": 1.0919692986248108,
+      "nearest_term_detail": [
+        5,
+        10.981800511689586,
+        "2026-04-20T01:39:07"
+      ]
+    }
+  },
+  "zi_boundary": {
+    "branch_interval": "[23:00,01:00)",
+    "day_policy_difference": "[23:00,00:00)",
+    "five_rat_hour_stem_delta_mod10": 2,
+    "five_rat_tests": 60,
+    "yellow_black_base_delta": "-sigma mod12",
+    "yellow_black_tests": 21600
+  },
+  "leap_month_boundary_2025": {
+    "term": "处暑; apparent longitude 150 degrees",
+    "term_utc": "2025-08-22T20:33:52",
+    "new_moon_utc": "2025-08-23T06:06:34",
+    "new_moon_minus_term_hours": 9.544922836124897,
+    "term_utc_date": "2025-08-22",
+    "new_moon_utc_date": "2025-08-23",
+    "term_hkt_date": "2025-08-23",
+    "new_moon_hkt_date": "2025-08-23",
+    "same_day_utc_offset_hours_range": [
+      3.435432896111113,
+      17.89051006
+    ],
+    "instant_owner": "pre-conjunction lunation",
+    "HKT_civil_day_owner": "new lunar month"
+  },
+  "checks": {
+    "solar_term_boundaries": 24,
+    "J_Q_transition_checks": 24,
+    "site_term_rows": 168,
+    "physical_sites": 7,
+    "five_rat_tests": 60,
+    "yellow_black_tests": 21600
+  },
+  "caveats": [
+    "Apparent longitude is geocentric tropical ecliptic longitude, not lunar month.",
+    "Meeus mean longitude is a comparator, not an attribution to any historical calendar.",
+    "Local apparent solar time requires longitude and EOT; civil timezone is a separate date layer.",
+    "The 10-minute sweep proves state coverage at that resolution, not every second.",
+    "No historical transmission, textual genealogy, or deliberate concealment was tested."
+  ]
+}

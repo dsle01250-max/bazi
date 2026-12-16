@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A17
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; ZHONGQI_24_PHASE_QUANTIZER; LIUREN_DISK_D12_REFLECTION; REAL_EPHEMERIS_OPEN; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL.
+Current node: XVAL-011-A18
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A18_LOCAL_APPARENT_SOLAR_TIME; A18_288_STATE_PHYSICAL_COVERAGE; A18_CIVIL_DAY_LEAP_BOUNDARY; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -96,6 +96,19 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 - P38既有三命通会式命宫、紫微身宫反射、紫微命宫反射恒等式各144/144；通用锚残差定理20,736/20,736。
 - 脚本、指标、算子图：实验/xval011_a17_dual_c12_phase_quantizer.py；研究整理/xval011_a17_metrics.json；研究整理/xval011_a17_operator_graph.csv。理想15°等角格不是星历；真实太阳视黄经、节气时刻、地方视太阳时与子时起点留给A18。
 
+
+## XVAL-011-A18 summary (2026-12-16; MFP-v1.0)
+- Historical transmission, textual genealogy, and chronology remain suspended by user instruction. A18 only replaces the ideal phase model with real apparent solar longitude and local apparent solar time.
+- Swiss Ephemeris 2.10.03 Moshier: 2026 LiChun-to-LiChun apparent-longitude cycle 365.239006 d. Actual 15-degree sectors last 14.722030–15.730869 d; Meeus mean-longitude sectors average 15.2184245 d.
+- Mean-vs-apparent 15-degree crossing offsets range -46.633 to +46.282 h; maximum angular difference 1.917274 degrees; 4,252/52,595 ten-minute samples (8.0844%) fall in different phase bins.
+- EOT spans -14.175 to +16.447 min. At seven fixed-standard-time sites, all 288 (k,H) states are observed; every solar bin visits all 12 branches. Beijing has 4,383 two-hour branch transitions across the cycle, 177–189 per 15-degree solar bin.
+- The formal code (J,Q,B) remains injective on 288 states; (J,B) remains 144 classes with two preimages. This is physical state coverage, not evidence of synchronous clocks.
+- At 2025-08-23, 处暑 is 2025-08-22 20:33:52 UT and new moon is 2025-08-23 06:06:34 UT, 9.5449 h later. Both are 2025-08-23 in HKT; HKO assigns both to lunar month 7 day 1. Instant containment and civil-day containment disagree.
+- In 2026, LiChun starts solar month 1 on Feb 4 while the HKO lunar calendar is still in month 12; lunar month 1 starts Feb 17. M_solar and M_lunar are distinct typed inputs.
+- Zi=[23:00,01:00); ZiChu/ZiZheng day policies differ only during [23:00,00:00). Five-Rat hour stem delta is +2 mod10 (60/60); the frozen yellow-black base delta is -sigma mod12 (21,600/21,600).
+- A18 assets: 实验/xval011_a18_real_solar_quantizer.py; 研究整理/xval011_a18_metrics.json; 研究整理/xval011_a18_term_crossings_beijing.csv; 研究整理/xval011_a18_site_summary.csv; 研究整理/xval011_a18_operator_graph.csv; report 研究整理/XVAL-011-A18_真实太阳黄经与地方视太阳时量化_chatgpt.md.
+- No historical transmission search was run; XVAL-015 remains untouched.
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -114,7 +127,7 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-A18 remains on the mathematical/astronomical track; historical transmission and textual genealogy stay parked. Replace the ideal 24-bin equal-angle phase with real apparent solar longitude λ☉(t), compute actual 24-term crossing times, distinguish mean and apparent solar longitude, and map local apparent solar time into the branch-hour register with an explicit 子初/子正 convention. Then test continuous-to-discrete quantization at Zhongqi, Jie, 子时, leap-month and timezone boundaries. Compare the resulting operators with the A16 D12 reflection family and A17 diagonal quotient. Do not infer historical transmission from any mathematical match.
+A19 remains on the mathematical/astronomical track; historical transmission stays parked. Combine actual new moons, 24 solar terms, lunar month labels including leap months, day sequence D, local apparent solar time H, and ZiChu/ZiZheng day rollover on one continuous time axis. Use 2025 leap-sixth-month and 2026 LiChun-in-lunar-month-12 as boundary controls. Compare M_solar and M_lunar as competing typed inputs to the frozen P38/yellow-black operators. Preserve N_Y/N_M/N_D/N_H as unresolved candidates and apply Five Tiger/Five Rat legality constraints. Extend term/hour near-coincidence scans; do not touch XVAL-015.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -157,3 +170,9 @@ Method: MFP-v1.0
 GitHub: 研究整理/XVAL-011-A17_双C12相对相位与中气24相位量化_chatgpt.md
 Method: MFP-v1.0
 Scope: mathematical only; historical transmission suspended by user instruction.
+
+
+## XVAL-011-A18 durable record
+GitHub: 研究整理/XVAL-011-A18_真实太阳黄经与地方视太阳时量化_chatgpt.md
+Method: MFP-v1.0
+Scope: real ephemeris and mathematical operators only; historical transmission suspended.
