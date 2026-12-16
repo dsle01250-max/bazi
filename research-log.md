@@ -1937,3 +1937,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-3.2-CI-PASS / 2026-12-17] GitHub Actions run 49885069487 对提交 85232d12cfc3a9451a879bbf0c056abdc6489ebc 执行成功：72/72 tests PASS（连续窗口引擎31项、Swiss Moshier适配器8项、既有Yātrā/星历引擎29项、阿拉伯方面算子4项）。UT1 JD输入合同、Moshier返回标志、Tropical/Lahiri日月角距不变量、84°/96°根交叉比较和48小时Tithi窗口均通过。该验收不等于独立星历源差值审计，也不验证古典规则语义。
+
+
+[ChatGPT XVAL-011-A29-EXT-3.2-CI-PASS / 2026-12-17] GitHub Actions run 49885069487 对提交 85232d12cfc3a9451a879bbf0c056abdc6489ebc 执行成功：72/72 tests PASS（连续窗口引擎31项、Swiss Moshier适配器8项、既有Yātrā/星历引擎29项、阿拉伯方面算子4项）。UT1 JD输入合同、Moshier返回标志、Tropical/Lahiri日月角距不变量、84°/96°根交叉比较和48小时Tithi窗口均通过。该验收不等于独立星历源差值审计，也不验证古典规则语义。

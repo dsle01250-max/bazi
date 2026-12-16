@@ -83,3 +83,8 @@
 ## 7. 远端CI验收补记
 
 GitHub Actions run 49885069487 对提交 85232d12cfc3a9451a879bbf0c056abdc6489ebc 执行成功，72/72 tests PASS：连续窗口引擎31项、Swiss Moshier适配器8项、既有Yātrā/星历引擎29项、阿拉伯方面算子4项。该验收确认代码在GitHub Actions的Python 3.12与固定pyswisseph依赖环境中通过；不等于独立星历源比较，也不替代古典原典规则校勘。
+
+
+## 7. 远端CI验收补记
+
+GitHub Actions run 49885069487 对提交 85232d12cfc3a9451a879bbf0c056abdc6489ebc 执行成功，72/72 tests PASS：连续窗口引擎31项、Swiss Moshier适配器8项、既有Yātrā/星历引擎29项、阿拉伯方面算子4项。该验收确认代码在GitHub Actions的Python 3.12与固定pyswisseph依赖环境中通过；不等于独立星历源比较，也不替代古典原典规则校勘。
