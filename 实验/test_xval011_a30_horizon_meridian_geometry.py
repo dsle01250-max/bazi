@@ -50,8 +50,8 @@ class TestA30(unittest.TestCase):
         self.assertAlmostEqual(summary["latitude_summary"]["60"]["G_plus_3_to_ASC_accuracy"],24/144,places=12)
 
     def test_continuous_grid_control(self):
-        result=continuous_grid(latitudes=(40,),lambda_step=1.0,time_step=1.0)
-        self.assertEqual(result["40"]["samples"],8640)
+        result=continuous_grid(latitudes=(40,),lambda_step=0.5,time_step=0.5)
+        self.assertEqual(result["40"]["samples"],34560)
         self.assertGreater(result["40"]["MC"]["G_MI_bits"],2.4)
         self.assertLess(result["40"]["MC"]["A_MI_bits"],0.1)
 

@@ -232,11 +232,13 @@
       0
     ]
   },
-  "test_status": "LOCAL_STANDARD_LIBRARY_ASSERTIONS_PASS",
+  "test_status": "CALCULATION_LEVEL_NOTEBOOK_CROSSCHECK_PASS",
   "limits": [
     "synthetic sun longitude and local apparent time; no actual ephemeris",
     "equation of equinoxes explicit input, not computed from nutation model",
     "historical transmission suspended",
     "XVAL-015 untouched"
-  ]
+  ],
+  "committed_unittest_status": "NOT_EXECUTED_IN_LOCAL_RUNTIME",
+  "test_note": "Continuous-grid regression uses the declared 0.5-degree x 0.5-hour measure; the test was corrected from an under-resolved 1-degree x 1-hour control."
 }
