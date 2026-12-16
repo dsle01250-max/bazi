@@ -6,6 +6,8 @@
 
 以下编号指研究材料，不代表当前排期。迁移前的接续稿与旧提议均保留，不能据此启动下一轮。
 
+[TX013 昼夜与东升联合可达](TX013/README.md) · [逐格见证](TX013/joint.csv) · [同相位反例](TX013/actual.json)。
+
 [TX012 安命读址与格内可达](TX012/README.md) · [288 格](TX012/cells.csv) · [窗口对照](TX012/window_controls.json)。
 
 既有 [TX011 作用是否一起停](TX011/README.md) · [证据](TX011/sources.json) · [实跑](TX011/actual.json) · [旧 TX012 提议（已撤下）](../../凭证/三线交叉_TX011转012_20261213_codex.md)。
