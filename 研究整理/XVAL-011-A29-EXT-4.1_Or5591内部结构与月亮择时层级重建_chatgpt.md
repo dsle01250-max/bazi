@@ -39,13 +39,23 @@ Bāb dhikr sāʿāt al-kawākib，目录说明其内容是七曜各自日时所�
 ### C. 月亮方面层：ff.21v–23r
 目录明确列出五类：tasdīs（六合）、tarbīʿ（刑/四分）、tathlīth（拱/三分）、muqābala（冲）、muqārana（合）。
 
-目录转录的原文：
-- f.22r：月亮与太阳；六合有利于会见君王、开始工作、旅行和手工业。
-- f.22r：刑不利于会见君王和显贵，但适合加固城堡。
-- f.23r：冲有利于宗教辩论、求真、旅行和贸易。
-- f.23r：合有利于旅行、wilāya（权辖/管理/监护，具体义项待上下文复核）、建造教堂和开始事务。
+目录转录的原文与目标天体分层：
+- f.22r明确出现“اتصالات القمر بالشمس”（月亮与太阳的连接）；六合有利于会见君王、开始工作、旅行和手工业。
+- 同一f.22r片段：刑不利于会见君王和显贵，但适合加固城堡。
+- f.23r目录末段：冲有利于宗教辩论、求真、旅行和贸易；合有利于旅行、wilāya（权辖/管理/监护，具体义项待上下文复核）、建造教堂和开始事务。
+- 重要限制：目录摘录没有为f.23r末两项明确标出目标天体。f.23r下半页先前初读的“عطارد/水星”仍未核字，因此“冲/合”目标暂记为UNKNOWN_TARGET，Mercury仅是待核候选；不能直接并入f.22r的Moon-Sun规则。
 
-这是“方面类型 × 行动类别”的稀疏矩阵，不是单一全局吉凶表。未被目录摘录的方面/行动组合必须标为UNKNOWN，不得自动补成不利或有利。目录没有提供orb、应用/分离或精确时刻容差。
+目前可登记的稀疏矩阵：
+| Aspect | Target | Action | Valence | Evidence |
+|---|---|---|---|---|
+| Sextile | Sun | meeting rulers; beginning work; travel; craft | PRAISED | f.22r, catalog transcription |
+| Square | Sun | meeting rulers/grandees | DISLIKED | f.22r, catalog transcription |
+| Square | Sun | fortification | SUITABLE_FOR_SPECIFIC_ACTION | f.22r, catalog transcription |
+| Opposition | UNKNOWN_TARGET (Mercury? pending image check) | religious debate; seeking truth; travel; trade | PRAISED | f.23r, catalog ending excerpt |
+| Conjunction | UNKNOWN_TARGET (Mercury? pending image check) | travel; wilāya; church building; beginnings | PRAISED | f.23r, catalog ending excerpt |
+| Trine | UNKNOWN_TARGET | action not present in catalog excerpt | UNKNOWN_NOT_EXCERPTED | five-class list only |
+
+这是“方面类型 × 目标天体 × 行动类别”的稀疏矩阵，不是单一全局吉凶表。未被目录摘录的组合必须标为UNKNOWN，不得自动补成不利或有利。目录没有提供orb、应用/分离或精确时刻容差。
 
 ### D. 行星混合层：ff.50v–56v
 ff.50v–68r的第一组篇章标题为行星在任意宫中彼此的连接/混合。目录进一步分出：
@@ -72,7 +82,7 @@ ff.50v–68r的第一组篇章标题为行星在任意宫中彼此的连接/混�
 1. ff.21v–23r：月亮对行星与太阳的方面篇章；
 2. ff.56r–56v：另一篇“月亮与水星的混合”专节。
 
-因此，先前对f.23r下半页的“عطارد/水星”初读必须继续保持UNRESOLVED，不能把它直接当成ff.56r–56v的标题或规则。需要回到f.23r原影核对字形、行界、标题层级及其是否属于该篇章的末尾/下一段。两处材料必须分别建档。
+因此，先前对f.23r下半页的“عطارد/水星”初读必须继续保持UNRESOLVED。它可能决定f.23r末尾冲/合规则的目标天体，但目录转录没有提供该目标，不能将其确认为Mercury；也不能把它直接当成ff.56r–56v的标题或规则。需要回到f.23r原影核对字形、行界、标题层级及其是否属于该篇章的末尾/下一段。两处材料必须分别建档。
 
 ## 5. 新的源结构图
 
