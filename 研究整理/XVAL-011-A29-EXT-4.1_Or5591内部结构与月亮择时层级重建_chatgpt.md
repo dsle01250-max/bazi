@@ -25,10 +25,10 @@ Or 5591不是一部单一作者、单一算法的完整著作，而是一部214�
 ## 3. 五个不可合并的月亮输入层
 
 ### A. 月宿层：ff.3r–18r
-篇名为“包含月亮二十八宿，以及其中择时和行动”的文本，目录将其归入伊斯兰化的伪亚里士多德—赫尔墨斯文献类型。开篇f.3v称月宿共二十八宿，首宿为al-Sharṭayn，并给出“白羊座12°09′20″”这一位置读数。
+篇名为“包含月亮二十八宿，以及其中择时和行动”的文本，目录将其归入伊斯兰化的伪亚里士多德—赫尔墨斯文献类型。开篇f.3v称月宿共二十八宿，首宿为al-Sharṭayn。当前工作读数为白羊座12°09′20″，但QDL机器转录的分钟词显示为“نا”，尚未由高分辨率原影核字；因此09′仅为暂定读数。
 
 严格限制：
-- 目前只能把12°09′20″登记为目录转录的首宿位置锚点。
+- 目前只能把12°09′20″登记为暂定位置锚点；QDL机器转录为“اثنا عشر درجة نا دقيقة وعشرين ثانية من الحمل”，其中分钟数仍待原影核字。
 - 尚未确认该数字表示宿首、宿中、宿星坐标还是某种历元下的黄经。
 - 不得据单一锚点断言28宿等分或不等分；必须逐宿提取全表并验证。
 - “亚里士多德”是篇名/归属传统的一部分；目录明确将其归为pseudo-Aristotelian Hermetica，不把它当作亚里士多德本人著作。
@@ -105,6 +105,7 @@ Or 5591内部至少支持以下并列输入层：
 
 - QDL Or 5591整部抄本目录及23项内容：https://www.qdl.qa/en/archive/81055/vdc_100099023112.0x000001
 - Lunar mansions/elections，ff.3r–18r：https://www.qdl.qa/en/archive/81055/vdc_100144149585.0x000001
+f.3v folio item / QDL OCR transcript：https://www.qdl.qa/العربية/archive/81055/vdc_100151225647.0x000026
 - Moon aspects，ff.21v–23r：https://www.qdl.qa/en/archive/81055/vdc_100144149585.0x000004
 - Planetary mixtures与Moon-in-sign elections，ff.50v–68r：https://www.qdl.qa/archive/81055/vdc_100144149585.0x000006
 - f.56r图像：https://www.qdl.qa/en/archive/81055/vdc_100151225647.0x000079
@@ -112,3 +113,8 @@ Or 5591内部至少支持以下并列输入层：
 - f.62r图像：https://www.qdl.qa/en/archive/81055/vdc_100151225647.0x000085
 
 结论等级：MANUSCRIPT_STRUCTURE_CONFIRMED；FOLIO_FUNCTIONS_CATALOG_CONFIRMED；FULL_RULE_TRANSCRIPTION_PENDING；AUTHORSHIP_AND_TRANSMISSION_NOT_INFERRED。
+
+
+## 8. f.3v数字读数的校勘保留
+
+QDL对f.3v的机器转录为：“اثنا عشر درجة نا دقيقة وعشرين ثانية من الحمل”。因此，当前项目中沿用的12°09′20″是工作读数，分钟数09尚未通过高分辨率原影独立确认。暂不把该数字写入固定边界表；先保留原始阿拉伯转录、候选读数与核字状态。该数字也尚未被判定为宿首、宿中或恒星位置。
