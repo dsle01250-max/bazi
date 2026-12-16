@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "paper_rate_deg_per_hour": 15.21875,
+  "standard_sidereal_rate_deg_per_hour": 15.041066666666666,
+  "rate_difference_deg_per_hour": 0.1776833333333343,
+  "difference_after_14h_deg": 2.4875666666666802,
+  "paper_implied_360deg_rotation_period_hours": 23.655030800821354,
+  "sidereal_day_hours": 23.934472732430326,
+  "period_difference_minutes": 16.766515896538294,
+  "ptolemy_rising_method_requirements": [
+    "terrestrial latitude",
+    "date-specific seasonal-hour length",
+    "hours counted from sunrise by day or sunset by night",
+    "solar degree as daytime starting point or antipodal solar degree at night",
+    "latitude-specific rising-time tables and inverse lookup"
+  ],
+  "method_mismatch": "C002 paper's 06:00 sunrise + 14h + fixed 365.25/24 degree/hour linear sweep does not implement the cited Ptolemaic rising-time-table procedure.",
+  "historical_ascendant_status": "NOT_VERIFIED; C002 birthplace and exact time basis unknown."
+}
