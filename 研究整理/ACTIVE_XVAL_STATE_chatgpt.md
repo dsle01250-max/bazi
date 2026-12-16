@@ -433,3 +433,14 @@ Five aspect classes map to eight oriented angular roots: conjunction 0; sextile 
 
 ## XVAL-011-A29-EXT-4 CI PASS｜2026-12-16
 GitHub Actions run 49780197010 tested commit 4ef1a827eb855dd4398ecba7e1ae2a1f95ecce9d. Result SUCCESS; combined 33/33 regression tests PASS (29 Yatra/ephemeris + 4 Arabic aspect-operator tests). Arabic aspect audit verified 5 classes, 8 oriented roots, and orb sensitivity on a 3,600-state circle. Source-specific orb and applying/separating semantics remain OPEN. Historical transmission paused; XVAL-015 untouched.
+
+
+## XVAL-011-A29-EXT-3｜连续时间择时窗口数学引擎（2026-12-17）
+- 报告：研究整理/XVAL-011-A29-EXT-3_连续时间择时窗口数学引擎_chatgpt.md
+- 引擎：实验/xval011_a29_ext3_time_window_engine.py
+- 测试：实验/test_xval011_a29_ext3_time_window_engine.py
+- GitHub提交：8e23a25c9a8e855e04fd839484c0fd6c6eac2759
+- 实现：二分求根、符号变化扫描、区间合并/交集/差集、多约束可行窗、跨体系窗口时长指标。
+- 状态：ENGINE_SCAFFOLD_IMPLEMENTED；真实星历未连接；本轮未取得目标环境测试执行记录，不标记PASS。
+- 数学限制：符号扫描不能保证发现偶重根/切触根；角度展开、UT1/TT/UTC、坐标系和地点定义必须由适配层明确处理。
+- A29-EXT-2和A30顺序主线不变；历史传承暂停；XVAL-015未触碰。
