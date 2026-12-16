@@ -1,0 +1,13 @@
+edge,typed_input,typed_output,normal_form,domain,image,fiber,note
+A24-01,(Y,D):C60^2,(Y+D,Y-D):C60^2,A15 matrix A,3600,1800,2,kernel diagonal half-cycle (30,30)
+A24-02,i:C60,R_C(i):C60,11*i+t_C mod60; t_C=(C mod12,0 mod5),60,60,1,phase-preserving CRT lift of A16 reflection
+A24-03,(R,H):C60^2,q60:C60,R-H mod60,3600,60,60,intrinsic A17 diagonal quotient
+A24-04,C60^2,P1:C60^2,(R-H,0),3600,60,60,chosen idempotent section; semigroup counts section-dependent
+A24-05,C60^2,P0:C60^2,(0,H-R),3600,60,60,opposite idempotent section
+A24-06,i:C60,r:C15_49,floor(i/2) mod15,60,15,4,set quotient, not group quotient
+A24-07,(r,epsilon,eta),i:C60,2*r+epsilon+30*eta,60,60,1,set-theoretic reconstruction
+A24-08,i:C60,i mod15:C15_CRT,2*r+epsilon mod15,60,15,4,canonical group quotient; differs from 49 slot
+A24-09,(r,epsilon),slot(R_C(i)):C15_49,11*r+floor((t_C+11*epsilon)/2) mod15,30,30,1,phase-preserving lift; eta drops out
+A24-10,(rY,rD,epsilonY,epsilonD),slot(Y-D):C15_49,rY-rD-1[epsilonY=0,epsilonD=1] mod15,900,225,4,etaY and etaD do not affect slot quotient
+A24-11,(Y,D):C15_CRT^2,A15(Y,D):C15_CRT^2,A matrix mod15,225,225,1,automorphism order8
+A24-12,(Y,D):C60^2,A^8(Y,D):C60^2,16*(Y,D) mod60,3600,225,16,idempotent CRT projector onto C15^2

@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A23
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A24
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; A24_A16_C60_PHASE_PRESERVING_LIFT; A24_A17_TYPED_QUOTIENT; A24_A15_A16_AFFINE_SEMIGROUP; A24_49_SLOT_EPSILON_ETA_SPLIT; A24_QUOTIENT_SECTION_SENSITIVITY; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -166,6 +166,19 @@ Assets: 研究整理/XVAL-011-A22_C60的CRT分解五虎五鼠相位传递与纳�
 - No new ephemeris or semantic search; historical transmission remains suspended; XVAL-015 untouched. Local stdlib enumeration PASS; remote CI_NOT_RUN.
 Assets: 研究整理/XVAL-011-A23_C5类型统一与A15矩阵CRT提升_chatgpt.md; 实验/xval011_a23_c5_type_matrix_lift.py; 研究整理/xval011_a23_metrics.json; 研究整理/xval011_a23_c60_49_bridge.csv; 研究整理/xval011_a23_matrix_crt_fibers.csv; 研究整理/xval011_a23_typed_operator_graph.csv; 研究整理/xval011_a23_source_recode.csv.
 
+
+## XVAL-011-A24 summary (2026-12-16; MFP-v1.0)
+- A16 C12 reflection lifted to C60 by the explicit identity-C5-phase contract R_C(i)=11i+t_C mod60, t_C≡C mod12 and 0 mod5. This lift is not unique; a second valid involution negates C5 and changes the 49-slot descent.
+- A17 relative quotient q_n(R,H)=R-H has diagonal kernel Δ_n: C60² 3600→60 (fiber60); C15_CRT² 225→15 (fiber15). q is not an endomorphism; P1=(R-H,0) and P0=(0,H-R) are two different idempotent sections.
+- A15 kernel {(0,0),(30,30)} is contained in Δ60, so A17 q does not resolve the half-cycle ambiguity. q is already A's second output coordinate. (A,etaY) restores 3600 states; (q,etaY) only 120.
+- 49 pair slot r=floor(i/2) mod15 has set decomposition i=2r+epsilon+30eta. The genuine C15_CRT coordinate is i mod15=2r+epsilon; r alone is not the C15 group coordinate.
+- Under the phase-preserving A16 lift, the 49-slot reflection depends on epsilon and not eta; one epsilon bit is minimal. The A17 quotient slot shadow is rY-rD-chi, chi=1[epsilonY=0 and epsilonD=1]; etaY/etaD disappear.
+- A8=16I mod60 is the idempotent CRT projector killing C4 and retaining C15; image225, kernel16. A on C15 has order8 and orbit histogram 1:1, 4:2, 8:27.
+- A15+A16 base affine semigroups: C60²=13,248; C15_CRT²=576. Adding P1 gives 43,920/2,025; adding P0 gives 41,472/1,872. Thus the generated endomorphism-semigroup size depends on the A17 quotient section; only q and its diagonal kernel are intrinsic.
+- P1 full-generator SCCs: C60² has 3 components of 1,152 and 1 of 144; C15² has 3 of 72 and 1 of 9. These are the zero and three nonzero A mod5 phase orbits.
+- Local Python stdlib enumeration PASS; no new ephemeris, semantic search, or historical-transmission work; XVAL-015 untouched; remote CI_NOT_RUN.
+Assets: 研究整理/XVAL-011-A24_A15-A16-A17在C60-C15的类型提升与算子半群_chatgpt.md; 实验/xval011_a24_lift_semigroup.py; 研究整理/xval011_a24_metrics.json; 研究整理/xval011_a24_semigroup_rank_histogram.csv; 研究整理/xval011_a24_49_slot_lifts.csv; 研究整理/xval011_a24_operator_graph.csv.
+
 ## Suspended historical/source questions (not active during the math-only track)
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -184,7 +197,7 @@ Assets: 研究整理/XVAL-011-A23_C5类型统一与A15矩阵CRT提升_chatgpt.md
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-A24: lift the A16 reflection family and A17 relative-phase quotient onto C60/C15 typed coordinates; compute the generated endomorphism semigroup, joint kernels, orbit structure, and minimal sufficient readouts with the A23 half-cycle selector retained. Keep C5 types explicit; historical work remains suspended; XVAL-015 untouched.
+A25: classify every affine involution on C5 that can complete the A16 C12 reflection to a C60 lift; compute its induced 49-slot map, minimum selector bits, and commutators with A15/A17. Compare semigroup ranks and SCCs across all lift classes. Keep historical work suspended and XVAL-015 untouched.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -245,3 +258,9 @@ Assets: A19 Python engine, metrics JSON, event boundary matrix, 92-day timeline,
 GitHub: 研究整理/XVAL-011-A20_MH完整可辨识性与纳音候选分离_chatgpt.md
 Method: MFP-v1.0
 Scope: full M/H identifiability, A12/P38 coordinate audit, A15/A16 residual-kernel separators, four NaYin-source collision audit; historical transmission suspended.
+
+
+## XVAL-011-A24 durable record
+GitHub: 研究整理/XVAL-011-A24_A15-A16-A17在C60-C15的类型提升与算子半群_chatgpt.md
+Method: MFP-v1.0
+Scope: typed C60/C15 lifts, quotient-section sensitivity, 49-slot epsilon/eta split, affine semigroups and SCCs; historical transmission suspended.

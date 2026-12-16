@@ -1,0 +1,250 @@
+{
+  "node": "XVAL-011-A24",
+  "status": "PASS",
+  "protocol": "MFP-v1.0",
+  "scope": "finite typed affine algebra; no ephemeris, semantic search, or historical-transmission claim",
+  "lift_contract": {
+    "C60_CRT": "C60 ~= C12_branch x C5_stem",
+    "A16_phase_preserving_lift": "R_C(i)=11*i+t_C mod60; t_C mod12=C, t_C mod5=0",
+    "A16_lift_is_not_unique": "The C12 reflection alone does not determine the C5 action.",
+    "t_C": [
+      0,
+      25,
+      50,
+      15,
+      40,
+      5,
+      30,
+      55,
+      20,
+      45,
+      10,
+      35
+    ],
+    "C15_CRT": "C15 ~= C3_branch x C5_stem; this is i mod15, not the 49 pair slot",
+    "A17_quotient": "q_n(R,H)=R-H mod n; kernel diagonal Delta_n",
+    "A17_sections": {
+      "P1": "(R-H,0)",
+      "P0": "(0,H-R)"
+    },
+    "A15": "A=[[1,1],[1,-1]]"
+  },
+  "A16_reflection": {
+    "single_C12_group": "D12",
+    "single_C12_group_order": 24,
+    "pair_C60_reflection_group_order": 576,
+    "pair_C15_reflection_group_order": 36,
+    "C60_reflection_orbits": "25 orbits of 144; each labelled by (Y mod5,D mod5)",
+    "phase_preserved_checks": 720,
+    "slot_outputs_per_r_per_C": 2,
+    "slot_formula": "slot(R_C(i))=11*r+floor((t_C+11*epsilon)/2) mod15; i=2*r+epsilon+30*eta",
+    "minimum_extra_bit_for_49_slot_reflection": "epsilon=i mod2; eta is irrelevant",
+    "alternate_full_negation_lift_slot_fibers": {
+      "1": 90,
+      "2": 90
+    },
+    "lift_sensitivity": "phase-preserving lift is 2-valued for every C; full-negation C5 lift is 1-valued for odd C and 2-valued for even C"
+  },
+  "A17_relative_quotient": {
+    "C60": {
+      "domain": 3600,
+      "image": 60,
+      "fiber": 60,
+      "kernel_size": 60
+    },
+    "C15_CRT": {
+      "domain": 225,
+      "image": 15,
+      "fiber": 15,
+      "kernel_size": 15
+    },
+    "49_slot_formula": "slot(Y-D)=rY-rD-chi mod15; chi=1[epsilonY=0 and epsilonD=1]",
+    "49_slot_output_set": "{rY-rD, rY-rD-1} mod15",
+    "slot_pair_count": 225,
+    "checks": 3600,
+    "minimum_extra_bit": "chi; etaY and etaD are irrelevant"
+  },
+  "49_slot_coordinates": {
+    "set_decomposition": "i=2*r+epsilon+30*eta; r in C15, epsilon,eta in C2",
+    "fiber": 4,
+    "slot_plus_epsilon_states": 30,
+    "slot_plus_eta_states": 30,
+    "slot_plus_epsilon_plus_eta_states": 60,
+    "C15_CRT_coordinate": "i mod15=2*r+epsilon mod15",
+    "warning": "C15_49_pair_slot is not C15_CRT and is not a group homomorphism"
+  },
+  "joint_observability": {
+    "ker_A_C60": [
+      [
+        0,
+        0
+      ],
+      [
+        30,
+        30
+      ]
+    ],
+    "ker_q_C60": "Delta_60",
+    "ker_A_intersect_ker_q_C60": [
+      [
+        0,
+        0
+      ],
+      [
+        30,
+        30
+      ]
+    ],
+    "A_image": 1800,
+    "(A,q)_image": 1800,
+    "(A,etaY)_image": 3600,
+    "(q,etaY)_image": 120,
+    "minimum_extra_bits_for_A": 1,
+    "ker_A_C15": [
+      [
+        0,
+        0
+      ]
+    ],
+    "A_C15_bijective": true,
+    "ker_A_intersect_ker_q_C15": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "A8_stable_projector": {
+    "A8": "16*I mod60",
+    "idempotent": true,
+    "mod4": 0,
+    "mod15": 1,
+    "image_C60_pair": 225,
+    "kernel_size": 16,
+    "stable_image_isomorphic_to_C15_pair": true,
+    "A_C15_order": 8,
+    "A_C15_orbit_histogram": {
+      "1": 1,
+      "4": 2,
+      "8": 27
+    },
+    "commutes_with_P1": true
+  },
+  "affine_semigroups": {
+    "A15_A16_without_quotient_section": {
+      "C60_pair": {
+        "size": 13248,
+        "unit_group_order": 576,
+        "image_histogram": {
+          "225": 9216,
+          "450": 1152,
+          "900": 1152,
+          "1800": 1152,
+          "3600": 576
+        },
+        "idempotents_by_image": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      "C15_CRT_pair": {
+        "size": 576,
+        "unit_group_order": 576,
+        "image_histogram": {
+          "225": 576
+        },
+        "idempotents_by_image": {
+          "225": 1
+        }
+      }
+    },
+    "P1_section": {
+      "C60_pair": {
+        "size": 43920,
+        "unit_group_order": 576,
+        "image_histogram": {
+          "1": 144,
+          "3": 4608,
+          "6": 1728,
+          "15": 18432,
+          "30": 4032,
+          "60": 1728,
+          "225": 9216,
+          "450": 1152,
+          "900": 1152,
+          "1800": 1152,
+          "3600": 576
+        },
+        "idempotents_by_image": {
+          "1": 144,
+          "3": 576,
+          "15": 384,
+          "60": 24,
+          "225": 16,
+          "3600": 1
+        },
+        "SCC_histogram": {
+          "144": 1,
+          "1152": 3
+        }
+      },
+      "C15_CRT_pair": {
+        "size": 2025,
+        "unit_group_order": 576,
+        "image_histogram": {
+          "1": 9,
+          "3": 288,
+          "15": 1152,
+          "225": 576
+        },
+        "idempotents_by_image": {
+          "1": 9,
+          "3": 36,
+          "15": 24,
+          "225": 1
+        },
+        "SCC_histogram": {
+          "9": 1,
+          "72": 3
+        }
+      }
+    },
+    "P0_section": {
+      "C60_pair": {
+        "size": 41472,
+        "unit_group_order": 576,
+        "image_histogram": {
+          "5": 2304,
+          "15": 18432,
+          "30": 5760,
+          "60": 1728,
+          "225": 9216,
+          "450": 1152,
+          "900": 1152,
+          "1800": 1152,
+          "3600": 576
+        }
+      },
+      "C15_CRT_pair": {
+        "size": 1872,
+        "unit_group_order": 576,
+        "image_histogram": {
+          "5": 144,
+          "15": 1152,
+          "225": 576
+        }
+      }
+    }
+  },
+  "quotient_section_caveat": "The intrinsic A17 object is q:C_n^2->C_n, not an endomorphism. Semigroup cardinality depends on the chosen idempotent section: P1 gives C60/C15 sizes 43920/2025; P0 gives 41472/1872.",
+  "phase_SCC_interpretation": "The four SCCs are exactly the A mod5 phase orbits: one zero orbit and three nonzero 8-cycles. C60 multiplies by |C12^2|=144; C15 multiplies by |C3^2|=9.",
+  "evidence": {
+    "finite_algebra": "PASS",
+    "enumeration": "PASS",
+    "real_ephemeris": "NOT_RUN",
+    "semantic_search": "NOT_RUN",
+    "historical_transmission": "NOT_TESTED_BY_DESIGN",
+    "XVAL_015": "UNTOUCHED",
+    "remote_CI": "NOT_RUN"
+  }
+}
