@@ -1,0 +1,171 @@
+{
+  "schema_version": "XVAL-011-A28-INPUT-CONTRACT-1.0",
+  "time": {
+    "required_fields": [
+      "original_time_expression",
+      "calendar_id",
+      "local_time_convention",
+      "time_scale",
+      "julian_day_with_scale",
+      "uncertainty_seconds",
+      "historical_reconstruction_model"
+    ],
+    "scales": [
+      "TAI",
+      "UTC",
+      "UT1",
+      "TT",
+      "TDB"
+    ],
+    "relations": [
+      "TT=TAI+32.184s",
+      "DUT1=UT1-UTC",
+      "DeltaT=TT-UT1"
+    ],
+    "rules": [
+      "JD must always carry its time-scale tag.",
+      "Use UT1 for Earth-rotation/sidereal-angle calculations.",
+      "Use TT/TDB as required by the ephemeris engine.",
+      "UTC is a civil label, not a substitute for UT1 or TT.",
+      "Historical dates without a modern UTC basis remain interval/model-valued; do not fabricate exact UTC."
+    ],
+    "historical_policy": "Store the source's local-time expression, candidate conversion, ΔT model, uncertainty and alternative readings."
+  },
+  "site": {
+    "required_fields": [
+      "latitude_deg",
+      "longitude_deg_east_positive",
+      "elevation_m",
+      "geodetic_datum",
+      "horizon_model",
+      "timezone_id",
+      "timezone_database_version",
+      "historical_timezone_evidence",
+      "local_day_boundary"
+    ],
+    "rules": [
+      "Geocentric and topocentric positions are distinct types.",
+      "Horizon events depend on site, elevation, refraction convention and horizon obstruction."
+    ]
+  },
+  "ephemeris": {
+    "required_fields": [
+      "body_id",
+      "observer_center",
+      "coordinate_frame",
+      "reference_epoch",
+      "ecliptic_or_equatorial",
+      "mean_or_apparent",
+      "longitude_deg",
+      "latitude_deg",
+      "distance_if_used",
+      "speed",
+      "ephemeris_engine",
+      "engine_version",
+      "correction_flags"
+    ],
+    "frames": [
+      "ecliptic",
+      "equatorial",
+      "horizontal"
+    ],
+    "centers": [
+      "geocentric",
+      "topocentric",
+      "heliocentric"
+    ],
+    "rules": [
+      "Never compare angles without matching or explicitly transforming frames, origins, epochs and centers.",
+      "Sidereal longitude must name the ayanamsa or star anchor.",
+      "Equatorial mansion boundaries require equatorial coordinates or a documented transform."
+    ]
+  },
+  "calendar": {
+    "required_fields": [
+      "calendar_id",
+      "epoch",
+      "year_start_rule",
+      "month_start_rule",
+      "intercalation_rule",
+      "day_boundary_rule",
+      "weekday_origin",
+      "source_version"
+    ],
+    "day_boundary_alternatives": [
+      "midnight",
+      "sunset",
+      "sunrise",
+      "noon",
+      "local_mean_solar_midnight",
+      "source_defined"
+    ],
+    "rules": [
+      "Calendar labels are derived outputs, not raw physical inputs.",
+      "Observed and tabular month starts are separate algorithms."
+    ]
+  },
+  "quantizer": {
+    "required_fields": [
+      "quantizer_id",
+      "domain_coordinate",
+      "origin",
+      "orientation",
+      "equal_or_unequal",
+      "boundary_list_or_width",
+      "endpoint_convention",
+      "index_to_label_table",
+      "source_version"
+    ],
+    "rules": [
+      "Keep continuous angle/time and discrete label in separate fields.",
+      "Do not replace source-defined unequal boundaries with an equal-N approximation."
+    ]
+  },
+  "electional": {
+    "required_fields": [
+      "activity_class",
+      "candidate_window",
+      "candidate_generation_rule",
+      "hard_predicates",
+      "soft_predicates",
+      "priority_policy",
+      "veto_rules",
+      "selected_interval_set",
+      "ordered_rule_trace",
+      "source_version"
+    ],
+    "priority_policy_types": [
+      "lexicographic",
+      "ordered_filters",
+      "weighted_score",
+      "partial_order",
+      "veto_then_rank",
+      "source_defined_other"
+    ],
+    "rules": [
+      "Do not assume all systems use a scalar score.",
+      "Preserve all feasible windows and source rule traces, not just one chosen time."
+    ]
+  },
+  "provenance": {
+    "required_fields": [
+      "source_id",
+      "author_or_compiler",
+      "region",
+      "period",
+      "edition_or_manuscript",
+      "page_or_section",
+      "image_or_transcription_status",
+      "transcription_version",
+      "evidence_status"
+    ],
+    "evidence_status": [
+      "SOURCE_IMAGE_VERIFIED",
+      "SOURCE_STATED",
+      "TRANSCRIBED_UNVERIFIED",
+      "SECONDARY_ONLY",
+      "HYPOTHESIS",
+      "OPEN"
+    ]
+  }
+}

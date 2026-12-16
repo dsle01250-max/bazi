@@ -1,0 +1,157 @@
+{
+  "schema_version": "XVAL-011-A28-SEMANTIC-KEY-1.0",
+  "node": "XVAL-011-A28",
+  "status": "CANDIDATE_MAPPING_ONLY; SOURCE_VERIFICATION_OPEN",
+  "mappings": [
+    {
+      "blind_id": "A28-X01",
+      "candidate_semantics": [
+        "物理时刻与历史时间尺度",
+        "UTC/UT1/TT/TDB/JD"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-X02",
+      "candidate_semantics": [
+        "出生/择时地点",
+        "地理坐标与地平线"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-X03",
+      "candidate_semantics": [
+        "太阳、月亮、行星或恒星的角坐标"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-X04",
+      "candidate_semantics": [
+        "日月角差",
+        "lunar elongation",
+        "tithi/karana所依赖的角差",
+        "行星相位差"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-X05",
+      "candidate_semantics": [
+        "日月角和",
+        "yoga所依赖的角和候选"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-Q12",
+      "candidate_semantics": [
+        "12回归黄道分区",
+        "12恒星黄道rashi",
+        "中国12节月界分区（起点另设）"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-Q24",
+      "candidate_semantics": [
+        "24节气太阳黄经分区"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-Q27",
+      "candidate_semantics": [
+        "27等宽nakshatra分区原型"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-Q28",
+      "candidate_semantics": [
+        "28等宽月宿数学原型；不得直接代替真实Manazil或中国二十八宿边界"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-Q30",
+      "candidate_semantics": [
+        "30个tithi角区间"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-Q36",
+      "candidate_semantics": [
+        "36个等宽decan分区原型"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-Q60",
+      "candidate_semantics": [
+        "60个karana半tithi角区间索引"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-QVAR",
+      "candidate_semantics": [
+        "阿拉伯Manazil al-Qamar",
+        "中国二十八宿/宿度",
+        "印度含Abhijit等非标准27/28方案"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-TDAY",
+      "candidate_semantics": [
+        "行星时/不等时",
+        "日出至日落和日落至次日日出分段"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-TLOCAL",
+      "candidate_semantics": [
+        "地方平太阳时",
+        "地方视太阳时"
+      ],
+      "source_status": "PARTIAL_PRIOR_A18"
+    },
+    {
+      "blind_id": "A28-TSID",
+      "candidate_semantics": [
+        "地方恒星时",
+        "上升点/Lagna/命宫/宫位几何"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-DBOUND",
+      "candidate_semantics": [
+        "午夜、日落、日出、正午、子初、子正等日界"
+      ],
+      "source_status": "OPEN"
+    },
+    {
+      "blind_id": "A28-CYCLE",
+      "candidate_semantics": [
+        "六十干支合法状态编码"
+      ],
+      "source_status": "PRIOR_A27_MATH_AUDIT"
+    },
+    {
+      "blind_id": "A28-SELECT",
+      "candidate_semantics": [
+        "Greek Katarchic",
+        "Arabic Ikhtiyarat",
+        "Indian Muhurta",
+        "Chinese Ze Ri/Tongshu"
+      ],
+      "source_status": "OPEN"
+    }
+  ],
+  "caution": "This key restores candidate meanings after the anonymous prototype sweep. It is not evidence that every listed source uses the same formula or partition."
+}

@@ -1,0 +1,190 @@
+{
+  "node": "XVAL-011-A28",
+  "date": "2026-12-16",
+  "method": "MFP-v2.1",
+  "status": "EXHAUSTIVE_WITHIN_DECLARED_FINITE_OFFSET_ORIENTATION_GRAMMAR",
+  "partition_sizes": [
+    12,
+    24,
+    27,
+    28,
+    30,
+    36,
+    60
+  ],
+  "distinct_pairs": 21,
+  "offset_orientation_configurations": 17016,
+  "result": "Each pair has exactly two incidence-signature classes in the declared sweep: boundary-aligned and generic-offset.",
+  "selected_results": {
+    "12x24_aligned": {
+      "cells": 24,
+      "components": 12,
+      "degree_A": {
+        "2": 12
+      },
+      "degree_B": {
+        "1": 24
+      }
+    },
+    "12x24_generic": {
+      "cells": 36,
+      "components": 1,
+      "degree_A": {
+        "3": 12
+      },
+      "degree_B": {
+        "1": 12,
+        "2": 12
+      }
+    },
+    "27x28_aligned": {
+      "cells": 54,
+      "components": 1,
+      "degree_A": {
+        "2": 27
+      },
+      "degree_B": {
+        "1": 2,
+        "2": 26
+      }
+    },
+    "27x28_generic": {
+      "cells": 55,
+      "components": 1,
+      "degree_A": {
+        "2": 26,
+        "3": 1
+      },
+      "degree_B": {
+        "1": 1,
+        "2": 27
+      }
+    },
+    "30x60_aligned": {
+      "cells": 60,
+      "components": 30,
+      "degree_A": {
+        "2": 30
+      },
+      "degree_B": {
+        "1": 60
+      }
+    },
+    "30x60_generic": {
+      "cells": 90,
+      "components": 1,
+      "degree_A": {
+        "3": 30
+      },
+      "degree_B": {
+        "1": 30,
+        "2": 30
+      }
+    },
+    "tropical_12_vs_chinese_12_jie": {
+      "cells": 24,
+      "components": 1,
+      "degree_A": {
+        "2": 12
+      },
+      "degree_B": {
+        "2": 12
+      },
+      "offset_deg": 315,
+      "relative_mod30_deg": 15
+    },
+    "tropical_12_vs_24_solar_terms": {
+      "cells": 24,
+      "components": 12,
+      "degree_A": {
+        "2": 12
+      },
+      "degree_B": {
+        "1": 24
+      },
+      "relation": "two 15-degree term cells per 30-degree sector"
+    }
+  },
+  "phase_sum_difference": {
+    "grid_modulus": 360,
+    "domain_size": 129600,
+    "image_size": 64800,
+    "kernel": [
+      [
+        0,
+        0
+      ],
+      [
+        180,
+        180
+      ]
+    ],
+    "fiber_histogram": {
+      "2": 64800
+    },
+    "matrix": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "determinant": 2,
+    "continuous_torus_degree": 2
+  },
+  "common_origin_shift": {
+    "tested_grid_modulus": 12,
+    "exhaustive_checks": 1728,
+    "difference_invariant": true,
+    "sum_shift": "-2a mod n"
+  },
+  "tithi_karana": {
+    "tithi_bins": 30,
+    "karana_half_tithi_bins": 60,
+    "tithi_index": "floor(karana_index/2)",
+    "fibers": {
+      "2": 30
+    },
+    "relation": "same-origin interval refinement; not a group homomorphism"
+  },
+  "equal_sector_widths_deg": {
+    "12": "30",
+    "24": "15",
+    "27": "40/3",
+    "28": "90/7",
+    "30": "12",
+    "36": "10",
+    "60": "6"
+  },
+  "prior_data_reused": {
+    "A18": "Swiss Ephemeris 2.10.03/Moshier; apparent 15-degree solar bins vary about 14.722-15.731 days; 8.084% sampled mismatch vs mean solar bins; equation of time about -14.175 to +16.447 minutes.",
+    "A19": "10-minute samples across Hong Kong, Beijing and Urumqi; solar/lunar/calendar registers diverge around leap-month and LiChun windows."
+  },
+  "status_by_track": {
+    "anonymous_equal_partition_sweep": "EXHAUSTIVE_WITHIN_DECLARED_GRAMMAR",
+    "phase_sum_difference_grid": "EXHAUSTIVE_FULL_FINITE_GRID",
+    "variable_star_mansion_boundaries": "NOT_RUN",
+    "real_ephemeris_same_instant_alignment": "NOT_RUN",
+    "Greek_Arabic_Indian_Chinese_source_rule_extraction": "OPEN",
+    "electional_rule_engine_search": "NOT_RUN",
+    "graph_hypergraph_full_isomorphism": "NOT_RUN",
+    "historical_transmission": "SUSPENDED"
+  },
+  "limitations": [
+    "Uniform 28-sector partition is an abstract baseline only; Arabic Manazil and Chinese Xiu need source-defined boundaries and coordinate frames.",
+    "Incidence signatures are not a proof of graph isomorphism between historical systems.",
+    "Continuous overlap weights are not fully enumerated; only combinatorial boundary-topology regimes and orientations are exhaustive.",
+    "No historical source rules or real-time ephemeris calculations were executed in this node."
+  ],
+  "test_result": {
+    "status": "PASS",
+    "pair_count": 21,
+    "offset_orientation_configurations": 17016,
+    "phase_map_domain": 129600,
+    "phase_map_image": 64800,
+    "phase_map_kernel_size": 2
+  }
+}

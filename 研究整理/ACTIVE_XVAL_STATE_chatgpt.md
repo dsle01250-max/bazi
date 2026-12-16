@@ -333,3 +333,12 @@ Assets: MFP-v2.0 protocol, component registry CSV, rule schema JSON, metrics JSO
 - Added Persian, Latin medieval/Renaissance, Jewish/Hebrew, Indian Jyotisha schools, Chinese calendrical/astrological/divinatory/geomantic/electional branches, Tibetan, Japanese, Korean, Southeast Asian, Mesoamerican, modern Western and adjacent divination families.
 - Electional/date selection is a cross-tradition branch: Greek katarchic, Arabic ikhtiyarat, Indian Muhurta, Chinese Ze Ri/Tongshu, Tibetan, Japanese, Burmese Yadaya, Thai, Javanese and Balinese; applications include marriage, construction, travel, commerce, agriculture, ritual, burial and historical medical/military timing.
 - New assets: global research-object catalog, taxonomy JSON/schema, branch registry CSV and coverage metrics. New branch records start OPEN / NOT_RUN until source and mathematical audits occur. No historical transmission or mathematical equivalence is asserted.
+
+
+## XVAL-011-A28 durable record (2026-12-16)
+GitHub: 研究整理/XVAL-011-A28_全球匿名天文历法输入层与择时结构比较_chatgpt.md
+Method: MFP-v2.1
+Scope: canonical typed time/site/ephemeris/calendar/quantizer/electional input contract; anonymous phase-sum/difference audit; 21 equal-partition pairs across N={12,24,27,28,30,36,60}; 17,016 relative-offset/orientation configurations; Greek Katarchic / Arabic Ikhtiyarat / Indian Muhurta / Chinese Ze Ri interface matrix.
+Results: (Moon-Sun, Moon+Sun) map on the 360-grid has domain 129,600, image 64,800, kernel {(0,0),(180,180)}, every fiber size 2; common-origin shift cancels in difference and doubles in sum. Uniform 27/28 partitions yield 54 aligned vs 55 generic common-refinement cells. Chinese 12 Jie boundaries are 15 degrees offset from tropical 12-sign boundaries, producing a 24-cell bipartite cycle; 24 solar-term sectors instead refine tropical 12 sectors two-to-one. Tithi 30x12-degree bins refine into 60x6-degree karana half-bins, two per tithi.
+Assets: A28 report, blind component catalog, semantic reveal key, typed input contract, electional compatibility CSV, 42-row partition sweep CSV, metrics JSON, standard-library sweep script and unit tests.
+Status: anonymous finite offset/orientation sweep PASS within declared grammar; historical source rules OPEN; variable star-mansion boundaries NOT_RUN; real same-instant ephemeris alignment NOT_RUN; full graph/hypergraph isomorphism NOT_RUN. Historical transmission remains suspended; XVAL-015 untouched.

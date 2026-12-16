@@ -1,0 +1,237 @@
+{
+  "schema_version": "XVAL-011-A28-BLIND-1.0",
+  "node": "XVAL-011-A28",
+  "method": "MFP-v2.1",
+  "status": "ANONYMOUS_TYPES_FROZEN_FOR_FIRST_SWEEP",
+  "rule": "No tradition names, source names, or semantic labels appear in this file. The sweep program consumes only finite mathematical prototypes.",
+  "components": [
+    {
+      "id": "A28-X01",
+      "type": "typed_instant",
+      "domain": "time scale + epoch + uncertainty",
+      "codomain": "physical instant or interval",
+      "operations": [
+        "scale_conversion",
+        "interval_propagation"
+      ],
+      "status": "CONTRACT_DEFINED"
+    },
+    {
+      "id": "A28-X02",
+      "type": "observer_state",
+      "domain": "geodetic site + horizon + datum",
+      "codomain": "typed observer coordinates",
+      "operations": [
+        "coordinate_transform"
+      ],
+      "status": "CONTRACT_DEFINED"
+    },
+    {
+      "id": "A28-X03",
+      "type": "circular_coordinate",
+      "domain": "S1",
+      "codomain": "S1",
+      "operations": [
+        "rotation",
+        "reflection",
+        "coordinate_frame_transform"
+      ],
+      "status": "TYPE_DEFINED"
+    },
+    {
+      "id": "A28-X04",
+      "type": "binary_circular_difference",
+      "domain": "S1xS1",
+      "codomain": "S1",
+      "formula": "(x2-x1) mod 1",
+      "operations": [
+        "addition",
+        "subtraction",
+        "modulo"
+      ],
+      "status": "EXHAUSTIVE_FINITE_GRID_AUDIT"
+    },
+    {
+      "id": "A28-X05",
+      "type": "binary_circular_sum",
+      "domain": "S1xS1",
+      "codomain": "S1",
+      "formula": "(x1+x2) mod 1",
+      "operations": [
+        "addition",
+        "modulo"
+      ],
+      "status": "EXHAUSTIVE_FINITE_GRID_AUDIT"
+    },
+    {
+      "id": "A28-Q12",
+      "type": "equal_circular_partition",
+      "domain": "S1",
+      "codomain": "Z12",
+      "parameters": [
+        "origin",
+        "orientation"
+      ],
+      "formula": "floor(12*((x-origin) mod 1))",
+      "status": "PAIRWISE_OFFSET_SWEEP"
+    },
+    {
+      "id": "A28-Q24",
+      "type": "equal_circular_partition",
+      "domain": "S1",
+      "codomain": "Z24",
+      "parameters": [
+        "origin",
+        "orientation"
+      ],
+      "formula": "floor(24*((x-origin) mod 1))",
+      "status": "PAIRWISE_OFFSET_SWEEP"
+    },
+    {
+      "id": "A28-Q27",
+      "type": "equal_circular_partition",
+      "domain": "S1",
+      "codomain": "Z27",
+      "parameters": [
+        "origin",
+        "orientation"
+      ],
+      "formula": "floor(27*((x-origin) mod 1))",
+      "status": "PAIRWISE_OFFSET_SWEEP"
+    },
+    {
+      "id": "A28-Q28",
+      "type": "equal_circular_partition",
+      "domain": "S1",
+      "codomain": "Z28",
+      "parameters": [
+        "origin",
+        "orientation"
+      ],
+      "formula": "floor(28*((x-origin) mod 1))",
+      "status": "ABSTRACT_BASELINE_ONLY"
+    },
+    {
+      "id": "A28-Q30",
+      "type": "equal_circular_partition",
+      "domain": "S1",
+      "codomain": "Z30",
+      "parameters": [
+        "origin",
+        "orientation"
+      ],
+      "formula": "floor(30*((x-origin) mod 1))",
+      "status": "PAIRWISE_OFFSET_SWEEP"
+    },
+    {
+      "id": "A28-Q36",
+      "type": "equal_circular_partition",
+      "domain": "S1",
+      "codomain": "Z36",
+      "parameters": [
+        "origin",
+        "orientation"
+      ],
+      "formula": "floor(36*((x-origin) mod 1))",
+      "status": "PAIRWISE_OFFSET_SWEEP"
+    },
+    {
+      "id": "A28-Q60",
+      "type": "equal_circular_partition",
+      "domain": "S1",
+      "codomain": "Z60",
+      "parameters": [
+        "origin",
+        "orientation"
+      ],
+      "formula": "floor(60*((x-origin) mod 1))",
+      "status": "PAIRWISE_OFFSET_SWEEP"
+    },
+    {
+      "id": "A28-QVAR",
+      "type": "source_defined_unequal_partition",
+      "domain": "S1 or typed angular frame",
+      "codomain": "finite label set",
+      "parameters": [
+        "full boundary list",
+        "coordinate frame",
+        "epoch"
+      ],
+      "operations": [
+        "piecewise_quantizer",
+        "boundary_lookup"
+      ],
+      "status": "NOT_RUN_SOURCE_BOUNDARIES_REQUIRED"
+    },
+    {
+      "id": "A28-TDAY",
+      "type": "unequal_day_night_partition",
+      "domain": "local time interval bounded by horizon events",
+      "codomain": "finite temporal slots",
+      "operations": [
+        "sunrise_root",
+        "sunset_root",
+        "piecewise_normalization"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "A28-TLOCAL",
+      "type": "local_solar_clock_transform",
+      "domain": "UT1 + longitude + equation of time",
+      "codomain": "local mean/apparent solar time",
+      "operations": [
+        "longitude_offset",
+        "equation_of_time"
+      ],
+      "status": "PRIOR_A18_PARTIAL_BASELINE"
+    },
+    {
+      "id": "A28-TSID",
+      "type": "local_sidereal_rotation",
+      "domain": "UT1 + longitude + epoch",
+      "codomain": "local sidereal angle",
+      "operations": [
+        "earth_rotation",
+        "precession_nutation"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "A28-DBOUND",
+      "type": "piecewise_day_boundary",
+      "domain": "physical time + site + boundary convention",
+      "codomain": "local day index",
+      "operations": [
+        "floor",
+        "event_root",
+        "interval_assignment"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "A28-CYCLE",
+      "type": "finite_cyclic_code",
+      "domain": "Z60",
+      "codomain": "constrained product state",
+      "operations": [
+        "modulo_projection",
+        "inverse_on_legal_image"
+      ],
+      "status": "PRIOR_A27_AUDIT"
+    },
+    {
+      "id": "A28-SELECT",
+      "type": "electional_selector",
+      "domain": "candidate interval set + feature predicates + source rule",
+      "codomain": "feasible intervals + ordered rule trace",
+      "operations": [
+        "hard_filter",
+        "priority",
+        "lexicographic_order",
+        "score_if_source_defined"
+      ],
+      "status": "INTERFACE_DEFINED_RULE_SEARCH_NOT_RUN"
+    }
+  ]
+}
