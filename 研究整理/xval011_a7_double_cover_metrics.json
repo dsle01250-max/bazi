@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "modulus": 12,
+  "calendar_start_map": "S(x)=2x+8=2(x+4) mod 12",
+  "doubling_map_kernel": [
+    0,
+    6
+  ],
+  "doubling_map_image": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "calendar_antipodal_invariance": "S(x)=S(x+6)",
+  "natal_pair_sum": "(YEL+BLK)=2B mod 12",
+  "natal_pair_difference": "(YEL-BLK)=2*sigma*(N-1) mod 12",
+  "natal_center_ambiguity": "B and B+6 yield the same pair sum",
+  "natal_yellow_black_same_parity": true,
+  "natal_states_checked": 120,
+  "nayin_offsets_by_sigma": {
+    "1": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "-1": [
+      0,
+      4,
+      6,
+      8,
+      10
+    ]
+  },
+  "provisional_month_branch_identification": "x=M+1; first lunar month branch 寅=2",
+  "alignment_condition": "S(x)=YEL+BLK iff B=x+4 mod 6",
+  "yang_alignment_condition": "Y-D+H=5 mod 6",
+  "yin_alignment_condition": "Y+D-H-2M=5 mod 6",
+  "alignment_states_checked": 41472,
+  "historical_transmission": "OPEN; shared Z12 kernel is not transmission evidence"
+}
