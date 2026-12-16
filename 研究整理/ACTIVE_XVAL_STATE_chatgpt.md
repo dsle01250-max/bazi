@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A10
-Current status: ARCHIVAL_SOURCE_LOCATED; C-002 original three-frame microfilm can be requested from NAOJ; original date inscription is red-marked/erased and remains provisional.
+Current node: XVAL-011-A11
+Current status: SAME_BOOK_METHOD_SEPARATION_SUPPORTED; DIURNAL_STEP_DISCRETE; OCR_IMAGE_PENDING; C-002_ARCHIVAL_REQUEST_PENDING.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -33,6 +33,13 @@ Current status: ARCHIVAL_SOURCE_LOCATED; C-002 original three-frame microfilm ca
 - In the frozen natal yellow/black formula, C-002 output depends on NaYin source and whether 子 is zero-based or counted as the first hour. Neither output can be judged against a missing yellow/black label. Hour-count origin remains OPEN.
 - Shandong resource 151613020240003 remains a separate catalog lead; its target page image has not been directly retrieved.
 
+- XVAL-011-A11: 薛凤祚《历学会通致用》（“命理叙”自署康熙三年季夏）在同一命理文本中并置“月将+生时+地平卯”的安命法与“年支/年干阴阳/月序/日序/时支/纳音”的本命黄黑公式。这是同书内部的异法对照，不是作者明言二法互斥。
+- 《大六壬指南》卷一称月将为“日宿太阳”，并记月将随中气、太阳过宫而换；不能把安命法的月将直接等同于黄黑公式的农历月序。
+- 冻结黄黑公式中 H 每增加一时支，黄黑两点都移动 σ 一支，即每二小时 30°；阳年正向、阴年反向。12时支构成名义24小时360°，但与精确恒星时每二小时约30.08214°相差约0.08214°，且算法方向随年干阴阳翻转。
+- 同月日序 D 每增加一日，黄黑两点反向移动一支；29/30日月界分别跳5/6支，而相邻月初一仅推进一支，形成历法锯齿相位。故支持“借用日周十二等分时钟步长”，不支持“完整公式直接重建真实天球坐标”。
+- A11形式状态格点测试：60合法年柱×12月×30日×12时=259,200；时步259,200/259,200、月内日步250,560/250,560、月界17,280/17,280、月初一推进8,640/8,640，全部PASS。D=1..30是形式全域，不代表每个实际月份都有30日。
+- A11脚本与指标：实验/xval011_a11_same_book_method_compare.py；研究整理/xval011_a11_metrics.json。薛凤祚文本目前为OCR转录，字样异文待原叶核验。
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -42,9 +49,11 @@ Current status: ARCHIVAL_SOURCE_LOCATED; C-002 original three-frame microfilm ca
 6. Verify 巳/己, punctuation, “时上起纳音之数”, and whether 子时 counts as the first step from actual images/examples.
 7. Find a primary chart explicitly stating the computed natal 黄道/黑道 branch; do not use “孤月独明” alone or C-002 as a positive label.
 8. Keep XVAL-015 separate.
+9. Obtain the original scan of 《历学会通致用》 around the Anming and 黄道 passages; resolve OCR variants such as “丑月/正月” and “木生月/本生月”.
+10. Determine from a primary natal chart what the computed 黄道/黑道 branch is compared against (Moon, 命宫, 命度, or another point).
 
 ## Next action
-Prioritize a research-use request for NAOJ microfilm C-002 (three frames). Inspect the original birth-data line before any further model comparison. Continue NIJL volume-6 page-range localization in parallel, but do not treat C-002's date transcription as confirmed.
+Keep the NAOJ C-002 three-frame research-use request as the leading archival action; inspect the original birth-data line before promoting any conditional pillar or ephemeris result. In parallel, retrieve the 1664 《历学会通致用》 scan to resolve OCR variants and continue NIJL volume-6 page-range localization. C-002 is not a yellow/black labeled sample.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -62,3 +71,5 @@ Google Drive A9 report:
 https://docs.google.com/document/d/1q44HTx0LJbWJ9cV5QLisaBYG6B6ncfpQV-juuReoO04/edit
 Google Drive A10 report:
 https://docs.google.com/document/d/196nPA-SO9equ9AZFYlOPzaz74dspiLzfeJGScWO9WAE/edit
+Google Drive A11 report:
+https://docs.google.com/document/d/12OAj1Srvx3VPsorXxGN6RZ6LEkXSLrWd2Lfzx7nQSnw/edit

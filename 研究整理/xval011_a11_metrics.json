@@ -1,0 +1,60 @@
+{
+  "node": "XVAL-011-A11",
+  "legal_year_pillars": 60,
+  "formal_state_grid_count": 259200,
+  "day_domain_note": "D=1..30 is a formal algebraic grid; not every actual lunar month has 30 days.",
+  "hour_step_tests": 259200,
+  "day_step_tests": 250560,
+  "month_boundary_tests": 17280,
+  "month_start_tests": 8640,
+  "polarity_counts": {
+    "+1": 30,
+    "-1": 30
+  },
+  "hour_step": {
+    "branches_per_step": 1,
+    "nominal_hours_per_step": 2,
+    "degrees_per_step": 30,
+    "direction": "sigma (reverses with year-stem polarity)",
+    "full_cycle": "12 branches = 24 nominal hours = 360 degrees"
+  },
+  "sidereal_comparison": {
+    "sidereal_degrees_per_two_hours": 30.082137280524165,
+    "nominal_minus_sidereal_degrees_per_two_hours": -0.08213728052416513,
+    "sidereal_daily_excess_degrees": 0.9856473662899816
+  },
+  "month_boundary": {
+    "29_day_month_jump_mod_12": 5,
+    "30_day_month_jump_mod_12": 6,
+    "same_ordinal_day_one_across_month_starts": 1
+  },
+  "same_month_general_and_hour_counterexamples": {
+    "vary_day": {
+      "D1": [
+        3,
+        9
+      ],
+      "D2": [
+        2,
+        8
+      ]
+    },
+    "vary_nayin": {
+      "N1": [
+        0,
+        0
+      ],
+      "N4": [
+        3,
+        9
+      ]
+    }
+  },
+  "status": "PASS",
+  "caveats": [
+    "Algebraic regression of the frozen formula, not a historical case validation.",
+    "The Anming source gives month-general plus birth-hour and horizon 卯; its exact inclusive-count convention is not reconstructed.",
+    "Xue Fengzuo text is currently available through OCR; exact variants require scan collation.",
+    "No positive natal yellow/black label has been established."
+  ]
+}
