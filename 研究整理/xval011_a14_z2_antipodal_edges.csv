@@ -1,0 +1,7 @@
+edge_id,system,input_action,output_action,property,validation_count
+Z2-01,month-hour Mingong/Ziwei coordinate,(M,H)->(M+6,H+6),(G,A) unchanged,input-side invariant 144-to-72 two-fold quotient,144
+Z2-02,calendrical twelve-god start,x->x+6,S(x)=2x+8 unchanged,single-coordinate antipodal kernel,12
+Z2-03,natal yellow-black pair sum,B->B+6,P+K=2B unchanged,center antipodal kernel,12
+Z2-04,sexagenary year pillar,t->t+30,(P,K)->(P+6,K+6),output-side equivariant lift,60
+Z2-05,year NaYin ordered pair code,t in Z60,ordered pair quotient by diagonal (6,6),Z60/<30> bijects to 30 quotient classes per q,360
+Z2-06,four-pillar state,N_Y/N_M/N_D/N_H with tY->tY+30,all candidate pairs shift (6,6),four-candidate equivariance over formal state grid,2073600

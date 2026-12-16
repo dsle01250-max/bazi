@@ -1,0 +1,60 @@
+{
+  "node": "XVAL-011-A14",
+  "shared_involution": "tau(x)=x+6 on Z12; tau2(P,K)=(P+6,K+6)",
+  "month_hour_map": {
+    "map": "Phi(M,H)=(M+H+2,M+1-H) mod12",
+    "input_states": 144,
+    "image_states": 72,
+    "kernel": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "diagonal_shift_invariance_tests": 144
+  },
+  "calendar_start_map": {
+    "map": "S(x)=2x+8 mod12",
+    "kernel_shift_6_tests": 12
+  },
+  "yellow_black_pair_sum": {
+    "map": "P+K=2B mod12",
+    "kernel_shift_6_tests": 12
+  },
+  "sexagenary_half_cycle": {
+    "map": "t->t+30 mod60",
+    "same_stem": true,
+    "branch_shift": 6,
+    "same_nayin": true,
+    "tests": 60
+  },
+  "year_nayin_pair_lift": {
+    "fixed_q_values": 12,
+    "injective_60_year_code_tests": 720,
+    "quotient_classes_per_q": 30,
+    "quotient_bijection_tests": 360,
+    "lift": "(P,K)(t+30)=(P+6,K+6)(t)"
+  },
+  "full_four_pillar_antipodal_equivariance": {
+    "formal_states": 518400,
+    "candidate_equivariance_tests": 2073600,
+    "candidate_N_sources": [
+      "N_Y",
+      "N_M",
+      "N_D",
+      "N_H"
+    ],
+    "equivariance": "tY+30 preserves sigma and all four NaYin candidates; B shifts +6; ordered pair shifts diagonally +6"
+  },
+  "status": "PASS",
+  "caveats": [
+    "Common Z2 quotient is a mathematical motif, not proof of shared historical source.",
+    "Year-pillar codebook injectivity uses N=N_Y; full-state equivariance also holds for N_M/N_D/N_H.",
+    "The 518400 four-pillar grid enforces Five Tiger/Five Rat but not actual calendar-date compatibility.",
+    "No semantic/source-term search was performed."
+  ]
+}

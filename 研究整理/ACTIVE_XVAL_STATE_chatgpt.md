@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A13
-Current status: TERM_BLIND_OPERATOR_GRAPH_ESTABLISHED; FOUR_PILLAR_NAYIN_SOURCE_UNIDENTIFIABLE_BY_ALGEBRA; TWO_FOLD_MONTH_HOUR_COVER_CONFIRMED; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
+Current node: XVAL-011-A14
+Current status: SHARED_Z2_ANTIPODAL_QUOTIENT_CONFIRMED; YEAR_HALF_CYCLE_PAIR_LIFT_CONFIRMED; FOUR_PILLAR_NAYIN_SOURCE_UNIDENTIFIABLE_BY_ALGEBRA; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -57,6 +57,12 @@ Current status: TERM_BLIND_OPERATOR_GRAPH_ESTABLISHED; FOUR_PILLAR_NAYIN_SOURCE_
 - 黄黑有序双宫在固定q时构成60码字/72同奇偶候选对的编码；3,600次解码通过，码本只依赖q奇偶。N的Z6偏移为阳{0,1,2,3,4}、阴{0,2,3,4,5}。
 - A13脚本、指标和算子资产：实验/xval011_a13_four_pillar_operator_isomorphisms.py；研究整理/xval011_a13_metrics.json；研究整理/xval011_a13_operator_graph.csv；研究整理/xval011_a13_nayin_fiber_permutations.csv。没有进行新的语义检索；XVAL-015未触碰。
 
+- XVAL-011-A14：确认共同Z₂对跖作用τ(x)=x+6 mod12及双坐标对角作用τ₂(P,K)=(P+6,K+6)。月时映射Φ(M,H)=(M+H+2,M+1-H)在(M,H)->(M+6,H+6)下不变；择日十二神S(x)=2x+8及黄黑两宫和P+K=2B也都消去单坐标六支对跖位。
+- 六十甲子年柱半周t->t+30保持年干、σ、纳音不变而年支加6；固定q时B加6，黄黑有序对(P,K)等变为(P+6,K+6)。N=N_Y时，固定q的60年柱映射到60个唯一有序双宫；对角Z₂取商后为30类，与t mod30一一对应。
+- 在518,400组五虎/五鼠约束四柱状态中，tY->tY+30保持N_Y/N_M/N_D/N_H全部候选不变；四候选黄黑输出均平移(6,6)，共2,073,600次测试PASS。
+- 这把A13的月时二重覆盖与黄黑年柱半周等变联系为同一Z₂核/群作用模式；是数学结构同构，不是历史传承证明。
+- A14脚本/指标/边表：实验/xval011_a14_antipodal_z2_quotient.py；研究整理/xval011_a14_metrics.json；研究整理/xval011_a14_z2_antipodal_edges.csv。无新语义检索，XVAL-015未触碰。
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -72,9 +78,10 @@ Current status: TERM_BLIND_OPERATOR_GRAPH_ESTABLISHED; FOUR_PILLAR_NAYIN_SOURCE_
 12. Test the reflection identity against a primary chart that records both Bazi-style 命宫 and Seven-Political 命宫/命度.
 13. Resolve N_Y/N_M/N_D/N_H only after obtaining numeric primary examples or original wording; do not choose by algebraic elegance.
 14. Continue term-blind affine/reflection/quotient operator inventory across XVAL-003—XVAL-012 before semantic search.
+15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-Continue the term-blind operator inventory and build a unified four-pillar dependency matrix, preserving all four NaYin-source candidates. Do not start semantic keyword searches until the mathematical fingerprints and negative controls are stable. Original 1594/1664 leaves and C-002 archival work remain source-validation tasks in parallel; C-002 remains conditional and is not a yellow/black labeled sample.
+Continue the term-blind operator inventory beyond the shared Z2 motif: test higher-order phase signatures, noncommuting compositions, and negative controls across XVAL-003—XVAL-012. Preserve N_Y/N_M/N_D/N_H. Do not start semantic keyword searches until these fingerprints stabilize. Original 1594/1664 leaves and C-002 archival work remain source-validation tasks in parallel; C-002 remains conditional and is not a yellow/black labeled sample.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -98,3 +105,5 @@ Google Drive A12 report:
 https://docs.google.com/document/d/1sTE9kVTy5qeJ9zsc1mk-XfBx7DRSpMqrIza3qHkXK-g/edit
 Google Drive A13 report:
 https://docs.google.com/document/d/1iY3P1D5AFYHAxPXPk6HUI1Aq6_xObzGxndH0tJYP_G4/edit
+Google Drive A14 report:
+https://docs.google.com/document/d/1_jO0hu9vUcFlWD_9n4JlGd9vTRoUAlT64r9uX4nwY6s/edit
