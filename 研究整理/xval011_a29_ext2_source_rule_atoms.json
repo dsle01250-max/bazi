@@ -316,8 +316,8 @@
       "rule_id": "IN-MC-C6-V54-VEDHA",
       "tradition": "INDIAN_JYOTISHA",
       "branch_id": "BR-INDIAN-JYOTISHA-008",
-      "source_locator": "Muhurta Chintamani, ch.6, v.54",
-      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "source_locator": "Muhurta Chintamani, ch.6 marriage passage: Granthalaya numbering vv.56-57; VedicReader parallel page has offset numbering",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED_WITH_EDITION_NUMBERING_VARIANT",
       "input_types": [
         "target_nakshatra",
         "graha_occupied_nakshatra",
@@ -325,11 +325,80 @@
         "graha_occupied_pada"
       ],
       "operator": "MUTUAL_RELATION_GRAPH",
-      "predicate": "eight mutual Nakshatra Vedha pairs; Pada 4↔1 and 3↔2",
+      "predicate": "sixteen unique mutual Nakshatra Vedha pairs across two adjacent verses (22 total mentions, 6 repeated); Pada 4↔1 and 3↔2",
       "effect": "CONDITIONAL_EXCLUSION",
       "context": "marriage",
       "exception_or_override": "must evaluate graha occupancy; the list alone is not an unconditional blacklist",
-      "confidence": "HIGH_SANSKRIT_TEXT_WITH_TRANSLATION"
+      "confidence": "HIGH_TRANSLATED_TEXT; verse numbering varies by edition",
+      "verse_mentions": 22,
+      "duplicate_mentions": 6,
+      "unique_pairs": 16,
+      "vedha_pairs": [
+        [
+          "Rohini",
+          "Abhijit"
+        ],
+        [
+          "Bharani",
+          "Anuradha"
+        ],
+        [
+          "Uttara Ashadha",
+          "Mrigashira"
+        ],
+        [
+          "Shravana",
+          "Magha"
+        ],
+        [
+          "Hasta",
+          "Uttara Bhadrapada"
+        ],
+        [
+          "Swati",
+          "Shatabhisha"
+        ],
+        [
+          "Mula",
+          "Punarvasu"
+        ],
+        [
+          "Uttara Phalguni",
+          "Revati"
+        ],
+        [
+          "Jyeshtha",
+          "Pushya"
+        ],
+        [
+          "Purva Ashadha",
+          "Ardra"
+        ],
+        [
+          "Dhanishtha",
+          "Vishakha"
+        ],
+        [
+          "Ashwini",
+          "Purva Phalguni"
+        ],
+        [
+          "Ashlesha",
+          "Anuradha"
+        ],
+        [
+          "Chitra",
+          "Purva Bhadrapada"
+        ],
+        [
+          "Bharani",
+          "Magha"
+        ],
+        [
+          "Krittika",
+          "Shravana"
+        ]
+      ]
     },
     {
       "rule_id": "CH-XJBFS-V4-JIANCHU",

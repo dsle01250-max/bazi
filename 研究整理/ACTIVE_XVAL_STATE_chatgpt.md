@@ -377,3 +377,7 @@ Metrics: 研究整理/xval011_a29_ext2_metrics.json
 Audit program: 实验/xval011_a29_ext2_source_rule_atom_audit.py
 Tests: 实验/test_xval011_a29_ext2_source_rule_atom_audit.py
 Mainline A30 remains unchanged; this is a parallel extension to A29-EXT. Findings: Picatrix 28 equal-arc prototype, Indian 27 Nakshatra plus non-equal overlapping Abhijit, and Chinese 28 Xiu/day-label cycle are mathematically distinct. Common ayanamsa cancels in D but shifts U by -2A. Chinese Jianchu is (d-m) mod12; Huangdao start is (2x-4) mod12; 60 Jiazi × 28 Xiu has a 420-day joint cycle. 8 standard-library tests PASS; remote Actions NOT_RUN. Historical transmission remains suspended; XVAL-015 untouched.
+
+
+## XVAL-011-A29-EXT-2 source correction｜Muhurta Chintamani Vedha completeness
+The marriage Vedha register was expanded after cross-reading the next verse. The previous version contained only the first 8 pairs. The following verse lists 14 further mentions, of which 6 repeat earlier pairs, giving 16 unique pairs across 22 mentions. The code, tests, metrics, rule atoms, and report are corrected. Source numbering differs across online editions; align by Sanskrit text and pair sequence, not verse number alone. 8 regression tests PASS after correction.

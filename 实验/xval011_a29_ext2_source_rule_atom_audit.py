@@ -16,7 +16,10 @@ TITHI_CLASSES=("Nanda","Bhadra","Jaya","Rikta","Purna")
 SIDDHA={"Nanda":5,"Bhadra":3,"Jaya":2,"Rikta":6,"Purna":4}
 VEDHA=(("Rohini","Abhijit"),("Bharani","Anuradha"),("Uttara Ashadha","Mrigashira"),
        ("Shravana","Magha"),("Hasta","Uttara Bhadrapada"),("Swati","Shatabhisha"),
-       ("Mula","Punarvasu"),("Uttara Phalguni","Revati"))
+       ("Mula","Punarvasu"),("Uttara Phalguni","Revati"),("Jyeshtha","Pushya"),
+       ("Purva Ashadha","Ardra"),("Dhanishtha","Vishakha"),("Ashwini","Purva Phalguni"),
+       ("Ashlesha","Anuradha"),("Chitra","Purva Bhadrapada"),("Bharani","Magha"),
+       ("Krittika","Shravana"))
 MARRIAGE=frozenset(("Mrigashira","Hasta","Mula","Anuradha","Magha","Rohini","Revati",
                     "Uttara Phalguni","Uttara Ashadha","Uttara Bhadrapada","Swati"))
 DAGDHA={0:"Bharani",1:"Chitra",2:"Uttara Ashadha",3:"Dhanishtha",

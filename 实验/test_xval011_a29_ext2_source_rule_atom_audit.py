@@ -21,6 +21,10 @@ class TestA29Ext2(unittest.TestCase):
         self.assertFalse(a.marriage_candidate("Rohini",11,True,"Abhijit"))
         self.assertTrue(a.pada_vedha(4,1)); self.assertTrue(a.pada_vedha(1,4))
         self.assertTrue(a.pada_vedha(3,2)); self.assertFalse(a.pada_vedha(1,2))
+        self.assertEqual(len(a.VEDHA),16)
+        self.assertTrue(a.mansion_vedha("Jyeshtha","Pushya"))
+        self.assertTrue(a.mansion_vedha("Bharani","Magha"))
+        self.assertTrue(a.mansion_vedha("Krittika","Shravana"))
     def test_jianchu_and_huangdao(self):
         self.assertEqual(a.jianchu(2,2),0); self.assertEqual(a.jianchu(2,3),1)
         self.assertEqual(a.huangdao_index(2,0),0)
