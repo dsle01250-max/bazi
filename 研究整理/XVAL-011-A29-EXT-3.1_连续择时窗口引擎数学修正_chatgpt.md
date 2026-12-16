@@ -3,7 +3,7 @@
 日期：2026-12-17  
 方法：MFP-v2.1；数学盲检先于语义解释  
 前置分支 HEAD：881c885974550665b06bb891561d3bcae24faaec  
-状态：LOCAL_31_TESTS_PASS / REMOTE_CI_PENDING / REAL_EPHEMERIS_NOT_CONNECTED
+状态：LOCAL_31_TESTS_PASS / REMOTE_64_TESTS_PASS / REAL_EPHEMERIS_NOT_CONNECTED
 
 ## 1. 本轮目标
 
@@ -71,3 +71,8 @@
 3. 在同一地点、同一 UT1 时间轴上生成 Moon-Sun elongation、Moon-planet aspects、Nakshatra/Manazil/Xiu 边界及速度状态函数。
 4. 先做合成星历回归，再用独立星历源做交叉验证；只有输入合同一致后才比较四传统时间窗。
 5. 保持四传统规则按原典来源分离，不把数学结构相似直接升级为历史传承。
+
+
+## 6. 远端CI验收补记
+
+GitHub Actions run 49883778449 对提交 e733d9f51456e7ce33ad2602b83befc9b9194370 执行成功，64/64 tests PASS：新窗口引擎31项、既有Yatra/星历引擎29项、阿拉伯方面算子4项。稀疏检出包含新文件，依赖安装成功，测试步骤成功。该结果仅是代码回归验收；真实星历仍未连接。

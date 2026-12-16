@@ -1928,3 +1928,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-3.1 / 2026-12-17] 修正连续择时窗口引擎：新增偶重根/切触根候选检测（|g|局部极小值＋黄金分割细化），并对全采样近零状态 fail-closed，避免把恒等边界与采样混叠误判为无根；区间对象增加左右开闭标记，交并差按集合成员资格精确处理；TimeAxis/ObserverSite/CoordinateContract/StateRequest/EphemerisProvider建立输入类型合同，跨UT1/UTC/TAI/TT/TDB或不同原点禁止隐式交并差；新增圆周差、圆周距离、角度展开、参数化方面裕度。MFP-v2.1穷举：小格点0..4全部合法区间、全部端点闭合组合两两穷举，union/intersection/difference逐点一致；360°圆周0.1°全3,600态复核orb 0/5/14.9/15/20/30覆盖数8/808/2392/2404/2804/3600，多方面重叠0/0/0/4/404/1206。Python 3.13本地31/31 PASS。修复GitHub Actions push路径与sparse checkout，纳入新引擎及测试；远端CI待回读。真实星历未接入，不声称真实择时窗口；A30顺序主线不变，历史传承暂停，XVAL-015未触碰。
+
+
+[ChatGPT XVAL-011-A29-EXT-3.1-CI-PASS / 2026-12-17] GitHub Actions run 49883778449 对提交 e733d9f51456e7ce33ad2602b83befc9b9194370 执行成功：64/64 tests PASS（新连续窗口引擎31项 + 既有Yatra/星历引擎29项 + 阿拉伯方面算子4项）。checkout、Python 3.12、pyswisseph 依赖安装和三套测试均成功。远端验收只证明代码回归，不代表真实星历窗口已生成；UT1/TT转换器和真实EphemerisProvider仍未接入。历史传承暂停，XVAL-015未触碰。
