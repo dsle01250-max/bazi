@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A19
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A18_LOCAL_APPARENT_SOLAR_TIME; A18_288_STATE_PHYSICAL_COVERAGE; A18_CIVIL_DAY_LEAP_BOUNDARY; A19_TYPED_SOLAR_LUNAR_REGISTERS; A19_FIVE_TIGER_RAT_LEGALITY; A19_MH_ANTI_DIAGONAL_QUOTIENT; A19_D_LUNAR_D_PILLAR_SEPARATION; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A20
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A19_D_LUNAR_D_PILLAR_SEPARATION; A19_COORDINATE_LABEL_CORRECTED; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A20_RESIDUAL_C2_SEPARATORS; A20_NAYIN_SOURCE_COLLISION_MATRIX; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -120,7 +120,17 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 - HKO/local apparent hour-branch differences: Hong Kong 27.808%, Beijing 21.981%, Urumqi 100% of the 10-minute samples. Civil-date versus apparent-date differences remain separately tracked.
 - NaYin source N_Y/N_M/N_D/N_H remains unresolved. No historical transmission search was run; XVAL-015 remains untouched.
 
-## Open questions
+## XVAL-011-A20 summary (2026-12-16; MFP-v1.0)
+- Coordinate correction: A19's G=M+H+2 is A12 Bazi Mingong G, not the native P38 readout. P38 P=4-M-H=6-G. A19's shared S=M+H kernel remains valid; A19 script/metrics/operator graph/report were corrected.
+- Base M/H readout S=M+H has anti-diagonal C12 kernel: 144 inputs -> 12 outputs, 12 preimages each. A15 second coordinate A=M+1-H combines with G to produce 72 outputs/fiber2; residual diagonal kernel {(0,0),(6,6)}. Matrix det=-2, SNF diag(1,2); CRT Z3 is bijective, Z4 image8/kernel2.
+- Conditional independent separators: Five Rat hour stem and A16 black-symbol lookup distinguish the residual C2. N_M and N_H also distinguish all 720 antipodal pairs each; N_Y and N_D are invariant and cannot. Fixed-year (G,A,N_M) and fixed-day (G,A,N_H) maps are each 144/144 unique (8,640 checks each).
+- Full parameter domain M,H,Y∈Z12; sigma±; D_lunar=1..30; N=1..5: 518,400 states. With legal year parity tying sigma to Y, 259,200 states. Observable (G_A12,YEL,BLK) has 864 output codes; legal fibers are 180×288 and 360×576. Adding P38 changes nothing. A15 difference reduces fibers to 30/60, but does not identify Y,D,N completely.
+- 518,400 formal legal four-pillar contexts; 2,073,600 NaYin candidate decodes. Four candidates all distinct in 19.1914%; candidate value identifies a unique source slot in 51.1914% of candidate slots; ties remain common.
+- Source numeric code -> 49-number natural index is [2,4,3,0,1], not affine over Z5. Both coding hypotheses remain open; A19's use of source codes is not a historical decision.
+- No historical transmission or new ephemeris work. XVAL-015 untouched. Local A20 script exit=0; remote Actions/CI not run.
+Assets: 研究整理/XVAL-011-A20_MH完整可辨识性与纳音候选分离_chatgpt.md; 实验/xval011_a20_identifiability_lattice.py; 研究整理/xval011_a20_metrics.json; 研究整理/xval011_a20_fiber_summary.csv; 研究整理/xval011_a20_operator_graph.csv.
+
+## Suspended historical/source questions (not active during the math-only track)
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
 3. Locate C-002 birthplace and exact time basis if possible; otherwise keep the Ascendant as a recorded coordinate, not a verified modern result.
@@ -138,7 +148,7 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-A20 remains on the mathematical/identifiability track; historical transmission stays parked. Build complete equivalence classes for (M,H,Y,sigma,D_lunar,N) under the P38 and yellow-black outputs; test whether any independent operator breaks the anti-diagonal M/H kernel; distinguish N_Y/N_M/N_D/N_H by explicit observable constraints rather than algebraic preference; extend the same controls to additional leap years and longitudes. Keep D_lunar and D_pillar typed separately. Do not touch XVAL-015.
+A21: perform a cross-module joint-operator audit of A12/A15/A16/A17/A19. Type every coordinate before composition; compute common kernels, images, fibers, CRT components and composite periods. Test A15 difference, N_M/N_H and black-symbol separators with ablation and label-permutation negative controls. Keep source-code and natural-49-code hypotheses parallel. Historical transmission remains suspended; do not touch XVAL-015.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -194,3 +204,8 @@ GitHub: 研究整理/XVAL-011-A19_太阳节月农历月日序时支联合状态_
 Method: MFP-v1.0
 Scope: real ephemeris, HKO civil-calendar controls, legal pillars, and operator identifiability; historical transmission suspended.
 Assets: A19 Python engine, metrics JSON, event boundary matrix, 92-day timeline, site summary, operator graph, and cross-location M/H compensation table.
+
+## XVAL-011-A20 durable record
+GitHub: 研究整理/XVAL-011-A20_MH完整可辨识性与纳音候选分离_chatgpt.md
+Method: MFP-v1.0
+Scope: full M/H identifiability, A12/P38 coordinate audit, A15/A16 residual-kernel separators, four NaYin-source collision audit; historical transmission suspended.

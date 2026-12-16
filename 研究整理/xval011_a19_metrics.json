@@ -27,7 +27,10 @@
     "day_rollover_policies":["ZiZheng","ZiChu"],"nayin_candidates":["N_Y","N_M","N_D","N_H"]
   },
   "operator_identities": {
-    "P38_G":"G=(M+H+2) mod12",
+    "A12_Bazi_Mingong_G":"G=(M+H+2) mod12",
+    "P38_rotator_readout":"P=(4-M-H) mod12",
+    "P38_A12_relation":"P=(6-G) mod12",
+    "B0_P38_relation":"B0+sigma*P=Y+sigma*(4-D_lunar) mod12",
     "yellow_black_base":"B0=(Y+sigma*(M-D_lunar+H)) mod12",
     "elimination":"B0-sigma*G=Y-sigma*(D_lunar+2) mod12",
     "month_shift":"delta_G=delta_M; delta_B0=sigma*delta_M mod12",

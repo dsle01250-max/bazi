@@ -1,0 +1,283 @@
+{
+  "node": "XVAL-011-A20",
+  "status": "PASS",
+  "protocol": "MFP-v1.0",
+  "scope": "finite algebra and legal four-pillar form-space; no historical transmission or new ephemeris",
+  "coordinate_audit": {
+    "M": "1-based month sequence in Z12",
+    "H": "zero-based branch index; Zi=0 ... Hai=11",
+    "A12_Bazi_Mingong_G": "G=(M+H+2) mod12",
+    "P38_rotator_readout": "P=(4-M-H) mod12",
+    "exact_relation": "P=(6-G) mod12",
+    "relation_checks": 144,
+    "correction": "A19 field label P38_G was inaccurate; G is the A12 Bazi Mingong coordinate. P38 is its fixed reflection in this coordinate contract."
+  },
+  "kernel_hierarchy": {
+    "common_normal_form": "S=M+H mod12",
+    "A12_G_only": {
+      "image": 12,
+      "fiber_histogram": {
+        "12": 12
+      }
+    },
+    "anti_diagonal_kernel": "{(t,-t): t in Z12}",
+    "anti_diagonal_shift_checks": 1728,
+    "A15_second_coordinate": "A=M+1-H mod12",
+    "A15_pair": {
+      "image": 72,
+      "fiber_histogram": {
+        "2": 72
+      }
+    },
+    "residual_kernel": "{(0,0),(6,6)} ~= C2",
+    "residual_kernel_checks": 288,
+    "linear_matrix": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "determinant": -2,
+    "smith_normal_form": [
+      1,
+      2
+    ],
+    "CRT_Z3_Z4": {
+      "3": {
+        "domain": 9,
+        "image": 9,
+        "kernel_size": 1
+      },
+      "4": {
+        "domain": 16,
+        "image": 8,
+        "kernel_size": 2
+      }
+    },
+    "with_hour_stem": {
+      "image_per_fixed_day_stem": 144,
+      "fiber_size": 1,
+      "tests": 1440
+    },
+    "P38_reflection_adds_independent_information": false
+  },
+  "independent_axis_separators": {
+    "N_Y": "invariant under residual (M,H)->(M+6,H+6); cannot break C2",
+    "N_D": "invariant under residual (M,H)->(M+6,H+6); cannot break C2",
+    "N_M": "changes for all antipodal month pairs",
+    "N_H": "changes for all 720 antipodal hour pairs",
+    "hour_stem": "g=(2*day_stem+H) mod10; differs under H->H+6",
+    "black_symbol": "A16 ten-stem lookup is injective",
+    "N_M_tests": 720,
+    "N_H_tests": 720,
+    "N_M_bijection_tests": 8640,
+    "N_H_bijection_tests": 8640,
+    "N_Y_N_D_note": "N_Y and N_D depend on fixed year/day pillars, so they are constant along the residual M/H C2 fiber",
+    "black_symbol_separator_tests": 120
+  },
+  "full_parameter_equivalence": {
+    "domain": "M,H,Y in Z12; sigma in {+1,-1}; D_lunar in 1..30; N_source in 1..5",
+    "observable_fields": "G_A12, YEL, BLK; P38 is redundant; B0 is a derived intermediate unless explicitly recorded",
+    "sigma_independent": {
+      "observable_G_YEL_BLK": {
+        "states": 518400,
+        "output_codes": 864,
+        "fiber_histogram": {
+          "360": 288,
+          "720": 576
+        },
+        "min_fiber": 360,
+        "max_fiber": 720
+      },
+      "plus_P38_reflection": {
+        "states": 518400,
+        "output_codes": 864,
+        "fiber_histogram": {
+          "360": 288,
+          "720": 576
+        },
+        "min_fiber": 360,
+        "max_fiber": 720
+      },
+      "plus_derived_B0": {
+        "states": 518400,
+        "output_codes": 1296,
+        "fiber_histogram": {
+          "360": 1152,
+          "720": 144
+        },
+        "min_fiber": 360,
+        "max_fiber": 720
+      },
+      "plus_independent_A15_difference": {
+        "states": 518400,
+        "output_codes": 5184,
+        "fiber_histogram": {
+          "60": 1728,
+          "120": 3456
+        },
+        "min_fiber": 60,
+        "max_fiber": 120
+      },
+      "plus_A15_difference_and_B0": {
+        "states": 518400,
+        "output_codes": 7776,
+        "fiber_histogram": {
+          "60": 6912,
+          "120": 864
+        },
+        "min_fiber": 60,
+        "max_fiber": 120
+      }
+    },
+    "legal_year_parity_sigma": {
+      "observable_G_YEL_BLK": {
+        "states": 259200,
+        "output_codes": 864,
+        "fiber_histogram": {
+          "180": 288,
+          "360": 576
+        },
+        "min_fiber": 180,
+        "max_fiber": 360
+      },
+      "plus_P38_reflection": {
+        "states": 259200,
+        "output_codes": 864,
+        "fiber_histogram": {
+          "180": 288,
+          "360": 576
+        },
+        "min_fiber": 180,
+        "max_fiber": 360
+      },
+      "plus_derived_B0": {
+        "states": 259200,
+        "output_codes": 1296,
+        "fiber_histogram": {
+          "180": 1152,
+          "360": 144
+        },
+        "min_fiber": 180,
+        "max_fiber": 360
+      },
+      "plus_independent_A15_difference": {
+        "states": 259200,
+        "output_codes": 5184,
+        "fiber_histogram": {
+          "30": 1728,
+          "60": 3456
+        },
+        "min_fiber": 30,
+        "max_fiber": 60
+      },
+      "plus_A15_difference_and_B0": {
+        "states": 259200,
+        "output_codes": 7776,
+        "fiber_histogram": {
+          "30": 6912,
+          "60": 864
+        },
+        "min_fiber": 30,
+        "max_fiber": 60
+      }
+    },
+    "normal_form": "S=M+H; B0=Y+sigma*(S-D); delta=sigma*(N-1); YEL=B0+delta; BLK=B0-delta (mod12)",
+    "ordered_pair_preimages": {
+      "pair_code_count": 72,
+      "preimage_histogram": {
+        "1": 24,
+        "2": 48
+      },
+      "fixed_sigma_pair_code_count": {
+        "1": 60,
+        "-1": 60
+      },
+      "interpretation": "With known sigma, (YEL,BLK) identifies (B0,N) in the chosen numeric code. If sigma is unknown, some pairs have two (B0,sigma,N) preimages."
+    }
+  },
+  "nayin_source_candidates": {
+    "formal_legal_four_pillar_contexts": 518400,
+    "candidate_decode_tests": 2073600,
+    "source_code_distinct_count_distribution": {
+      "1": 4192,
+      "2": 116032,
+      "3": 298688,
+      "4": 99488
+    },
+    "natural_code_distinct_count_distribution": {
+      "1": 4192,
+      "2": 116032,
+      "3": 298688,
+      "4": 99488
+    },
+    "pairwise_equal_counts": {
+      "0-1": 103680,
+      "0-2": 103680,
+      "0-3": 103680,
+      "1-2": 103680,
+      "1-3": 103680,
+      "2-3": 103680
+    },
+    "candidate_slot_multiplicity_distribution": {
+      "1": 1061504,
+      "2": 796800,
+      "3": 198528,
+      "4": 16768
+    },
+    "candidate_slot_multiplicity_percent": {
+      "1": 51.1914,
+      "2": 38.4259,
+      "3": 9.5741,
+      "4": 0.8086
+    },
+    "source_to_natural_map_for_source_codes_1_to_5": [
+      2,
+      4,
+      3,
+      0,
+      1
+    ],
+    "source_to_natural_affine_Z5_representation_exists": false,
+    "source_vs_natural_offsets": [
+      {
+        "source_code": 1,
+        "source_offset": 0,
+        "natural_index": 2
+      },
+      {
+        "source_code": 2,
+        "source_offset": 1,
+        "natural_index": 4
+      },
+      {
+        "source_code": 3,
+        "source_offset": 2,
+        "natural_index": 3
+      },
+      {
+        "source_code": 4,
+        "source_offset": 3,
+        "natural_index": 0
+      },
+      {
+        "source_code": 5,
+        "source_offset": 4,
+        "natural_index": 1
+      }
+    ],
+    "encoding_note": "Bijective relabeling preserves equality/collision structure but changes numeric phase offsets. This source-to-natural permutation is not affine over Z5."
+  },
+  "evidence": {
+    "ALGEBRA_EXACT": true,
+    "ENUMERATION_PASS": true,
+    "historical_transmission": "NOT_TESTED",
+    "source_pillar_choice": "OPEN",
+    "XVAL_015": "UNTOUCHED",
+    "remote_CI": "NOT_RUN"
+  }
+}

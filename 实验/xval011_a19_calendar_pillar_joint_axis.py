@@ -284,7 +284,10 @@ def run():
         "day_rollover_policies":["ZiZheng","ZiChu"],
         "nayin_candidates":["N_Y","N_M","N_D","N_H"]},
       "operator_identities":{
-        "P38_G":"G=(M+H+2) mod12",
+        "A12_Bazi_Mingong_G":"G=(M+H+2) mod12",
+        "P38_rotator_readout":"P=(4-M-H) mod12",
+        "P38_A12_relation":"P=(6-G) mod12",
+        "B0_P38_relation":"B0+sigma*P=Y+sigma*(4-D_lunar) mod12",
         "yellow_black_base":"B0=(Y+sigma*(M-D_lunar+H)) mod12",
         "elimination":"B0-sigma*G=Y-sigma*(D_lunar+2) mod12",
         "month_shift":"delta_G=delta_M; delta_B0=sigma*delta_M mod12",
@@ -356,12 +359,13 @@ def operator_rows():
       {"edge":"A19-04","input":"UT,longitude,EOT","output":"LAST,H","operator":"LAST=UT+longitude/15+EOT/60; 2h C12 quantizer","note":"civil clock is separate"},
       {"edge":"A19-05","input":"year stem,solar month branch","output":"month pillar","operator":"Five Tiger: month stem=(2*year stem+month branch) mod10","note":"legality constraint"},
       {"edge":"A19-06","input":"day stem,H","output":"hour pillar","operator":"Five Rat: hour stem=(2*day stem+H) mod10","note":"day-date and Zi policy separate"},
-      {"edge":"A19-07","input":"M,H","output":"G","operator":"G=M+H+2 mod12","note":"P38 rotator"},
+      {"edge":"A19-07","input":"M,H","output":"G_A12","operator":"G=M+H+2 mod12","note":"A12 Bazi Mingong coordinate; not the native P38 readout"},
       {"edge":"A19-08","input":"Y,sigma,M,D_lunar,H","output":"B0","operator":"B0=Y+sigma*(M-D_lunar+H) mod12","note":"yellow-black base"},
       {"edge":"A19-09","input":"G,B0,Y,sigma,D_lunar","output":"residual","operator":"B0-sigma*G=Y-sigma*(D_lunar+2) mod12","note":"eliminates M,H"},
       {"edge":"A19-10","input":"B0,sigma,N_Y/N_M/N_D/N_H","output":"YEL,BLK","operator":"B0 +/- sigma*(N-1) mod12","note":"four NaYin sources remain open"},
       {"edge":"A19-11","input":"civil date,apparent date,Zi policy","output":"D_pillar","operator":"separate date basis and ZiChu/ZiZheng","note":"does not increment D_lunar at 23:00"},
-      {"edge":"A19-12","input":"M,H","output":"S=M+H mod12","operator":"quotient by anti-diagonal kernel {(t,-t)}","note":"G and B0 cannot identify M,H separately"},
+      {"edge":"A19-12","input":"M,H","output":"S=M+H mod12","operator":"quotient by anti-diagonal kernel {(t,-t)}","note":"A12 G and B0 cannot identify M,H separately"},
+      {"edge":"A19-13","input":"M,H","output":"P_P38","operator":"P=4-M-H=6-G_A12 mod12","note":"fixed reflection of A12 G; no independent M/H information"},
     ]
 
 def write_csv(path,rows):

@@ -179,7 +179,7 @@
 
 所以 H、日柱日期基准、民用时区是三个变量，不可合并。
 
-## 5. P38 与黄黑道底盘：发现精确的共同相位
+## 5. A12 命宫坐标、P38 卯位读数与黄黑底盘：共同依赖 M+H
 
 冻结公式：
 
@@ -316,3 +316,21 @@ A18 的 D+1 公式测试仍然是正确的代数敏感性测试，但不能据�
 - 香港天文台《2026 公历与农历日期对照表》：https://www.weather.gov.hk/en/gts/time/calendar/pdf/files/2026e.pdf
 - 香港天文台干支、五虎遁、五鼠遁表：https://www.weather.gov.hk/tc/gts/time/stemsandbranches.htm
 - 香港天文台关于农历年界与立春年界的说明：https://www.weather.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html
+
+
+## 11. A20 坐标审计勘误：A12 的 G 不应标为 P38_G
+
+A20 对照 A12 原报告与 P38 原始证据账，确认 A19 的数学核结论仍成立，但字段命名需要纠正。按 A19 固定坐标（M 为 1—12 月序，H 为子=0至亥=11）：
+
+- A12《三命通会》命宫坐标：G_A12=(M+H+2) mod12。
+- P38 卯位旋转读数：P_P38=(4-M-H) mod12。
+- 两者精确关系：P_P38=(6-G_A12) mod12。
+
+所以 P38 与 A12 的 G 是同一个 S=M+H 的两种固定反射读数，不是同名字段，也不是两份独立信息。A19 指标中旧键 P38_G 属命名错误，现改为 A12_Bazi_Mingong_G，并新增 P38_rotator_readout 与反射关系。A19 的反对角核、B0 消元恒等式及跨地点补偿结论不变；解释时必须保留 A12 与 P38 的坐标名称差异。
+
+用 P38 原生读数写黄黑底盘关系：
+B0+sigma*P_P38 = Y+sigma*(4-D_lunar) mod12。
+用 A12 G 写则为：
+B0-sigma*G_A12 = Y-sigma*(D_lunar+2) mod12。
+
+本勘误只修正变量归属与算子图，不改变 A19 原始采样结果。

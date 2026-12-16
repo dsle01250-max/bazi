@@ -1,0 +1,11 @@
+edge_id,input,output,operator,type,identifiability_note
+A20-01,M,H,G_A12,G=M+H+2 mod12,C12xC12 -> C12,anti-diagonal kernel C12; 144->12
+A20-02,M,H,P38,P=4-M-H mod12 = 6-G_A12,C12xC12 -> C12,fixed reflection of A12 G; no new information
+A20-03,M,H,B0,B0=Y+sigma*(M-D+H),depends on S=M+H,shares anti-diagonal kernel with A12 G
+A20-04,M,H,A15 second coordinate,A=M+1-H mod12,complementary C12 coordinate,with G image72/fiber2; residual diagonal C2
+A20-05,day stem,H,hour stem,g=(2*day_stem+H) mod10,restricted separator,distinguishes residual H vs H+6
+A20-06,year pillar,M,N_M,49-number NaYin lookup,restricted separator,M->M+6 changes NaYin in 720/720 pairs
+A20-07,day pillar,H,N_H,49-number NaYin lookup,restricted separator,H->H+6 changes NaYin in 720/720 pairs
+A20-08,year pillar,N_Y,49-number NaYin lookup,invariant under residual action,does not separate M/H antipode
+A20-09,day pillar,N_D,49-number NaYin lookup,invariant under residual action,does not separate M/H antipode
+A20-10,hour stem,black symbol,A16 ten-stem lookup,restricted separator,injective on ten stems; distinguishes antipodal H pair
