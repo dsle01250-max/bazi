@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "modulus": 12,
+  "branch_order": [
+    "子",
+    "丑",
+    "寅",
+    "卯",
+    "辰",
+    "巳",
+    "午",
+    "未",
+    "申",
+    "酉",
+    "戌",
+    "亥"
+  ],
+  "calendar_rule": {
+    "start_map": "S(x)=(2*x+8) mod 12",
+    "start_map_table": {
+      "子": "申",
+      "丑": "戌",
+      "寅": "子",
+      "卯": "寅",
+      "辰": "辰",
+      "巳": "午",
+      "午": "申",
+      "未": "戌",
+      "申": "子",
+      "酉": "寅",
+      "戌": "辰",
+      "亥": "午"
+    },
+    "image_branches": "子寅辰午申戌",
+    "image_size": 6,
+    "opposite_pair_invariance": true,
+    "linear_part_kernel_differences": [
+      0,
+      6
+    ],
+    "god_order": [
+      "青龙",
+      "明堂",
+      "天刑",
+      "朱雀",
+      "金匮",
+      "天德",
+      "白虎",
+      "玉堂",
+      "天牢",
+      "元武",
+      "司命",
+      "勾陈"
+    ],
+    "yellow_gods": [
+      "青龙",
+      "明堂",
+      "金匮",
+      "天德",
+      "玉堂",
+      "司命"
+    ],
+    "black_gods": [
+      "天刑",
+      "朱雀",
+      "白虎",
+      "天牢",
+      "元武",
+      "勾陈"
+    ],
+    "month_day_rows_checked": 12,
+    "day_hour_rows_checked": 12,
+    "outputs_checked": 288,
+    "every_row_contains_each_god_once": true,
+    "yellow_black_counts_per_row": [
+      6,
+      6
+    ]
+  },
+  "natal_rule": {
+    "base": "B=(Y+sigma*(M-D+H)) mod 12",
+    "yellow": "YEL=(B+sigma*(N-1)) mod 12",
+    "black": "BLK=(B-sigma*(N-1)) mod 12",
+    "formal_states_checked": 518400,
+    "increments": {
+      "Y_plus_1": "both +1",
+      "M_plus_1": "both +sigma",
+      "D_plus_1": "both -sigma",
+      "H_plus_1": "both +sigma",
+      "N_plus_1": "yellow +sigma; black -sigma"
+    },
+    "pair_relations": {
+      "YEL_plus_BLK": "2B mod 12",
+      "YEL_minus_BLK": "2*sigma*(N-1) mod 12",
+      "construction_center": "B is explicit; modular division by 2 is not unique in Z12"
+    }
+  },
+  "comparison": {
+    "shared": [
+      "ordered Z12 branch cycle",
+      "anchor plus relative counting",
+      "orientation reversal is meaningful"
+    ],
+    "calendar_start_map_bijective": false,
+    "calendar_start_map_linear_coefficient": 2,
+    "natal_base_coefficients": {
+      "Y": 1,
+      "M": "sigma",
+      "D": "-sigma",
+      "H": "sigma"
+    },
+    "direct_bijective_affine_equivalence_supported": false,
+    "historical_transmission": "OPEN; no historical transmission claim"
+  },
+  "source_correction": {
+    "kaoyuan_rule": "Six-pair start table belongs to quoted 考原曰 rule.",
+    "xiejibianfangshu_jinan": "天罡加建 and 北斗 explanation belong to compiler's subsequent 今按.",
+    "semantic_caution": "The same 今按 says calendrical 黄黑 is 吉凶 distinction, not astronomical ecliptic."
+  }
+}
