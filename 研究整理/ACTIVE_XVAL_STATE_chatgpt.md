@@ -5,7 +5,7 @@ Current method: MFP-v2.1 (MFP-v2.0 preserved)
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
 Current node: XVAL-011-A30 (sequence); A29-EXT-3.1 (parallel validation)
-MFP_V2_1_ACTIVE; A29_EXT3_1_TANGENCY_ROOT_SCAN_PASS; A29_EXT3_1_INTERVAL_TOPOLOGY_EXHAUSTIVE_PASS; A29_EXT3_1_ANGLE_UNWRAP_PASS; A29_EXT3_1_TIME_AXIS_COORDINATE_CONTRACT_PASS; A29_EXT3_1_LOCAL_31_TESTS_PASS; A29_EXT3_1_REMOTE_CI_PASS; REAL_EPHEMERIS_NOT_CONNECTED; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; A30_NOTEBOOK_CROSSCHECK_PASS; COMMITTED_UNITTEST_NOT_EXECUTED; REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
+MFP_V2_1_ACTIVE; A29_EXT3_1_TANGENCY_ROOT_SCAN_PASS; A29_EXT3_1_INTERVAL_TOPOLOGY_EXHAUSTIVE_PASS; A29_EXT3_1_ANGLE_UNWRAP_PASS; A29_EXT3_1_TIME_AXIS_COORDINATE_CONTRACT_PASS; A29_EXT3_1_LOCAL_31_TESTS_PASS; A29_EXT3_1_REMOTE_CI_PASS; A29_EXT3_2_SWISSMOSHER_ADAPTER_PASS; A29_EXT3_2_48H_TITHI_ROOT_CROSSCHECK_PASS; A29_EXT3_2_TROPICAL_SIDEREAL_ELONGATION_INVARIANCE_PASS; A29_EXT3_2_LOCAL_8_ADAPTER_TESTS_PASS; A29_EXT3_2_REMOTE_CI_PENDING; REAL_ELECTION_RULE_WINDOWS_PARTIAL; REAL_EPHEMERIS_NOT_CONNECTED; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; A30_NOTEBOOK_CROSSCHECK_PASS; COMMITTED_UNITTEST_NOT_EXECUTED; REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -457,3 +457,13 @@ GitHub Actions run 49780197010 tested commit 4ef1a827eb855dd4398ecba7e1ae2a1f95e
 
 
 - Remote CI: GitHub Actions run 49883778449, commit e733d9f51456e7ce33ad2602b83befc9b9194370, SUCCESS; 64/64 tests PASS (31 new time-window tests, 29 existing Yatra/ephemeris tests, 4 Arabic aspect tests). This validates code regression only, not real ephemeris outputs.
+
+
+## XVAL-011-A29-EXT-3.2 summary (2026-12-17; MFP-v2.1)
+- Added a narrowly typed Swiss Ephemeris Moshier provider: UT1 JD only; geocentric true ecliptic of date; tropical or explicitly Lahiri sidereal; source flag checked. Topocentric and non-UT1 inputs fail closed.
+- Real 48h geocentric Moon-Sun sample (2026-12-16 00:00 to 2026-12-18 00:00 UT1): elongation 75.8174105516°→99.0123379300°; 84° and 96° boundaries reproduced.
+- New root solver vs prior periodic crossing/bisection implementation: differences +0.119s and -0.061s, both within prior 0.5s tolerance; residuals 2.59e-8° and 7.30e-10°.
+- Tithi 7/8/9 windows span 17.2724h / 24.6688h / 6.0587h, totaling 48h. Adjacent windows currently share closed boundary instants under inclusive predicates; source-specific boundary ownership remains open.
+- Tropical and Lahiri-sidereal Moon-Sun elongation invariant across 49/49 samples to <1e-9°.
+- New adapter tests 8/8 PASS locally; combined new engine + adapter 39/39 PASS locally. Remote CI pending.
+- No independent ephemeris source comparison; no topocentric or real Manazil/Xiu stellar boundaries; no historical transmission; XVAL-015 untouched.
