@@ -250,3 +250,15 @@ MFP-v2.1 强制穷举的是“完整有限定义域 × 明确声明的候选算�
 当候选语法未完成、全域输入不完整或精确同构算法未运行时，必须如实标记 NOT_RUN / BOUNDED / PARTIAL。不得将其写成 PASS。
 
 历史传承仍独立暂停；XVAL-015 不受本方法版本影响。
+
+
+## MFP-v2.1 mandatory addendum — derived-feature dependency and joint support (A29)
+From XVAL-011-A29 onward, every multi-feature system must:
+1. Freeze primitive continuous variables, coordinate frames, units, epochs and origins before naming derived features.
+2. Represent every derived linear form as a typed coefficient vector; compute pairwise determinants, Smith normal forms, kernels, images, fibers and minimal inverse selectors.
+3. For three or more quantizers, enumerate the full joint support and joint fiber/area distribution. Pairwise cross-tabs alone are insufficient.
+4. Compute pairwise mutual information and higher-order total correlation under an explicitly stated measure (uniform angular area, uniform time, ephemeris sampling, or source-table weights).
+5. Separate exact finite-grid enumeration, exact continuous-domain proof, real-ephemeris validation and source-semantic verification.
+6. Do not count derived features as independent votes or scores unless conditional-independence tests support that treatment.
+7. Preserve non-injective mappings as quotient/fiber structures; never invent a unique inverse without the required selector.
+A29's N/T/Y result is the reference counterexample: pairwise mutual information is zero while joint total correlation is positive.

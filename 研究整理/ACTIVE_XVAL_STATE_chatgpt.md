@@ -4,8 +4,8 @@ Updated: 2026-12-16
 Current method: MFP-v2.1 (MFP-v2.0 preserved)
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A27
-Current status: MFP_V2_1_EXHAUSTIVE_ISOMORPHISM_GATE_ACTIVE; MATH_FIRST_BLIND_SEARCH_REQUIRED; FINITE_AFFINE_ENUMERATOR_PASS; REVERSE_RECONSTRUCTION_REQUIRED; A27_UNIVERSAL_TYPED_ONTOLOGY; A27_COMPONENT_REGISTRY; A27_RULE_SCHEMA; A27_SEXAGENARY_PARITY_BIJECTION_PASS; A27_TEN_GODS_5x2_DECOMPOSITION_PASS; A27_NAYIN_2_FIBER_PAIRING_PASS; A27_IDEAL_ANGLE_QUANTIZERS_PASS; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; A24_A16_C60_PHASE_PRESERVING_LIFT; A24_A17_TYPED_QUOTIENT; A24_A15_A16_AFFINE_SEMIGROUP; A24_49_SLOT_EPSILON_ETA_SPLIT; A24_QUOTIENT_SECTION_SENSITIVITY; A25_C5_AFFINE_INVOLUTION_CLASSIFICATION; A25_72_C60_CRT_LIFTS; A25_49_SLOT_EPSILON_SELECTOR_DEPENDENCE; A25_A15_COMMUTATOR; A25_A17_QUOTIENT_DESCENT; A25_A8_MOD4_COMPATIBILITY; A25_36_PAIR_SEMIGROUPS; A25_C5_AFFINE_ORBIT_PARTITIONS; A26_F5_CENTRALIZER_NORMALIZER; A26_RELATIVE_OFFSET_RATIO; A26_RANK_STRATIFIED_CRT_FIBERS; A26_A8_STABLE_IMAGE_RESTRICTION_EXACT; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A29
+Current status: MFP_V2_1_EXHAUSTIVE_ISOMORPHISM_GATE_ACTIVE; A28_TYPED_INPUT_CONTRACT_PASS; A29_PANCHANGA_PHASE_GRID_EXHAUSTIVE_PASS; A29_NTY_PAIRWISE_INDEPENDENCE_JOINT_DEPENDENCE_PROVED; A29_KARANA_TITHI_REFINEMENT_PASS; A29_Z60xZ7_CRT_PRODUCT_BIJECTION_PASS; TEMPORAL_HOUR_GEOMETRY_BASELINE_ONLY; VARIABLE_MANSION_BOUNDARIES_OPEN; SOURCE_RULE_AUDIT_OPEN; REAL_EPHEMERIS_SAME_INSTANT_ALIGNMENT_NOT_RUN; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -342,3 +342,12 @@ Scope: canonical typed time/site/ephemeris/calendar/quantizer/electional input c
 Results: (Moon-Sun, Moon+Sun) map on the 360-grid has domain 129,600, image 64,800, kernel {(0,0),(180,180)}, every fiber size 2; common-origin shift cancels in difference and doubles in sum. Uniform 27/28 partitions yield 54 aligned vs 55 generic common-refinement cells. Chinese 12 Jie boundaries are 15 degrees offset from tropical 12-sign boundaries, producing a 24-cell bipartite cycle; 24 solar-term sectors instead refine tropical 12 sectors two-to-one. Tithi 30x12-degree bins refine into 60x6-degree karana half-bins, two per tithi.
 Assets: A28 report, blind component catalog, semantic reveal key, typed input contract, electional compatibility CSV, 42-row partition sweep CSV, metrics JSON, standard-library sweep script and unit tests.
 Status: anonymous finite offset/orientation sweep PASS within declared grammar; historical source rules OPEN; variable star-mansion boundaries NOT_RUN; real same-instant ephemeris alignment NOT_RUN; full graph/hypergraph isomorphism NOT_RUN. Historical transmission remains suspended; XVAL-015 untouched.
+
+
+## XVAL-011-A29 durable record
+GitHub: 研究整理/XVAL-011-A29_日月相位三量化依赖与时辰行星时CRT耦合_chatgpt.md
+Method: MFP-v2.1 plus mandatory derived-feature dependency audit.
+Scope: exact Z1080² Sun/Moon phase grid; linear-form determinants/SNF; N/T/Y/K quantizer pair and triple support; exact rational-area patterns; common-origin covariance; 27/27 moving partition offsets; Z60 hour-pillar CRT × Z7 planetary-hour product; temporal-hour geometry.
+Results: (D,U) map domain 1,166,400, image 583,200, kernel/fiber 2; (M,D) and (M,U) are bijective bases. N/T/Y pairwise marginals are uniform and pairwise mutual information is zero, but only 3,078/21,870=19/135 triples are reachable; total correlation 3.254678 bits. T=floor(K/2). Synchronized equal-hour baseline yields all 420 Z60×Z7 hour-pillar/planetary-hour combinations exactly once over 35 days. Seasonal temporal hours break any assumed fixed two-hour alignment.
+Assets: report, input contract, semantic reveal key, dependency schema, standard-library experiment, unit tests, metrics JSON and complete machine tables JSON.
+Status: finite-grid exhaustive and exact rational-area audit PASS; CRT product PASS; temporal-hour result is analytic idealized baseline only; source-specific rules, unequal mansion boundaries, real ephemeris and historical transmission remain OPEN/SUSPENDED.

@@ -1,0 +1,206 @@
+{
+  "node": "XVAL-011-A29",
+  "date": "2026-12-16",
+  "method": "MFP-v2.1",
+  "test_status": "PASS_LOCAL_STANDARD_LIBRARY_ASSERTIONS",
+  "phase_grid": {
+    "modulus": 1080,
+    "unit_degrees": "1/3",
+    "domain_states": 1166400,
+    "DU_image": 583200,
+    "DU_kernel": 2,
+    "DU_fiber": 2
+  },
+  "linear_bases": [
+    {
+      "outputs": [
+        "M",
+        "D"
+      ],
+      "determinant": 1,
+      "SNF": [
+        1,
+        1
+      ],
+      "kernel": 1
+    },
+    {
+      "outputs": [
+        "M",
+        "U"
+      ],
+      "determinant": -1,
+      "SNF": [
+        1,
+        1
+      ],
+      "kernel": 1
+    },
+    {
+      "outputs": [
+        "D",
+        "U"
+      ],
+      "determinant": -2,
+      "SNF": [
+        1,
+        2
+      ],
+      "kernel": 2
+    }
+  ],
+  "pairwise_quantizer_results": {
+    "N_T": {
+      "pairs": 810,
+      "fiber": 1440
+    },
+    "N_Y": {
+      "pairs": 729,
+      "fiber": 1600
+    },
+    "T_Y": {
+      "pairs": 810,
+      "fiber": 1440
+    },
+    "N_K": {
+      "pairs": 1620,
+      "fiber": 720
+    },
+    "K_Y": {
+      "pairs": 1620,
+      "fiber": 720
+    },
+    "T_K": {
+      "pairs": 60,
+      "fiber": 19440
+    }
+  },
+  "NTY": {
+    "cartesian": 21870,
+    "reachable": 3078,
+    "support_fraction": "19/135",
+    "NT_pairs_with_3_Y": 162,
+    "NT_pairs_with_4_Y": 648,
+    "three_yoga_tithi_indices": [
+      0,
+      9,
+      10,
+      19,
+      20,
+      29
+    ],
+    "area_patterns": [
+      {
+        "pattern": [
+          324,
+          396,
+          720
+        ],
+        "pairs": 162
+      },
+      {
+        "pattern": [
+          4,
+          256,
+          464,
+          716
+        ],
+        "pairs": 162
+      },
+      {
+        "pattern": [
+          16,
+          196,
+          524,
+          704
+        ],
+        "pairs": 162
+      },
+      {
+        "pattern": [
+          36,
+          144,
+          576,
+          684
+        ],
+        "pairs": 162
+      },
+      {
+        "pattern": [
+          64,
+          100,
+          620,
+          656
+        ],
+        "pairs": 162
+      }
+    ],
+    "entropy_bits": {
+      "H_N": 4.754887502163468,
+      "H_T": 4.906890595608519,
+      "H_Y": 4.754887502163468,
+      "H_NTY": 11.161987574875818,
+      "I_N_T": 0,
+      "I_N_Y": 0,
+      "I_T_Y": 0,
+      "total_correlation": 3.254678025059638
+    }
+  },
+  "karana_tithi": {
+    "K_slots": 60,
+    "T_bins": 30,
+    "relation": "T=floor(K/2)"
+  },
+  "yoga_nakshatra_offsets": {
+    "classes": 40,
+    "aligned": {
+      "cells": 27,
+      "components": 27
+    },
+    "nonzero": {
+      "cells": 54,
+      "components": 1
+    },
+    "half_bin_edge_weights": {
+      "20": 54
+    }
+  },
+  "clock_cycle": {
+    "chinese_hour_pillars": 60,
+    "planetary_hour_lords": 7,
+    "joint_states": 420,
+    "period_hours": 840,
+    "period_days": 35,
+    "CRT_bijection": true
+  },
+  "temporal_hour_controls": [
+    {
+      "latitude": 40,
+      "declination": 0,
+      "day_hours": 12,
+      "day_hora_min": 60,
+      "night_hora_min": 60
+    },
+    {
+      "latitude": 40,
+      "declination": 23.44,
+      "day_hours": 14.844553862832557,
+      "day_hora_min": 74.22276931416279,
+      "night_hora_min": 45.77723068583722
+    },
+    {
+      "latitude": 40,
+      "declination": -23.44,
+      "day_hours": 9.155446137167443,
+      "day_hora_min": 45.77723068583722,
+      "night_hora_min": 74.22276931416279
+    }
+  ],
+  "limits": [
+    "source rules not verified",
+    "real ephemeris not used",
+    "unequal mansion boundaries open",
+    "history suspended",
+    "XVAL-015 untouched"
+  ]
+}

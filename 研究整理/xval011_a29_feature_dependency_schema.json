@@ -1,0 +1,29 @@
+{
+  "schema_version": "MFP-v2.1-FEATURE-DEPENDENCY-ADDENDUM-1.0",
+  "mandatory_steps": [
+    "freeze primitive continuous variables and coordinate types",
+    "enumerate typed linear forms and pairwise determinant/SNF/kernel/image/fiber data",
+    "for 3+ quantizers, enumerate joint support and joint fiber/area distribution",
+    "calculate pairwise mutual information and higher-order total correlation under an explicit measure",
+    "derive exact continuous-area results where possible and distinguish them from finite-grid counts",
+    "test common-origin invariants/covariants and the minimal supplement needed for inversion",
+    "do not count derived features as independent votes without conditional-independence evidence"
+  ],
+  "required_outputs": [
+    "typed_dependency_graph",
+    "pairwise_cross_tables",
+    "joint_support_table",
+    "fiber_or_area_distribution",
+    "information_metrics_with_measure",
+    "inverse_kernel_image_and_minimal_supplement",
+    "negative_controls",
+    "source_semantic_status"
+  ],
+  "prohibited_shortcuts": [
+    "pairwise independence implies joint independence",
+    "same number of sectors implies same partition",
+    "same label names imply same algorithm",
+    "a finite grid sweep proves historical source usage",
+    "a many-to-one mapping has a unique inverse without a selector"
+  ]
+}

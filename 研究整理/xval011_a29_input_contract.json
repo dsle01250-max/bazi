@@ -1,0 +1,110 @@
+{
+  "schema_version": "XVAL-011-A29-INPUT-CONTRACT-1.0",
+  "node": "XVAL-011-A29",
+  "method": "MFP-v2.1",
+  "phase_space": {
+    "primitive_variables": {
+      "s": {
+        "type": "circular_angle",
+        "domain": "Z_1080",
+        "unit_degrees": "1/3"
+      },
+      "m": {
+        "type": "circular_angle",
+        "domain": "Z_1080",
+        "unit_degrees": "1/3"
+      }
+    },
+    "linear_forms": {
+      "M": {
+        "coefficients": [
+          0,
+          1
+        ],
+        "formula": "m"
+      },
+      "D": {
+        "coefficients": [
+          -1,
+          1
+        ],
+        "formula": "m-s mod1080"
+      },
+      "U": {
+        "coefficients": [
+          1,
+          1
+        ],
+        "formula": "m+s mod1080"
+      }
+    },
+    "quantizers": {
+      "N": {
+        "input": "M",
+        "bins": 27,
+        "width": 40
+      },
+      "T": {
+        "input": "D",
+        "bins": 30,
+        "width": 36
+      },
+      "Y": {
+        "input": "U",
+        "bins": 27,
+        "width": 40
+      },
+      "K": {
+        "input": "D",
+        "bins": 60,
+        "width": 18
+      }
+    },
+    "measure": "uniform angular area on T^2; exact rational-area integration plus full Z_1080^2 enumeration",
+    "constraints": [
+      "S and M share angular frame, epoch, origin and direction.",
+      "T and K share D and are nested.",
+      "U shifts by twice a common zero-point shift; D is invariant.",
+      "Equal 27-sector prototype does not replace unequal source-defined mansion boundaries."
+    ]
+  },
+  "time_space": {
+    "two_hour_slot": {
+      "domain": "Z_60",
+      "meaning": "synchronized equal two-hour slot baseline"
+    },
+    "hour_pillar": {
+      "formula": "(t mod10,t mod12)",
+      "validity": "same parity"
+    },
+    "planetary_hour_lord": {
+      "formula": "ChaldeanOrder[(2*t) mod7]",
+      "scope": "equal-hour synchronized baseline"
+    },
+    "temporal_hours": {
+      "daylight": "D/12",
+      "nighttime": "(24-D)/12",
+      "day_length_formula": "D=2*acos((sin(h0)-sin(phi)*sin(delta))/(cos(phi)*cos(delta)))/15 deg per hour",
+      "assumptions": [
+        "geometric h0=0",
+        "no refraction",
+        "no terrain"
+      ]
+    },
+    "day_boundary_variants": [
+      "midnight",
+      "sunrise",
+      "sunset",
+      "Zi-chu",
+      "Zi-zheng",
+      "source-defined"
+    ]
+  },
+  "provenance": {
+    "historical_sources_used": false,
+    "real_ephemeris_used": false,
+    "source_rule_status": "OPEN",
+    "historical_transmission": "SUSPENDED",
+    "xval015": "UNTOUCHED"
+  }
+}
