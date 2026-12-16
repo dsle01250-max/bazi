@@ -3,7 +3,7 @@
 日期：2026-12-17  
 方法：MFP-v2.1；数学盲检先于语义解释  
 前置 HEAD：31bd76f690ae66e701aa26cd5567e36e8a7bfed3  
-状态：LOCAL_8_ADAPTER_TESTS_PASS / REAL_GEOCENTRIC_MOON_WINDOWS_REPRODUCED / REMOTE_CI_PENDING
+状态：LOCAL_8_ADAPTER_TESTS_PASS / REAL_GEOCENTRIC_MOON_WINDOWS_REPRODUCED / REMOTE_72_TESTS_PASS
 
 ## 1. 本轮目标
 
@@ -78,3 +78,8 @@
 3. 引入第二个独立星历源或JPL DE文件，对84°/96°边界做真正的模型差值审计。
 4. 取得真实Manazil与中国二十八宿不等宽恒星边界表，再生成其连续状态函数。
 5. 完成四传统各自的硬否决/软偏好窗口后，才比较交集、差集、时长和边界偏移。
+
+
+## 7. 远端CI验收补记
+
+GitHub Actions run 49885069487 对提交 85232d12cfc3a9451a879bbf0c056abdc6489ebc 执行成功，72/72 tests PASS：连续窗口引擎31项、Swiss Moshier适配器8项、既有Yātrā/星历引擎29项、阿拉伯方面算子4项。该验收确认代码在GitHub Actions的Python 3.12与固定pyswisseph依赖环境中通过；不等于独立星历源比较，也不替代古典原典规则校勘。
