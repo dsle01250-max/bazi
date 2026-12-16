@@ -1,0 +1,208 @@
+{
+  "schema_version": "XVAL-011-A30-HOUSE-SYSTEM-REGISTRY-1.0",
+  "distinct_systems": 24,
+  "codes_including_A_E_alias": 25,
+  "implemented": [
+    "O",
+    "A/E",
+    "W",
+    "V",
+    "D"
+  ],
+  "systems": [
+    {
+      "codes": [
+        "P"
+      ],
+      "name": "Placidus",
+      "family": "temporal_semiarc",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "K"
+      ],
+      "name": "Koch",
+      "family": "time_based",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "O"
+      ],
+      "name": "Porphyry",
+      "family": "ecliptic_quadrant_trisection",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "R"
+      ],
+      "name": "Regiomontanus",
+      "family": "celestial_equator_great_circle",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "C"
+      ],
+      "name": "Campanus",
+      "family": "prime_vertical_great_circle",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "A",
+        "E"
+      ],
+      "name": "Equal ASC",
+      "family": "ecliptic_equal_from_ascendant",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "W"
+      ],
+      "name": "Whole Sign",
+      "family": "whole_sign_from_ascendant",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "V"
+      ],
+      "name": "Vehlow Equal",
+      "family": "ecliptic_equal_ascendant_centered",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "D"
+      ],
+      "name": "Equal MC",
+      "family": "meridian_equal",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "N"
+      ],
+      "name": "Equal Aries",
+      "family": "fixed_ecliptic_equal",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "B"
+      ],
+      "name": "Alcabitius",
+      "family": "temporal_semiarc",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "Y"
+      ],
+      "name": "APC",
+      "family": "specialized",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "X"
+      ],
+      "name": "Axial Rotation / Meridian",
+      "family": "equatorial_meridian",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "H"
+      ],
+      "name": "Azimuthal / Horizontal",
+      "family": "horizon_azimuth",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "F"
+      ],
+      "name": "Carter Poli-Equatorial",
+      "family": "equatorial_specialized",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "G"
+      ],
+      "name": "Gauquelin 36 sectors",
+      "family": "36_sector_rotation",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "I"
+      ],
+      "name": "Sunshine (Treindl solution)",
+      "family": "solar_arc_specialized",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "i"
+      ],
+      "name": "Sunshine (Makransky solution)",
+      "family": "solar_arc_specialized",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "U"
+      ],
+      "name": "Krusinski-Pisa-Goelzer",
+      "family": "great_circle_specialized",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "M"
+      ],
+      "name": "Morinus",
+      "family": "equatorial",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "T"
+      ],
+      "name": "Polich/Page Topocentric",
+      "family": "topocentric_time_space",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "L"
+      ],
+      "name": "Pullen SD",
+      "family": "sinusoidal_specialized",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "Q"
+      ],
+      "name": "Pullen SR",
+      "family": "ratio_specialized",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    },
+    {
+      "codes": [
+        "S"
+      ],
+      "name": "Sripati",
+      "family": "porphyry_midpoint_variant",
+      "status": "REGISTERED_NOT_IMPLEMENTED"
+    }
+  ],
+  "polar_note": "Swiss Ephemeris documents Placidus/Koch failure beyond polar circle and Porphyry fallback; record fallback rather than treating it as native output."
+}

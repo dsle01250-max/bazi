@@ -1,0 +1,78 @@
+{
+  "schema_version": "XVAL-011-A30-INPUT-CONTRACT-1.0",
+  "node": "XVAL-011-A30",
+  "method": "MFP-v2.1",
+  "primitive_inputs": {
+    "time": {
+      "JD_UT1": "earth_rotation",
+      "JD_TT": "precession_nutation",
+      "UTC": "civil_input_only"
+    },
+    "location": {
+      "latitude_deg": "north_positive",
+      "longitude_deg": "east_positive"
+    },
+    "orientation": {
+      "obliquity_deg": "epsilon",
+      "nutation_longitude_deg": "delta_psi",
+      "equation_of_equinoxes_deg": "explicit_input"
+    },
+    "ecliptic": {
+      "longitude_deg": "lambda",
+      "latitude_deg": "beta"
+    },
+    "frames": [
+      "J2000_mean_equator_equinox",
+      "date_mean_equator_equinox",
+      "date_true_equator_equinox",
+      "tropical_ecliptic",
+      "sidereal_ecliptic_with_ayanamsa"
+    ],
+    "time_conventions": [
+      "UTC",
+      "UT1",
+      "TT",
+      "local_mean_solar_time",
+      "local_apparent_solar_time",
+      "civil_time",
+      "Zi-chu",
+      "Zi-zheng"
+    ]
+  },
+  "transformations": {
+    "ERA": "2*pi*frac(0.7790572732640+1.00273781191135448*(JD_UT1-2451545.0))",
+    "GMST06": "ERA+IAU2006_precession_polynomial(TT)",
+    "GAST": "GMST06+equation_of_equinoxes",
+    "LST": "GAST+east_longitude",
+    "solar_hour_angle": "15*(local_apparent_solar_hours-12)",
+    "ARMC": "RA_sun+solar_hour_angle",
+    "MC": "atan2(sin(ARMC),cos(epsilon)*cos(ARMC))",
+    "ASC": "ecliptic_horizon_intersection_east_branch_vector_formula"
+  },
+  "discrete_candidates": {
+    "month_branch": "M=(2+floor(((lambda_sun-315) mod360)/30)) mod12; M=0 Zi month starts at lambda=255",
+    "hour_branch": "H=floor(((local_apparent_solar_hours+1) mod24)/2) mod12; H=0 Zi centered at local apparent midnight",
+    "bazi_mingong": "(M+H+2) mod12",
+    "ziwei_mingong": "(M+1-H) mod12",
+    "ziwei_shengong": "(M+H+1) mod12"
+  },
+  "measures": {
+    "anchor_grid": "uniform 12x12 discrete M,H states; month-start and hour-center representatives",
+    "continuous_grid": "uniform solar ecliptic longitude and uniform local apparent solar time; 0.5 degree x 0.5 hour; 34560 states per latitude",
+    "warning": "Neither measure is a historical birth distribution or an ephemeris-weighted measure."
+  },
+  "validation_levels": [
+    "algebraic identity",
+    "anchor-grid exhaustive",
+    "continuous synthetic grid",
+    "real ephemeris",
+    "primary-source semantics",
+    "historical transmission"
+  ],
+  "status": {
+    "real_ephemeris": "NOT_RUN",
+    "source_semantics": "OPEN",
+    "historical_transmission": "SUSPENDED",
+    "XVAL_015": "UNTOUCHED"
+  }
+}

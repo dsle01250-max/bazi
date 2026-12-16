@@ -1,0 +1,242 @@
+{
+  "node": "XVAL-011-A30",
+  "method": "MFP-v2.1",
+  "anchor_grid": {
+    "states": 144,
+    "G_to_MC_exact": 144,
+    "G_to_MC_accuracy": 1,
+    "MC_linear_proxy_error": {
+      "mean_abs_deg": 1.9275968459910318,
+      "max_abs_deg": 4.910221568770567
+    },
+    "latitude_summary": {
+      "0": {
+        "G_plus_3_to_ASC_accuracy": 1,
+        "G_to_ASC_best_affine": {
+          "accuracy": 1,
+          "a": 1,
+          "b": 3,
+          "correct": 144,
+          "n": 144
+        },
+        "A_to_MC_best_affine": {
+          "accuracy": 0.16666666666666666,
+          "a": 11,
+          "b": 11,
+          "correct": 24,
+          "n": 144
+        }
+      },
+      "20": {
+        "G_plus_3_to_ASC_accuracy": 1,
+        "G_to_ASC_best_affine": {
+          "accuracy": 1,
+          "a": 1,
+          "b": 3,
+          "correct": 144,
+          "n": 144
+        },
+        "A_to_MC_best_affine": {
+          "accuracy": 0.16666666666666666,
+          "a": 11,
+          "b": 11,
+          "correct": 24,
+          "n": 144
+        }
+      },
+      "30": {
+        "G_plus_3_to_ASC_accuracy": 0.8333333333333334,
+        "G_to_ASC_best_affine": {
+          "accuracy": 0.8333333333333334,
+          "a": 1,
+          "b": 3,
+          "correct": 120,
+          "n": 144
+        },
+        "A_to_MC_best_affine": {
+          "accuracy": 0.16666666666666666,
+          "a": 11,
+          "b": 11,
+          "correct": 24,
+          "n": 144
+        }
+      },
+      "40": {
+        "G_plus_3_to_ASC_accuracy": 0.5833333333333334,
+        "G_to_ASC_best_affine": {
+          "accuracy": 0.5833333333333334,
+          "a": 1,
+          "b": 3,
+          "correct": 84,
+          "n": 144
+        },
+        "A_to_MC_best_affine": {
+          "accuracy": 0.16666666666666666,
+          "a": 11,
+          "b": 11,
+          "correct": 24,
+          "n": 144
+        }
+      },
+      "50": {
+        "G_plus_3_to_ASC_accuracy": 0.4166666666666667,
+        "G_to_ASC_best_affine": {
+          "accuracy": 0.4166666666666667,
+          "a": 1,
+          "b": 3,
+          "correct": 60,
+          "n": 144
+        },
+        "A_to_MC_best_affine": {
+          "accuracy": 0.16666666666666666,
+          "a": 11,
+          "b": 11,
+          "correct": 24,
+          "n": 144
+        }
+      },
+      "60": {
+        "G_plus_3_to_ASC_accuracy": 0.16666666666666666,
+        "G_to_ASC_best_affine": {
+          "accuracy": 0.3333333333333333,
+          "a": 1,
+          "b": 4,
+          "correct": 48,
+          "n": 144
+        },
+        "A_to_MC_best_affine": {
+          "accuracy": 0.16666666666666666,
+          "a": 11,
+          "b": 11,
+          "correct": 24,
+          "n": 144
+        }
+      }
+    }
+  },
+  "continuous_grid": {
+    "lambda_step_deg": 0.5,
+    "time_step_hours": 0.5,
+    "states_per_latitude": 34560,
+    "measure": "uniform lambda_sun x uniform local apparent solar time",
+    "G_to_MC_best_affine_accuracy": 0.613917824074074,
+    "G_to_MC_mutual_information_bits": 2.5687194552456947,
+    "A_to_MC_best_affine_accuracy": 0.1115162037037037,
+    "A_to_MC_mutual_information_bits": 0.04781476704741827,
+    "latitude_rows": [
+      {
+        "latitude_deg": 0,
+        "G_to_ASC_best_affine_accuracy": 0.6138020833333333,
+        "G_to_ASC_MI_bits": 2.5687887361125887
+      },
+      {
+        "latitude_deg": 20,
+        "G_to_ASC_best_affine_accuracy": 0.5784722222222223,
+        "G_to_ASC_MI_bits": 2.551196100816174
+      },
+      {
+        "latitude_deg": 30,
+        "G_to_ASC_best_affine_accuracy": 0.5403356481481482,
+        "G_to_ASC_MI_bits": 2.531130884769939
+      },
+      {
+        "latitude_deg": 40,
+        "G_to_ASC_best_affine_accuracy": 0.48130787037037037,
+        "G_to_ASC_MI_bits": 2.5113081478342663
+      },
+      {
+        "latitude_deg": 50,
+        "G_to_ASC_best_affine_accuracy": 0.38188657407407406,
+        "G_to_ASC_MI_bits": 2.483949674167893
+      },
+      {
+        "latitude_deg": 60,
+        "G_to_ASC_best_affine_accuracy": 0.25625,
+        "G_to_ASC_MI_bits": 2.3759437990667727
+      }
+    ]
+  },
+  "obliquity_sweep": [
+    {
+      "epsilon_deg": 0,
+      "mc_sector_matches": 144,
+      "mean_abs_error_deg": 0,
+      "max_abs_error_deg": 0
+    },
+    {
+      "epsilon_deg": 20,
+      "mc_sector_matches": 144,
+      "mean_abs_error_deg": 1.3907117354274607,
+      "max_abs_error_deg": 3.5547807037694383
+    },
+    {
+      "epsilon_deg": 22,
+      "mc_sector_matches": 144,
+      "mean_abs_error_deg": 1.691381269569896,
+      "max_abs_error_deg": 4.315342962499187
+    },
+    {
+      "epsilon_deg": 23.4392911,
+      "mc_sector_matches": 144,
+      "mean_abs_error_deg": 1.9275968459910318,
+      "max_abs_error_deg": 4.910221568770567
+    },
+    {
+      "epsilon_deg": 24,
+      "mc_sector_matches": 144,
+      "mean_abs_error_deg": 2.024205965084698,
+      "max_abs_error_deg": 5.152796431174551
+    },
+    {
+      "epsilon_deg": 25,
+      "mc_sector_matches": 144,
+      "mean_abs_error_deg": 2.202988411645907,
+      "max_abs_error_deg": 5.600528778910586
+    }
+  ],
+  "oblique_ascension_hours": {
+    "0": {
+      "min_hours": 1.8607033192039864,
+      "max_hours": 2.145417277752286,
+      "sum_hours": 24
+    },
+    "20": {
+      "min_hours": 1.5783018664837007,
+      "max_hours": 2.239020837580936,
+      "sum_hours": 24
+    },
+    "40": {
+      "min_hours": 1.2070604417282775,
+      "max_hours": 2.5357655358683586,
+      "sum_hours": 24
+    },
+    "60": {
+      "min_hours": 0.48873343031367633,
+      "max_hours": 3.2527163598409126,
+      "sum_hours": 24
+    }
+  },
+  "house_control_example": {
+    "latitude_deg": 40,
+    "ARMC_deg": 0,
+    "ASC_deg": 108.45770359038778,
+    "MC_deg": 0,
+    "whole_sign_cusp1_deg": 90,
+    "equal_cusp1_deg": 108.45770359038778,
+    "vehlow_cusp1_deg": 93.45770359038778,
+    "equal_mc_cusp1_deg": 90,
+    "porphyry_quadrant_anchors_deg": [
+      108.45770359038778,
+      180,
+      288.4577035903878,
+      0
+    ]
+  },
+  "test_status": "LOCAL_STANDARD_LIBRARY_ASSERTIONS_PASS",
+  "limits": [
+    "synthetic sun longitude and local apparent time; no actual ephemeris",
+    "equation of equinoxes explicit input, not computed from nutation model",
+    "historical transmission suspended",
+    "XVAL-015 untouched"
+  ]
+}

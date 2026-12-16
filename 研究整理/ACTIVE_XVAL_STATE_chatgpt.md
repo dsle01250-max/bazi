@@ -4,8 +4,8 @@ Updated: 2026-12-16
 Current method: MFP-v2.1 (MFP-v2.0 preserved)
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A29
-Current status: MFP_V2_1_EXHAUSTIVE_ISOMORPHISM_GATE_ACTIVE; A28_TYPED_INPUT_CONTRACT_PASS; A29_PANCHANGA_PHASE_GRID_EXHAUSTIVE_PASS; A29_NTY_PAIRWISE_INDEPENDENCE_JOINT_DEPENDENCE_PROVED; A29_KARANA_TITHI_REFINEMENT_PASS; A29_Z60xZ7_CRT_PRODUCT_BIJECTION_PASS; TEMPORAL_HOUR_GEOMETRY_BASELINE_ONLY; VARIABLE_MANSION_BOUNDARIES_OPEN; SOURCE_RULE_AUDIT_OPEN; REAL_EPHEMERIS_SAME_INSTANT_ALIGNMENT_NOT_RUN; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
+Current node: XVAL-011-A30
+MFP_V2_1_ACTIVE; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -351,3 +351,10 @@ Scope: exact Z1080² Sun/Moon phase grid; linear-form determinants/SNF; N/T/Y/K 
 Results: (D,U) map domain 1,166,400, image 583,200, kernel/fiber 2; (M,D) and (M,U) are bijective bases. N/T/Y pairwise marginals are uniform and pairwise mutual information is zero, but only 3,078/21,870=19/135 triples are reachable; total correlation 3.254678 bits. T=floor(K/2). Synchronized equal-hour baseline yields all 420 Z60×Z7 hour-pillar/planetary-hour combinations exactly once over 35 days. Seasonal temporal hours break any assumed fixed two-hour alignment.
 Assets: report, input contract, semantic reveal key, dependency schema, standard-library experiment, unit tests, metrics JSON and complete machine tables JSON.
 Status: finite-grid exhaustive and exact rational-area audit PASS; CRT product PASS; temporal-hour result is analytic idealized baseline only; source-specific rules, unequal mansion boundaries, real ephemeris and historical transmission remain OPEN/SUSPENDED.
+
+
+## XVAL-011-A30 durable record
+GitHub report: 研究整理/XVAL-011-A30_地方恒星时上升点子午圈与命宫模12耦合_chatgpt.md
+Method: MFP-v2.1; spherical coordinate geometry + 12x12 anchor exhaustive audit + continuous synthetic controls.
+Core result: G=(M+H+2) mod12 equals the ecliptic MC 30-degree sector in all 144 month-start/hour-center states; MC-vs-linear-proxy mean absolute residual 1.9275968 degrees, maximum 4.9102216 degrees. The equality is a discrete anchor-grid result, not an all-instant identity: continuous 0.5-degree x 0.5-hour sampling gives 61.3918% best-affine G-to-MC sector agreement. ASC is latitude dependent; G+3-to-ASC anchor agreement falls from 100% at 0/20 degrees to 58.33% at 40 degrees and 16.67% at 60 degrees. Ziwei body palace S=G-1 shares the sum operator; Ziwei Ming Gong A=M+1-H is a negative control under natural eastward hour-angle convention.
+ERA00 and GMST06 pass SOFA reference values. Five house constructions implemented (Whole Sign, Equal ASC, Vehlow, Equal MC, Porphyry); 24 systems registered. Actual ephemeris, nutation/equation of equinoxes, global same-instant samples, primary source rules and historical transmission remain OPEN/SUSPENDED. XVAL-015 untouched.
