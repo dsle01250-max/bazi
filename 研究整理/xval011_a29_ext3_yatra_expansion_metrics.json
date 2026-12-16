@@ -1,13 +1,13 @@
 {
-  "node": "XVAL-011-A29-EXT-3-CORR-3",
-  "base_rule_atoms": 34,
+  "node": "XVAL-011-A29-EXT-4",
+  "base_rule_atoms": 36,
   "added_rule_atoms": 29,
-  "aggregate_rule_atoms": 63,
+  "aggregate_rule_atoms": 65,
   "aggregate_by_tradition": {
     "Greek": 7,
     "Indian": 46,
     "Chinese": 7,
-    "Arabic": 3
+    "Arabic": 5
   },
   "indian_yatra": {
     "chapter_verses": 112,
@@ -35,7 +35,9 @@
     "status": "PASS",
     "github_actions": "SUCCESS",
     "github_actions_run_id": 49778602651,
-    "verified_commit": "7752e5ede72339f13737f907752587577f83fc90"
+    "verified_commit": "7752e5ede72339f13737f907752587577f83fc90",
+    "ext4_aspect_operator_tests": 4,
+    "ext4_status": "PENDING_GITHUB_ACTIONS"
   },
   "open_items": [
     "48-cell table indexing",
@@ -173,5 +175,53 @@
       "remainder_7_mask_invariant": true,
       "status": "FULL_LABEL_ORIGIN_OPEN; TARGET_7_MASK_INVARIANT"
     }
+  },
+  "arabic_ext4_aspect_operator": {
+    "source": "Or 5591 ff.21v-23r",
+    "aspect_classes": 5,
+    "oriented_roots_by_class": {
+      "conjunction": 1,
+      "sextile": 2,
+      "square": 2,
+      "trine": 2,
+      "opposition": 1
+    },
+    "exact_oriented_roots": 8,
+    "circle_grid_tenths": 3600,
+    "orb_sensitivity": {
+      "0": {
+        "covered_positions": 8,
+        "multi_aspect_positions": 0,
+        "membership_count": 8
+      },
+      "5": {
+        "covered_positions": 808,
+        "multi_aspect_positions": 0,
+        "membership_count": 808
+      },
+      "15": {
+        "covered_positions": 2404,
+        "multi_aspect_positions": 4,
+        "membership_count": 2408
+      },
+      "20": {
+        "covered_positions": 2804,
+        "multi_aspect_positions": 404,
+        "membership_count": 3208
+      },
+      "30": {
+        "covered_positions": 3600,
+        "multi_aspect_positions": 1206,
+        "membership_count": 4808
+      },
+      "14.9": {
+        "covered_positions": 2392,
+        "multi_aspect_positions": 0,
+        "membership_count": 2392
+      }
+    },
+    "orb_source_value": "NOT_SPECIFIED",
+    "applying_separating_source_value": "NOT_SPECIFIED",
+    "source_rule_insight": "A single aspect can be favourable for one event and unfavourable for another; do not compress to a scalar good/bad Moon."
   }
 }

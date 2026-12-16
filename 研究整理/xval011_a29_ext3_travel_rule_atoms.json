@@ -1,6 +1,6 @@
 {
-  "schema_version": "XVAL-011-A29-EXT-3-RULE-ATOM-1.1",
-  "node": "XVAL-011-A29-EXT-3-CORR-3",
+  "schema_version": "XVAL-011-A29-RULE-ATOM-1.3",
+  "node": "XVAL-011-A29-EXT-4",
   "event_family": "TRAVEL",
   "rules": [
     {
@@ -581,6 +581,38 @@
       "predicate": "Uśanas variant avoids all of Swati and Magha; main reading only avoids their first halves",
       "effect": "PARALLEL_AUTHORITY_VETO",
       "status": "EXHAUSTIVE_FINITE_DOMAIN"
+    },
+    {
+      "id": "AR-OR5591-20R-20V-PLANETARY-HOURS",
+      "tradition": "ARABIC_ISLAMIC",
+      "subtype": "PLANETARY_HOUR_ELECTION",
+      "source": "British Library Or 5591 ff.20r-20v / QDL",
+      "inputs": [
+        "weekday/hour ruler",
+        "activity",
+        "Moon condition"
+      ],
+      "operator": "PLANETARY_HOUR_TO_ACTIVITY_WITH_MOON_MODIFIER",
+      "predicate": "Seven-planet hour chapter assigns activities to planetary hours and includes lunar conditions; only incipit Sun-hour activities and terminal examples are currently transcribed",
+      "effect": "HOUR_RULER_AND_LUNAR_STATE_FILTER",
+      "status": "PARTIAL_TEXT_EXTRACTED"
+    },
+    {
+      "id": "AR-OR5591-21V-23R-ITTISAL",
+      "tradition": "ARABIC_ISLAMIC",
+      "subtype": "LUNAR_ASPECT_ELECTION",
+      "source": "British Library Or 5591 ff.21v-23r / QDL",
+      "inputs": [
+        "Moon longitude",
+        "partner-planet longitude",
+        "aspect class",
+        "orb",
+        "activity type"
+      ],
+      "operator": "ANGULAR_ASPECT_X_PARTNER_X_EVENT_MAP",
+      "predicate": "Five aspect classes: conjunction 0°, sextile ±60°, square ±90°, trine ±120°, opposition 180°; activity outcomes are event-specific and may be mixed polarity. Orb and applying/separating are not specified in catalogue excerpt.",
+      "effect": "MULTILABEL_ACTIVITY_PREFERENCE_OR_VETO",
+      "status": "SCHEMA_EXTRACTED; SOURCE_MATRIX_PARTIAL"
     }
   ],
   "event_subtypes": [
@@ -592,7 +624,10 @@
     "ROYAL_PROGRESS"
   ],
   "unresolved": [
-    "Or 5591 folio transcription",
+    "Or 5591 ff.3r-18r 28-mansion action matrix and exact boundary transcription",
+    "Or 5591 ff.20r-20v planetary-hour and Moon-condition full table",
+    "Or 5591 ff.21v-23r complete partner-planet aspect matrix and row attribution",
+    "Arabic aspect orb and applying/separating convention",
     "Indian Nadi interval origin/clock contract",
     "Indian v20-v23 48-cell table indexing",
     "Indian v34 compass convention",

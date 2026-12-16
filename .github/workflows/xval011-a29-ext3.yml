@@ -8,6 +8,8 @@ on:
       - '实验/xval011_a29_ext3_ephemeris_window_engine.py'
       - '实验/test_xval011_a29_ext3_ephemeris_window_engine.py'
       - '实验/requirements_xval011_a29_ext3.txt'
+      - '实验/xval011_a29_ext4_aspect_operator_audit.py'
+      - '实验/test_xval011_a29_ext4_aspect_operator_audit.py'
       - '.github/workflows/xval011-a29-ext3.yml'
   workflow_dispatch:
 
@@ -25,6 +27,8 @@ jobs:
             实验/xval011_a29_ext3_ephemeris_window_engine.py
             实验/test_xval011_a29_ext3_ephemeris_window_engine.py
             实验/requirements_xval011_a29_ext3.txt
+            实验/xval011_a29_ext4_aspect_operator_audit.py
+            实验/test_xval011_a29_ext4_aspect_operator_audit.py
           sparse-checkout-cone-mode: false
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -34,4 +38,4 @@ jobs:
         run: python -m pip install -r "实验/requirements_xval011_a29_ext3.txt"
       - name: Run regression tests
         working-directory: 实验
-        run: python -m unittest -v test_xval011_a29_ext3_ephemeris_window_engine.py
+        run: python -m unittest -v test_xval011_a29_ext3_ephemeris_window_engine.py test_xval011_a29_ext4_aspect_operator_audit.py

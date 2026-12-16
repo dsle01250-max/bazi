@@ -1,14 +1,14 @@
 {
   "schema_version": "XVAL-011-A29-EXT-3-YATRA-EXTENSION-1.1",
-  "node": "XVAL-011-A29-EXT-3-CORR-3",
-  "base_registry_atoms": 34,
+  "node": "XVAL-011-A29-EXT-4",
+  "base_registry_atoms": 36,
   "added_atoms": 29,
-  "aggregate_atoms": 63,
+  "aggregate_atoms": 65,
   "aggregate_by_tradition": {
     "Greek": 7,
     "Indian": 46,
     "Chinese": 7,
-    "Arabic": 3
+    "Arabic": 5
   },
   "lookup_tables": {
     "ghata_moon_house_from_birth_rashi": [
@@ -276,7 +276,77 @@
       27,
       29,
       30
-    ]
+    ],
+    "arabic_lunar_aspect_operator": {
+      "aspect_classes": [
+        "conjunction",
+        "sextile",
+        "square",
+        "trine",
+        "opposition"
+      ],
+      "oriented_target_angles_degrees": {
+        "conjunction": [
+          0
+        ],
+        "sextile": [
+          60,
+          300
+        ],
+        "square": [
+          90,
+          270
+        ],
+        "trine": [
+          120,
+          240
+        ],
+        "opposition": [
+          180
+        ]
+      },
+      "orb": "NOT_SPECIFIED",
+      "applying_separating": "NOT_SPECIFIED",
+      "extracted_rows": {
+        "Moon-Sun-sextile": {
+          "positive": [
+            "meeting kings",
+            "beginnings",
+            "travel",
+            "craft"
+          ],
+          "negative": []
+        },
+        "Moon-Sun-square": {
+          "positive": [
+            "fortification"
+          ],
+          "negative": [
+            "meeting kings",
+            "meeting dignitaries"
+          ]
+        },
+        "last-section-opposition": {
+          "positive": [
+            "religious disputation",
+            "seeking truth",
+            "travel",
+            "trade"
+          ],
+          "partner_planet": "UNRESOLVED"
+        },
+        "last-section-conjunction": {
+          "positive": [
+            "travel",
+            "governorship",
+            "church construction",
+            "beginnings"
+          ],
+          "partner_planet": "UNRESOLVED"
+        }
+      },
+      "matrix_status": "5 aspect classes identified; partner headings and remaining rows require full folio transcription"
+    }
   },
   "rules": [
     {

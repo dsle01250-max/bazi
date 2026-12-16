@@ -422,3 +422,10 @@ Corrections: full-paksha Tithi exclusions (15/30), birth-Tara 27×27, 11.11 dayp
 
 ## XVAL-011-A29-EXT-3-CORR-3 CI PASS｜2026-12-16
 GitHub Actions run 49778602651 tested commit 7752e5ede72339f13737f907752587577f83fc90. Result SUCCESS; 29/29 regression tests PASS under Python 3.12 with pyswisseph 2.10.3.2. Earlier failures were environment/setup and a syntax-boundary defect, both repaired. MFP-v2.1 finite-domain results are now code-regression accepted; source ambiguities (Nadi origin, 48-cell table order, full remainder labels) remain open. Historical transmission paused; XVAL-015 untouched.
+
+
+## XVAL-011-A29-EXT-4 durable record｜Arabic Or 5591 lunar-aspect and planetary-hour operators
+Report: 研究整理/XVAL-011-A29-EXT-4_Or5591阿拉伯月亮择时方面算子与行星时_chatgpt.md
+New rules: AR-OR5591-20R-20V-PLANETARY-HOURS; AR-OR5591-21V-23R-ITTISAL
+Arabic sources split into distinct codex units: ff.3r-18r lunar mansions; ff.20r-20v planetary hours + Moon conditions; ff.21v-23r lunar applications/aspects; ff.23v-50r separate planetary indications text.
+Five aspect classes map to eight oriented angular roots: conjunction 0; sextile ±60; square ±90; trine ±120; opposition 180. Orb/applying-separating remain unspecified. Exact full-circle audit uses 3600 tenth-degree states; 4 new regression tests pending GitHub Actions. Four-tradition total 65 atoms: Greek7/Indian46/Chinese7/Arabic5. Historical transmission paused; XVAL-015 untouched.
