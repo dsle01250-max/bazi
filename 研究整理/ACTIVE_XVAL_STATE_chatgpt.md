@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A11
-Current status: SAME_BOOK_METHOD_SEPARATION_SUPPORTED; DIURNAL_STEP_DISCRETE; OCR_IMAGE_PENDING; C-002_ARCHIVAL_REQUEST_PENDING.
+Current node: XVAL-011-A12
+Current status: MINGONG_REFLECTION_IDENTITY_CONFIRMED; TWO_ANCHOR_STRUCTURE_SUPPORTED; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -40,6 +40,14 @@ Current status: SAME_BOOK_METHOD_SEPARATION_SUPPORTED; DIURNAL_STEP_DISCRETE; OC
 - A11形式状态格点测试：60合法年柱×12月×30日×12时=259,200；时步259,200/259,200、月内日步250,560/250,560、月界17,280/17,280、月初一推进8,640/8,640，全部PASS。D=1..30是形式全域，不代表每个实际月份都有30日。
 - A11脚本与指标：实验/xval011_a11_same_book_method_compare.py；研究整理/xval011_a11_metrics.json。薛凤祚文本目前为OCR转录，字样异文待原叶核验。
 
+- XVAL-011-A12: 《三命通会》“论坐命宫”的月时操作可严格化简为 G=(M+H+2) mod12。将其代入冻结黄黑公式，得到 B=Y+σ(G-D-2) mod12；259,200个形式状态全部恒等。
+- 令月初一日支为z0、出生日日支为zd，底盘又可写为 B=Y+σ(R_G(zd)+z0-2)，其中 R_G(x)=G-1-x 且 R_G(R_G(x))=x。黄黑底盘因此是以月时命宫为反射轴的日支模12反射，再经月初一日支平移、年支/阴阳锚定。
+- 这与A2的 T(x)=M+1+H-x 完全同构；由于 G=M+H+2，T(x)=G-1-x。A2“太乙天盘式反布”与《三命通会》命宫中间层由此连成同一数学结构，仍未证明历史传承。
+- 《历学会通致用》称五星以年干为王、子平以日干为主；《神峰通考》将旧五星概括为年/纳音/身命限度为主、七曜四余为用，将子平概括为日干为主；《三命通会》称遁月从年、遁时从日，并有三主三限与星历家同法的说法。多文本支持年锚/日锚的功能结构同构。
+- 五虎遁与五鼠遁共用 F(A,B)=2A+B mod10。120组输入各自全部通过；A与A+5映射相同；60种合法输出各有两个锚干前像。
+- C002条件性控制：M=11、戌时H=10得Bazi式命宫亥，与原盘转录命宫午相差7支；黄黑底盘巳，月柱纳音N=2得辰/午，其中黑位午只是候选重合，不是黄黑阳性标签。
+- A12脚本与指标：实验/xval011_a12_mingong_reflection_identity.py；研究整理/xval011_a12_metrics.json。数学回归PASS；历史传承与阳性命例仍OPEN。
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -51,9 +59,11 @@ Current status: SAME_BOOK_METHOD_SEPARATION_SUPPORTED; DIURNAL_STEP_DISCRETE; OC
 8. Keep XVAL-015 separate.
 9. Obtain the original scan of 《历学会通致用》 around the Anming and 黄道 passages; resolve OCR variants such as “丑月/正月” and “木生月/本生月”.
 10. Determine from a primary natal chart what the computed 黄道/黑道 branch is compared against (Moon, 命宫, 命度, or another point).
+11. Verify whether the month/hour count in the 1594 黄黑 passage uses exactly the same origin as the 《三命通会》 Bazi 命宫 operation; do not assume lineage from algebraic identity.
+12. Test the reflection identity against a primary chart that records both Bazi-style 命宫 and Seven-Political 命宫/命度.
 
 ## Next action
-Keep the NAOJ C-002 three-frame research-use request as the leading archival action; inspect the original birth-data line before promoting any conditional pillar or ephemeris result. In parallel, retrieve the 1664 《历学会通致用》 scan to resolve OCR variants and continue NIJL volume-6 page-range localization. C-002 is not a yellow/black labeled sample.
+Prioritize the 1594 《张果星宗》卷六原叶 and 1664 《历学会通致用》原叶 to verify the count origins and OCR variants; keep the NAOJ C-002 three-frame request in parallel. Seek a primary chart that records both the Bazi-style 命宫 and the astronomical 命宫/命度 plus explicit 黄黑 output. C-002 remains conditional and is not a yellow/black labeled sample.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -73,3 +83,5 @@ Google Drive A10 report:
 https://docs.google.com/document/d/196nPA-SO9equ9AZFYlOPzaz74dspiLzfeJGScWO9WAE/edit
 Google Drive A11 report:
 https://docs.google.com/document/d/12OAj1Srvx3VPsorXxGN6RZ6LEkXSLrWd2Lfzx7nQSnw/edit
+Google Drive A12 report:
+https://docs.google.com/document/d/1sTE9kVTy5qeJ9zsc1mk-XfBx7DRSpMqrIza3qHkXK-g/edit
