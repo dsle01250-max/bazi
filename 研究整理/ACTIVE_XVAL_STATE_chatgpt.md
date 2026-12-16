@@ -9,7 +9,7 @@ Current status: Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; NAYIN_Z3X5_TRANSVERSAL_CONFI
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
 - “孤月独明” is polysemous within the corpus. Zheng case 5 and case 25 do not explicitly report a computed yellow/black branch; they are not valid positive labels for the specific natal yellow-path algorithm.
-- A4's priority for hour-pillar NaYin N_H is withdrawn. N_Y gains internal textual support but N_Y/N_H remain open competitors.
+- A4's priority for hour-pillar NaYin N_H is withdrawn. N_Y has internal textual support, but the mathematical candidates N_Y/N_M/N_D/N_H all remain open; no algebraic preference selects the source pillar.
 - Three semantic contexts remain separated: volume-6 natal yellow/black formula; volume-10 lunar nine paths; calendrical twelve-god yellow/black.
 - The calendrical 12-god start map is S(x)=(2x+8) mod 12 = 2(x+4). It is 2-to-1, maps onto six even branch indices, and x and x+6 share a start.
 - “考原曰” gives the six-pair Qinglong start table. The later compiler's “今按” in 《协纪辨方书》 separately explains it through 天罡加建 and the 北斗 handle; do not attribute this explanation to 考原 itself.

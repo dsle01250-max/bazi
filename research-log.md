@@ -1846,3 +1846,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A15 / MFP-v1.0] 2026-12-16｜建立数学指纹规程：冻结变量/坐标类型→形式状态空间→算子规范化→固定点中心化→核像纤维→Smith/CRT素数幂→周期/循环/交换子→查表横截→编码重标记负控→跨体系算子图→数学稳定后才语义检索。A15发现月时映射唯一固定点(7,10)，中心化A=[[1,1],[1,-1]]，A²=2I、A⁴=4I；迭代像72/36/18/9、纤维2/4/8/16；Z3分量阶4、Z4分量四次幂零。择日十二神S(x)=2x+8与Q(x)=2x平移共轭，黄黑双宫和=2B，Phi²=Q×Q。五相位F_b(p)=2p+b生成AGL(1,5)阶20，交换子C5。纳音49数自然序[金土水木火]的15对序列构成3×5 Latin rectangle，固定支映射为Z5平移；五虎/五鼠后纳音自然码为2p+betaPrime(b)，年→月、日→时同型。全域518400形式四柱状态、四候选2073600解码通过。纠正A13：非仿射/S5仅在源数字码顺序下成立，按49数自然序为C5平移；此为编码敏感性校正。无语义检索，N取柱仍OPEN，XVAL-015独立。Protocol Drive: https://docs.google.com/document/d/1a7AboVZQ5SujhhVCUpV96pFsGpMursdPgSloTvpTREI/edit?usp=drivesdk；A15 Drive: https://docs.google.com/document/d/1tqbX72WWrdYFpY-oIAu1A3AVoljOODp6YtzGECNf8lw/edit?usp=drivesdk
+
+
+[ChatGPT XVAL-011-A15 metrics correction] 2026-12-16｜回读静态JSON时发现五相位映射F_b(p)=2p+b mod5的固定点列表录入错误；已按方程p=-b mod5修正为b=0..4对应[0,4,3,2,1]。实验脚本按枚举自动计算的结果原本正确；此修正仅涉及指标JSON静态字段。并将ACTIVE中的纳音竞争候选明确统一为N_Y/N_M/N_D/N_H均OPEN。
