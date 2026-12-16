@@ -71,3 +71,11 @@
 11.12 Nadi区段起点/单位；11.20–23 48格顺序；11.39–42天文方位；11.47、11.49–51方向映射；11.58–78皇家瑜伽；11.100–107征兆表。
 
 历史传承暂停；XVAL-015未触碰。
+
+## GitHub Actions final acceptance｜2026-12-16
+- Run ID: 49778602651
+- Commit tested: 7752e5ede72339f13737f907752587577f83fc90
+- Workflow: XVAL-011-A29-EXT-3 Ephemeris Engine
+- Result: SUCCESS
+- Regression tests: 29/29 PASS (0 failures), Python 3.12, pyswisseph 2.10.3.2
+- This is the first actual remote CI PASS for the expanded engine; earlier checkout/dependency/syntax failures were repaired and retained in the audit log.

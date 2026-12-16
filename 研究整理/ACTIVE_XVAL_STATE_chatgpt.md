@@ -418,3 +418,7 @@ Corrections: full-paksha Tithi exclusions (15/30), birth-Tara 27×27, 11.11 dayp
 
 
 - Run 49778251960 passed sparse checkout and dependency installation, then Python import failed because the inserted finite-audit function block lacked a newline before indian_travel_state. Syntax boundary repaired; tests had not yet executed.
+
+
+## XVAL-011-A29-EXT-3-CORR-3 CI PASS｜2026-12-16
+GitHub Actions run 49778602651 tested commit 7752e5ede72339f13737f907752587577f83fc90. Result SUCCESS; 29/29 regression tests PASS under Python 3.12 with pyswisseph 2.10.3.2. Earlier failures were environment/setup and a syntax-boundary defect, both repaired. MFP-v2.1 finite-domain results are now code-regression accepted; source ambiguities (Nadi origin, 48-cell table order, full remainder labels) remain open. Historical transmission paused; XVAL-015 untouched.

@@ -1913,3 +1913,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-3-CI-CORR-2 / 2026-12-16] Actions run 49778251960：稀疏checkout成功、pyswisseph==2.10.3.2安装成功；导入阶段发现新增离散审计函数块与indian_travel_state之间缺少换行，导致SyntaxError。已定位为生成代码的连接边界，不是算法失败；补入空行后重跑。
+
+
+[ChatGPT XVAL-011-A29-EXT-3-CI-PASS / 2026-12-16] GitHub Actions run 49778602651对提交7752e5ede72339f13737f907752587577f83fc90执行成功：29/29 regression tests PASS，Python3.12，pyswisseph 2.10.3.2。此前checkout超长路径、错误依赖版本、代码换行SyntaxError均已修复。规则数学有限域结果已获得真实远端CI回归验收；原典Nadi计时零点、48格索引、完整余数标签等仍保持OPEN。历史传承暂停，XVAL-015未触碰。
