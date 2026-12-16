@@ -1946,3 +1946,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-3.3-CI-PASS / 2026-12-17] GitHub Actions run 49886176530 对提交 6f3321b3f865aafad1460637adab38ef062daa72 执行成功：74/74 tests PASS。新增的五行星×七orb共35组真实Moshier方面窗口时长敏感性矩阵、245组Tropical/Lahiri Sidereal相对角距不变量测试全部通过；连续窗口31项、Swiss适配器10项、既有Yātrā/星历29项、阿拉伯方面4项均通过。该CI只验证当前星历与参数扫描实现，不给出原典orb或应用/分离语义。
+
+
+[ChatGPT XVAL-011-A29-EXT-4.1 / 2026-12-17] 基于QDL/大英图书馆目录重建Or 5591内部相关叶次结构：ff.3r-18r二十八月宿择时；ff.20r-20v七曜时与月亮状态；ff.21v-23r月亮对行星/太阳五类方面；ff.23v-50r行星在十二宫中的连接、尊贵落陷、顺逆显隐及交点；ff.50v-68r行星混合、月亮入十二宫择时；ff.68v-89r天狼星升起判断。确认ff.55v-56r Moon-Sun mixture、ff.56r-56v Moon-Mercury mixture、ff.62r-66r Moon-in-sign elections为独立小节，不得与ff.21v-23r的ittiṣālāt篇章合并。ff.3v首宿al-Sharṭayn报12°09′20″ Aries，先作位置锚点，宿首/宿中/边界待判；不据此假设等分或不等分。f.23r“عطارد”初读仍UNRESOLVED，不能与f.56r-56v的Moon-Mercury节混同。867 AH/1462-63为抄本日期，不是各篇创作日期。历史传承不推断。

@@ -5,7 +5,7 @@ Current method: MFP-v2.1 (MFP-v2.0 preserved)
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
 Current node: XVAL-011-A30 (sequence); A29-EXT-3.1 (parallel validation)
-MFP_V2_1_ACTIVE; A29_EXT3_1_TANGENCY_ROOT_SCAN_PASS; A29_EXT3_1_INTERVAL_TOPOLOGY_EXHAUSTIVE_PASS; A29_EXT3_1_ANGLE_UNWRAP_PASS; A29_EXT3_1_TIME_AXIS_COORDINATE_CONTRACT_PASS; A29_EXT3_1_LOCAL_31_TESTS_PASS; A29_EXT3_1_REMOTE_CI_PASS; A29_EXT3_2_SWISSMOSHER_ADAPTER_PASS; A29_EXT3_2_48H_TITHI_ROOT_CROSSCHECK_PASS; A29_EXT3_2_TROPICAL_SIDEREAL_ELONGATION_INVARIANCE_PASS; A29_EXT3_2_LOCAL_8_ADAPTER_TESTS_PASS; A29_EXT3_2_REMOTE_CI_PASS; A29_EXT3_3_MOON_PLANET_ASPECT_SENSITIVITY_PASS; A29_EXT3_3_41_LOCAL_TESTS_PASS; A29_EXT3_3_REMOTE_CI_PASS; REAL_ELECTION_RULE_WINDOWS_PARTIAL; REAL_EPHEMERIS_NOT_CONNECTED; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; A30_NOTEBOOK_CROSSCHECK_PASS; COMMITTED_UNITTEST_NOT_EXECUTED; REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
+MFP_V2_1_ACTIVE; A29_EXT3_1_TANGENCY_ROOT_SCAN_PASS; A29_EXT3_1_INTERVAL_TOPOLOGY_EXHAUSTIVE_PASS; A29_EXT3_1_ANGLE_UNWRAP_PASS; A29_EXT3_1_TIME_AXIS_COORDINATE_CONTRACT_PASS; A29_EXT3_1_LOCAL_31_TESTS_PASS; A29_EXT3_1_REMOTE_CI_PASS; A29_EXT3_2_SWISSMOSHER_ADAPTER_PASS; A29_EXT3_2_48H_TITHI_ROOT_CROSSCHECK_PASS; A29_EXT3_2_TROPICAL_SIDEREAL_ELONGATION_INVARIANCE_PASS; A29_EXT3_2_LOCAL_8_ADAPTER_TESTS_PASS; A29_EXT3_2_REMOTE_CI_PASS; A29_EXT3_3_MOON_PLANET_ASPECT_SENSITIVITY_PASS; A29_EXT3_3_41_LOCAL_TESTS_PASS; A29_EXT3_3_REMOTE_CI_PASS; A29_EXT4_1_OR5591_FOLIO_MAP_PASS; OR5591_FIVE_ASPECT_CLASSES_CATALOG_CONFIRMED; OR5591_MOON_IN_SIGN_ELECTIONS_LOCATED; OR5591_MOON_MERCURY_MIXTURE_SEPARATE; OR5591_ALSHARTAYN_12_09_20_ANCHOR_PENDING_CLASSIFICATION; OR5591_F23R_MERCURY_HEADER_UNRESOLVED; REAL_ELECTION_RULE_WINDOWS_PARTIAL; REAL_EPHEMERIS_NOT_CONNECTED; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; A30_NOTEBOOK_CROSSCHECK_PASS; COMMITTED_UNITTEST_NOT_EXECUTED; REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -484,3 +484,12 @@ GitHub Actions run 49780197010 tested commit 4ef1a827eb855dd4398ecba7e1ae2a1f95e
 
 
 - Remote CI: GitHub Actions run 49886176530, commit 6f3321b3f865aafad1460637adab38ef062daa72, SUCCESS; 74/74 tests PASS, including the 35-case planetary aspect-orb sensitivity matrix and 245 tropical/sidereal relative-angle checks.
+
+
+## XVAL-011-A29-EXT-4.1 summary (2026-12-17; Or 5591 source map)
+- Reconstructed the manuscript's relevant folio architecture as separate source items: lunar mansions/elections ff.3r-18r; planetary hours and Moon conditions ff.20r-20v; Moon aspects ff.21v-23r; planetary conjunction/state judgments ff.23v-50r; planet mixtures and Moon-in-sign elections ff.50v-68r; Sirius rising ff.68v-89r.
+- Catalog confirms five Moon-aspect classes and transcribes action-specific examples: sextile favors meeting rulers/work/travel/craft; square disfavors meeting rulers but suits fortification; opposition favors debate/truth/travel/trade; conjunction favors travel/wilaya/church building/beginnings.
+- Separately located Moon-Sun mixture ff.55v-56r, Moon-Mercury mixture ff.56r-56v, and Moon-in-twelve-sign election table ff.62r-66r. Do not merge these with the Moon-aspect chapter.
+- Opening of the 28-mansion treatise reports al-Sharṭayn at 12°09′20″ Aries; whether this is a star position, mansion point or boundary remains unclassified. No equal/unequal division conclusion yet.
+- The f.23r Mercury heading remains unresolved and must not be conflated with the separate f.56r-56v Moon-Mercury section.
+- Manuscript copy date 867 AH / 1462-63 is not the composition date of all constituent texts. Authorship/transmission not inferred.
