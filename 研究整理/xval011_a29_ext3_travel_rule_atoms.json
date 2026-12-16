@@ -1,0 +1,573 @@
+{
+  "schema_version": "XVAL-011-A29-EXT-3-RULE-ATOM-1.0",
+  "node": "XVAL-011-A29-EXT-3",
+  "event_family": "TRAVEL",
+  "rules": [
+    {
+      "id": "GR-DOR-V5-21-ROLE-MAP",
+      "tradition": "GREEK",
+      "subtype": "DEPARTURE",
+      "source": "Dorotheus Book V travel chapter (numbering 21/22 varies)",
+      "inputs": [
+        "Ascendant",
+        "7th house",
+        "task house",
+        "outcome house"
+      ],
+      "operator": "ROLE_TO_HOUSE_MAP",
+      "predicate": "Ascendant=traveller; 7th=foreign land/destination; task and outcome read from other houses named by text",
+      "effect": "CHART_ROLE_ASSIGNMENT",
+      "status": "TEXT_EXTRACTED",
+      "caveat": "House of ruler/fathers needs philological review."
+    },
+    {
+      "id": "GR-DOR-V5-21-MOON-WAXING",
+      "tradition": "GREEK",
+      "subtype": "DEPARTURE",
+      "source": "Dorotheus Book V travel chapter",
+      "inputs": [
+        "Moon-Sun elongation"
+      ],
+      "operator": "PHASE_HALF_CLASSIFIER",
+      "predicate": "Moon increasing in number/light",
+      "effect": "SOFT_PREFERENCE",
+      "status": "PARTIAL_COMPUTABLE",
+      "caveat": "Modelled as 0<D<180°; confirm phase terminology."
+    },
+    {
+      "id": "GR-DOR-V5-21-MOON-6-12",
+      "tradition": "GREEK",
+      "subtype": "DEPARTURE",
+      "source": "Dorotheus Book V travel chapter",
+      "inputs": [
+        "Ascendant sign",
+        "Moon sign"
+      ],
+      "operator": "WHOLE_SIGN_HOUSE_CLASSIFIER",
+      "predicate": "Moon not in 6th or 12th from Ascendant",
+      "effect": "HARD_VETO",
+      "status": "PARTIAL_COMPUTABLE",
+      "caveat": "Whole-sign implementation provisional."
+    },
+    {
+      "id": "GR-DOR-V5-21-MERCURY",
+      "tradition": "GREEK",
+      "subtype": "DEPARTURE",
+      "source": "Dorotheus Book V travel chapter",
+      "inputs": [
+        "Mercury-Sun separation",
+        "Mercury malefic contacts"
+      ],
+      "operator": "COMPOSITE_GATE",
+      "predicate": "Mercury not under Sun rays and not with malefics",
+      "effect": "HARD_OR_STRONG_NEGATIVE",
+      "status": "FORMULA_PENDING",
+      "caveat": "No rays threshold or conjunction orb in this chapter."
+    },
+    {
+      "id": "GR-DOR-V5-21-BENEFICS",
+      "tradition": "GREEK",
+      "subtype": "DEPARTURE",
+      "source": "Dorotheus Book V travel chapter",
+      "inputs": [
+        "benefic house positions"
+      ],
+      "operator": "HOUSE_MEMBERSHIP",
+      "predicate": "Benefics in 1st favour safety; in 7th favour profit at destination",
+      "effect": "SOFT_PREFERENCE",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "GR-DOR-V5-21-MALEFICS",
+      "tradition": "GREEK",
+      "subtype": "DEPARTURE",
+      "source": "Dorotheus Book V travel chapter",
+      "inputs": [
+        "Moon/Saturn/Mars house positions"
+      ],
+      "operator": "HOUSE_OCCUPANCY",
+      "predicate": "Moon/Saturn/Mars in 1st or 7th in the stated combinations indicate severe harm",
+      "effect": "HARD_OR_SEVERE_NEGATIVE",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "GR-DOR-V5-21-STATION",
+      "tradition": "GREEK",
+      "subtype": "DEPARTURE",
+      "source": "Dorotheus Book V travel chapter",
+      "inputs": [
+        "Asc ruler speed",
+        "Moon ruler speed"
+      ],
+      "operator": "SPEED_ZERO",
+      "predicate": "Ascendant ruler or Moon ruler in station indicates delay/long stay",
+      "effect": "DURATION_MODIFIER",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-8-MOON-SIGN",
+      "tradition": "INDIAN",
+      "subtype": "DEPARTURE",
+      "source": "Muhurta Chintamani 11.8",
+      "inputs": [
+        "sidereal Moon sign"
+      ],
+      "operator": "FINITE_SIGN_CLASSIFIER",
+      "predicate": "Aries/Leo/Sagittarius best; Saturn/Mercury/Venus signs middling; Cancer/Pisces/Scorpio long",
+      "effect": "SOFT_PREFERENCE_OR_DURATION",
+      "status": "TEXT_EXTRACTED",
+      "caveat": "Lahiri is a modern test convention only."
+    },
+    {
+      "id": "IN-MC-11-9-TITHI-NAK",
+      "tradition": "INDIAN",
+      "subtype": "DEPARTURE",
+      "source": "Muhurta Chintamani 11.9",
+      "inputs": [
+        "Tithi",
+        "Nakshatra"
+      ],
+      "operator": "INTERSECTION_FILTER",
+      "predicate": "Exclude 6,12,8, bright 1, Purnima, Amavasya, Rikta 4/9/14; prefer Ashwini/Punarvasu/Anuradha/Mrigashira/Pushya/Revati/Hasta/Shravana/Dhanishtha",
+      "effect": "HARD_VETO_PLUS_PREFERENCE",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-10-DISHA",
+      "tradition": "INDIAN",
+      "subtype": "DIRECTIONAL_DEPARTURE",
+      "source": "Muhurta Chintamani 11.10",
+      "inputs": [
+        "direction",
+        "sunrise weekday",
+        "Nakshatra"
+      ],
+      "operator": "DIRECTION_CONDITIONED_LOOKUP",
+      "predicate": "East Jyeshtha/Mon/Sat; South Purva Bhadrapada/Thu; West Rohini/Sun/Fri; North Uttara Phalguni/Tue/Wed barred",
+      "effect": "HARD_VETO",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-11-DAYPART",
+      "tradition": "INDIAN",
+      "subtype": "DEPARTURE",
+      "source": "Muhurta Chintamani 11.11",
+      "inputs": [
+        "daypart",
+        "Nakshatra class"
+      ],
+      "operator": "TIME_CLASS_CROSS_LOOKUP",
+      "predicate": "Nakshatra classes are barred in specific dayparts; Shravana/Hasta/Pushya/Mrigashira all-time exceptions",
+      "effect": "TIME_WINDOW_FILTER",
+      "status": "FORMULA_PENDING"
+    },
+    {
+      "id": "IN-MC-11-24-TRIPLE-RESIDUE",
+      "tradition": "INDIAN",
+      "subtype": "DEPARTURE",
+      "source": "Muhurta Chintamani 11.24",
+      "inputs": [
+        "Tithi",
+        "Nakshatra",
+        "Vara"
+      ],
+      "operator": "THREE_MODULAR_RESIDUES",
+      "predicate": "N=T+Nak+V; N mod7/8/3; zero residues map to grief/wealth-loss/death; all nonzero to happiness/victory",
+      "effect": "COMPOSITE_CLASSIFIER",
+      "status": "INDEXING_PENDING"
+    },
+    {
+      "id": "IN-MC-11-25-MOD7",
+      "tradition": "INDIAN",
+      "subtype": "DEPARTURE",
+      "source": "Muhurta Chintamani 11.25",
+      "inputs": [
+        "Sun Nakshatra",
+        "Moon Nakshatra"
+      ],
+      "operator": "CYCLIC_DISTANCE_MOD7",
+      "predicate": "Inclusive Moon-star count from Sun; residues 2/7 bad, 3/6 wandering",
+      "effect": "COMPOSITE_CLASSIFIER",
+      "status": "INDEXING_PENDING"
+    },
+    {
+      "id": "IN-MC-11-26-HIMVARA",
+      "tradition": "INDIAN",
+      "subtype": "DEPARTURE",
+      "source": "Muhurta Chintamani 11.26",
+      "inputs": [
+        "Sun star",
+        "Moon star",
+        "paksha Tithi",
+        "weekday"
+      ],
+      "operator": "SUM_MOD9",
+      "predicate": "Star count + paksha Tithi + Vara; remainder 7 is Hiṃvara, very favourable",
+      "effect": "SOFT_PREFERENCE",
+      "status": "INDEXING_PENDING"
+    },
+    {
+      "id": "IN-MC-11-27-29-GHATA",
+      "tradition": "INDIAN",
+      "subtype": "PERSONALIZED_DEPARTURE",
+      "source": "Muhurta Chintamani 11.27-29",
+      "inputs": [
+        "birth Rashi",
+        "Moon Rashi",
+        "Nakshatra",
+        "Pada"
+      ],
+      "operator": "NATAL_SIGN_LOOKUP",
+      "predicate": "Birth Rashi determines Ghata Moon/star/Pada exclusions",
+      "effect": "PERSONALIZED_HARD_VETO",
+      "status": "FORMULA_PENDING"
+    },
+    {
+      "id": "IN-MC-11-33-GHATA-LAGNA",
+      "tradition": "INDIAN",
+      "subtype": "PERSONALIZED_DEPARTURE",
+      "source": "Muhurta Chintamani 11.33",
+      "inputs": [
+        "birth Rashi",
+        "Ascendant"
+      ],
+      "operator": "NATAL_TO_ASCENDANT_LOOKUP",
+      "predicate": "Avoid Ghata Lagna assigned to birth Rashi",
+      "effect": "PERSONALIZED_HARD_VETO",
+      "status": "FORMULA_PENDING"
+    },
+    {
+      "id": "IN-MC-11-34-TITHI-DIRECTION",
+      "tradition": "INDIAN",
+      "subtype": "DIRECTIONAL_DEPARTURE",
+      "source": "Muhurta Chintamani 11.34",
+      "inputs": [
+        "Tithi",
+        "travel direction"
+      ],
+      "operator": "TITHI_TO_EIGHT_DIRECTIONS",
+      "predicate": "Tithis map to eight directions; front/left directions barred",
+      "effect": "DIRECTIONAL_HARD_VETO",
+      "status": "GEOMETRY_PENDING"
+    },
+    {
+      "id": "IN-MC-11-35-KALA-NOOSE",
+      "tradition": "INDIAN",
+      "subtype": "DIRECTIONAL_DEPARTURE",
+      "source": "Muhurta Chintamani 11.35",
+      "inputs": [
+        "weekday",
+        "day/night",
+        "direction"
+      ],
+      "operator": "MODULAR_DIRECTION_ROTATION",
+      "predicate": "Kala runs in reverse weekday order from north; noose opposite; night count reverses",
+      "effect": "DIRECTIONAL_HARD_VETO",
+      "status": "FORMULA_PENDING"
+    },
+    {
+      "id": "IN-MC-11-36-PARIGHA",
+      "tradition": "INDIAN",
+      "subtype": "ROUTE_DIRECTION",
+      "source": "Muhurta Chintamani 11.36",
+      "inputs": [
+        "Nakshatra quadrants",
+        "route bearing"
+      ],
+      "operator": "STAR_PARTITION_AND_LINE_CROSSING",
+      "predicate": "Seven stars per quarter from Krittika; NW-SE Parigha line must not be crossed",
+      "effect": "ROUTE_HARD_VETO",
+      "status": "FORMULA_PENDING"
+    },
+    {
+      "id": "IN-MC-11-54-DAYPART-DIRECTION",
+      "tradition": "INDIAN",
+      "subtype": "DIRECTIONAL_DEPARTURE",
+      "source": "Muhurta Chintamani 11.54",
+      "inputs": [
+        "daypart",
+        "direction"
+      ],
+      "operator": "FINITE_LOOKUP",
+      "predicate": "Dawn except east; twilight except west; midnight except north; Abhijit except south",
+      "effect": "TIME_WINDOW_FILTER",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-109-RETURN",
+      "tradition": "INDIAN",
+      "subtype": "RETURN_AND_REDEPARTURE",
+      "source": "Muhurta Chintamani 11.109",
+      "inputs": [
+        "Nakshatra class",
+        "subtype"
+      ],
+      "operator": "EVENT_TO_CLASS_LOOKUP",
+      "predicate": "Return home favours soft/fixed; depart again favours quick/movable",
+      "effect": "EVENT_SPECIFIC_PREFERENCE",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-110-112-NEGATIVE",
+      "tradition": "INDIAN",
+      "subtype": "DEPARTURE",
+      "source": "Muhurta Chintamani 11.110-112",
+      "inputs": [
+        "direction",
+        "Nakshatra",
+        "month",
+        "Tithi",
+        "time",
+        "weekday",
+        "planet positions",
+        "Ascendant"
+      ],
+      "operator": "MULTI_LAYER_FILTER",
+      "predicate": "Composite bans involving direction, stars, month, Tithi, time, weekday, Venus/Mercury, Parigha, retrogrades and houses",
+      "effect": "HARD_VETO",
+      "status": "FORMULA_PENDING"
+    },
+    {
+      "id": "CH-XJBFS-11-472-DEPARTURE",
+      "tradition": "CHINESE",
+      "subtype": "DEPARTURE|ROYAL_PROGRESS",
+      "source": "Xieji vol.11 用事 行幸遣使〈出行同〉",
+      "inputs": [
+        "day gods",
+        "Jianchu",
+        "day branch"
+      ],
+      "operator": "ANY_POSITIVE_PLUS_ANY_VETO",
+      "positive_markers": [
+        "天德",
+        "月德",
+        "天德合",
+        "月德合",
+        "天赦",
+        "天愿",
+        "月恩",
+        "四相",
+        "时德",
+        "王日",
+        "驿马",
+        "天马",
+        "建日",
+        "吉期",
+        "天喜",
+        "开日"
+      ],
+      "veto_markers": [
+        "月破",
+        "平日",
+        "收日",
+        "闭日",
+        "劫煞",
+        "灾煞",
+        "月煞",
+        "月刑",
+        "月厌",
+        "大时",
+        "天吏",
+        "天贼",
+        "四废",
+        "五墓",
+        "往亡",
+        "巳日"
+      ],
+      "effect": "DAY_LEVEL_FILTER",
+      "status": "TEXT_EXTRACTED",
+      "caveat": "Do not assume all positive markers must co-occur."
+    },
+    {
+      "id": "CH-XJBFS-11-482-RELOCATION",
+      "tradition": "CHINESE",
+      "subtype": "RELOCATION",
+      "source": "Xieji vol.11 用事 般移〈移徙同〉",
+      "inputs": [
+        "day gods",
+        "Jianchu"
+      ],
+      "operator": "EVENT_SPECIFIC_MARKER_SET",
+      "positive_markers": [
+        "天德",
+        "月德",
+        "天德合",
+        "月德合",
+        "天赦",
+        "天愿",
+        "月恩",
+        "四相",
+        "时德",
+        "民日",
+        "驿马",
+        "天马",
+        "成日",
+        "开日"
+      ],
+      "veto_markers": [
+        "月破",
+        "平日",
+        "收日",
+        "闭日",
+        "劫煞",
+        "灾煞",
+        "月煞",
+        "月刑",
+        "月厌",
+        "大时",
+        "天吏",
+        "四废",
+        "五墓",
+        "归忌",
+        "往亡"
+      ],
+      "effect": "RELOCATION_DAY_FILTER",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "CH-XJBFS-11-483-RETURN",
+      "tradition": "CHINESE",
+      "subtype": "RETURN",
+      "source": "Xieji vol.11 用事 远回",
+      "inputs": [
+        "月厌",
+        "归忌"
+      ],
+      "operator": "BLACKLIST_ONLY",
+      "veto_markers": [
+        "月厌",
+        "归忌"
+      ],
+      "predicate": "Only 月厌/归忌 are listed; no positive 宜日 set",
+      "effect": "HARD_VETO_ONLY",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "CH-XJBFS-11-523-VOYAGE",
+      "tradition": "CHINESE",
+      "subtype": "VOYAGE",
+      "source": "Xieji vol.11 用事 乘船渡水",
+      "inputs": [
+        "招摇",
+        "咸池",
+        "八风",
+        "九坎",
+        "触水龙"
+      ],
+      "operator": "BLACKLIST_ONLY",
+      "veto_markers": [
+        "招摇",
+        "咸池",
+        "八风",
+        "九坎",
+        "触水龙"
+      ],
+      "predicate": "Avoid five listed day gods; no positive 宜日 set",
+      "effect": "HARD_VETO_ONLY",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "CH-XJBFS-4-JIANCHU",
+      "tradition": "CHINESE",
+      "subtype": "DATE_LAYER",
+      "source": "Xieji vol.4 建除十二神",
+      "inputs": [
+        "day branch",
+        "month general branch"
+      ],
+      "operator": "MODULAR_DIFFERENCE",
+      "predicate": "J=(d-m) mod12; 子=0…亥=11",
+      "effect": "12_STATE_DAY_CLASSIFIER",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "CH-GBT33661-DAY-CYCLE",
+      "tradition": "CHINESE",
+      "subtype": "DATE_LAYER",
+      "source": "GB/T 33661-2017 §4.1 §6.3.2",
+      "inputs": [
+        "Beijing civil date",
+        "JDN"
+      ],
+      "operator": "SEXAGENARY_MOD60",
+      "predicate": "Beijing day boundary; 1949-10-01 is 甲子; index=(JDN+49) mod60",
+      "effect": "DAY_PILLAR",
+      "status": "STANDARD_EXTRACTED"
+    },
+    {
+      "id": "CH-GBT33661-SOLAR-MONTH",
+      "tradition": "CHINESE",
+      "subtype": "DATE_LAYER",
+      "source": "GB/T 33661-2017 Appendix A",
+      "inputs": [
+        "apparent geocentric Sun longitude"
+      ],
+      "operator": "30_DEGREE_SOLAR_PARTITION",
+      "predicate": "立春=315°; solar-term month branch changes by 30°",
+      "effect": "MONTH_GENERAL_BOUNDARY",
+      "status": "STANDARD_EXTRACTED"
+    },
+    {
+      "id": "AR-PINGREE-IKHTIYARAT",
+      "tradition": "ARABIC_ISLAMIC",
+      "subtype": "TRAVEL_AND_ACTIONS",
+      "source": "David Pingree, Encyclopaedia Iranica, Eḵtīārāt",
+      "inputs": [
+        "month day",
+        "Moon Manzil",
+        "Moon sign",
+        "full chart"
+      ],
+      "operator": "ALGORITHM_FAMILY_CLASSIFIER",
+      "predicate": "At least four families: day hemerology, lunar station, Moon zodiac sign, full catarchic chart",
+      "effect": "KEEP_FAMILIES_SEPARATE",
+      "status": "SECONDARY_TAXONOMY_EXTRACTED"
+    },
+    {
+      "id": "AR-OR5591-MANAZIL",
+      "tradition": "ARABIC_ISLAMIC",
+      "subtype": "ACTION_ELECTION",
+      "source": "British Library Or 5591 ff.3r-18r / QDL",
+      "inputs": [
+        "Moon Manzil",
+        "action type"
+      ],
+      "operator": "MANZIL_TO_ACTION_LOOKUP_CANDIDATE",
+      "predicate": "Catalogue describes lunar-station-based elections; travel-specific rows not yet transcribed",
+      "effect": "SOURCE_LEAD_ONLY",
+      "status": "CATALOGUE_ONLY"
+    },
+    {
+      "id": "AR-PICATRIX-GENERAL-MOON-GATE",
+      "tradition": "ARABIC_ISLAMIC",
+      "subtype": "GENERAL_GOOD_OPERATION",
+      "source": "Picatrix Latinus, Pingree 1986, Book I ch.4",
+      "inputs": [
+        "Moon malefic contacts",
+        "combustion",
+        "benefic aspects",
+        "applying/separating"
+      ],
+      "operator": "CONJUNCTIVE_GATE",
+      "predicate": "General good-operation Moon gate; travel applicability not yet proven",
+      "effect": "CROSS_EVENT_CANDIDATE",
+      "status": "NOT_TRAVEL_SPECIFIC"
+    }
+  ],
+  "event_subtypes": [
+    "DEPARTURE",
+    "RETURN",
+    "RELOCATION",
+    "VOYAGE",
+    "MILITARY_MARCH",
+    "ROYAL_PROGRESS"
+  ],
+  "unresolved": [
+    "Or 5591 folio transcription",
+    "Indian v24-v26 indexing",
+    "Indian v34 compass convention",
+    "Xieji day-god formulas",
+    "Greek combustion/orb/falling semantics",
+    "high precision ephemeris comparison"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "node": "XVAL-011-A29-EXT-3",
+  "sources": [
+    {
+      "id": "SRC-GR-DOR-1976-V21",
+      "work": "Dorotheus, Carmen Astrologicum",
+      "locator": "Book V travel chapter (numbering 21/22 varies)",
+      "kind": "translated primary text",
+      "url": "https://zodiac.stream/library/carmen/88-21-chapter-travel/",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "SRC-IN-MC-YATRA-1907",
+      "work": "Muhurta Chintamani, Yatrāprakaraṇa",
+      "locator": "ch.11, 112 verses; vv.8-11,24-36,54,109-112",
+      "kind": "Sanskrit primary text + translation",
+      "urls": [
+        "https://nithinpalal.com/granthalaya/jyotisha/muhurta-cintamani/11",
+        "https://jyotisha.vedicreader.com/s/shl?s=360995b8124"
+      ],
+      "status": "TEXT_EXTRACTED; INDEXING_OPEN"
+    },
+    {
+      "id": "SRC-CH-XJBFS-V11",
+      "work": "Qinding Xieji Bianfang Shu, Siku Quanshu",
+      "locator": "vol.11 用事: 行幸遣使/般移/远回/乘船渡水",
+      "kind": "classical primary text",
+      "url": "https://zh.wikisource.org/zh-hans/欽定協紀辨方書_(四庫全書本)/全覽1",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "SRC-CH-XJBFS-V4",
+      "work": "Qinding Xieji Bianfang Shu",
+      "locator": "vol.4 建除十二神",
+      "kind": "classical primary text",
+      "url": "https://zh.wikisource.org/zh-hans/欽定協紀辨方書_(四庫全書本)/卷04",
+      "status": "PREVIOUS_NODE_SOURCE"
+    },
+    {
+      "id": "SRC-CH-GBT33661-2017",
+      "work": "GB/T 33661-2017 农历的编算和颁行",
+      "locator": "§4.1; §6.3.2; Appendix A",
+      "kind": "national standard",
+      "urls": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E107EA4DE9725EDF819F33C60A44B296",
+        "https://interesting-sky-cn.q-cs.cn/wp-content/uploads/2020/12/GB-T-33661-2017-%E5%86%9C%E5%8E%86%E7%9A%84%E7%BC%96%E7%AE%97%E5%92%8C%E9%A2%81%E8%A1%8C.pdf"
+      ],
+      "status": "CURRENT_STANDARD_EXTRACTED"
+    },
+    {
+      "id": "SRC-AR-PINGREE-IRANICA",
+      "work": "David Pingree, Encyclopaedia Iranica, Eḵtīārāt",
+      "locator": "four principal meanings",
+      "kind": "scholarly taxonomy",
+      "url": "https://www.iranicaonline.org/articles/ektiarat/",
+      "status": "TAXONOMY_EXTRACTED"
+    },
+    {
+      "id": "SRC-AR-OR5591",
+      "work": "al-Kitab fi manazil al-qamar wa-ma fiha min al-ikhtiyarat wa-al-a'mal",
+      "locator": "British Library Or 5591, ff.3r-18r",
+      "kind": "digitized manuscript catalogue",
+      "url": "https://www.qdl.qa/en/archive/81055/vdc_100144149585.0x000001",
+      "status": "CATALOGUED; NOT_TRANSCRIBED"
+    },
+    {
+      "id": "SRC-AR-PICATRIX-1986",
+      "work": "Picatrix Latinus, ed. David Pingree",
+      "locator": "Book I ch.4 general good-operation Moon gate",
+      "kind": "edited primary text witness",
+      "url": "https://resources.warburg.sas.ac.uk/pdf/fbh295b2205454.pdf",
+      "status": "PREVIOUS_NODE_SOURCE; NOT_TRAVEL_SPECIFIC"
+    },
+    {
+      "id": "SRC-SWISSEPH-API",
+      "work": "Swiss Ephemeris API documentation",
+      "locator": "swe_calc_ut, houses, rise_trans, Delta-T",
+      "kind": "technical documentation",
+      "url": "https://www.astro.com/swisseph/swisseph.htm",
+      "status": "API_CONTRACT_EXTRACTED"
+    }
+  ],
+  "caution": "Catalogue metadata is not a transcription. No historical-transmission claim is made."
+}

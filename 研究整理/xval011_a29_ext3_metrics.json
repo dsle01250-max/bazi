@@ -1,0 +1,90 @@
+{
+  "node": "XVAL-011-A29-EXT-3",
+  "method": "MFP-v2.1",
+  "event_family": "TRAVEL",
+  "rule_atom_count": 31,
+  "rule_atoms_by_tradition": {
+    "Greek": 7,
+    "Indian": 14,
+    "Chinese": 7,
+    "Arabic": 3
+  },
+  "sample": {
+    "start_UT1": "2026-12-16T00:00:00",
+    "hours": 48,
+    "location": {
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "local_offset": 8
+    },
+    "Chinese_day": "Beijing UTC+8",
+    "ephemeris": "Moshier; return flag 260",
+    "ayanamsa": "Lahiri",
+    "roots": 48,
+    "segments": 43,
+    "root_family_counts": {
+      "ASC_WHOLE_SIGN": 25,
+      "KARANA_6": 4,
+      "SUN_NAKSHATRA_27": 1,
+      "SUN_SIDEREAL_SIGN": 1,
+      "YOGA_27": 2,
+      "NAKSHATRA_27": 2,
+      "MOON_ASPECT_MERCURY": 1,
+      "PICATRIX_EQUAL_Q28": 2,
+      "CHINESE_BEIJING_MIDNIGHT": 2,
+      "LOCAL_CIVIL_MIDNIGHT": 2,
+      "TITHI_12": 2,
+      "LOCAL_SUNRISE": 2,
+      "MOON_SIDEREAL_SIGN": 1,
+      "MOON_TROPICAL_SIGN": 1
+    },
+    "first_state": {
+      "tithi": 7,
+      "nakshatra": "Shatabhisha",
+      "nakshatra_allowed": false,
+      "moon_sidereal_sign": "Aquarius",
+      "moon_sign_quality": "MIDDLE",
+      "waxing": true,
+      "Greek_Asc": "Sagittarius",
+      "Greek_Moon_whole_sign_house": 4,
+      "Chinese_day": "甲子",
+      "Chinese_month_branch": "子",
+      "Chinese_Jianchu": "建"
+    },
+    "tithi_roots": [
+      {
+        "utc": "2026-12-16T17:16:21Z",
+        "D": 84
+      },
+      {
+        "utc": "2026-12-17T17:56:29Z",
+        "D": 96
+      }
+    ],
+    "max_tithi_residual_deg": 0.0000158151280516,
+    "partial_window_hours": {
+      "Indian_11_9_candidate": 0,
+      "Greek_two_predicates_only": 40.5558984205,
+      "Chinese_Jianchu_positive_only": 16,
+      "Chinese_known_veto": 0
+    }
+  },
+  "validation": {
+    "regression_tests": 13,
+    "status": "PASS",
+    "runtime": "model Python with pyswisseph 2.10.03",
+    "GitHub_Actions": "NOT_RUN"
+  },
+  "limitations": [
+    "Moshier is not a JPL-file ephemeris run",
+    "0.5s is numerical tolerance, not model accuracy",
+    "UTC without DUT1 is not silently converted",
+    "fixed offsets do not support DST",
+    "Lahiri is not universal",
+    "Q28 is not actual unequal Manazil",
+    "Arabic Or5591 travel rows not transcribed",
+    "Chinese day-god formulas incomplete",
+    "Greek combustion/aspect/falling unresolved",
+    "Indian Yatra indexing conventions partly open"
+  ]
+}

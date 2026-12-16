@@ -1895,3 +1895,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-2-CORR-1 / 2026-12-16] 印度婚嫁Vedha补全校正：此前只登记第一组偈颂8对；Granthalaya版后续偈另列14次，其中6次重复，合并后16组唯一配对、22次文本列举。已修订规则原子、来源登记、指标、报告、Python程序与测试；8项标准库回归PASS。不同在线版本偈号存在偏移，采用偈文内容和配对列表交叉定位。历史传承暂停，XVAL-015未触碰。
+
+
+[ChatGPT XVAL-011-A29-EXT-3 / 2026-12-16] 旅行择时跨传统规则原子化与星历求根器。四类结构分离：Greek具体起始星盘；Indian Yātrā 112偈多层算法；Chinese Xieji将出行/般移/远回/乘船渡水分开，远回与乘船渡水采用blacklist-only；Arabic Ikhtiyarat四类算法家族，Or5591 ff3r-18r仅登记目录、未转录。实现pyswisseph Moshier事件边界求根：Tithi/Karana/Nakshatra/Yoga/Q28/星座/上升/相位/日出/午夜；印度日出换Vara、中国北京时间UTC+8换日、Greek宫位按地点计算。48h北京样本48 roots/43 segments，Tithi根最大残差1.58e-5度，13项回归PASS。GitHub Actions NOT_RUN；历史传承暂停，XVAL-015未触碰。

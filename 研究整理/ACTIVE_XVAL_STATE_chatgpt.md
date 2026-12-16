@@ -381,3 +381,13 @@ Mainline A30 remains unchanged; this is a parallel extension to A29-EXT. Finding
 
 ## XVAL-011-A29-EXT-2 source correction｜Muhurta Chintamani Vedha completeness
 The marriage Vedha register was expanded after cross-reading the next verse. The previous version contained only the first 8 pairs. The following verse lists 14 further mentions, of which 6 repeat earlier pairs, giving 16 unique pairs across 22 mentions. The code, tests, metrics, rule atoms, and report are corrected. Source numbering differs across online editions; align by Sanskrit text and pair sequence, not verse number alone. 8 regression tests PASS after correction.
+
+## XVAL-011-A29-EXT-3 durable record｜travel rules + ephemeris root engine
+Report: 研究整理/XVAL-011-A29-EXT-3_旅行择时跨传统规则原子化与星历事件求根器_chatgpt.md
+Rule atoms: 研究整理/xval011_a29_ext3_travel_rule_atoms.json
+Sources: 研究整理/xval011_a29_ext3_source_registry.json
+Metrics: 研究整理/xval011_a29_ext3_metrics.json
+Engine: 实验/xval011_a29_ext3_ephemeris_window_engine.py
+Tests: 实验/test_xval011_a29_ext3_ephemeris_window_engine.py
+Dependency: 实验/requirements_xval011_a29_ext3.txt
+A29-EXT-3 extracts travel as distinct event subtypes: departure, return, relocation, voyage, military march and royal progress. Greek Dorotheus, Indian Muhurta Chintamani Yatra, Chinese Xieji vol.11 and Arabic Ikhtiyarat are separately typed. Chinese Xieji distinguishes outbound, relocation, return and voyage; some are blacklist-only with no positive day list. Engine uses pyswisseph Moshier, UT1 JD, Lahiri test ayanamsa, local sunrise for Indian Vara, Beijing UTC+8 for Chinese day cycle, geographic Ascendant for Greek. 48h Beijing sample: 48 boundary roots / 43 intervals; Tithi root residual max 1.58e-5 degrees; 13 regression tests PASS in model Python runtime. GitHub Actions NOT_RUN. Arabic Or 5591 travel rows not yet transcribed; Greek combustion/orbs and Chinese day-god formulas incomplete. Historical transmission paused; XVAL-015 untouched.
