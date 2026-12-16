@@ -1,11 +1,11 @@
 # ACTIVE_XVAL_STATE_chatgpt
 
-Updated: 2026-12-16
+Updated: 2026-12-17
 Current method: MFP-v2.1 (MFP-v2.0 preserved)
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A30
-MFP_V2_1_ACTIVE; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; A30_NOTEBOOK_CROSSCHECK_PASS; COMMITTED_UNITTEST_NOT_EXECUTED; REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
+Current node: XVAL-011-A30 (sequence); A29-EXT-3.1 (parallel validation)
+MFP_V2_1_ACTIVE; A29_EXT3_1_TANGENCY_ROOT_SCAN_PASS; A29_EXT3_1_INTERVAL_TOPOLOGY_EXHAUSTIVE_PASS; A29_EXT3_1_ANGLE_UNWRAP_PASS; A29_EXT3_1_TIME_AXIS_COORDINATE_CONTRACT_PASS; A29_EXT3_1_LOCAL_31_TESTS_PASS; A29_EXT3_1_REMOTE_CI_PENDING; REAL_EPHEMERIS_NOT_CONNECTED; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; A30_NOTEBOOK_CROSSCHECK_PASS; COMMITTED_UNITTEST_NOT_EXECUTED; REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -444,3 +444,13 @@ GitHub Actions run 49780197010 tested commit 4ef1a827eb855dd4398ecba7e1ae2a1f95e
 - 状态：ENGINE_SCAFFOLD_IMPLEMENTED；真实星历未连接；本轮未取得目标环境测试执行记录，不标记PASS。
 - 数学限制：符号扫描不能保证发现偶重根/切触根；角度展开、UT1/TT/UTC、坐标系和地点定义必须由适配层明确处理。
 - A29-EXT-2和A30顺序主线不变；历史传承暂停；XVAL-015未触碰。
+
+
+## XVAL-011-A29-EXT-3.1 summary (2026-12-17; MFP-v2.1)
+- Corrected continuous event-window engine: sign-changing roots use bisection; even-multiplicity/tangency roots are searched by minimizing |g(t)| around sampled local minima; all-near-zero samples now fail closed because identity and aliasing cannot be distinguished from samples alone.
+- Intervals now preserve left/right open/closed topology. Union/intersection/difference were exhaustively checked over every valid interval with endpoints on the integer grid 0..4 and all endpoint-closure combinations.
+- Added TimeAxis (UT1/UTC/TAI/TT/TDB; day/second; explicit origin), ObserverSite, CoordinateContract, StateRequest and EphemerisProvider protocol. Window-set operations reject mismatched time axes; no implicit UTC/UT1/TT conversion is performed.
+- Added circular signed difference, circular distance, angle unwrapping and parameterized aspect-margin operators. The unwrap contract requires true inter-sample angular motion strictly below 180 degrees; exact 180-degree ties map to -180 by convention.
+- Local Python 3.13 regression: 31/31 PASS. The 3,600-state, 0.1-degree aspect-orb audit reproduces A29-EXT-4 counts: covered 8/808/2392/2404/2804/3600 and multi-aspect 0/0/0/4/404/1206 for orb 0/5/14.9/15/20/30 degrees.
+- CI workflow corrected to include the new engine and test in both push path filters and sparse checkout. Remote Actions result remains PENDING until readback.
+- Real ephemeris NOT_CONNECTED; no real election windows claimed. A30 sequence main unchanged; historical transmission suspended; XVAL-015 untouched.
