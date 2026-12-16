@@ -5,10 +5,10 @@ A19-03,HKO civil date,"M_lunar_label,leap,D_lunar,slot",latest official month-st
 A19-04,"UT,longitude,EOT","LAST,H",LAST=UT+longitude/15+EOT/60; 2h C12 quantizer,civil clock is separate
 A19-05,"year stem,solar month branch",month pillar,Five Tiger: month stem=(2*year stem+month branch) mod10,legality constraint
 A19-06,"day stem,H",hour pillar,Five Rat: hour stem=(2*day stem+H) mod10,day-date and Zi policy separate
-A19-07,"M,H",G,G=M+H+2 mod12,P38 rotator
+A19-07,"M,H",G_A12,G=M+H+2 mod12,A12 Bazi Mingong coordinate
 A19-08,"Y,sigma,M,D_lunar,H",B0,B0=Y+sigma*(M-D_lunar+H) mod12,yellow-black base
-A19-09,"G,B0,Y,sigma,D_lunar",residual,B0-sigma*G=Y-sigma*(D_lunar+2) mod12,"eliminates M,H"
+A19-09,"G_A12,B0,Y,sigma,D_lunar",residual,B0-sigma*G_A12=Y-sigma*(D_lunar+2) mod12,"eliminates M,H"
 A19-10,"B0,sigma,N_Y/N_M/N_D/N_H","YEL,BLK",B0 +/- sigma*(N-1) mod12,four NaYin sources remain open
 A19-11,"civil date,apparent date,Zi policy",D_pillar,separate date basis and ZiChu/ZiZheng,does not increment D_lunar at 23:00
-A19-12,"M,H",S=M+H mod12,"quotient by anti-diagonal kernel {(t,-t)}","G and B0 cannot identify M,H separately"
+A19-12,"M,H",S=M+H mod12,"quotient by anti-diagonal kernel {(t,-t)}","A12 G and B0 cannot identify M,H separately"
 A19-13,"M,H","P_P38","P=4-M-H=6-G_A12 mod12","fixed reflection; no new information"

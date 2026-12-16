@@ -361,7 +361,7 @@ def operator_rows():
       {"edge":"A19-06","input":"day stem,H","output":"hour pillar","operator":"Five Rat: hour stem=(2*day stem+H) mod10","note":"day-date and Zi policy separate"},
       {"edge":"A19-07","input":"M,H","output":"G_A12","operator":"G=M+H+2 mod12","note":"A12 Bazi Mingong coordinate; not the native P38 readout"},
       {"edge":"A19-08","input":"Y,sigma,M,D_lunar,H","output":"B0","operator":"B0=Y+sigma*(M-D_lunar+H) mod12","note":"yellow-black base"},
-      {"edge":"A19-09","input":"G,B0,Y,sigma,D_lunar","output":"residual","operator":"B0-sigma*G=Y-sigma*(D_lunar+2) mod12","note":"eliminates M,H"},
+      {"edge":"A19-09","input":"G_A12,B0,Y,sigma,D_lunar","output":"residual","operator":"B0-sigma*G_A12=Y-sigma*(D_lunar+2) mod12","note":"eliminates M,H"},
       {"edge":"A19-10","input":"B0,sigma,N_Y/N_M/N_D/N_H","output":"YEL,BLK","operator":"B0 +/- sigma*(N-1) mod12","note":"four NaYin sources remain open"},
       {"edge":"A19-11","input":"civil date,apparent date,Zi policy","output":"D_pillar","operator":"separate date basis and ZiChu/ZiZheng","note":"does not increment D_lunar at 23:00"},
       {"edge":"A19-12","input":"M,H","output":"S=M+H mod12","operator":"quotient by anti-diagonal kernel {(t,-t)}","note":"A12 G and B0 cannot identify M,H separately"},

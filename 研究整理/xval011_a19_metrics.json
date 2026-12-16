@@ -32,10 +32,10 @@
     "P38_A12_relation":"P=(6-G) mod12",
     "B0_P38_relation":"B0+sigma*P=Y+sigma*(4-D_lunar) mod12",
     "yellow_black_base":"B0=(Y+sigma*(M-D_lunar+H)) mod12",
-    "elimination":"B0-sigma*G=Y-sigma*(D_lunar+2) mod12",
-    "month_shift":"delta_G=delta_M; delta_B0=sigma*delta_M mod12",
+    "A12_G_elimination":"B0-sigma*G_A12=Y-sigma*(D_lunar+2) mod12",
+    "A12_G_month_shift":"delta_G_A12=delta_M; delta_B0=sigma*delta_M mod12",
     "B0_G_relation_checks":635904,"month_shift_identity_checks":317952,"yellow_black_identity_checks":2543616,
-    "MH_sum_quotient":{"normal_form":"S=M+H mod12","kernel":"anti-diagonal {(t,-t):t in C12}","input_pairs":144,"quotient_classes":12,"fiber_sizes":[12],"compensation_checks":3456,"interpretation":"G and B0 cannot identify M and H separately"},
+    "MH_sum_quotient":{"normal_form":"S=M+H mod12","kernel":"anti-diagonal {(t,-t):t in C12}","input_pairs":144,"quotient_classes":12,"fiber_sizes":[12],"compensation_checks":3456,"interpretation":"A12 G and B0 cannot identify M and H separately"},
     "cross_location_MH_compensation": {
       "HongKong->Urumqi":{"samples":1607,"unique_time_pct":12.13,"example":{"window":"2025_leap6","UTC":"2025-06-24T16:00:00+00:00","M_solar":5,"M_lunar_label":6,"H_solar_site":"子","H_lunar_site":"亥","common_M_plus_H":5}},
       "Beijing->Urumqi":{"samples":1753,"unique_time_pct":13.232,"example":{"window":"2025_leap6","UTC":"2025-06-24T16:00:00+00:00","M_solar":5,"M_lunar_label":6,"H_solar_site":"子","H_lunar_site":"亥","common_M_plus_H":5}},
