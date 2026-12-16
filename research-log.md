@@ -1907,3 +1907,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-3-CORR-3 / 2026-12-16] 回读《Muhūrta Cintāmaṇi》Yātrā第11章11.8–13、11.24–26并作数学盲检：修正11.9两半月Tithi禁忌（15/30）；新增出生宿Tara 27×27=729、11.11类别×日段162、11.13主规则/Uśanas Pada 108、11.24三重余数5670、11.25 inclusive 1..7余数729、11.26模9双标记76545态穷举。发现旧11.25 `%7`使余数7永不出现，改为1..7标签但仍标暂定；11.26的0→9重标不改变目标余数7掩码（交集8505/8505），完整余数标签仍待核。新增两条规则原子，四传统总计63（Greek7/Indian46/Chinese7/Arabic3）。新增6项回归，累计29，等待GitHub Actions。历史传承暂停，XVAL-015未触碰。
+
+
+[ChatGPT XVAL-011-A29-EXT-3-CI-CORR-1 / 2026-12-16] 远端Actions诊断：run 49777888705在checkout阶段因仓库既有超长文件名失败；workflow改为仅checkout三个引擎输入文件。run 49778071735已通过checkout和Python setup，但依赖安装因pyswisseph==2.10.03并非PyPI发布版本失败。requirements与引擎错误提示修正为pyswisseph==2.10.3.2；回归测试尚未执行，不能标PASS。

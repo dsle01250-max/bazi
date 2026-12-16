@@ -411,3 +411,7 @@ Base rules: 研究整理/xval011_a29_ext3_travel_rule_atoms.json
 Expanded rules: 研究整理/xval011_a29_ext3_yatra_expanded_rule_atoms.json
 Metrics: 研究整理/xval011_a29_ext3_yatra_expansion_metrics.json
 Corrections: full-paksha Tithi exclusions (15/30), birth-Tara 27×27, 11.11 daypart×Nakshatra 162 states, 11.13 main/Uśanas Pada branches, 11.24 5,670 states, 11.25 729 states with 1..7 residue labels (provisional), 11.26 76,545 states; target remainder-7 mask invariant across 0..8/1..9 labelings. Six new regression tests; total 29. GitHub Actions pending. Historical transmission paused; XVAL-015 untouched.
+
+## XVAL-011-A29-EXT-3-CORR-3 CI diagnostics
+- Run 49777888705 failed before checkout completed: a pre-existing repository filename exceeds the runner's path limit. Workflow updated to sparse-checkout only the three engine inputs.
+- Run 49778071735 passed checkout and Python setup, then failed dependency installation because `pyswisseph==2.10.03` is not a published pip version. The pinned version is corrected to `2.10.3.2`; no regression tests have yet executed.

@@ -8,7 +8,7 @@ import json,math
 try:
  import swisseph as swe
 except ImportError as exc:
- raise RuntimeError("Install pyswisseph==2.10.03") from exc
+ raise RuntimeError("Install pyswisseph==2.10.3.2") from exc
 EPHE_FLAGS=swe.FLG_MOSEPH|swe.FLG_SPEED
 SIDEREAL_MODE=swe.SIDM_LAHIRI
 NAKSHATRAS=("Ashwini","Bharani","Krittika","Rohini","Mrigashira","Ardra","Punarvasu","Pushya","Ashlesha","Magha","Purva Phalguni","Uttara Phalguni","Hasta","Chitra","Swati","Vishakha","Anuradha","Jyeshtha","Mula","Purva Ashadha","Uttara Ashadha","Shravana","Dhanishtha","Shatabhisha","Purva Bhadrapada","Uttara Bhadrapada","Revati")
