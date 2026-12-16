@@ -324,3 +324,12 @@ Assets: MFP-v2.0 protocol, component registry CSV, rule schema JSON, metrics JSO
 - Reverse every candidate: bijective inverse, image-restricted inverse, or kernel/quotient/fiber reconstruction; never invent a unique inverse for many-to-one maps.
 - MFP-v2.1 finite affine engine tested: Z12 all 144 affine maps; unique full-table fit y=2x+8 mod12, image 6, fiber size 2; Z60→Z10×Z12 all 14,400 affine maps, unique CRT fit, image 60/120; 28 residue atoms in Z12; 80 pairwise signed add/sub candidates for two columns mod5.
 - New assets: MFP-v2.1 protocol, A27 addendum, search schema/metrics and exact finite affine enumerator. A28 onward must apply the math-first exhaustive gate. Historical transmission remains suspended; XVAL-015 untouched.
+
+
+## XVAL-011-A27-B1 global research-object expansion (2026-12-16)
+- Scope expanded to 17 tradition/domain families, 200 branch records including 13 cross-tradition application branches.
+- Explicit Greek/Hellenistic/Roman/Byzantine coverage: natal, horary, katarchic/electional, mundane, medical, meteorological, agricultural, maritime, military, Lots, profections, zodiacal releasing, directions, dignities and configurations.
+- Explicit Arabic-Islamic coverage: mawalid, masa'il, ikhtiyarat, revolutions, qiranat, sahm/Parts, manazil al-qamar, Firdaria, planetary hours, medical/weather/agriculture/war/travel/trade, Zij and talismanic-adjacent practice.
+- Added Persian, Latin medieval/Renaissance, Jewish/Hebrew, Indian Jyotisha schools, Chinese calendrical/astrological/divinatory/geomantic/electional branches, Tibetan, Japanese, Korean, Southeast Asian, Mesoamerican, modern Western and adjacent divination families.
+- Electional/date selection is a cross-tradition branch: Greek katarchic, Arabic ikhtiyarat, Indian Muhurta, Chinese Ze Ri/Tongshu, Tibetan, Japanese, Burmese Yadaya, Thai, Javanese and Balinese; applications include marriage, construction, travel, commerce, agriculture, ritual, burial and historical medical/military timing.
+- New assets: global research-object catalog, taxonomy JSON/schema, branch registry CSV and coverage metrics. New branch records start OPEN / NOT_RUN until source and mathematical audits occur. No historical transmission or mathematical equivalence is asserted.

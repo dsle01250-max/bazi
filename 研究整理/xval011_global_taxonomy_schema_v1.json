@@ -1,0 +1,63 @@
+{
+  "schema_version": "XVAL-Global-Taxonomy-1.0",
+  "required": [
+    "tradition_or_domain",
+    "region",
+    "period",
+    "school_or_lineage",
+    "branch",
+    "technique",
+    "source_version",
+    "input_types",
+    "coordinate_contract",
+    "operator_or_relation",
+    "output_type",
+    "applied_domain",
+    "evidence_status",
+    "math_search_status"
+  ],
+  "evidence_status": [
+    "SOURCE_VERIFIED",
+    "TRANSCRIBED_UNVERIFIED",
+    "SECONDARY_ONLY",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "math_search_status": [
+    "EXHAUSTIVE_FULL_FINITE_ISOMORPHISM",
+    "EXHAUSTIVE_WITHIN_DECLARED_GRAMMAR",
+    "PROVEN_IMPOSSIBLE_BY_INVARIANT",
+    "EXHAUSTIVE_AFFINE_ONLY",
+    "BOUNDED_CONDITION_SEARCH",
+    "PARTIAL_OR_SAMPLED",
+    "NOT_RUN"
+  ],
+  "scope_classes": [
+    "ASTRONOMY",
+    "CALENDAR",
+    "ASTROLOGY",
+    "ELECTIONAL",
+    "DIVINATION",
+    "GEOMANCY",
+    "NUMEROLOGY",
+    "TALISMANIC_ADJACENT",
+    "MODERN_INTERPRETIVE",
+    "APPLIED_PRACTICE"
+  ],
+  "hierarchy": [
+    "tradition",
+    "region_period",
+    "school_lineage",
+    "branch",
+    "technique",
+    "source_rule",
+    "mathematical_component"
+  ],
+  "rules": [
+    "Shared function does not imply shared algorithm or transmission.",
+    "Do not merge astronomy, astrology, calendars, divination, geomancy, talismanic practices or modern interpretation.",
+    "Keep regional, period and source variants separate.",
+    "Unverified items remain OPEN.",
+    "Every mathematical candidate follows MFP-v2.1 including inverse/kernel/image/fiber reconstruction."
+  ]
+}

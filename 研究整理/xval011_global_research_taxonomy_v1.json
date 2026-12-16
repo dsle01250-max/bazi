@@ -1,0 +1,445 @@
+{
+  "taxonomy_id": "XVAL-011-A27-B1-GLOBAL-RESEARCH-UNIVERSE",
+  "version": "1.0.0",
+  "date": "2026-12-16",
+  "method": "MFP-v2.1",
+  "status": "EXPANDED_CATALOG; SOURCE_VERIFICATION_OPEN",
+  "research_unit": [
+    "tradition/domain",
+    "region",
+    "period",
+    "school/lineage",
+    "branch",
+    "technique",
+    "source version",
+    "input types",
+    "coordinate contract",
+    "operator/relation",
+    "output",
+    "applied domain",
+    "evidence status"
+  ],
+  "mathematical_layers": [
+    "L0 space-time/provenance/time standards",
+    "L1 astronomy/coordinates/ephemerides",
+    "L2 calendars/clocks/event boundaries",
+    "L3 cyclic codes/modular coordinates/legal states",
+    "L4 chart and board construction/partitions",
+    "L5 relations/aspects/rulerships/dignities/graphs",
+    "L6 derived indicators/lots/omens/shensha",
+    "L7 time-lords/periods/directions/returns",
+    "L8 electional selection/constraints/optimization",
+    "L9 spatial orientation/geomancy/fengshui",
+    "L10 interpretation/judgement/scoring",
+    "L11 applied practice domains",
+    "L12 adjacent divination/numerology"
+  ],
+  "traditions": [
+    {
+      "id": "MESOPOTAMIAN-BABYLONIAN",
+      "name": "美索不达米亚与巴比伦",
+      "branches": [
+        "天象占兆与星占兆辞",
+        "行星现象与周期",
+        "月食/日食占兆",
+        "出生占星与早期星盘",
+        "黄道十二宫",
+        "月亮与行星位置表",
+        "目标年法",
+        "System A/System B数学天文学",
+        "恒星星表与MUL.APIN",
+        "天气/农业/王权/战争占兆"
+      ]
+    },
+    {
+      "id": "EGYPTIAN",
+      "name": "古埃及",
+      "branches": [
+        "Decans十度星区",
+        "偕日升星与恒星时钟",
+        "夜间时刻表",
+        "民用历/宗教历/天狼星周期",
+        "行星时与星期",
+        "星象图和天文天花板",
+        "神庙/王权/葬仪时序"
+      ]
+    },
+    {
+      "id": "GREEK-HELLENISTIC-ROMAN-BYZANTINE",
+      "name": "希腊—希腊化—罗马—拜占庭",
+      "branches": [
+        "本命/出生genethlialogy",
+        "择时/起始katarchic/katarchai",
+        "问事/询问interrogational",
+        "世运/世界mundane",
+        "日月食与大合相",
+        "年度回归与年度预测",
+        "行运与时间主",
+        "年限法profections",
+        "黄道释放zodiacal releasing",
+        "主限/方向/分配/circumambulations",
+        "Decennials等chronocrators",
+        "福点/精神点及其他Lots",
+        "宫位与宫主星",
+        "相位/容许度/配置",
+        "守护/擢升/三分/界/面/失势",
+        "昼夜派别/互容/接纳",
+        "Decans/dodecatemoria/antiscia/monomoiria",
+        "医疗/体质",
+        "气象/农业/航海/旅行/军事",
+        "婚姻/合盘/关系"
+      ]
+    },
+    {
+      "id": "ARABIC-ISLAMIC",
+      "name": "阿拉伯—伊斯兰",
+      "branches": [
+        "本命mawalid",
+        "问事masa'il",
+        "择时ikhtiyarat",
+        "年度回归/年轮（逐文本核验术语）",
+        "世运/王朝/城市",
+        "木土大合相及其他qiranat",
+        "日月食与行星现象",
+        "方向/主限/分配/时间主",
+        "Firdaria及其他行星年限",
+        "阿拉伯点/Parts/sahm",
+        "月亮宿manazil al-qamar",
+        "行星时/行星日",
+        "尊贵/接纳/互容/宫主",
+        "医疗/气象/农业/战争/航海/旅行/贸易",
+        "择时与护符制作时刻",
+        "星占魔法/行星护符（相邻应用）",
+        "Zij天文表与历算",
+        "星盘仪和坐标计算"
+      ]
+    },
+    {
+      "id": "PERSIAN",
+      "name": "波斯与伊朗",
+      "branches": [
+        "萨珊及伊斯兰时期波斯占星文本",
+        "Firdaria/行星年限",
+        "大合相与王朝周期",
+        "年度回归与本命技术",
+        "波斯太阳历/历元/闰日",
+        "月宿/行星时/择时",
+        "王权/军事/农业/公共占星"
+      ]
+    },
+    {
+      "id": "LATIN-MEDIEVAL-RENAISSANCE",
+      "name": "拉丁中世纪—文艺复兴—早期近代",
+      "branches": [
+        "本命",
+        "问事",
+        "择时",
+        "世运/王朝/城市",
+        "医疗",
+        "气象/农业",
+        "战争/航海/旅行/贸易",
+        "星占护符/历书/星历/行星时",
+        "主限/年限/方向/回归/时间主"
+      ]
+    },
+    {
+      "id": "JEWISH-HEBREW",
+      "name": "希伯来—犹太",
+      "branches": [
+        "希伯来阴阳合历与闰月",
+        "mazzalot黄道与行星",
+        "中世纪犹太占星文本",
+        "行星时与择时",
+        "历法计算/节期/月相",
+        "医疗/护符相关文本（分层）"
+      ]
+    },
+    {
+      "id": "INDIAN-JYOTISHA",
+      "name": "印度Jyotisha",
+      "branches": [
+        "Siddhanta/Ganita数学天文学",
+        "Gola球面天文学",
+        "Hora本命",
+        "Parashari",
+        "Jaimini",
+        "Tajika年度/问事/择时",
+        "Prashna问事",
+        "Muhurta择时/择日",
+        "Samhita世运/自然征兆/气象/农业/王国",
+        "Nadi及地区性传承",
+        "KP等现代分支",
+        "Panchanga五要素",
+        "Tithi/Vara/Nakshatra/Yoga/Karana",
+        "Rashi/Bhava/Graha/Drishti",
+        "Varga/Shodashavarga",
+        "Dasha多种行限",
+        "Ashtakavarga",
+        "Shadbala",
+        "Yoga格局",
+        "Arudha/Karaka/Argala/Upagraha",
+        "Gochara行运/Varshaphala",
+        "婚嫁/建宅/旅行/手术/农业/冠礼/出家择时"
+      ]
+    },
+    {
+      "id": "CHINESE",
+      "name": "中国历法、命理、占星、术数与择日",
+      "branches": [
+        "历法天文：节气/朔望/闰月/历元/积日/五星",
+        "干支/五运六气/纳音/十二长生",
+        "子平八字：四柱/遁法/藏干/人元司令/十神/格局/神煞",
+        "紫微斗数：十二宫/主星/辅曜/四化/大限流年",
+        "七政四余：日月五星/罗计/宫度/宿度/命度身度",
+        "二十八宿与黄道/黑道",
+        "大六壬：天地盘/四课三传/神将/课体",
+        "太乙：局数/积年/主客算/九宫",
+        "奇门遁甲：阴阳遁/局数/九宫/八门九星八神",
+        "易学：周易/纳甲六爻/梅花/卦气",
+        "河图洛书/九宫/幻方",
+        "风水：形势/理气/峦头/罗盘",
+        "三合/三元/玄空飞星/八宅/玄空大卦",
+        "通书择日/建除十二神/二十八宿/黄道黑道",
+        "葬课/造葬/安葬/修造/动土/入宅/婚嫁/出行/开市/祭祀",
+        "二十四山/七十二龙/一百二十分金",
+        "日家/时家/奇门择日/六壬择日"
+      ]
+    },
+    {
+      "id": "TIBETAN",
+      "name": "藏历与藏传占星",
+      "branches": [
+        "藏历历算/Kalachakra历法天文学",
+        "dkar rtsis白算/白占星",
+        "nag rtsis黑算/元素周期",
+        "十二年动物与元素循环",
+        "九宫Mewa/八卦Parkha",
+        "月宿/朔望/历元/闰月",
+        "婚嫁/旅行/建造/医疗/葬仪择日"
+      ]
+    },
+    {
+      "id": "JAPANESE",
+      "name": "日本历法、阴阳道与宿曜道",
+      "branches": [
+        "阴阳道历法与择日",
+        "宿曜道Sukuyōdō",
+        "六曜Rokuyo",
+        "九星气学/九星术",
+        "干支/节气/旧历",
+        "方位/旅行/婚嫁/建造/祭祀择日"
+      ]
+    },
+    {
+      "id": "KOREAN",
+      "name": "韩国四柱、历法、风水与择日",
+      "branches": [
+        "四柱Saju/Myeongri",
+        "韩国风水Pungsu",
+        "节气/干支/历法转换",
+        "Tojeong Bigyeol等年运文本",
+        "婚嫁/迁居/建造/葬礼择日"
+      ]
+    },
+    {
+      "id": "SOUTHEAST-ASIAN",
+      "name": "东南亚星占、历法与择日",
+      "branches": [
+        "缅甸历法/Mahabote八曜盘",
+        "缅甸Yadaya择时与仪式补救",
+        "泰国Hora与九曜/行星体系",
+        "泰国ฤกษ์吉时",
+        "高棉/柬埔寨历法与择日",
+        "老挝佛教阴阳历与地方择日",
+        "爪哇Primbon/Weton/Neptu",
+        "爪哇Pawukon/Wuku二百一十日循环",
+        "巴厘Wariga/Pawukon/Sasih/Dewasa Ayu",
+        "寺庙节期/农业/航海/婚姻/建造择时"
+      ]
+    },
+    {
+      "id": "MESOAMERICAN",
+      "name": "中美洲历法、天文与日占",
+      "branches": [
+        "玛雅Tzolk'in 260（13×20）",
+        "Haab 365与Calendar Round",
+        "Long Count长纪年",
+        "金星周期表",
+        "月食/日食/朔望系列",
+        "玛雅日名/日主与占日",
+        "阿兹特克Tonalpohualli 260",
+        "Xiuhpohualli 365/trecena/52年周期"
+      ]
+    },
+    {
+      "id": "MODERN-WESTERN",
+      "name": "近现代西方占星",
+      "branches": [
+        "现代本命",
+        "心理/人本/进化",
+        "世运/政治",
+        "金融/经济",
+        "现代问事与择时",
+        "医疗占星复兴",
+        "合盘/组合盘/Davison",
+        "次限/太阳弧/行运/太阳回归/月亮回归",
+        "占星地理/迁居盘",
+        "Uranian/Hamburg",
+        "Cosmobiology中点",
+        "谐波占星",
+        "恒星黄道与ayanamsa",
+        "日心/固定星/小行星扩展"
+      ]
+    },
+    {
+      "id": "ADJACENT-DIVINATION",
+      "name": "邻接数学占筮与空间术数（不强行归为占星）",
+      "branches": [
+        "阿拉伯ilm al-raml/欧洲Geomantia",
+        "Ifa/Odu 256",
+        "易经六十四卦与爻变",
+        "纳甲六爻/梅花易数",
+        "塔罗牌阵与牌序",
+        "数字命理/字母数值",
+        "护符/符印/魔法方阵/行星方阵",
+        "占卜骰/签诗/抽签与随机机制"
+      ]
+    },
+    {
+      "id": "GLOBAL-CALENDAR",
+      "name": "全球历法与计时系统",
+      "branches": [
+        "儒略/格里高利",
+        "中国阴阳合历与节气历",
+        "伊斯兰阴历（观测/表算法）",
+        "波斯太阳历",
+        "希伯来阴阳合历",
+        "印度太阳历/阴阳历与区域历",
+        "藏历/Kalachakra历",
+        "缅甸/泰国/高棉/老挝佛教历",
+        "爪哇/巴厘周期历",
+        "日本旧历",
+        "玛雅长纪年与周期历",
+        "埃塞俄比亚/科普特等区域历",
+        "星期/行星时/季节/农事/礼仪周期"
+      ]
+    }
+  ],
+  "cross_tradition_branches": [
+    {
+      "id": "NATAL",
+      "name": "本命/出生",
+      "math": "time+site+ephemeris→chart state→feature/rule graph→judgement"
+    },
+    {
+      "id": "HORARY",
+      "name": "问事/询问",
+      "math": "question time+place+question class→significator assignment→relation constraints→verdict"
+    },
+    {
+      "id": "ELECTIONAL",
+      "name": "择时/择日/起始占星",
+      "equivalents": [
+        "Greek katarchic",
+        "Arabic ikhtiyarat",
+        "Indian Muhurta",
+        "Chinese Ze Ri/Tongshu",
+        "Tibetan date selection",
+        "Japanese Onmyodo selection",
+        "Balinese Wariga/Dewasa Ayu",
+        "Javanese Primbon/Pawukon",
+        "Thai auspicious timing",
+        "Burmese Yadaya timing"
+      ],
+      "math": "candidate set→hard constraints→soft preferences or lexicographic rules→ranked feasible windows",
+      "applications": [
+        "婚嫁",
+        "建造/动土/修造",
+        "入宅/迁居",
+        "旅行/航海",
+        "开市/交易/签约",
+        "冠礼/登基/任职/开业",
+        "战争（历史规则）",
+        "医疗/手术（历史规则）",
+        "播种/移栽/收获",
+        "祭祀/宗教仪式",
+        "安葬/造葬"
+      ]
+    },
+    {
+      "id": "MUNDANE",
+      "name": "世运/国家/城市/集体事件",
+      "math": "regional time series+ingress/conjunction/eclipse charts→aggregate event classifier"
+    },
+    {
+      "id": "MEDICAL",
+      "name": "医疗/体质/择医时",
+      "math": "historical chart/calendar state+body taxonomy→rule graph; separate from modern clinical evidence"
+    },
+    {
+      "id": "METEOROLOGICAL",
+      "name": "气象/自然征兆",
+      "math": "celestial cycles+seasonal observations→time-series/threshold rules"
+    },
+    {
+      "id": "AGRICULTURAL",
+      "name": "农业/农时",
+      "math": "solar-lunar-seasonal state+crop/region constraints→calendar windows"
+    },
+    {
+      "id": "MILITARY",
+      "name": "战争/军事/王权",
+      "math": "event chart+campaign start+regional cycles→constraint and judgement system"
+    },
+    {
+      "id": "MARITIME",
+      "name": "航海/出行/方向",
+      "math": "time+site+celestial orientation+route state→navigation/election rules"
+    },
+    {
+      "id": "COMMERCIAL",
+      "name": "贸易/商业/金融",
+      "math": "inception or mundane state+market/calendar variables→decision rules"
+    },
+    {
+      "id": "RELATIONSHIP",
+      "name": "婚姻/合盘/关系",
+      "math": "two or more chart states→pairwise/multivariate relation graph"
+    },
+    {
+      "id": "TALISMANIC",
+      "name": "星占魔法/护符/仪式时刻",
+      "math": "planetary configuration+materials+time window→construction constraints; adjacent practice separately typed"
+    },
+    {
+      "id": "LOCATIONAL",
+      "name": "地理/迁居/风水/空间定位",
+      "math": "site geometry+orientation+regional time/cycle→spatial state and scoring"
+    }
+  ],
+  "math_mandatory": [
+    "历元与时间标准转换",
+    "角坐标框架与单位",
+    "连续轨道/相位",
+    "周期与相位差",
+    "量化器与分区边界",
+    "模数/余数/进位/借位",
+    "仿射/多线性/分段函数",
+    "查表与置换",
+    "循环群/直积/商群/CRT",
+    "图/超图/关系矩阵/自同构",
+    "时间主状态机与变长区间",
+    "择时约束满足/目标函数/优先级",
+    "空间坐标/方位/分金/格网",
+    "随机机制与确定性规则区分",
+    "核/像/纤维/逆映射/最小侧信息"
+  ],
+  "anti_conflation_rules": [
+    "相似应用功能不等于相同数学结构，更不等于历史传承。",
+    "择日作为跨传统应用分支登记，再分别记录各传统本地规则。",
+    "Greek katarchic、Arabic ikhtiyarat、Indian Muhurta、Chinese Ze Ri先做功能比较，不预设术语或算法等价。",
+    "占星、天文学、历法、占筮、风水、地占、护符术和现代心理解释分别建模。",
+    "每个名称绑定地区、时代、学派、文本版本和具体规则。",
+    "原典未找到时登记OPEN，不凭百科概述伪造算法。"
+  ]
+}
