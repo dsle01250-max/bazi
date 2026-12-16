@@ -216,7 +216,9 @@ def audit_yatra_discrete_rules():
   "v11_24_residue":{"domain_states":30*27*7,"pattern_counts":{"all_nonzero":v24[(False,False,False)],"mod7_only":v24[(True,False,False)],"mod8_only":v24[(False,True,False)],"mod3_only":v24[(False,False,True)],"mod7_and_mod8":v24[(True,True,False)],"mod7_and_mod3":v24[(True,False,True)],"mod8_and_mod3":v24[(False,True,True)],"all_three_zero":v24[(True,True,True)]}},
   "v11_25_mod7":{"domain_states":27*27,"remainder_counts_1_to_7":{str(k):v25[k] for k in range(1,8)},"mahādala_unfavourable":v25[2]+v25[7],"wandering":v25[3]+v25[6],"not_flagged_by_verse":v25[1]+v25[4]+v25[5]},
   "v11_26_himvara_mod9":{"domain_states":27*27*15*7,"remainder_counts_euclidean_0_to_8":{str(k):v26_zero[k] for k in range(9)},"remainder_counts_one_based_1_to_9":{str(k):v26_one[k] for k in range(1,10)},"euclidean_remainder_7_favourable":v26_zero[7],"one_based_remainder_7_favourable":v26_one[7],"remainder_7_hit_intersection":v26_target_intersection,"remainder_7_mask_invariant":v26_zero[7]==v26_one[7]==v26_target_intersection,"status":"FULL_LABEL_ORIGIN_OPEN; TARGET_7_MASK_INVARIANT"}
- }def indian_travel_state(jd,lat,lon,tz,direction=None,birth_nakshatra=None,daypart=None):
+ }
+
+def indian_travel_state(jd,lat,lon,tz,direction=None,birth_nakshatra=None,daypart=None):
  s=state_at(jd); day=panchanga_day(jd,lat,lon,tz); t=s["tithi"]; nak=s["nakshatra27"]
  out={"tithi":t,"tithi_allowed_by_v11_9":t not in TITHI_EXCLUDED_TRAVEL,"nakshatra":nak,"nakshatra_allowed_by_v11_9":nak in TRAVEL_NAKSHATRAS,"v11_9_base_candidate":t not in TITHI_EXCLUDED_TRAVEL and nak in TRAVEL_NAKSHATRAS,"moon_sidereal_sign0":s["moon_sidereal_sign0"],"moon_sign_quality_v11_8":MOON_SIGN_QUALITY[s["moon_sidereal_sign0"]],"panchanga_day":day}
  if day and direction: out.update({"direction":direction,"disha_shula_v11_10":indian_disha_shula(direction,day["weekday_sunday0"],nak)})

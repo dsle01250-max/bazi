@@ -415,3 +415,6 @@ Corrections: full-paksha Tithi exclusions (15/30), birth-Tara 27×27, 11.11 dayp
 ## XVAL-011-A29-EXT-3-CORR-3 CI diagnostics
 - Run 49777888705 failed before checkout completed: a pre-existing repository filename exceeds the runner's path limit. Workflow updated to sparse-checkout only the three engine inputs.
 - Run 49778071735 passed checkout and Python setup, then failed dependency installation because `pyswisseph==2.10.03` is not a published pip version. The pinned version is corrected to `2.10.3.2`; no regression tests have yet executed.
+
+
+- Run 49778251960 passed sparse checkout and dependency installation, then Python import failed because the inserted finite-audit function block lacked a newline before indian_travel_state. Syntax boundary repaired; tests had not yet executed.
