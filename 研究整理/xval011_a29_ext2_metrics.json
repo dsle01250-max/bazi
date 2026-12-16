@@ -1,0 +1,110 @@
+{
+  "node": "XVAL-011-A29-EXT-2",
+  "method": "MFP-v2.1",
+  "status": "EXHAUSTIVE_WITHIN_REGISTERED_SOURCE_RULE_GRAMMAR",
+  "indian": {
+    "tithi_bins": 30,
+    "karana_half_tithi_slots": 60,
+    "tithi_karana_refinement_all_7560_grid_states": true,
+    "tithi_class_counts_per_lunar_month": {
+      "Nanda": 6,
+      "Bhadra": 6,
+      "Jaya": 6,
+      "Rikta": 6,
+      "Purna": 6
+    },
+    "siddha_pairing_classes": 5,
+    "siddha_pairs_in_30x7_table": 30,
+    "siddha_weekday_map": {
+      "Nanda": "Friday",
+      "Bhadra": "Wednesday",
+      "Jaya": "Tuesday",
+      "Rikta": "Saturday",
+      "Purna": "Thursday"
+    },
+    "nakshatra_equal_27_width_deg": 13.333333333333334,
+    "abhijit_overlay_width_deg": 4.222222222222222,
+    "abhijit_overlay_components_deg": {
+      "Uttara_Ashadha_last_pada": 3.3333333333333335,
+      "Shravana_first_1_15": 0.8888888888888888
+    },
+    "marriage_candidate_nakshatras": 11,
+    "marriage_vedha_pairs": 8,
+    "pada_vedha_pairs": 2
+  },
+  "greek": {
+    "task_lord_categories": 6,
+    "source_rule_atoms": 6,
+    "contextual_exceptions": "under-rays Moon may be preferred for secrecy; Jupiter/Venus mitigation if unable to delay"
+  },
+  "arabic_picatrix": {
+    "ikhtiyarat_algorithm_families": 4,
+    "equal_mansion_bins": 28,
+    "equal_mansion_width_exact": "90/7 degree",
+    "equal_mansion_width_deg": 12.857142857142858,
+    "good_work_moon_gate_atoms": 5,
+    "boundary_witness_status": "OPEN_VARIANT_COLLATION_REQUIRED"
+  },
+  "chinese": {
+    "jianchu_domain_states": 144,
+    "jianchu_outputs": 12,
+    "jianchu_fiber_size": 12,
+    "huangdao_day_domain_states": 144,
+    "huangdao_day_yellow_states": 72,
+    "huangdao_day_black_states": 72,
+    "huangdao_hour_domain_states": 144,
+    "huangdao_hour_yellow_states": 72,
+    "huangdao_hour_black_states": 72,
+    "huangdao_start_formula": "(2*anchor_branch - 4) mod 12",
+    "xiu_lord_counts": {
+      "木星": 4,
+      "金星": 4,
+      "土星": 4,
+      "太阳": 4,
+      "月亮": 4,
+      "火星": 4,
+      "水星": 4
+    },
+    "xiu_lord_period": 7,
+    "sexagenary_xiu_joint_period": 420,
+    "joint_states_in_420_days": 420,
+    "jiazi_start_mansions": [
+      "虚",
+      "奎",
+      "毕",
+      "鬼",
+      "翼",
+      "氐",
+      "箕"
+    ],
+    "xiu_day_label_is_not_moon_ecliptic_position": true,
+    "jiuchou_domain_type": "HOUR_NOT_DAY"
+  },
+  "cross_tradition_28_structures": {
+    "picatrix_28": "equal zodiac arcs (ideal model); source witness boundaries need collation",
+    "indian_abhijit": "27 equal Nakshatra plus a special overlapping 4°13′20″ interval",
+    "chinese_xiu": "stellar mansion identities/boundaries plus a separate 28-day label cycle",
+    "same_bin_count_implies_same_partition": false
+  },
+  "ayanamsa": {
+    "D_tithi_karana_invariant_under_common_ayanamsa": true,
+    "M_nakshatra_shift": "-A",
+    "U_yoga_shift": "-2A",
+    "exact_transform": "D_S=D_T; U_S=U_T-2A"
+  },
+  "validation": {
+    "exact_finite_state_checks": "PASS",
+    "standard_library_unit_tests": 8,
+    "unit_test_status": "PASS",
+    "local_execution": "EXECUTED_IN_MODEL_PYTHON_RUNTIME",
+    "remote_actions": "NOT_RUN"
+  },
+  "limitations": [
+    "No real ephemeris or time-window root solving in this node.",
+    "No full critical collation of the Picatrix mansion boundary table.",
+    "No full primary-source extraction for every Arabic Ikhtiyarat subgenre.",
+    "No universal weekday or local sunrise convention is assumed across traditions.",
+    "Chinese Xiu actual boundary vector and epoch are not yet numerically reconstructed.",
+    "Historical transmission remains suspended; XVAL-015 untouched."
+  ]
+}

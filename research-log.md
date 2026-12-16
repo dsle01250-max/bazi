@@ -1889,3 +1889,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A30-TEST-CORRECTION / 2026-12-16] 修正A30单元测试采样分辨率：连续格点合同为0.5°太阳黄经×0.5小时地方视太阳时，故测试应使用34560态/纬度，而非1°×1h的8640态；粗网格下Ziwei命宫负控互信息为0.1546 bits，不满足原先<0.1断言。改为合同分辨率后，预期与A30完整连续网格指标一致。Notebook计算级交叉核验通过；仓库内unittest尚未在本地运行，明确标记NOT_EXECUTED_IN_LOCAL_RUNTIME。
+
+
+[ChatGPT XVAL-011-A29-EXT-2 / 2026-12-16] 四传统规则原子化与28宿数学类型分离。数学证明：共同Ayanamsa下D=(Moon-Sun)不变，但U=(Moon+Sun)移动-2A；Nakshatra移动-A。印度27等分Nakshatra与Abhijit特殊重叠区段不同，Abhijit=Uttara Ashadha末一Pada(3°20′)+Shravana首十五分之一(0°53′20″)=4°13′20″，不是28等分。Picatrix拉丁见证的28宿为等分原型，边界校勘仍OPEN；中国28宿配日不是月亮黄经Q28，60甲子×28宿联合周期420日，七个甲子起宿为虚、奎、毕、鬼、翼、氐、箕。中国建除J=(d-m) mod12；黄黑道起点S(x)=(2x-4) mod12，日层/时层各144态，均72黄72黑；九丑需标记为时层而非日层。印度Tithi/Karana在Z7560全格点二对一关系PASS；婚嫁规则含11候选宿、8组Vedha宿对及Pada 4↔1/3↔2。希腊事务主星映射与月亮上下文例外已注册；阿拉伯Ikhtiyarat按四类算法家族拆分，Picatrix月亮好事务门控已注册。8项标准库测试PASS；远端Actions NOT_RUN。历史传承暂停，XVAL-015未触碰。

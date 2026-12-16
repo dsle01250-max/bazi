@@ -1,0 +1,428 @@
+{
+  "schema_version": "XVAL-011-A29-EXT-2-RULE-ATOM-1.0",
+  "node": "XVAL-011-A29-EXT-2",
+  "status_legend": {
+    "SOURCE_TEXT_TRANSCRIBED": "文本章节/偈颂可访问并已抽取规则字段；不等于校勘本逐字核对完成",
+    "SCHOLARLY_TAXONOMY": "采用学术参考文献对算法家族的分类，不冒充原典规则",
+    "WITNESS_VARIANT_OPEN": "文本见证存在异文/转录不一致，边界或阈值暂不冻结",
+    "CANDIDATE_ONLY": "功能类别已登记，具体规则尚未由源文本核验"
+  },
+  "rule_atom_fields": [
+    "rule_id",
+    "tradition",
+    "branch_id",
+    "source_locator",
+    "source_status",
+    "input_types",
+    "operator",
+    "predicate",
+    "effect",
+    "context",
+    "exception_or_override",
+    "confidence"
+  ],
+  "rules": [
+    {
+      "rule_id": "GR-DOR-V5-C5-ECLIPSE",
+      "tradition": "GREEK_HELLENISTIC",
+      "branch_id": "BR-GREEK-HELLENISTIC-ROMAN-BYZANTINE-002",
+      "source_locator": "Dorotheus, Carmen Astrologicum, Book V, ch.5",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "moon_eclipse",
+        "natal_moon_sign"
+      ],
+      "operator": "CONDITIONAL_VETO",
+      "predicate": "Moon eclipsed; severity heightened if eclipse occurs in natal Moon sign or its trine",
+      "effect": "HARD_VETO_FOR_ORDINARY_BEGINNINGS",
+      "context": "ordinary beginning",
+      "exception_or_override": "none stated in this passage",
+      "confidence": "HIGH_TRANSLATED_TEXT"
+    },
+    {
+      "rule_id": "GR-DOR-V5-C5-COMBUSTION",
+      "tradition": "GREEK_HELLENISTIC",
+      "branch_id": "BR-GREEK-HELLENISTIC-ROMAN-BYZANTINE-002",
+      "source_locator": "Dorotheus, Book V, ch.5",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "moon_sun_angular_separation",
+        "activity_purpose"
+      ],
+      "operator": "CONTEXTUAL_POLARITY",
+      "predicate": "Moon under Sun rays and invisible",
+      "effect": "NEGATIVE_FOR_ORDINARY_WORK; POSITIVE_FOR_SECRET_OR_CONCEALED_WORK",
+      "context": "operation secrecy/publicity",
+      "exception_or_override": "do not encode as unconditional global veto",
+      "confidence": "HIGH_TRANSLATED_TEXT"
+    },
+    {
+      "rule_id": "GR-DOR-V5-C5-MALEFIC",
+      "tradition": "GREEK_HELLENISTIC",
+      "branch_id": "BR-GREEK-HELLENISTIC-ROMAN-BYZANTINE-002",
+      "source_locator": "Dorotheus, Book V, ch.5",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "moon_planet_conjunction",
+        "moon_planet_aspect"
+      ],
+      "operator": "HARD_CONSTRAINT",
+      "predicate": "Moon conjunct a malefic or aspected by a malefic",
+      "effect": "NEGATIVE_FOR_BEGINNING",
+      "context": "ordinary work",
+      "exception_or_override": "urgent cases may be mitigated by Jupiter or Venus in Ascendant / ruler house",
+      "confidence": "HIGH_TRANSLATED_TEXT"
+    },
+    {
+      "rule_id": "GR-DOR-V5-C5-SLOW-MOON",
+      "tradition": "GREEK_HELLENISTIC",
+      "branch_id": "BR-GREEK-HELLENISTIC-ROMAN-BYZANTINE-002",
+      "source_locator": "Dorotheus, Book V, ch.5",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "moon_daily_longitude_motion",
+        "moon_waning_state"
+      ],
+      "operator": "THRESHOLD_PREDICATE",
+      "predicate": "Moon waning and daily course <12 degrees",
+      "effect": "NEGATIVE; predicts difficulty/slowness",
+      "context": "ordinary work",
+      "exception_or_override": "none stated",
+      "confidence": "HIGH_TRANSLATED_TEXT"
+    },
+    {
+      "rule_id": "GR-DOR-V5-C14-PETITION",
+      "tradition": "GREEK_HELLENISTIC",
+      "branch_id": "BR-GREEK-HELLENISTIC-ROMAN-BYZANTINE-002",
+      "source_locator": "Dorotheus, Book V, ch.14",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "moon_ascendant_relation",
+        "moon_illumination_trend",
+        "ascendant_ruler_motion",
+        "moon_ruler_aspect",
+        "mercury_jupiter_state"
+      ],
+      "operator": "CONJUNCTION_OF_ALTERNATIVE_CONDITIONS",
+      "predicate": "Moon in Ascendant/square/trine and waxing; OR Ascendant ruler direct and connecting with Moon; Moon in own house/aspects own house; Mercury with Jupiter preferred",
+      "effect": "FAVORABLE_PREFERENCE",
+      "context": "petition/request to authority or person",
+      "exception_or_override": "Mercury with Saturn is adverse; audience-specific ruler strength modifies",
+      "confidence": "HIGH_TRANSLATED_TEXT"
+    },
+    {
+      "rule_id": "GR-DOR-V5-C30-TASK-LORD",
+      "tradition": "GREEK_HELLENISTIC",
+      "branch_id": "BR-GREEK-HELLENISTIC-ROMAN-BYZANTINE-002",
+      "source_locator": "Dorotheus, Book V, ch.30",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "activity_type",
+        "planet_condition",
+        "moon_aspects",
+        "ascendant",
+        "midheaven"
+      ],
+      "operator": "ACTIVITY_TO_SIGNIFICATOR_LOOKUP",
+      "predicate": "land/agency→Saturn+Jupiter; trade/partnership/learning→Mercury; marriage→Venus; war/weapons→Mars; kings→Jupiter; public/open matters→Sun+Jupiter",
+      "effect": "SELECT_PRIMARY_PLANETARY_CONDITION_TO_EVALUATE",
+      "context": "all beginnings",
+      "exception_or_override": "event lord under rays/weak or not aspecting Ascendant can spoil an otherwise benefic chart",
+      "confidence": "HIGH_TRANSLATED_TEXT"
+    },
+    {
+      "rule_id": "AR-PINGREE-IKHTIYARAT-TAXONOMY",
+      "tradition": "ARABIC_ISLAMIC",
+      "branch_id": "BR-ARABIC-ISLAMIC-003",
+      "source_locator": "David Pingree, Encyclopaedia Iranica, Eḵtīārāt, sections 1-4",
+      "source_status": "SCHOLARLY_TAXONOMY",
+      "input_types": [
+        "day_of_month",
+        "moon_mansion",
+        "moon_zodiac_sign",
+        "full_election_chart"
+      ],
+      "operator": "ALGORITHM_FAMILY_CLASSIFIER",
+      "predicate": "four distinct meanings: 30-day hemerology; Moon mansion; Moon zodiac sign; full catarchic chart (sometimes conflated with interrogations)",
+      "effect": "KEEP_AS_FOUR_SEPARATE_ENGINE_FAMILIES",
+      "context": "Arabic/Islamicate elections",
+      "exception_or_override": "do not collapse into a single lunar-mansion method",
+      "confidence": "HIGH_SECONDARY"
+    },
+    {
+      "rule_id": "AR-PIC-V1-C4-MANSION-LOOKUP",
+      "tradition": "ARABIC_ISLAMIC",
+      "branch_id": "BR-ARABIC-ISLAMIC-015",
+      "source_locator": "Picatrix Latinus, Pingree ed. 1986, Book I, ch.4, manuscript excerpt V",
+      "source_status": "WITNESS_VARIANT_OPEN",
+      "input_types": [
+        "moon_zodiac_longitude",
+        "mansion_index",
+        "activity_type"
+      ],
+      "operator": "FINITE_MULTI_LABEL_LOOKUP",
+      "predicate": "each of 28 mansion positions is associated with one or more operation types",
+      "effect": "ACTIVITY_SPECIFIC_PREFERENCE_OR_OPERATION_TAG",
+      "context": "mansion-based elections / talismanic operations",
+      "exception_or_override": "one mansion may list heterogeneous purposes; do not reduce to one universal good/bad bit; degree boundary table needs collation",
+      "confidence": "MEDIUM_EDITED_LATIN_WITNESS"
+    },
+    {
+      "rule_id": "AR-PIC-V1-C4-GOOD-MOON-GATE",
+      "tradition": "ARABIC_ISLAMIC",
+      "branch_id": "BR-ARABIC-ISLAMIC-015",
+      "source_locator": "Picatrix Latinus, Pingree ed. 1986, Book I, ch.4, §§30-33",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "moon_eclipse",
+        "moon_sun_separation",
+        "moon_saturn_mars_contacts",
+        "moon_benefic_aspects",
+        "applying_separating_status"
+      ],
+      "operator": "CONJUNCTIVE_HARD_GATE",
+      "predicate": "for good works Moon clear of Saturn/Mars and their aspects and combustion; joined to benefics by trine/sextile; separates from one benefic and applies to another",
+      "effect": "HARD_FILTER_FOR_BENEFIC_OPERATION",
+      "context": "good operation",
+      "exception_or_override": "text says to reverse the conditions for bad operations; do not generalize beyond this polarity distinction",
+      "confidence": "HIGH_EDITED_LATIN_WITNESS"
+    },
+    {
+      "rule_id": "AR-PIC-V1-C4-ASCENDANT",
+      "tradition": "ARABIC_ISLAMIC",
+      "branch_id": "BR-ARABIC-ISLAMIC-015",
+      "source_locator": "Picatrix Latinus, Pingree ed. 1986, Book I, ch.4, §§33 ff.",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "moon_house",
+        "ascendant_sign_day_night",
+        "ascendant_rising_type",
+        "benefic_malefic_aspects"
+      ],
+      "operator": "CONDITIONAL_MODIFIER",
+      "predicate": "Moon in Ascendant; day uses diurnal sign, night uses nocturnal sign; direct-rising signs ease, oblique-rising signs burden; benefics/malefics modify result",
+      "effect": "PREFERENCE_AND_MODIFIER",
+      "context": "electional operation",
+      "exception_or_override": "benefic/malefic aspects can override simple direct/oblique rising classification",
+      "confidence": "HIGH_EDITED_LATIN_WITNESS"
+    },
+    {
+      "rule_id": "IN-MC-C1-V4-TITHI-CLASS",
+      "tradition": "INDIAN_JYOTISHA",
+      "branch_id": "BR-INDIAN-JYOTISHA-008",
+      "source_locator": "Muhurta Chintamani, ch.1, v.4",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "tithi_number",
+        "paksha"
+      ],
+      "operator": "CYCLIC_LOOKUP_PLUS_PAKSHA_GROUP",
+      "predicate": "Nanda/Bhadra/Jaya/Rikta/Purna cycle; bright-half first/middle/last five are bad/middle/good; dark-half order reverses",
+      "effect": "ACTIVITY_DEPENDENT_QUALITY_CLASS",
+      "context": "general auspicious timing",
+      "exception_or_override": "same tithi class does not imply same paksha quality",
+      "confidence": "HIGH_SANSKRIT_TEXT_WITH_TRANSLATION"
+    },
+    {
+      "rule_id": "IN-MC-C1-V4-SIDDHA",
+      "tradition": "INDIAN_JYOTISHA",
+      "branch_id": "BR-INDIAN-JYOTISHA-008",
+      "source_locator": "Muhurta Chintamani, ch.1, v.4",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "tithi_class",
+        "weekday"
+      ],
+      "operator": "FINITE_PAIR_LOOKUP",
+      "predicate": "Nanda-Friday; Bhadra-Wednesday; Jaya-Tuesday; Rikta-Saturday; Purna-Thursday",
+      "effect": "SIDDHA_PAIR_FLAG",
+      "context": "general electional timing",
+      "exception_or_override": "must retain tithi and weekday as separate inputs",
+      "confidence": "HIGH_SANSKRIT_TEXT_WITH_TRANSLATION"
+    },
+    {
+      "rule_id": "IN-MC-C1-V5-DAGDHA",
+      "tradition": "INDIAN_JYOTISHA",
+      "branch_id": "BR-INDIAN-JYOTISHA-008",
+      "source_locator": "Muhurta Chintamani, ch.1, v.5",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "weekday",
+        "nakshatra"
+      ],
+      "operator": "WEEKDAY_TO_NAKSHATRA_LOOKUP",
+      "predicate": "Sunday Bharani; Monday Chitra; Tuesday Uttara Ashadha; Wednesday Dhanishtha; Thursday Uttara Phalguni; Friday Jyeshtha; Saturday Revati",
+      "effect": "DAGDHA_NAKSHATRA_FLAG",
+      "context": "auspicious work",
+      "exception_or_override": "regional and textual variants not yet exhaustively compared",
+      "confidence": "HIGH_SANSKRIT_TEXT_WITH_TRANSLATION"
+    },
+    {
+      "rule_id": "IN-MC-C2-V2-FIXED",
+      "tradition": "INDIAN_JYOTISHA",
+      "branch_id": "BR-INDIAN-JYOTISHA-008",
+      "source_locator": "Muhurta Chintamani, ch.2, v.2",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "nakshatra",
+        "activity_type",
+        "weekday"
+      ],
+      "operator": "ACTIVITY_CLASS_LOOKUP",
+      "predicate": "Rohini and the three Uttaras, together with Sunday, are fixed",
+      "effect": "PREFERENCE_FOR_FIXED_ACTIVITIES",
+      "context": "sowing, house-building, pacification, gardens",
+      "exception_or_override": "do not apply to movement-oriented activities",
+      "confidence": "HIGH_SANSKRIT_TEXT_WITH_TRANSLATION"
+    },
+    {
+      "rule_id": "IN-MC-C2-V3-MOVABLE",
+      "tradition": "INDIAN_JYOTISHA",
+      "branch_id": "BR-INDIAN-JYOTISHA-008",
+      "source_locator": "Muhurta Chintamani, ch.2, v.3",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "nakshatra",
+        "activity_type",
+        "weekday"
+      ],
+      "operator": "ACTIVITY_CLASS_LOOKUP",
+      "predicate": "Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha and Monday are movable",
+      "effect": "PREFERENCE_FOR_MOVEMENT",
+      "context": "travel/movement and movable activities",
+      "exception_or_override": "do not apply to fixed-building activities",
+      "confidence": "HIGH_SANSKRIT_TEXT_WITH_TRANSLATION"
+    },
+    {
+      "rule_id": "IN-MC-C6-V53-MARRIAGE",
+      "tradition": "INDIAN_JYOTISHA",
+      "branch_id": "BR-INDIAN-JYOTISHA-008",
+      "source_locator": "Muhurta Chintamani, ch.6, v.53",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "nakshatra",
+        "tithi",
+        "weekday",
+        "benefic_day_flag"
+      ],
+      "operator": "INTERSECTION_FILTER",
+      "predicate": "specified marriage Nakshatra set AND tithi not Rikta AND not Amavasya AND benefic weekday AND no Vedha",
+      "effect": "HARD_FILTER_FOR_MARRIAGE_CANDIDATE",
+      "context": "marriage",
+      "exception_or_override": "Abhijit is a special overlay defined from Uttara Ashadha and Shravana segments",
+      "confidence": "HIGH_SANSKRIT_TEXT_WITH_TRANSLATION"
+    },
+    {
+      "rule_id": "IN-MC-C6-V54-VEDHA",
+      "tradition": "INDIAN_JYOTISHA",
+      "branch_id": "BR-INDIAN-JYOTISHA-008",
+      "source_locator": "Muhurta Chintamani, ch.6, v.54",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "target_nakshatra",
+        "graha_occupied_nakshatra",
+        "target_pada",
+        "graha_occupied_pada"
+      ],
+      "operator": "MUTUAL_RELATION_GRAPH",
+      "predicate": "eight mutual Nakshatra Vedha pairs; Pada 4↔1 and 3↔2",
+      "effect": "CONDITIONAL_EXCLUSION",
+      "context": "marriage",
+      "exception_or_override": "must evaluate graha occupancy; the list alone is not an unconditional blacklist",
+      "confidence": "HIGH_SANSKRIT_TEXT_WITH_TRANSLATION"
+    },
+    {
+      "rule_id": "CH-XJBFS-V4-JIANCHU",
+      "tradition": "CHINESE",
+      "branch_id": "BR-CHINESE-014",
+      "source_locator": "Qinding Xieji Bianfang Shu, vol.4, Jianchu Twelve Spirits",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "month_general_branch",
+        "day_branch",
+        "solar_term_month_boundary"
+      ],
+      "operator": "MODULAR_DIFFERENCE",
+      "predicate": "J=(day_branch-month_general_branch) mod12; labels 建除滿平定執破危成收開閉",
+      "effect": "DAY_STATE_LOOKUP",
+      "context": "date selection",
+      "exception_or_override": "month transition is tied to solar-term month; text notes overlapping values at Jie boundaries",
+      "confidence": "HIGH_CLASSICAL_TEXT"
+    },
+    {
+      "rule_id": "CH-XJBFS-V7-HUANGDAO",
+      "tradition": "CHINESE",
+      "branch_id": "BR-CHINESE-014",
+      "source_locator": "Qinding Xieji Bianfang Shu, vol.7, Huangdao/Heidao; cites Xingli Kaoyuan",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "month_branch",
+        "day_branch",
+        "day_branch",
+        "hour_branch"
+      ],
+      "operator": "MODULAR_ROTATION_AND_LOOKUP",
+      "predicate": "S(x)=(2x-4) mod12; month→day and day→hour use same start operator; yellow indices 0,1,4,5,7,10",
+      "effect": "DAY_OR_HOUR_YELLOW_BLACK_FLAG",
+      "context": "date/hour selection",
+      "exception_or_override": "yellow/black labels are not astronomical solar ecliptic coordinates",
+      "confidence": "HIGH_CLASSICAL_TEXT"
+    },
+    {
+      "rule_id": "CH-XJBFS-V1-XIU-DAY",
+      "tradition": "CHINESE",
+      "branch_id": "BR-CHINESE-006",
+      "source_locator": "Qinding Xieji Bianfang Shu, vol.1, 二十八宿配日",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "sexagenary_day_index",
+        "xiu_day_index",
+        "seven_luminary_label"
+      ],
+      "operator": "PRODUCT_CYCLE_AND_LOOKUP",
+      "predicate": "lcm(60,28)=420; 60-day step shifts Xiu origin by 4; Jiazi starts 虚奎毕鬼翼氐箕; seven-luminary assignment is a separate label layer",
+      "effect": "CALENDAR_DAY_LABEL_PAIR",
+      "context": "Xiu-day / planetary-day scheme",
+      "exception_or_override": "text explicitly distinguishes the day-label pairing from actual planetary occupation of fixed mansions",
+      "confidence": "HIGH_CLASSICAL_TEXT"
+    },
+    {
+      "rule_id": "CH-XJBFS-V7-JIUCHOU-TYPE",
+      "tradition": "CHINESE",
+      "branch_id": "BR-CHINESE-017",
+      "source_locator": "Qinding Xieji Bianfang Shu, vol.1 memorial discussion of 九丑; vol.7 lists 九丑 under time-selection rules",
+      "source_status": "SOURCE_TEXT_TRANSCRIBED",
+      "input_types": [
+        "sexagenary_day",
+        "hour_branch",
+        "liuren_lesson"
+      ],
+      "operator": "DOMAIN_TYPE_CHECK",
+      "predicate": "九丑 applies to a specific hour within each of ten day stems-branches, not to the whole day",
+      "effect": "REJECT_DAY_LEVEL_MISAPPLICATION",
+      "context": "day/hour selection",
+      "exception_or_override": "do not promote a HOUR predicate to a DAY predicate",
+      "confidence": "HIGH_CLASSICAL_TEXT"
+    }
+  ],
+  "shared_operator_types": [
+    "CYCLIC_QUANTIZER",
+    "MODULAR_DIFFERENCE",
+    "MODULAR_ROTATION",
+    "FINITE_MULTI_LABEL_LOOKUP",
+    "RELATION_GRAPH",
+    "HARD_FILTER",
+    "SOFT_PREFERENCE",
+    "CONTEXTUAL_POLARITY",
+    "OVERRIDE_OR_MITIGATION",
+    "TIME_WINDOW_BOUNDARY"
+  ],
+  "unresolved_items": [
+    "complete Greek electional rule corpus",
+    "all four Arabic Ikhtiyarat subgenres",
+    "Picatrix boundary critical collation",
+    "Indian regional sunrise/day-boundary variants",
+    "Chinese actual Xiu boundary vector and distance-star epoch",
+    "real ephemeris event-time root solving"
+  ]
+}

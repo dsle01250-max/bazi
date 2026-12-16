@@ -367,3 +367,13 @@ Method: MFP-v2.1; exact 1D partition support, all 21 modulus-pair origin/orienta
 Results: 7,200 offset-orientation configurations; 11 M-D-U feature assignments; 24,776 reachable M-D-U support rows. Q12(M)/Q27(M)/Q28(M) has 60 reachable labels; Q2(D)/Q8(D)/Q30(D)/Q60(D) has 64. Z27 and Z28 have no nonconstant cyclic affine homomorphism. Karana-to-Tithi is a two-to-one partition factor T=floor(K/2), not a group homomorphism. A29 NTY baseline reproduces 3,078/21,870=19/135 and 3.254678 bits total correlation.
 Validation: full build assertions PASS; six standard-library unit tests PASS.
 Four-tradition rule registry created for Greek Katarchic, Arabic Ikhtiyarat, Indian Panchanga/Muhurta, and Chinese Ze Ri/Tongshu. Source-specific rules, actual unequal mansion boundaries and real ephemeris remain OPEN/NOT_RUN. Historical transmission suspended; XVAL-015 untouched.
+
+
+## XVAL-011-A29-EXT-2 durable record (parallel supplement)
+Report: 研究整理/XVAL-011-A29-EXT-2_四大传统择时规则原子化与28宿数学类型分离_chatgpt.md
+Source rules: 研究整理/xval011_a29_ext2_source_rule_atoms.json
+Source registry: 研究整理/xval011_a29_ext2_source_registry.json
+Metrics: 研究整理/xval011_a29_ext2_metrics.json
+Audit program: 实验/xval011_a29_ext2_source_rule_atom_audit.py
+Tests: 实验/test_xval011_a29_ext2_source_rule_atom_audit.py
+Mainline A30 remains unchanged; this is a parallel extension to A29-EXT. Findings: Picatrix 28 equal-arc prototype, Indian 27 Nakshatra plus non-equal overlapping Abhijit, and Chinese 28 Xiu/day-label cycle are mathematically distinct. Common ayanamsa cancels in D but shifts U by -2A. Chinese Jianchu is (d-m) mod12; Huangdao start is (2x-4) mod12; 60 Jiazi × 28 Xiu has a 420-day joint cycle. 8 standard-library tests PASS; remote Actions NOT_RUN. Historical transmission remains suspended; XVAL-015 untouched.

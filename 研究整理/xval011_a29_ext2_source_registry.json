@@ -1,0 +1,91 @@
+{
+  "node": "XVAL-011-A29-EXT-2",
+  "sources": [
+    {
+      "source_id": "SRC-GR-DOR-PINGREE-1976",
+      "tradition": "Greek",
+      "work": "Dorotheus of Sidon, Carmen Astrologicum",
+      "locator": "Book V, ch.5, ch.14, ch.30",
+      "source_kind": "translated_primary_text",
+      "edition_note": "David Pingree edition (1976) is identified in the scholarly bibliography; accessible English chapter transcription consulted for this extraction.",
+      "urls": [
+        "https://zodiac.stream/library/carmen/72-5-the-corruption-of-the-moon/",
+        "https://zodiac.stream/library/carmen/81-14-chapter-if-you-want-to-seek-from-a-governor-or-from-a-person-a-need/",
+        "https://zodiac.stream/library/carmen/97-30-beginning-in-all-things/"
+      ],
+      "status": "TEXT_EXTRACTED_CRITICAL_COLLATION_OPEN"
+    },
+    {
+      "source_id": "SRC-AR-PINGREE-IRANICA",
+      "tradition": "Arabic-Islamic",
+      "work": "David Pingree, Encyclopaedia Iranica, Eḵtīārāt",
+      "locator": "sections 1-4",
+      "source_kind": "scholarly_taxonomy",
+      "urls": [
+        "https://www.iranicaonline.org/articles/ektiarat/"
+      ],
+      "status": "TAXONOMY_EXTRACTED"
+    },
+    {
+      "source_id": "SRC-AR-PIC-PINGREE-1986",
+      "tradition": "Arabic-Islamic",
+      "work": "Picatrix, Latin version of Ghāyat al-Ḥakīm, ed. David Pingree",
+      "locator": "Book I, ch.4, §§1-33; Pingree, Studies of the Warburg Institute 39 (1986), manuscript excerpt V",
+      "source_kind": "edited_primary_text_witness",
+      "edition_note": "The edition identifies Vaticanus Palatinus latinus 1354 as copied around 1470; boundary readings require collation.",
+      "urls": [
+        "https://resources.warburg.sas.ac.uk/pdf/fbh295b2205454.pdf"
+      ],
+      "status": "RULES_EXTRACTED_BOUNDARIES_VARIANT_OPEN"
+    },
+    {
+      "source_id": "SRC-IN-MC-1907",
+      "tradition": "Indian Jyotisha",
+      "work": "Muhurta Chintamani, 1907 Veṅkaṭeśvara Press Sanskrit text with Mahīdhara Śarmā commentary",
+      "locator": "ch.1 vv.4-5; ch.2 vv.2-3; ch.6 vv.53-54",
+      "source_kind": "scanned_primary_text_with_translation",
+      "urls": [
+        "https://jyotisha.vedicreader.com/s/shl?s=befea988178&sec=%E0%A4%B6%E0%A5%8D%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A5%A8%E0%A5%A9",
+        "https://jyotisha.vedicreader.com/s/shl?s=345ce21c530&sec=%E0%A4%B6%E0%A5%8D%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A5%AA",
+        "https://jyotisha.vedicreader.com/s/shl?s=29bbd53ead7&sec=%E0%A4%B6%E0%A5%8D%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A5%A9%E0%A5%AC"
+      ],
+      "status": "RULES_EXTRACTED_OCR_CROSSCHECK_OPEN"
+    },
+    {
+      "source_id": "SRC-IN-PANCHANGA-2023",
+      "tradition": "Indian Jyotisha",
+      "work": "VedicDateTime: An R package to implement Vedic calendar system",
+      "locator": "sections 3-4, Tithi/Nakshatra/Yoga/Karana formulas and sunrise handling",
+      "source_kind": "modern_computational_reference",
+      "urls": [
+        "https://link.springer.com/article/10.1007/s11042-023-16553-w"
+      ],
+      "status": "FORMULA_CONTRACT_EXTRACTED"
+    },
+    {
+      "source_id": "SRC-CH-XJBFS-SIKU",
+      "tradition": "Chinese",
+      "work": "Qinding Xieji Bianfang Shu (Siku Quanshu edition)",
+      "locator": "vol.1 二十八宿配日; vol.4 建除十二神; vol.7 黄道黑道 and 九丑",
+      "source_kind": "classical_text",
+      "urls": [
+        "https://zh.wikisource.org/zh-hans/%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E本)/%E5%85%A8%E8%A6%BD1",
+        "https://zh.wikisource.org/zh-hans/%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704",
+        "https://zh.wikisource.org/zh-hans/%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B707"
+      ],
+      "status": "RULES_EXTRACTED"
+    },
+    {
+      "source_id": "SRC-AR-QDL-OR5591",
+      "tradition": "Arabic-Islamic",
+      "work": "Qatar Digital Library, Or 5591, al-Kitab fi manazil al-qamar wa-ma fiha min al-ikhtiyarat wa-al-a'mal",
+      "locator": "ff.3r-18r",
+      "source_kind": "digitized_manuscript_catalogue",
+      "urls": [
+        "https://www.qdl.qa/en/archive/81055/vdc_100144149585.0x000001"
+      ],
+      "status": "CATALOGUE_IDENTIFIED_MANUSCRIPT_IMAGES_NOT_YET_COLLATED"
+    }
+  ],
+  "caution": "Historical transmission claims are outside this node. Source classification is used only to type the mathematical object and rule family."
+}
