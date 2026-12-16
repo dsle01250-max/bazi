@@ -1,0 +1,182 @@
+{
+  "node": "XVAL-011-A22",
+  "status": "PASS",
+  "protocol": "MFP-v1.0",
+  "scope": "finite typed algebra; no new ephemeris and no historical-source search",
+  "typed_state_space": {
+    "core": "C24_solar x C12_hour x C60_year x C60_day",
+    "cardinality": 1036800,
+    "decomposition": "C24 set coordinates (M_solar 1..12,q in C2); each C60 anchor ~= C12 x C5 by CRT",
+    "warning": "C24 -> (C12,C2) is a set split, not a group isomorphism",
+    "year_day_C5_type": "stem residue mod5, not NaYin element code"
+  },
+  "crt_C60": {
+    "map": "i -> (i mod12,i mod5)",
+    "inverse": "i=b+12*(3*(p-b) mod5) mod60",
+    "checks": 60,
+    "group_isomorphism": true,
+    "gcd_12_5": 1,
+    "NaYin_source_to_natural": [
+      2,
+      4,
+      3,
+      0,
+      1
+    ],
+    "source_to_natural_affine_Z5": false,
+    "natural_element_distribution": {
+      "0": 12,
+      "1": 12,
+      "2": 12,
+      "3": 12,
+      "4": 12
+    }
+  },
+  "nayin_branch_shear": {
+    "formula": "N_nat(i)=(i mod5+beta(i mod12)) mod5",
+    "beta_by_branch": [
+      0,
+      4,
+      2,
+      1,
+      4,
+      3,
+      0,
+      4,
+      2,
+      1,
+      4,
+      3
+    ],
+    "beta_period": 6,
+    "all_60_pillars_checked": 60,
+    "branch_plus_natural_NaYin_is_bijection": true,
+    "shear_is_group_homomorphism": false,
+    "interpretation": "Natural NaYin C5 is a branch-conditioned set shear of CRT stem phase; source labels remain a non-affine relabeling."
+  },
+  "five_tiger": {
+    "formula": "month_stem=2*year_stem+month_branch mod10",
+    "phase": "((month_stem-month_branch) mod10)/2=year_pillar_index mod5",
+    "month_pillar_C5": "month_pillar_index mod5=2*Y5+month_branch mod5",
+    "nayin_month": "N_M_nat=2*Y5+month_branch+beta(month_branch) mod5",
+    "checks": 720,
+    "fixed_branch_affine_cycle_type": "1+4; p->2p+c has order4"
+  },
+  "five_rat": {
+    "formula": "hour_stem=2*day_stem+hour_branch mod10",
+    "phase": "((hour_stem-hour_branch) mod10)/2=day_pillar_index mod5",
+    "hour_pillar_C5": "hour_pillar_index mod5=2*D5+hour_branch mod5",
+    "nayin_hour": "N_H_nat=2*D5+hour_branch+beta(hour_branch) mod5",
+    "checks": 720,
+    "fixed_branch_affine_cycle_type": "1+4; p->2p+c has order4"
+  },
+  "nayin_cross_pillar_relations": {
+    "month": "N_M=2*N_Y+month_branch+beta(month_branch)-2*beta(year_branch) mod5",
+    "hour": "N_H=2*N_D+hour_branch+beta(hour_branch)-2*beta(day_branch) mod5",
+    "year_month_checks": 720,
+    "day_hour_checks": 720
+  },
+  "pillar_fibers": {
+    "formal_four_pillar_states": 518400,
+    "month_hour_pair_image": 3600,
+    "month_hour_pair_fiber_histogram": {
+      "144": 3600
+    },
+    "year_branch_plus_month_pillar": {
+      "domain": 720,
+      "image": 720,
+      "fiber": 1
+    },
+    "day_branch_plus_hour_pillar": {
+      "domain": 720,
+      "image": 720,
+      "fiber": 1
+    },
+    "reduced_four_field_encoding": {
+      "fields": [
+        "year_branch:C12",
+        "month_pillar:C60",
+        "day_branch:C12",
+        "hour_pillar:C60"
+      ],
+      "domain": 518400,
+      "image": 518400,
+      "fiber": 1,
+      "inverse_checks": 518400,
+      "minimum_field_count_lower_bound": 4,
+      "lower_bound_reason": "Any three registers of cardinality at most60 encode at most216000 states."
+    }
+  },
+  "four_pillar_phase_loss": {
+    "domain": "C24 x C12 x C60 x C60",
+    "states": 1036800,
+    "four_pillar_image": 518400,
+    "fiber": 2,
+    "lost_register": "q=k mod2, the 15-degree solar half-bin",
+    "restorers": [
+      "Q=1-M-q mod12",
+      "B=6-G-q mod12"
+    ],
+    "non_restorers": [
+      "J",
+      "G",
+      "N_Y",
+      "N_M",
+      "N_D",
+      "N_H"
+    ],
+    "Q_inverse_checks": 1036800,
+    "B_inverse_checks": 1036800,
+    "NaYin_q_pair_invariance_checks": 518400
+  },
+  "residual_C2_ablation": {
+    "fixed_year_day_contexts": 3600,
+    "M_H_states_per_context": 144,
+    "directed_state_checks": 518400,
+    "unique_unordered_pairs": 259200,
+    "G_and_A15_invariant": true,
+    "FiveTiger_phase_invariant": true,
+    "FiveRat_phase_invariant": true,
+    "raw_month_hour_stems_change": true,
+    "NaYin_NM_NH_change": true,
+    "NY_ND_invariant": true,
+    "natural_NM_delta_mod5": {
+      "1": 259200,
+      "4": 259200
+    },
+    "natural_NH_delta_mod5": {
+      "1": 259200,
+      "4": 259200
+    },
+    "month_hour_stem_delta_mod10": {
+      "4": 259200,
+      "6": 259200
+    },
+    "interpretation": "Extracted Five Rat phase is fixed D5; raw hour stem and N_H are mixed branch-anchor readouts that separate the local quotient."
+  },
+  "c24_warning": {
+    "set_split": "k=2*(M-1)+q",
+    "group_product_isomorphism": false,
+    "counterexample_addends": [
+      1,
+      1
+    ],
+    "coordinate_sum_in_C12xC2": [
+      0,
+      0
+    ],
+    "actual_sum_coordinates": [
+      1,
+      0
+    ],
+    "reason": "C24 has an element of order24; C12 x C2 has exponent12."
+  },
+  "evidence": {
+    "algebra": "ALGEBRA_EXACT",
+    "enumeration": "PASS",
+    "ephemeris": "NOT_RUN",
+    "historical_transmission": "NOT_TESTED_BY_DESIGN",
+    "XVAL_015": "UNTOUCHED",
+    "remote_CI": "NOT_RUN"
+  }
+}

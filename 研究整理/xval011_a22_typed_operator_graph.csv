@@ -1,0 +1,14 @@
+﻿edge,typed_input,output,normal_form,domain,image,fiber,note
+A22-01,i:C60,(branch:C12;stem_phase:C5),(i mod12,i mod5),60,60,1,CRT group isomorphism
+A22-02,(branch:C12;stem_phase:C5),NaYin_nat:C5,p+beta(branch) mod5,60,60,1,branch-conditioned set shear
+A22-03,(Y60;M_branch:C12),month_pillar:C60,month_stem=2*Y_stem+M_branch mod10,720,60,12,month pillar alone loses year branch
+A22-04,(Y_branch:C12;month_pillar:C60),Y60 x M_branch,tauY=(month_stem-M_branch)/2; CRT,720,720,1,Five Tiger phase recovers year C5
+A22-05,(D60;H_branch:C12),hour_pillar:C60,hour_stem=2*D_stem+H_branch mod10,720,60,12,hour pillar alone loses day branch
+A22-06,(D_branch:C12;hour_pillar:C60),D60 x H_branch,tauD=(hour_stem-H_branch)/2; CRT,720,720,1,Five Rat phase recovers day C5
+A22-07,(Y5:C5;M_branch:C12),M_pillar_C5:C5,2*Y5+M_branch mod5,60,60,1,affine phase transport multiplier2
+A22-08,(D5:C5;H_branch:C12),H_pillar_C5:C5,2*D5+H_branch mod5,60,60,1,affine phase transport multiplier2
+A22-09,(k:C24;H:C12;Y60;D60),four_pillars,M/H/Y/D pillars; q omitted,1036800,518400,2,exact two-sheeted phase loss
+A22-10,four_pillars + Q:C12,(k,H,Y60,D60),q=(1-M-Q) mod12,1036800,1036800,1,minimal half-bin restoration
+A22-11,four_pillars + B:C12,(k,H,Y60,D60),q=(6-G-B) mod12,1036800,1036800,1,alternative half-bin restoration
+A22-12,(Y5,year_branch,M_branch),N_M_nat:C5,2*Y5+M_branch+beta(M_branch),720,720,1,NaYin natural coordinate transports year phase
+A22-13,(D5,day_branch,H_branch),N_H_nat:C5,2*D5+H_branch+beta(H_branch),720,720,1,NaYin natural coordinate transports day phase

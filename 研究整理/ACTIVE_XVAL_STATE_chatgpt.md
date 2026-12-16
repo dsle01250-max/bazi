@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A21
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A21_288_STATE_MINIMAL_TRIPLES; A21_A12_A16_A17_D12_REFLECTION_FAMILY; A21_C2_SEPARATOR_ABLATION; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A22
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -141,6 +141,18 @@ Assets: 研究整理/XVAL-011-A20_MH完整可辨识性与纳音候选分离_chat
 - No new ephemeris or historical search. M_solar/M_lunar_label/M_lunar_slot and D_lunar/D_pillar remain separate typed registers. XVAL-015 untouched. Local stdlib script exit=0; CI_NOT_RUN.
 Assets: 研究整理/XVAL-011-A21_A12至A19跨模块有类型算子审计_chatgpt.md; 实验/xval011_a21_cross_module_audit.py; 研究整理/xval011_a21_metrics.json; 研究整理/xval011_a21_joint_fibers.csv; 研究整理/xval011_a21_matrix_invariants.csv; 研究整理/xval011_a21_typed_operator_graph.csv.
 
+## XVAL-011-A22 summary (2026-12-16; MFP-v1.0)
+- Correct product state is C24_solar × C12_hour × C60_year × C60_day (1,036,800 states). Year/day are two distinct C60 anchors; their C5 factors are stem residues mod5, not NaYin labels.
+- CRT gives C60 ≅ C12 × C5: i↦(i mod12,i mod5), inverse i=b+12*(3(p-b) mod5) mod60. All 60 states and addition checks pass.
+- Five Tiger extracts Y5 exactly: ((month_stem-month_branch) mod10)/2 = Y60 mod5; Five Rat extracts D5 exactly: ((hour_stem-hour_branch) mod10)/2 = D60 mod5. Month/hour pillar C5 phases are 2Y5+month_branch and 2D5+hour_branch mod5; fixed-branch affine maps have order4 and cycle type 1+4.
+- NaYin natural code satisfies N_nat(i)=i mod5+β(i mod12) mod5, β=[0,4,2,1,4,3] repeated twice (period6). This is a branch-conditioned set shear, not a group homomorphism. Source numeric→natural [2,4,3,0,1] is non-affine over Z5; keep raw source labels separate.
+- Cross-pillar identities: N_M=2N_Y+mb+β(mb)-2β(yb) mod5; N_H=2N_D+h+β(h)-2β(db) mod5. 720+720 checks pass.
+- Month/hour pillars alone: 518,400 inputs→3,600 outputs, each fiber144. But (year_branch,month_pillar,day_branch,hour_pillar) is a 518,400↔518,400 bijection; four fields are minimal by cardinality lower bound.
+- Four pillars from (k:C24,H:C12,Y60,D60) give 1,036,800→518,400, fiber2: exactly the missing solar half-bin q. Add Q or B to restore unique recovery; J/G/all four NaYin fields do not restore q.
+- Residual C2: 518,400 directed checks =259,200 unique unordered pairs. A21's earlier “518,400 pairs” wording is corrected; conclusions unchanged. Extracted Five Rat phase is fixed D5, while raw hour stem/N_H are mixed branch-anchor readouts and separate the local quotient.
+- Python stdlib script executed and generated metrics plus three CSVs; local PASS. No ephemeris or historical search; XVAL-015 untouched; CI_NOT_RUN.
+Assets: 研究整理/XVAL-011-A22_C60的CRT分解五虎五鼠相位传递与纳音分支剪切_chatgpt.md; 实验/xval011_a22_crt_pillar_audit.py; 研究整理/xval011_a22_metrics.json; 研究整理/xval011_a22_pillar_crt_nayin.csv; 研究整理/xval011_a22_fiber_summary.csv; 研究整理/xval011_a22_typed_operator_graph.csv.
+
 ## Suspended historical/source questions (not active during the math-only track)
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -159,7 +171,7 @@ Assets: 研究整理/XVAL-011-A21_A12至A19跨模块有类型算子审计_chatgp
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-A22: build the typed product structure C24×C12×C5×C60 using the A21 solar/hour code and Five Tiger/Five Rat year/day anchors. Compute the full joint kernel, image, fibers, CRT/product decomposition and minimal sufficient observable subsets. Test whether Five Rat phase adds independent information or merely re-encodes H under fixed day stem; determine whether N_M/N_H/black-symbol change the global quotient rather than only separating the local C2. Keep source and natural NaYin codes separate. Do not resume historical transmission or touch XVAL-015.
+A23: unify four distinct C5 coordinate types—stem residue, natural NaYin, source NaYin label, and natural 49-number code. Couple the A15 C12×C12 matrix to the year/day CRT coordinates; compute affine/permutation group structure, joint kernels, images, fibers and minimal sufficient field sets. Test every source-to-natural recoding for structure preservation. Do not resume historical transmission or touch XVAL-015.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
