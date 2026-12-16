@@ -37,6 +37,7 @@ def main():
       if sigma==1: assert cond==((Y-D+H-5)%6==0)
       else: assert cond==((Y+D-H-2*M-5)%6==0)
       align+=1
- metrics={"status":"PASS","modulus":12,"calendar_start_map":"S(x)=2x+8=2(x+4) mod 12","doubling_map_kernel":kernel,"doubling_map_image":image,"calendar_antipodal_invariance":"S(x)=S(x+6)","natal_pair_sum":"(YEL+BLK)=2B mod 12","natal_pair_difference":"(YEL-BLK)=2*sigma*(N-1) mod 12","natal_center_ambiguity":"B and B+6 yield same pair sum","natal_yellow_black_same_parity":True,"natal_states_checked":natal_cases,"nayin_offsets_by_sigma":offsets,"provisional_month_branch_identification":"x=M+1; first lunar month branch 寅=2","alignment_condition":"S(x)=YEL+BLK iff B=x+4 mod 6","yang_alignment_condition":"Y-D+H=5 mod 6","yin_alignment_condition":"Y+D-H-2M=5 mod 6","alignment_states_checked":align,"historical_transmission":"OPEN; shared Z12 kernel is not transmission evidence"}
- a.out.write_text(json.dumps(metrics,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8");print(json.dumps(metrics,ensure_ascii=False,indent=2))
+ metrics={"status":"PASS","natal_states_checked":natal_cases,"alignment_states_checked":align,"kernel":kernel,"image":image,"offsets":offsets}
+ a.out.write_text(json.dumps(metrics,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ print(json.dumps(metrics,ensure_ascii=False,indent=2))
 if __name__=="__main__":main()
