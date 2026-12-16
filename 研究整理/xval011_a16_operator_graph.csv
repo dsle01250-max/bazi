@@ -1,0 +1,11 @@
+edge_id,source_operator,input,output,normal_form,domain,image,fiber,determinant,cycle_or_iterative_signature,CRT_or_group,evidence_note
+A16-01,P157天盘,H月支时支地盘位,天盘地支,H_C(x)=C-x; C=m+h,144 inputs to 12 maps,12 maps,12 inputs per map,-1,"involution; 2 fixed iff C even",D12 order24,"E2 transcription; exact E1"
+A16-02,P157 G顺行,m,h,命身双宫,A*x+(-y,d),144,72,2,-2,"72->36->18->9","Z3 order4; Z4 nilpotency4","E1 exact"
+A16-03,P157 G逆行,m,h,命身双宫,R*x+(y,d),144,12,12,0,"12->6->3; map period2 on stable image","Z3 image3/order2; Z4 nilpotency3","E1 exact"
+A16-04,P157-P158 G补天盘,C,m,h,天盘+命身,(C,S-d) or (C,M-y)=A*x,144,72,2,-2,"same A15 iterate chain","Z12=Z3xZ4; kernel diagonal Z2","E1 exact; exact affine conjugacy"
+A16-05,P157 T顺行,m,h,命身双宫,B+*x+(y,y+d),144,144,1,1,"order3; 0 or3 fixed","Z3: 3 fixed+2x3; Z4: 1 fixed+5x3","E1 exact"
+A16-06,P157 T逆行,m,h,命身双宫,B-*x+(y,y-d),144,144,1,1,"order6; 1x1+1x2+1x3+23x6","Z3 cycles 1,2,6; Z4 cycles 1,3,6,6","E1 exact"
+A16-07,P159五鼠遁,日干相位p与时支h,时干五相位,F_h(p)=2p+h mod5,5x12,5 maps,1,2,"each map order4", "AGL(1,5) order20","Conditional conventional bridge; same known Five Rat rule"
+A16-08,P159黑符,时干十位,黑符支位,BLACK=[2,3,0,11,10,9,8,7,6,5],10,10,1,not a group map,"parity-preserving 5->6 partial injections","E2 table; glyphs unverified"
+A16-09,P159六合首限,时支,首限支,L(h)=1-h mod12,12,12,1,-1,"involution; six 2-cycles","H_1 reflection","E2 transcription; exact E1"
+A16-10,A15月时命身,M,H,命身坐标,Phi=A*x+(2,1),144,72,2,-2,"A²=2I; A⁴=4I","same CRT signature as A16-02/04","A15 exact reference"

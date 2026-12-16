@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A15
-Current status: Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; NAYIN_Z3X5_TRANSVERSAL_CONFIRMED; FIVE_PILLAR_PHASE_CHAIN_AFFINE_AFTER_CANONICAL_RECODE; A13_LABEL_DEPENDENCE_CORRECTED; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
+Current node: XVAL-011-A16
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; T_PLUS_ORDER3_T_MINUS_ORDER6; D12_REFLECTION_FAMILY; BLACK_LOOKUP_NOT_3X5; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -74,6 +74,16 @@ Current status: Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; NAYIN_Z3X5_TRANSVERSAL_CONFI
 - 全部518,400组五虎/五鼠约束形式四柱状态通过月柱/时柱提升；四柱N_Y/N_M/N_D/N_H候选解码2,073,600次通过。未施加真实历日兼容约束；纳音取柱仍OPEN。
 - A15脚本、指标、算子签名与3×5表：实验/xval011_a15_prime_decomposition_phase_transversal.py；研究整理/xval011_a15_metrics.json；研究整理/xval011_a15_operator_signatures.csv；研究整理/xval011_a15_nayin_3x5_transversal.csv。无新语义检索，XVAL-015未触碰。
 
+
+
+- XVAL-011-A16（2026-12-16，MFP-v1.0）：把P157—P159太乙天盘、G命身、T命身、黑符、六合首限重新类型化。天盘H_C(x)=m+h-x是Z12反射族，12种排列生成D12（24态）；六合首限L(h)=1-h是H_1，六个2循环。
+- 太乙G顺行双宫线性部A=[[1,1],[1,-1]]，像72/纤维2；逆行双宫线性部R=[[1,-1],[-1,1]]，像12/纤维12，迭代像12→6→3，稳定像上的映射周期2。G逆行单看双宫只保留差坐标。
+- 加入天盘C=m+h后，两种顺逆都能规范化为(C,S-d)或(C,M-y)=(m+h,m-h)=A(m,h)，均为72像/2纤维。故太乙G完整三层与A15月时命身映射Phi=A*x+(2,1)是同一矩阵A的平移共轭；Z3阶4、Z4四阶幂零、72→36→18→9迭代链完全复现。
+- 太乙T顺行矩阵B+=[[-1,1],[-1,0]]，阶3；当2y+d≡0(mod3)时3固定点+47个3循环，否则48个3循环。T逆行B-=[[1,-1],[1,0]]=-B+，阶6，唯一固定点(d,y)，循环分解1×1、1×2、1×3、23×6。G与T行列式/可逆性不同，不合并。
+- P159五鼠遁相位层F_h(p)=2p+h mod5，复现A15的AGL(1,5)阶20，这是同一五鼠遁公式的模5投影，不是独立传承证据。黑符十干表不是3×5 Latin rectangle；奇偶分层为两组5→6部分注入，缺槽分别2和0。
+- P159六合首限L(h)=1-h是反射族成员。固定合法日柱、年支、顺逆，原三层C/M/S是72码字×2原像；加黑符或六合首限后各为144×1。对1440个固定上下文、207360个形式月时状态全枚举通过。
+- A16脚本/指标/算子边表：实验/xval011_a16_taiyi_operator_fingerprints.py；研究整理/xval011_a16_metrics.json；研究整理/xval011_a16_operator_graph.csv。原刻巳/己、黑符表及日上起时表原墨仍未核，σ政策保持源别；无E3独立盲盘；720余数差150未修补；XVAL-015独立。
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -92,7 +102,7 @@ Current status: Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; NAYIN_Z3X5_TRANSVERSAL_CONFI
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-Apply MFP-v1.0 to rebuild a typed operator inventory for XVAL-003—XVAL-012. Prioritize blind numeric comparison of Z3×Z5 transversals, doubling-square-root maps, CRT prime-power signatures, and five-phase affine groups in 斗标、太乙反射、六壬天地盘、命宫与黄黑规则. Preserve N_Y/N_M/N_D/N_H. Do not begin semantic searches until coordinate/label controls stabilize. Original 1594/1664 leaves and C-002 archival work remain separate source-validation tasks; C-002 remains conditional and is not a yellow/black labeled sample.
+Apply MFP-v1.0 to the P38 dual-C12 solar clocks and Liuren month-general / Zhongqi Mingong operators. Normalize solar-month anchor, branch-hour clock, month-general, and Mao-position readout as typed maps; test rotations, reflections, fixed points, composite periods, CRT signatures, and boundary controls. Preserve N_Y/N_M/N_D/N_H. Continue the typed inventory across XVAL-003—XVAL-012 only after each source formula and coordinate contract is frozen. Original 1594/1664 leaves and C-002 archival work remain separate source-validation tasks; C-002 remains conditional and is not a yellow/black labeled sample.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -124,3 +134,8 @@ https://docs.google.com/document/d/1_jO0hu9vUcFlWD_9n4JlGd9vTRoUAlT64r9uX4nwY6s/
 GitHub: 研究整理/MATHEMATICAL_FINGERPRINT_PROTOCOL_v1_chatgpt.md
 Google Drive: https://docs.google.com/document/d/1a7AboVZQ5SujhhVCUpV96pFsGpMursdPgSloTvpTREI/edit?usp=drivesdk
 XVAL-011-A15 Google Drive: https://docs.google.com/document/d/1tqbX72WWrdYFpY-oIAu1A3AVoljOODp6YtzGECNf8lw/edit?usp=drivesdk
+
+
+## XVAL-011-A16 durable record
+GitHub: 研究整理/XVAL-011-A16_太乙三层算子与A15矩阵同构_chatgpt.md
+Method: MFP-v1.0

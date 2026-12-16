@@ -1,0 +1,437 @@
+{
+  "node": "XVAL-011-A16",
+  "status": "PASS",
+  "protocol": "MFP-v1.0",
+  "method": "term-blind typed operator normalization; existing P157-P159 rules only",
+  "taiyi_heaven_reflection": {
+    "operator": "H_C(x)=C-x mod12; C=m+h",
+    "unique_permutations": 12,
+    "input_month_hour_pairs": 144,
+    "fiber_size_per_C": 12,
+    "fixed_points": "2 if C even; 0 if C odd",
+    "composition": "H_C o H_D = translation by C-D",
+    "generated_group": "D12",
+    "group_order": 24,
+    "first_limit": "L(h)=1-h=H_1(h)",
+    "first_limit_cycle_hist": {
+      "2": 6
+    }
+  },
+  "taiyi_G": {
+    "contexts": 288,
+    "formal_state_tests": 41472,
+    "sigma_plus": {
+      "map": "(m+h-y,d-h+m)",
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "determinant": -2,
+      "smith_normal_form": [
+        1,
+        2
+      ],
+      "unique_fixed_point": "(2y-d,y)",
+      "image_size": 72,
+      "fiber_size": 2,
+      "iterate_image_fiber": [
+        {
+          "n": 1,
+          "image": 72,
+          "fiber": 2
+        },
+        {
+          "n": 2,
+          "image": 36,
+          "fiber": 4
+        },
+        {
+          "n": 3,
+          "image": 18,
+          "fiber": 8
+        },
+        {
+          "n": 4,
+          "image": 9,
+          "fiber": 16
+        },
+        {
+          "n": 5,
+          "image": 9,
+          "fiber": 16
+        },
+        {
+          "n": 6,
+          "image": 9,
+          "fiber": 16
+        }
+      ]
+    },
+    "sigma_minus": {
+      "map": "(m-h+y,d+h-m)",
+      "matrix": [
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "determinant": 0,
+      "smith_normal_form": [
+        1,
+        0
+      ],
+      "unique_fixed_point": "(d,y)",
+      "image_size": 12,
+      "fiber_size": 12,
+      "iterate_image_fiber": [
+        {
+          "n": 1,
+          "image": 12,
+          "fiber": 12
+        },
+        {
+          "n": 2,
+          "image": 6,
+          "fiber": 24
+        },
+        {
+          "n": 3,
+          "image": 3,
+          "fiber": 48
+        },
+        {
+          "n": 4,
+          "image": 3,
+          "fiber": 48
+        },
+        {
+          "n": 5,
+          "image": 3,
+          "fiber": 48
+        },
+        {
+          "n": 6,
+          "image": 3,
+          "fiber": 48
+        }
+      ],
+      "power_relations": "R^2=2R; R^3=4R; R^4=8R; R^5=R^3; R^6=R^4",
+      "stable_image_from_n": 3,
+      "map_period_on_stable_image": 2,
+      "R4_idempotent": true
+    },
+    "augmented_C_M_S": {
+      "both_directions_image_size": 72,
+      "fiber_size": 2,
+      "canonical_pair_plus": "(C,S-d)=(m+h,m-h)",
+      "canonical_pair_minus": "(C,M-y)=(m+h,m-h)",
+      "common_matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "identity_tests": 41472
+    }
+  },
+  "A15_exact_conjugacy": {
+    "A15": "Phi(x)=A*x+(2,1) mod12",
+    "taiyi": "Psi_sigma(x)=A*x mod12 after selecting independent sky+palace coordinates",
+    "fixed_point_A15": [
+      7,
+      10
+    ],
+    "A_squared": "2I",
+    "A_fourth": "4I",
+    "determinant": -2,
+    "smith_normal_form": [
+      1,
+      2
+    ],
+    "kernel_shifts": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "identity_tests": 144
+  },
+  "taiyi_T": {
+    "contexts": 288,
+    "bijective_state_tests": 41472,
+    "sigma_plus": {
+      "matrix": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "determinant": 1,
+      "matrix_order": 3,
+      "affine_order": 3,
+      "fixed_condition": "2y+d = 0 mod3",
+      "contexts_with_3_fixed_points": 48,
+      "contexts_with_0_fixed_points": 96,
+      "cycle_hist_if_condition": {
+        "1": 3,
+        "3": 47
+      },
+      "cycle_hist_otherwise": {
+        "3": 48
+      }
+    },
+    "sigma_minus": {
+      "matrix": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "equals": "-B_plus",
+      "determinant": 1,
+      "matrix_order": 6,
+      "matrix_cube": "-I",
+      "unique_fixed_point": "(d,y)",
+      "cube": "x -> 2p-x",
+      "cycle_hist": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "6": 23
+      }
+    },
+    "crt": {
+      "A": {
+        "3": {
+          "power_image_sizes": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ]
+        },
+        "4": {
+          "power_image_sizes": [
+            8,
+            4,
+            2,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "R": {
+        "3": {
+          "power_image_sizes": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "4": {
+          "power_image_sizes": [
+            4,
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "Bplus": {
+        "3": {
+          "power_image_sizes": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "cycle_hist_if_permutation": {
+            "1": 3,
+            "3": 2
+          }
+        },
+        "4": {
+          "power_image_sizes": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "cycle_hist_if_permutation": {
+            "1": 1,
+            "3": 5
+          }
+        }
+      },
+      "Bminus": {
+        "3": {
+          "power_image_sizes": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "cycle_hist_if_permutation": {
+            "1": 1,
+            "2": 1,
+            "6": 1
+          }
+        },
+        "4": {
+          "power_image_sizes": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "cycle_hist_if_permutation": {
+            "1": 1,
+            "3": 1,
+            "6": 2
+          }
+        }
+      }
+    }
+  },
+  "black_and_five_rat": {
+    "five_phase_operator": "F_h(p)=2p+h mod5",
+    "unique_phase_maps_for_12_hours": 5,
+    "generated_group": "AGL(1,5)",
+    "group_order": 20,
+    "phase_tests": 60,
+    "black_table": [
+      2,
+      3,
+      0,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5
+    ],
+    "black_output_missing": [
+      1,
+      4
+    ],
+    "black_h_image_size": 10,
+    "black_h_fiber_hist": {
+      "1": 8,
+      "2": 2
+    },
+    "black_parity_partial_injections": {
+      "0": [
+        1,
+        4,
+        0,
+        3,
+        5
+      ],
+      "1": [
+        4,
+        1,
+        3,
+        5,
+        2
+      ]
+    },
+    "black_parity_preserving": true,
+    "is_nayin_3x5_transversal": false
+  },
+  "first_limit": {
+    "operator": "L(h)=1-h mod12",
+    "is_bijection": true,
+    "is_involution": true,
+    "cycle_hist": {
+      "2": 6
+    }
+  },
+  "full_signature_disambiguation": {
+    "fixed_contexts": 1440,
+    "total_formal_states": 207360,
+    "base_C_M_S": {
+      "image_size": 72,
+      "fiber_size": 2
+    },
+    "C_M_S_plus_black": {
+      "image_size": 144,
+      "fiber_size": 1
+    },
+    "C_M_S_plus_first_limit": {
+      "image_size": 144,
+      "fiber_size": 1
+    },
+    "full_C_M_S_black_limit": {
+      "image_size": 144,
+      "fiber_size": 1
+    },
+    "antipodal_pair_tests": 207360
+  },
+  "negative_controls": {
+    "drop_C_sigma_minus_rank1": true,
+    "add_C_restores_A_both_signs": true,
+    "G_and_T_not_same_matrix_class": true,
+    "black_table_not_globally_injective": true,
+    "black_table_not_3x5": true,
+    "five_rat_phase_match_is_expected_formula_reuse_not_independent_lineage": true
+  },
+  "evidence": {
+    "math": "ALGEBRA_EXACT; ENUMERATION_PASS",
+    "source": "E2 electronic transcription; target original glyphs not verified",
+    "five_rat_bridge": "CONDITIONAL_ORIGINAL_TABLE_NOT_INK_VERIFIED",
+    "independent_historical_blind_charts": 0,
+    "lineage": "OPEN"
+  },
+  "caveats": [
+    "The sign policy sigma remains source-specific: G's day-stem wording and T's year-stem hypothesis must not be merged.",
+    "The five-rat hour-stem formula is a named bridge; the source table's original ink is not verified.",
+    "The black table itself is injective on ten stem labels but h in Z12 maps to ten positions with two double fibers.",
+    "The 3x5 NaYin transversal is not reproduced by the black lookup.",
+    "No historical transmission, concealment, or astronomical referent is established.",
+    "The 720 residue mismatch remains open and was not patched.",
+    "XVAL-015 remains independent."
+  ]
+}
