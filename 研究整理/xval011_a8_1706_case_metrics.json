@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "case_id": "JP1706-C002",
+  "birth_record": "宝永2年11月17日、1706-01-01、戌时（约20:00）",
+  "gregorian_jdn": 2344164,
+  "day_cycle_index": 13,
+  "pillars": {
+    "year": "乙酉",
+    "month": "戊子",
+    "day": "丁丑",
+    "hour": "庚戌"
+  },
+  "sexagenary_indices": {
+    "year": 21,
+    "month": 24,
+    "day": 13,
+    "hour": 46
+  },
+  "nayin": {
+    "year": {
+      "nayin": "泉中水",
+      "element": "水",
+      "formula_code": 1
+    },
+    "month": {
+      "nayin": "霹雳火",
+      "element": "火",
+      "formula_code": 2
+    },
+    "day": {
+      "nayin": "涧下水",
+      "element": "水",
+      "formula_code": 1
+    },
+    "hour": {
+      "nayin": "钗钏金",
+      "element": "金",
+      "formula_code": 4
+    }
+  },
+  "five_tiger_check": "乙年戊寅起，子月为戊子",
+  "five_rat_check": "丁日庚子起，戌时为庚戌",
+  "formula_outputs": {
+    "H_zero_based": {
+      "base_branch": "巳",
+      "N_Y": [
+        "巳",
+        "巳"
+      ],
+      "N_M": [
+        "辰",
+        "午"
+      ],
+      "N_D": [
+        "巳",
+        "巳"
+      ],
+      "N_H": [
+        "寅",
+        "申"
+      ]
+    },
+    "H_inclusive_ordinal": {
+      "base_branch": "辰",
+      "N_Y": [
+        "辰",
+        "辰"
+      ],
+      "N_M": [
+        "卯",
+        "巳"
+      ],
+      "N_D": [
+        "辰",
+        "辰"
+      ],
+      "N_H": [
+        "丑",
+        "未"
+      ]
+    }
+  },
+  "chart_recorded": {
+    "ascendant_mansion": "柳宿5度",
+    "ascendant_palace": "午",
+    "moon_mansion": "柳宿3度",
+    "moon_western_degree_recorded": 129,
+    "sun_mansion": "斗宿3度",
+    "sun_western_degree_recorded": 280.7
+  },
+  "rotation_rate_audit": {
+    "paper_rate_deg_per_hour": 15.21875,
+    "sidereal_rate_deg_per_hour": 15.041066666666666,
+    "rate_difference_deg_per_hour": 0.1776833333333343,
+    "difference_after_14h_deg": 2.4875666666666802,
+    "paper_linear_result_lodestar_degree": 4.6625,
+    "sidereal_linear_result_lodestar_degree": 2.174933333333314,
+    "warning": "A linear-rate audit only; a true ascendant requires local sidereal time, latitude and horizon/ecliptic intersection."
+  },
+  "ephemeris_reproduction": {
+    "status": "PASS",
+    "engine": "Swiss Ephemeris Moshier",
+    "version": "2.10.03",
+    "time_convention": "20:00 JST (UTC+9), modern reproduction convention only",
+    "moon_longitude": 127.3952706901272,
+    "moon_latitude": 4.934287875923054,
+    "all_seven_longitudes_within_0_1deg_of_published_JPL_DE431": true,
+    "max_abs_JST_vs_Kyoto_LMT_delta_deg": 0.02698789428511361
+  },
+  "limits": [
+    "Anonymous horoscope record, not an independently verified birth certificate.",
+    "Document creation date and subject birthplace unknown.",
+    "No explicit computed natal yellow/black branch; not a labeled positive or negative case.",
+    "Four extras in the paper are interpolated from a later-year calendar.",
+    "Hour-count origin in the natal yellow/black formula remains unresolved.",
+    "365.25°/24h ascendant coefficient not validated."
+  ]
+}
