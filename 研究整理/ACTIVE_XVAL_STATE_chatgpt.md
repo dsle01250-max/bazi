@@ -358,3 +358,12 @@ GitHub report: 研究整理/XVAL-011-A30_地方恒星时上升点子午圈与命
 Method: MFP-v2.1; spherical coordinate geometry + 12x12 anchor exhaustive audit + continuous synthetic controls.
 Core result: G=(M+H+2) mod12 equals the ecliptic MC 30-degree sector in all 144 month-start/hour-center states; MC-vs-linear-proxy mean absolute residual 1.9275968 degrees, maximum 4.9102216 degrees. The equality is a discrete anchor-grid result, not an all-instant identity: continuous 0.5-degree x 0.5-hour sampling gives 61.3918% best-affine G-to-MC sector agreement. ASC is latitude dependent; G+3-to-ASC anchor agreement falls from 100% at 0/20 degrees to 58.33% at 40 degrees and 16.67% at 60 degrees. Ziwei body palace S=G-1 shares the sum operator; Ziwei Ming Gong A=M+1-H is a negative control under natural eastward hour-angle convention.
 ERA00 and GMST06 pass SOFA reference values. Five house constructions implemented (Whole Sign, Equal ASC, Vehlow, Equal MC, Porphyry); 24 systems registered. Actual ephemeris, nutation/equation of equinoxes, global same-instant samples, primary source rules and historical transmission remain OPEN/SUSPENDED. XVAL-015 untouched.
+
+
+## XVAL-011-A29-EXT durable record (parallel supplement)
+GitHub report: 研究整理/XVAL-011-A29-EXT_四大传统月亮状态与择时规则数学盲检_chatgpt.md
+Type: parallel extension to A29; do not replace the sequential A30 mainline pointer.
+Method: MFP-v2.1; exact 1D partition support, all 21 modulus-pair origin/orientation sweeps, full forward/reverse affine label searches, 42 directed cyclic-group homomorphism families, and exact interval-intersection counting over Z7560^2.
+Results: 7,200 offset-orientation configurations; 11 M-D-U feature assignments; 24,776 reachable M-D-U support rows. Q12(M)/Q27(M)/Q28(M) has 60 reachable labels; Q2(D)/Q8(D)/Q30(D)/Q60(D) has 64. Z27 and Z28 have no nonconstant cyclic affine homomorphism. Karana-to-Tithi is a two-to-one partition factor T=floor(K/2), not a group homomorphism. A29 NTY baseline reproduces 3,078/21,870=19/135 and 3.254678 bits total correlation.
+Validation: full build assertions PASS; six standard-library unit tests PASS.
+Four-tradition rule registry created for Greek Katarchic, Arabic Ikhtiyarat, Indian Panchanga/Muhurta, and Chinese Ze Ri/Tongshu. Source-specific rules, actual unequal mansion boundaries and real ephemeris remain OPEN/NOT_RUN. Historical transmission suspended; XVAL-015 untouched.

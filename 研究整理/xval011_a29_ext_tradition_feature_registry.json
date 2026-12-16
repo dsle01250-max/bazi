@@ -1,0 +1,198 @@
+{
+  "node": "XVAL-011-A29-EXT",
+  "method": "MFP-v2.1",
+  "semantic_status": "CANDIDATE_MAPPING_NOT_PRIMARY_SOURCE_VERIFIED",
+  "coordinate_contract": {
+    "time_scales": [
+      "UT1",
+      "TT"
+    ],
+    "observer_fields": [
+      "latitude",
+      "longitude",
+      "elevation",
+      "horizon_model",
+      "refraction_model"
+    ],
+    "celestial_fields": [
+      "sun_apparent_geocentric_ecliptic_longitude",
+      "moon_apparent_geocentric_ecliptic_longitude",
+      "moon_ecliptic_latitude",
+      "moon_distance",
+      "sun_moon_phase_angle",
+      "moon_illuminated_fraction",
+      "moon_ra_dec",
+      "moon_altitude_azimuth",
+      "moon_longitude_velocity"
+    ],
+    "primitive_forms": {
+      "M": "moon_longitude",
+      "D": "(moon_longitude-sun_longitude) mod 360",
+      "U": "(moon_longitude+sun_longitude) mod 360"
+    },
+    "warning": "D is a longitude-phase proxy; exact illumination requires three-dimensional Sun-Earth-Moon geometry."
+  },
+  "anonymous_quantizers": {
+    "Q2": {
+      "input": "D",
+      "bins": 2,
+      "role": "half-cycle / waxing-waning prototype"
+    },
+    "Q8": {
+      "input": "D",
+      "bins": 8,
+      "role": "anonymous 45-degree phase-sector control"
+    },
+    "Q12": {
+      "input": "M",
+      "bins": 12,
+      "role": "equal zodiac-sector prototype"
+    },
+    "Q27": {
+      "input": "M_or_U",
+      "bins": 27,
+      "role": "equal lunar-longitude or sum-sector prototype"
+    },
+    "Q28": {
+      "input": "M",
+      "bins": 28,
+      "role": "equal mansion-sector prototype; not actual Manazil or Xiu boundaries"
+    },
+    "Q30": {
+      "input": "D",
+      "bins": 30,
+      "role": "Tithi-like elongation quantizer"
+    },
+    "Q60": {
+      "input": "D",
+      "bins": 60,
+      "role": "Karana-like half-Tithi quantizer"
+    }
+  },
+  "traditions": [
+    {
+      "family": "GREEK_HELLENISTIC",
+      "branch_ids": [
+        "BR-GREEK-HELLENISTIC-ROMAN-BYZANTINE-002"
+      ],
+      "electional_branch": "Katarchic/Katarchai",
+      "moon_state_candidates": [
+        "zodiac_sign",
+        "phase_and_waxing_waning",
+        "angular_aspects_to_planets",
+        "applying_separating_status",
+        "house_and_angularity",
+        "moon_speed",
+        "void_of_course_candidate",
+        "ruler_condition"
+      ],
+      "rule_candidates": [
+        "event_type_classifier",
+        "hard_veto",
+        "soft_preference",
+        "priority_override",
+        "feasible_time_window"
+      ],
+      "source_status": "OPEN_NOT_VERIFIED"
+    },
+    {
+      "family": "ARABIC_ISLAMIC",
+      "branch_ids": [
+        "BR-ARABIC-ISLAMIC-003",
+        "BR-ARABIC-ISLAMIC-011",
+        "BR-ARABIC-ISLAMIC-015"
+      ],
+      "electional_branch": "Ikhtiyarat",
+      "moon_state_candidates": [
+        "zodiac_sign",
+        "phase",
+        "planetary_aspect_graph",
+        "Manazil_al_Qamar",
+        "lunar_station_boundary",
+        "planetary_day_hour",
+        "ruler_and_dignity"
+      ],
+      "rule_candidates": [
+        "event_type_classifier",
+        "mansion_filter",
+        "planetary_condition_filter",
+        "hard_veto",
+        "soft_preference",
+        "priority_override"
+      ],
+      "source_status": "OPEN_NOT_VERIFIED"
+    },
+    {
+      "family": "INDIAN_JYOTISHA",
+      "branch_ids": [
+        "BR-INDIAN-JYOTISHA-008",
+        "BR-INDIAN-JYOTISHA-012",
+        "BR-INDIAN-JYOTISHA-013",
+        "BR-INDIAN-JYOTISHA-022"
+      ],
+      "electional_branch": "Muhurta",
+      "moon_state_candidates": [
+        "Tithi",
+        "Vara",
+        "Nakshatra",
+        "Yoga",
+        "Karana",
+        "Rashi",
+        "Chandra_Bala_candidate",
+        "Tara_Bala_candidate",
+        "Lagna"
+      ],
+      "rule_candidates": [
+        "Panchanga_component_filter",
+        "event_specific_muhurta_rule",
+        "hard_veto",
+        "soft_preference",
+        "priority_override"
+      ],
+      "formula_candidates": {
+        "Tithi": "floor(D/12 degrees)",
+        "Karana_slot": "floor(D/6 degrees)",
+        "Nakshatra_equal_27": "floor(M/(360/27 degrees))",
+        "Yoga_equal_27": "floor(U/(360/27 degrees))"
+      },
+      "source_status": "OPEN_NOT_VERIFIED"
+    },
+    {
+      "family": "CHINESE_CALENDAR_ASTROLOGY_ELECTIONAL",
+      "branch_ids": [
+        "BR-CHINESE-006",
+        "BR-CHINESE-014",
+        "BR-CHINESE-015",
+        "BR-CHINESE-017"
+      ],
+      "electional_branch": "Ze Ri / Tongshu / day-hour selection",
+      "moon_state_candidates": [
+        "new_full_moon_phase",
+        "lunar_month_day",
+        "28_Xiu_actual_boundary_state",
+        "solar_term",
+        "month_general",
+        "day_stem_branch",
+        "hour_stem_branch"
+      ],
+      "rule_candidates": [
+        "calendar_day_filter",
+        "Xiu_filter",
+        "JianChu_filter",
+        "HuangDao_HeiDao_filter",
+        "ShenSha_filter",
+        "hour_level_filter",
+        "priority_override"
+      ],
+      "source_status": "OPEN_NOT_VERIFIED",
+      "separation_warning": "JianChu and many ShenSha are calendar-derived states, not direct Moon-longitude quantizers."
+    }
+  ],
+  "non_equivalence_constraints": [
+    "27 Nakshatra, 28 Manazil and 28 Chinese Xiu must not be identified by bin count alone.",
+    "Chinese Xiu require actual mansion boundaries and equatorial/stellar coordinate handling.",
+    "Manazil require source-defined star boundaries, epoch and direction.",
+    "Q28 equal-width output is only a blind-test prototype.",
+    "Instantaneous lunar state and local sunrise/sunset/civil-day attribution are separate variables."
+  ]
+}

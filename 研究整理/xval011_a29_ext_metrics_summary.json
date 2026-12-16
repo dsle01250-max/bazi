@@ -1,0 +1,197 @@
+{
+  "node": "XVAL-011-A29-EXT",
+  "method": "MFP-v2.1",
+  "status": "EXHAUSTIVE_WITHIN_DECLARED_FINITE_PARTITION_GRAMMAR",
+  "base_commit": "af9b92f892e1c57042b77f0db3fbb36321f96eed",
+  "grid": {
+    "modulus": 7560,
+    "unit_degrees": "1/21",
+    "one_dimensional_states": 7560,
+    "two_dimensional_states": 57153600,
+    "quantizer_bins": [
+      2,
+      8,
+      12,
+      27,
+      28,
+      30,
+      60
+    ]
+  },
+  "exact_audits": {
+    "unordered_modulus_pairs": 21,
+    "relative_origin_orientation_classes": 7200,
+    "directed_cyclic_homomorphism_families": 42,
+    "mdu_feature_sets": 11,
+    "mdu_reachable_support_rows": 24776,
+    "same_coordinate_reachable_support_rows": 298,
+    "unit_tests": 6,
+    "unit_test_status": "PASS",
+    "full_build_assertions": "PASS"
+  },
+  "same_coordinate_support": {
+    "M_Q12_Q27_Q28": {
+      "cartesian": 9072,
+      "support": 60,
+      "support_fraction": "5/756",
+      "joint_entropy_bits": 5.658125141217605,
+      "residual_entropy_bits": 7.226045377890831
+    },
+    "D_Q2_Q8_Q30_Q60": {
+      "cartesian": 14400,
+      "support": 64,
+      "support_fraction": "1/225",
+      "joint_entropy_bits": 5.973557262275185,
+      "residual_entropy_bits": 6.91061325683325
+    },
+    "D_Q2_Q30_Q60": {
+      "cartesian": 3600,
+      "support": 60,
+      "support_fraction": "1/60"
+    },
+    "D_Q30_Q60": {
+      "cartesian": 1800,
+      "support": 60,
+      "support_fraction": "1/30"
+    },
+    "M_Q27_Q28": {
+      "cartesian": 756,
+      "support": 54,
+      "support_fraction": "1/14"
+    }
+  },
+  "key_offset_results": {
+    "Q12_Q27": {
+      "classes": 140,
+      "aligned_support": 36,
+      "general_support": 39,
+      "best_affine_forward": 0.3333333333333333,
+      "best_affine_reverse": 0.1574074074074074
+    },
+    "Q12_Q28": {
+      "classes": 180,
+      "aligned_support": 36,
+      "general_support": 40,
+      "best_affine_forward": 0.3333333333333333,
+      "best_affine_reverse": 0.20238095238095238
+    },
+    "Q27_Q28": {
+      "classes": 20,
+      "aligned_support": 54,
+      "general_support": 55,
+      "best_affine_forward": 0.5343915343915344,
+      "best_affine_reverse": 0.5357142857142857
+    },
+    "Q30_Q60": {
+      "classes": 252,
+      "aligned_support": 60,
+      "general_support": 90,
+      "best_affine_forward": 0.5,
+      "best_affine_reverse": 0.25
+    },
+    "Q2_Q30": {
+      "classes": 504,
+      "aligned_support": 30,
+      "general_support": 32,
+      "best_affine_forward": 0.06666666666666667,
+      "best_affine_reverse": 0.5333333333333333
+    },
+    "Q8_Q30": {
+      "classes": 126,
+      "aligned_support": 36,
+      "general_support": 38,
+      "best_affine_forward": 0.26666666666666666,
+      "best_affine_reverse": 0.26666666666666666
+    }
+  },
+  "mdu_joint_support": {
+    "Q12_M_Q30_D_Q27_U": {
+      "cartesian": 9720,
+      "support": 2268,
+      "fraction": "7/30",
+      "total_correlation_bits": 2.3626471775638986
+    },
+    "Q27_M_Q30_D_Q27_U": {
+      "cartesian": 21870,
+      "support": 3078,
+      "fraction": "19/135",
+      "total_correlation_bits": 3.254678025059638
+    },
+    "Q28_M_Q30_D_Q27_U": {
+      "cartesian": 22680,
+      "support": 3204,
+      "fraction": "89/630",
+      "total_correlation_bits": 3.288571479826965
+    },
+    "Q12_M_Q60_D_Q27_U": {
+      "cartesian": 19440,
+      "support": 4248,
+      "fraction": "59/270",
+      "total_correlation_bits": 2.405130346197682
+    },
+    "Q28_M_Q8_D_Q27_U": {
+      "cartesian": 6048,
+      "support": 1408,
+      "fraction": "44/189",
+      "total_correlation_bits": 2.5238581478604107
+    },
+    "Q12_M_Q2_D_Q27_U": {
+      "cartesian": 648,
+      "support": 444,
+      "fraction": "37/54",
+      "total_correlation_bits": 0.7511143108534561
+    },
+    "Q27_M_Q2_D_Q27_U": {
+      "cartesian": 1458,
+      "support": 864,
+      "fraction": "16/27",
+      "total_correlation_bits": 0.8778838376980627
+    },
+    "Q28_M_Q2_D_Q27_U": {
+      "cartesian": 1512,
+      "support": 916,
+      "fraction": "229/378",
+      "total_correlation_bits": 0.8809645730291464
+    },
+    "Q12_M_Q30_D_Q28_U": {
+      "cartesian": 10080,
+      "support": 2352,
+      "fraction": "7/30",
+      "total_correlation_bits": 2.366966518818879
+    },
+    "INPUT_PERM_Q30_M_Q27_D_Q27_U": {
+      "cartesian": 21870,
+      "support": 2916,
+      "fraction": "2/15",
+      "total_correlation_bits": 3.3228732097869926
+    },
+    "INPUT_PERM_Q27_M_Q27_D_Q30_U": {
+      "cartesian": 21870,
+      "support": 3078,
+      "fraction": "19/135",
+      "total_correlation_bits": 3.254678025059638
+    }
+  },
+  "inverse_results": {
+    "Z27_to_Z28_nonconstant_affine_homomorphisms": 0,
+    "Z28_to_Z27_nonconstant_affine_homomorphisms": 0,
+    "karana_to_tithi": "T=floor(K/2), surjective, fiber 2, reverse requires one binary selector; not a group homomorphism",
+    "paksha_from_tithi": "P=floor(T/15), fiber 15",
+    "paksha_from_karana": "P=floor(K/30), fiber 30"
+  },
+  "negative_controls": {
+    "input_variable_permutations": 3,
+    "random_output_label_permutations": 64,
+    "seed": 20261216,
+    "mean_best_affine_accuracy": 0.15536127645502645,
+    "max_best_affine_accuracy": 0.2261904761904762,
+    "min_best_affine_accuracy": 0.12433862433862433
+  },
+  "limits": [
+    "No real ephemeris",
+    "No actual unequal mansion boundary vectors",
+    "No primary source rule verification",
+    "No historical transmission analysis",
+    "XVAL-015 untouched"
+  ]
+}

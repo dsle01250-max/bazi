@@ -1,0 +1,135 @@
+{
+  "schema_version": "XVAL-011-A29-EXT-ELECTION-RULE-1.0",
+  "node": "XVAL-011-A29-EXT",
+  "rule_engine": {
+    "inputs": {
+      "event_type": "typed enum",
+      "candidate_interval": [
+        "start_time",
+        "end_time"
+      ],
+      "observer_location": [
+        "latitude",
+        "longitude",
+        "elevation",
+        "horizon_model"
+      ],
+      "time_scales": [
+        "UT1",
+        "TT",
+        "local_civil_time"
+      ],
+      "calendar_contract": [
+        "calendar_id",
+        "epoch",
+        "day_boundary",
+        "intercalation_rule"
+      ],
+      "ephemeris_contract": [
+        "model",
+        "version",
+        "coordinate_frame",
+        "apparent_or_mean",
+        "topocentric_or_geocentric"
+      ],
+      "optional_target_chart": "typed chart object"
+    },
+    "feature_functions": "f_i(t, location, event_type, calendar_contract, ephemeris_contract)",
+    "rule_atom": {
+      "required_fields": [
+        "rule_id",
+        "tradition",
+        "branch",
+        "source_status",
+        "input_features",
+        "operator",
+        "threshold_or_lookup",
+        "condition",
+        "effect"
+      ],
+      "effect_enum": [
+        "HARD_VETO",
+        "SOFT_PREFERENCE",
+        "PRIORITY",
+        "OVERRIDE",
+        "WINDOW_BOUNDARY",
+        "ANNOTATION"
+      ],
+      "optional_fields": [
+        "weight",
+        "rank",
+        "validity_interval",
+        "exception",
+        "source_locator",
+        "region",
+        "school",
+        "calendar_variant"
+      ]
+    },
+    "ranking": {
+      "allowed_modes": [
+        "LEXICOGRAPHIC",
+        "WEIGHTED_SCORE",
+        "PARETO",
+        "RULE_PRIORITY_GRAPH",
+        "FILTER_ONLY"
+      ],
+      "default": "UNSPECIFIED_UNTIL_SOURCE_VERIFIED",
+      "prohibition": "Do not assume additive weights or a single scalar score without source evidence."
+    },
+    "output": {
+      "feasible_intervals": "union of intervals satisfying all active hard constraints",
+      "preference_order": "source-defined ordering among feasible intervals",
+      "rule_trace": "all triggered, rejected, overridden and inactive rules",
+      "boundary_events": "exact transition times and the feature responsible",
+      "provenance": "source/version/region/calendar/ephemeris contract"
+    }
+  },
+  "candidate_rule_families": {
+    "greek": [
+      "Moon sign",
+      "phase",
+      "applying/separating aspects",
+      "void-of-course candidate",
+      "ruler condition",
+      "angularity"
+    ],
+    "arabic": [
+      "Manazil",
+      "Moon-planet aspect graph",
+      "planetary day/hour",
+      "ruler/dignity",
+      "event-specific mansion rules"
+    ],
+    "indian": [
+      "Panchanga limbs",
+      "Muhurta event rules",
+      "Lagna",
+      "Moon strength candidates",
+      "local day-boundary rules"
+    ],
+    "chinese": [
+      "solar terms",
+      "month/day/hour stems-branches",
+      "28 Xiu",
+      "JianChu",
+      "HuangDao/HeiDao",
+      "ShenSha",
+      "day/hour rule hierarchy"
+    ]
+  },
+  "boundary_event_types": [
+    "new_moon_full_moon_phase_threshold",
+    "Tithi_transition",
+    "Karana_transition",
+    "mansion_ingress",
+    "zodiac_ingress",
+    "exact_aspect",
+    "applying_separating_switch",
+    "sunrise_sunset",
+    "local_day_boundary",
+    "solar_term",
+    "planetary_hour_boundary"
+  ],
+  "verification_state": "RULE_ATOMS_NOT_YET_SOURCE_VERIFIED"
+}
