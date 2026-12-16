@@ -1943,3 +1943,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-3.3 / 2026-12-17] 在同一48h UT1 Moshier地心黄经轨迹上计算Moon-Mercury/Venus/Mars/Jupiter/Saturn相对角距，八个有向方面根0/60/90/120/180/240/270/300°，orb 0/1/3/5/8/10/15°参数扫描，形成5×7可行时长矩阵。Tropical与Lahiri sidereal相对角距245/245差值<1e-9°。本地新增两项测试后，引擎+适配器41/41 PASS；远端CI待验收。明确该orb矩阵只是几何敏感性，不代表四传统共享同一方面集合或orb；Greek/Arabic/Indian/Chinese规则语义继续分离。
+
+
+[ChatGPT XVAL-011-A29-EXT-3.3-CI-PASS / 2026-12-17] GitHub Actions run 49886176530 对提交 6f3321b3f865aafad1460637adab38ef062daa72 执行成功：74/74 tests PASS。新增的五行星×七orb共35组真实Moshier方面窗口时长敏感性矩阵、245组Tropical/Lahiri Sidereal相对角距不变量测试全部通过；连续窗口31项、Swiss适配器10项、既有Yātrā/星历29项、阿拉伯方面4项均通过。该CI只验证当前星历与参数扫描实现，不给出原典orb或应用/分离语义。
