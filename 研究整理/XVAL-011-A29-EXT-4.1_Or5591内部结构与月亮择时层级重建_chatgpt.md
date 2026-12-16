@@ -115,7 +115,7 @@ Or 5591内部至少支持以下并列输入层：
 
 - QDL Or 5591整部抄本目录及23项内容：https://www.qdl.qa/en/archive/81055/vdc_100099023112.0x000001
 - Lunar mansions/elections，ff.3r–18r：https://www.qdl.qa/en/archive/81055/vdc_100144149585.0x000001
-f.3v folio item / QDL OCR transcript：https://www.qdl.qa/العربية/archive/81055/vdc_100151225647.0x000026
+f.3v folio item / QDL OCR transcript：https://www.qdl.qa/en/archive/81055/vdc_100151225647.0x000010
 - Moon aspects，ff.21v–23r：https://www.qdl.qa/en/archive/81055/vdc_100144149585.0x000004
 - Planetary mixtures与Moon-in-sign elections，ff.50v–68r：https://www.qdl.qa/archive/81055/vdc_100144149585.0x000006
 - f.56r图像：https://www.qdl.qa/en/archive/81055/vdc_100151225647.0x000079
@@ -128,3 +128,10 @@ f.3v folio item / QDL OCR transcript：https://www.qdl.qa/العربية/archive
 ## 8. f.3v数字读数的校勘保留
 
 QDL对f.3v的机器转录为：“اثنا عشر درجة نا دقيقة وعشرين ثانية من الحمل”。因此，当前项目中沿用的12°09′20″是工作读数，分钟数09尚未通过高分辨率原影独立确认。暂不把该数字写入固定边界表；先保留原始阿拉伯转录、候选读数与核字状态。该数字也尚未被判定为宿首、宿中或恒星位置。
+
+
+## 9. QDL f.3v item-link correction (2026-12-17)
+
+The previously listed f.3v item ID 0x000026 was incorrect: QDL identifies it as folio 14v (24/31). The correct f.3v item is 0x000010 (2/31):
+https://www.qdl.qa/en/archive/81055/vdc_100151225647.0x000010
+The 31-item sequence for the treatise runs from f.3r (0x00000f) through f.18r (0x00002d). The f.3v OCR minute word remains “نا”; 09′ is not image-verified.

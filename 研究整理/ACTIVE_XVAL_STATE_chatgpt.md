@@ -4,8 +4,8 @@ Updated: 2026-12-17
 Current method: MFP-v2.1 (MFP-v2.0 preserved)
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A30 (sequence); A29-EXT-3.1 (parallel validation)
-MFP_V2_1_ACTIVE; A29_EXT3_1_TANGENCY_ROOT_SCAN_PASS; A29_EXT3_1_INTERVAL_TOPOLOGY_EXHAUSTIVE_PASS; A29_EXT3_1_ANGLE_UNWRAP_PASS; A29_EXT3_1_TIME_AXIS_COORDINATE_CONTRACT_PASS; A29_EXT3_1_LOCAL_31_TESTS_PASS; A29_EXT3_1_REMOTE_CI_PASS; A29_EXT3_2_SWISSMOSHER_ADAPTER_PASS; A29_EXT3_2_48H_TITHI_ROOT_CROSSCHECK_PASS; A29_EXT3_2_TROPICAL_SIDEREAL_ELONGATION_INVARIANCE_PASS; A29_EXT3_2_LOCAL_8_ADAPTER_TESTS_PASS; A29_EXT3_2_REMOTE_CI_PASS; A29_EXT3_3_MOON_PLANET_ASPECT_SENSITIVITY_PASS; A29_EXT3_3_41_LOCAL_TESTS_PASS; A29_EXT3_3_REMOTE_CI_PASS; A29_EXT4_1_OR5591_FOLIO_MAP_PASS; OR5591_FIVE_ASPECT_CLASSES_CATALOG_CONFIRMED; OR5591_MOON_IN_SIGN_ELECTIONS_LOCATED; OR5591_MOON_MERCURY_MIXTURE_SEPARATE; OR5591_MOON_SUN_SEXTILE_SQUARE_DIRECT; OR5591_F23R_OPPOSITION_CONJUNCTION_TARGET_UNKNOWN; OR5591_ALSHARTAYN_12_09_20_WORKING_READ; OR5591_ALSHARTAYN_MINUTE_DIGIT_UNVERIFIED; OR5591_ANCHOR_ROLE_UNCLASSIFIED; OR5591_F23R_MERCURY_HEADER_UNRESOLVED; REAL_ELECTION_RULE_WINDOWS_PARTIAL; REAL_EPHEMERIS_NOT_CONNECTED; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; A30_NOTEBOOK_CROSSCHECK_PASS; COMMITTED_UNITTEST_NOT_EXECUTED; REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
+Current node: XVAL-011-A30 (sequence); A29-EXT-4.2 (parallel geometry/source validation)
+MFP_V2_1_ACTIVE; A29_EXT3_1_TANGENCY_ROOT_SCAN_PASS; A29_EXT3_1_INTERVAL_TOPOLOGY_EXHAUSTIVE_PASS; A29_EXT3_1_ANGLE_UNWRAP_PASS; A29_EXT3_1_TIME_AXIS_COORDINATE_CONTRACT_PASS; A29_EXT3_1_LOCAL_31_TESTS_PASS; A29_EXT3_1_REMOTE_CI_PASS; A29_EXT3_2_SWISSMOSHER_ADAPTER_PASS; A29_EXT3_2_48H_TITHI_ROOT_CROSSCHECK_PASS; A29_EXT3_2_TROPICAL_SIDEREAL_ELONGATION_INVARIANCE_PASS; A29_EXT3_2_LOCAL_8_ADAPTER_TESTS_PASS; A29_EXT3_2_REMOTE_CI_PASS; A29_EXT3_3_MOON_PLANET_ASPECT_SENSITIVITY_PASS; A29_EXT3_3_41_LOCAL_TESTS_PASS; A29_EXT3_3_REMOTE_CI_PASS; A29_EXT4_1_OR5591_FOLIO_MAP_PASS; OR5591_FIVE_ASPECT_CLASSES_CATALOG_CONFIRMED; OR5591_MOON_IN_SIGN_ELECTIONS_LOCATED; OR5591_MOON_MERCURY_MIXTURE_SEPARATE; OR5591_MOON_SUN_SEXTILE_SQUARE_DIRECT; OR5591_F23R_OPPOSITION_CONJUNCTION_TARGET_UNKNOWN; OR5591_ALSHARTAYN_12_09_20_WORKING_READ; OR5591_ALSHARTAYN_MINUTE_DIGIT_UNVERIFIED; OR5591_ANCHOR_ROLE_UNCLASSIFIED; OR5591_F23R_MERCURY_HEADER_UNRESOLVED; REAL_ELECTION_RULE_WINDOWS_PARTIAL; A29_REAL_EPHEMERIS_CONNECTED_GEOCENTRIC_MOSHIER; A29_DERIVED_FEATURE_JOINT_SUPPORT_PASS; A30_ERA00_GMST06_REFERENCE_TEST_PASS; A30_ASC_MC_VECTOR_GEOMETRY_PASS; A30_144_STATE_MINGONG_TO_MC_ANCHOR_MATCH_PASS; A30_LATITUDE_ASCENDANT_NEGATIVE_CONTROL_PASS; A30_CONTINUOUS_GRID_SYNTHETIC_ONLY; A30_NOTEBOOK_CROSSCHECK_PASS; COMMITTED_UNITTEST_NOT_EXECUTED; A30_REAL_EPHEMERIS_NOT_RUN; HOUSE_SYSTEMS_5_IMPLEMENTED_19_REGISTERED; HISTORICAL_TRANSMISSION_SUSPENDED; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -465,7 +465,7 @@ GitHub Actions run 49780197010 tested commit 4ef1a827eb855dd4398ecba7e1ae2a1f95e
 - New root solver vs prior periodic crossing/bisection implementation: differences +0.119s and -0.061s, both within prior 0.5s tolerance; residuals 2.59e-8° and 7.30e-10°.
 - Tithi 7/8/9 windows span 17.2724h / 24.6688h / 6.0587h, totaling 48h. Adjacent windows currently share closed boundary instants under inclusive predicates; source-specific boundary ownership remains open.
 - Tropical and Lahiri-sidereal Moon-Sun elongation invariant across 49/49 samples to <1e-9°.
-- New adapter tests 8/8 PASS locally; combined new engine + adapter 39/39 PASS locally. Remote CI pending.
+- New adapter tests 8/8 PASS locally; combined new engine + adapter 39/39 PASS locally. Remote CI PASS (run 49886176530, 74/74).
 - No independent ephemeris source comparison; no topocentric or real Manazil/Xiu stellar boundaries; no historical transmission; XVAL-015 untouched.
 
 
@@ -499,3 +499,15 @@ GitHub Actions run 49780197010 tested commit 4ef1a827eb855dd4398ecba7e1ae2a1f95e
 
 
 - Aspect target correction: f.22r explicitly heads the rules as Moon-Sun; the f.23r opposition/conjunction ending excerpt has no target body in the catalogue transcription. The provisional f.23r عطارد reading is only a candidate, not a confirmed Mercury attribution.
+
+
+## XVAL-011-A29-EXT-4.2 summary (2026-12-17; 28-mansion geometry models)
+- Corrected QDL folio link: f.3v is item 0x000010 (2/31); previous item 0x000026 is f.14v (24/31). QDL OCR minute word is “نا”; 09′ remains provisional.
+- Separated 28 equal ecliptic sectors, variable star-group/asterism identities, Moon-to-star/gap states, and heliacal-rise/seasonal calendar events.
+- al-Bīrūnī reports a 13-day rise interval with one 14-day exception after the 10th station, plus a separate day-count mod-13 and Moon opposition/quadrature gate. Whether the mod-13 rule incorporates the 14-day exception remains OPEN.
+- Indian comparison: 27 equal (13°20′), Garga unequal 15×13°20′ + 6×20° + 6×6°40′, and Brahma-Siddhānta 27×13°10′35″ + Abhijit 4°14′15″.
+- Chinese Xiu comparison: 28 unequal equatorial RA zones defined by determinative-star meridians. Stellarium's software schema separately represents Indian 27, Arabian 28 with Pleiades center offset, and Chinese 28 equatorial defining stars.
+- Kūshyār manuscript leads: Leiden Or.523/1 f.75v Moon-longitude-to-mansion lookup; Leiden Or.8 f.126v table of 28 mansions with longitude, “half”, latitude, direction and magnitude; Jāmiʿ Zīj I.8.10 heliacal-rise dates for AD 1009. Royal MS 12 D VI f.108b has a 28-mansion proportion equation heading. Numeric contents not yet transcribed.
+- Exploratory candidate: with SIMBAD β/γ Ari positions and proper motions plus IAU-1976 precession, the pair center at 461 CE is within 6–9 arcsec of the provisional 12°09′20″ read. One point, one fitted epoch, uncertain minute OCR; no historical epoch claim.
+- Added geometry module and 9 regression tests: equal/unequal partitions, 27/28 closure, phase/label rotation isomorphism, mod-13 gate, 13/14-day cycle, and provisional Al-Sharṭayn star-center check. Local 9/9 PASS; remote CI pending.
+- Historical transmission remains paused; XVAL-015 untouched.

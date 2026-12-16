@@ -1,0 +1,162 @@
+{
+  "schema": "xval-011-a29-ext4.2/v1",
+  "as_of": "2026-12-17",
+  "scope": "Geometry and data-model comparison only. No historical transmission inference; XVAL-015 untouched.",
+  "models": [
+    {
+      "id": "ARABIC_ALBIRUNI_EQUAL_ECLIPTIC_28",
+      "count": 28,
+      "coordsys": "ecliptic-longitude",
+      "width_deg": "360/28",
+      "width_sexagesimal": "12°51′25.714285…",
+      "origin_candidate": "0° Aries",
+      "status": "comparative model; not yet assigned to Or 5591"
+    },
+    {
+      "id": "ARABIC_28_ASTERISM_SETS",
+      "count": 28,
+      "coordsys": "fixed-star groups",
+      "star_count_per_mansion": "variable",
+      "includes_starless_region": true,
+      "first_group": [
+        "β Arietis",
+        "γ Arietis"
+      ],
+      "status": "separate from sector boundaries"
+    },
+    {
+      "id": "ARABIC_28_HELIACAL_CYCLE",
+      "count": 28,
+      "coordsys": "annual stellar-rise events",
+      "intervals_days": {
+        "13": 27,
+        "14": 1
+      },
+      "sum_days": 365,
+      "exception_after_station": 10,
+      "mod13_moon_gate": "days_since_anchor mod 13 = 0 AND Moon opposition or quadrature",
+      "status": "separate seasonal/event layer; mod13 vs 14-day correction OPEN"
+    },
+    {
+      "id": "INDIAN_EQUAL_27",
+      "count": 27,
+      "coordsys": "ecliptic-longitude",
+      "width_sexagesimal": "13°20′",
+      "status": "documented"
+    },
+    {
+      "id": "INDIAN_GARGA_UNEQUAL_27",
+      "count": 27,
+      "widths": {
+        "13°20′": 15,
+        "20°": 6,
+        "6°40′": 6
+      },
+      "sum_deg": 360,
+      "status": "documented"
+    },
+    {
+      "id": "INDIAN_BRAHMA_SIDDHANTA_28",
+      "count": 28,
+      "base_segments": 27,
+      "base_width": "13°10′35″",
+      "base_sum": "355°45′45″",
+      "abhijit_residual": "4°14′15″",
+      "sum_deg": 360,
+      "status": "documented"
+    },
+    {
+      "id": "CHINESE_XIU_28_RA",
+      "count": 28,
+      "coordsys": "equatorial-right-ascension",
+      "boundary": "meridian through determinative star",
+      "equal_widths": false,
+      "traditional_circle_units": 365.25,
+      "status": "documented"
+    },
+    {
+      "id": "STELLARIUM_ARABIAN_28",
+      "count": 28,
+      "coordsys": "ecliptic centerline with latitude extents",
+      "first_label": "al-Thurayya",
+      "first_center_offset_deg": 6.428571428571429,
+      "partitions": [
+        28,
+        3,
+        2
+      ],
+      "status": "modern software schema only"
+    },
+    {
+      "id": "STELLARIUM_CHINESE_28",
+      "count": 28,
+      "coordsys": "equatorial",
+      "boundary": "28 defining stars",
+      "equal_widths": false,
+      "status": "modern software schema only"
+    },
+    {
+      "id": "LATIN_ROYAL_12_D_VI",
+      "count": 28,
+      "folio": "101b–104a",
+      "formula_folio": "108b",
+      "formula_incipt": "Hec est equacio ad inueniendum proporcionem 28 mansionum",
+      "status": "catalogue location; formula not transcribed"
+    },
+    {
+      "id": "LEIDEN_OR8_126V",
+      "count": 28,
+      "columns": [
+        "wasat al-tul",
+        "nisf dhālika",
+        "wasat al-ʿard",
+        "jihāt",
+        "ʿadad"
+      ],
+      "status": "additional table; numeric cells not transcribed"
+    },
+    {
+      "id": "LEIDEN_OR523_1_75V",
+      "count": 28,
+      "input": "lunar longitude",
+      "output": "lunar mansion",
+      "status": "appended lookup table; numeric cells not transcribed"
+    }
+  ],
+  "or5591": {
+    "folio_sequence_count": 31,
+    "folio_range": "3r–18r",
+    "item_id_sequence": "0x00000f–0x00002d",
+    "f3v_item": "0x000010",
+    "old_mislabelled_item": "0x000026",
+    "old_item_actual_folio": "14v",
+    "f3v_url": "https://www.qdl.qa/en/archive/81055/vdc_100151225647.0x000010",
+    "arabic_ocr": "اثنا عشر درجة نا دقيقة وعشرين ثانية من الحمل",
+    "working_coordinate": "12°09′20″ Aries",
+    "minute_status": "OCR word نا; 09′ unverified",
+    "coordinate_role": "unclassified: boundary / center / star coordinate / epochal coordinate"
+  },
+  "candidate_epoch_fit": {
+    "stars": [
+      "β Arietis",
+      "γ Arietis"
+    ],
+    "input_source": "SIMBAD J2000 positions and proper motions",
+    "method": "linear proper motion + IAU 1976 precession + mean obliquity of date",
+    "epoch_test_year": 461,
+    "beta_ecliptic_longitude": "12°32′43.5″",
+    "gamma_ecliptic_longitude": "11°45′44.1″",
+    "arithmetic_midpoint": "12°09′13.8″",
+    "arithmetic_midpoint_residual_arcsec": 6.2,
+    "vector_midpoint": "12°09′11.6″",
+    "vector_midpoint_residual_arcsec": 8.4,
+    "fitted_epoch_arithmetic": "~461.12 CE",
+    "fitted_epoch_vector": "~461.17 CE",
+    "status": "one-point exploratory fit; not a historical epoch claim"
+  },
+  "tests": {
+    "local": 9,
+    "passed": 9,
+    "remote": "pending"
+  }
+}
