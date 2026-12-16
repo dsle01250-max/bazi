@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A16
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; T_PLUS_ORDER3_T_MINUS_ORDER6; D12_REFLECTION_FAMILY; BLACK_LOOKUP_NOT_3X5; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
+Current node: XVAL-011-A17
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; ZHONGQI_24_PHASE_QUANTIZER; LIUREN_DISK_D12_REFLECTION; REAL_EPHEMERIS_OPEN; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -84,6 +84,18 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 - P159六合首限L(h)=1-h是反射族成员。固定合法日柱、年支、顺逆，原三层C/M/S是72码字×2原像；加黑符或六合首限后各为144×1。对1440个固定上下文、207360个形式月时状态全枚举通过。
 - A16脚本/指标/算子边表：实验/xval011_a16_taiyi_operator_fingerprints.py；研究整理/xval011_a16_metrics.json；研究整理/xval011_a16_operator_graph.csv。原刻巳/己、黑符表及日上起时表原墨仍未核，σ政策保持源别；无E3独立盲盘；720余数差150未修补；XVAL-015独立。
 
+
+
+## XVAL-011-A17 summary (2026-12-16; MFP-v1.0)
+- 历史传承、文本谱系与年代判断按用户要求暂停。本节点只做数学算子与理想相位模型。
+- 双C12状态为C12×C12；卯位读数D_-(R,H,3)=R+3-H是相对相位投影，核为对角子群Δ={(t,t)}，144态→12像、每像12原像，商群(C12×C12)/Δ≅C12。独立平移(a,b)使输出变化a-b；共同模态(+t,+t)被完全消去。
+- 原生坐标方向(R,H)→(R-1,H+1)的完整状态周期12，读数变化-2、输出周期6，每条状态轨道投影为6态且每态访问两次。该同步步只是形式生成元，不代表两个真实钟频率相同。
+- 把P38月序m与中气相位q提升为k=2(m-1)+q∈C24。节锚J(k)=-floor(k/2)，中气锚Q(k)=-floor((k+1)/2)，满足Q(k)=J(k+1 mod24)。两者各自24→12、纤维2；联合(J,Q)在24态上单射，恢复完整半节相位。J在节边界更新，Q在中气边界更新，二者相差一个15°半格，不是固定C12输出平移。
+- 六壬盘对地盘位置e是C12平移；对时支H是反射H_C(H)=R+e-H。12个反射生成D12（阶24），固定点/循环型按C奇偶分型；与A16的H_C(x)=C-x同一规范形式。Dplus=Dminus(R,-H,e)，为时支输入反射共轭。
+- 288态中气锚×时支卯位读数只有12像、纤维24；(J,B)为144像/纤维2，(J,Q,B)为288像/纤维1。删掉q后144态残差0、144态残差-1，证明中气位不是冗余。
+- P38既有三命通会式命宫、紫微身宫反射、紫微命宫反射恒等式各144/144；通用锚残差定理20,736/20,736。
+- 脚本、指标、算子图：实验/xval011_a17_dual_c12_phase_quantizer.py；研究整理/xval011_a17_metrics.json；研究整理/xval011_a17_operator_graph.csv。理想15°等角格不是星历；真实太阳视黄经、节气时刻、地方视太阳时与子时起点留给A18。
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -102,7 +114,7 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-Apply MFP-v1.0 to the P38 dual-C12 solar clocks and Liuren month-general / Zhongqi Mingong operators. Normalize solar-month anchor, branch-hour clock, month-general, and Mao-position readout as typed maps; test rotations, reflections, fixed points, composite periods, CRT signatures, and boundary controls. Preserve N_Y/N_M/N_D/N_H. Continue the typed inventory across XVAL-003—XVAL-012 only after each source formula and coordinate contract is frozen. Original 1594/1664 leaves and C-002 archival work remain separate source-validation tasks; C-002 remains conditional and is not a yellow/black labeled sample.
+A18 remains on the mathematical/astronomical track; historical transmission and textual genealogy stay parked. Replace the ideal 24-bin equal-angle phase with real apparent solar longitude λ☉(t), compute actual 24-term crossing times, distinguish mean and apparent solar longitude, and map local apparent solar time into the branch-hour register with an explicit 子初/子正 convention. Then test continuous-to-discrete quantization at Zhongqi, Jie, 子时, leap-month and timezone boundaries. Compare the resulting operators with the A16 D12 reflection family and A17 diagonal quotient. Do not infer historical transmission from any mathematical match.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -139,3 +151,9 @@ XVAL-011-A15 Google Drive: https://docs.google.com/document/d/1tqbX72WWrdYFpY-oI
 ## XVAL-011-A16 durable record
 GitHub: 研究整理/XVAL-011-A16_太乙三层算子与A15矩阵同构_chatgpt.md
 Method: MFP-v1.0
+
+
+## XVAL-011-A17 durable record
+GitHub: 研究整理/XVAL-011-A17_双C12相对相位与中气24相位量化_chatgpt.md
+Method: MFP-v1.0
+Scope: mathematical only; historical transmission suspended by user instruction.
