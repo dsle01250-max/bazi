@@ -1,0 +1,304 @@
+{
+  "schema_version": "MFP-RuleRecord-2.0",
+  "purpose": "Typed, source-aware representation for every astrological, calendrical, Bazi, shensha, and divination rule.",
+  "mandatory_fields": [
+    "rule_id",
+    "component_id",
+    "tradition",
+    "source_locator",
+    "source_status",
+    "input_variables",
+    "output_type",
+    "rule_type",
+    "domain_constraints",
+    "coordinate_contract",
+    "expression_or_table",
+    "parameters",
+    "evidence",
+    "math_tests",
+    "negative_controls",
+    "open_questions"
+  ],
+  "enums": {
+    "source_status": [
+      "SOURCE_STATED",
+      "TRANSCRIBED_UNVERIFIED",
+      "SOURCE_IMAGE_VERIFIED",
+      "SECONDARY_ONLY",
+      "HYPOTHESIS",
+      "OPEN"
+    ],
+    "rule_type": [
+      "TOTAL_FUNCTION",
+      "PARTIAL_FUNCTION",
+      "BOOLEAN_PREDICATE",
+      "MULTIVALUED_RELATION",
+      "LOOKUP_TABLE",
+      "PERMUTATION",
+      "QUANTIZER",
+      "PIECEWISE_FUNCTION",
+      "STATE_MACHINE",
+      "WEIGHTED_CLASSIFIER",
+      "HYPERRELATION"
+    ],
+    "output_type": [
+      "BOOLEAN",
+      "CATEGORY",
+      "CYCLIC_INDEX",
+      "ANGLE",
+      "TIME",
+      "SET",
+      "MULTISET",
+      "WEIGHT_VECTOR",
+      "ORDERED_SEQUENCE",
+      "SCORE",
+      "BOARD_STATE"
+    ]
+  },
+  "example_records": [
+    {
+      "rule_id": "EX-SHENSHA-001",
+      "component_id": "L6-SHENSHA",
+      "tradition": "Bazi",
+      "original_name": "待填入原典神煞名",
+      "source_locator": {
+        "work": "待核",
+        "volume": "待核",
+        "page_or_line": "待核",
+        "edition": "待核"
+      },
+      "source_status": "OPEN",
+      "input_variables": [
+        {
+          "name": "year_branch",
+          "type": "Z12",
+          "role": "trigger",
+          "indexing": "0-based",
+          "origin": "source-dependent"
+        },
+        {
+          "name": "day_branch",
+          "type": "Z12",
+          "role": "trigger_or_target",
+          "indexing": "0-based",
+          "origin": "source-dependent"
+        },
+        {
+          "name": "month_index",
+          "type": "calendar_month",
+          "role": "condition",
+          "calendar_type": "explicitly_required"
+        }
+      ],
+      "output_type": "BOOLEAN",
+      "rule_type": "BOOLEAN_PREDICATE",
+      "domain_constraints": [
+        "legal_sexagenary_parity",
+        "calendar_profile_is_fixed"
+      ],
+      "coordinate_contract": {
+        "moduli": [
+          12
+        ],
+        "direction": "source-defined",
+        "zero_or_one_based": "not_yet_verified"
+      },
+      "expression_or_table": {
+        "kind": "truth_table",
+        "value": "not yet transcribed"
+      },
+      "parameters": {
+        "pillar_source": "OPEN",
+        "day_boundary": "OPEN",
+        "jie_or_qi_anchor": "OPEN"
+      },
+      "evidence": {
+        "mathematical_status": "NOT_COMPUTED",
+        "historical_status": "NOT_VERIFIED"
+      },
+      "math_tests": [
+        "support_count",
+        "fiber_histogram",
+        "variable_ablation",
+        "shift_equivariance",
+        "label_permutation_control"
+      ],
+      "negative_controls": [
+        "shuffle_output_labels",
+        "replace_trigger_pillar",
+        "random_start_offset",
+        "alternative_day_boundary"
+      ],
+      "open_questions": [
+        "Does the rule depend on year or day pillar?",
+        "Does the output represent a position or a judgement?"
+      ]
+    },
+    {
+      "rule_id": "EX-CALENDAR-Q24",
+      "component_id": "L2-SOLAR-TERMS",
+      "tradition": "Chinese calendrical",
+      "source_locator": {
+        "work": "mathematical definition only",
+        "volume": null,
+        "page_or_line": null,
+        "edition": null
+      },
+      "source_status": "HYPOTHESIS",
+      "input_variables": [
+        {
+          "name": "solar_longitude",
+          "type": "angle_deg_mod360",
+          "role": "input"
+        }
+      ],
+      "output_type": "CYCLIC_INDEX",
+      "rule_type": "QUANTIZER",
+      "domain_constraints": [
+        "angle_mod_360"
+      ],
+      "coordinate_contract": {
+        "moduli": [
+          24
+        ],
+        "origin": "lambda0",
+        "bin_width_deg": 15,
+        "direction": "increasing_longitude"
+      },
+      "expression_or_table": {
+        "kind": "formula",
+        "value": "floor(((lambda-lambda0) mod 360)/15) mod 24"
+      },
+      "parameters": {
+        "lambda0": "must be source/epoch defined"
+      },
+      "evidence": {
+        "mathematical_status": "ALGEBRA_EXACT_FOR_IDEAL_EQUAL_ANGLE_BINS",
+        "historical_status": "NOT_CLAIMED"
+      },
+      "math_tests": [
+        "24_bin_coverage",
+        "boundary_root_error",
+        "real_ephemeris_comparison"
+      ],
+      "negative_controls": [
+        "shift_lambda0",
+        "reverse_direction",
+        "uniform_time_vs_real_longitude"
+      ],
+      "open_questions": [
+        "Which coordinate frame and epoch are used?"
+      ]
+    },
+    {
+      "rule_id": "EX-BRANCH-RELATION-001",
+      "component_id": "L5-BRANCH-RELATIONS",
+      "tradition": "Bazi",
+      "original_name": "待填六合/冲/刑/害/破等规则",
+      "source_locator": {
+        "work": "待核",
+        "volume": "待核",
+        "page_or_line": "待核",
+        "edition": "待核"
+      },
+      "source_status": "OPEN",
+      "input_variables": [
+        {
+          "name": "branch_a",
+          "type": "Z12"
+        },
+        {
+          "name": "branch_b",
+          "type": "Z12"
+        }
+      ],
+      "output_type": "BOOLEAN",
+      "rule_type": "BOOLEAN_PREDICATE",
+      "domain_constraints": [
+        "source_specific_relation_version"
+      ],
+      "coordinate_contract": {
+        "moduli": [
+          12
+        ],
+        "indexing": "0-based"
+      },
+      "expression_or_table": {
+        "kind": "adjacency_matrix",
+        "value": "not yet transcribed"
+      },
+      "parameters": {
+        "directionality": "OPEN",
+        "conditional_transformation": "OPEN"
+      },
+      "evidence": {
+        "mathematical_status": "NOT_COMPUTED",
+        "historical_status": "NOT_VERIFIED"
+      },
+      "math_tests": [
+        "row_degree",
+        "column_degree",
+        "automorphism_group",
+        "orbit_partition",
+        "matrix_spectrum"
+      ],
+      "negative_controls": [
+        "random_edge_shuffle",
+        "vertex_relabeling",
+        "reverse_relation"
+      ]
+    },
+    {
+      "rule_id": "EX-ASPECT-001",
+      "component_id": "L7-ASPECTS",
+      "tradition": "Astrology",
+      "source_locator": {
+        "work": "scheme-specific source required"
+      },
+      "source_status": "OPEN",
+      "input_variables": [
+        {
+          "name": "planet_i_longitude",
+          "type": "angle_deg_mod360"
+        },
+        {
+          "name": "planet_j_longitude",
+          "type": "angle_deg_mod360"
+        }
+      ],
+      "output_type": "CATEGORY",
+      "rule_type": "MULTIVALUED_RELATION",
+      "domain_constraints": [
+        "same_time",
+        "same_coordinate_frame"
+      ],
+      "coordinate_contract": {
+        "angle_unit": "degree",
+        "wrap_interval": "[-180,180)",
+        "orb": "source-defined"
+      },
+      "expression_or_table": {
+        "kind": "angular_residual",
+        "value": "wrap180(lambda_i-lambda_j)-aspect_target"
+      },
+      "parameters": {
+        "aspect_targets": "source-specific",
+        "orb": "source-specific"
+      },
+      "evidence": {
+        "mathematical_status": "NOT_COMPUTED",
+        "historical_status": "NOT_VERIFIED"
+      },
+      "math_tests": [
+        "residual_distribution",
+        "aspect_incidence_graph",
+        "orb_sensitivity"
+      ],
+      "negative_controls": [
+        "randomize_longitudes",
+        "shift_all_longitudes",
+        "alter_orb"
+      ]
+    }
+  ]
+}

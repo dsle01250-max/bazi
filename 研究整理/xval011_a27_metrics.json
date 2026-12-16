@@ -1,0 +1,82 @@
+{
+  "node": "XVAL-011-A27",
+  "date": "2026-12-16",
+  "method": "MFP-v2.0",
+  "status": "ONTOLOGY_SCHEMA_ESTABLISHED",
+  "github_base": "a2301e4c0bc262fcb16a6c967d5da6b63fb1b3b5",
+  "component_registry_rows": 31,
+  "layers": [
+    "L0 raw time/site",
+    "L1 continuous astronomy",
+    "L2 calendars/clocks",
+    "L3 cyclic encodings",
+    "L4 yin-yang/five phases/pillars",
+    "L5 stem-branch relations",
+    "L6 shensha/derived stars",
+    "L7 astrology houses/lords/aspects/dignities",
+    "L8 time-lords/dasha/varga",
+    "L9 divination boards/grids",
+    "L10 judgements"
+  ],
+  "primitive_tests": {
+    "sexagenary_Z60_to_Z10xZ12": {
+      "legal_states": 60,
+      "full_product_states": 120,
+      "parity_constraint": "stem index == branch index mod2",
+      "bijection": "PASS_60_OF_60",
+      "inverse_formula": "t=5*((b-g)/2) mod6; k=g+10t mod60"
+    },
+    "ten_gods": {
+      "factorization": "five_phase_relation x two_polarity_relations",
+      "day_stems_tested": 10,
+      "other_stems_per_day": 10,
+      "unique_classes_per_day": 10,
+      "status": "PASS"
+    },
+    "nayin_pairing": {
+      "Z60_to_Z30": "floor(k/2) mod30",
+      "fiber_size": 2,
+      "status": "PASS",
+      "attribute_lookup": "kept independent; not assumed mod5"
+    },
+    "ideal_angle_quantizers": {
+      "bins": [
+        7,
+        9,
+        10,
+        12,
+        15,
+        24,
+        27,
+        28,
+        30,
+        60
+      ],
+      "status": "PASS"
+    },
+    "tithi": {
+      "bins": 30,
+      "ideal_width_deg": 12,
+      "status": "PASS"
+    },
+    "karana": {
+      "bins": 60,
+      "ideal_width_deg": 6,
+      "status": "PASS"
+    },
+    "shensha_full_truth_tables": "OPEN",
+    "hidden_stems_and_human_officer": "OPEN",
+    "real_ephemeris_and_global_same_moment_alignment": "NOT_RUN"
+  },
+  "evidence": {
+    "mathematical_primitives": "ALGEBRA_EXACT_AND_ENUMERATION_PASS",
+    "component_registry": "CREATED",
+    "typed_rule_schema": "CREATED",
+    "full_global_rule_census": "OPEN",
+    "semantic_search": "NOT_RUN",
+    "historical_transmission": "SUSPENDED_BY_USER",
+    "XVAL_015": "UNTOUCHED"
+  },
+  "next_node": "XVAL-011-A28",
+  "next_action": "decompose continuous astronomy, solar/lunar calendars, day-boundary and local-time clocks into typed maps and build same-UTC global sample matrix"
+}

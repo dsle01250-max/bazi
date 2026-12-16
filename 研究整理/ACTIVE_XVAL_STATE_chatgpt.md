@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A26
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; A24_A16_C60_PHASE_PRESERVING_LIFT; A24_A17_TYPED_QUOTIENT; A24_A15_A16_AFFINE_SEMIGROUP; A24_49_SLOT_EPSILON_ETA_SPLIT; A24_QUOTIENT_SECTION_SENSITIVITY; A25_C5_AFFINE_INVOLUTION_CLASSIFICATION; A25_72_C60_CRT_LIFTS; A25_49_SLOT_EPSILON_SELECTOR_DEPENDENCE; A25_A15_COMMUTATOR; A25_A17_QUOTIENT_DESCENT; A25_A8_MOD4_COMPATIBILITY; A25_36_PAIR_SEMIGROUPS; A25_C5_AFFINE_ORBIT_PARTITIONS; A26_F5_CENTRALIZER_NORMALIZER; A26_RELATIVE_OFFSET_RATIO; A26_RANK_STRATIFIED_CRT_FIBERS; A26_A8_STABLE_IMAGE_RESTRICTION_EXACT; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A27
+Current status: MFP_V2_EXTENSION_ACTIVE; A27_UNIVERSAL_TYPED_ONTOLOGY; A27_COMPONENT_REGISTRY; A27_RULE_SCHEMA; A27_SEXAGENARY_PARITY_BIJECTION_PASS; A27_TEN_GODS_5x2_DECOMPOSITION_PASS; A27_NAYIN_2_FIBER_PAIRING_PASS; A27_IDEAL_ANGLE_QUANTIZERS_PASS; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; A24_A16_C60_PHASE_PRESERVING_LIFT; A24_A17_TYPED_QUOTIENT; A24_A15_A16_AFFINE_SEMIGROUP; A24_49_SLOT_EPSILON_ETA_SPLIT; A24_QUOTIENT_SECTION_SENSITIVITY; A25_C5_AFFINE_INVOLUTION_CLASSIFICATION; A25_72_C60_CRT_LIFTS; A25_49_SLOT_EPSILON_SELECTOR_DEPENDENCE; A25_A15_COMMUTATOR; A25_A17_QUOTIENT_DESCENT; A25_A8_MOD4_COMPATIBILITY; A25_36_PAIR_SEMIGROUPS; A25_C5_AFFINE_ORBIT_PARTITIONS; A26_F5_CENTRALIZER_NORMALIZER; A26_RELATIVE_OFFSET_RATIO; A26_RANK_STRATIFIED_CRT_FIBERS; A26_A8_STABLE_IMAGE_RESTRICTION_EXACT; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -217,8 +217,19 @@ Assets: 研究整理/XVAL-011-A25_C5仿射involution全枚举与C60提升半群_
 - Python audit PASS; C++17 16 nonzero-offset fiber enumerations PASS; C++17 36 A8 stable-image restriction comparisons PASS. Remote CI_NOT_RUN; no ephemeris/semantic/history search; XVAL-015 untouched.
 Assets: A26 report, F5 algebra audit, C++17 fiber enumerator, C++17 stable-restriction enumerator, metrics JSON, 16-pair fiber CSV, 36-pair stable-restriction CSV, operator graph CSV.
 
+## XVAL-011-A27 summary (2026-12-16; MFP-v2.0)
+- Expanded MFP-v1.0 into a typed multilayer ontology: L0 raw time/site; L1 continuous astronomy; L2 calendars/clocks; L3 cyclic encodings; L4 yin-yang/five phases/four pillars; L5 stem-branch relation networks; L6 shensha/derived-star predicates; L7 astrology signs/houses/lords/aspects/dignities; L8 time-lords/Dasha/Varga; L9 divination boards/grids; L10 judgement outputs.
+- Formal object: S=(X,{X_i},F,R,Q,T,Y,E). Functions, partial functions, relations, hyperrelations, quantizers, state machines and scoring/classification layers must remain separately typed.
+- Proved/checked the sexagenary map Z60 -> Z10×Z12 has exactly the 60 same-parity pairs as its image, not the full 120-state product; inverse CRT formula verified 60/60.
+- Ten-god classification decomposes into five relative phase relations × two polarity relations; for each of ten day stems, the ten other stems map bijectively to the ten ten-god classes.
+- NaYin is split into a 60->30 adjacent-pair code with fiber size 2, followed by an independent 30-entry name/element lookup; no forced mod5 simplification.
+- Formalized common solar-term, tithi, karana, nakshatra and yoga quantizer families while explicitly separating ideal equal-angle bins from real ephemeris event times.
+- Established a generic shensha rule representation χ:X_legal->{0,1}, or a typed multi-input relation; required full truth tables, support/fiber profiles, variable ablation, cyclic equivariance, Fourier/character diagnostics where justified, and randomized label/starting-point controls. No claim that a shensha name implies a physical planet.
+- Added a 30-row component registry, typed rule schema JSON, MFP-v2.0 protocol, metrics and standard-library primitive audit. Primitive tests PASS; full shensha census, hidden-stem/司令 tables and real same-UTC global ephemeris alignment remain OPEN/NOT_RUN.
+- Historical transmission remains suspended by user instruction; hidden algorithm is a candidate hypothesis class, not a premise; XVAL-015 untouched.
+
 ## Next action
-A27: derive the minimal common quotient (or prove why a standard semigroup pullback cannot express the relation); explain fiber multiplicities 100, 22/16/20, 8/6/5 algebraically; compare Green L/R/J/D relations and idempotents for r=1 versus r=2; and identify the smallest cocycle obstruction preventing the C5 anti-diagonal normalizer from lifting to the C60 joint semigroup. Keep historical work suspended and XVAL-015 untouched.
+A28: decompose continuous astronomical inputs and all solar/lunar/calendar clocks into typed maps; calculate solar longitude, lunar phase, solar-term boundaries, new moons, day-boundary alternatives, local mean/apparent solar time and same-UTC global sample matrices. Preserve separate coordinate frames and historical/civil time standards.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -297,3 +308,10 @@ Scope: all C5 affine involutions, 72 C60 lifts, 49-slot selector audit, A15/A17/
 GitHub: 研究整理/XVAL-011-A26_F5中心化子相对偏移与CRT纤维关系_chatgpt.md
 Method: MFP-v1.0
 Scope: F5 centralizer/normalizer, 16 nonzero offset pairs, exact rank-stratified C12×C5 fibers, and 36 A8 stable-image restriction comparisons; historical transmission suspended.
+
+
+## XVAL-011-A27 durable record
+GitHub: 研究整理/XVAL-011-A27_占星阴阳历全体系数学化分解与统一类型本体_chatgpt.md
+Method: MFP-v2.0 extension to MFP-v1.0
+Scope: complete typed ontology for astrology, yin-yang calendars, Bazi, shensha, time-lords, divination grids and judgement layers; primitive mathematical checks only.
+Assets: MFP-v2.0 protocol, component registry CSV, rule schema JSON, metrics JSON, primitive audit script.
