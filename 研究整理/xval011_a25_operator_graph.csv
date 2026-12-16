@@ -1,0 +1,9 @@
+edge,typed_input,typed_output,normal_form,domain,image_or_fiber,interpretation
+A25-01,p:C5,p':C5,"I(p)=p; R_b(p)=-p+b, b=0..4",5,1,"All affine involutions over F5"
+A25-02,i:C60,i':C60,"R_C,g(i)=alpha_g*i+t(C,b) mod60; alpha=11 or59",60,60,"CRT lift of C12 reflection and one C5 involution"
+A25-03,i:C60,r:C15_49,"r=floor(i/2) mod15",60,15,"Four-to-one set quotient; not C15_CRT group quotient"
+A25-04,(Y,D):C60^2,(Y',D'):C60^2,"F=diag(alpha1,alpha2) x +(tau1,tau2)",3600,3600,"Pair lift used in A15/A16/A17 commutator audit"
+A25-05,(Y,D):C60^2,q:C60,"q=Y-D mod60",3600,60,"Intrinsic A17 quotient arrow with diagonal kernel"
+A25-06,(Y,D):C60^2,(Y',D'):C60^2,"A8=16I mod60",3600,225,"Idempotent CRT projector; lift commutator depends on C mod4"
+A25-07,(Y,D):C60^2,(Y',D'):C60^2,"P1=(q,0); P0=(0,-q)",3600,60,"Two non-equivalent idempotent sections; section-dependent semigroup"
+A25-08,(Y,D):C60^2,endomorphism monoid,"A15 plus 12 C-lifts on each coordinate",3600,"36 pair lift classes","Exhaustive rank and semigroup enumeration"

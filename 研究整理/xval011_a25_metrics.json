@@ -1,0 +1,1222 @@
+{
+  "node": "XVAL-011-A25",
+  "date": "2026-12-16",
+  "protocol": "MFP-v1.0",
+  "status": "PASS",
+  "scope": "finite affine algebra only; no ephemeris, semantic search, historical-transmission claim, or XVAL-015 work",
+  "C5_affine_involutions": {
+    "derivation": "f(p)=a*p+b over F5; f^2=id iff a^2=1 and (a+1)b=0",
+    "count": 6,
+    "classes": [
+      {
+        "id": "I",
+        "a": 1,
+        "b": 0,
+        "formula": "p'=p",
+        "cycle_type": "five fixed points"
+      },
+      {
+        "id": "R0",
+        "a": 4,
+        "b": 0,
+        "formula": "p'=-p+0 mod5",
+        "cycle_type": "one fixed point plus two transpositions"
+      },
+      {
+        "id": "R1",
+        "a": 4,
+        "b": 1,
+        "formula": "p'=-p+1 mod5",
+        "cycle_type": "one fixed point plus two transpositions"
+      },
+      {
+        "id": "R2",
+        "a": 4,
+        "b": 2,
+        "formula": "p'=-p+2 mod5",
+        "cycle_type": "one fixed point plus two transpositions"
+      },
+      {
+        "id": "R3",
+        "a": 4,
+        "b": 3,
+        "formula": "p'=-p+3 mod5",
+        "cycle_type": "one fixed point plus two transpositions"
+      },
+      {
+        "id": "R4",
+        "a": 4,
+        "b": 4,
+        "formula": "p'=-p+4 mod5",
+        "cycle_type": "one fixed point plus two transpositions"
+      }
+    ],
+    "all_reflections_individually_conjugate": true,
+    "pair_offsets_remain_distinguishable_after_A15_coupling": true
+  },
+  "C60_CRT_lifts": {
+    "decomposition": "C60 ~= C12 x C5",
+    "formula": "R_(C,g)(i)=alpha_g*i+t(C,b) mod60; t mod12=C, t mod5=b",
+    "coefficients": {
+      "identity_stem": 11,
+      "reflection_stem": 59
+    },
+    "count": 72,
+    "all_are_involutions": true,
+    "all_are_bijections": true,
+    "t_C_b_table": [
+      [
+        0,
+        36,
+        12,
+        48,
+        24
+      ],
+      [
+        25,
+        1,
+        37,
+        13,
+        49
+      ],
+      [
+        50,
+        26,
+        2,
+        38,
+        14
+      ],
+      [
+        15,
+        51,
+        27,
+        3,
+        39
+      ],
+      [
+        40,
+        16,
+        52,
+        28,
+        4
+      ],
+      [
+        5,
+        41,
+        17,
+        53,
+        29
+      ],
+      [
+        30,
+        6,
+        42,
+        18,
+        54
+      ],
+      [
+        55,
+        31,
+        7,
+        43,
+        19
+      ],
+      [
+        20,
+        56,
+        32,
+        8,
+        44
+      ],
+      [
+        45,
+        21,
+        57,
+        33,
+        9
+      ],
+      [
+        10,
+        46,
+        22,
+        58,
+        34
+      ],
+      [
+        35,
+        11,
+        47,
+        23,
+        59
+      ]
+    ],
+    "fixed_points": {
+      "identity_stem_C_even": 10,
+      "identity_stem_C_odd": 0,
+      "reflection_stem_C_even": 2,
+      "reflection_stem_C_odd": 0,
+      "histogram": {
+        "0": 36,
+        "2": 30,
+        "10": 6
+      }
+    }
+  },
+  "pair_slot_49": {
+    "decomposition": "i=2*r+epsilon+30*eta; r=floor(i/2) mod15",
+    "eta_irrelevant_for_all_72_lifts": true,
+    "identity_stem_formula": "r'=11*r+floor((t+11*epsilon)/2) mod15",
+    "reflection_stem_formula": "r'=floor((t-2*r-epsilon)/2) mod15",
+    "reflection_parity_reduction": {
+      "C_even": "r'=floor(t/2)-r-epsilon mod15",
+      "C_odd": "r'=floor(t/2)-r mod15"
+    },
+    "slot_lift_cases": 1080,
+    "single_valued_cases": 450,
+    "two_valued_cases": 630,
+    "selector_bits": {
+      "single_valued": 0,
+      "two_valued": 1
+    },
+    "by_class": {
+      "I": {
+        "single_valued_slots": 0,
+        "two_valued_slots": 180
+      },
+      "R0": {
+        "single_valued_slots": 90,
+        "two_valued_slots": 90
+      },
+      "R1": {
+        "single_valued_slots": 90,
+        "two_valued_slots": 90
+      },
+      "R2": {
+        "single_valued_slots": 90,
+        "two_valued_slots": 90
+      },
+      "R3": {
+        "single_valued_slots": 90,
+        "two_valued_slots": 90
+      },
+      "R4": {
+        "single_valued_slots": 90,
+        "two_valued_slots": 90
+      }
+    },
+    "interpretation": "A C5 reflection makes the 49-slot descent single-valued for odd C; for even C it still needs epsilon. eta never survives."
+  },
+  "commutators": {
+    "pair_lifts": 5184,
+    "A15_difference": "A15∘F-F∘A15=((alpha2-alpha1)*D+tau2,(alpha1-alpha2)*Y+tau1-2*tau2)",
+    "A15_commutes_iff": "alpha1=alpha2 and tau1=tau2=0",
+    "mixed_slope_difference_image_size": 25,
+    "same_slope_difference": "constant vector (tau2,tau1-2*tau2)",
+    "A17_q_descends_iff": "alpha1=alpha2; then qbar(q)=alpha*q+tau1-tau2",
+    "P1_commutes_iff": "alpha1=alpha2 and tau2=0",
+    "P0_commutes_iff": "alpha1=alpha2 and tau1=0",
+    "exact_counts": {
+      "q_descends": 3744,
+      "A15_commutes": 2,
+      "P1_commutes": 72,
+      "P0_commutes": 72,
+      "A8_commutes": 324
+    }
+  },
+  "A8_compatibility": {
+    "A8": "16*I mod60",
+    "difference": "A8∘R-R∘A8=15*t(C,b)=15*C mod60",
+    "residue_map": {
+      "C mod4=0": 0,
+      "C mod4=1": 15,
+      "C mod4=2": 30,
+      "C mod4=3": 45
+    },
+    "single_lifts_commuting": 18,
+    "total_single_lifts": 72,
+    "pair_lifts_commuting": 324,
+    "total_pair_lifts": 5184,
+    "stable_image_invariant_iff": "C=0 mod4 in each affected coordinate",
+    "warning": "The C15 quotient action is not automatically the restriction to A8's stable image; that restriction exists only when the corresponding C is 0 mod4."
+  },
+  "C5_pair_affine_groups": {
+    "I_I": {
+      "order": 8,
+      "orbit_sizes": [
+        1,
+        8,
+        8,
+        8
+      ],
+      "linear_parts": 8,
+      "translations": 1
+    },
+    "zero_reflection_cases": {
+      "class_pairs": [
+        "I_R0",
+        "R0_I",
+        "R0_R0"
+      ],
+      "order": 32,
+      "orbit_sizes": [
+        1,
+        8,
+        16
+      ],
+      "linear_parts": 32,
+      "translations": 1
+    },
+    "at_least_one_nonzero_offset": {
+      "class_pair_count": 32,
+      "order": 800,
+      "orbit_sizes": [
+        25
+      ],
+      "linear_parts": 32,
+      "translations": 25
+    },
+    "explanation": "A nonzero stem reflection offset generates the full C5^2 translation subgroup together with a 32-element linear subgroup."
+  },
+  "C60_affine_semigroups": {
+    "definition": "For each ordered pair of stem classes, generate the monoid by A15 and all 12 C-lifts on the Y coordinate and all 12 C-lifts on the D coordinate; do not adjoin an arbitrary A17 section.",
+    "pair_class_count": 36,
+    "class_labels": [
+      "I",
+      "R0",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "C12_projection_semigroup_size": 6336,
+    "C5_projection_group_orders": {
+      "I_I": 8,
+      "zero_reflection_cases": 32,
+      "nonzero_offset_cases": 800
+    },
+    "rank_support": [
+      225,
+      450,
+      900,
+      1800,
+      3600
+    ],
+    "rank_factorization": "rank_C60 = rank_C12 * 25 because every C5 component is bijective",
+    "unit_group_order": 576,
+    "idempotents_by_rank": {
+      "225": 16,
+      "3600": 1
+    },
+    "pair_table": [
+      {
+        "class_y": "I",
+        "class_d": "I",
+        "size": 13248,
+        "rank_histogram": {
+          "225": 9216,
+          "450": 1152,
+          "900": 1152,
+          "1800": 1152,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "I",
+        "class_d": "R0",
+        "size": 54144,
+        "rank_histogram": {
+          "225": 36864,
+          "450": 9216,
+          "900": 5184,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "I",
+        "class_d": "R1",
+        "size": 949824,
+        "rank_histogram": {
+          "225": 921600,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "I",
+        "class_d": "R2",
+        "size": 949824,
+        "rank_histogram": {
+          "225": 921600,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "I",
+        "class_d": "R3",
+        "size": 949824,
+        "rank_histogram": {
+          "225": 921600,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "I",
+        "class_d": "R4",
+        "size": 949824,
+        "rank_histogram": {
+          "225": 921600,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R0",
+        "class_d": "I",
+        "size": 54144,
+        "rank_histogram": {
+          "225": 36864,
+          "450": 9216,
+          "900": 5184,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R0",
+        "size": 13248,
+        "rank_histogram": {
+          "225": 9216,
+          "450": 1152,
+          "900": 1152,
+          "1800": 1152,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R1",
+        "size": 255168,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 14976,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R2",
+        "size": 255168,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 14976,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R3",
+        "size": 255168,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 14976,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R4",
+        "size": 255168,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 14976,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R1",
+        "class_d": "I",
+        "size": 949824,
+        "rank_histogram": {
+          "225": 921600,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R0",
+        "size": 258624,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R1",
+        "size": 267840,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 25344,
+          "900": 9216,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R2",
+        "size": 267840,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 25344,
+          "900": 9216,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R3",
+        "size": 258624,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R4",
+        "size": 263808,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 23040,
+          "900": 7488,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R2",
+        "class_d": "I",
+        "size": 949824,
+        "rank_histogram": {
+          "225": 921600,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R0",
+        "size": 258624,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R1",
+        "size": 258624,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R2",
+        "size": 267840,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 25344,
+          "900": 9216,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R3",
+        "size": 263808,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 23040,
+          "900": 7488,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R4",
+        "size": 267840,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 25344,
+          "900": 9216,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R3",
+        "class_d": "I",
+        "size": 949824,
+        "rank_histogram": {
+          "225": 921600,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R0",
+        "size": 258624,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R1",
+        "size": 267840,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 25344,
+          "900": 9216,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R2",
+        "size": 263808,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 23040,
+          "900": 7488,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R3",
+        "size": 267840,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 25344,
+          "900": 9216,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R4",
+        "size": 258624,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R4",
+        "class_d": "I",
+        "size": 949824,
+        "rank_histogram": {
+          "225": 921600,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R0",
+        "size": 258624,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R1",
+        "size": 263808,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 23040,
+          "900": 7488,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R2",
+        "size": 258624,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 18432,
+          "900": 6912,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R3",
+        "size": 267840,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 25344,
+          "900": 9216,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R4",
+        "size": 267840,
+        "rank_histogram": {
+          "225": 230400,
+          "450": 25344,
+          "900": 9216,
+          "1800": 2304,
+          "3600": 576
+        },
+        "idempotents_by_rank": {
+          "225": 16,
+          "3600": 1
+        }
+      }
+    ],
+    "distinct_semigroup_sizes": {
+      "13248": 2,
+      "54144": 2,
+      "255168": 4,
+      "258624": 8,
+      "263808": 4,
+      "267840": 8,
+      "949824": 8
+    },
+    "note": "The paired semigroup is a correlated subdirect relation, not the Cartesian product of its C12 and C5 projections."
+  },
+  "C15_CRT_groups": {
+    "decomposition": "C15 ~= C3 x C5",
+    "all_generators_bijective": true,
+    "pair_class_count": 36,
+    "group_order_table": [
+      {
+        "class_y": "I",
+        "class_d": "I",
+        "order": 576
+      },
+      {
+        "class_y": "I",
+        "class_d": "R0",
+        "order": 2304
+      },
+      {
+        "class_y": "I",
+        "class_d": "R1",
+        "order": 57600
+      },
+      {
+        "class_y": "I",
+        "class_d": "R2",
+        "order": 57600
+      },
+      {
+        "class_y": "I",
+        "class_d": "R3",
+        "order": 57600
+      },
+      {
+        "class_y": "I",
+        "class_d": "R4",
+        "order": 57600
+      },
+      {
+        "class_y": "R0",
+        "class_d": "I",
+        "order": 2304
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R0",
+        "order": 576
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R1",
+        "order": 14400
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R2",
+        "order": 14400
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R3",
+        "order": 14400
+      },
+      {
+        "class_y": "R0",
+        "class_d": "R4",
+        "order": 14400
+      },
+      {
+        "class_y": "R1",
+        "class_d": "I",
+        "order": 57600
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R0",
+        "order": 14400
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R1",
+        "order": 14400
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R2",
+        "order": 14400
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R3",
+        "order": 14400
+      },
+      {
+        "class_y": "R1",
+        "class_d": "R4",
+        "order": 14400
+      },
+      {
+        "class_y": "R2",
+        "class_d": "I",
+        "order": 57600
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R0",
+        "order": 14400
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R1",
+        "order": 14400
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R2",
+        "order": 14400
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R3",
+        "order": 14400
+      },
+      {
+        "class_y": "R2",
+        "class_d": "R4",
+        "order": 14400
+      },
+      {
+        "class_y": "R3",
+        "class_d": "I",
+        "order": 57600
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R0",
+        "order": 14400
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R1",
+        "order": 14400
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R2",
+        "order": 14400
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R3",
+        "order": 14400
+      },
+      {
+        "class_y": "R3",
+        "class_d": "R4",
+        "order": 14400
+      },
+      {
+        "class_y": "R4",
+        "class_d": "I",
+        "order": 57600
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R0",
+        "order": 14400
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R1",
+        "order": 14400
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R2",
+        "order": 14400
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R3",
+        "order": 14400
+      },
+      {
+        "class_y": "R4",
+        "class_d": "R4",
+        "order": 14400
+      }
+    ],
+    "SCC_classes": {
+      "I_I": {
+        "orbit_sizes": [
+          9,
+          72,
+          72,
+          72
+        ]
+      },
+      "zero_reflection_cases": {
+        "class_pairs": [
+          "I_R0",
+          "R0_I",
+          "R0_R0"
+        ],
+        "orbit_sizes": [
+          9,
+          72,
+          144
+        ]
+      },
+      "nonzero_offset_cases": {
+        "pair_class_count": 32,
+        "orbit_sizes": [
+          225
+        ]
+      }
+    }
+  },
+  "SCC": {
+    "C60": {
+      "I_I": {
+        "components": 4,
+        "sizes": [
+          144,
+          1152,
+          1152,
+          1152
+        ]
+      },
+      "zero_reflection_cases": {
+        "pair_class_count": 3,
+        "sizes": [
+          144,
+          1152,
+          2304
+        ]
+      },
+      "nonzero_offset_cases": {
+        "pair_class_count": 32,
+        "sizes": [
+          3600
+        ]
+      }
+    },
+    "C15": {
+      "I_I": {
+        "components": 4,
+        "sizes": [
+          9,
+          72,
+          72,
+          72
+        ]
+      },
+      "zero_reflection_cases": {
+        "pair_class_count": 3,
+        "sizes": [
+          9,
+          72,
+          144
+        ]
+      },
+      "nonzero_offset_cases": {
+        "pair_class_count": 32,
+        "sizes": [
+          225
+        ]
+      }
+    },
+    "P1_P0_addition_changes_SCC_histogram": false,
+    "interpretation": "C60 SCC sizes are 144 times the C5 affine orbit sizes; C15 SCC sizes are 9 times the same orbit sizes."
+  },
+  "A17_section_sensitivity_samples": {
+    "note": "These are representative controls only, not an exhaustive 36x P1/P0 semigroup table. The intrinsic A17 object remains q, not either section.",
+    "samples": [
+      {
+        "pair": "I/I",
+        "P1": 43920,
+        "P0": 41472
+      },
+      {
+        "pair": "I/R0",
+        "P1": 175248,
+        "P0": 177840
+      },
+      {
+        "pair": "I/R1",
+        "P1": 3598416,
+        "P0": 3234960
+      },
+      {
+        "pair": "R0/R0",
+        "P1": 37584,
+        "P0": 37584
+      },
+      {
+        "pair": "R0/R1",
+        "P1": 820368,
+        "P0": 753552
+      },
+      {
+        "pair": "R1/R1",
+        "P1": 835920,
+        "P0": 818640
+      },
+      {
+        "pair": "R1/R2",
+        "P1": 818640,
+        "P0": 847440
+      }
+    ]
+  },
+  "evidence": {
+    "lift_enumeration": "PASS_72_OF_72",
+    "slot_fiber_enumeration": "PASS_1080_CASES",
+    "pair_commutator_enumeration": "PASS_5184_PAIRS",
+    "C60_semigroup_enumeration": "PASS_36_OF_36_CXX17",
+    "C15_group_enumeration": "PASS_36_OF_36_CXX17",
+    "SCC_enumeration": "PASS_36_OF_36_FOR_C60_C15_P1_P0",
+    "local_python_audit": "PASS",
+    "remote_CI": "NOT_RUN",
+    "ephemeris": "NOT_RUN",
+    "semantic_search": "NOT_RUN",
+    "historical_transmission": "SUSPENDED_BY_DESIGN",
+    "XVAL_015": "UNTOUCHED"
+  }
+}

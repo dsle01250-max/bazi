@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A24
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; A24_A16_C60_PHASE_PRESERVING_LIFT; A24_A17_TYPED_QUOTIENT; A24_A15_A16_AFFINE_SEMIGROUP; A24_49_SLOT_EPSILON_ETA_SPLIT; A24_QUOTIENT_SECTION_SENSITIVITY; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A25
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A22_C60_CRT_C12xC5_PROVED; A22_FIVE_TIGER_RAT_C5_PHASE_TRANSPORT; A22_NAYIN_BRANCH_SHEAR; A22_FOUR_PILLAR_Q_FIBER_2; A23_C5_TYPED_COORDINATES; A23_A15_MATRIX_C60_LIFT; A23_NAYIN_49_BRIDGE; A23_SOURCE_TYPE_CORRECTION; A24_A16_C60_PHASE_PRESERVING_LIFT; A24_A17_TYPED_QUOTIENT; A24_A15_A16_AFFINE_SEMIGROUP; A24_49_SLOT_EPSILON_ETA_SPLIT; A24_QUOTIENT_SECTION_SENSITIVITY; A25_C5_AFFINE_INVOLUTION_CLASSIFICATION; A25_72_C60_CRT_LIFTS; A25_49_SLOT_EPSILON_SELECTOR_DEPENDENCE; A25_A15_COMMUTATOR; A25_A17_QUOTIENT_DESCENT; A25_A8_MOD4_COMPATIBILITY; A25_36_PAIR_SEMIGROUPS; A25_C5_AFFINE_ORBIT_PARTITIONS; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -179,6 +179,18 @@ Assets: 研究整理/XVAL-011-A23_C5类型统一与A15矩阵CRT提升_chatgpt.md
 - Local Python stdlib enumeration PASS; no new ephemeris, semantic search, or historical-transmission work; XVAL-015 untouched; remote CI_NOT_RUN.
 Assets: 研究整理/XVAL-011-A24_A15-A16-A17在C60-C15的类型提升与算子半群_chatgpt.md; 实验/xval011_a24_lift_semigroup.py; 研究整理/xval011_a24_metrics.json; 研究整理/xval011_a24_semigroup_rank_histogram.csv; 研究整理/xval011_a24_49_slot_lifts.csv; 研究整理/xval011_a24_operator_graph.csv.
 
+
+## XVAL-011-A25 summary (2026-12-16; MFP-v1.0)
+- C5 affine involutions are exactly six: I(p)=p and R_b(p)=-p+b for b=0..4. Combining with A16's C12 reflection gives 72 distinct C60 CRT involution lifts R(i)=alpha*i+t(C,b), alpha=11 for I and 59 for R_b; all 4,320 point checks pass.
+- 49 pair-slot descent: eta=floor(i/30) disappears for every lift. I always retains epsilon; R_b is single-valued on the 49 slot for odd C and remains two-valued for even C. Across 1,080 lift-slot cases: 450 single-valued, 630 two-valued.
+- C60 lift fixed-point histogram: 10 fixed points for 6 lifts, 2 for 30 lifts, 0 for 36 lifts.
+- For 5,184 ordered pair lifts, A15 exact commutation occurs only 2 times; A17 diagonal quotient descends for 3,744 pairs; P1/P0 commutation counts are 72 each. A8 commutes for 324 pairs, with A8R-RA8=15C mod60; the A8 stable image is invariant only when C=0 mod4 in each coordinate.
+- C5 pair affine group orders/orbits: I/I gives order8 and 1+8+8+8; I/R0, R0/I, R0/R0 give order32 and 1+8+16; the other 32 pair classes give order800=25*32 and one 25-state orbit.
+- Exhaustive A15+A16 C60² semigroups for all 36 ordered lift-class pairs have seven sizes: 13,248; 54,144; 255,168; 258,624; 263,808; 267,840; 949,824. Rank support is always 225/450/900/1800/3600; unit group order 576; idempotents: 16 of rank225 and 1 full-rank identity.
+- C15_CRT² projected groups are enumerated for all 36 pairs. C60 and C15 SCC classes are exactly the C5 affine orbit classes multiplied by branch factors 144 and 9; adding P1 or P0 does not change SCC histograms.
+- A17 remains a typed quotient arrow. P1/P0 semigroup sizes are only representative sensitivity controls, not treated as intrinsic. Python audit PASS; C++17 C60/C15 exhaustive enumeration PASS; remote CI_NOT_RUN; no ephemeris or semantic/history search; XVAL-015 untouched.
+Assets: 研究整理/XVAL-011-A25_C5仿射involution全枚举与C60提升半群_chatgpt.md; 实验/xval011_a25_lift_audit.py; 实验/xval011_a25_semigroup_enum.cpp; 研究整理/xval011_a25_metrics.json; 研究整理/xval011_a25_lift_table.csv; 研究整理/xval011_a25_pair_semigroup.csv; 研究整理/xval011_a25_c15_group.csv; 研究整理/xval011_a25_commutator_summary.csv; 研究整理/xval011_a25_operator_graph.csv.
+
 ## Suspended historical/source questions (not active during the math-only track)
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -197,7 +209,7 @@ Assets: 研究整理/XVAL-011-A24_A15-A16-A17在C60-C15的类型提升与算子�
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-A25: classify every affine involution on C5 that can complete the A16 C12 reflection to a C60 lift; compute its induced 49-slot map, minimum selector bits, and commutators with A15/A17. Compare semigroup ranks and SCCs across all lift classes. Keep historical work suspended and XVAL-015 untouched.
+A26: classify the relative nonzero offsets b_D/b_Y under the centralizer/normalizer of A15 over F5; derive why the C60 semigroup sizes split into 267840/258624/263808; compute the exact fiber-product relation between C12 and C5 projections; and compare C15 quotient actions with restrictions to the A8 stable image under the C=0 mod4 closure condition. Keep historical work suspended and XVAL-015 untouched.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -264,3 +276,9 @@ Scope: full M/H identifiability, A12/P38 coordinate audit, A15/A16 residual-kern
 GitHub: 研究整理/XVAL-011-A24_A15-A16-A17在C60-C15的类型提升与算子半群_chatgpt.md
 Method: MFP-v1.0
 Scope: typed C60/C15 lifts, quotient-section sensitivity, 49-slot epsilon/eta split, affine semigroups and SCCs; historical transmission suspended.
+
+
+## XVAL-011-A25 durable record
+GitHub: 研究整理/XVAL-011-A25_C5仿射involution全枚举与C60提升半群_chatgpt.md
+Method: MFP-v1.0
+Scope: all C5 affine involutions, 72 C60 lifts, 49-slot selector audit, A15/A17/A8 compatibility, 36 C60 semigroups, 36 C15 groups and SCCs; historical transmission suspended.
