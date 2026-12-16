@@ -1,0 +1,107 @@
+{
+  "schema_version": "MFP-v2.1-ExhaustiveSearchRecord",
+  "required": [
+    "search_id",
+    "component_a",
+    "component_b",
+    "opaque_mode",
+    "domain_a",
+    "domain_b",
+    "operation_signature_a",
+    "operation_signature_b",
+    "candidate_families",
+    "parameter_bounds",
+    "full_domain_coverage",
+    "enumeration_count",
+    "exactness_status",
+    "matches",
+    "inverse_status",
+    "kernel",
+    "image",
+    "fiber_profile",
+    "counterexamples",
+    "negative_controls",
+    "semantic_unmasking_version"
+  ],
+  "exactness_status": [
+    "EXHAUSTIVE_FULL_FINITE_ISOMORPHISM",
+    "EXHAUSTIVE_WITHIN_DECLARED_GRAMMAR",
+    "PROVEN_IMPOSSIBLE_BY_INVARIANT",
+    "EXHAUSTIVE_AFFINE_ONLY",
+    "BOUNDED_CONDITION_SEARCH",
+    "PARTIAL_OR_SAMPLED",
+    "NOT_RUN"
+  ],
+  "candidate_families": [
+    "PERMUTATION_ISOMORPHISM",
+    "GROUP_ISOMORPHISM",
+    "RELATION_ISOMORPHISM",
+    "AFFINE",
+    "SIGNED_ADDITIVE",
+    "MODULAR_LINEAR",
+    "CRT_LIFT_PROJECTION",
+    "PIECEWISE_RESIDUE",
+    "INTERVAL_CONDITION",
+    "MULTIPLICATIVE",
+    "GCD_LCM",
+    "QUOTIENT_REMAINDER",
+    "FLOOR_CEIL",
+    "DYNAMICAL_CONJUGACY",
+    "SEMICONJUGACY",
+    "HYPERGRAPH_ISOMORPHISM",
+    "COMPOSITION",
+    "COMMON_QUOTIENT",
+    "COMMON_COVER"
+  ],
+  "rules": {
+    "no_semantic_matching_before_math_freeze": true,
+    "no_sampling_as_exhaustive": true,
+    "no_unique_inverse_for_noninjective_map": true,
+    "continuous_search_must_declare_bounds": true,
+    "every_match_requires_full_domain_verification": true
+  },
+  "example": {
+    "search_id": "MFP21-EX-Z12-DOUBLE-SHIFT",
+    "component_a": "A-OPAQUE-001",
+    "component_b": "B-OPAQUE-001",
+    "opaque_mode": true,
+    "domain_a": "Z12",
+    "domain_b": "Z12",
+    "operation_signature_a": [
+      "cyclic_addition"
+    ],
+    "operation_signature_b": [
+      "cyclic_addition"
+    ],
+    "candidate_families": [
+      "AFFINE"
+    ],
+    "parameter_bounds": {
+      "a": "all Z12",
+      "c": "all Z12"
+    },
+    "full_domain_coverage": true,
+    "enumeration_count": 144,
+    "exactness_status": "EXHAUSTIVE_WITHIN_DECLARED_GRAMMAR",
+    "matches": [
+      {
+        "formula": "2*x+8 mod12",
+        "a": 2,
+        "c": 8
+      }
+    ],
+    "inverse_status": "NON_UNIQUE",
+    "kernel": "{0,6}",
+    "image": "{0,2,4,6,8,10}",
+    "fiber_profile": {
+      "2": 6
+    },
+    "counterexamples": [],
+    "negative_controls": [
+      "label_shuffle",
+      "origin_shift",
+      "direction_reverse"
+    ],
+    "semantic_unmasking_version": "NOT_YET_UNMASKED"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "node": "XVAL-011-A27-MFP21",
+  "date": "2026-12-16",
+  "method": "MFP-v2.1",
+  "status": "FINITE_AFFINE_SEARCH_ENGINE_PASS; FULL_GLOBAL_ISOMORPHISM_CENSUS_OPEN",
+  "tests": {
+    "Z12_affine_map_count": 144,
+    "Z12_exact_fit_count": 1,
+    "Z12_fit": "y=2x+8 mod12",
+    "Z12_image_size": 6,
+    "Z12_fiber_profile": {
+      "2": 6
+    },
+    "Z12_inverse": "NON_UNIQUE",
+    "Z12_kernel": "{0,6}",
+    "Z60_to_Z10xZ12_affine_map_count": 14400,
+    "Z60_CRT_fit_count": 1,
+    "Z60_CRT_image_size": 60,
+    "Z10xZ12_full_product_size": 120,
+    "Z12_residue_condition_atoms": 28,
+    "pairwise_signed_add_sub_candidates_two_columns_mod5": 80
+  },
+  "implemented": [
+    "all well-defined affine maps between finite products of cyclic groups",
+    "exact full-table affine fit search",
+    "fiber profiles and inverse rejection for non-injective maps",
+    "linear kernel enumeration",
+    "all primitive modular residue-condition atoms",
+    "all ordered pairwise signed sums and offsets",
+    "exact brute-force finite relation-isomorphism reference enumerator"
+  ],
+  "not_yet_run": [
+    "full relation/hypergraph isomorphism on project components",
+    "all Boolean combinations of condition atoms on large domains",
+    "multiplicative and higher-degree expression search",
+    "continuous real parameter search",
+    "global cross-tradition blind isomorphism census"
+  ],
+  "hard_gate": "A28 onward must use MFP-v2.1 before semantic comparison"
+}
