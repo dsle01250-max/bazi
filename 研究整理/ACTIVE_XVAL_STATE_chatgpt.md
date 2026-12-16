@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A20
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A19_D_LUNAR_D_PILLAR_SEPARATION; A19_COORDINATE_LABEL_CORRECTED; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A20_RESIDUAL_C2_SEPARATORS; A20_NAYIN_SOURCE_COLLISION_MATRIX; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A21
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A19_TYPED_SOLAR_LUNAR_REGISTERS; A20_FULL_MH_EQUIVALENCE_ENUMERATED; A21_CROSS_MODULE_TYPED_OPERATOR_AUDIT_PASS; A21_288_STATE_MINIMAL_TRIPLES; A21_A12_A16_A17_D12_REFLECTION_FAMILY; A21_C2_SEPARATOR_ABLATION; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -130,6 +130,17 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 - No historical transmission or new ephemeris work. XVAL-015 untouched. Local A20 script exit=0; remote Actions/CI not run.
 Assets: 研究整理/XVAL-011-A20_MH完整可辨识性与纳音候选分离_chatgpt.md; 实验/xval011_a20_identifiability_lattice.py; 研究整理/xval011_a20_metrics.json; 研究整理/xval011_a20_fiber_summary.csv; 研究整理/xval011_a20_operator_graph.csv.
 
+## XVAL-011-A21 summary (2026-12-16; MFP-v1.0)
+- New exact bridge on (k,H)∈C24×C12: J=1-M_solar; Q=1-M_solar-q; G_A12=M_solar+H+2; P_P38=6-G; B_A17=Q+3-H=P-q=6-G-q. Four fields satisfy B=6-G-J+Q.
+- Every 3-field subset of {G,J,Q,B} is a bijective 288-state encoding; all six 2-field subsets are lossy. G,J,B; J,Q,B; G,Q,B; G,J,Q each recover k,H. q is not redundant: it shifts B by 0 or -1 relative to P38.
+- A17 R-H and A19 M+H are exact input-reflection conjugates under R=M, H_A17=-H_A19; their diagonal/anti-diagonal kernels are coordinate reflections of the same quotient, not independent evidence.
+- A15 Phi and A16 G+ share A=[[1,1],[1,-1]], det -2, image72/fiber2; A²=2I; A⁴=4I idempotent; stable image9 with cycle lengths 1,4,4. A16 G- is rank1 R=[[1,-1],[-1,1]], image12/fiber12; adding C=m+h restores A. T+ and T- remain distinct invertible maps of order3/6.
+- A12/A16/A17 reflections share H_C(x)=C-x and generate D12 order24. A15 doubling, calendar start, yellow-black pair sum and A17 C24→C12 quantizers share 2-primary fold signatures but remain different typed maps.
+- Fixed 3,600 year/day contexts ×144 M/H states: 518,400 antipodal comparisons. Hour stem, black symbol, N_M and N_H separate residual C2 (144/144); N_Y and N_D do not (72/2).
+- Negative controls: non-affine C12 relabel preserves fibers but destroys standard affine matrix form; natural NaYin branch maps generate C5 (order5), source numeric labels generate S5 (order120); source→natural map [2,4,3,0,1] is not Z5-affine.
+- No new ephemeris or historical search. M_solar/M_lunar_label/M_lunar_slot and D_lunar/D_pillar remain separate typed registers. XVAL-015 untouched. Local stdlib script exit=0; CI_NOT_RUN.
+Assets: 研究整理/XVAL-011-A21_A12至A19跨模块有类型算子审计_chatgpt.md; 实验/xval011_a21_cross_module_audit.py; 研究整理/xval011_a21_metrics.json; 研究整理/xval011_a21_joint_fibers.csv; 研究整理/xval011_a21_matrix_invariants.csv; 研究整理/xval011_a21_typed_operator_graph.csv.
+
 ## Suspended historical/source questions (not active during the math-only track)
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -148,7 +159,7 @@ Assets: 研究整理/XVAL-011-A20_MH完整可辨识性与纳音候选分离_chat
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-A21: perform a cross-module joint-operator audit of A12/A15/A16/A17/A19. Type every coordinate before composition; compute common kernels, images, fibers, CRT components and composite periods. Test A15 difference, N_M/N_H and black-symbol separators with ablation and label-permutation negative controls. Keep source-code and natural-49-code hypotheses parallel. Historical transmission remains suspended; do not touch XVAL-015.
+A22: build the typed product structure C24×C12×C5×C60 using the A21 solar/hour code and Five Tiger/Five Rat year/day anchors. Compute the full joint kernel, image, fibers, CRT/product decomposition and minimal sufficient observable subsets. Test whether Five Rat phase adds independent information or merely re-encodes H under fixed day stem; determine whether N_M/N_H/black-symbol change the global quotient rather than only separating the local C2. Keep source and natural NaYin codes separate. Do not resume historical transmission or touch XVAL-015.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.

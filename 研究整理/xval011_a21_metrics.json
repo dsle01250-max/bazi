@@ -1,0 +1,172 @@
+{
+  "node": "XVAL-011-A21",
+  "status": "PASS",
+  "protocol": "MFP-v1.0",
+  "scope": "typed finite operator audit across A12/A15/A16/A17/A19/A20; no new ephemeris or historical-source search",
+  "solar_phase_bridge": {
+    "domain": "(k,H) in C24 x C12; k=2(M_solar-1)+q",
+    "identities": {
+      "J": "1-M_solar",
+      "Q": "1-M_solar-q",
+      "G_A12": "M_solar+H+2",
+      "P_P38": "4-M_solar-H=6-G_A12",
+      "B_A17": "Q+3-H=P_P38-q=6-G_A12-q"
+    },
+    "checks": 288,
+    "fibers": {
+      "G": {"input_states": 288, "image_size": 12, "fiber_histogram": {"24": 12}},
+      "GJ": {"input_states": 288, "image_size": 144, "fiber_histogram": {"2": 144}},
+      "GB": {"input_states": 288, "image_size": 24, "fiber_histogram": {"12": 24}},
+      "GQ": {"input_states": 288, "image_size": 144, "fiber_histogram": {"2": 144}},
+      "JB": {"input_states": 288, "image_size": 144, "fiber_histogram": {"2": 144}},
+      "QB": {"input_states": 288, "image_size": 144, "fiber_histogram": {"2": 144}},
+      "JQ": {"input_states": 288, "image_size": 24, "fiber_histogram": {"12": 24}},
+      "JQB": {"input_states": 288, "image_size": 288, "fiber_histogram": {"1": 288}},
+      "GJB": {"input_states": 288, "image_size": 288, "fiber_histogram": {"1": 288}},
+      "GQB": {"input_states": 288, "image_size": 288, "fiber_histogram": {"1": 288}},
+      "GJQ": {"input_states": 288, "image_size": 288, "fiber_histogram": {"1": 288}},
+      "GJQB": {"input_states": 288, "image_size": 288, "fiber_histogram": {"1": 288}}
+    },
+    "inverse_GJB": "M=1-J; H=G-M-2; q=6-G-B; k=2(M-1)+q",
+    "inverse_JQB": "M=1-J; q=J-Q; H=Q+3-B; k=2(M-1)+q",
+    "inverse_GQB": "H=Q+3-B; M=G-H-2; q=1-M-Q; k=2(M-1)+q",
+    "inverse_GJQ": "M=1-J; q=J-Q; H=G-M-2",
+    "conclusion": "Every 3-field subset of {G,J,Q,B} is a bijective 288-state encoding; all four fields satisfy B=6-G-J+Q. Any 2-field subset tested remains lossy."
+  },
+  "phase_ablation": {
+    "GJ": "q omitted; 144 codes/fiber2",
+    "GB": "month M omitted; 24 codes/fiber12",
+    "GQ": "half-bin/month ambiguity; 144 codes/fiber2",
+    "JB": "half-bin/hour confounded; 144 codes/fiber2",
+    "QB": "half-bin lift still 2-to-1; 144 codes/fiber2",
+    "JQ": "solar phase recovered but H omitted; 24 codes/fiber12",
+    "B_redundant_given_GJQ": true,
+    "relation": "q=J-Q; B=6-G-q=6-G-J+Q"
+  },
+  "clock_quotient_conjugacy": {
+    "A17": "R-H; diagonal kernel size 12",
+    "A19": "M+H; anti-diagonal kernel size 12",
+    "input_reflection": "R=M; H_A17=-H_A19",
+    "checks": 144,
+    "status": "exact coordinate conjugacy, not independent evidence"
+  },
+  "matrix_core": {
+    "A15_A16_Gplus": {
+      "matrix": [[1, 1], [1, -1]],
+      "determinant_integer": -2,
+      "kernel": 2,
+      "image": 72,
+      "Gplus_normalization_checks": 144,
+      "Gminus_add_C_checks": 144,
+      "A2": [[2, 0], [0, 2]],
+      "A4": [[4, 0], [0, 4]],
+      "A4_idempotent": true,
+      "iterate": [
+        {"n": 1, "image": 72, "fibers": {"2": 72}},
+        {"n": 2, "image": 36, "fibers": {"4": 36}},
+        {"n": 3, "image": 18, "fibers": {"8": 18}},
+        {"n": 4, "image": 9, "fibers": {"16": 9}},
+        {"n": 5, "image": 9, "fibers": {"16": 9}},
+        {"n": 6, "image": 9, "fibers": {"16": 9}}
+      ],
+      "stable_image": 9,
+      "stable_cycles": {"1": 1, "4": 2},
+      "stable_period": 4
+    },
+    "A16_Gminus": {
+      "matrix": [[1, -1], [-1, 1]],
+      "determinant": 0,
+      "kernel": 12,
+      "image": 12,
+      "power_images": [12, 6, 3, 3, 3, 3],
+      "stable_image": 3,
+      "stable_cycles": {"1": 1, "2": 1},
+      "stable_period": 2,
+      "add_C_m_plus_h": "recovers A core"
+    },
+    "A16_Tplus": {"matrix": [[-1, 1], [-1, 0]], "determinant": 1, "order": 3},
+    "A16_Tminus": {"matrix": [[1, -1], [1, 0]], "determinant": 1, "order": 6}
+  },
+  "reflection_family": {
+    "normal_form": "H_C(x)=C-x",
+    "involutions": 12,
+    "group_order": 24,
+    "composition": "H_C o H_D = translation by C-D",
+    "A12_A16_A17_same_family": true,
+    "A12_checks": 144
+  },
+  "two_primary_folds": {
+    "mu2_kernel": [0, 6],
+    "mu2_image": [0, 2, 4, 6, 8, 10],
+    "mu2_image_size": 6,
+    "mu2_fibers": {"2": 6},
+    "calendar_start": "2x+8=4+2(x-4)",
+    "calendar_start_fixed_point": 4,
+    "calendar_start_image_size": 6,
+    "yellow_black_pair_sum": "YEL+BLK=2*B0",
+    "pair_sum_checks": 120,
+    "A15_matrix": "A^2=2I; A^4=4I",
+    "A17_lift": "J and Q separately 2-to-1; (J,Q) injective",
+    "caution": "same 2-primary fold signature, not the same typed map"
+  },
+  "residual_C2_separators": {
+    "fixed_year_day_contexts": 3600,
+    "M_H_states_per_context": 144,
+    "antipodal_pairs": 518400,
+    "per_context": {
+      "G_A": {"image": 72, "fiber": 2},
+      "plus_hourstem": {"image": 144, "fiber": 1},
+      "plus_black": {"image": 144, "fiber": 1},
+      "plus_N_M": {"image": 144, "fiber": 1},
+      "plus_N_H": {"image": 144, "fiber": 1},
+      "plus_N_Y": {"image": 72, "fiber": 2},
+      "plus_N_D": {"image": 72, "fiber": 2}
+    },
+    "total_image_codes_across_contexts": {
+      "GA": 259200,
+      "GA_H": 518400,
+      "GA_BLACK": 518400,
+      "GA_NM": 518400,
+      "GA_NH": 518400,
+      "GA_NY": 259200,
+      "GA_ND": 259200
+    }
+  },
+  "label_negative_controls": {
+    "C12_swap_0_1_affine_fit": false,
+    "C12_image_fibers_preserved": true,
+    "natural_NaYin_group_order": 5,
+    "source_numeric_group_order": 120,
+    "source_to_natural": [2, 4, 3, 0, 1],
+    "source_to_natural_affine_Z5": false,
+    "interpretation": "group/linear classification depends on coordinate labels; keep source numeral and natural 49-number types separate"
+  },
+  "periods": {
+    "A15_A_stable": {"image": 9, "cycles": {"1": 1, "4": 2}, "period": 4},
+    "A16_Gminus_stable": {"image": 3, "cycles": {"1": 1, "2": 1}, "period": 2},
+    "A16_Tplus": 3,
+    "A16_Tminus": 6,
+    "reflection_D12_order": 24,
+    "solar_hour_step": {"step": "(k,H)->(k+1,H+1)", "state_space": 288, "orbits": 12, "orbit_length": 24},
+    "native_dual_C12_step": {"step": "(R,H)->(R-1,H+1)", "product_period": 12, "relative_output_period": 6}
+  },
+  "type_contracts": {
+    "M_solar": "C12 solar month derived from real apparent solar longitude via k",
+    "q": "C2 half-bin phase; not absorbed into M_solar",
+    "M_lunar_label": "1..12 plus leap flag; not M_solar",
+    "M_lunar_slot": "1..13; slot13 not silently reduced mod12",
+    "D_lunar": "lunar civil day 1..30; not D_pillar",
+    "D_pillar": "C60 sexagenary day index",
+    "H": "C12 from local apparent solar time; not civil clock hour",
+    "N_Y/N_M/N_D/N_H": "competing source-pillar candidates; unresolved"
+  },
+  "evidence": {
+    "algebra": "ALGEBRA_EXACT",
+    "enumeration": "PASS",
+    "historical_transmission": "NOT_TESTED_BY_DESIGN",
+    "new_ephemeris": "NOT_RUN",
+    "source_N_pillar": "OPEN",
+    "XVAL_015": "UNTOUCHED",
+    "remote_CI": "NOT_RUN"
+  }
+}

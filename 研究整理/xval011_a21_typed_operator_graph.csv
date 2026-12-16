@@ -1,0 +1,14 @@
+﻿edge,typed_input,output,normal_form,domain,image,fiber,note
+A21-01,k:C24,J/Q:C12,"J=-floor(k/2); Q=-floor((k+1)/2)",24,24,1,staggered quantizers recover half-bin phase
+A21-02,"(k:C24,H:C12)","J/Q/B:C12",B=Q+3-H,288,288,1,A17 lossless triple
+A21-03,"(M_solar:C12,H:C12)",G_A12:C12,G=M+H+2,144,12,12,anti-diagonal C12 kernel
+A21-04,"(M_solar,H,q:C2)",G/J,"G=M+H+2; J=1-M",288,144,2,q erased
+A21-05,"(M_solar,H,q)",G/J/B,B=6-G-q,288,288,1,A12+A17 minimal lossless triple
+A21-06,"(M,H)",A15 Phi,"(M+H+2,M+1-H)",144,72,2,A core shared with A16 G+
+A21-07,"(m,h),sigma+",A16 G+ normalized,"(m+h,m-h)",144,72,2,same A core
+A21-08,"(m,h),sigma-",A16 G- normalized,"(m-h,h-m)",144,12,12,rank-one; add C=m+h to restore A
+A21-09,"(R,H)",A17 quotient,R-H,144,12,12,diagonal kernel; H reflection gives A19 sum
+A21-10,"(M,H)",A19 sum,M+H,144,12,12,anti-diagonal kernel
+A21-11,x:C12,A12/A16/A17 reflection,H_C(x)=C-x,12,12,1,D12 order24
+A21-12,x:C12,doubling family,"2x; 2x+8",12,6,2,same 2-primary fold; distinct typed maps
+A21-13,"(G,A) plus independent axis",hourstem/black/N_M/N_H,"separates residual (6,6)",144,144,1,fixed year/day context
