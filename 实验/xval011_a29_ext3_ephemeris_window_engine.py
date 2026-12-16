@@ -175,5 +175,107 @@ def partition_interval(start,end,roots,lat,lon,tz):
 def audit_window(start,hours,lat,lon,tz):
  end=start+hours/24; roots=build_event_boundaries(start,end,lat,lon,tz); seg=partition_interval(start,end,roots,lat,lon,tz)
  return {"engine":"XVAL-011-A29-EXT-3","time_scale_input":"UT1","ephemeris":"Swiss Ephemeris Moshier (FLG_MOSEPH|FLG_SPEED)","ayanamsa":"Lahiri","location":{"latitude":lat,"longitude":lon,"local_fixed_utc_offset_hours":tz},"calendar_time_contracts":{"Indian":"local sunrise + supplied fixed offset","Chinese":"Beijing UTC+8","Greek":"geographic coordinates + UT1"},"start_utc":jd_to_datetime_utc(start).isoformat(),"end_utc":jd_to_datetime_utc(end).isoformat(),"root_count":len(roots),"segment_count":len(seg),"root_tolerance_seconds":.5,"roots":roots,"segments":seg,"limitations":["Moshier is not a JPL-file ephemeris run","0.5s is numerical tolerance, not model accuracy","UTC without DUT1 is not silently converted","fixed offsets do not support DST","Lahiri is not universal","Q28 is not actual unequal Manazil","Chinese day-god formulas incomplete","Greek combustion/aspect/falling unresolved","Arabic Or5591 travel rows not transcribed"]}
+
+# --- Additional source-grounded Yatra operators (Muhurta Chintamani ch.11) ---
+GHATA_MOON_HOUSE_BY_BIRTH_RASHI=(1,5,9,2,6,10,3,7,4,8,11,12)
+GHATA_NAKSHATRA_BY_BIRTH_RASHI=("Krittika","Chitra","Shatabhisha","Magha","Dhanishtha","Ardra","Mula","Rohini","Purva Bhadrapada","Magha","Mula","Purva Bhadrapada")
+GHATA_PADA_BY_BIRTH_RASHI=(1,2,3,3,1,3,2,4,3,4,4,3)
+GHATA_TITHI_CLASS_BY_BIRTH_RASHI=("Nanda","Purna","Bhadra","Bhadra","Jaya","Purna","Rikta","Nanda","Jaya","Rikta","Jaya","Purna")
+GHATA_WEEKDAY_BY_BIRTH_RASHI=(0,6,1,3,6,6,4,5,5,2,4,5)
+GHATA_LAGNA_BY_BIRTH_RASHI=(0,1,3,6,9,11,5,7,8,10,2,4)
+GHATA_NAKSHATRA_ALT_BY_BIRTH_RASHI=("Magha","Hasta","Swati","Anuradha","Mula","Shravana","Shatabhisha","Revati","Bharani","Rohini","Ardra","Ashlesha")
+YATRA_PATHS={
+ "DHARMA":frozenset(("Ashwini","Pushya","Ashlesha","Dhanishtha","Shatabhisha","Vishakha","Anuradha")),
+ "ARTHA":frozenset(("Bharani","Purva Bhadrapada","Jyeshtha","Shravana","Punarvasu","Magha","Swati")),
+ "KAMA":frozenset(("Krittika","Ardra","Uttara Bhadrapada","Chitra","Mula","Abhijit","Purva Phalguni")),
+ "MOKSHA":frozenset(("Rohini","Purva Ashadha","Mrigashira","Revati","Uttara Ashadha","Uttara Phalguni","Hasta"))}
+YATRA_PATH_COMPATIBILITY={"DHARMA":frozenset(("ARTHA","MOKSHA")),"ARTHA":frozenset(("DHARMA","MOKSHA")),"KAMA":frozenset(("DHARMA","MOKSHA","ARTHA")),"MOKSHA":frozenset(("DHARMA",))}
+AKULA_NAKSHATRAS=frozenset(("Swati","Bharani","Ashlesha","Dhanishtha","Revati","Hasta","Anuradha","Punarvasu","Rohini","Uttara Phalguni","Uttara Ashadha","Uttara Bhadrapada"))
+KULA_NAKSHATRAS=frozenset(("Purva Phalguni","Purva Ashadha","Purva Bhadrapada","Ashwini","Pushya","Magha","Mrigashira","Shravana","Krittika","Vishakha","Jyeshtha","Chitra"))
+KULAKULA_NAKSHATRAS=frozenset(("Mula","Shatabhisha","Ardra","Abhijit"))
+AKULA_WEEKDAYS=frozenset((0,1,6,4)); KULA_WEEKDAYS=frozenset((5,2)); KULAKULA_WEEKDAYS=frozenset((3,))
+KULAKULA_TITHIS=frozenset((10,6,2)); KULA_TITHIS=frozenset((12,8,14,4))
+RAHU_REVERSED_OMEN_CONTEXTS=frozenset(("river_crossing","fear","entering_place","battle","search_lost"))
+DIRECTION_VEHICLES={"east":"elephant","south":"chariot","west":"horse","north":"human_borne"}
+MAX_STAY={"king":("days",10),"vassal":("nights",7),"other":("nights",5)}
+RASHI_LORDS=(swe.MARS,swe.VENUS,swe.MERCURY,swe.MOON,swe.SUN,swe.MERCURY,swe.VENUS,swe.MARS,swe.JUPITER,swe.SATURN,swe.SATURN,swe.JUPITER)
+WATERY_RASHIS=frozenset((3,7,11))
+def ghata_profile(birth_rashi_index0):
+ if not 0<=birth_rashi_index0<12: raise ValueError("birth Rashi index must be 0..11")
+ i=birth_rashi_index0
+ return {"ghata_moon_house_from_birth":GHATA_MOON_HOUSE_BY_BIRTH_RASHI[i],"ghata_nakshatra_primary":GHATA_NAKSHATRA_BY_BIRTH_RASHI[i],"ghata_nakshatra_alternative":GHATA_NAKSHATRA_ALT_BY_BIRTH_RASHI[i],"ghata_nakshatra_pada":GHATA_PADA_BY_BIRTH_RASHI[i],"ghata_tithi_class":GHATA_TITHI_CLASS_BY_BIRTH_RASHI[i],"ghata_weekday_sunday0":GHATA_WEEKDAY_BY_BIRTH_RASHI[i],"ghata_lagna_sign0":GHATA_LAGNA_BY_BIRTH_RASHI[i]}
+def rahu_star_side(rahu_nak_index0,target_nak_index0):
+ d=(target_nak_index0-rahu_nak_index0)%27
+ if d==0:return "KARTARI"
+ if d==14:return "GRASTA"
+ if 1<=d<=13:return "LIVING"
+ return "DEAD"
+def rahu_sun_moon_outcome(rahu_nak_index0,sun_nak_index0,moon_nak_index0):
+ ss=rahu_star_side(rahu_nak_index0,sun_nak_index0); ms=rahu_star_side(rahu_nak_index0,moon_nak_index0)
+ if ss=="LIVING" and ms=="LIVING": result="FAVOURABLE_BOTH_LIVING"
+ elif ss=="DEAD" and ms=="LIVING": result="FAVOURABLE_SUN_DEAD_MOON_LIVING"
+ elif ss=="LIVING" and ms=="DEAD": result="UNFAVOURABLE_REVERSED"
+ elif "KARTARI" in (ss,ms): result="SPECIAL_KARTARI_REVIEW"
+ elif "GRASTA" in (ss,ms): result="SPECIAL_GRASTA_REVIEW"
+ else: result="OTHER_DEAD_SIDE_CONFIGURATION"
+ return {"sun_side":ss,"moon_side":ms,"outcome":result}
+def nakshatra_path(nak):
+ for path,stars in YATRA_PATHS.items():
+  if nak in stars:return path
+ raise ValueError(f"unknown path Nakshatra: {nak}")
+def yatra_path_compatibility(sun_nak,moon_nak):
+ sp,mp=nakshatra_path(sun_nak),nakshatra_path(moon_nak)
+ return {"sun_path":sp,"moon_path":mp,"allowed":mp in YATRA_PATH_COMPATIBILITY[sp]}
+def _category_for_value(value,akula,kula,kulakula):
+ if value in akula:return "AKULA"
+ if value in kula:return "KULA"
+ if value in kulakula:return "KULAKULA"
+ return None
+def kula_akula_profile(nak,tithi,weekday_sunday0):
+ p=(tithi-1)%15+1
+ sc=_category_for_value(nak,AKULA_NAKSHATRAS,KULA_NAKSHATRAS,KULAKULA_NAKSHATRAS)
+ tc="AKULA" if p%2 else ("KULA" if p in KULA_TITHIS else ("KULAKULA" if p in KULAKULA_TITHIS else None))
+ wc="AKULA" if weekday_sunday0 in AKULA_WEEKDAYS else ("KULA" if weekday_sunday0 in KULA_WEEKDAYS else ("KULAKULA" if weekday_sunday0 in KULAKULA_WEEKDAYS else None))
+ cs=[x for x in (sc,tc,wc) if x]
+ resolved=cs[0] if cs and all(x==cs[0] for x in cs) else ("CONFLICT_UNRESOLVED" if cs else "UNCLASSIFIED")
+ result={"AKULA":"ATTACKER_FAVOURED","KULA":"DEFENDER_FAVOURED","KULAKULA":"PEACE_OR_COMPACT","CONFLICT_UNRESOLVED":"DO_NOT_COLLAPSE","UNCLASSIFIED":"UNCLASSIFIED"}[resolved]
+ return {"star_class":sc,"tithi_class":tc,"weekday_class":wc,"resolved_class":resolved,"battle_result":result}
+def omen_effective_polarity(is_classically_bad,context):
+ return not is_classically_bad if context in RAHU_REVERSED_OMEN_CONTEXTS else is_classically_bad
+def omen_sequence_action(bad_omen_count):
+ if bad_omen_count<=0:return {"action":"PROCEED","wait_breaths":0}
+ if bad_omen_count==1:return {"action":"WAIT_THEN_PROCEED","wait_breaths":11}
+ if bad_omen_count==2:return {"action":"WAIT_THEN_PROCEED","wait_breaths":16}
+ return {"action":"ABORT_DEPARTURE","wait_breaths":None}
+def yatra_trigger_contract(authority):
+ return {"GARGA":{"trigger":"HOUSE_TO_HOUSE","distance_bow_lengths":None},"BHRIGU":{"trigger":"PROPERTY_BOUNDARY_TO_BOUNDARY","distance_bow_lengths":None},"BHARADVAJA":{"trigger":"BOWSHOT","distance_bow_lengths":1},"VASISTHA":{"trigger":"EXIT_CITY","distance_bow_lengths":None},"SHORT_DISTANCE_10":{"trigger":"DISTANCE_THRESHOLD","distance_bow_lengths":10},"MEDIUM_DISTANCE_200":{"trigger":"DISTANCE_THRESHOLD","distance_bow_lengths":200},"LONG_DISTANCE_500":{"trigger":"DISTANCE_THRESHOLD","distance_bow_lengths":500}}[authority.upper()]
+def max_stay_contract(traveller_class):
+ unit,limit=MAX_STAY[traveller_class.lower()]
+ return {"unit":unit,"limit":limit,"after_limit":"resume journey on an auspicious day"}
+def vehicle_by_direction(direction):return DIRECTION_VEHICLES[direction.lower()]
+def navamsa_sign(longitude):
+ sign=int((longitude%360)//30); nav=int((longitude%30)//(30/9))
+ start=sign if sign%3==0 else ((sign+8)%12 if sign%3==1 else (sign+4)%12)
+ return (start+nav)%12
+def is_vargottama(longitude):return int((longitude%360)//30)==navamsa_sign(longitude)
+def indian_voyage_partial_state(jd,lat,lon):
+ s=state_at(jd,lat,lon); asc=s["ascendant_tropical"]; moon=s["moon"]["longitude"]
+ asi=s["ascendant_whole_sign0"]; an=navamsa_sign(asc); mi=s["moon_tropical_sign0"]; mn=navamsa_sign(moon)
+ water=asi in WATERY_RASHIS or an in WATERY_RASHIS
+ return {"ascendant_sign0":asi,"ascendant_navamsa_sign0":an,"moon_sign0":mi,"moon_navamsa_sign0":mn,"ascendant_vargottama":is_vargottama(asc),"moon_vargottama":is_vargottama(moon),"watery_sign_or_navamsa_rising":water,"boat_rule_partial_candidate":water}
+def indian_yatra_chart_v56(jd,lat,lon):
+ _,ascmc=swe.houses(jd,lat,lon,b"W"); asc=ascmc[0]; asi=int(asc//30)
+ bodies={"Sun":swe.SUN,"Moon":swe.MOON,"Mercury":swe.MERCURY,"Venus":swe.VENUS,"Mars":swe.MARS,"Jupiter":swe.JUPITER,"Saturn":swe.SATURN}
+ pos={n:calc_body(jd,b)["longitude"] for n,b in bodies.items()}; houses={n:((int(x//30)-asi)%12)+1 for n,x in pos.items()}
+ lord_body=RASHI_LORDS[asi]; lord=next(n for n,b in bodies.items() if b==lord_body)
+ benefics=("Jupiter","Venus","Mercury")+(("Moon",) if state_at(jd)["waxing_half"] else ()); malefics=("Sun","Mars","Saturn")
+ bgood={1,4,5,7,9,10}; mgood={3,6,10,11}; veto=[]
+ if houses["Moon"] in {1,6,8,12}:veto.append("MOON_IN_1_6_8_12")
+ if houses["Saturn"]==10:veto.append("SATURN_IN_10")
+ if houses["Venus"]==7:veto.append("VENUS_IN_7")
+ if houses[lord] in {7,12,6,8}:veto.append("ASC_LORD_IN_7_12_6_8")
+ return {"ascendant_sign0":asi,"planet_houses":houses,"ascendant_lord":lord,"benefics_in_kendra_trikona":[p for p in benefics if houses[p] in bgood],"malefics_in_upachaya":[p for p in malefics if houses[p] in mgood],"known_vetoes":veto,"partial_pass":not veto,"unresolved":["sect-specific benefic status","source-specific chart calculation and aspect conditions"]}
+
 if __name__=="__main__":
- start=swe.julday(2026,12,16,0,swe.GREG_CAL); print(json.dumps(audit_window(start,48,39.9042,116.4074,8),ensure_ascii=False,indent=2))
+ start=swe.julday(2026,12,16,0,swe.GREG_CAL)
+ print(json.dumps(audit_window(start,48,39.9042,116.4074,8),ensure_ascii=False,indent=2))

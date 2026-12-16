@@ -394,3 +394,11 @@ A29-EXT-3 extracts travel as distinct event subtypes: departure, return, relocat
 
 
 XVAL-011-A29-EXT-3 register count audit: 32 rule atoms total (Greek 7, Indian 15, Chinese 7, Arabic 3). Metrics JSON corrected to match the rule registry; no research result changed.
+
+
+## XVAL-011-A29-EXT-3-CORR-2｜Indian Yātrā full-chapter expansion
+Supplement report: 研究整理/XVAL-011-A29-EXT-3-CORR-2_印度Yatra全章扩展扫描_chatgpt.md
+Additional rules: 研究整理/xval011_a29_ext3_yatra_expanded_rule_atoms.json
+Source extension: 研究整理/xval011_a29_ext3_yatra_extended_source_registry.json
+Aggregate metrics: 研究整理/xval011_a29_ext3_yatra_expansion_metrics.json
+Engine extended with Ghata 12-state lookups, Rahu 13+1+13 partition, four-path relation matrix, Kula/Akula classifier, Navamsa/Vargottama boat candidate, partial Yatra chart filter, departure-trigger authority variants, stay limits, direction-to-vehicle lookup, omen polarity inversion and 11.108 finite-state delay/abort. Added 29 Indian Yatra rule atoms; aggregate four-tradition registry 61 (Greek 7, Indian 44, Chinese 7, Arabic 3). Regression tests 23 PASS in model Python runtime. Open: Nadi/Pada boundaries, 48-cell direction/Tithi indexing, north/south course, Venus direction, royal yoga full patterns and omen species table. Historical transmission paused; XVAL-015 untouched.

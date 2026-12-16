@@ -1,0 +1,452 @@
+{
+  "schema_version": "XVAL-011-A29-EXT-3-YATRA-EXTENSION-1.0",
+  "node": "XVAL-011-A29-EXT-3-CORR-2",
+  "base_registry_atoms": 32,
+  "added_atoms": 29,
+  "aggregate_atoms": 61,
+  "aggregate_by_tradition": {
+    "Greek": 7,
+    "Indian": 44,
+    "Chinese": 7,
+    "Arabic": 3
+  },
+  "lookup_tables": {
+    "ghata_moon_house_from_birth_rashi": [
+      1,
+      5,
+      9,
+      2,
+      6,
+      10,
+      3,
+      7,
+      4,
+      8,
+      11,
+      12
+    ],
+    "ghata_nakshatra_primary": [
+      "Krittika",
+      "Chitra",
+      "Shatabhisha",
+      "Magha",
+      "Dhanishtha",
+      "Ardra",
+      "Mula",
+      "Rohini",
+      "Purva Bhadrapada",
+      "Magha",
+      "Mula",
+      "Purva Bhadrapada"
+    ],
+    "ghata_nakshatra_alternative": [
+      "Magha",
+      "Hasta",
+      "Swati",
+      "Anuradha",
+      "Mula",
+      "Shravana",
+      "Shatabhisha",
+      "Revati",
+      "Bharani",
+      "Rohini",
+      "Ardra",
+      "Ashlesha"
+    ],
+    "ghata_pada": [
+      1,
+      2,
+      3,
+      3,
+      1,
+      3,
+      2,
+      4,
+      3,
+      4,
+      4,
+      3
+    ],
+    "ghata_tithi_class": [
+      "Nanda",
+      "Purna",
+      "Bhadra",
+      "Bhadra",
+      "Jaya",
+      "Purna",
+      "Rikta",
+      "Nanda",
+      "Jaya",
+      "Rikta",
+      "Jaya",
+      "Purna"
+    ],
+    "ghata_weekday_sunday0": [
+      0,
+      6,
+      1,
+      3,
+      6,
+      6,
+      4,
+      5,
+      5,
+      2,
+      4,
+      5
+    ],
+    "ghata_lagna_sign0": [
+      0,
+      1,
+      3,
+      6,
+      9,
+      11,
+      5,
+      7,
+      8,
+      10,
+      2,
+      4
+    ],
+    "yatra_paths": {
+      "DHARMA": [
+        "Ashwini",
+        "Pushya",
+        "Ashlesha",
+        "Dhanishtha",
+        "Shatabhisha",
+        "Vishakha",
+        "Anuradha"
+      ],
+      "ARTHA": [
+        "Bharani",
+        "Purva Bhadrapada",
+        "Jyeshtha",
+        "Shravana",
+        "Punarvasu",
+        "Magha",
+        "Swati"
+      ],
+      "KAMA": [
+        "Krittika",
+        "Ardra",
+        "Uttara Bhadrapada",
+        "Chitra",
+        "Mula",
+        "Abhijit",
+        "Purva Phalguni"
+      ],
+      "MOKSHA": [
+        "Rohini",
+        "Purva Ashadha",
+        "Mrigashira",
+        "Revati",
+        "Uttara Ashadha",
+        "Uttara Phalguni",
+        "Hasta"
+      ]
+    },
+    "path_compatibility": {
+      "DHARMA": [
+        "ARTHA",
+        "MOKSHA"
+      ],
+      "ARTHA": [
+        "DHARMA",
+        "MOKSHA"
+      ],
+      "KAMA": [
+        "DHARMA",
+        "MOKSHA",
+        "ARTHA"
+      ],
+      "MOKSHA": [
+        "DHARMA"
+      ]
+    },
+    "rahu_partition": {
+      "living_side": 13,
+      "kartari": 1,
+      "dead_side": 13,
+      "grasta_offset_zero_based": 14,
+      "orientation": "Rahu retrograde; 13 stars already passed are living"
+    },
+    "omen_state_machine": {
+      "0": "PROCEED",
+      "1": "WAIT_11_BREATHS",
+      "2": "WAIT_16_BREATHS",
+      "3": "ABORT"
+    },
+    "omen_inversion_contexts": [
+      "river_crossing",
+      "fear",
+      "entering_place",
+      "battle",
+      "search_lost"
+    ]
+  },
+  "rules": [
+    {
+      "id": "IN-MC-11-1-NATAL-PRASHNA",
+      "subtype": "DECISION_METHOD_ROUTER",
+      "source": "Muhurta Chintamani 11.1",
+      "operator": "CONTEXT_ROUTER",
+      "predicate": "Known birth chart -> natal method; unknown -> Prashna/horary and omens",
+      "effect": "SELECT_METHOD",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-12-13-NADI-PADA",
+      "subtype": "DEPARTURE",
+      "source": "11.12-13",
+      "operator": "STAR_SUBDIVISION_FILTER",
+      "predicate": "Certain Nakshatras barred by Nadi fraction or half/Pada boundaries",
+      "effect": "SUB_NAKSHATRA_TIME_FILTER",
+      "status": "FORMULA_PENDING"
+    },
+    {
+      "id": "IN-MC-11-14-15-RAHU-SIDES",
+      "subtype": "DEPARTURE|MILITARY_MARCH",
+      "source": "11.14-15",
+      "operator": "13_PLUS_1_PLUS_13_CYCLIC_PARTITION",
+      "predicate": "13 passed stars living; 13 remaining dead; current Rahu star Kartari; 15th Grasta; Moon attacker, Sun defender",
+      "effect": "SIDE_CLASSIFIER_AND_OUTCOME",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-16-17-KULA-AKULA-WAR",
+      "subtype": "MILITARY_MARCH",
+      "source": "11.16-17",
+      "operator": "THREE_CHANNEL_CLASSIFIER",
+      "predicate": "Akula favours attacker; Kula defender; Kulakula peace; classify star/Tithi/weekday separately",
+      "effect": "BATTLE_OUTCOME",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-18-19-PATHS",
+      "subtype": "DEPARTURE",
+      "source": "11.18-19",
+      "operator": "FOUR_PATH_PARTITION_AND_RELATION",
+      "predicate": "28 stars partition into four paths of seven; Moon path allowed by Sun path matrix",
+      "effect": "FINITE_RELATION_MATRIX",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-20-23-DIRECTION-TITHI-48",
+      "subtype": "DIRECTIONAL_DEPARTURE",
+      "source": "11.20-23",
+      "operator": "48_CELL_MONTH_OFFSET_LOOKUP",
+      "predicate": "48 outcomes across four quarters and 12 Tithi positions; month start shifts (Pausha=1, Magha=2...)",
+      "effect": "DIRECTION_AND_MONTH_OUTCOME",
+      "status": "INDEXING_PENDING"
+    },
+    {
+      "id": "IN-MC-11-30-GHATA-TITHI",
+      "subtype": "PERSONALIZED_DEPARTURE",
+      "source": "11.30",
+      "operator": "NATAL_RASHI_TO_TITHI_CLASS",
+      "predicate": "Birth Rashi maps to Ghata Tithi class",
+      "effect": "PERSONALIZED_VETO",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-31-GHATA-VARA",
+      "subtype": "PERSONALIZED_DEPARTURE",
+      "source": "11.31",
+      "operator": "NATAL_RASHI_TO_WEEKDAY",
+      "predicate": "Birth Rashi maps to Ghata weekday",
+      "effect": "PERSONALIZED_VETO",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-32-GHATA-NAK-ALT",
+      "subtype": "PERSONALIZED_DEPARTURE",
+      "source": "11.32",
+      "operator": "ALTERNATIVE_NATAL_STAR_LOOKUP",
+      "predicate": "Alternative Ghata Nakshatra list; retain as competing authority",
+      "effect": "PARALLEL_AUTHORITY_VETO",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-38-RETROGRADE-ANGLE",
+      "subtype": "DEPARTURE",
+      "source": "11.38",
+      "operator": "GLOBAL_STAR_PLUS_RETROGRADE_FILTER",
+      "predicate": "Anuradha/Hasta/Pushya/Ashwini good all directions; retrograde planet in angle, its varga rising, or its weekday barred",
+      "effect": "GLOBAL_PREFERENCE_AND_VETO",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-39-AYANA-DIRECTION",
+      "subtype": "DIRECTIONAL_DEPARTURE",
+      "source": "11.39",
+      "operator": "COURSE_PAIR_TO_DIRECTION_LOOKUP",
+      "predicate": "Sun/Moon both northward -> north/east; both southward -> west/south; differing courses resolved by day/night",
+      "effect": "ASTRONOMICAL_DIRECTION_FILTER",
+      "status": "ASTRONOMICAL_DEFINITION_PENDING"
+    },
+    {
+      "id": "IN-MC-11-40-42-VENUS-DIRECTION",
+      "subtype": "DIRECTIONAL_DEPARTURE|ROYAL_PROGRESS",
+      "source": "11.40-42",
+      "operator": "PLANET_TO_QUADRANT_AND_VISIBILITY_GATE",
+      "predicate": "Avoid Venus rising quarter; Venus direction/rise/course/star quarter; retrograde/setting/debilitated Venus and blind interval; halt if Venus sets",
+      "effect": "DIRECTIONAL_VETO_AND_ROUTE_HALT",
+      "status": "ASTRONOMICAL_DEFINITION_PENDING"
+    },
+    {
+      "id": "IN-MC-11-46-VOYAGE-WATER",
+      "subtype": "VOYAGE",
+      "source": "11.46",
+      "operator": "NAVAMSA_AND_WATER_SIGN_LOOKUP",
+      "predicate": "Watery Rashi or its Navamsa rising favours boat travel; Vargottama Asc/Moon favours journey",
+      "effect": "VOYAGE_PREFERENCE",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-47-DIRECTION-DOOR",
+      "subtype": "DIRECTIONAL_DEPARTURE",
+      "source": "11.47",
+      "operator": "DIRECTION_TO_RISING_SIGN_LOOKUP",
+      "predicate": "Direction door sign rising good; opposite quarter rising bad",
+      "effect": "DIRECTIONAL_CHART_FILTER",
+      "status": "MAPPING_PENDING"
+    },
+    {
+      "id": "IN-MC-11-49-51-DIRECTION-LORDS",
+      "subtype": "DIRECTIONAL_DEPARTURE|ROYAL_PROGRESS",
+      "source": "11.49-51",
+      "operator": "EIGHT_DIRECTION_LORD_AND_LALATI_LOOKUP",
+      "predicate": "Eight directional lords and Lālāṭī planetary-house patterns",
+      "effect": "DIRECTIONAL_PLANETARY_GATE",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-52-53-STAR-SEQUENCE",
+      "subtype": "ROUTE_STAGING|MILITARY_MARCH",
+      "source": "11.52-53",
+      "operator": "ORDERED_STAR_STATE_MACHINE",
+      "predicate": "Star triplets specify departure, halt and continuation; one pattern requires overnight border halt",
+      "effect": "ROUTE_SEQUENCE_PREFERENCE",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-56-CHART-FILTER",
+      "subtype": "DEPARTURE",
+      "source": "11.56",
+      "operator": "HOUSE_SET_FILTER",
+      "predicate": "Benefics in angles/trines; malefics in 3/11/6/10; Moon not 1/12/6/8; Saturn not10; Venus not7; Asc lord not7/12/6/8",
+      "effect": "CHART_WIDE_FILTER",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-57-ROLE-ROUTER",
+      "subtype": "METHOD_SELECTION",
+      "source": "11.57",
+      "operator": "ROLE_TO_RULE_FAMILY_ROUTER",
+      "predicate": "Kings by royal yogas; Brahmins by stars; thieves by omens; others by Muhurta",
+      "effect": "SELECT_RULE_FAMILY",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-58-78-ROYAL-YOGAS",
+      "subtype": "ROYAL_PROGRESS|MILITARY_MARCH",
+      "source": "11.58-78",
+      "operator": "ROYAL_CHART_PATTERN_LIBRARY",
+      "predicate": "21 verses of planetary-house victory combinations",
+      "effect": "ROLE_SPECIFIC_PATTERN_MATCH",
+      "status": "PATTERNS_NOT_FULLY_ATOMIZED"
+    },
+    {
+      "id": "IN-MC-11-79-WEATHER-CEREMONY",
+      "subtype": "DEPARTURE",
+      "source": "11.79",
+      "operator": "PRECONDITION_AND_COOLDOWN",
+      "predicate": "Ceremonies must finish; seven-night cooldown after untimely lightning/thunder/rain/snow",
+      "effect": "HARD_VETO_AND_COOLDOWN",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-82-ENTRY-DEPARTURE-NINTH",
+      "subtype": "ENTRY_AND_REDEPARTURE",
+      "source": "11.82",
+      "operator": "EVENT_SEQUENCE_RELATIVE_NINTH",
+      "predicate": "Ninth Tithi/Nakshatra/weekday relation to prior entry/departure is avoided",
+      "effect": "SEQUENCE_DEPENDENT_VETO",
+      "status": "FORMULA_PENDING"
+    },
+    {
+      "id": "IN-MC-11-84-89-PREPARATION",
+      "subtype": "DEPARTURE_PROCEDURE",
+      "source": "11.84-89",
+      "operator": "PROCEDURAL_SEQUENCE",
+      "predicate": "Food/offerings, first right foot, 32 steps, vehicle and direction rituals",
+      "effect": "PROCEDURAL_CONDITION",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-90-VEHICLE",
+      "subtype": "ROYAL_PROGRESS",
+      "source": "11.90",
+      "operator": "DIRECTION_TO_VEHICLE_LOOKUP",
+      "predicate": "East elephant; south chariot; west horse; north human-borne",
+      "effect": "LOGISTICS_LOOKUP",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-93-94-DEPARTURE-TRIGGER",
+      "subtype": "EVENT_ONTOLOGY",
+      "source": "11.93-94",
+      "operator": "AUTHORITY_SPECIFIC_DISTANCE_THRESHOLD",
+      "predicate": "Garga house-to-house; Bhrigu boundary-to-boundary; Bharadvaja bowshot; Vasistha exit-city; other authorities 500/200/10 bow-lengths",
+      "effect": "DEFINE_EVENT_START",
+      "status": "THRESHOLDS_CONFLICT"
+    },
+    {
+      "id": "IN-MC-11-95-STAY-LIMIT",
+      "subtype": "JOURNEY_DURATION",
+      "source": "11.95",
+      "operator": "ROLE_TO_MAXIMUM_STAY",
+      "predicate": "King 10 days; vassal 7 nights; others 5 nights",
+      "effect": "STAY_LIMIT_AND_RESCHEDULE",
+      "status": "TEXT_EXTRACTED"
+    },
+    {
+      "id": "IN-MC-11-100-103-OMEN-TAXONOMY",
+      "subtype": "DEPARTURE_OMENS",
+      "source": "11.100-103",
+      "operator": "FINITE_OMEN_CLASSIFIER",
+      "predicate": "Auspicious/inauspicious people, animals, objects, sounds and events",
+      "effect": "OMEN_PREFERENCE_OR_VETO",
+      "status": "TAXONOMY_TO_BE_STRUCTURED"
+    },
+    {
+      "id": "IN-MC-11-104-OMEN-INVERSION",
+      "subtype": "RIVER_CROSSING|FEAR|ENTRY|BATTLE|LOST_SEARCH|MEETING_KING",
+      "source": "11.104",
+      "operator": "CONTEXTUAL_POLARITY_INVERSION",
+      "predicate": "Reverse journey omen polarity for river crossing/fear/entry/battle/lost search; meeting king retains normal polarity",
+      "effect": "CONTEXTUAL_OMEN_REMAP",
+      "status": "PARTIAL_COMPUTABLE"
+    },
+    {
+      "id": "IN-MC-11-105-107-DIRECTIONAL-OMEN",
+      "subtype": "DEPARTURE_OMENS",
+      "source": "11.105-107",
+      "operator": "SIDE_AND_DIRECTION_OMEN_LOOKUP",
+      "predicate": "Animal species, left/right side, crossing direction and parity determine omen",
+      "effect": "DIRECTIONAL_OMEN_FILTER",
+      "status": "SPECIES_TABLE_OPEN"
+    },
+    {
+      "id": "IN-MC-11-108-OMEN-AUTOMATON",
+      "subtype": "DEPARTURE_OMENS",
+      "source": "11.108",
+      "operator": "FINITE_STATE_MACHINE",
+      "predicate": "First bad omen wait 11 breaths; second wait 16; third abort",
+      "effect": "STATEFUL_DELAY_OR_ABORT",
+      "status": "PARTIAL_COMPUTABLE"
+    }
+  ]
+}

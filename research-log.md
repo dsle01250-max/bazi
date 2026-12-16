@@ -1901,3 +1901,6 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 
 
 [ChatGPT XVAL-011-A29-EXT-3-CORR-1 / 2026-12-16] 规则原子登记数量复核：实际JSON共32条，分布Greek 7、Indian 15、Chinese 7、Arabic 3。指标JSON同步修正；规则内容与研究结论不变。
+
+
+[ChatGPT XVAL-011-A29-EXT-3-CORR-2 / 2026-12-16] 回读《Muhūrta Cintāmaṇi》第11章全112偈，扩展此前首批旅行规则：新增29条印度Yātrā规则原子，含出生盘/Prashna路由、Ghata完整12态表、Rahu 13+1+13、Kula/Akula战争分类、四路径关系矩阵、48格方向Tithi表、船行水象/Navamsa、旅行盘、皇家胜利模式、出行定义阈值、驻留期限和征兆反转/11与16呼吸状态机。四传统规则总数61（Greek7/Indian44/Chinese7/Arabic3）。新增可执行算子与10项测试，累计23项PASS。GitHub Actions尚未返回运行记录，NOT_RUN。尚待Nadi/Pada边界、48格顺序、日月北南行定义、Venus方位、皇家瑜伽和完整征兆表。历史传承暂停，XVAL-015未触碰。

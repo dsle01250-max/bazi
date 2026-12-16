@@ -59,4 +59,69 @@ class TestA29Ext3Engine(unittest.TestCase):
   names={x["name"] for x in roots}
   for n in ("TITHI_12","KARANA_6","NAKSHATRA_27","SUN_NAKSHATRA_27","YOGA_27","PICATRIX_EQUAL_Q28","ASC_WHOLE_SIGN","LOCAL_SUNRISE","CHINESE_BEIJING_MIDNIGHT"):
    self.assertIn(n,names)
+
+
+class TestYatraExtendedOperators(unittest.TestCase):
+ def test_ghata_profile_is_12_state_lookup(self):
+  self.assertEqual(len(e.GHATA_MOON_HOUSE_BY_BIRTH_RASHI),12)
+  p=e.ghata_profile(0)
+  self.assertEqual(p["ghata_moon_house_from_birth"],1)
+  self.assertEqual(p["ghata_nakshatra_primary"],"Krittika")
+  self.assertEqual(p["ghata_nakshatra_alternative"],"Magha")
+  self.assertEqual(p["ghata_nakshatra_pada"],1)
+  self.assertEqual(e.ghata_profile(11)["ghata_lagna_sign0"],4)
+ def test_rahu_13_13_living_dead_partition(self):
+  self.assertEqual(e.rahu_star_side(10,10),"KARTARI")
+  self.assertEqual(e.rahu_star_side(10,11),"LIVING")
+  self.assertEqual(e.rahu_star_side(10,23),"LIVING")
+  self.assertEqual(e.rahu_star_side(10,24),"GRASTA")
+  self.assertEqual(e.rahu_star_side(10,25),"DEAD")
+  self.assertEqual(e.rahu_sun_moon_outcome(10,25,11)["outcome"],"FAVOURABLE_SUN_DEAD_MOON_LIVING")
+  self.assertEqual(e.rahu_sun_moon_outcome(10,11,25)["outcome"],"UNFAVOURABLE_REVERSED")
+ def test_four_purushartha_path_relation(self):
+  self.assertEqual(e.nakshatra_path("Ashwini"),"DHARMA")
+  self.assertEqual(e.nakshatra_path("Bharani"),"ARTHA")
+  self.assertTrue(e.yatra_path_compatibility("Ashwini","Bharani")["allowed"])
+  self.assertFalse(e.yatra_path_compatibility("Rohini","Bharani")["allowed"])
+ def test_kula_akula_battle_partition(self):
+  a=e.kula_akula_profile("Swati",1,0)
+  self.assertEqual(a["resolved_class"],"AKULA"); self.assertEqual(a["battle_result"],"ATTACKER_FAVOURED")
+  k=e.kula_akula_profile("Ashwini",12,5)
+  self.assertEqual(k["resolved_class"],"KULA"); self.assertEqual(k["battle_result"],"DEFENDER_FAVOURED")
+  m=e.kula_akula_profile("Mula",10,3)
+  self.assertEqual(m["resolved_class"],"KULAKULA"); self.assertEqual(m["battle_result"],"PEACE_OR_COMPACT")
+ def test_omen_polarity_reverses_by_context(self):
+  self.assertTrue(e.omen_effective_polarity(True,"departure"))
+  self.assertFalse(e.omen_effective_polarity(True,"river_crossing"))
+  self.assertTrue(e.omen_effective_polarity(False,"battle"))
+  self.assertTrue(e.omen_effective_polarity(True,"meeting_king"))
+ def test_omen_sequence_finite_state_machine(self):
+  self.assertEqual(e.omen_sequence_action(0),{"action":"PROCEED","wait_breaths":0})
+  self.assertEqual(e.omen_sequence_action(1)["wait_breaths"],11)
+  self.assertEqual(e.omen_sequence_action(2)["wait_breaths"],16)
+  self.assertEqual(e.omen_sequence_action(3)["action"],"ABORT_DEPARTURE")
+ def test_departure_trigger_authority_variants(self):
+  self.assertEqual(e.yatra_trigger_contract("Garga")["trigger"],"HOUSE_TO_HOUSE")
+  self.assertEqual(e.yatra_trigger_contract("Bhrigu")["trigger"],"PROPERTY_BOUNDARY_TO_BOUNDARY")
+  self.assertEqual(e.yatra_trigger_contract("Vasistha")["trigger"],"EXIT_CITY")
+  self.assertEqual(e.yatra_trigger_contract("SHORT_DISTANCE_10")["distance_bow_lengths"],10)
+ def test_stay_limit_and_vehicle_direction(self):
+  self.assertEqual(e.max_stay_contract("king")["limit"],10)
+  self.assertEqual(e.max_stay_contract("vassal")["limit"],7)
+  self.assertEqual(e.max_stay_contract("other")["limit"],5)
+  self.assertEqual(e.vehicle_by_direction("east"),"elephant")
+  self.assertEqual(e.vehicle_by_direction("west"),"horse")
+ def test_navamsa_and_vargottama(self):
+  self.assertEqual(e.navamsa_sign(0.0),0); self.assertTrue(e.is_vargottama(0.0))
+  self.assertEqual(e.navamsa_sign(3.34),1); self.assertFalse(e.is_vargottama(3.34))
+  self.assertEqual(e.navamsa_sign(30.0),9)
+ def test_voyage_rule_and_chart_rule_return_typed_states(self):
+  start=e.swe.julday(2026,12,16,0,e.swe.GREG_CAL)
+  v=e.indian_voyage_partial_state(start,39.9042,116.4074)
+  self.assertIn("boat_rule_partial_candidate",v)
+  c=e.indian_yatra_chart_v56(start,39.9042,116.4074)
+  self.assertEqual(set(c["planet_houses"]),{"Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn"})
+  self.assertTrue(all(1<=h<=12 for h in c["planet_houses"].values()))
+  self.assertIn("partial_pass",c)
+
 if __name__=="__main__": unittest.main()

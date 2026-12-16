@@ -1,0 +1,48 @@
+{
+  "node": "XVAL-011-A29-EXT-3-CORR-2",
+  "base_rule_atoms": 32,
+  "added_rule_atoms": 29,
+  "aggregate_rule_atoms": 61,
+  "aggregate_by_tradition": {
+    "Greek": 7,
+    "Indian": 44,
+    "Chinese": 7,
+    "Arabic": 3
+  },
+  "indian_yatra": {
+    "chapter_verses": 112,
+    "ghata_states": 12,
+    "rahu_partition": "13+1+13",
+    "path_groups": 4,
+    "stars_per_path": 7,
+    "directional_tithi_cells": 48,
+    "royal_yoga_verses": 21,
+    "departure_trigger_authorities": 4,
+    "distance_thresholds_bow_lengths": [
+      500,
+      200,
+      10
+    ],
+    "omen_states": 4,
+    "omen_wait_breaths": [
+      11,
+      16
+    ],
+    "contextual_polarity_inversion_contexts": 5
+  },
+  "validation": {
+    "model_python_regression_tests": 23,
+    "status": "PASS",
+    "github_actions": "NOT_RUN"
+  },
+  "open_items": [
+    "Nadi/Pada boundaries",
+    "48-cell table indexing",
+    "Sun/Moon north-south course definition",
+    "Venus direction and blind interval",
+    "door-sign mapping",
+    "Lālāṭī complete table",
+    "21 royal yoga patterns",
+    "full omen species and direction table"
+  ]
+}
