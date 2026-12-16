@@ -1,0 +1,13 @@
+edge,typed_input,output,normal_form,domain,image,fiber,note
+A23-01,i:C60,(b:C12,p:C5_stem),CRT i -> (i mod12,i mod5),60,60,1,group isomorphism
+A23-02,(b:C12,p:C5_stem),N_nat:C5,p+beta(b) mod5,60,60,1,branch-conditioned set shear
+A23-03,r:C15_pair_slot,e49:C5_element,2*r+2*(r mod3) mod5,15,5,3,3x5 transversal; not a group homomorphism
+A23-04,(b:C12,e49:C5),i:C60,CRT inverse after subtracting beta(b),60,60,1,branch plus natural element recovers pillar
+A23-05,(C5_stem)^2,(C5_stem)^2,A=[[1,1],[1,-1]] mod5,25,25,1,invertible; order8
+A23-06,(C12_branch)^2,(C12_branch)^2,A mod12,144,72,2,kernel diagonal (6,6)
+A23-07,(C60_year,C60_day),A60_pair,(Y+D,Y-D) mod60,3600,1800,2,kernel diagonal half-cycle (30,30)
+A23-08,A60_pair,A60_pair + eta(Y):C2,eta(Y)=floor(Y/30),3600,3600,1,minimum one-bit selector
+A23-09,(C15_pair_slot)^2,(C15_pair_slot)^2,A mod15,225,225,1,automorphism order8
+A23-10,(C15_pair_slot)^2,(C5_49_element)^2,e49 x e49 after A,225,100,not_applicable,A-equivariance fails on 125/225 states
+A23-11,C5_source,C5_natural,phi=[2,4,3,0,1],5,5,1,bijection; not affine in standard Z5 labels
+A23-12,(C5_source)^2,(C5_source)^2,phi^-1 A phi,25,25,1,typed conjugate retains order8

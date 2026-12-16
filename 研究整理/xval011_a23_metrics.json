@@ -1,0 +1,257 @@
+{
+  "node": "XVAL-011-A23",
+  "status": "PASS",
+  "protocol": "MFP-v1.0",
+  "scope": "finite typed algebra and exact enumerations; no ephemeris, semantic search, or historical-transmission claim",
+  "typed_coordinates": {
+    "C5_stem": "sexagenary pillar index mod5",
+    "C5_Nayin_natural": "natural element index [金,土,水,木,火]",
+    "C5_Nayin_source": "raw source labels 1..5; not assumed to carry standard Z5 addition",
+    "C5_49_natural": "same five-element order as natural NaYin, generated from the 15-pair transversal",
+    "C15_49_pair_slot": "r=(floor(i/2) mod15); distinct from the C5 element code"
+  },
+  "C60_CRT": {
+    "checks": 60,
+    "addition_checks": 3600,
+    "map": "i -> (i mod12, i mod5)",
+    "inverse": "i=b+12*(3*(p-b) mod5) mod60",
+    "group_isomorphism": true
+  },
+  "49_NaYin_bridge": {
+    "element_formula": "e49(r)=(2*r+2*(r mod3)) mod5",
+    "3x5_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        0,
+        1,
+        2
+      ]
+    ],
+    "beta_by_branch": [
+      0,
+      4,
+      2,
+      1,
+      4,
+      3,
+      0,
+      4,
+      2,
+      1,
+      4,
+      3
+    ],
+    "beta_period": 6,
+    "branch_split": "c=floor((b mod6)/2), epsilon=b mod2",
+    "pair_slot_phase": "k=(p-2*c-epsilon) mod5",
+    "pair_slot": "r=c+3*k mod15",
+    "identity": "e49(r)=k+4*c=p+beta(b)=N_natural(i)",
+    "pillar_checks": 60,
+    "pair_slot_fiber_from_C60": 4,
+    "element_fiber_from_C15": 3,
+    "branch_plus_element_is_bijective": true,
+    "t_plus_30_invariance_checks": 30,
+    "e49_C15_to_C5_homomorphic_addition_pairs": 150,
+    "e49_C15_to_C5_total_addition_pairs": 225,
+    "e49_is_group_homomorphism": false
+  },
+  "source_recode": {
+    "source_to_natural_zero_based": [
+      2,
+      4,
+      3,
+      0,
+      1
+    ],
+    "permutation_cycle_type": [
+      2,
+      3
+    ],
+    "permutation_order": 6,
+    "affine_Z5_matches": [],
+    "nearest_affine_hamming_distance": 2,
+    "nearest_affine_maps": [
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "interpretation": "non-affine under standard arithmetic on both labels; still a bijection and can transport a different group law"
+  },
+  "permutation_groups": {
+    "natural_branch_translation_group": "C5",
+    "natural_branch_translation_order": 5,
+    "type_correct_source_conjugate_group": "C5",
+    "type_correct_source_group_order": 5,
+    "untyped_arrow_closure": "S5",
+    "untyped_arrow_closure_order": 120,
+    "distinct_untyped_arrow_pairs_generating_S5": 10,
+    "Five_Tiger_Rat_affine_group": "AGL(1,5)",
+    "Five_Tiger_Rat_group_order": 20
+  },
+  "A15_matrix_lift": {
+    "matrix": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "determinant": -2,
+    "C12_branch": {
+      "domain": 144,
+      "image": 72,
+      "fiber": 2,
+      "kernel": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    "C5_stem": {
+      "domain": 25,
+      "image": 25,
+      "fiber": 1,
+      "order": 8,
+      "orbit_histogram": {
+        "1": 1,
+        "8": 3
+      }
+    },
+    "C60_pair": {
+      "domain": 3600,
+      "image": 1800,
+      "fiber": 2,
+      "kernel": [
+        [
+          0,
+          0
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "iterate_images_A1_to_A8": [
+        1800,
+        900,
+        450,
+        225,
+        225,
+        225,
+        225,
+        225
+      ],
+      "A4_idempotent": false,
+      "A8_matrix": [
+        [
+          16,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "A8_idempotent": true,
+      "stable_image": 225,
+      "stable_cycle_histogram": {
+        "1": 1,
+        "4": 2,
+        "8": 27
+      },
+      "stable_period": 8,
+      "affine_lift_fixed_point": [
+        55,
+        58
+      ]
+    },
+    "CRT_primary": {
+      "C3": "invertible, order4",
+      "C4": "nilpotent, index4",
+      "C5": "invertible, order8",
+      "stable_projector": "A^8; identity on C3xC5 and zero on C4"
+    }
+  },
+  "C15_pair_slot_matrix": {
+    "A_bijection": true,
+    "A_order": 8,
+    "states": 225,
+    "e49_A_equivariant_states": 100,
+    "non_equivariant_states": 125,
+    "non_equivariance_rate": 0.5555555555555556,
+    "defect_vector_histogram": {
+      "(0, 0)": 100,
+      "(0, 1)": 50,
+      "(4, 0)": 50,
+      "(4, 1)": 25
+    }
+  },
+  "joint_observability": {
+    "C60_pair_domain": 3600,
+    "A_output_image": 1800,
+    "fiber": 2,
+    "kernel_shift": [
+      30,
+      30
+    ],
+    "minimum_extra_information_bits": 1,
+    "restorers": [
+      "eta(Y)=floor(Y/30)",
+      "eta(D)=floor(D/30)",
+      "Y_branch:C12",
+      "D_branch:C12"
+    ],
+    "non_restorers": [
+      "Y/D stems",
+      "C5_stem phases",
+      "N_Y/N_D",
+      "N_M/N_H",
+      "source NaYin labels",
+      "49 pair slots",
+      "49 natural element codes"
+    ],
+    "antipodal_invariance_checks": 3600,
+    "four_pillar_month_hour_invariance_checks": 518400,
+    "full_product_domain": 1036800,
+    "full_product_image_without_selector": 518400,
+    "full_product_image_with_selector": 1036800,
+    "eta_is_group_homomorphism": false
+  },
+  "evidence": {
+    "finite_algebra": "PASS",
+    "enumeration": "PASS",
+    "ephemeris": "NOT_RUN",
+    "semantic_search": "NOT_RUN",
+    "historical_transmission": "NOT_TESTED_BY_DESIGN",
+    "XVAL_015": "UNTOUCHED",
+    "remote_CI": "NOT_RUN"
+  }
+}
