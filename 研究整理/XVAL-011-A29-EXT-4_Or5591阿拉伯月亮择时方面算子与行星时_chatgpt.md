@@ -57,3 +57,11 @@ QDL目录将其定义为：按七曜各自的日间时段分配活动，并同�
 ## 7. 规则原子与下一步
 新增两个阿拉伯规则原子：行星时×活动×月亮状态；月亮方面×伴随行星×事件类型。四传统规则原子现为65：Greek7 / Indian46 / Chinese7 / Arabic5。
 下一步先逐页转录ff.21v–23r所有伴随行星标题与五方面输出，再将ff.20r–20v七曜时表拆成离散映射，最后回到ff.3r–18r恢复28宿边界与行动矩阵。只有原始输入完成后，才做与希腊、印度、中国规则的盲同构比较。
+
+
+## A29-EXT-4 GitHub Actions acceptance｜2026-12-16
+- Run ID: 49780197010
+- Commit tested: 4ef1a827eb855dd4398ecba7e1ae2a1f95ecce9d
+- Result: SUCCESS
+- Combined regression suite: 33/33 PASS (29 ephemeris/Yatra + 4 Arabic aspect-operator tests)
+- Aspect audit verified 5 aspect classes, 8 oriented roots, and orb sensitivity boundaries on a 3,600-state circle grid.

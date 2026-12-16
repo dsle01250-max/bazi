@@ -429,3 +429,7 @@ Report: 研究整理/XVAL-011-A29-EXT-4_Or5591阿拉伯月亮择时方面算子�
 New rules: AR-OR5591-20R-20V-PLANETARY-HOURS; AR-OR5591-21V-23R-ITTISAL
 Arabic sources split into distinct codex units: ff.3r-18r lunar mansions; ff.20r-20v planetary hours + Moon conditions; ff.21v-23r lunar applications/aspects; ff.23v-50r separate planetary indications text.
 Five aspect classes map to eight oriented angular roots: conjunction 0; sextile ±60; square ±90; trine ±120; opposition 180. Orb/applying-separating remain unspecified. Exact full-circle audit uses 3600 tenth-degree states; 4 new regression tests pending GitHub Actions. Four-tradition total 65 atoms: Greek7/Indian46/Chinese7/Arabic5. Historical transmission paused; XVAL-015 untouched.
+
+
+## XVAL-011-A29-EXT-4 CI PASS｜2026-12-16
+GitHub Actions run 49780197010 tested commit 4ef1a827eb855dd4398ecba7e1ae2a1f95ecce9d. Result SUCCESS; combined 33/33 regression tests PASS (29 Yatra/ephemeris + 4 Arabic aspect-operator tests). Arabic aspect audit verified 5 classes, 8 oriented roots, and orb sensitivity on a 3,600-state circle. Source-specific orb and applying/separating semantics remain OPEN. Historical transmission paused; XVAL-015 untouched.
