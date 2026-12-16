@@ -1,0 +1,452 @@
+{
+  "node": "XVAL-011-A15",
+  "status": "PASS",
+  "protocol": "MFP-v1.0",
+  "method": "term-blind mathematical/data-structure analysis; no new semantic search",
+  "month_hour_affine_map": {
+    "map": "Phi(M,H)=(M+H+2,M+1-H) mod12",
+    "unique_fixed_point": [
+      7,
+      10
+    ],
+    "linear_part": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "centered_form": "Phi(x)-p=A(x-p), p=(7,10)",
+    "determinant_mod12": 10,
+    "smith_normal_form_over_Z": [
+      1,
+      2
+    ],
+    "A_squared": "2I mod12",
+    "A_fourth": "4I mod12",
+    "iterate_image_fiber": [
+      {
+        "n": 1,
+        "image_size": 72,
+        "fiber_size": 2
+      },
+      {
+        "n": 2,
+        "image_size": 36,
+        "fiber_size": 4
+      },
+      {
+        "n": 3,
+        "image_size": 18,
+        "fiber_size": 8
+      },
+      {
+        "n": 4,
+        "image_size": 9,
+        "fiber_size": 16
+      },
+      {
+        "n": 5,
+        "image_size": 9,
+        "fiber_size": 16
+      },
+      {
+        "n": 6,
+        "image_size": 9,
+        "fiber_size": 16
+      },
+      {
+        "n": 7,
+        "image_size": 9,
+        "fiber_size": 16
+      },
+      {
+        "n": 8,
+        "image_size": 9,
+        "fiber_size": 16
+      }
+    ],
+    "phi2_identity_tests": 144,
+    "phi4_identity_tests": 144,
+    "phi4_idempotence_tests": 144,
+    "phi4_projector": "p+4(x-p), image p+(4Z12)^2, 9 states",
+    "centered_linearization_tests": 144,
+    "kernel_shifts": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        6
+      ]
+    ]
+  },
+  "crt_primary_decomposition": {
+    "Z12": "Z3 x Z4",
+    "crt_bijection_states": 12,
+    "A_mod3_order": 4,
+    "A_mod3_square": "-I",
+    "A_mod3_fourth": "I",
+    "A_mod3_orbits": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "A_mod4_nilpotency_index": 4,
+    "A_mod4_image_sizes": [
+      8,
+      4,
+      2,
+      1
+    ],
+    "A_mod4_fourth": "zero matrix"
+  },
+  "scalar_doubling_family": {
+    "Q": "Q(x)=2x mod12",
+    "calendar_start": "S(x)=2x+8=4+2(x-4) mod12",
+    "fixed_points": {
+      "Q": [
+        0
+      ],
+      "S": [
+        4
+      ]
+    },
+    "kernel_shifts": {
+      "Q": [
+        0,
+        6
+      ],
+      "S": [
+        0,
+        6
+      ]
+    },
+    "image_sizes": {
+      "doubling": {
+        "fixed_points": [
+          0
+        ],
+        "image_sizes": [
+          6,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "calendar_start": {
+        "fixed_points": [
+          4
+        ],
+        "image_sizes": [
+          6,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "Phi_squared": "coordinatewise Q centered at p; S is translate-conjugate to Q; YEL+BLK=Q(B)"
+  },
+  "five_phase_affine_family": {
+    "operator": "F_b(p)=2p+b mod5",
+    "orders": {
+      "0": 4,
+      "1": 4,
+      "2": 4,
+      "3": 4,
+      "4": 4
+    },
+    "cycle_type": "one fixed point plus one 4-cycle",
+    "fixed_points": {
+      "0": [
+        0
+      ],
+      "1": [
+        2
+      ],
+      "2": [
+        4
+      ],
+      "3": [
+        1
+      ],
+      "4": [
+        3
+      ]
+    },
+    "generated_group": "AGL(1,5)",
+    "group_order": 20,
+    "commutator_subgroup_order": 5,
+    "commutator": "[F_b,F_c]=translation by c-b mod5",
+    "commutator_tests": 25,
+    "distinct_noncommuting_pairs": 10,
+    "multiplier_control_group_sizes": {
+      "1": 5,
+      "2": 20,
+      "3": 20,
+      "4": 10
+    }
+  },
+  "nayin_3x5_transversal": {
+    "source_pair_codes_first15": [
+      4,
+      2,
+      3,
+      5,
+      4,
+      2,
+      1,
+      5,
+      4,
+      3,
+      1,
+      5,
+      2,
+      3,
+      1
+    ],
+    "natural_sequence": [
+      0,
+      4,
+      3,
+      1,
+      0,
+      4,
+      2,
+      1,
+      0,
+      3,
+      2,
+      1,
+      4,
+      3,
+      2
+    ],
+    "minimal_period": 15,
+    "each_natural_element_frequency": 3,
+    "latin_rectangle_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        0,
+        1,
+        2
+      ]
+    ],
+    "formula": "r=c+3k; e(r)=k+4c mod5=(2r+2(r mod3)) mod5",
+    "formula_tests": 15,
+    "branch_maps_natural": {
+      "0": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "1": [
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "3": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "4": [
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      "5": [
+        3,
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "branch_offsets_beta": {
+      "0": 0,
+      "1": 4,
+      "2": 2,
+      "3": 1,
+      "4": 4,
+      "5": 3
+    },
+    "branch_coset_rows": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 2
+    },
+    "opposite_branch_tests": 30,
+    "label_sensitivity": {
+      "source_numeric_code_group_order": 120,
+      "natural_49_order_group_order": 5,
+      "source_map_pairs_generating_S5": 10,
+      "interpretation": "A13 non-affinity/S5 is source-label dependent; in [金,土,水,木,火] order the maps are translations generating C5"
+    }
+  },
+  "five_tiger_rat_nayin_composition": {
+    "derived_cycle_index": "t'=(b+12p) mod60",
+    "derived_pair_index": "r'=(floor(b/2)+6p) mod15",
+    "natural_nayin": "2p+beta_prime(b) mod5",
+    "beta_prime_formula": "beta_prime(b)=b+beta_(b mod6) mod5",
+    "beta_prime_period30": [
+      0,
+      0,
+      4,
+      4,
+      3,
+      3,
+      1,
+      1,
+      0,
+      0,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      4,
+      4,
+      3,
+      3,
+      2,
+      2
+    ],
+    "beta_prime_minimal_period": 30,
+    "beta_prime_frequency": {
+      "0": 6,
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 6
+    },
+    "link_tests": 60,
+    "full_four_pillar_states": 518400,
+    "month_lift_tests": 518400,
+    "hour_lift_tests": 518400,
+    "four_candidate_decodes": 2073600
+  },
+  "negative_controls": {
+    "month_hour_kernel_exact": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "single_axis_shift_not_in_kernel": true,
+    "scalar_kernel_exact": [
+      0,
+      6
+    ],
+    "output_label_recode_changes_affine_and_group_classification": true,
+    "multiplier_controls": {
+      "1": 5,
+      "2": 20,
+      "3": 20,
+      "4": 10
+    }
+  },
+  "caveats": [
+    "The 518400 four-pillar states enforce Five Tiger/Five Rat consistency but not actual calendar-date compatibility.",
+    "M and H are residues in Z12; month ordinal 1..12 is one complete residue system, H=0..11.",
+    "The NaYin 3x5 representation uses the independent 49-number arithmetic order [金,土,水,木,火]; the source Huang/Hei numeral order [水1,火2,木3,金4,土5] is a different output coding.",
+    "A13 non-affinity is valid in source numeric labels but not invariant under output relabeling; canonical 49-number order makes branch maps translations.",
+    "Permutation-group closure across differently coded input/output sets is coordinate-sensitive, not a label-free invariant.",
+    "No historical transmission, concealment, celestial referent, or original NaYin source pillar is established.",
+    "XVAL-015 remains independent."
+  ]
+}

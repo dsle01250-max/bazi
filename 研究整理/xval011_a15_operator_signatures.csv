@@ -1,0 +1,12 @@
+edge_id,operator,input,output,normalized_form,domain_size,kernel_or_fiber,image_or_group,period_or_order,label_status
+A15-01,month-hour Mingong/Ziwei,Phi(M,H),(G,A),fixed point p=(7,10),144,2,72,A^2=2I; A^4=4I,coordinate-normalized
+A15-02,month-hour second iterate,Phi^2(x),centered pair,p+2(x-p),144,4,36,scalar doubling in two coordinates,affine-conjugate
+A15-03,month-hour fourth iterate,Phi^4(x),projected pair,p+4(x-p),144,16,9,idempotent,affine-conjugate
+A15-04,calendar twelve-god start,S(x),start branch,2x+8=4+2(x-4),12,2,6 then 3,2-primary collapse; Z3 order2,coordinate-normalized
+A15-05,natal yellow-black pair sum,(YEL,BLK),P+K,2B mod12,12,2,6,2-primary collapse; Z3 order2,source formula coding
+A15-06,Five Tiger/Five Rat phase,F_b(p),derived stem phase,2p+b mod5,5,1,5,each map order4; AGL(1,5) order20,natural phase coordinate
+A15-07,NaYin 15-pair sequence,r,element index,e(r),2r+2(r mod3) mod5,15,3 per element,5 values; 3 cosets,period15,natural 49-number order
+A15-08,branch-conditioned NaYin,phase p,NaYin natural index,p+beta_(b mod6) mod5,5,1,5,translation C5,natural 49-number order
+A15-09,year-to-month NaYin,year phase p,month NaYin natural index,2p+betaPrime(b) mod5,5,1,5,order4 per map,natural 49-number order
+A15-10,day-to-hour NaYin,day phase p,hour NaYin natural index,2p+betaPrime(h) mod5,5,1,5,order4 per map,natural 49-number order
+A15-11,source-code NaYin permutation,phase p,source N code,source label permutation,5,1,5,S5 closure is coordinate-sensitive,source numeric code

@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A14
-Current status: SHARED_Z2_ANTIPODAL_QUOTIENT_CONFIRMED; YEAR_HALF_CYCLE_PAIR_LIFT_CONFIRMED; FOUR_PILLAR_NAYIN_SOURCE_UNIDENTIFIABLE_BY_ALGEBRA; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
+Current node: XVAL-011-A15
+Current status: Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; NAYIN_Z3X5_TRANSVERSAL_CONFIRMED; FIVE_PILLAR_PHASE_CHAIN_AFFINE_AFTER_CANONICAL_RECODE; A13_LABEL_DEPENDENCE_CORRECTED; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -63,6 +63,17 @@ Current status: SHARED_Z2_ANTIPODAL_QUOTIENT_CONFIRMED; YEAR_HALF_CYCLE_PAIR_LIF
 - 这把A13的月时二重覆盖与黄黑年柱半周等变联系为同一Z₂核/群作用模式；是数学结构同构，不是历史传承证明。
 - A14脚本/指标/边表：实验/xval011_a14_antipodal_z2_quotient.py；研究整理/xval011_a14_metrics.json；研究整理/xval011_a14_z2_antipodal_edges.csv。无新语义检索，XVAL-015未触碰。
 
+- MFP-v1.0 数学指纹规程已建立：先冻结变量与坐标类型，再构造最小合法状态空间，规范化算子，计算核/像/纤维/周期/CRT/群作用/查表横截，执行编码敏感性与负控，最后才进入功能语义检索。协议文件：研究整理/MATHEMATICAL_FINGERPRINT_PROTOCOL_v1_chatgpt.md。
+- XVAL-011-A15：月时映射 Phi(M,H)=(M+H+2,M+1-H) 的唯一固定点为p=(7,10)，中心化线性部A=[[1,1],[1,-1]]。A²=2I、A⁴=4I；Phi²为固定点中心的二维倍增，Phi⁴为投影到9态的幂等映射。迭代像集72→36→18→9，纤维2→4→8→16。
+- CRT分解Z12≅Z3×Z4：A在Z3上阶4（A²=-I），9态分解为1+4+4轨道；A在Z4上四次幂零，像集8→4→2→1。
+- 择日十二神S(x)=2x+8=4+2(x-4)，与Q(x)=2x平移共轭；黄黑两宫和YEL+BLK=2B即Q(B)；Phi²在固定点p周围是Q×Q。由此A14的共同Z2扩展为倍增算子、矩阵平方根和CRT素数幂动力学链。
+- 五相位F_b(p)=2p+b mod5：每个映射阶4，五个映射生成AGL(1,5)（20态），交换子群C5；任意不同两映射不交换，10/10通过。乘数控制a=1/2/3/4的群阶为5/20/20/10，故阶4并非2独占。
+- 纳音15配对序列在独立49数法自然序[金、土、水、木、火]中满足e(r)=2r+2(r mod3)=k+4c mod5，其中r=c+3k。三个Z3余类构成3×5 Latin rectangle，每行恰好覆盖五元素一次；固定支类纳音映射成为Z5平移。
+- 重要校正：A13“非仿射/S5”结论依赖黄黑原文数字码（水1火2木3金4土5）；按A3独立49数自然序重编码后，分支映射是平移，生成群C5。因此仿射性/群闭包属于编码依赖指标，A13原结果追加校正，不删除。
+- 五虎遁/五鼠遁与纳音拼接：锚五相位p、目标支b时，派生柱六十甲子序号t'=(b+12p) mod60，纳音配对序号r'=(floor(b/2)+6p) mod15，自然纳音码为2p+betaPrime(b) mod5；年→月、日→时同型。betaPrime的30项周期表五种截距各出现6次。
+- 全部518,400组五虎/五鼠约束形式四柱状态通过月柱/时柱提升；四柱N_Y/N_M/N_D/N_H候选解码2,073,600次通过。未施加真实历日兼容约束；纳音取柱仍OPEN。
+- A15脚本、指标、算子签名与3×5表：实验/xval011_a15_prime_decomposition_phase_transversal.py；研究整理/xval011_a15_metrics.json；研究整理/xval011_a15_operator_signatures.csv；研究整理/xval011_a15_nayin_3x5_transversal.csv。无新语义检索，XVAL-015未触碰。
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -81,7 +92,7 @@ Current status: SHARED_Z2_ANTIPODAL_QUOTIENT_CONFIRMED; YEAR_HALF_CYCLE_PAIR_LIF
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-Continue the term-blind operator inventory beyond the shared Z2 motif: test higher-order phase signatures, noncommuting compositions, and negative controls across XVAL-003—XVAL-012. Preserve N_Y/N_M/N_D/N_H. Do not start semantic keyword searches until these fingerprints stabilize. Original 1594/1664 leaves and C-002 archival work remain source-validation tasks in parallel; C-002 remains conditional and is not a yellow/black labeled sample.
+Apply MFP-v1.0 to rebuild a typed operator inventory for XVAL-003—XVAL-012. Prioritize blind numeric comparison of Z3×Z5 transversals, doubling-square-root maps, CRT prime-power signatures, and five-phase affine groups in 斗标、太乙反射、六壬天地盘、命宫与黄黑规则. Preserve N_Y/N_M/N_D/N_H. Do not begin semantic searches until coordinate/label controls stabilize. Original 1594/1664 leaves and C-002 archival work remain separate source-validation tasks; C-002 remains conditional and is not a yellow/black labeled sample.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -107,3 +118,9 @@ Google Drive A13 report:
 https://docs.google.com/document/d/1iY3P1D5AFYHAxPXPk6HUI1Aq6_xObzGxndH0tJYP_G4/edit
 Google Drive A14 report:
 https://docs.google.com/document/d/1_jO0hu9vUcFlWD_9n4JlGd9vTRoUAlT64r9uX4nwY6s/edit
+
+
+## MFP-v1.0 durable record
+GitHub: 研究整理/MATHEMATICAL_FINGERPRINT_PROTOCOL_v1_chatgpt.md
+Google Drive: https://docs.google.com/document/d/1a7AboVZQ5SujhhVCUpV96pFsGpMursdPgSloTvpTREI/edit?usp=drivesdk
+XVAL-011-A15 Google Drive: https://docs.google.com/document/d/1tqbX72WWrdYFpY-oIAu1A3AVoljOODp6YtzGECNf8lw/edit?usp=drivesdk
