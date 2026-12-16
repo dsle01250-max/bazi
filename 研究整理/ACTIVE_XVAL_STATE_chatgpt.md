@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A18
-Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A18_LOCAL_APPARENT_SOLAR_TIME; A18_288_STATE_PHYSICAL_COVERAGE; A18_CIVIL_DAY_LEAP_BOUNDARY; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
+Current node: XVAL-011-A19
+Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI_G_AUGMENTED_EXACT_A15_CONJUGACY; A17_DUAL_C12_RELATIVE_PHASE_QUOTIENT; A18_REAL_APPARENT_SOLAR_LONGITUDE; A18_LOCAL_APPARENT_SOLAR_TIME; A18_288_STATE_PHYSICAL_COVERAGE; A18_CIVIL_DAY_LEAP_BOUNDARY; A19_TYPED_SOLAR_LUNAR_REGISTERS; A19_FIVE_TIGER_RAT_LEGALITY; A19_MH_ANTI_DIAGONAL_QUOTIENT; A19_D_LUNAR_D_PILLAR_SEPARATION; HISTORICAL_TRACK_SUSPENDED; C002_CONDITIONAL; XVAL-015_SEPARATE.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -109,6 +109,17 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 - A18 assets: 实验/xval011_a18_real_solar_quantizer.py; 研究整理/xval011_a18_metrics.json; 研究整理/xval011_a18_term_crossings_beijing.csv; 研究整理/xval011_a18_site_summary.csv; 研究整理/xval011_a18_operator_graph.csv; report 研究整理/XVAL-011-A18_真实太阳黄经与地方视太阳时量化_chatgpt.md.
 - No historical transmission search was run; XVAL-015 remains untouched.
 
+## XVAL-011-A19 summary (2026-12-16; MFP-v1.0)
+- Integrated actual HKO civil lunar-month starts, leap-month labels, 24 solar terms, geocentric apparent solar longitude, local apparent solar time, day sequence, and Five Tiger/Five Rat pillar constraints.
+- 2025 regular sixth month begins 2025-06-25; leap sixth begins 2025-07-25; seventh begins 2025-08-23. 2026 lunar twelfth month begins 2026-01-19; LiChun occurs 2026-02-04 04:02 HKT while lunar month/year remain 12/乙巳; lunar New Year begins 2026-02-17.
+- On 13,248 unique 10-minute time points across the two windows, M_solar and M_lunar_label differ in 43.9312%. A continuous lunation slot reaches 13 in the 2025 lunar year and is outside the formula's M=1..12 domain; mod12 is diagnostic only.
+- Enumerated 317,952 real time/location/policy contexts. Five Tiger and Five Rat each passed 317,952 checks; sexagenary parity constraints all passed.
+- Exact operator reduction: G=M+H+2; B0=Y+sigma*(M-D_lunar+H); therefore B0-sigma*G=Y-sigma*(D_lunar+2). Both outputs depend only on S=M+H. The 144 (M,H) pairs collapse into 12 classes, each with 12 preimages; 3,456 compensation checks passed. M and H cannot be identified separately from these outputs.
+- Cross-location M/H compensation occurs in actual sampled instants; e.g. 2025-06-25 00:00 HKT, M_solar=5 with Hong Kong H=子 and M_lunar=6 with Urumqi H=亥 both give S=5.
+- Corrected A18: D_lunar is the civil lunar-calendar day ordinal; ZiChu/ZiZheng changes D_pillar and may alter N_D/N_H, but does not advance D_lunar at 23:00 and does not change B0 under the frozen formula.
+- HKO/local apparent hour-branch differences: Hong Kong 27.808%, Beijing 21.981%, Urumqi 100% of the 10-minute samples. Civil-date versus apparent-date differences remain separately tracked.
+- NaYin source N_Y/N_M/N_D/N_H remains unresolved. No historical transmission search was run; XVAL-015 remains untouched.
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -127,7 +138,7 @@ Current status: MFP_V1_ACTIVE; A15_Z12_DOUBLING_SQUARE_ROOT_CONFIRMED; A16_TAIYI
 15. Test higher-order phase signatures (Z3/Z4/Z5), noncommuting compositions, and branch-conditioned lookup permutations beyond the shared Z2 kernel.
 
 ## Next action
-A19 remains on the mathematical/astronomical track; historical transmission stays parked. Combine actual new moons, 24 solar terms, lunar month labels including leap months, day sequence D, local apparent solar time H, and ZiChu/ZiZheng day rollover on one continuous time axis. Use 2025 leap-sixth-month and 2026 LiChun-in-lunar-month-12 as boundary controls. Compare M_solar and M_lunar as competing typed inputs to the frozen P38/yellow-black operators. Preserve N_Y/N_M/N_D/N_H as unresolved candidates and apply Five Tiger/Five Rat legality constraints. Extend term/hour near-coincidence scans; do not touch XVAL-015.
+A20 remains on the mathematical/identifiability track; historical transmission stays parked. Build complete equivalence classes for (M,H,Y,sigma,D_lunar,N) under the P38 and yellow-black outputs; test whether any independent operator breaks the anti-diagonal M/H kernel; distinguish N_Y/N_M/N_D/N_H by explicit observable constraints rather than algebraic preference; extend the same controls to additional leap years and longitudes. Keep D_lunar and D_pillar typed separately. Do not touch XVAL-015.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -176,3 +187,10 @@ Scope: mathematical only; historical transmission suspended by user instruction.
 GitHub: 研究整理/XVAL-011-A18_真实太阳黄经与地方视太阳时量化_chatgpt.md
 Method: MFP-v1.0
 Scope: real ephemeris and mathematical operators only; historical transmission suspended.
+
+
+## XVAL-011-A19 durable record
+GitHub: 研究整理/XVAL-011-A19_太阳节月农历月日序时支联合状态_chatgpt.md
+Method: MFP-v1.0
+Scope: real ephemeris, HKO civil-calendar controls, legal pillars, and operator identifiability; historical transmission suspended.
+Assets: A19 Python engine, metrics JSON, event boundary matrix, 92-day timeline, site summary, operator graph, and cross-location M/H compensation table.
