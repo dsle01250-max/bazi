@@ -150,5 +150,37 @@ class TestSwissMoshierAdapter(unittest.TestCase):
         self.assertTrue(math.isfinite(margin))
 
 
+    def test_moon_planet_relative_angles_invariant_under_lahiri(self):
+        for planet in ("Mercury", "Venus", "Mars", "Jupiter", "Saturn"):
+            for i in range(49):
+                t = START + 2.0*i/48
+                mt = PROVIDER.evaluate(t, longitude_request("Moon", TROPICAL))
+                pt = PROVIDER.evaluate(t, longitude_request(planet, TROPICAL))
+                ms = PROVIDER.evaluate(t, longitude_request("Moon", SIDEREAL))
+                ps = PROVIDER.evaluate(t, longitude_request(planet, SIDEREAL))
+                self.assertLess(abs(circular_delta((ms-ps)%360, (mt-pt)%360)), 1e-9)
+
+    def test_full_planet_orb_sensitivity_matrix(self):
+        targets = (0, 60, 90, 120, 180, 240, 270, 300)
+        orbs = (0, 1, 3, 5, 8, 10, 15)
+        expected = {
+            "Mercury": (0.0, 4.4165, 13.2487, 21.9188, 28.4225, 32.7255, 48.0),
+            "Venus":   (0.0, 0.0, 3.8289, 7.9988, 14.2188, 18.3414, 28.5590),
+            "Mars":    (0.0, 0.0, 0.0, 3.8158, 9.7674, 13.7135, 23.4999),
+            "Jupiter": (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4.2193),
+            "Saturn":  (0.0, 0.0, 0.1833, 3.8883, 9.4815, 13.2337, 22.6940),
+        }
+        for planet, durations in expected.items():
+            for orb, expected_hours in zip(orbs, durations):
+                margin = lambda t, p=planet, o=orb: moon_planet_aspect_margin(
+                    PROVIDER, t, TROPICAL, p, targets, float(o)
+                )
+                windows = feasible_windows(
+                    [Constraint(f"{planet}-orb-{orb}", margin, "ge")],
+                    START, END, 0.005, UT1_JD
+                )
+                self.assertAlmostEqual(windows.duration*24.0, expected_hours, delta=0.03)
+
+
 if __name__ == "__main__":
     unittest.main()
