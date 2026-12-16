@@ -1,0 +1,13 @@
+edge_id,source_state,operator,target_state,algebraic_space,relation_type,cardinality_or_kernel,structural_note
+E01,"(M,H)",M+H+1 mod12,S,Z12,affine_projection,12-to-1 over 144 inputs,sum coordinate; used by Ziwei Shengong and Taiyi reflection
+E02,"(M,H)",M+H+2 mod12,G,Z12,affine_projection,12-to-1 over 144 inputs,Bazi-style Mingong; G=S+1
+E03,"(M,H)",M+1-H mod12,A,Z12,affine_projection,12-to-1 over 144 inputs,Ziwei Mingong; difference coordinate
+E04,"(M,H)","(G,A)=(M+H+2,M+1-H)","(G,A)",Z12^2,two-fold_cover,"144 inputs -> 72 outputs; kernel {(0,0),(6,6)}","recovers M,H only mod6; G and A have opposite parity"
+E05,S,S+1 mod12,G,Z12,bijection,12-to-12,fixed one-branch offset
+E06,"(S,x)",S-x mod12,T(x),Z12,involution,T(T(x))=x,Taiyi reflection constant equals Ziwei Shengong
+E07,"(Y,A)",Y-A+2 mod12,J,Z12,affine_bijection_given_Y,12-to-12 for fixed Y,Ziwei Doujun is annual reverse-translation of Mingong
+E08,"(Y,sigma,S,D)",Y+sigma(S-D-1) mod12,B,Z12,affine_base,many-to-1,same as Y+sigma(M-D+H); sees M+H and D mod12 only
+E09,"(Y,sigma,B,N)","(B+sigma(N-1),B-sigma(N-1))","(P,K)",Z12^2,ordered_pair_code,60 codewords per fixed q among 72 same-parity pairs,N is a five-state symmetric offset; ordered pair retains absolute phase
+E10,"(stem,branch)",NaYin(sexagenary_pair),N,5-state_fiber,branch_conditioned_bijection,5 valid stems per branch -> 5 NaYin values,all four pillar roles admit the same fiber structure
+E11,"(anchor_stem,branch)",2*anchor_stem+branch mod10,derived_stem,Z10,affine_quotient,"anchor kernel {0,5}",Five Tiger and Five Rat share this operator
+E12,"(branch,N_p)",decode branch-conditioned NaYin fiber,stem_p,sexagenary_fiber,bijection,60/60 per pillar role,candidate NaYin source N_Y/N_M/N_D/N_H cannot be distinguished by algebra alone

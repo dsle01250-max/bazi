@@ -3,8 +3,8 @@
 Updated: 2026-12-16
 Repository: dsle01250-max/bazi
 Branch: chatgpt/astrology-lineage
-Current node: XVAL-011-A12
-Current status: MINGONG_REFLECTION_IDENTITY_CONFIRMED; TWO_ANCHOR_STRUCTURE_SUPPORTED; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
+Current node: XVAL-011-A13
+Current status: TERM_BLIND_OPERATOR_GRAPH_ESTABLISHED; FOUR_PILLAR_NAYIN_SOURCE_UNIDENTIFIABLE_BY_ALGEBRA; TWO_FOLD_MONTH_HOUR_COVER_CONFIRMED; HISTORICAL_LINEAGE_OPEN; C002_CONDITIONAL.
 
 ## Current conclusions
 - “孤月独明于黄道” formula is in 《张果星宗》卷六《八格赋·贵格》, not 卷七. The path ch007.txt is a seventh source-file index, not the original book's volume number.
@@ -48,6 +48,15 @@ Current status: MINGONG_REFLECTION_IDENTITY_CONFIRMED; TWO_ANCHOR_STRUCTURE_SUPP
 - C002条件性控制：M=11、戌时H=10得Bazi式命宫亥，与原盘转录命宫午相差7支；黄黑底盘巳，月柱纳音N=2得辰/午，其中黑位午只是候选重合，不是黄黑阳性标签。
 - A12脚本与指标：实验/xval011_a12_mingong_reflection_identity.py；研究整理/xval011_a12_metrics.json。数学回归PASS；历史传承与阳性命例仍OPEN。
 
+- XVAL-011-A13：把Bazi式命宫G=M+H+2、紫微身宫S=M+H+1、紫微命宫A=M+1-H、斗君J=Y-M+1+H及太乙反射T(x)=M+1+H-x统一到一个模12坐标系。精确关系：G=S+1；G+A=2M+3；G-A=2H+1；J=Y-A+2；T(x)=S-x=G-1-x。
+- (M,H)->(G,A)由矩阵[[1,1],[1,-1]]构成，行列式-2；144输入压缩为72输出，每个输出2原像，核{(0,0),(6,6)}，只可恢复M/H模6。这是二重覆盖，不是双射。
+- 黄黑底盘B=Y+σ(M-D+H)=Y+σ(S-D-1)=Y+σ(G-D-2)。阴阳翻转满足B(-σ)=2Y-B(σ)；公式只看M+H及D mod12，因此D与D+12发生别名。
+- 五虎遁、五鼠遁同用F(A,b)=2A+b mod10，锚干核{0,5}。固定地支后，五个合法天干的纳音数1—5恰好各出现一次，(branch,NaYin)->stem是纤维双射。
+- 将纳音候选扩展到N_Y/N_M/N_D/N_H。在518,400组五虎/五鼠约束形式四柱状态中，四种候选各完成518,400/518,400次解码；数学结构不能判定黄黑原式N取自哪一柱。此前N_Y的内部文字支持仍保留，N_H不恢复优先，N_M/N_D也暂不数学排除。
+- 纳音从stem mod5到N的六种branch-pair置换均非Z5仿射式；故与五虎/五鼠共享五状态容量，但不是同一个线性算子。
+- 黄黑有序双宫在固定q时构成60码字/72同奇偶候选对的编码；3,600次解码通过，码本只依赖q奇偶。N的Z6偏移为阳{0,1,2,3,4}、阴{0,2,3,4,5}。
+- A13脚本、指标和算子资产：实验/xval011_a13_four_pillar_operator_isomorphisms.py；研究整理/xval011_a13_metrics.json；研究整理/xval011_a13_operator_graph.csv；研究整理/xval011_a13_nayin_fiber_permutations.csv。没有进行新的语义检索；XVAL-015未触碰。
+
 ## Open questions
 1. Request and inspect all three C-002 35mm microfilm frames from NAOJ; determine exactly what is red-marked, erased, or written later.
 2. Confirm the birth date/time transcription before promoting the C002 four pillars and planetary positions from conditional to source-verified.
@@ -61,9 +70,11 @@ Current status: MINGONG_REFLECTION_IDENTITY_CONFIRMED; TWO_ANCHOR_STRUCTURE_SUPP
 10. Determine from a primary natal chart what the computed 黄道/黑道 branch is compared against (Moon, 命宫, 命度, or another point).
 11. Verify whether the month/hour count in the 1594 黄黑 passage uses exactly the same origin as the 《三命通会》 Bazi 命宫 operation; do not assume lineage from algebraic identity.
 12. Test the reflection identity against a primary chart that records both Bazi-style 命宫 and Seven-Political 命宫/命度.
+13. Resolve N_Y/N_M/N_D/N_H only after obtaining numeric primary examples or original wording; do not choose by algebraic elegance.
+14. Continue term-blind affine/reflection/quotient operator inventory across XVAL-003—XVAL-012 before semantic search.
 
 ## Next action
-Prioritize the 1594 《张果星宗》卷六原叶 and 1664 《历学会通致用》原叶 to verify the count origins and OCR variants; keep the NAOJ C-002 three-frame request in parallel. Seek a primary chart that records both the Bazi-style 命宫 and the astronomical 命宫/命度 plus explicit 黄黑 output. C-002 remains conditional and is not a yellow/black labeled sample.
+Continue the term-blind operator inventory and build a unified four-pillar dependency matrix, preserving all four NaYin-source candidates. Do not start semantic keyword searches until the mathematical fingerprints and negative controls are stable. Original 1594/1664 leaves and C-002 archival work remain source-validation tasks in parallel; C-002 remains conditional and is not a yellow/black labeled sample.
 
 ## Reserved independent work
 XVAL-015 remains reserved and untouched: 北斗七星往返配六甲、中央土及跨文明界主.
@@ -85,3 +96,5 @@ Google Drive A11 report:
 https://docs.google.com/document/d/12OAj1Srvx3VPsorXxGN6RZ6LEkXSLrWd2Lfzx7nQSnw/edit
 Google Drive A12 report:
 https://docs.google.com/document/d/1sTE9kVTy5qeJ9zsc1mk-XfBx7DRSpMqrIza3qHkXK-g/edit
+Google Drive A13 report:
+https://docs.google.com/document/d/1iY3P1D5AFYHAxPXPk6HUI1Aq6_xObzGxndH0tJYP_G4/edit
