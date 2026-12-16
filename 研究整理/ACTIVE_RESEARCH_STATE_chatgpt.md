@@ -65,7 +65,7 @@ SAT T1308 vol.21 p.452b1–9记录长保元年三月五日注记；同段并列�
 - A29-EXT-4.2：28只是数量，不是几何。已分离阿拉伯等分黄道28、恒星群28、偕日升28；印度27等分、Garga 27不等分、Brahma-Siddhānta含Abhijit 28段；中国28距星定义的不等赤经区；Kūshyār黄经查宿表/恒星坐标表与Latin 28宿比例方程已定位。
 - Or 5591 f.3v正确QDL item为0x10；旧0x26实际是f.14v。12°09′20″读数分钟OCR为“نا”，仍未核影像。
 - β/γ Ari星群中心约461 CE与暂定读数差6–9角秒；只有一个坐标点、一个拟合历元参数，不能认定历史星表历元或传承。
-- A29-EXT-4.2新增9项数学回归，本地9/9 PASS；远端CI待回读。
+- A29-EXT-4.2新增9项数学回归，本地9/9 PASS；GitHub Actions run 49894968777，83/83 PASS。
 
 ## 未决问题与竞争解释
 
@@ -96,11 +96,11 @@ GZ1266主线原待续动作保留：取得矢野2013 pp.193/195与桃裕行1990 
 
 ## 关键资产（按需读取）
 
-- A29-EXT-4.2报告：研究整理/XVAL-011-A29-EXT-4.2_28宿几何模型与Or5591首宿坐标候选反演_chatgpt.md
-- A29-EXT-4.2模型数据：研究整理/XVAL-011-A29-EXT-4.2_28宿几何模型数据_chatgpt.json
-- A29-EXT-4.2计算模块/测试：实验/xval011_a29_ext4_2_mansion_geometry.py、实验/test_xval011_a29_ext4_2_mansion_geometry.py
-- A29滚动状态：研究整理/ACTIVE_XVAL_STATE_chatgpt.md
-- A29-EXT-4.1 Or 5591内部结构：研究整理/XVAL-011-A29-EXT-4.1_Or5591内部结构与月亮择时层级重建_chatgpt.md
+- A29-EXT-4.2报告：`研究整理/XVAL-011-A29-EXT-4.2_28宿几何模型与Or5591首宿坐标候选反演_chatgpt.md`
+- A29-EXT-4.2模型数据：`研究整理/XVAL-011-A29-EXT-4.2_28宿几何模型数据_chatgpt.json`
+- A29-EXT-4.2计算模块/测试：`实验/xval011_a29_ext4_2_mansion_geometry.py`、`实验/test_xval011_a29_ext4_2_mansion_geometry.py`
+- A29滚动状态：`研究整理/ACTIVE_XVAL_STATE_chatgpt.md`
+- A29-EXT-4.1 Or 5591内部结构：`研究整理/XVAL-011-A29-EXT-4.1_Or5591内部结构与月亮择时层级重建_chatgpt.md`
 
 - GZ1266卯锚坐标与季节日出状态：`研究整理/GZ1266_卯锚坐标语义与季节日出修正_chatgpt.md`
 - GZ1266回归脚本与输出：`实验/GZ1266_卯锚坐标变换与季节日出条件回归_chatgpt.mjs`、`原始证据/GZ1266_卯锚坐标变换与季节日出条件回归实际输出_chatgpt.json`

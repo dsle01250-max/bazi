@@ -41,6 +41,29 @@ jobs:
             实验/test_xval011_a29_ext4_aspect_operator_audit.py
             实验/xval011_a29_ext4_2_mansion_geometry.py
             实验/test_xval011_a29_ext4_2_mansion_geometry.py
+            研究整理/ACTIVE_RESEARCH_STATE_chatgpt.md
+            工具/research_handoff_codex.py
+            研究整理/GZ1266_卯锚坐标语义与季节日出修正_chatgpt.md
+            实验/GZ1266_卯锚坐标变换与季节日出条件回归_chatgpt.mjs
+            原始证据/GZ1266_卯锚坐标变换与季节日出条件回归实际输出_chatgpt.json
+            研究整理/GZ1265_状态与日志增量_chatgpt.md
+            实验/GZ1265_1113三方主与逢卯安命条件回归_chatgpt.mjs
+            原始证据/GZ1265_1113三方主与逢卯安命条件回归实际输出_chatgpt.json
+            研究整理/GZ1264_状态与日志增量_chatgpt.md
+            实验/GZ1264_1113月宫岁差边界条件检验_chatgpt.mjs
+            原始证据/GZ1264_1113月宫岁差边界条件检验实际输出_chatgpt.json
+            研究整理/GZ1259_状态与日志增量_chatgpt.md
+            原始证据/GZ1259_命宫命宿身宫同盘字段分账与历史样本证据账_chatgpt.md
+            研究整理/GZ1263_状态与日志增量_chatgpt.md
+            研究整理/GZ1262_状态与日志增量_chatgpt.md
+            凭证/项目长期记忆与执行总入口_chatgpt.md
+            凭证/项目存储治理与无损接续协议_20261213_chatgpt.md
+            研究整理/XVAL-011-A29-EXT-4.2_28宿几何模型与Or5591首宿坐标候选反演_chatgpt.md
+            研究整理/XVAL-011-A29-EXT-4.2_28宿几何模型数据_chatgpt.json
+            实验/xval011_a29_ext4_2_mansion_geometry.py
+            实验/test_xval011_a29_ext4_2_mansion_geometry.py
+            研究整理/ACTIVE_XVAL_STATE_chatgpt.md
+            研究整理/XVAL-011-A29-EXT-4.1_Or5591内部结构与月亮择时层级重建_chatgpt.md
           sparse-checkout-cone-mode: false
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -51,3 +74,5 @@ jobs:
       - name: Run regression tests
         working-directory: 实验
         run: python -m unittest -v test_xval011_a29_ext3_time_window_engine.py test_xval011_a29_ext3_swiss_adapter.py test_xval011_a29_ext3_ephemeris_window_engine.py test_xval011_a29_ext4_aspect_operator_audit.py test_xval011_a29_ext4_2_mansion_geometry.py
+      - name: Validate rolling handoff capsule
+        run: python 工具/research_handoff_codex.py HEAD

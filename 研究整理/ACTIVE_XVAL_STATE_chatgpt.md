@@ -509,5 +509,8 @@ GitHub Actions run 49780197010 tested commit 4ef1a827eb855dd4398ecba7e1ae2a1f95e
 - Chinese Xiu comparison: 28 unequal equatorial RA zones defined by determinative-star meridians. Stellarium's software schema separately represents Indian 27, Arabian 28 with Pleiades center offset, and Chinese 28 equatorial defining stars.
 - Kūshyār manuscript leads: Leiden Or.523/1 f.75v Moon-longitude-to-mansion lookup; Leiden Or.8 f.126v table of 28 mansions with longitude, “half”, latitude, direction and magnitude; Jāmiʿ Zīj I.8.10 heliacal-rise dates for AD 1009. Royal MS 12 D VI f.108b has a 28-mansion proportion equation heading. Numeric contents not yet transcribed.
 - Exploratory candidate: with SIMBAD β/γ Ari positions and proper motions plus IAU-1976 precession, the pair center at 461 CE is within 6–9 arcsec of the provisional 12°09′20″ read. One point, one fitted epoch, uncertain minute OCR; no historical epoch claim.
-- Added geometry module and 9 regression tests: equal/unequal partitions, 27/28 closure, phase/label rotation isomorphism, mod-13 gate, 13/14-day cycle, and provisional Al-Sharṭayn star-center check. Local 9/9 PASS; remote CI pending.
+- Added geometry module and 9 regression tests: equal/unequal partitions, 27/28 closure, phase/label rotation isomorphism, mod-13 gate, 13/14-day cycle, and provisional Al-Sharṭayn star-center check. Local 9/9 PASS; GitHub Actions run 49894968777, 83/83 PASS.
 - Historical transmission remains paused; XVAL-015 untouched.
+
+
+- Remote CI: GitHub Actions run 49894968777, commit 79e1acedeaaee311c904503203930273d1475c94, SUCCESS; 83/83 tests PASS (74 prior A29 engine/aspect tests + 9 new mansion-geometry tests).

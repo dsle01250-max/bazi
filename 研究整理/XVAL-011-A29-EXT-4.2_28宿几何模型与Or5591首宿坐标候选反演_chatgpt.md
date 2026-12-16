@@ -212,7 +212,7 @@ British Library Royal MS 12 D VI目录另定位：
 9. β/γ Ari星群中心在约461 CE的探索性数值近似。
 
 本地：9/9 PASS。  
-GitHub Actions：本次提交后由隔离的A29几何/星历工作流执行；当前状态待远端回读。
+远端：GitHub Actions run 49894968777，83/83 PASS（既有74项A29测试＋新增9项28宿几何测试）。
 
 ## 8. 证据等级与下一步
 
@@ -251,3 +251,8 @@ GitHub Actions：本次提交后由隔离的A29几何/星历工作流执行；�
 - British Library Royal MS 12 D VI catalogue：https://searcharchives.bl.uk/catalog/040-003955396
 
 结论等级：MANSION_GEOMETRY_MODELS_SEPARATED；OR5591_F3V_LINK_CORRECTED；ALSHARTAYN_EPOCH_MATCH_CANDIDATE_ONLY；FULL_28_ENTRY_TRANSCRIPTION_PENDING；NO_TRANSMISSION_CLAIM.
+
+
+## 10. 远端回归验收
+
+GitHub Actions run 49894968777 对提交79e1acedeaaee311c904503203930273d1475c94执行成功，83/83 tests PASS。新增9项28宿几何测试全部通过；既有连续窗口、Swiss Moshier适配器、星历引擎与方面算子测试保持通过。
