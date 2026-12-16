@@ -18,8 +18,14 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Sparse checkout of the isolated engine inputs
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            实验/xval011_a29_ext3_ephemeris_window_engine.py
+            实验/test_xval011_a29_ext3_ephemeris_window_engine.py
+            实验/requirements_xval011_a29_ext3.txt
+          sparse-checkout-cone-mode: false
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
