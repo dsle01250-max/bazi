@@ -1,0 +1,38 @@
+{
+  "version": "4.3-v1",
+  "units": "1/7 arcsecond, unwrapped",
+  "k": [
+    1,
+    28
+  ],
+  "full": 1296000,
+  "step_arcseconds": [
+    43200,
+    46799
+  ],
+  "reset_period": [
+    0,
+    2,
+    4,
+    7,
+    14,
+    28
+  ],
+  "reset_rule": "r=k%q or k for q=0, N=(k-r)*324000+7*r*d. No post hoc final closure.",
+  "controls": [
+    "exact",
+    "floor",
+    "nearest",
+    "ceil"
+  ],
+  "controls_rule": "N=k*324000 or 7*round_mode(k*324000/7)",
+  "anonymous_fit": "use k=1..8, freeze set maximizing exact matches then minimizing sum absolute error. held out 9..28, lock all ties, descriptive only. No IID null.",
+  "input_rule": "Use unambiguous printed end; flag inconsistent next starts, mark multiple or unclear endpoints NA, report separate next-start checks. No cross-witness imputation. Independent fields for manual type. One-row object gets no held-out score.",
+  "affine": [
+    28,
+    12
+  ],
+  "conditions": "exhaust divisors of 28 and offsets mod 12 by residue, any well-defined slope mod 12",
+  "controls_extra": "affine relabel & reversal; fixed-seed order, label, residue & phase controls; mod 27/29; no scanned angles used for date selection",
+  "status": "EXHAUSTIVE_WITHIN_DECLARED_GRAMMAR only, headers and initial examples already seen, 9..28 to be extracted after freeze"
+}

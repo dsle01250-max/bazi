@@ -1,0 +1,836 @@
+{
+  "freeze": {
+    "count": 21604,
+    "sha256": "205809181f352644c40a1a4f035c3ac4ca15951391bb5001f033a32556da289f"
+  },
+  "configSHA": "3b5442cac7de0d0476d66cb200122ce254e62c1851e5f7897da4e427e781b8cc",
+  "dataSHA": "3a12c0e55caf81cb7645c43405ab9e9b54da7f269ef37b1edb07d9272aa8fd79",
+  "registrySHA": "7e62d2a4f20340ce302d049167bd10b522182bbfe85342415703106696c5347d",
+  "input": {
+    "m": 51,
+    "target": 46280,
+    "minusExact7": -40,
+    "legacyMinusExact7": -17680,
+    "observedRows": 1,
+    "interpretations": [
+      "q0d46280",
+      "q2d46280",
+      "q4d46280",
+      "q7d46280",
+      "q14d46280",
+      "q28d46280"
+    ],
+    "role": null,
+    "verified": false,
+    "orphanExtractions": 0
+  },
+  "design": [
+    {
+      "tolArcsec": 0,
+      "allPairs": {
+        "n": 2,
+        "set": [
+          22,
+          28
+        ],
+        "ways": 4
+      },
+      "singlesForQ7": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "tolArcsec": 0.5,
+      "allPairs": {
+        "n": 2,
+        "set": [
+          22,
+          28
+        ],
+        "ways": 4
+      },
+      "singlesForQ7": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "tolArcsec": 1,
+      "allPairs": {
+        "n": 2,
+        "set": [
+          22,
+          28
+        ],
+        "ways": 4
+      },
+      "singlesForQ7": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "tolArcsec": 2,
+      "allPairs": {
+        "n": 2,
+        "set": [
+          22,
+          28
+        ],
+        "ways": 4
+      },
+      "singlesForQ7": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "tolArcsec": 3,
+      "allPairs": {
+        "n": 2,
+        "set": [
+          26,
+          28
+        ],
+        "ways": 2
+      },
+      "singlesForQ7": [
+        12,
+        13,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "tolArcsec": 5,
+      "allPairs": {
+        "n": 2,
+        "set": [
+          26,
+          28
+        ],
+        "ways": 2
+      },
+      "singlesForQ7": [
+        12,
+        13,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "tolArcsec": 10,
+      "allPairs": null,
+      "singlesForQ7": [
+        12,
+        13
+      ]
+    },
+    {
+      "tolArcsec": 30,
+      "allPairs": null,
+      "singlesForQ7": []
+    },
+    {
+      "tolArcsec": 60,
+      "allPairs": null,
+      "singlesForQ7": []
+    }
+  ],
+  "B": {
+    "best": {
+      "matched": 7,
+      "n": 7,
+      "abs7": 0,
+      "exceptions": []
+    },
+    "ids": [
+      {
+        "id": "q7d46286",
+        "hold": {
+          "matched": 18,
+          "n": 19,
+          "abs7": 189,
+          "exceptions": [
+            [
+              23,
+              -189
+            ]
+          ]
+        }
+      }
+    ],
+    "reference": [
+      {
+        "id": "q0d43760",
+        "train": 0,
+        "hold": 0,
+        "total": 0
+      },
+      {
+        "id": "q0d46280",
+        "train": 0,
+        "hold": 0,
+        "total": 0
+      },
+      {
+        "id": "q0d46286",
+        "train": 5,
+        "hold": 0,
+        "total": 5
+      },
+      {
+        "id": "q7d46280",
+        "train": 1,
+        "hold": 3,
+        "total": 4
+      },
+      {
+        "id": "q7d46284",
+        "train": 1,
+        "hold": 3,
+        "total": 4
+      },
+      {
+        "id": "q7d46286",
+        "train": 7,
+        "hold": 18,
+        "total": 25
+      },
+      {
+        "id": "q14d46286",
+        "train": 5,
+        "hold": 8,
+        "total": 13
+      },
+      {
+        "id": "q28d46286",
+        "train": 5,
+        "hold": 1,
+        "total": 6
+      },
+      {
+        "id": "exact",
+        "train": 1,
+        "hold": 3,
+        "total": 4
+      },
+      {
+        "id": "floor",
+        "train": 1,
+        "hold": 3,
+        "total": 4
+      },
+      {
+        "id": "nearest",
+        "train": 3,
+        "hold": 5,
+        "total": 8
+      },
+      {
+        "id": "ceil",
+        "train": 4,
+        "hold": 10,
+        "total": 14
+      }
+    ],
+    "adjacent": [
+      [
+        12,
+        120
+      ],
+      [
+        23,
+        27
+      ]
+    ],
+    "compared": 25,
+    "unread": [
+      2,
+      11
+    ],
+    "startVsModel": {
+      "matched": 27,
+      "n": 28,
+      "abs7": 840,
+      "exceptions": [
+        [
+          13,
+          840
+        ]
+      ]
+    },
+    "endVsModel": {
+      "matched": 25,
+      "n": 26,
+      "abs7": 189,
+      "exceptions": [
+        [
+          23,
+          -189
+        ]
+      ]
+    },
+    "bothAgree": {
+      "matched": 23,
+      "n": 23,
+      "abs7": 0,
+      "exceptions": []
+    }
+  },
+  "P": {
+    "best": {
+      "matched": 7,
+      "n": 8,
+      "abs7": 112,
+      "exceptions": [
+        [
+          3,
+          -112
+        ]
+      ]
+    },
+    "ids": [
+      {
+        "id": "q7d46286",
+        "hold": {
+          "matched": 15,
+          "n": 20,
+          "abs7": 4963,
+          "exceptions": [
+            [
+              9,
+              -7
+            ],
+            [
+              12,
+              -28
+            ],
+            [
+              17,
+              728
+            ],
+            [
+              20,
+              70
+            ],
+            [
+              24,
+              -4130
+            ]
+          ]
+        }
+      }
+    ],
+    "reference": [
+      {
+        "id": "q0d43760",
+        "train": 0,
+        "hold": 0,
+        "total": 0
+      },
+      {
+        "id": "q0d46280",
+        "train": 0,
+        "hold": 0,
+        "total": 0
+      },
+      {
+        "id": "q0d46286",
+        "train": 5,
+        "hold": 0,
+        "total": 5
+      },
+      {
+        "id": "q7d46280",
+        "train": 1,
+        "hold": 3,
+        "total": 4
+      },
+      {
+        "id": "q7d46284",
+        "train": 1,
+        "hold": 3,
+        "total": 4
+      },
+      {
+        "id": "q7d46286",
+        "train": 7,
+        "hold": 15,
+        "total": 22
+      },
+      {
+        "id": "q14d46286",
+        "train": 5,
+        "hold": 6,
+        "total": 11
+      },
+      {
+        "id": "q28d46286",
+        "train": 5,
+        "hold": 1,
+        "total": 6
+      },
+      {
+        "id": "exact",
+        "train": 1,
+        "hold": 3,
+        "total": 4
+      },
+      {
+        "id": "floor",
+        "train": 1,
+        "hold": 4,
+        "total": 5
+      },
+      {
+        "id": "nearest",
+        "train": 3,
+        "hold": 6,
+        "total": 9
+      },
+      {
+        "id": "ceil",
+        "train": 4,
+        "hold": 8,
+        "total": 12
+      }
+    ],
+    "adjacent": [],
+    "compared": 27,
+    "unread": [],
+    "startVsModel": {
+      "matched": 22,
+      "n": 28,
+      "abs7": 5075,
+      "exceptions": [
+        [
+          4,
+          -112
+        ],
+        [
+          10,
+          -7
+        ],
+        [
+          13,
+          -28
+        ],
+        [
+          18,
+          728
+        ],
+        [
+          21,
+          70
+        ],
+        [
+          25,
+          -4130
+        ]
+      ]
+    },
+    "endVsModel": {
+      "matched": 22,
+      "n": 28,
+      "abs7": 5075,
+      "exceptions": [
+        [
+          3,
+          -112
+        ],
+        [
+          9,
+          -7
+        ],
+        [
+          12,
+          -28
+        ],
+        [
+          17,
+          728
+        ],
+        [
+          20,
+          70
+        ],
+        [
+          24,
+          -4130
+        ]
+      ]
+    },
+    "bothAgree": {
+      "matched": 21,
+      "n": 27,
+      "abs7": 5075,
+      "exceptions": [
+        [
+          3,
+          -112
+        ],
+        [
+          9,
+          -7
+        ],
+        [
+          12,
+          -28
+        ],
+        [
+          17,
+          728
+        ],
+        [
+          20,
+          70
+        ],
+        [
+          24,
+          -4130
+        ]
+      ]
+    }
+  },
+  "transfer": {
+    "vsExactArcsec": 24,
+    "vs20Arcsec": 504,
+    "quarterWidths": [
+      46286,
+      46286,
+      46286,
+      46286,
+      46286,
+      46286,
+      46284
+    ],
+    "lostPerTurn20": 160,
+    "excessPerTurn26": 8
+  },
+  "labeling": {
+    "G": {
+      "a": 1,
+      "b": 1,
+      "ties": 1,
+      "withinHalf": 26,
+      "maeSec": 606.122449,
+      "maxSec": 4628.571429,
+      "nextSec": 46028.571429
+    },
+    "H": {
+      "a": 1,
+      "b": 0,
+      "ties": 1,
+      "withinHalf": 27,
+      "maeSec": 158.096939,
+      "maxSec": 1801.428571,
+      "nextSec": 46171.75
+    },
+    "Halt9": {
+      "a": 1,
+      "b": 0,
+      "ties": 1,
+      "withinHalf": 26,
+      "maeSec": 235.219388,
+      "maxSec": 2159.714286,
+      "nextSec": 46094.607143
+    },
+    "uniformG": true,
+    "uniformH": true
+  },
+  "algebra": {
+    "affine": 784,
+    "bijective": 336,
+    "groupAut": 12,
+    "forward": 28,
+    "reverse": 28,
+    "mixed": 48,
+    "bestAffineHits": 4,
+    "conditions": [
+      [
+        0,
+        28
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        28
+      ],
+      [
+        6,
+        28
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        28
+      ]
+    ],
+    "maxBin": 3,
+    "minSideBits": 2,
+    "pairs": 36,
+    "pairFibers": [
+      8,
+      8,
+      20
+    ]
+  },
+  "controls": {
+    "seed": 20261217,
+    "phase": 673781,
+    "shifted": [
+      0,
+      0
+    ],
+    "reversedOrder": [
+      0,
+      0
+    ],
+    "reflected": [
+      1,
+      1
+    ],
+    "shuffledOutput": [
+      0,
+      0
+    ],
+    "wrongN": [
+      [
+        27,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ]
+    ],
+    "nonidentityMaxUnchanged": 14,
+    "permutedCondition": 12,
+    "permutedLabels": 6,
+    "permutedInputs": 1,
+    "uniformPhaseSampleWithin10arcsec": 0,
+    "baseline": 4
+  },
+  "starSensitivity": [
+    [
+      "arithmetic",
+      9,
+      461.12406,
+      12.153835,
+      -6.195484,
+      27.295132,
+      29.475627,
+      29.566864,
+      48.343048
+    ],
+    [
+      "arithmetic",
+      51,
+      511.579495,
+      12.153835,
+      -2526.195484,
+      27.996556,
+      30.176256,
+      30.267153,
+      49.043931
+    ],
+    [
+      "vector",
+      9,
+      461.16875,
+      12.153215,
+      -8.427277,
+      27.29571,
+      29.477428,
+      29.568958,
+      48.343669
+    ],
+    [
+      "vector",
+      51,
+      511.624182,
+      12.153215,
+      -2528.427277,
+      27.997134,
+      30.178059,
+      30.26925,
+      49.044552
+    ]
+  ],
+  "rangeOfArithmeticEpoch": [
+    450.310687,
+    521.188752
+  ],
+  "status": "EXHAUSTIVE_WITHIN_DECLARED_GRAMMAR for grid and affine layers; conditional source predictions only; Or 5591 second read NOT_RUN",
+  "tolerance": [
+    [
+      0,
+      25,
+      8,
+      4,
+      4,
+      22,
+      9,
+      4,
+      4
+    ],
+    [
+      1,
+      25,
+      21,
+      14,
+      4,
+      23,
+      20,
+      13,
+      4
+    ],
+    [
+      2,
+      25,
+      25,
+      25,
+      4,
+      23,
+      23,
+      23,
+      5
+    ],
+    [
+      5,
+      25,
+      25,
+      25,
+      4,
+      24,
+      24,
+      24,
+      5
+    ],
+    [
+      10,
+      25,
+      25,
+      25,
+      8,
+      25,
+      24,
+      24,
+      9
+    ],
+    [
+      30,
+      26,
+      26,
+      26,
+      22,
+      26,
+      26,
+      26,
+      22
+    ],
+    [
+      60,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26
+    ]
+  ],
+  "passed": [
+    "full-grid hash",
+    "incipit only",
+    "folio map",
+    "no force fit",
+    "interrogation design",
+    "unique minima",
+    "B mask and holdout",
+    "P anomalies",
+    "no boundary repair",
+    "start/end independence",
+    "quarter closure",
+    "all boundaries",
+    "continuous disagreement",
+    "resolution check",
+    "globe phase",
+    "reference phase",
+    "C28 group",
+    "mixed map",
+    "inverse and cover",
+    "phase & order controls",
+    "all 60 minutes",
+    "epoch instability",
+    "future predictions",
+    "row reconstruction"
+  ]
+}

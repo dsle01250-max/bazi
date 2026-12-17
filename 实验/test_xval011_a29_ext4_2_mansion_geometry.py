@@ -3,6 +3,7 @@ from decimal import Decimal
 
 from xval011_a29_ext4_2_mansion_geometry import (
     TOTAL_ARCSEC,
+    OR5591_ALSHARTAYN_LEGACY_ARCSEC,
     OR5591_ALSHARTAYN_WORKING_ARCSEC,
     albiruni_28_heliacal_intervals_days,
     albiruni_mod13_moon_gate,
@@ -51,7 +52,7 @@ class TestA29Ext42MansionGeometry(unittest.TestCase):
         self.assertLess(candidate, width)
         self.assertNotEqual(candidate, width)
         gap = width - candidate
-        self.assertAlmostEqual(float(gap), 2525.714285714286, places=6)
+        self.assertAlmostEqual(float(gap), 40 / 7, places=6)
 
     def test_albiruni_mod13_rule_requires_opposition_or_quadrature(self):
         self.assertTrue(albiruni_mod13_moon_gate(130, "opposition"))
@@ -67,8 +68,24 @@ class TestA29Ext42MansionGeometry(unittest.TestCase):
         self.assertEqual(sum(intervals), 365)
         self.assertEqual(intervals[9], 14)
 
-    def test_alshartayn_pair_center_is_a_candidate_near_12_09_20_at_epoch_461(self):
-        candidate = 12 + 9 / 60 + 20 / 3600
+    def test_f3v_catalogue_abjad_and_retired_09(self):
+        working = OR5591_ALSHARTAYN_WORKING_ARCSEC
+        legacy = OR5591_ALSHARTAYN_LEGACY_ARCSEC
+        self.assertEqual(working, 46280)
+        self.assertEqual(working - legacy, 42 * 60)
+        self.assertEqual(TOTAL_ARCSEC - 28 * working, 160)
+        self.assertAlmostEqual(float(equal_sector_width_arcsec(28) - legacy), 2525.714285714286)
+
+    def test_f3v_single_anchor_cannot_select_an_epoch(self):
+        for method, new_year in (("arithmetic", 511.579495), ("vector", 511.624182)):
+            target = OR5591_ALSHARTAYN_WORKING_ARCSEC
+            old = alshartayn_pair_midpoint_longitude(461.0, method) * 3600
+            self.assertGreater(abs(old - target), 2500)
+            new = alshartayn_pair_midpoint_longitude(new_year, method) * 3600
+            self.assertLess(abs(new - target), 0.001)
+
+    def test_retired_09_still_reproduces_the_old_fit_at_461(self):
+        candidate = OR5591_ALSHARTAYN_LEGACY_ARCSEC / 3600
         arithmetic = alshartayn_pair_midpoint_longitude(461.0, "arithmetic")
         vector = alshartayn_pair_midpoint_longitude(461.0, "vector")
         self.assertLess(abs(arithmetic - candidate) * 3600, 10.0)

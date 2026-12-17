@@ -12,7 +12,10 @@ getcontext().prec = 40
 D = Decimal
 
 TOTAL_ARCSEC = 360 * 60 * 60
-OR5591_ALSHARTAYN_WORKING_ARCSEC = 12 * 3600 + 9 * 60 + 20
+# 4.3: QDL describes the incipit as نا (abjad 50+1). This remains a
+# catalogue reading, not an image-verified boundary or a dated star position.
+OR5591_ALSHARTAYN_LEGACY_ARCSEC = 12 * 3600 + 9 * 60 + 20
+OR5591_ALSHARTAYN_WORKING_ARCSEC = 12 * 3600 + 51 * 60 + 20
 
 
 def equal_sector_width_arcsec(count: int) -> Decimal:
