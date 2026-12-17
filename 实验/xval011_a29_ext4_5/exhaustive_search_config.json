@@ -1,0 +1,68 @@
+{
+  "version": "A29-EXT-4.5-v1",
+  "role": "Explicit widths vs derived differences. Separate sources. Prior 4.4 primary arithmetic and initial 4.5 snippets already seen, prospective arithmetic only.",
+  "units": "microticks = 3240 per arcsecond. (1/60)/54 exact.",
+  "circle": 1296000,
+  "n": 27,
+  "halfUnits": [
+    2,
+    1,
+    2,
+    3,
+    2,
+    1,
+    3,
+    2,
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1,
+    3,
+    2,
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1,
+    2,
+    3,
+    2
+  ],
+  "slot": 22,
+  "means60": [
+    2846092,
+    2846100,
+    2880000
+  ],
+  "weight": [
+    1,
+    2,
+    3
+  ],
+  "modes": [
+    "I",
+    "D",
+    "N",
+    "E",
+    "U"
+  ],
+  "grids60": [
+    1,
+    30,
+    60,
+    3600
+  ],
+  "timing": [
+    "before",
+    "after"
+  ],
+  "extra": "pre = turn - 27m; post = turn - sum displayed widths; independently render residual, flag nonpositive. All widths separately, not cumulative display.",
+  "inverse": "scan m = (2846040+i/27)/60 arcsec, i=0..3240; nearest-half-up, floor, ceiling, half-even or exact at 1/60 resolution for all four numbers. Inverse interval proof independently. Extra absent for m=48000. Also test order, distinct labels, alignment against the earlier integer starts.",
+  "fit": "No imputation; minimize number of conflicting explicit fields then sum absolute error (ticks); retain all ties. Include values as written even if impossible.",
+  "controls": "Reversal, all affine relabels of n=27 and n=28, phase, row and width permutation, 27 vs 28, source separation. No epoch search. No transmission inference."
+}
