@@ -12,8 +12,8 @@ getcontext().prec = 40
 D = Decimal
 
 TOTAL_ARCSEC = 360 * 60 * 60
-# 4.3: QDL describes the incipit as نا (abjad 50+1). This remains a
-# catalogue reading, not an image-verified boundary or a dated star position.
+# 4.4: Or 5591 f.3v visibly has نا (abjad 50+1). The line-end
+# marks and coordinate role remain unresolved. Use 20s conditionally.
 OR5591_ALSHARTAYN_LEGACY_ARCSEC = 12 * 3600 + 9 * 60 + 20
 OR5591_ALSHARTAYN_WORKING_ARCSEC = 12 * 3600 + 51 * 60 + 20
 
@@ -42,19 +42,41 @@ def equal_sector_label_index(
     return (equal_sector_index(longitude_deg, count, origin_deg) + label_rotation) % count
 
 
+def _half_units_27() -> list[int]:
+    """Sewell, Indian Chronography, Table XXII, order from the first sector."""
+    short = {2, 6, 9, 15, 18, 24}
+    long = {4, 7, 12, 16, 21, 26}
+    return [2 + (k in long) - (k in short) for k in range(1, 28)]
+
+
 def garga_27_widths_arcsec() -> list[int]:
-    """15 mean, 6 long (1.5×), and 6 short (0.5×) nakshatra widths."""
-    mean = 13 * 3600 + 20 * 60
-    long = 20 * 3600
-    short = 6 * 3600 + 40 * 60
-    return [mean] * 15 + [long] * 6 + [short] * 6
+    """Ordered starts in Table XXII (not the grouped width histogram)."""
+    return [24000 * h for h in _half_units_27()]
 
 
 def brahma_siddhanta_28_widths_arcsec() -> list[int]:
-    """27 mean-width stations plus the residual Abhijit segment."""
-    mean = 13 * 3600 + 10 * 60 + 35
-    abhijit = 4 * 3600 + 14 * 60 + 15
-    return [mean] * 27 + [abhijit]
+    """Sewell Table XXII displayed widths, including Abhijit in slot 22.
+
+    This reproduces the table's integer starts. It does not assign its
+    particular rounding practice to all witnesses bearing this name.
+    """
+    mean = 47435
+    residual = TOTAL_ARCSEC - 27 * mean
+    widths = []
+    twice_position = 0
+    for i, h in enumerate(_half_units_27(), 1):
+        start = twice_position // 2
+        twice_position += mean * h
+        widths.append(twice_position // 2 - start)
+        if i == 21:
+            widths.append(residual)
+            twice_position += 2 * residual
+    return widths
+
+
+def legacy_flat_28_control_arcsec() -> list[int]:
+    """Before 4.4: a closure-only control, not an ordered transcription."""
+    return [47435] * 27 + [15255]
 
 
 def albiruni_mod13_moon_gate(days_since_anchor: int, moon_state: str) -> bool:

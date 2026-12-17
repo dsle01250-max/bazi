@@ -19,6 +19,9 @@ on:
       - '实验/xval011_a29_ext4_3.mjs'
       - '实验/xval011_a29_ext4_3/**'
       - '研究整理/XVAL-011-A29-EXT-4.3_首宿字母数与七宿分界检验_chatgpt.md'
+      - '实验/xval011_a29_ext4_4.py'
+      - '实验/xval011_a29_ext4_4/**'
+      - '研究整理/XVAL-011-A29-EXT-4.4_月宿分界的取整次序与跨表反演_chatgpt.md'
       - '.github/workflows/xval011-a29-ext3.yml'
   workflow_dispatch:
 
@@ -70,6 +73,9 @@ jobs:
             实验/xval011_a29_ext4_3.mjs
             实验/xval011_a29_ext4_3/
             研究整理/XVAL-011-A29-EXT-4.3_首宿字母数与七宿分界检验_chatgpt.md
+            实验/xval011_a29_ext4_4.py
+            实验/xval011_a29_ext4_4/
+            研究整理/XVAL-011-A29-EXT-4.4_月宿分界的取整次序与跨表反演_chatgpt.md
           sparse-checkout-cone-mode: false
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -82,5 +88,7 @@ jobs:
         run: python -m unittest -v test_xval011_a29_ext3_time_window_engine.py test_xval011_a29_ext3_swiss_adapter.py test_xval011_a29_ext3_ephemeris_window_engine.py test_xval011_a29_ext4_aspect_operator_audit.py test_xval011_a29_ext4_2_mansion_geometry.py
       - name: Test A29-EXT-4.3 observations and frozen grammar
         run: node "实验/xval011_a29_ext4_3.mjs" --out "$RUNNER_TEMP/a29-4-3-$GITHUB_RUN_ATTEMPT"
+      - name: Test A29-EXT-4.4 rounding, inverse and observation design
+        run: python "实验/xval011_a29_ext4_4.py" --out "$RUNNER_TEMP/a29-4-4-$GITHUB_RUN_ATTEMPT"
       - name: Validate rolling handoff capsule
         run: python 工具/research_handoff_codex.py HEAD

@@ -1,0 +1,95 @@
+{
+  "version": "XVAL-011-A29-EXT-4.4-v1",
+  "unit": "1/420 arcsec",
+  "origin": "fixed sign 0, unwrapped, positive, k=end from 1. Static partitions only. No epoch, observer or physical Moon trajectory assumed.",
+  "full": 1296000,
+  "N": 28,
+  "F": {
+    "q": [
+      0,
+      2,
+      4,
+      7,
+      14,
+      28
+    ],
+    "grid": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      12,
+      15,
+      20,
+      30,
+      60
+    ],
+    "modes": [
+      "D",
+      "N",
+      "U"
+    ],
+    "rule": "I or grid & floor, half-up, ceiling independently for step and display. W=full/28. r=k%q, or k when q=0. E=(k-r)W+r*Q1(W), Y=Q2(E). No imposed closure.",
+    "condition": [
+      46280,
+      46286
+    ],
+    "eps": [
+      0,
+      0.5,
+      1,
+      2,
+      5,
+      10
+    ],
+    "diagnosis": "conditional exact first display, bounded independent errors on other readings. 2*eps strict. Compare observed-vector classes or all except target. Keep nonseparable pairs. Use k=2..28 and 2..27."
+  },
+  "J": {
+    "base60": [
+      2846092,
+      2880000
+    ],
+    "ordinaryN": 27,
+    "small": [
+      2,
+      6,
+      9,
+      15,
+      18,
+      24
+    ],
+    "large": [
+      4,
+      7,
+      12,
+      16,
+      21,
+      26
+    ],
+    "patterns": [
+      "weighted",
+      "flat"
+    ],
+    "modes": [
+      "I",
+      "D",
+      "N",
+      "U",
+      "E"
+    ],
+    "split": [
+      "pre",
+      "post"
+    ],
+    "insert": [
+      1,
+      28
+    ],
+    "rule": "m in 1/60 arcsec, then I or floor, nearest-half-up, ceiling, half-even at one second. Multiply m by weights/2 then same independent rounding choices for the widths. R=full-27*m (pre) or full-sum(rounded widths) (post). Insert R>0 at every 1-based slot. When R=0 retain just 27. Reject negative. Final display on cumulative endpoints in the same 5 modes. May fail closure. No rotation or repairing the final endpoint in the fit.",
+    "comparison": "exact at all explicit endpoints, then smallest sum absolute residuals. Keep ties. Endpoint roles, source columns and degree precision recorded separately. Reference means and summary widths already known. Do not interpret as full blind validation."
+  },
+  "control": "All 28x28 label affine maps incl nonunits for 28, 27x27 for 27. Signed order, origin and nonmatching partition controls. Semantic assignment after numeric enumeration. No transfer of parameters or readings between traditions."
+}

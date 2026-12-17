@@ -1,0 +1,77 @@
+{
+  "version": "4.4",
+  "previous": "5439d27d887386cb640de2344490b52cb42aba6c",
+  "scope": "Conditional numerical reanalysis. F and J are separate, unwrapped longitude tables. No identification of a physical zero, epoch, historical lineage or action window.",
+  "target": {
+    "source": "https://www.qdl.qa/en/archive/81055/vdc_100151225647.0x000010",
+    "facsimile": "https://iiif.qdl.qa/iiif/images/81055/vdc_100099023112.0x000001/Or%205591_0015.jp2/full/!1200,1200/0/default.jpg",
+    "resolution": [
+      931,
+      1200
+    ],
+    "locator": "British Library Or 5591 f.3v, main text lines 3-4, red; dark minute letters. Image from QDL, viewed 2026-12-17. No image redistribution.",
+    "catalogueExcerpt": "الشرطين وهو اثنا عشر درجة نا دقيقة / وعشرين ثانية من الحمل",
+    "visible": "نا before دقيقة; وعشرين ثانية on next line. Tiny marks left of دقيقة not resolved. No supplied digit.",
+    "evidence": "PARTIAL_FACSIMILE",
+    "minuteAbjad": [
+      50,
+      1
+    ],
+    "conditionalFirstSeconds": 46280,
+    "alternateOnly": 46286,
+    "role": null,
+    "verifiedFurtherPositions": [],
+    "action": "if Moon in al-Sharatayn precedes prescriptive text. No direct journey coding from this leaf.",
+    "abjad": "https://www.sciamvs.org/files/SCIAMVS_19_167-200_Thomann.pdf#page=5"
+  },
+  "input": {
+    "F": "../xval011_a29_ext4_3/witnesses.csv (B_end & P_end, related readings and known to analyst, no new holdout)",
+    "J": "starts.csv, E27 G27 J28 = starts of three columns. Printed 0 retained, 360 inferred right end excluded in fit. J28_pieces are tabulated portions, plus joins two signs. Zero padding normalized. X retains unnumbered row, source row numbering remains 1..27. Line spans refer to extracted text, sign rows interlace.",
+    "F26": "a numerical comparator, not a reading of Or 5591",
+    "freeze": "F & J parameters and full candidate digests frozen before extracting Table XXII rows. The 4.2 summary, 4.3 samples and aggregate figures were known. Deletion, alternating-order and robustness checks are post hoc."
+  },
+  "widthKey": "integers in sixtieths of one arcsecond, [small, ordinary, large, extra]. Distinguish printed summaries from numerical tables.",
+  "widths": {
+    "T": {
+      "thirds": [
+        1423046,
+        2846092,
+        4269138,
+        915516
+      ],
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Alberuni%27s_India._An_account_of_the_religion%2C_philosophy%2C_literature%2C_geography%2C_chronology%2C_astronomy%2C_customs%2C_laws_and_astrology_of_India_about_A.D._1030_%28IA_alberunisindiaac00biruiala%29.pdf#page=95",
+      "locator": "al-Biruni, India, trans. Sachau, II, ch. LVI, p.87 (chapter header in this digitization). Text layer and Arabic transcription pp. 379–380. Report of Uttara-khandakhadyaka.",
+      "arabic": "https://arabic-books.amuslim.org/التاريخ/Web/11655/001.htm"
+    },
+    "S113": {
+      "thirds": [
+        1423020,
+        2846100,
+        4269120,
+        915300
+      ],
+      "source": "https://en.wikisource.org/wiki/Page:Sewell_Indian_chronography.pdf/57",
+      "locator": "R. Sewell, Indian Chronography, §113, summary. See also §114 for order."
+    },
+    "I215": {
+      "thirds": [
+        1423020,
+        2846100,
+        4269120,
+        915660
+      ],
+      "source": "https://www.wisdomlib.org/hinduism/book/indian-astronomy-a-source-book/ocr/1621529/215",
+      "locator": "Indian Astronomy (a source book), online page 215, OCR only. 254′21″ pending printed-page check."
+    },
+    "S22": {
+      "thirds": [
+        1423020,
+        2846100,
+        4269180,
+        915300
+      ],
+      "source": "https://en.wikisource.org/wiki/Page:Sewell_Indian_chronography.pdf/154",
+      "locator": "Sewell, Table XXII, printed p.138. Proofread text, not marked validated. Widths from start differences and within-sign pieces. Footnote on overlap excluded."
+    }
+  }
+}

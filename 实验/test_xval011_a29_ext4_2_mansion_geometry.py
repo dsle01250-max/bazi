@@ -12,6 +12,7 @@ from xval011_a29_ext4_2_mansion_geometry import (
     equal_sector_width_arcsec,
     equal_sector_label_index,
     garga_27_widths_arcsec,
+    legacy_flat_28_control_arcsec,
 )
 
 
@@ -43,7 +44,32 @@ class TestA29Ext42MansionGeometry(unittest.TestCase):
         widths = brahma_siddhanta_28_widths_arcsec()
         self.assertEqual(len(widths), 28)
         self.assertEqual(sum(widths), TOTAL_ARCSEC)
-        self.assertEqual(widths[-1], 4 * 3600 + 14 * 60 + 15)
+        self.assertEqual(widths[21], 4 * 3600 + 14 * 60 + 15)
+        self.assertEqual(widths[-1], 47435)
+
+    def test_sewell_short_long_pairs(self):
+        w = brahma_siddhanta_28_widths_arcsec()
+        self.assertEqual(w[:4], [47435, 23717, 47435, 71153])
+        self.assertEqual(w.count(23717), 6)
+        self.assertEqual(w.count(71153), 6)
+        self.assertEqual(w.count(47435), 15)
+        self.assertEqual(w[1] + w[3], 2*47435)
+
+    def test_sewell_extra_boundaries(self):
+        w = brahma_siddhanta_28_widths_arcsec()
+        self.assertEqual(sum(w[:21]), 276*3600 + 42*60 + 15)
+        self.assertEqual(sum(w[:22]), 280*3600 + 56*60 + 30)
+
+    def test_garga_order(self):
+        g = garga_27_widths_arcsec()
+        self.assertEqual(g[:4], [48000, 24000, 48000, 72000])
+        self.assertEqual(g[-4:], [24000, 48000, 72000, 48000])
+
+    def test_closure_only_control_fails_at_second_end(self):
+        w = legacy_flat_28_control_arcsec()
+        self.assertEqual(sum(w), TOTAL_ARCSEC)
+        self.assertEqual(sum(w[:2]), 94870)
+        self.assertEqual(sum(brahma_siddhanta_28_widths_arcsec()[:2]), 71152)
 
     def test_or5591_working_coordinate_is_inside_not_at_equal28_boundary(self):
         width = equal_sector_width_arcsec(28)
