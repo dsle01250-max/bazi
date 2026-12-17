@@ -26,6 +26,10 @@ on:
       - '实验/test_xval011_a29_ext4_5.py'
       - '实验/xval011_a29_ext4_5/**'
       - '研究整理/XVAL-011-A29-EXT-4.5_月宿四足与十二宫的边界反演_chatgpt.md'
+      - '实验/xval011_a29_ext4_6.py'
+      - '实验/test_xval011_a29_ext4_6.py'
+      - '实验/xval011_a29_ext4_6/**'
+      - '研究整理/XVAL-011-A29-EXT-4.6_整秒宿表的多解与四界定解_chatgpt.md'
       - '.github/workflows/xval011-a29-ext3.yml'
   workflow_dispatch:
 
@@ -84,6 +88,10 @@ jobs:
             实验/test_xval011_a29_ext4_5.py
             实验/xval011_a29_ext4_5/
             研究整理/XVAL-011-A29-EXT-4.5_月宿四足与十二宫的边界反演_chatgpt.md
+            实验/xval011_a29_ext4_6.py
+            实验/test_xval011_a29_ext4_6.py
+            实验/xval011_a29_ext4_6/
+            研究整理/XVAL-011-A29-EXT-4.6_整秒宿表的多解与四界定解_chatgpt.md
           sparse-checkout-cone-mode: false
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -93,12 +101,14 @@ jobs:
         run: python -m pip install -r "实验/requirements_xval011_a29_ext3.txt"
       - name: Run regression tests
         working-directory: 实验
-        run: python -m unittest -v test_xval011_a29_ext3_time_window_engine.py test_xval011_a29_ext3_swiss_adapter.py test_xval011_a29_ext3_ephemeris_window_engine.py test_xval011_a29_ext4_aspect_operator_audit.py test_xval011_a29_ext4_2_mansion_geometry.py test_xval011_a29_ext4_5.py
+        run: python -m unittest -v test_xval011_a29_ext3_time_window_engine.py test_xval011_a29_ext3_swiss_adapter.py test_xval011_a29_ext3_ephemeris_window_engine.py test_xval011_a29_ext4_aspect_operator_audit.py test_xval011_a29_ext4_2_mansion_geometry.py test_xval011_a29_ext4_5.py test_xval011_a29_ext4_6.py
       - name: Test A29-EXT-4.3 observations and frozen grammar
         run: node "实验/xval011_a29_ext4_3.mjs" --out "$RUNNER_TEMP/a29-4-3-$GITHUB_RUN_ATTEMPT"
       - name: Test A29-EXT-4.4 rounding, inverse and observation design
         run: python "实验/xval011_a29_ext4_4.py" --out "$RUNNER_TEMP/a29-4-4-$GITHUB_RUN_ATTEMPT"
       - name: Test A29-EXT-4.5 quarter boundaries and timing
         run: python "实验/xval011_a29_ext4_5.py" --out "$RUNNER_TEMP/a29-4-5-$GITHUB_RUN_ATTEMPT"
+      - name: Test A29-EXT-4.6 inverse cells, ratio witnesses and polar controls
+        run: python "实验/xval011_a29_ext4_6.py" --out "$RUNNER_TEMP/a29-4-6-$GITHUB_RUN_ATTEMPT"
       - name: Validate rolling handoff capsule
         run: python 工具/research_handoff_codex.py HEAD
