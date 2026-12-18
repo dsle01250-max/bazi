@@ -1,0 +1,409 @@
+{
+  "author": "Codex",
+  "commit": "cac687690170496b46e71d51c9144a2ca3bc5c5c",
+  "path": "实验/xval011_a29_ext3_time_window_engine.py",
+  "blob": "29298f9ef41ac4a3d052eb50f9a6b696ac8338a0",
+  "arms": {
+    "coarse": [
+      0.25,
+      false,
+      1e-08
+    ],
+    "tight": [
+      0.25,
+      false,
+      1e-12
+    ],
+    "fine": [
+      0.03125,
+      false,
+      1e-08
+    ],
+    "peak_split": [
+      0.25,
+      true,
+      1e-08
+    ]
+  },
+  "sample_fields": [
+    "f",
+    "g",
+    "df",
+    "dg"
+  ],
+  "coarse": [
+    [
+      40.0,
+      41.0,
+      32.0,
+      32
+    ],
+    [
+      48.0,
+      49.0,
+      32.0,
+      32
+    ],
+    [
+      56.0,
+      57.0,
+      32.0,
+      32
+    ],
+    [
+      64.0,
+      65.0,
+      32.0,
+      32
+    ],
+    [
+      72.0,
+      73.0,
+      32.0,
+      32
+    ]
+  ],
+  "records": {
+    "0.5": {
+      "exact": [],
+      "tests": {
+        "coarse": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": []
+              }
+            ],
+            "unique_evaluations": 5,
+            "sampled_peak": false,
+            "windows": []
+          },
+          "assessment": {
+            "match": true,
+            "max_error": 0.0,
+            "reason": "endpoint comparison"
+          }
+        },
+        "tight": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": []
+              }
+            ],
+            "unique_evaluations": 5,
+            "sampled_peak": false,
+            "windows": []
+          },
+          "assessment": {
+            "match": true,
+            "max_error": 0.0,
+            "reason": "endpoint comparison"
+          }
+        },
+        "fine": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": []
+              }
+            ],
+            "unique_evaluations": 68,
+            "sampled_peak": true,
+            "windows": []
+          },
+          "assessment": {
+            "match": true,
+            "max_error": 0.0,
+            "reason": "endpoint comparison"
+          }
+        },
+        "peak_split": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 0.375,
+                "events": []
+              },
+              {
+                "start": 0.375,
+                "end": 1.0,
+                "events": []
+              }
+            ],
+            "unique_evaluations": 8,
+            "sampled_peak": true,
+            "windows": []
+          },
+          "assessment": {
+            "match": true,
+            "max_error": 0.0,
+            "reason": "endpoint comparison"
+          }
+        }
+      }
+    },
+    "1": {
+      "exact": [
+        [
+          0.375,
+          0.375,
+          true,
+          true
+        ]
+      ],
+      "tests": {
+        "coarse": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": []
+              }
+            ],
+            "unique_evaluations": 5,
+            "sampled_peak": false,
+            "windows": []
+          },
+          "assessment": {
+            "match": false,
+            "max_error": null,
+            "reason": "component count"
+          }
+        },
+        "tight": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": []
+              }
+            ],
+            "unique_evaluations": 5,
+            "sampled_peak": false,
+            "windows": []
+          },
+          "assessment": {
+            "match": false,
+            "max_error": null,
+            "reason": "component count"
+          }
+        },
+        "fine": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": [
+                  {
+                    "time": 0.37499999906395876,
+                    "kind": "TANGENCY",
+                    "residual": 0.0
+                  }
+                ]
+              }
+            ],
+            "unique_evaluations": 72,
+            "sampled_peak": true,
+            "windows": [
+              [
+                0.37499999906395876,
+                0.37499999906395876,
+                true,
+                true
+              ]
+            ]
+          },
+          "assessment": {
+            "match": true,
+            "max_error": 9.360412445147404e-10,
+            "reason": "endpoint comparison"
+          }
+        },
+        "peak_split": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 0.375,
+                "events": [
+                  {
+                    "time": 0.375,
+                    "kind": "ENDPOINT",
+                    "residual": 0.0
+                  }
+                ]
+              },
+              {
+                "start": 0.375,
+                "end": 1.0,
+                "events": [
+                  {
+                    "time": 0.375,
+                    "kind": "ENDPOINT",
+                    "residual": 0.0
+                  }
+                ]
+              }
+            ],
+            "unique_evaluations": 8,
+            "sampled_peak": true,
+            "windows": [
+              [
+                0.375,
+                0.375,
+                true,
+                true
+              ]
+            ]
+          },
+          "assessment": {
+            "match": true,
+            "max_error": 0.0,
+            "reason": "endpoint comparison"
+          }
+        }
+      }
+    },
+    "2": {
+      "exact": [
+        [
+          0.3073504874817254,
+          0.4426495125182746,
+          true,
+          true
+        ]
+      ],
+      "tests": {
+        "coarse": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": []
+              }
+            ],
+            "unique_evaluations": 5,
+            "sampled_peak": false,
+            "windows": []
+          },
+          "assessment": {
+            "match": false,
+            "max_error": null,
+            "reason": "component count"
+          }
+        },
+        "tight": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": []
+              }
+            ],
+            "unique_evaluations": 5,
+            "sampled_peak": false,
+            "windows": []
+          },
+          "assessment": {
+            "match": false,
+            "max_error": null,
+            "reason": "component count"
+          }
+        },
+        "fine": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 1.0,
+                "events": [
+                  {
+                    "time": 0.3073504902422428,
+                    "kind": "CROSSING",
+                    "residual": 6.760987503184879e-08
+                  },
+                  {
+                    "time": 0.4426495097577572,
+                    "kind": "CROSSING",
+                    "residual": 6.760987503184879e-08
+                  }
+                ]
+              }
+            ],
+            "unique_evaluations": 155,
+            "sampled_peak": true,
+            "windows": [
+              [
+                0.3073504902422428,
+                0.4426495097577572,
+                true,
+                true
+              ]
+            ]
+          },
+          "assessment": {
+            "match": true,
+            "max_error": 2.7605174257594456e-09,
+            "reason": "endpoint comparison"
+          }
+        },
+        "peak_split": {
+          "observed": {
+            "calls": [
+              {
+                "start": 0.0,
+                "end": 0.375,
+                "events": [
+                  {
+                    "time": 0.3073504902422428,
+                    "kind": "CROSSING",
+                    "residual": 6.760987503184879e-08
+                  }
+                ]
+              },
+              {
+                "start": 0.375,
+                "end": 1.0,
+                "events": [
+                  {
+                    "time": 0.4426495097577572,
+                    "kind": "CROSSING",
+                    "residual": 6.760987503184879e-08
+                  }
+                ]
+              }
+            ],
+            "unique_evaluations": 65,
+            "sampled_peak": true,
+            "windows": [
+              [
+                0.3073504902422428,
+                0.4426495097577572,
+                true,
+                true
+              ]
+            ]
+          },
+          "assessment": {
+            "match": true,
+            "max_error": 2.7605174257594456e-09,
+            "reason": "endpoint comparison"
+          }
+        }
+      }
+    }
+  }
+}

@@ -6,6 +6,8 @@
 
 以下编号指研究材料，不代表当前排期。迁移前的接续稿与旧提议均保留，不能据此启动下一轮。
 
+[TX015 内点极值与采样歧义](TX015/README.md) · [十二组窗口](TX015/actual.json)。
+
 [TX014 共享时刻与跨界判定](TX014/README.md) · [条件](TX014/条件.md) · [端点明细](TX014/windows.csv)。
 
 [TX013 昼夜与东升联合可达](TX013/README.md) · [逐格见证](TX013/joint.csv) · [同相位反例](TX013/actual.json)。
