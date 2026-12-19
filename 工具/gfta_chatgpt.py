@@ -72,6 +72,129 @@ def place(d, z, x):
     return (start-1+step*part)%12+1
 
 
+def appointments():
+    """限定到原例的核对。输入为教材记录，分数用六十进制整数比较。"""
+    examples = []
+    def as_units(triple):
+        n, m, s = triple
+        check(0 <= m < 60 and 0 <= s < 60, triple)
+        return 3600*n + 60*m + s
+
+    for chart in B["选任示例"]:
+        rows = chart["数据"]
+        check(sum(r[2] for r in rows) == 5 and len(rows) == 3, chart)
+        def decide(contact, special):
+            pool = [r for r in rows if (r[4] or not contact) and not (r[5] and special)]
+            check(bool(pool), "两例外的替补规则需另查")
+            peak = max(as_units(r[3]) for r in pool)
+            return [r[0] for r in pool if as_units(r[3]) == peak]
+        alt = [decide(a,b) for a,b in ((False,False),(True,False),(False,True),(True,True))]
+        check(alt[-1] == [chart["任职"]], chart)
+        examples.append([e[0] for e in alt if len(e)==1])
+    check(examples == [list("ABAB"), list("AABC")], "例盘的两项条件")
+    start, a, b = B["任期"]
+    remainder = divmod(30*60-60*start[0]-start[1],60)
+    hours, mm = divmod(60*(a[1]+b[1])+a[2]+b[2],60)
+    dd, hh = divmod(hours,24)
+    duration = (a[0]+b[0]+dd,hh,mm)
+    check(remainder == (23,23) and duration == (284,16,28), "原表两行合计")
+
+    v = B["取主管"]
+    owner = lambda z: B["十二落区主管"][z-1]
+    lords = [owner((z+8)%12+1) for z in v["起点区"]]
+    check(lords == [2,2,5], "三路原主管")
+    rank = v["强弱从高到低"].index
+    def compare(replace=None):
+        pos = {int(k):tuple(row) for k,row in v["原主管位置"].items()}
+        if replace is not None:
+            pos[5] = (pos[5][0],replace)
+        def transform(p):
+            return owner(place(9,*pos[p]))
+        after = [transform(p) for p in lords]
+        pick_first = transform(min(lords,key=rank))
+        pick_last = min(after,key=rank)
+        return [after,pick_first,pick_last]
+    original, changed = compare(),compare(v["改值"])
+    check(original == [[3,3,6],6,6] and changed == [[3,3,7],7,3], "比较与重定位")
+    changes = {d:[place(d,1,x) for x in (14,11)] for d in (2,3,9,30)}
+    check([k for k,(a,b) in changes.items() if a!=b] == [9],"四项局部对照")
+    return {"年度两例":examples,"剩余度分":remainder,"原表前段天时分":duration,"先比或后比":[original,changed],"变换对照":changes}
+
+
+def two_way():
+    """两条竞争查法。固定六组成员再换位置，另列宽域。均不判实历。"""
+    from itertools import combinations
+    source = B["双向核对"]
+    people = "ABCDEFGHIJ"
+    needed = dict(zip(people,source["所需"]))
+    fixed = dict(zip(people,source["指定位置"]))
+    inside = B["月份清单"]
+    universe = [people[i%10]+str(1+(i+10)%12) for i in range(60)]
+    check(len(set(universe))==60 and len(set(needed.values()))==10, "输入种数")
+    check(all(k in inside[z-1] for k,z in fixed.items()), "专位必须在名单内")
+    def flags(left,right):
+        a, b = needed[left[0]], needed[right[0]]
+        x, y = int(left[1:]), int(right[1:])
+        return a in inside[y-1] and b in inside[x-1], fixed[a]==y and fixed[b]==x
+    def kinds(pair):
+        return "".join(sorted(t[0] for t in pair))
+    ref = source["卷604"]
+    old = ref[:3] + [source["卷五第四对"]] + ref[4:]
+    for table, expected in ((ref,6),(old,5)):
+        check(all(x in universe for row in table for x in row), "例组越界")
+        check([sum(col) for col in zip(*(flags(*row) for row in table))] == [expected]*2, table)
+    by_group = {kinds(pair):[] for pair in ref}
+    check(len(by_group)==6, "六对成员")
+    counts = [0,0,0,0]
+    fixed_counts = [0,0,0,0]
+    no_four = [0,0,0,0]
+    hits = []
+    def quarters(pair):
+        return {int(z[1:]) for z in pair} & set(source["四个位置"])
+    for pair in combinations(universe,2):
+        a,b = flags(*pair)
+        which = a + 2*b
+        counts[which] += 1
+        if not quarters(pair):
+            no_four[which] += 1
+        if which==1:
+            hits.append(pair)
+        k = kinds(pair)
+        if k in by_group:
+            fixed_counts[which] += 1
+            if which==1:
+                by_group[k].append(sorted(pair))
+    check(counts==[1675,85,0,10] and fixed_counts==[206,4,0,6], "无序异柱对照")
+    check(flags("A7","B12")== (True,False) and flags("A7","B8")== (True,True), "只换一位")
+    check(no_four==[755,15,0,10],"去掉四个位置")
+    extras = [p for g in by_group.values() for p in g]
+    check(all(len(quarters(p))==1 for p in extras)
+          and sorted(next(iter(quarters(p))) for p in extras)==source["四个位置"], "四组差异")
+    # 另一个域，日与时有序，允许两端相同。表五从子起，内部位置编号从寅起。
+    hcounts = [0,0,0,0]
+    formal, contrast = [], []
+    for day in universe:
+        first = people.index(source["子时起干"][people.index(day[0])])
+        for t in range(12):
+            hour = people[(first+t)%10]+str(1+(t+10)%12)
+            check(hour in universe, hour)
+            a,b = flags(day,hour)
+            hcounts[a+2*b] += 1
+            if b:
+                formal.append([day,hour])
+            if a and not b and not quarters((day,hour)):
+                contrast.append([day,hour])
+    check(hcounts==[679,34,0,7] and len(contrast)==6, "日时对")
+    diff = {frozenset(p) for p in formal} - {frozenset(p) for p in ref}
+    check(len(formal)==7 and diff=={frozenset(("H4","J4"))}
+          and ["D2","E7"] in contrast, "原书例在限定域中的位置")
+    check(len(hits)==85, "保留差例")
+    return {"统计列":["均否","仅名单","仅指定位置","均是"],"全体不同两柱":counts,
+            "去掉四处":no_four, "日时有序":hcounts,"按日配时两法都中":formal,
+            "按日配时排四处仅名单":contrast,"全域仅名单明细":hits,
+            "固定六对成员":fixed_counts,"仅名单命中":by_group}
+
+
 def run():
     report = validate()
     order = B["项序"]
@@ -145,6 +268,8 @@ def run():
     check(owner(1,14)==owner(2,14)==3 and place(30,1,14)!=place(30,2,14), "同主异区")
     check(segment(B["T19"][2],11)==3 and segment(B["T22"][2],11)==5, "第三类分歧")
     check(10 < 11 <= 12, "用途分界")
+    report["任职"] = appointments()
+    report["双向"] = two_way()
     return report
 
 
