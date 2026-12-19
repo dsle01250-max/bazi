@@ -195,6 +195,151 @@ def two_way():
             "固定六对成员":fixed_counts,"仅名单命中":by_group}
 
 
+def replacements():
+    """只考察经他人接替的入口，不尝试生成天文图。"""
+    dataset = B["替补试验"]
+    total, roles, original = (dataset[k] for k in ("人数","原职数","唯一联系者"))
+    check((total,roles,original) == (7,5,0), "替补域")
+    rows = []
+    for k in range(1,roles+1):
+        nominated = set(range(k))
+        counts = [0]*4
+        n = 0
+        for contact_mask in range(1 << (total-k)):
+            direct = {original} | {i for i in range(k,total) if contact_mask >> (i-k) & 1}
+            for mask in range(1 << (total-1)):
+                partners = {i for i in range(1,total) if mask >> (i-1) & 1}
+                sets = [partners, partners & nominated, partners & direct, partners & nominated & direct]
+                check(not sets[3] and sets[2].isdisjoint(nominated), "唯一性")
+                counts = [x + int(bool(y)) for x,y in zip(counts,sets)]
+                n += 1
+        check(n == 64*2**(7-k), "遍历")
+        check(counts == [n-n//64, n-n//2**(k-1), n-2**(k-1)*3**(7-k), 0], "集合计数")
+        rows.append([k,n,*counts])
+    check(rows[-1] == [5,256,252,240,112,0], "五人各一职")
+    return {"列":["不同人","试验数","只查原人","再限名单","再查起点","两项都加"],
+            "分组":rows,"共计":sum(row[1] for row in rows)}
+
+
+def transmission():
+    """可传递信息的充分性，以相对步数和表中列名为准。"""
+    from itertools import combinations
+    tab = B["递推对读"]
+    own = tab["逐区主管"]
+    check(len(own)==12 and own==B["十二落区主管"], "十二主管表对读")
+    pairs = [(x,y) for x,y in combinations(range(12),2) if own[x]==own[y]]
+    check(len(pairs)==5, "同主管位置对")
+    same = [[s for s in range(12) if own[(x+s)%12]==own[(y+s)%12]] for x,y in pairs]
+    check(same==[[0,6]]*4+[[0]], "同起点主管的平移")
+    distinguish = {tuple(own[(a+s)%12] for s in (0,1)) for a in range(12)}
+    check(len(distinguish)==12, "相邻两项唯一识别起点")
+    twice = sum(own[(x+s+t)%12]==own[(y+s+t)%12]
+                for x,y in pairs for s in range(12) for t in range(12))
+    check(twice==108, "两级位移")
+    alphabet = "ABCDEFGHIJ"
+    month, hour = (tab[k] * 2 for k in ("年起月","日起时"))
+    for i in range(10):
+        for x, start in ((month,2),(hour,0)):
+            check(x[i]==x[(i+5)%10], "成对标记")
+            check(x[i]==''.join(alphabet[(2*i+start+j)%10] for j in range(12)), "逐格还原")
+    check(len(set(month))==len(set(hour))==5, "等价类")
+    # b=0 指两张表中名称相同的第一位置，月表该列排第十一。
+    positions = [[month[i][(b-2)%12] == hour[i][b] for b in range(12)] for i in range(10)]
+    check(positions==[[False]*2+[True]*10]*10, "同名列")
+    check(all(month[i][(b-2)%12] == hour[(i+int(b<2))%10][b]
+              for i in range(10) for b in range(12)), "跨界校正")
+    check(all((alphabet.index(month[i][j])-alphabet.index(hour[i][j]))%10==2
+              for i in range(10) for j in range(12)), "同列序差")
+    return {"同主管位置对":[[x+1,y+1] for x,y in pairs], "每对同值步数":same,
+            "当前及下一位组合种数":len(distinguish),"一层同值":sum(map(len,same)),
+            "两层同值":twice,"各表等价类":[len(set(month)),len(set(hour))],
+            "两表同名同值":sum(sum(row) for row in positions),"跨界校正后同值":120}
+
+
+def three_stages():
+    """三条条件例逐条还原，另在同一严格序下测试三种选择顺序。"""
+    from itertools import permutations
+    own = B["十二落区主管"]
+    starts, first, dest, second = [0,6,7], [], [], []
+    for p,z,a in B["新九分条件例"]:
+        first.append(own[(p-1+9)%12])
+        dest.append(place(9,z,a))
+        second.append(own[dest[-1]-1])
+    check((first,dest,second)==([5,6,3],[8,11,2],[1,2,5]), "三条九分路径")
+    people = set(starts+first+second)
+    check(len(people)==7, "合并重复身份")
+    counts = [0,0,0]
+    witness = None
+    for order in permutations(sorted(people)):
+        # 仅用于区分程序，强弱表不从角度反推。
+        winners = [second[min(range(3), key=lambda i: order.index(stage[i]))]
+                   for stage in (starts, first, second)]
+        amount = len(set(winners))
+        counts[amount-1] += 1
+        if amount==3 and witness is None:
+            witness = [list(order),winners]
+    check(counts==[656,3408,976], "三路可分")
+    return {"比较起点":starts,"原主管":first,"新位置":dest,"新主管":second,
+            "得到一二三种结果":counts,"三异示例":witness}
+
+
+def symmetry():
+    """比较十二种编号反射。边界按原像与像的全部切点细分，取开段内部。"""
+    from itertools import permutations
+    own = B["十二落区主管"]
+    def flip(z, c=9):
+        return (c-z-1)%12+1
+    def cuts(d,z):
+        if d==30:
+            splits = (5,10,18,25) if z%2 else (5,12,20,25)
+            return set(map(Q,(0,*splits,30)))
+        return {Q(30*i,d) for i in range(d+1)}
+    def samples(d,c):
+        for z in range(1,13):
+            other = flip(z,c)
+            edges = sorted(cuts(d,z) | {30-x for x in cuts(d,other)})
+            for a,b in zip(edges,edges[1:]):
+                mid = (a+b)/2
+                yield place(d,z,mid),place(d,other,30-mid)
+    result = []
+    for d in B["项序"]:
+        rows = list(samples(d,9))
+        inv = [c for c in range(12) if all(y==flip(q,c) for q,y in samples(d,c))]
+        result.append([d,len(rows),sum(y==flip(q) for q,y in rows),
+                       sum(y==q for q,y in rows),
+                       sum(own[y-1]==own[q-1] for q,y in rows),inv])
+    check([d for d,n,r,_,_,_ in result if n==r]==[1,7,16,30], "同一反射")
+    check([d for d,n,_,_,a,_ in result if n==a]==[2,30], "同主管全覆盖")
+    check(result[12]==[30,60,60,0,60,[9]], "五段法的唯一编号反射")
+    bounds = {}
+    for key in ("T13","T19","T22"):
+        # 三张表的切点均在整度。除切点外，每个1度开段上主管恒定。
+        def manager(z,x):
+            if key=="T13":
+                return segment(B[key][::1 if z%2 else -1],x)
+            return segment(B[key][z-1],x)
+        grid = [[manager(z,Q(2*j+1,2)) for j in range(30)] for z in range(1,13)]
+        bounds[key] = [sum(grid[z-1][j]==grid[flip(z,c)-1][29-j]
+                       for z in range(1,13) for j in range(30)) for c in range(12)]
+        check(bounds[key][9]==max(bounds[key]),key)
+    check([bounds[k][9] for k in ("T13","T19","T22")]==[360,88,76], "同主角宽")
+    check([c for c,n in enumerate(bounds["T13"]) if n==360]==list(range(1,12,2)), "奇偶")
+    retained = sum(own[place(30,z,x)-1]==own[place(30,flip(z),30-x)-1]
+                   for z in range(1,13) for x in sorted(cuts(30,z)-{0,30}))
+    check(retained==0, "内切点按双侧左闭右开时单查")
+    # 把每个管理者、宽度、两个对应位置一起重新排序，另一组同步逆序。
+    left = [1,11,9,3,7]
+    right = [8,10,12,6,2]  # 按原管理者编号配对，使用时反序
+    variants = 0
+    for order in permutations(range(5)):
+        a = [left[i] for i in order for _ in range(B["T13"][i][1])]
+        b = [right[i] for i in reversed(order) for _ in range(B["T13"][i][1])]
+        variants += all(flip(x)==y and own[x-1]==own[y-1] for x,y in zip(a,reversed(b)))
+    check(variants==120, "逆序不足以确定原次序")
+    return {"列":["分项","开段","同一反射","同位置","同主管","通过的位置反射参数"],
+            "各项":result,"同主管角宽":bounds,"内切点同主":retained,"可逆排列":variants}
+
+
 def run():
     report = validate()
     order = B["项序"]
@@ -270,6 +415,10 @@ def run():
     check(10 < 11 <= 12, "用途分界")
     report["任职"] = appointments()
     report["双向"] = two_way()
+    report["替补"] = replacements()
+    report["层级"] = transmission()
+    report["分三层比较"] = three_stages()
+    report["镜像"] = symmetry()
     return report
 
 
