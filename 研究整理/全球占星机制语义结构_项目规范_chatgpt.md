@@ -1,8 +1,8 @@
 # 全球占星技术功能分类与统一描述体系
 
-GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R3
+GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R4
 
-> 2026 年 12 月 19 日生效　全球占星机制语义结构研究　沿用 R2 的功能优先次序，新增通用语言、原名索引、功能图谱与四项独立证据判断。
+> 2026 年 12 月 20 日修订　全球占星机制语义结构研究　承接 12 月 19 日 R3，增加独立翻译、整段对照与双向回译，保留原有功能字典和证据分列。
 
 ## 一　把一条技术译成别人也能使用的话
 
@@ -11,6 +11,22 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R3
 建议用一句话起草。“为了判断某件事，给定哪些资料，在什么条件下，按什么办法，得到什么，交给谁继续用。”下游未见就停在已知输出。只有出处与原名索引使用传统专名。
 
 例如，给定一个类别，列出其中全部成员。另一条给定类别和已过时间，选出此刻负责的一名成员。前者可以返回一人或多人，后者还须知道时点。把两条都缩成“找主管”，读者就无法复原它们的区别。
+
+### 从不同语言到整段规则的互译
+
+研究问题是各地是否用不同的技术语言表达了某些共同的组织关系。借用英语、法语、阿拉伯语、印地语和汉语的例子，语序、用词和表达长短可以不同。只有先辨明谈的是哪一类事，才谈得上比较两句话的意思。同题是比较的起点，两句话也可能给出相反的回答。
+
+各自翻译。按各自原文、版本和算例，分别写出本地规则要解决的问题。在看另一方的对应词以前，先说明删掉这一步会使哪件事无法完成。任何传统都不充当全世界的标准答案。原名和出处保存在索引，正文遮去专名仍应能读懂。
+
+把功能写成句子。F01–F12 只标出有哪些职责。另写明在什么时点、从什么位置起，以什么条件，谁对什么作了哪一步操作，产出几个什么结果，下一步怎样使用其中哪一项。区分职位、任职者、该人所在位置、入选资格和实际取得的权力。记录否定条件、例外、缺项与失效时点。
+
+把句子连成段落。从入口和初始盘面追到一项具体用途。每段逐步写明上句的哪个结果在下句被沿用、重算、替换或停用。允许一对多、多对一、次序变换和单方独有。分支、汇合与无对应处都保留。未见记为待核，有明文排除才记为不采用。
+
+分两次回译。先各自从中间句配合本方索引复原本方操作，用原例和例外复跑。再把甲段换成乙段，并反向试一次。逐项登记可保留、须补条件、会丢失和会额外引入的内容。改变一个能区分两种解释的条件，检查下一步是否仍能照用。程序回放、作者自查和独立盲译分开标注。
+
+例如，两段都说“选出当年负责人”。一段让此人参加下一轮，另一段取此人所在的位置再数。交付一名负责人的职责可以对译。下一步要人还是要位置，决定这两段能互换到哪一句。碰巧同一人兼两职时，要另找两职分离的例子。
+
+分级结论。能用同一套语言描述、能回答同一类问题、某项职责可对译、整段在限定条件下能双向替换、跨体系共享整体框架，逐层另证。只有同题时不能宣称同义。局部对译成功也不推出数学同构或历史同源。应保留可复查的失败例，用来解释各地改了哪一步、带来什么后果。
 
 ### 适用范围与四条规则
 
@@ -110,10 +126,14 @@ WHY　追到它实际解决的事项，说明还有哪些替代方式、改动�
 
 后续收录范围包括吠陀、塔吉卡、希腊化、阿拉伯语、波斯、拉丁及其他区域传统，也包括八字、紫微斗数、大六壬、七政四余、择日、预测等。年主、流年、界、面、藏干、司令、三合、三分性、接纳、互换禄、宿与分盘等原始线索继续保留。未收实例的体系只在范围内登记，不标作已完成。
 
-R3 接续 R2 的研究目标，R1 的位置、删项、逆推方法仍留在算法阶段。此前专题和原数学轨的历史记录均保留。
+R4 沿用 R3 的功能字典、十三字段、技术图谱和四项证据判断。R3 接续 R2 的研究目标，R1 的位置、删项、逆推方法仍留在算法阶段。此前专题和原数学轨的历史记录均保留。
 
-[前一版规范 R2](<https://docs.google.com/document/d/1ZTzuZr7OZOoAnEp6OHTr2_mnEeTYViOjlMIncG-3cs8>)　[专题 15](<https://docs.google.com/document/d/1-QceF4H3JbNp3IVnmbz7yT3z-egNTXRewtS70UaqhJQ>)　[接续索引 R30](<https://docs.google.com/document/d/1cmcqRWUWweaTREOUzdz81Wj6JiwLW0-QKsESzDtVjio>)
+[早期规范 R2](<https://docs.google.com/document/d/1ZTzuZr7OZOoAnEp6OHTr2_mnEeTYViOjlMIncG-3cs8>)　[专题 15](<https://docs.google.com/document/d/1-QceF4H3JbNp3IVnmbz7yT3z-egNTXRewtS70UaqhJQ>)　[接续索引 R30](<https://docs.google.com/document/d/1cmcqRWUWweaTREOUzdz81Wj6JiwLW0-QKsESzDtVjio>)
 
 ### 当前可用的入口
+
+[专题 22 整段互译](<https://docs.google.com/document/d/10ZEL6nl6eYFEKbFfIV5U_ypj6NqrdZzPXtsliGt2zoU/edit?usp=drivesdk>)　[接续索引 R37](<https://docs.google.com/document/d/1AvnjXevf5R1oH4Se2qpkUezWQGISBKcYNsXRiKahn5Y/edit?usp=drivesdk>)
+
+### R3 首次应用
 
 [专题 16 初次应用](<https://docs.google.com/document/d/1fWYgiThuYh_F2WskQOupeZzOm0PeeAqhPAaGo78rGRs>)　[接续索引 R31](<https://docs.google.com/document/d/19rJSzjPxc_0rtxHnfkeH901DAk2aOHNn2Eb8aZhW_EY>)
