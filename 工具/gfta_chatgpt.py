@@ -28,8 +28,6 @@ def validate():
         check(set(r["HOW"]) == set(fields) and all(v.strip() for v in r["HOW"].values()), key)
         check(r["功能"] and set(r["功能"]) <= set(F), key + " 功能")
         check(r["出处"] and set(r["出处"]) <= set(DATA["来源索引"]), key + " 来源")
-        plain = " ".join([r["WHAT"], *r["HOW"].values(), r["WHY"]])
-        check(not re.search(r"\bD\d+|八字|人元司令|藏干|天干|地支|天乙|星座|三分性|塔吉卡|五行|Varga|Hora|Haddā|Triṃśāṃśa", plain, re.I), key + " 原名泄漏")
     for e in DATA["连接"]:
         for p in ("上游","下游"):
             k, f = e[p].split(":")
@@ -342,6 +340,8 @@ def symmetry():
 
 def run():
     report = validate()
+    audit = whole_chart()
+    report["整盘核查"] = {k: audit[k] for k in ("问题数","路径数","线索数","逐干","按类")}
     order = B["项序"]
     check(order==[1,2,3,4,7,9,10,12,16,20,24,27,30,40,45,60], "项序")
     check(sum(B["十六项上限"])==20 and len(B["十六项上限"])==16, "权重")
@@ -422,13 +422,89 @@ def run():
     return report
 
 
+
+def check_blind():
+    """只在主动进行遮名试验时提示原名，不改变正式条目的证据等级。"""
+    p = re.compile(r"\bD\d+|八字|人元司令|藏干|天干|地支|天乙|星座|三分性|塔吉卡|五行|Varga|Hora|Haddā|Triṃśāṃśa", re.I)
+    hits = {}
+    for key, r in T.items():
+        words = set(p.findall(" ".join([r["WHAT"], *r["HOW"].values(), r["WHY"]])))
+        if words:
+            hits[key] = sorted(words)
+    return hits
+
+
+def whole_chart(names=False):
+    """R5 按用途索引本方用例。分路是研究问题，不建立跨书的调用边。"""
+    view = DATA["整盘研究"]
+    cited = set()
+    routes = 0
+    def register(line, size):
+        check(len(line) == size and all(x.strip() for x in line), line)
+        ids = line[-1].split()
+        check(set(ids) <= set(T), line)
+        cited.update(ids)
+    for task in view["问题"]:
+        check(all(task[q] for q in ("题", "问题", "路径", "共同", "改写", "检验", "保留")), task)
+        for line in task["路径"]:
+            register(line, 5)
+            routes += 1
+    for line in view["线索"]:
+        register(line, 4)
+    check(view["规范"] == "R5" and "项目研究规范 R5" in NORMS, "规范版本")
+    check(len({q["题"] for q in view["问题"]}) == len(view["问题"]), "重复问题")
+    check(len({q[0] for q in view["线索"]}) == len(view["线索"]), "重复线索")
+    # 比较当日所需成员能否由一张固定名单筛出，不断言两书共用同一表。
+    group = {c: i for i, row in enumerate(B["索引"]["成员五类"]) for c in row}
+    branches = "寅卯辰巳午未申酉戌亥子丑"
+    check(len(B["月份清单"]) == len(B["分日表"]) == len(branches), "十二月")
+    monthly, outside, coarse = {}, [], []
+    for z, members, spans in zip(branches, B["月份清单"], B["分日表"]):
+        days = [v for v, width in spans for _ in range(width)]
+        check(len(days) == 30 and set(members) <= set("ABCDEFGHIJ"), z)
+        status = [2 if v in "XYZ" else int(v not in members) for v in days]
+        missing = [group[v] not in {group[c] for c in members} for v in days]
+        outside.extend([z for i in status if i == 1])
+        coarse.extend([z for miss in missing if miss])
+        monthly[z] = dict(名单=members, 分日="".join(days), 逐干=[status.count(i) for i in range(3)],
+                           按类=[30-sum(missing), sum(missing)])
+    daily = [sum(r["逐干"][i] for r in monthly.values()) for i in range(3)]
+    check(monthly["卯"]["名单"] == "B" and monthly["卯"]["分日"] == "A"*7+"B"*23, "卯")
+    check(daily == [261, 53, 46] and len(outside) == 53, "逐干包含检验")
+    check(coarse == ["亥"]*5 and monthly["亥"]["分日"].startswith("E"*5), "五类包含检验")
+    # 对照 T153、T154。三宿组首据颂读，另存英表异读。
+    period = B["专题25"]["九位"]
+    persons = period["次序"]
+    check(len(persons) == len(set(persons)) == 9, "人员数")
+    one = {z: who for who, row in zip(persons, period["逐宿表"]) for z in row}
+    three = {(z+i-1)%27+1: who for who, z in zip(persons, period["据颂组首"]) for i in range(3)}
+    check(set(one) == set(three) == set(range(1,28)), "宿位置")
+    check(all(one[i] == persons[(i-3)%9] and three[i] == persons[((i-6)%27)//3]
+              for i in one), "不同的进入点和更换步长")
+    result = dict(整盘研究=view, 问题数=len(view["问题"]), 路径数=routes, 线索数=len(view["线索"]),
+                  逐干顺序=["在列","不在","土项待核"], 逐干=daily, 按类=[360-len(coarse),len(coarse)],
+                  月表=monthly, 两种宿序=[[i,one[i],three[i]] for i in range(1,28)])
+    if names:
+        result["材料"] = {k: [T[k]["名称"], T[k]["出处"]] for k in sorted(cited, key=lambda n:int(n[1:]))}
+    return result
+
+
 def main():
     ap=argparse.ArgumentParser(description="校验、按功能筛选或并排查看通用描述。")
     ap.add_argument("ids",nargs="*",help="技术编号，如 T13 T17 T18 T19")
     ap.add_argument("--function",choices=list(F))
     ap.add_argument("--names",action="store_true",help="显示原名和来源索引")
     ap.add_argument("--edges",action="store_true",help="显示与所选记录相连的关系")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--structure", action="store_true", help="按整盘用途查看路径、待查线索及成员检验")
+    mode.add_argument("--blind-check", action="store_true", help="可选的遮名用词提示，不影响研究登记")
     args=ap.parse_args()
+    if args.structure or args.blind_check:
+        if args.ids or args.function or args.edges:
+            ap.error("整盘与遮名模式请单独查询")
+        validate()
+        print(json.dumps(whole_chart(args.names) if args.structure else check_blind(), ensure_ascii=False))
+        return
     if not (args.ids or args.function or args.names or args.edges):
         print(json.dumps(run(),ensure_ascii=False))
         return
