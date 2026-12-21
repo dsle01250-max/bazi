@@ -263,13 +263,17 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 ### 当前入口与复核
 
-[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
+[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-图谱的“整盘研究”收录五组问题和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure 查看全部路径及两类成员检查。附加 --names 可展开材料索引。原检查入口与技术编号保留。
+专题 30 以萧昭四柱检出盘外禄马同位。十二支正马前后二辰分别与库位、中位同值，换四库飞马即失效。多罗透斯三主通表按组内次序可重建塔吉卡直取表 24 格，另法有 8 格不容该人入选。Kedar 三年仅改分组提名，三次换人、两次改变有照名单、年主表选不变。1955 年表与后文的冲突仍存。
 
-专题 30　由一个已知位置，怎样决定接下来查谁、查哪里？
+图谱的“整盘研究”收录五组问题、二十三条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_30_chatgpt.cjs 复核十二支、二十四格和三张年盘。
 
-先从“如何由一个位置决定还要看哪些位置或参与者”出发，分别复原《三命通会》将星、华盖的起支与实见条件，多罗透斯 I.4 的多人取用和托勒密第四组的共管。补查阿拉伯语及印度传统的同题用例。看整盘后续怎样使用取到的位置、名单与次序，保留不经这一组也能完成任务的办法。
+专题 31　同一个人兼有多项资格，这些资格分别算分、只算一次，还是到平手时才使用？
+
+先从 Kedar 三年五项与五种力量分表追到具体加分处，再对读《年占宝鉴》与阿拉伯材料的不同次序。另查中国同一干同时透出、通根、得令时原例怎样逐项使用。保留没有数值的判断，检验用同一总分能否重现原判。
+
+[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
 ### 早期应用与版本记录
 
