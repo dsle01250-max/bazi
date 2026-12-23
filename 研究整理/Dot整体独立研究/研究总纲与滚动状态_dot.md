@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-23｜DOR-036｜公开仓库研究记录
+作者：Dot｜2026-12-23｜DOR-037｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -7,6 +7,53 @@
 ## 正式总纲（2026-12-18 用户确认）
 **各体系为什么要设这一层，它在整套盘里负责什么，下游怎么调用它；不同文明又怎样保留、拆分或替换这些职责。**
 研究对象是整个项目，不以八字或任何一派为模板。先恢复原书使用顺序：为谁解决什么问题 → 这一层添加了什么能力 → 下一步实际读取哪个对象或字段 → 去掉它会损失什么 → 别处是否由多个部件接手。原文能证明的用法、研究者解释的功能后果、作者改造动机分开记。比较同题、同职责、连接相似、整体框架四层；算法与数学在职责界定后进入，不从同名、同数或相似公式推出同源。继承 R2 的标准，不承接主线专题 10 的对象与执行顺序；DOR-001 的颁历换界保留为候选，不再作为当前入口。
+
+## DOR-037｜爪哇：同一组出生资料同一计算入口可以得相反结果；历日标签仍在而择日权可另交（2026-12-23）
+**接DOR-036的多输入、资料补缺，扩到未收实例的爪哇Pawukon和Primbon。** 实时核主线 f7babd46e530ae0046f66a1201dff3d303848985 与R5，定向查主线目录并复读GZ510（时空、择时功能）、GZ556（并存历日编码）、XVAL-011-A6（本命与择日同名不同输入）。本支DOR-009/017/026/027已核玛雅、纳瓦和波利尼西亚周期用法；DOR-023/024已核合婚多读法。爪哇为新地区，本轮原书释例、手稿校释及实地口承分别取证，不重算历元、不将今日习俗倒推古代。非全仓全文查重。
+
+### 一、不是以一颗星的位置给出生者当唯一主管：一周身份分送多个用品. 
+[Van der Meij 2019，Wacana 20.1，印135–141，图1与注8](https://scholarhub.ui.ac.id/wacana/vol20/iss1/7/)实读[全文及Cod.Or.6405原文转写](https://www.academia.edu/90240864/Gods_birds_and_trees_Variation_in_illustrated_Javanese_pawukon_manuscripts)。30个具名wuku各七日，连续周期210日；每周标签并不是各有唯一可计算的行星。Leiden Cod.Or.6405首周Sinta的说明实际把同一周出生人的多个方面分交不同表项：
+- 神Bathara Yama Dipati对应性情的一组解释；旗帜又涉及任职；前置建筑涉及表现方式；乌鸦与智慧、青春有关；树Gendhayakan涉及对他人的庇护；半月图符（此图并未画出）另有性情解释。
+- 另列一项婚姻方面的不利说明以及相应selamatan共同饮食仪式，配阿拉伯祈祷词slamet、礼酬。再列该周Kala方位东北与七日避方。现代释文将七日理解为仪式以后，原转写只写七日不要去Kala所在方向，具体起算时点要保留歧义。不引用食物数量为证，因为现代作者注7有推释。
+因此首周输出是一组并行角色，不是把神、鸟、树、建筑都当星体，或把周占缩为单一性质。该书另有五日市场周（pasaran）和七日周等组合栏目，同周内还有多组信息。文本和图像不是每项必然双写，本轮未独立读Cod.Or.6405手稿图；采校释并保留未见直接执行个案。
+同论文印145–149、图7–10及末表（[全文带图注](https://www.researchgate.net/publication/332561174_Gods_birds_and_trees_Variation_in_illustrated_Javanese_pawukon_manuscripts)）：例如第11周Galungan在Cod.Or.2230配Wisnu与Wijayakusuma树，而Cod.Or.6405配Kumajaya与Tangan树，MSS Jav36配Dhewa与Tangan；鸟名称相近。第14周Mondhasiya的Cod.Or.2230配Durga，其他已查配Brahma，不把同神异拼和不同神混数。第18周Marakeh另有文本未写鸟而图可见鸟的例（Cod.Or.11.650图15）。甚至编者指出某些图版一部分是委托制作，未必实际用过。故同周同名、不同神/树和省画各是不同可研究变量；缺乏具体变更原因与替代后断语数据，不把任一抄本定为其他抄本的改制来源。这里的图像差异不能单独证明其占辞下游真的变动。
+
+### 二、合婚的书本把同样的时间信息分成多条互不兼容的路径
+以Kangjeng Pangeran Harya Tjakraningrat著录《Kitab Primbon Betaljemur Adammakna》[Commons馆藏式数字文件目录，2018版著录](https://commons.wikimedia.org/wiki/File:Kitab_Primbon_Betaljemur_Adammakna.pdf)为本轮核读版本，不冒称最早印版。已**目读原页影像印13、14、15、17、18**（[PDF14](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kitab_Primbon_Betaljemur_Adammakna.pdf/page14-1920px-Kitab_Primbon_Betaljemur_Adammakna.pdf.jpg)、[PDF15](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kitab_Primbon_Betaljemur_Adammakna.pdf/page15-1920px-Kitab_Primbon_Betaljemur_Adammakna.pdf.jpg)、[PDF16](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kitab_Primbon_Betaljemur_Adammakna.pdf/page16-1920px-Kitab_Primbon_Betaljemur_Adammakna.pdf.jpg)、[PDF18](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kitab_Primbon_Betaljemur_Adammakna.pdf/page18-1920px-Kitab_Primbon_Betaljemur_Adammakna.pdf.jpg)、[PDF19](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kitab_Primbon_Betaljemur_Adammakna.pdf/page19-1920px-Kitab_Primbon_Betaljemur_Adammakna.pdf.jpg)），配Wikisumber校录。不是五张独立古本，也未校全书。
+| 原书条号 | 原例或操作（历史分类） | 必须保留的输入、去向 |
+|---|---|---|
+| [15，印12–13](https://jv.wikisource.org/wiki/Kaca:Kitab_Primbon_Betaljemur_Adammakna.pdf/14) | 男Jumuah Kliwon=6+8=14，女Jumuah Paing=6+9=15，分别除9余5、6，查对照表归财用方面可取 | 两个出生历日和独立余数，查双输入表而非把两数直接相加 |
+| 16，同页 | 男Jumuah Pon=13、女Kemis Paing=17，先合为30，再除4余2，读Gembili类 | 先合并、后取1一4类，不需保留各人余数给本条 |
+| 17，同页 | 直接以男女七日星期标签查配对表 | 保留dina，不要求pasaran数值或总分。不能由上两条总值唯一恢复 |
+| [18，印14](https://jv.wikisource.org/wiki/Kaca:Kitab_Primbon_Betaljemur_Adammakna.pdf/15) | 两人分别取名首尾爪哇字形及表值，除9，教学例11、13各取2、4，对表为可取 | 名字本身是替代输入，不是求原出生日期；该表与15的余数表文本不同 |
+| 19–[20，印15](https://jv.wikisource.org/wiki/Kaca:Kitab_Primbon_Betaljemur_Adammakna.pdf/16) | 19以名字首尾、另一字值表合值除7；20只取名字首字，表值例ma16、da6合22除5余2，得Lungguh | 名字不是单一编码：不同规则选用的字、赋值、分支和输出均改变；原影20数字22、2清楚 |
+| [22，印17](https://jv.wikisource.org/wiki/Kaca:Kitab_Primbon_Betaljemur_Adammakna.pdf/18) | Rebo Paing及Kemis Pon，7+9+8+7=31，除10得1；另一教学输入28，除10余8超出表域，改除7得第7类 | **先尝试除10；若余数超7，换到另一除数**，不能以单一模7替代，因为31先用模10。整除取表末类而非空输出（28÷7标7原影确见） |
+| 23，同页 | 男Akad Wage9、女Slasa Legi8，合17除5余2，标dana | 这份书的五类次序不同于20、也不同于下文S村口承，不得因同为模5合表 |
+
+所有例为原书示例，不是已知真实婚姻应验。特别两条相邻条目[24与25，印18](https://jv.wikisource.org/wiki/Kaca:Kitab_Primbon_Betaljemur_Adammakna.pdf/19)组成一个强反证。下表抄原图列（不重建出生阳历）：
+| 项 | 男 | 女 |
+|---|---|---|
+| 七曜 | Rebo 7 | Jumuah 6 |
+| 五曜 | Kliwon 8 | Pon 7 |
+| 月 | Suro 7 | Sapar 2 |
+| 日期 | 20 | 14 |
+| 年名 | Allip 1 | Wawu 6 |
+表列总数78。No24把余数1/4/7列wali不利，2/5/8列panghulu中，3/6/9列pangantèn有利；原书同例78除9余6，判有利。**No25明确直接沿用24的求和方式但只改除数为3**，其表1为begja可取，2为lara不利，3为pati更不利。本轮把原例78带入25，整除记第3类（沿原书22/23/24以末序表示整除的惯例）。No25原文没有再列78的完整结果，故这一步标为研究者局部代入而非第二个原例。这个结果相反，并非由于输入、所问、同一人多条资格或总分精度有变。原书未见选23/24/25的解释、优先级或投票规则，不能平滑成共同总评分；**相同算术类和余数等价并不保证功能/赋义等价**。
+
+### 三、同一形式从合婚转用于择期：同时还存在不用总数的入口
+宫崎恒二[《ジャワにおける占いと社会変化》1983，印132注5、135–137](https://www.jstage.jst.go.jp/article/minkennewseries/48/2/48_KJ00003548548/_pdf/-char/ja#page=7)，1981–83日惹调查。印136原影已目读，其它页用OCR校读。当地S村老人口述，七日与五日各自赋数：Legi5、Paing9、Pon7、Wage4、Kliwon8；Rebo7、Setu9、Jumuah6等。weton通常仅指35日合标签，不等于出生的全日期或wuku；出生日期还可有月、年或周名地址。
+- 印135教学例Setu Legi男14、Jumuah Pon女13，总27，从sri、lungguh、gedong、lara、pati五语循环唱数，停在lungguh。作者明确说同形式的书本用除5取余。他所引用旧版《Betaljemur Adammakna》印15的名称规则与本轮2018版印15 No20名前字取数同类，但**本轮2018版印15是姓名而非weton**。旧版本书未得，暂不决定是旧本差异还是引用层误判。2018版No23虽是weton除5，类序却为sri、dana、lara、pati、lungguh，所以不可把S村口承写成23的逐数同义法。
+- 原影印136正文明确：村中把同套五语用在建屋或婚礼择日，但这时输入仅是拟办事之日的星期和pasaran赋数，而非双方出生的赋数。**合婚判断、单一事项择日可共享形式，不必共享入口或输入人数。** 作者所查旧本对应条只用于相配；保留“书本与口传的使用差别”而非无据断言书本所有版本绝无他用。
+- 同段还记合数25单独避忌、两人出生pasaran为Wage与Paing需忌以及Legi与Pon另有说法，不要求只比较总数。以原教学例27为参照，构造未作历日换算的形式反例：Rebo Wage 7+4=11、Rebo Paing 7+9=16，合仍为27，因此五语法仍Lungguh，但Wage/Paing条另判不利。构造的两名义weton不是实证婚配，也不知道两条规则有何总优先。原影关于9和8重合另有语句，与前述Wage4/Paing9的单日赋值不相称，保留为未解解释而非篡改赋值。删去pasaran标签而只留neptu总数，就无法调用这个具体禁忌。
+- 出行方位按pasaran、dina各自配方，可并列但不是同一张方向表；Kliwon配中而没有外出方向禁忌（不是所有事务都可行）。个人另有自己的weton回返及亲属纪念日的规则；还看伊斯兰-爪哇历月名（Besar vs Sura），因此仅35日索引不足以恢复全套择日。这些是村内口传资料，不认为所有爪哇人遵守。
+
+### 四、一个活的传统提供了不需要假定的「下游改写」证据
+同一调查印138–139（[PDF10–11](https://www.jstage.jst.go.jp/article/minkennewseries/48/2/48_KJ00003548548/_pdf/-char/ja#page=10)）：附近P地区早年有居民记忆的因出生日期不合、父母否决婚约的实例，调查时未见再公开以这种理由阻婚。婚礼安排改为假期，面临青年在城工作与求学的时间限制；稻作也从私人按历择日转为同一水利系统的土地次序协调。印139还指出，当时仍可拿同类weton不合解释已婚夫妇或亲属的既有不和，却不再必然让该方法决定是否结婚。此为1980年代特定调查和研究者现场解释，非普遍现状，也不是占断真实性检验。
+**因此规则存在、规则被调用、规则具有最终决定权、事后拿它解释事情，是四种状态。** 可以保持同一生日标签和判断关系，但下游从婚前资格筛选改为婚后叙述，或让别的排期机制决定何时办事。不能因为同一primbon仍抄、仍在出版就推定原来的决策功能仍在执行。宫崎指出口承淡化而书面知识扩大，也提示古典文本传播量不等于实务使用量。
+
+### 五、R5 功能裁决
+同一地区先辨三个入口：出生wuku（周）→多种神物归属及事项说明；出生weton与扩展日期字段/姓名→不同合婚评价；候选办事日→独立时地选择。前者保留命生周的分类，后二者可能只需部分字段，却不保证能够逆推其完整出生身份。与DOR-024印度合婚之分项与条件复查、DOR-007中国公历日注/个体相主的入口对比：爪哇有额外的**同一输入同一总数，细分类取余或赋义却对立**的公开原书反例；与DOR-011印度地方改用别的选时字段对比：实际村落的社会安排可以接管择期而保留历日记忆。共同职责可以比较，不预设星曜宫位或相同数学算法。材料对同书并置相反判断如何整合仍不足，需另查不同年代Primbon、具名实务和如何取用的原文；下一轮可转向邻近巴厘/东南亚或其他区域的并行周期具体实例，扩大非黄道型覆盖。
+
 
 ## DOR-036｜缺出生资料时：重造完整入口、只补命宿、校正一度与保留近似值不是同一个工作（2026-12-23）
 **接DOR-035的精度与未知字段，检查原典是否明确允许替代入口，替代后交付什么。** 实时核主线 f7babd46e530ae0046f66a1201dff3d303848985 和GFTA R5，定向目录查重、复读GZ1023/GZ1161的27/28宿双表与望宿锚，GZ981的生刻分段、GZ1151的497前望星历复装。不重算。DOR-024/025已核姓名代婚宿和Sahl择时缺本命而问事的用法；本轮新证是印度失盘重建和唐译佛典只补命宿，并对照希腊校正及子平粗精资料入口。本轮未实校手稿、未作全仓全文查重，古代规则不作现代可靠推测出生时间的建议。
