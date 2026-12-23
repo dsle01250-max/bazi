@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-23｜DOR-040｜公开仓库研究记录
+作者：Dot｜2026-12-24｜DOR-041｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -7,6 +7,39 @@
 ## 正式总纲（2026-12-18 用户确认）
 **各体系为什么要设这一层，它在整套盘里负责什么，下游怎么调用它；不同文明又怎样保留、拆分或替换这些职责。**
 研究对象是整个项目，不以八字或任何一派为模板。先恢复原书使用顺序：为谁解决什么问题 → 这一层添加了什么能力 → 下一步实际读取哪个对象或字段 → 去掉它会损失什么 → 别处是否由多个部件接手。原文能证明的用法、研究者解释的功能后果、作者改造动机分开记。比较同题、同职责、连接相似、整体框架四层；算法与数学在职责界定后进入，不从同名、同数或相似公式推出同源。继承 R2 的标准，不承接主线专题 10 的对象与执行顺序；DOR-001 的颁历换界保留为候选，不再作为当前入口。
+
+## DOR-041｜马达加斯加：固定十二名、月内二十八位和实体房屋可共用名称而不共用参照（2026-12-24）
+接DOR-040转入马达加斯加，实时核主线 f7babd46e530ae0046f66a1201dff3d303848985、GFTA R5；复读GZ430/431五姓宅图与分层许可、GZ791藏历双日序、GZ993民日与精确时刻归属。不重算旧历、未全仓全文查重。本轮取Antaimoro历史文书、Sakalava实地资料、Merina观察三类材料，区分地方实践、文本制式与研究者归纳。无占星实际效验或健康判断。
+
+### 一、原语史录确实同时保留月份、周日与星宿性质的日期字段
+E.-F. Gautier、H. Froidevaux 1907 [《Un manuscrit arabico-malgache sur les campagnes de La Case dans l'Imoro》印16、18–21、24–26](https://tpsalomonreinach.mom.fr/files/original/3d8589a24b6f07fe4490986bc46a9dc0b2d0dd17.pdf#page=18)。原语用阿拉伯字母书写，今读编辑罗马转写、译文和评注，非17世纪手稿原影。A为晚近传抄，B为1902年受命誊录，两者共同段同一记录传统，不作两份独立观测。印16将 *vola* 月份、*andro* 民日、*vintana* 星宿性标签分列。如Maka月、Alarobina（星期三）、Asaratan（对应Asorotany）。不是一个星宫名的三种翻译。编辑依Vergely及Ellis表读Maka为Adimizana月，Asorotany名覆盖8–10日，合周日才能进一步定位；每月另有由月名所属星群命名的额外一两日。例如Maka月的Adimizana不但在15–17日出现，月末29日也出现。这里只复读其法，不做绝对古日换算。
+印20–24的地方年入口不一致：Merina Alahamady，Antanosy据Flacourt Vatravatra（Adaoro），Antaimoro所刊手稿以Asaramasay（Alahotsy）为首。记周曜名标识年度，也记一周内同样名称的日，两者语义不同。编辑的公历对齐依Flacourt推定1650新月与邻省共用历制、年度星期名连续的假定，并明说跨省假定不足；不得采为无条件精确历元。文书又记稻谷收获后数月名依序流逝、下一周名年开始，再经若干月种稻；历史叙事以日期字段组织，而不必每一次均现场演算星盘。作者说日期还负占时作用，属其解释，不以殖民时代的价值评价为本地作者的明确动机。
+同一制式名称并不要求各地同一物理时间。Merina早期年份游移的Ellis观测及1883年后以女王生日11月22日定Fandroana，见该书印20及Sibree亲历 [《A naturalist in Madagascar》印87–89](https://www.gutenberg.org/cache/epub/68708/pg68708-images.html)、Hocquard [《L'expédition de Madagascar》印151附近](https://math.univ-angers.fr/~jaclin/biblio/livres/hocquard_l_expedition_de_madagascar.pdf#page=151)记当时实际收到11月22日礼仪邀函。不能因公共节日使用固定日期就断定所有月份原本是太阳历、或全岛民间历本同步重置。
+
+### 二、同一个1971日期，两个本地历本给不同月内标签；重复的末日不必计作同样输出
+Jean-François Rabedimy 1980 [《Vintana-Andro》印236–246（PDF约249–258）](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf#page=252)，著者来自田野研究并引本地1971年历，区分tety andro逐日观察与isa lava逐个数等法。下表是其**两份原刊表中的同日文字**，不是本项目重新排出的现代日期。第一据Andriamialy E.《Alimanaka Malagasy, Fanandroana》1971印29–30，第二据Rakotonirainy 1971《Kalandriem-panandroan-bolona Malagasy sy Tetiandro》。原历本未独立得到，图表电子版可读，截图不稳定，不能声称逐页原影校完。
+| 1971公历 | isa lava（印240–241） | 称太阳法的历本（印245–246） |
+|---|---|---|
+| 5月25日 | Adimizana月第1日，vava Adimizana | vody Adizaoza |
+| 5月26日 | 第2日，vonto Adimizana | vava Asorotany |
+| 6月2日 | 第9日，vonto Adijady | vava Adimizana |
+| 6月15日 | 第22日，vava Asorotany | vody Alohotsy |
+| 6月21日 | 第28日，vody Asombola | vava Adizaoza，manary（弃） |
+| 6月22日 | 第29日，vava Adimizana再现 | 下一朔行另列“21／星期二／tsinana Asorotany 0h57”，日号与前行重复，待校 |
+原报告在第二表后把5月25日又说成Adizaoza第一房，而原表标末房；不暗改其一。第一表称5月24日15:32月出现，因过中午从次日计第1日；据其规则上午则当日本位。书还区分肉眼不可见的最初两日hitam-biby和首次目见，不以15:32当确实能肉眼见到新月，且表为印历，可能是推算时刻。未核该分钟的现代月相。
+月底有三种处理：isa lava计回到vava Adimizana作为闭合第29日；Maxim方法仍有闭合日但以mamoroandro另名，不再计同一房名；另有删去回返标签的manary说。作者转述Sambofialofa与1969 Nagnandroa访谈则称四母类月份与八子类月份可能采用不同的月底处理，需要实际新月判定。书内有名义28、29、30/31及352天等不同叙述，未统一为一个可算历法。**表名同为vava/vonto/vody，不足以判断重启依据、日期归属及是否回返。** 与GZ791藏历及DOR-026毛利同题均是计数标签与连续民日分开，不能据缺重规则判定同源。
+
+### 三、相同十二名还可改作空间、房内身份及事项分类，但不是所有用途都读完整十二名
+James Sibree 1892 [《Divination among the Malagasy》印219–222](https://en.wikisource.org/wiki/Page:Folk-lore_-_A_Quarterly_Review._Volume_3,_1892.djvu/228)据Dahle与当代材料：4个名称各3位，8个名称各2位，内地月日名称取母名加序号；早期东南材料另保留28阿拉伯月宿名的记录（Flacourt原书未读）。具体日用：Asorotany第一、第二位供移葬择日，第三位反而不合；Adimizana第三位利出生但不宜商业；Alakarabo第一位用于新居入宅。证明细分位置确实被下游引用，不能仅凭月份名给统一评价。印222房屋图的东北角为Alahamady；文称当天相应的空间不宜给特定人占用，属于日期到实际空间约束的调用，而不是取东方实见行星。本轮访问该页图像与文字，未完整原图校勘。
+Maurice Bloch的1964–66 Imerina实地报告 [《Astrology and Writing in Madagascar》印142–148，收录于1998文集](https://letrasindomitas.wordpress.com/wp-content/uploads/2018/11/maurice-e-f-bloch-how-we-think-they-think_-anthropological-approaches-to-cognition-memory-and-literacy-1998-westview-press.pdf#page=153)图9.1为12名称及4基本方向；图9.2实体房的东北Alahamady、东南Asorotany、西南Adimizana、西北Adijady，其余两名每墙。日常席位以NE尊、SW卑的顺序处理，普通房间错向不一定被视为惩罚；典礼中的方位礼节更严格。Rabedimy印349–350同样明言座位按方位和年龄地位，而非十二vintana的逐项属性。其文字西墙两个名称列Alakarabo与Alohotsy（北墙又有Alohotsy），与Bloch图的Alakarabo、Alakaosy不同，保留原文冲突，不能补成某一作者原图。房屋方位可只用4方向或尊卑轴，而不是12分全盘每次调用；生年、月宿性质亦不必参与席次。
+进一步Rabedimy印30附近称墓地先由所有者给出地块，再由专家在Asorotany所涵范围选确切地点，并另取Asorotany日为建造时间；同名用于时与地，但同一标签不能单独给出地块精确坐标。印47–49记不同地区炉灶位置及殖民后移到附属空间的实际变化，表明固定方位可保留而物质承载物可移；不证明最初的房屋规则由某一外部星占盘改造。
+同一作者印247–253引Rakotoarisoa 1979的另一张36分表：每个名称均有三位、每位10日。Adimizana的首/中/末分列婚姻联结、分离争执、协议签署等事项，并非Sibree说第三位坏商业的同一张日用表。作者明确说未见当地mpanandro实际采用此36分方案。其列删除中位的示例只有七名，漏Alakaosy；虽总结8个子类中位全删，不补其漏字或按整数同构声称下游也保留。36表是另一版本/可能规则，不能称传统等分十度面已证。
+
+### 四、全盘呈现图、实际使用方式与选择响应层次必须分开
+Pierre Vérin、Narivelo Rajaonarimanana 1991 [《Divination in Madagascar: The Antemoro Case》印53–61](https://www.academia.edu/43873701/DIVINATION_IN_AFRICA)区分择日与另一路解释既发生问题的sikidy。有时同一实践者兼做。其转述Vig原图例（印56–58）明示：固定十二月份空间标签不动，以某事件落在头位Adaoro作为计数1，顺向数28至Alahamady末位；末位另被查取性质与后续响应。此不是另起一张12星座盘，也不是通常从Alahamady启动的历月日序；是**把事件作为计数起点，在固定表内向前取另一位置**。来源是Vig图及转述，未获其原图完整校勘，非实地特定日期。作者并指出研究者整理的规整表格并非每位本地术士实际拥有的表。
+印60–61两件手稿材料：同一出生月Alohotsy有个人曜日宜忌（例如星期四、星期一、星期六），与Sibree印223的一般曜日类别中月曜/木曜列不利有所不同；来源、范围与对象不同，不能判矛盾或推一般表被全局覆盖。另一份马达加斯加科学院10号未出版稿，将同类偶遇事件按发生月份取不同事项，如Alahasady、Asombola、Alakaosy各有不同文字预兆。原文未得，仅作者译段；说明事件性质还不是结果，月份另作解释入口。没有对医学、事件效验或问题解决能力的判断。
+Bloch印145–147观察当地术士常不求精确出生时刻，转用问占以定行动；他以个人地位竞争解释为何繁复图表与实际短路并存。作者现场见两名长者婚礼前竞争阐释仪式；其社会学解释不能推广全部Antemoro，也不能说所有占星分类只是装饰。与DOR-025的Sahl缺出生资料而另起问盘属于同题异法（两者具体资料与接续关系不同），和DOR-038巴厘年度锚保留而具体当地处理另定相比更明确地提示：繁复结构的存在不能证明正常情况下必逐层走完。
+**R5局部裁决**：同名十二分可同时表示年度月份、月内分组、空间地址、事项；每路必须保存相位、细分宽度、事件/人物、方位或历本、起点及实际读值者。明确新增本地例：同日不同占时标签；实体房屋固定标签与事件起算可同时成立；某些社会席位直接读方位无需进一步星名。不得用十二名称或28整数证明同源，也不能将现场略过的处理虚构成必有的一层。下一轮优先找更早的实际sorabe术书/Flacourt原章和地方历法的真实民日记载，择证据最清晰的点推进；无实质进展转远方传统。
 
 ## DOR-040｜缅文原表与若开材料：疑似左右换位，而同盘可用于本人、他人、名字和事项选任（2026-12-23）
 承DOR-039的水曜格名冲突，取缅文实践者直接发表的操作材料作独立对照。实时核主线 f7babd46e530ae0046f66a1201dff3d303848985、GFTA R5；复读主线GZ864婚嫁九图、专题02及26，定向目录查重，不重跑其洛书、格局或分期数学。本文比较明示表、图中的位置及跨人调用，不运行全域数学实验，不证明古代源流或吉凶效验。
