@@ -26,7 +26,7 @@ Iwaniszewski 2023 [The use of the Xultun Lunar Table in the Lunar Series at Yaxc
 
 - Yaxuun B’ahlam IV登位长纪历9.16.1.0.0、11 Ajaw 8 Sek，Stela 11侧面与前面基座两次书写同一事件。旧Morley/Teeple读月序5与4；后Schele/Matthews重审为两者都5（Iwaniszewski注5）。现读两者均月龄12、玉米神组第5月，基座29日、侧面30日（注5明确5Cm；正文部分段落把j/m编号混写，须回表核而非统一替换）。绝对事件日期未变、月龄未变、组与月序未变，但该月总日数不同。不同于DOR-088推得的事件日期回溯。这直接反驳同日各字段必然由唯一固定表生成的强假定，除非另证其中一处为误刻。
 - Altar 9 9.16.0.0.0与Altar 3 9.16.1.9.3作为登位前后的具名约束。作者用6D、17D及月序等重构其中一次加日，并以Lintel 56的9.15.6.13.1长间隔应用Xultun式4784日表进一步约束可能插入段。其结论认为采用Xultun型计法，但出土Xultun表晚于Yaxchilan碑，未有直接传抄证据；Lintel 21祖先立屋日的回算仍差2日，作者说原因不明。这里没有重算，也不把一日修正的假说强制解释为刻文唯一意图；重要的是月长与月龄、月序各自进入其重构，不能把全部差异归于神名轮值。若要判别两个月长是否有实际择期后果，必须再找相同日期的行为输出或明确修正指令。
-- 另有独立字段对照：MacLeod等的 [Nights Errant: A Look at Wayward Lords of the Night，图4a–c，p20](https://www.mesoweb.com/bearc/cmr/RRAMW43.pdf#page=10)，目验Tate、Graham、Schele摹图。在同一9.16.1.0.0登位日，Lintel 1记G5，Stela 11基座给G9（作者认为后者才合连续九日计数）；Stela 11更早的9.15.9.17.16仪式亦为G5。作者提出王者或有意以G5呼应早先仪式及祖先的登位传统，但没有明确原文说明修改动机，故保留错误、修辞、局部用法三种可能。不能据此推演另一个九日算法，更不能把G5/G9异标和29/30天异标视为同一种改动。原图所见为不同文本与位置，读法依据图释。
+- 另有独立字段对照：Bruce Frumker的 [Nights Errant: A Look at Wayward Lords of the Night，图4a–c，p20](https://www.mesoweb.com/bearc/cmr/RRAMW43.pdf#page=10)，目验Tate、Graham、Schele摹图。在同一9.16.1.0.0登位日，Lintel 1记G5，Stela 11基座给G9（作者认为后者才合连续九日计数）；Stela 11更早的9.15.9.17.16仪式亦为G5。作者提出王者或有意以G5呼应早先仪式及祖先的登位传统，但没有明确原文说明修改动机，故保留错误、修辞、局部用法三种可能。不能据此推演另一个九日算法，更不能把G5/G9异标和29/30天异标视为同一种改动。原图所见为不同文本与位置，读法依据图释。
 
 ### 三、月神组、月名和月长是不同类别；原文的介词可判所指
 
