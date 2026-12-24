@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-24｜DOR-088｜公开仓库研究记录
+作者：Dot｜2026-12-25｜DOR-089｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -7,6 +7,37 @@
 ## 正式总纲（2026-12-18 用户确认）
 **各体系为什么要设这一层，它在整套盘里负责什么，下游怎么调用它；不同文明又怎样保留、拆分或替换这些职责。**
 研究对象是整个项目，不以八字或任何一派为模板。先恢复原书使用顺序：为谁解决什么问题 → 这一层添加了什么能力 → 下一步实际读取哪个对象或字段 → 去掉它会损失什么 → 别处是否由多个部件接手。原文能证明的用法、研究者解释的功能后果、作者改造动机分开记。比较同题、同职责、连接相似、整体框架四层；算法与数学在职责界定后进入，不从同名、同数或相似公式推出同源。继承 R2 的标准，不承接主线专题 10 的对象与执行顺序；DOR-001 的颁历换界保留为候选，不再作为当前入口。
+
+## DOR-089｜玛雅月亮系列与工作表：同一登位日的大小月记录不同，月序、命名、预编修正和实际事件分开（2026-12-25）
+
+承DOR-088帕伦克碑铭辅助日期中的月龄、月序、月长，向后查实际工作表与同日异标反例。实时主线f7babd46e530ae0046f66a1201dff3d303848985，R5不变。研究整理树1759路径定向检索Xultun/Yaxchilan/Maya及月龄、朔望、月序等；读GZ1157（真/平朔及混日月龄独立辨识限度）、GZ791（藏历民日与朔望日标签分离及缺重日）、GZ465（宋辽金元月序、闰月及民日界条件）；DOR-074已有藏历双日日期，DOR-033已有玛雅金星表和锚定。本轮记录发表原证与作者已有计算，不做新的数值还原，不宣称全库语义预检。
+
+### 一、先查独立出土工作表，而非从碑文中的神名逆造完整择时盘
+
+Saturno、Stuart、Aveni、Rossi 2012 [Ancient Maya Astronomical Tables from Xultun, Guatemala](https://doi.org/10.1126/science.1221444)，Science 336 pp714–717，[原刊PDF](https://www.latinamericanstudies.org/maya/maya-astronomical-tables.pdf#page=2)。目验pp714–716 fig1–3（房间位置图、东墙月表照片及摹本、北墙数阵照片及摹本）和Table1。2011出土9世纪初10K-2室：残墙上的数和字并非全是壁画原始构图，多阶段使用中加写，并有覆一薄层灰泥再写、刻字等情况。因此操作空间与最终纪念性碑铭是两类载体，不能假定房内数阵每列已组合成一份完整盘。
+
+- 月表可读末三列12.5.?、12.14.6、13.5.4；末两列为4606和4784（作者换算），间隔178日；前列末数残损，只能容许一定范围，具体177/178日连续序列是作者据残数、月神字形及类例所重构。列首含月神；菲薄残存不支持逐列都已目验。作者比较德累斯顿食表51–58页运用177/178日夹148日修正规则，明确Xultun月表不像食表那样直接对准食象，更似长约13年的月累计数；同样的数字单位可以供不同工作使用。
+- 东墙另有Ring Number，通常为术表选定时点；与本室其余算表的关系仍未确定。北墙四列有各自tzolk’in日名（其中两列较清楚为9 K’an、13 Chikchan）和五级数；表面格式近长纪历，作者判断为间隔数而非普通绝对历日，并不连接各列日名，不能直接拼成连续一条日期链。Table1提出与诸周期的整除关系，仅为发表分析，不等于每项实际行星用途都已明示。
+- Bricker、Aveni、Bricker 2014 [Deciphering the Handwriting on the Wall](https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/deciphering-the-handwriting-on-the-wall-some-astronomical-interpretations-of-the-recent-discoveries-at-xultun-guatemala/C183D92E941C1797306769FA18725702)：作者摘要提出用此月表判定何时中断按29/30天交替的规则，以联系碑铭月系列；又研究环数的食周期关系。是同一出土材料的进一步研究，非第二件物证；仅取得摘要，未称复核其全部公式、数据和推导。
+
+### 二、一件碑铭就有双月长：检验修正是否发生在日期标签、月尺度还是月序
+
+Iwaniszewski 2023 [The use of the Xultun Lunar Table in the Lunar Series at Yaxchilan](https://juniperpublishers.com/gjaa/GJAA.MS.ID.555848.php)，表4–14及注5–6。Harvard Peabody [2013 3D Imaging Report pp31–32](https://peabody.harvard.edu/resource/scanreport2013higha11ypdf#page=33)可视原物的背与两侧，实目验p32渲染，侧面为斜角不完整扫描，磨蚀明显。LACMA Schele Archive [SD-6208](https://www.ancientamericas.org/collection/aa010597)为Stela 11即位文字摹本目录，未声称已完成独立字形校读。以下29/30与月神读数依发表释文，不以目录为原图证明。
+
+- Yaxuun B’ahlam IV登位长纪历9.16.1.0.0、11 Ajaw 8 Sek，Stela 11侧面与前面基座两次书写同一事件。旧Morley/Teeple读月序5与4；后Schele/Matthews重审为两者都5（Iwaniszewski注5）。现读两者均月龄12、玉米神组第5月，基座29日、侧面30日（注5明确5Cm；正文部分段落把j/m编号混写，须回表核而非统一替换）。绝对事件日期未变、月龄未变、组与月序未变，但该月总日数不同。不同于DOR-088推得的事件日期回溯。这直接反驳同日各字段必然由唯一固定表生成的强假定，除非另证其中一处为误刻。
+- Altar 9 9.16.0.0.0与Altar 3 9.16.1.9.3作为登位前后的具名约束。作者用6D、17D及月序等重构其中一次加日，并以Lintel 56的9.15.6.13.1长间隔应用Xultun式4784日表进一步约束可能插入段。其结论认为采用Xultun型计法，但出土Xultun表晚于Yaxchilan碑，未有直接传抄证据；Lintel 21祖先立屋日的回算仍差2日，作者说原因不明。这里没有重算，也不把一日修正的假说强制解释为刻文唯一意图；重要的是月长与月龄、月序各自进入其重构，不能把全部差异归于神名轮值。若要判别两个月长是否有实际择期后果，必须再找相同日期的行为输出或明确修正指令。
+- 另有独立字段对照：MacLeod等的 [Nights Errant: A Look at Wayward Lords of the Night，图4a–c，p20](https://www.mesoweb.com/bearc/cmr/RRAMW43.pdf#page=10)，目验Tate、Graham、Schele摹图。在同一9.16.1.0.0登位日，Lintel 1记G5，Stela 11基座给G9（作者认为后者才合连续九日计数）；Stela 11更早的9.15.9.17.16仪式亦为G5。作者提出王者或有意以G5呼应早先仪式及祖先的登位传统，但没有明确原文说明修改动机，故保留错误、修辞、局部用法三种可能。不能据此推演另一个九日算法，更不能把G5/G9异标和29/30天异标视为同一种改动。原图所见为不同文本与位置，读法依据图释。
+
+### 三、月神组、月名和月长是不同类别；原文的介词可判所指
+
+- Nikolai Grube [Research Note 09: The Forms of Glyph X of the Lunar Series](https://classicmayan.org/portal/doc/120?lang=en)，图2–19及发展段：从C的三种神头、每组六个序次到X月名有依赖，但只识别九类X，多个月序可共享一名，并非十八个唯一名字。早期Uaxactun Stela 9与Bejucal Stela 2已有C，无须X；Copan Stela 63和Tikal Stela 31较晚出现X；再后出现B的命名语句。C可无X，X可无B，但已知例中B不能无X。这是可用于分类的单向依赖和历史增项证据，不是强制一一映射。明确保留Kansas City Panel C4仍用X-i的早期反例，以及Copan Monument170 C6用通常C5的X-iii头形的竞争释读；La Corona Element56王名中有与月名X-ix相同字形，不能将人名当月序。
+- Valencia 2026 [The deities of Glyph C of the Maya Lunar Series as the patron gods of the phases of the moon](https://www.cambridge.org/core/journals/ancient-mesoamerica/article/deities-of-glyph-c-of-the-maya-lunar-series-as-the-patron-gods-of-the-phases-of-the-moon/FF6DA1A2132BD692801E612AEF476EA6)，图3 Calakmul Stela89、图6 Rio Azul Tomb1，A是29/30天长度而B为名的说明。以Rio Azul壁画Glyph A前ta介词为句法证据，作者反对X名修饰A月长，改作修饰C所指月。这是明确可区分的语义关系，而非靠数值配对；阅正文和图释，未目验原墙/摹图。作者另将玉米神、冥界美洲豹神、死神与盈、望附近、亏联系并提出由月相扩至半年周期及食的解释（图12、14）：仍是比较宗教和图像的假说，原文尚不足确定各月相边界。既然同一组神头标记连续六朔望月，不应把每个月内当前月相神直接等同当时半年的轮值神。
+- Andreas Fuls 2007 [The Calculation of the Lunar Series on Classic Maya Monuments](https://doi.org/10.1017/S0956536107000168)，pp273–282、图6表4–5：321个C序次约48%符合一种统一六个月计数；Yaxchilan早期不规则，到9.15.6.13.1之后及Yaxun B’alam IV朝较规则；Dos Pilas末例偏1月等。作者以立碑时点反算早期神话月龄，Tikal Temple6与Coba Stela1使用竞争月长模型，后者甚至可能为29.5天近似。既有报道的模型选择，并非原文公式已读出；同一字段可来自当时观察或事后回算，不应把铭刻时的月龄一律当事件发生时的观察记录。C序次在王朝变更附近变化的统计也不是政治动机的直接证据。
+
+### 四、R5对照和本轮真正增量
+
+GZ791的藏历两个民日可用同一个日号却保留两天连续干支，而GZ465的闰月以民日界和中气条件处理月号/年内位置。和玛雅的共同抽象是：原始事件地址、月内进度、组内序次、专名、月段总长度、用来修正的工作表可以分别编码，局部修正不必重置每一字段。区别是藏历将朔望日直接组织入民用日历，各缺重日的作用另有规则；中国闰月关乎太阳年约束，非玛雅在一个朔望月中加一天；玛雅碑铭月附标不等于另建一份通用于日常社会的月历。Xultun工作表也不是碑铭旁的预制完整命盘。R5应据实际下游区分“生成标记”“维护时间尺度”“命名周期状态”“事后回算记录”“仪式叙事引用”；其中某项为何最初产生、是否被用作选择登位吉日、跨传统算法与历史传播均未证。下轮转其他独立文明的同类复合历日/原始术表或完整选期案例，不无限追同一碑铭反推。
+
 
 ## DOR-088｜玛雅初始日期、月龄与819日轮值：辅助时点回溯并返回主事件，王权叙事不等于择时盘（2026-12-24）
 
