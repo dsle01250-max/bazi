@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-25｜DOR-102｜公开仓库研究记录
+作者：Dot｜2026-12-25｜DOR-103｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -7,6 +7,57 @@
 ## 正式总纲（2026-12-18 用户确认）
 **各体系为什么要设这一层，它在整套盘里负责什么，下游怎么调用它；不同文明又怎样保留、拆分或替换这些职责。**
 研究对象是整个项目，不以八字或任何一派为模板。先恢复原书使用顺序：为谁解决什么问题 → 这一层添加了什么能力 → 下一步实际读取哪个对象或字段 → 去掉它会损失什么 → 别处是否由多个部件接手。原文能证明的用法、研究者解释的功能后果、作者改造动机分开记。比较同题、同职责、连接相似、整体框架四层；算法与数学在职责界定后进入，不从同名、同数或相似公式推出同源。继承 R2 的标准，不承接主线专题 10 的对象与执行顺序；DOR-001 的颁历换界保留为候选，不再作为当前入口。
+
+## DOR-103｜同一太阳月换界可由不同日界取整；孟加拉会调用月日作边界裁决，喀拉拉节日又可晚于月首（2026-12-25）
+
+承DOR-102换宫瞬间与仪式许可窗，继续查印度太阳月首日确切用途。主线实时f7babd46e530ae0046f66a1201dff3d303848985、GFTA R5不变；研究整理1759路径定向查孟加拉、喀拉拉、马拉巴尔、奥里萨、泰米尔及Sewell/Dikshit等未见同题。DOR-078已处理1955改历、一般祭日输入及2026公历节表，本轮不重述国家历改革，专查地方月首与天文时点及仪式的交叉调用、早期原历使用记录和2026同套官方出版物的判别例。没有重新计算太阳经度、时差、历日或历史日期。
+
+### 一、月首规则专为给民用日一致的月标签，而非计算太阳位置
+
+Sewell、S. B. Dikshit《The Indian Calendar》(1896)，[原印12](https://en.wikisource.org/wiki/Page:Sewell_Dikshit_The_Indian_Calendar_(1896)_proc.djvu/28)、[原印13](https://en.wikisource.org/wiki/Page:Sewell_Dikshit_The_Indian_Calendar_(1896)_proc.djvu/29)，两张出版页图已直接目验。§28提出明确动机和反例：假设太阳进入Makara在日出后6小时5分，两份契约分别在日出后5小时、7小时签订；若以天文瞬间作民用月界，同一个民用日会被分成两个不同月标签。因此作者记录当地按日出换民用月。与DOR-102古典解释选额外时间窗以容纳持续仪式是两个不同问题：这里是同日文书一致性，而非择时窗口。
+
+| 1896地方常用规则 | 判定月首所属日所需的字段 |
+| --- | --- |
+| Orissa（Amli/Vilayati） | 自日出至次日出的民用日，换宫发生在哪一日就取哪一日 |
+| Tamil及Tinnevelly | 日落前发生取当日，日落后取次日 |
+| 北/南Malayāḷam（Malabar） | 白昼前3/5之内发生取当日，否则次日 |
+| Bengal | 从日出至夜半前发生取次日；夜半后而次日日出前发生取再下一日（以日出起的星期数法） |
+
+1896作者亲读加尔各答Śaka1776(1854–55)年历，再用1882法院颁发对照表验证孟加拉规则；并查询Cochin、Trivandrum、Calicut出版物确定Malayāḷam规则。**但同书原印13注明确有第五规则**：Madras出版的Tamil太阳历（Śaka1815 current）及Telugu阴阳历（书影作Śaka1109 expired，先原样保留不擅改数字）取午夜前当日、后则次日，1882刊Vilayati也采用此法，且始终比Bengal月首提前一日。第六规则为部分Bombay/Benares阴历中，无论换宫实际时点，太阳月均在次日开始；作者未在纯太阳历中发现。作者明确不能保证只有这六种办法或每地始终使用其常法。第五、六例是当时作者查阅实际历表后记录的结论，未取得这些历本原件独立目验。因而不能让“地区名”成为唯一算法ID，至少还需历本、用途、年份和实际规则。
+
+### 二、太阳月的判界也能在特殊条件下读月日层，而非两套历的完全独立并列
+
+[1955印度改历委员会报告C部印度历历史第5.6节印244–245的电子转录](https://vishvasa.github.io/jyotiSham/kAla-mAnam/history/articles/calendar_reform_comittee_report/04_PART_C_History_of_the_Calendar/06_Indian_Calendar/06_SOLAR_CALENDAR_IN_THE_SiddhAnta_JYOTISHA_PERIOD/)说明孟加拉午夜规则并非完整：换宫距夜半前后24分钟之内须查看该日日出时的tithi。若这一个tithi持续到换宫时刻，则取次日为新月首；若该tithi在换宫前已经结束，则取再下一日。但巨蟹Karkata及摩羯Makara换宫例外，不查tithi，前者取次日，后者取再下一日。OCR转录有局部噪声（如Malabar的钟点括注），这里按明确的规则句读取，不填错误钟点，未目验该印244页扫描。[印度PAC原机构说明PDF](https://www.packolkata.gov.in/INDIAN_CALADAR_PAC.pdf#page=8)也指出孟加拉一般规则有特殊偏离；[Lahiri Advance Ephemeris印viii](https://ocrdigitalfile.nvli.in/dlirepository/1381/Advance-Ephemeris-ocr.pdf#page=9)说明夜半附近有复杂情况，并为各地区首府列不同本地临界时刻（原PDF文字层，页图未打开）。
+
+这是非常具体的反例：太阳月边界通常可从太阳换界及地方日界确定，**仅在一个窄时间窗调用另一历字段来裁决**；两个特殊宫又绕过该层。若把tithi只是阴历的日名，就无法表达这类条件调用；若所有太阳月首均依tithi，也和原文不符。尚未取得两个只改变tithi是否延续、而其他输入匹配的当地历史历表原例，因此此处是明确文献规则、尚非执行级验证；夜半是当地夜半还是统一时间需随版本核，不能拿IST 24:00直接替代。
+
+### 三、文书中并列多种字段可供校勘，但不能以一个实例识别唯一规则
+
+[Hultzsch《Epigraphia Indica》III 原印10 No.V及注3，1979重印的电子文本/页21](https://jainqq.org/explore/032557/21)：Kaṇṇaṇūr的Poysaleśvara庙南墙记Vīra Rāmanāthadeva王在位第17年、Āḍi太阳月第24日、Prajāpati循环年、Śrāvaṇa白半第13 tithi、星期二。注3刊Dikshit校算公元1271年7月21日；1896年著作印13据Ārya-Siddhānta得到换宫在6月27日夜半前、Āḍi民用首日6月28日，并说两个南印度规则之一当时已经采用。本次核对铭文出版转录及1896原书注，而非跨模型复算或直接阅读石刻拓片；Hultzsch注与Dikshit书是同一计算者，不记为独立算证。该实例可说明太阳月日、tithi、星期、纪年并列用途（定文书时间、互相校验），却不能在当时的Tamil日落法与Malabar下午法之间唯一判别。Dikshit自己亦留两种可能。若未来检验，需另找在两种临界之间换宫、并带日序、星期和月日的铭文，以及版本/地方参数；现阶段不补算。
+
+### 四、2026–27同一官方成表的输出：月首、年首及日级节日可不同，实际仪式有确认
+
+[印度气象局Positional Astronomy Centre《Rashtriya Panchanga》太阳入nirayana宫时表](https://packolkata.imd.gov.in/panchang/en/transist_rasis)与[同年地区历首日表](https://packolkata.imd.gov.in/panchang/en/regional-calendars)分别负责瞬间、区域日标签。下面仅抄五条原表值（不推导），地区首日表的Punjab/Haryana/Odisha段及Kerala段有错复制表头，以下按章节标题/实际月名引用，并保留该网页排版疑点。
+
+| 太阳换界（公历与时刻） | Bengal & Assam月首 | Punjab/Haryana/Odisha段月首 | Tamil月首 | Kerala月首 |
+| --- | --- | --- | --- | --- |
+| Mesha 2026-04-14 09:33 | 4/15 | 4/14 | 4/14 | 4/14 |
+| Karkata 2026-07-16 23:39 | 7/17 | 7/16 | 7/17 | 7/17 |
+| Simha 2026-08-17 07:59 | 8/18 | 8/17 | 8/17 | 8/17（Kollam年首） |
+| Tula 2026-10-17 19:52 | 10/18 | 10/17 | 10/18 | 10/18 |
+| Makara 2027-01-14 21:10 | 1/15 | 1/14 | 1/15 | 1/15 |
+
+这是同一发布者并列产品所显示的日期差异，尚未做各地临界时刻的严格逐项计算或认定其等于1896的任何版本。尤其不因7月16日23:39接近IST午夜就判定触发孟加拉例外；日级表[7/16–17](https://packolkata.imd.gov.in/panchang/en/ashadha)另外将Manasā pūjā开始列7/17，[10/17](https://packolkata.imd.gov.in/panchang/en/asvina)列Kaveri Samkramana Snana当日而Tamil月首翌日。Kollam新年Simha不同于Mesha，不能把多个地方使用白羊起的月首等同每地年号更新。
+
+最强实际反例是Kerala的Vishu：
+- [Kerala Gazette 2025-10-31第3846号，政府2026假日表PDF2](https://gad.kerala.gov.in/sites/default/files/inline-files/public-holidays-2026_1.pdf#page=2)并列公历、Malayalam、Śaka日期，4/14明确为Malayalam 1201年9月1日；4/15为9月2日，Vishu假日。**同一张行政原表中, 真实月首与该节日相差一日**，与PAC地方太阳月首4/14吻合，而PAC节日表却列Visu 4/14。这里是两套发布成品之间对节日字段的差异，而不是月首差异。
+- [2026-04-10当地Malayalam解释](https://www.manoramaonline.com/astrology/astro-news/2026/04/10/malayalam-vishu-date-2026.html)明确称换宫4/14上午9:32（与PAC 9:33保留一分钟异读），Vishukkani要在换宫后首个日出举行，所以4/15是Medam 2。按[印度公共广播当日记录](https://newsonair.gov.in/vishu-celebrated-across-kerala-with-traditional-fervour-devotion/)和[现场报道](https://www.manoramanews.com/kerala/latest/2026/04/15/vishu-2026-celebrations-kerala-kani-darshan.amp.html)，4/15早晨Guruvayur、Sabarimala等庙确举行节日。不把新闻概括的通常“Medam首日”覆盖这个明列Medam二日的例子；也不据此断定所有历史Vishu规则恒定。
+- [West Bengal 2025-11-27政府通知](https://finance.wb.gov.in/writereaddata/4188-F%28P2%29.pdf#page=1)将4/15列孟加拉新年；[Tamil Nadu公报2025年第51号法院日历](https://stationeryprinting.tn.gov.in/gazette/2025/51_VI_1_2025.pdf#page=14)为4/14 Tamil新年假日。行政文件证明规定的假日，不单凭这些证明每个家庭的实际行为。
+
+### 五、R5结构结果
+
+共职不是一个固定“节气等于月首”的翻译：太阳换界确立天文边界；地方算法为整天生成日期标签；孟加拉边界特殊时可另查tithi；地方年首另选一宫；节日可能再根据入宫后的首次日出决定。DOR-102斯里兰卡2024双表证明入宫不变但活动许可窗另改，DOR-103更进一步说明即使地方月首已经定好，实际礼仪仍可读取另一个天文条件而不是月首标签。同职异法的可区别预测是某年太阳换宫发生在日出后、地方首日截止前，若定义仅看首日标签和若看实际入宫后的日出将输出不同节日，2026 Vishu的官方/实际记录就是这种区分的实例。此处没有新数值计算，也不据功能共同推出历史同源，更不把此规则移植四柱月令。后续建议转查另一个非印度体系的季节换界与民用日标签、祭日是否相互独立（优先日本历注中节分与立春、八十八夜及民用日期的原历本，查重DOR-077/018；或波斯Nowruz的真午判年首与宫廷活动）。
+
 
 ## DOR-102｜太阳换宫时刻不变，公共新年仪式的许可窗、具体择时和统一发布仍能分别改写（2026-12-25）
 
