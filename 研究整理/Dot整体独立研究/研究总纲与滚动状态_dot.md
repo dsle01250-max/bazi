@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-24｜DOR-064｜公开仓库研究记录
+作者：Dot｜2026-12-24｜DOR-065｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -7,6 +7,46 @@
 ## 正式总纲（2026-12-18 用户确认）
 **各体系为什么要设这一层，它在整套盘里负责什么，下游怎么调用它；不同文明又怎样保留、拆分或替换这些职责。**
 研究对象是整个项目，不以八字或任何一派为模板。先恢复原书使用顺序：为谁解决什么问题 → 这一层添加了什么能力 → 下一步实际读取哪个对象或字段 → 去掉它会损失什么 → 别处是否由多个部件接手。原文能证明的用法、研究者解释的功能后果、作者改造动机分开记。比较同题、同职责、连接相似、整体框架四层；算法与数学在职责界定后进入，不从同名、同数或相似公式推出同源。继承 R2 的标准，不承接主线专题 10 的对象与执行顺序；DOR-001 的颁历换界保留为候选，不再作为当前入口。
+
+## DOR-065｜沙贾汗一人的多套出生资料：同为入口却保存不同层次；梵译波斯历表的明文删项（2026-12-24）
+承DOR-062的莫卧儿王子多盘候选及DOR-064对“出生符号不等于盘字段”的反证，本轮回到原始盘的组织入口。主线实时HEAD f7babd46e530ae0046f66a1201dff3d303848985、R5不变；检主线研究整理题名和本滚动全文Shah Jahan、Viśvanātha、Lansdowne等，后者仅有DOR-062候选、旧称重礼；未做全库全文语义预检，不据新增数值重算历日或行星位置。
+
+### 一、复核梵文出生文书实录：一套出生时刻同时生成日历状态、上升地址和分度角色
+- [《Descriptive Catalogue of Sanskrit Manuscripts, Asiatic Society》X.2 (1948) 印572–574，条7383、MS6348](https://jainqq.org/explore/020278/238)，本轮下载并目验[印573目录影像](https://jainqq.org/explore/020278/239)及印572影像。此为目录所摘梵文，非手写本5A直接照片。目录确证Viśvanātha的《Janmapatralikhanakrama》（书写出生文书的次序），29叶，725颂，抄本题Saṃvat1845=Śaka1714，作者称Jahāngīr在位，以Khurram为例；[印574](https://jainqq.org/pagetext/Descriptive_Catalogue_of_Sanskrit_Manuscripts_Asiatic_Society_Vol_10_Part_02/020278/240)抄尾又见书写者、地点及听术者宣读出生文书。故至少分作作品编写期、出生事件时间、后世抄录时间，不把抄本日期当本命时间。
+- 目验印573引MS 5A/5B读出下列字段（目录OCR多错，以下据目录印图校正；音译仅标定术语、不展开古代预测内容）：
+
+| 输入或导出栏目 | 5A原录读数/角色 |
+|---|---|
+| 两纪元与年名 | Vikrama saṃvat 1648，Śaka 1513，Śarvarī年 |
+| 季节与月 | uttarāyaṇa，śiśira（寒季），Māgha |
+| 当日历态 | śukla，pratipad至3 ghaṭī、随后dvitīyā；Budhavāsara（水曜） |
+| 月宿与交接 | Śravaṇa宿54 ghaṭī 2 pala；vajra yoga 5 ghaṭī 4 pala，随后siddhi yoga（图中4字形与54末位相同，电子OCR作8；原抄本尚不能核） |
+| 出生夜时刻 | 当日25 ghaṭī 22 pala已过，夜过12 ghaṭī 31 pala |
+| lagna| Kanyā（处女） |
+| kṣetra | Budha（水） |
+| horā | Candra（月） |
+| drekkāṇa | Śani（土） |
+| saptāṃśa | Śukra（金） |
+| navāṃśa | Bhauma（火） |
+| dvādaśāṃśa | Śani（土） |
+| triṃśāṃśa | Budha（水） |
+
+- 原文紧接把这些作为多分区吉利状况（śubhāṣikavarga，读音/拼写暂保留目录印文）及适宜出生之时的称颂语，5B记Jahāngīr之子Khurram诞生。至少可确定历史文书把一套位置的多分度归属同列，而不是画七张完全独立出生时刻的盘，且月份/日相/宿/日月yoga不是同一栏目。土、水各被两种分区调用，其他星各担任不同分区角色，不能把七项认作七颗星实际所在位置。现有摘文只见整体问候和分区列表，未见后半全部实际占断、每一小层权重或计算式，不能声称已复原各分盘下游全部逻辑。
+- 同目录对照[条7382 MS10100 印572](https://jainqq.org/explore/020278/238)为Mahavat Khān Khānkhānān之文书，2A明确28岁年进入（varṣa-praveśa），同时列Vikrama、Śaka、Yavana（伊历）及Shah Jahan在位第13年，另列季节、月、朔望与星期字段。目验目录页可见其原引文，不重算四纪年关系。**同一文书组织语法可用于年进入而非出生**；必须明确参考事件才能比较。目录只摘开头，未取得整张年盘，不能断定两盘算法相同。
+
+### 二、波斯传统：精确时刻传承与后来的重算、公开历史叙述须分开
+- [Rieu《Catalogue of the Persian Manuscripts》卷2印791，PDF第371页](https://upload.wikimedia.org/wikipedia/commons/c/c0/Catalogue_of_the_Persian_manuscripts_in_the_British_Museum_%28IA_gri_33125008986313%29.pdf#page=371)下载目验原印面：Lansdown 1245，146叶，17、18世纪书写；其第2–131叶为Fatḥ Allāh b. ʿAbd al-Raḥmān al-Zubayrī al-Burūjī所作沙贾汗出生盘及天文表。Rieu明确作者写于沙贾汗在位期，依据出生时的术者记录重算天体位置，记录为周四前夜夜过12 ghari 3 pal、伊历1000 Rabīʿ I月底。不能将现代论文脚注所说为出生所作误当1592亲笔当场原盘；也不能把合订本后15叶1759兔年历书算作本命盘。BL在线目前只见目录[此项收录](https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Oriental+Manuscripts&f%5Blevel_ssi%5D%5B%5D=%5B40%5D+File&f%5Bproject_collections_ssim%5D%5B%5D=Lansdowne+Collection&per_page=50)，未获原叶。
+- [Thackston英译《Jahangirnama》编者所收历史序言，印7/PDF37](https://www.rarebooksocietyofindia.org/book_archive/196174216674_10154605730416675.pdf#page=37) Shahjahan出生条记伊历1000 Rabīʿ I末日，周四前夜过5小时12分，并明确波斯术者取天秤上升、印度术者取处女上升。序言非Jahāngīr本人同时记载；其本人回忆录[Rogers/Beveridge译本](https://persian.packhum.org/text/011001081)记父在位36年、Lahore、伊历999，译注指年份问题。[ʿInāyat Khān《Shah Jahan Nama》1990英译印4](https://www.scribd.com/document/1037360054/The-Shah-Jahan-Nama-of-Inayat-Khan-An-Abridged-History-of-Edited-and-Completed-by-W-E-Begley-and-Z-A-Desai-Delhi-New-York-India-1990)也保留双法天秤/处女、夜过5小时10分、计算与实际见月月份起始不同和Akbar伊拉希纪年（36年Dai25）；据公开可读摘录，未取得相应波斯原句。两种叙述可能共用朝廷史料，不算独立天文观测。两种小时值及两种ghaṭī/pala值不能不经单位、版本、日界、观测起点核验就强称完全一致或推定何者修正了何者。
+- [Lāhawrī《Badshah Namah》1867卷1标称扫描PDF](https://commons.wikimedia.org/wiki/File:The_Badshah_Namah,_Vol._I_(Bibliotheca_Indica;_Collection_of_Oriental_Works)_(IA_dli.granth.117296).pdf)下载检视目录页（PDF12–13）明确区分印13出生zaʾīča、印41谱系、印97登极zaʾīča、印99十二宫首说明；但正文PDF36虽然印13，页首纪年1047而内容为其他政事，与卷1出生篇目录不符；再见PDF末部第二套页码等，当前扫描目录和正文未对齐，不能据此宣称已读到出生盘或登极盘原文。[Windsor Royal Collection RCIN1005025](https://www.rct.uk/collection/1005025/padshahnamah-padshahnamh-book-of-the-emperor)明确1656–57抄本有出生盘及王统史，[文本本体](https://www.rct.uk/collection/1005025.a/text-block-of-the-padshahnama-manuscript)两张可目验照片只展示卷中普通正文和表格，无题签可判定为出生盘，故仍缺实际波斯出生盘全表。当前也未取得Qazvīnī的同事件完整原盘。
+- 当前可用的积极证据：5A梵文原摘Kanyā lagna与宫廷史所说印度处女上升相合，明确是上升而非太阳座。不同文本保持多个事件时间字段、不同历法索引及分盘/星体角色，**不是只增加译名**；波斯另有出生事件记录→后世星位重算这一层，和后世官方历史只保留若干摘要字段又不同。两座相差一宫不证明固定偏移（见DOR-063更正），更无法由此单独建立数学同构。
+
+### 三、同一宫廷的明确翻译机制：知识技术可保留，政治附会数值可以主动省略
+上述来源引向[Arzoumanov、Misra 2023《Calendars, Compliments, and Computations》HSSA 11,84–209](https://www.wisdomlib.org/uploads/journals/hssa/12_5_142.pdf)；该论文附波斯、梵文手稿并列摘录，非单靠二手术语同名。这里只记录一项可判别的实际改造，后续再追具体运算用途。
+- 印91引ʿInāyat Khān波斯原文（MSJn印82）说因历表有许多用处，敕印度术者征得波斯同行意见后译为本地语言，使公众受益。另Nityānanda本人的《Siddhāntasindhu》开篇第24颂明确获Āṣaf Khān命令制作有益于世人的典籍。此为有两种本地语言原句的历史翻译链，不是猜测同源。
+- 同书印130 §ID.3，波斯《Zīj-i Šāh Jahānī》把君主名称的abjad字母数值与天文参数并列，包括名字与太阳年365的数字整齐；但梵译本在此明确以aprayojakatva（不具用途/不起作用，两种释义见注7）为理由不述第三部分，且三个引证抄本均有该处位置（A1 7v，Kh 9v，Pg 8v）。与之相邻§ID.4却翻译原书的技术增补列表，作者自述对Ulugh Beg表作101项增改（论文印94、131–135，具体算法尚未逐项核）。此是**选择性保留与主动删项的正证**，不能因数字相同就把abjad称颂当星位运算必要步骤。
+- 印157 §III.9又将波斯的bust和印度bhadrā同章并列，梵文明确说前者循环与后者大体相似，并说明bust七分、每份十二不等时；未把两者完全等同。论文印97、101、161–164见波斯第四篇的namūdār、事件地平、校正度及升度、世界上升等，在目前仅一部近完整梵本Kh没有相应篇章；不知原译者主动删还是传抄缺失。与ID.3明文主动删项不同，不能将缺失自动判为接受方不用。这是“同职异法”的历史译者自身证言和“缺失≠删除”的反例，需另读整个计算章后再定共同职责。
+- R5推进：将共享原始输入、历日表达、出生时间重建、上升地址、内部细分、摘要展示、主动移除非必要项分别对照。此轮恢复的是文书入口和确证的部分传递/改造，不把不完整的出生命盘硬补齐。下一节点可查同篇附录F/G/H与原文，按两种历法体系如何输入时间并使用同一历表做具体比较，特别区分本地已有规则造成可省略、明言无用而删、和可能散佚三种情形（新数值复算前另做完整预检）。
+
 
 ## DOR-064｜出生资料怎样被公共制度调用：罗马皇帝的本命符号、亚洲行省岁首与唐玄宗寿星坛（2026-12-24）
 DOR-063已证实黄道币图并非必然为铸时太阳坐标。本轮追问：从一人的出生资料扩展到公共事务，究竟保留了盘内哪个字段？主线实时HEAD f7babd46e530ae0046f66a1201dff3d303848985、R5不变；检主线研究整理题名及本滚动全文Augustus、Priene、千秋节、寿星等，未见同一具体研究；仅题名及本文件查重，未做全库全文语义预检。以下为历史原文使用路径，不新做日期换算或天文运算。
