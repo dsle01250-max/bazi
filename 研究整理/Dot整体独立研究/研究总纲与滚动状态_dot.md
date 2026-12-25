@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-25｜DOR-122｜公开仓库研究记录
+作者：Dot｜2026-12-25｜DOR-123｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -10,6 +10,47 @@
 
 ## 历史归档索引（DOR-115容量维护）
 原滚动状态近GitHub Contents API单文件1 MiB界限。为保持持续可读，DOR-080至001的正文原样移存到同目录[历史研究记录 DOR-001至080](DOR-001至080_历史研究记录_dot.md)，本文件继续维护总纲及当前DOR-081以来节点。后续查重时必须同时检索本文件与该历史归档（或固定提交9a39164974798dda3299bb1b71bc6d20cb30320d的完整旧滚动状态）；不得把归档段视为未研究。归档与本轮新增同一原子提交，既有正文未删除、未降级。
+
+## DOR-123｜纳瓦《Telleriano-Remensis》：夜主自身、某日指示、十三日组主及实际仪式分工；一本日书还能给服饰取样（2026-12-25）
+
+从DOR-122不同层兼任与下游职责转向中美洲，不假定黄道或行星盘。DOR-004/005/006/009已读《佛罗伦萨抄本》卷4/6/8，主线专题09、11已见出生午夜、日符、十三日位及沐浴择日；本轮新增另一实物书中的**并排符号、两层评语可能相反、组主图用来安排实际服饰、具名历史日注**。主线实时f7babd46e530ae0046f66a1201dff3d303848985、GFTA R5未变；查DOR001–122及主线研究整理目录，复读专题09/11/17/20。无数值复算或历元对应推算，未声称全仓全文查重。
+
+来源：BnF Mexicain 385，《Codex Telleriano-Remensis》，16世纪殖民期写本，[馆藏目录和IIIF](https://iiif.biblissima.fr/collections/manifest/8c1d12589b096f30a2c04fbd5646cd27eeea72d0)、[UNAM Tlachia研究说明](https://tlachia.iib.unam.mx/telleriano/estudio)；BnF原图端点本轮403，不绕开，目验公开的[1901 Loubat彩色摹印，FAMSI](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_08r.jpg)各页并读UNAM公开索引校录。**两个版面编号不同**：Loubat按现存叶而UNAM部分按补入遗叶的顺序编号，眼见Loubat 19v（XVI组）= UNAM 22v，21r（XVII组）=24r，22v（XIX组）=25v，23v（XX组）=26v，24r（XX组）=27r；8r/8v/9r/10r/13v前段相同。后文并列定位，不把索引页号错投原图，图为1901摹印而非本轮新目验巴黎原叶。图中的西语宗教解释及不同笔迹是后加注记，不能当未经殖民交流的古证；不验证现实预测、也不将历史群体评价当事实。
+
+### 一、同样一个时间地址旁已经有多个独立栏目
+
+摹印[8r](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_08r.jpg)第一组缺前五日，后八日各由日符+圆点数及一个小人头像并列；大幅持有座椅神像为该组伴神（Tlachia认Tonacacihuatl，旁字也提Chicomecoatl），不是某日的小头像。现存横排前五格可直接目读：
+
+| 日期/组内位 | 小头像，原字或UNAM识别 | 头像上方独立标注 |
+|---|---|---|
+| 6 Miquiztli 死亡符 | Chalchiuhtlicue | indiferente |
+| 7 Mazatl 鹿 | Tlazolteotl | malo |
+| 8 Tochtli 兔 | Tepeyollotl | bueno |
+| 9 Atl 水 | Tlaloc | indiferente |
+| 10 Itzcuintli 狗 | Xiuhteuctli | bueno |
+
+日符、数点组内位、小头像三个字段不同；在同页后面11猴、12草、13芦苇另画Itztli、Piltzinteuctli、Cinteotl。前五格上方三类用词和晚些格简记b/m/i不是另一个数字循环。参[UNAM 385_08r](https://tlachia.iib.unam.mx/telleriano/385_08r)；该站将小头像解释为九夜主。书分十三日的每个单元由左（verso）先五日、对页（recto）余八日构成，大图在两页相向，分别为组的主神和伴神。即使入同组、共享大图，每天仍须查日符、小头像/附记。原书残缺，不能由册页完整性或数目强制重建其历元或判读算法。
+
+**可直接区分的两个注释位置。** 看同一日格内部的评语与上面的小头像旁评语：
+- 第III组[10r](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_10r.jpg)，7芦苇，夜主图为与8r第6格同型的水神Chalchiuhtlicue；上方i，而日符格内写bueno。旁注说该日出生女子勤勉能干；组的其它日不自动继承此断语。[UNAM 385_10r校录](https://tlachia.iib.unam.mx/telleriano/385_10r)。
+- 第XVI组[19v](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_19v.jpg)（UNAM [385_22v](https://tlachia.iib.unam.mx/telleriano/385_22v)）：1兀鹫上方m、日格内bueno；5花上方m、格内又写bueno，并有手指标注；下方大图Xolotl，西语边注说1兀鹫、5花、7风出生有利，5花还具体关联歌唱和游戏；另一笔写Xolotl主持这十三日、概括此组出生的负面特质（原书也有涂划，不径裁一说为唯一）。同页三个层次的陈述不等价。
+- 第XX组[23v](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_23v.jpg)（UNAM [385_26v](https://tlachia.iib.unam.mx/telleriano/385_26v)），1兔上方m，边注却述1兔出生可长寿；5草上方i、格内bue，边注明载商人/财富指示。不要把小头像上方m/i当整个人一切事项的固定总评。
+
+以上是逐格目读的质性反例，未作全表自动统计。Tlachia多页说明日格评语为日期与夜主组合的结果；也有研究据原书把头像上的三值读作**夜主自身的性质**（例如[INAH学者的Tláloc资料](https://test.arqueologiamexicana.mx/mexico-antiguo/tlaloc-y-los-animales-en-la-adivinacion)，指Tláloc为中性、Tepeyollotl及Xiuhtecuhtli为好）。摹印同一小头像反复见相同的上方字，而日格内另有反向字，是区分两种解释的强线索；未穷举全稿，不推所有头像注必独立于日期，更不自行发明合成权重。后一读法能解释7芦苇上i下bueno，前一读法若把上方i作为最终合成值，仍须为日格内bueno保留另外职责或不同批注来源。
+
+### 二、同一数字和神的一项职务不能解释所有本命与实际事情
+
+第VII组[13v](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_13v.jpg)（[UNAM校录385_13v](https://tlachia.iib.unam.mx/telleriano/385_13v)）余八日页缺失。4风之日格旁可辨b/bueno一类注，而左方西语明记4风为商人不利日，商人闭门避免财物损耗；右侧另记初五日限制跳舞、游戏（数目有修改痕迹），之下明确Nauhehecatl（四风）为这十三日的主管，并说末三日斋戒、商人有大型庆典。与DOR-009《佛罗伦萨抄本》卷4 f.31v的4风出生评价有利、延后七蛇行沐浴并非简单冲突，因为出生与运输财货是两项不同输出；同时也不能因此断语无冲突，异笔及不同文献都要保留。
+
+第XVII组[21r](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_21r.jpg)（[UNAM 385_24r](https://tlachia.iib.unam.mx/telleriano/385_24r)）7鹰上b而另有按特定身体状况写之不利说法，是日评与特定事项不同的另一个原例。第XIX组[22v](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_22v.jpg)（[UNAM 385_25v](https://tlachia.iib.unam.mx/telleriano/385_25v)）首位1鹰为b、边注关联武士的行为和鼓励；另一笔对该组女性出生写负面，Xochiquetzal大图之下注又说纺织女子向其庆典，非同一女性、同一时点或同一任务的总分。出身类别、行动者、神的图名、当前日期与事项各有不同作用。
+
+第II组[8v](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_08v.jpg)/[9r](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_09r.jpg)标Quetzalcoatl为组主，边注其出生9风，9风格画手指、另有出生社会地位的说法（从低出身到高职位的条件），而其同组4动另作斋戒纪念的触发日。[UNAM校录8v](https://tlachia.iib.unam.mx/telleriano/385_08v)。第III组10r下方黑字又题Topiltzin Quetzalcoatl生于7芦苇，Cholula在该日庆典，1芦苇为离去/去世日同样庆典，记52年周期。两个Quetzalcoatl语境（神与Topiltzin）未必是同一人物/同一出生，不强合。这里只确认日符可以用来指定出生、纪念事件日期和跨年庆典，周期单位及事件身份不同；不能从图格出现一次就说节礼每日或每260日都会举办。
+
+### 三、为什么要保留大图？原抄本直接说明还有执行服饰的用途
+
+第XX组23v / UNAM 26v之左边黑字，明确说明二十幅形象各不相同，每一庆典有舞蹈和祭礼，所以参与者的装扮须按照相应形象。此为摹印中可直读的解释，是书中注记者明示的下游，不是现代研究者仅凭图形推测。大图即使不被用于判断某日出生者，仍承担神的识别及准备仪式服饰的工作；如果在转录时只保留各日的吉中凶，便无法执行这个任务。右页[24r](https://www.famsi.org/spanish/research/loubat/Telleriano-Remensis/page_24r.jpg)（[UNAM 385_27r](https://tlachia.iib.unam.mx/telleriano/385_27r)）大图火神，表格以13花末位结束；6芦苇旁另署“año 1563”，左下记2月24日进入6芦苇年，UNAM校录作a xxiiii de fevro。**同一个6芦苇既出现在日序格，又用于年度转换注记**，一个是日书索引，一个是具体年度标记；原记录未在该页给完整公历转换算法，本轮不计算历元或断言日界吻合。末日小头像与大图火神不同，不能把末组大图当末日小头像的同一个职位；本册残缺之外未作其他抄本九夜主终点处理研究。
+
+阶段判决（R5）：属于同一时间范围的并行栏目可分别执行**给日期编码、指定当前夜主、描述阶段总体神职、事项专断、选纪念日、给实际活动提供执行范本**。直接证据是两层标注不同、月份/编号不同与同图的服饰用途；同职不保证星数或算法相等。与DOR-121相同月柱内当前司令与显干/实际任务的别、DOR-122同一事项本来代表及可实际执行主管的别，只有“不要仅保存一个名字/总分”的共同需求，非将纳瓦神直接译作行星、五行或藏干。待独立核对其他Borgia系图本如何把同一13日组和夜主另用，尤其《Codex Tudela》的每日鸟、夜主和本生名注是否明载权重或行动触发。暂无来源证明传承或数学同构。
 
 ## DOR-122｜Cardano的五层返照与职责分拆：年、月、周、日、时分别找什么，为什么主管不能只存一名（2026-12-25）
 
