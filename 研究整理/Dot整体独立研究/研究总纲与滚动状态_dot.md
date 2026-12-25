@@ -14,7 +14,7 @@
 
 ### 一、首先确认版本和盘面各层：不是现代重新排出的盘
 
-[《古今圖書集成》艺术典卷584](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdhi0v4e92)、[卷585](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdhmb04obe)识典原影和文字，另目验[第469册中華書局影印扫描第57图](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_469_(1700-1725).djvu/57)、[第67图](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_469_(1700-1725).djvu/67)及CNKgraph图126792、126795、126802的图形。陆位序将前人批辞汇编，分生时星象与限度推流岁；不是可认证为郑氏本人手书原稿。[李建民等研究线索《中國星命學中案例的運用》PDF p9–10](https://www.ihp.sinica.edu.tw/~medicine/active/years/astro.PDF#page=10)也提醒被占者背景不明，部分生年由后人考复，不能据题名品级或批辞断言真实官职或效验。本轮不采用后算年代。原影按图组定位，非网页OCR对盘内小字的转录。
+[《古今圖書集成》艺术典卷584](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdhi0v4e92)、[卷585](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdhmb04obe)识典原影和文字，另目验[第469册中華書局影印扫描第57图](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_469_(1700-1725).djvu/57)、[第67图](https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_469_(1700-1725).djvu/67)及CNKgraph图126792、126795、126802的图形。陆位序将前人批辞汇编，分生时星象与限度推流岁；不是可认证为郑氏本人手书原稿。这些图只登记四柱，不给出可独立核实的姓名、纪年或身份链，不能据题名品级或批辞断言真实官职或效验。本轮不采用后算年代。原影按图组定位，非网页OCR对盘内小字的转录。
 
 | 卷/图次（按卷内图的顺序） | 图首题名、四柱按右→左 | 图中央命位 | 直接可读的字段/格目 |
 |---|---|---|---|
