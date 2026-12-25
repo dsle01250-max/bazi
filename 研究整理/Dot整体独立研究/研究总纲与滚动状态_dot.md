@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-25｜DOR-108｜公开仓库研究记录
+作者：Dot｜2026-12-25｜DOR-109｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -7,6 +7,48 @@
 ## 正式总纲（2026-12-18 用户确认）
 **各体系为什么要设这一层，它在整套盘里负责什么，下游怎么调用它；不同文明又怎样保留、拆分或替换这些职责。**
 研究对象是整个项目，不以八字或任何一派为模板。先恢复原书使用顺序：为谁解决什么问题 → 这一层添加了什么能力 → 下一步实际读取哪个对象或字段 → 去掉它会损失什么 → 别处是否由多个部件接手。原文能证明的用法、研究者解释的功能后果、作者改造动机分开记。比较同题、同职责、连接相似、整体框架四层；算法与数学在职责界定后进入，不从同名、同数或相似公式推出同源。继承 R2 的标准，不承接主线专题 10 的对象与执行顺序；DOR-001 的颁历换界保留为候选，不再作为当前入口。
+
+## DOR-109｜两种输入歧义如何传入年度图：1545年路德四支图与1592年Savoy双判的明文对照（2026-12-25）
+
+承DOR-108实际咨询及候选Cristini。实时主线f7babd46e530ae0046f66a1201dff3d303848985、GFTA R5未变；主线研究整理1759路径查Cristini/Benedetti/Rantzau/Luther/Magini/阿方索/哥白尼等无命中，Dot仅DOR-108候选及DOR-076另一争议。复读DOR-061阿克巴四盘、065沙贾汗及060出生校正。此次新证据为两件16世纪具体盘册原影及术者话语；不做新星历、历日换算或现代效验判断。
+
+### 一、1545年真实手稿的两级分叉：可保留竞争性输入，而不是强选一盘
+
+Munich BSB Clm 27003，《Tabulae horoscopicae Lutheri et multorum hominum illius et priorum temporum》。[Juste目录2011印175](https://www.academia.edu/105229974/Catalogus_Codicum_Astrologorum_Latinorum_vol_I_Les_manuscrits_astrologiques_latins_conserv%C3%A9s_%C3%A0_la_Bayerische_Staatsbibliothek_de_Munich)将其定为约1545年前后汇编的63叶星盘集，作者不明，可能与Melanchthon及Wittenberg有关。通过[BSB官方IIIF清单](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00007157/manifest)核实公开版权标记与129幅扫描，目验卷首1r–3v（图5–10）。不是后人依据四个日期重排，以下完全来自实物：
+
+| 读原页 | 原图所登记的输入/年度方法 | 实际图上时间及左侧上升区 |
+|---|---|---|
+| [1r 图5](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00007157_00005/full/1000,/0/default.jpg) | 假设Martin出生1483年11月10日夜第十时 | 原出生上升狮子15°21′ |
+| [1v 图6](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00007157_00006/full/1000,/0/default.jpg) | 上一本命 → 1545年，iuxta Alphonsum | D.H.M. 9 / 11 / 10（November），狮子27°30′ |
+| [2r 图7](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00007157_00007/full/1000,/0/default.jpg) | 同一本命 → 1545年，iuxta Copernicum | 9 / 16 / 45，天秤26°6′ |
+| [2v 图8](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00007157_00008/full/1000,/0/default.jpg) | 另一出生条件：若1484年出生等（目录释同日同时） | 狮子15°5′ |
+| [3r 图9](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00007157_00009/full/1000,/0/default.jpg) | 第二出生条件 → 1545年，iuxta Alphonsum | 10 / 5 / 20（November），双子 |
+| [3v 图10](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00007157_00010/full/1000,/0/default.jpg) | 第二出生条件 → 1545年，iuxta Copernicum | 10 / 10 / 51（November），狮子 |
+
+保留原D/H/M，未决定以午正、午夜或夜起算，不换算现代时钟。两张1484年返图升度小字不作精确校录。此书的1545年有两个候选出生年，每个候选各求两种返年结果（明示Alphonsum/Copernicum）。两出生图上升同宫，但不能因此合并；固定一个出生候选而换年算法，可得到不同年度上升区，而同一年度上升狮子又可由不同出生候选及方法得到。**一张盘相同的某个字段不足以认定生成路径相同。** 这里Copernicum标题早于1551年Reinhold普鲁士表出版，不默认是后来的Prutenicae表，更不能套用1592年Magini表。四图无逐项判词，不能声称该编者将四图都用于实际建议或最后取了哪张。
+
+同卷另有[16r 图35](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00007157_00035/full/1450,/0/default.jpg)已目验：中心写Martin Lutherus 1484 Octobris、D22 H9 M0，下附Philippus ad Schonerum摘信。此与前部11月10日两个出生假说不是同一支。对读[Juste 2013印35释文](https://badw.de/fileadmin/pub/akademieAktuell/2013/46/0313_10_juste.pdf#page=3)及[Warburg 1920旧校录](https://studylibde.com/doc/2924912/heidnisch-antike-weissagung-in-wort-und-bild-zu-luthers-z...)：Carion把Philo所考生时移到第九时，Melanchthon引母亲所称午夜前，却怀疑母亲记忆；说自己与Carion更倾向另一图，但也认为现图具有值得解释的位置关系，且无论生时，天蝎多星会合都给出共同评价。这是原摘信显示的**选择与跨候选不变量分层**，不靠现代复算。没有证明16r信所偏好的另一图就是1r或2v，亦不把对出生时的争论当作全部四张年盘已经选定。摘信不是原信亲笔，Gauricus等不同立场可能影响取图，具体编者动机未知。
+
+### 二、1592年Savoy：使用者明说为何保留旧算法及两套判断
+
+Bartolomeo Cristini《Revolutione trentesima prima…Carlo Emanuel Duca di Savoia…1592》Turin BNU N.VII.10。Omodeo、Giudice等 [*Science in Court Society* 2019，印58–59/PDF64–65](https://pure.mpg.de/rest/items/item_2642770_9/component/file_3529997/content#page=65)，注106引卷f8r意大利语原文，注107–109引不同图与原文。已目验印59含该引文，f8r原稿页未公开目验。Cristini明确说各家对年转时间算法有歧见，即使他认定两法只有一法真实，仍制作两个时间的图，并因其位置指示不同，给双份判断（短原句“ho radopiato essi giudici”）。给公爵两套去比较；未见公爵最终裁定及两套逐件判词的全文，故不宣称已验证具体未来结果。
+
+- [同书印134/PDF140，图6.1](https://pure.mpg.de/rest/items/item_2642770_9/component/file_3529997/content#page=140)已目验Cristini本中f11v原影：题写Benedetti用Prutenice表算出生图，中心1562年1月11日16时23分、lat45；Oestmann解释天文学家午正日期换界而民用出生为1月12日。只记录刊本释法，不重做历算。图中木星缺录，但不能把校者所补木星当作者已用；本命日位水瓶1°27′。
+- [印137/PDF143 图6.2](https://pure.mpg.de/rest/items/item_2642770_9/component/file_3529997/content#page=143)已目验f12r，标题把这幅图说成依Benedetti惯用办法，关键为“d’Alfonso per trovar il tempo”（阿方索表求时）；图中央1592年1月21日23h15m30s P.M.、lat45。太阳同水瓶1°27′，升区金牛10°49′。因是Cristini1592文书中所绘且Benedetti已故，不默认这幅年盘由Benedetti在1592亲排。标题限定“求时间”，不是明确每一颗星都用阿方索表。
+- Oestmann依历史参数在印136–138表6.3/6.4做返算，认为行星位置多数更近Prutenic表（如原水星水瓶9°36′，阿方索返算5°43′、普鲁士9°25′），与标题表面不同。此属已刊现代校算，不是本轮计算。表6.4把原中天写21° Cancer，而图6.2上顶的角标看似摩羯21°，底部对应巨蟹21°；留转录疑点，不能直接依据表列Cancer解释中天。XI原记1°水瓶疑缺1的判断也只属校者说。**不同步骤可能混用不同表，且表载分、秒与所用星历、宫首分辨率要分开记录**。本批不从四舍五入误差推算历表算法。
+- Cristini另列自己依Magini的第二天体运动表所算出生图，以及依Magini星历真运动时刻的年图（f12v–13r，注108）。尚未取得这两幅原影，仅有题签引录，不填角度或具体判断；查[Magini 1582原书书目](https://catalog.etoncollege.com/B47011)确有依Copernicus、Prutenic及Gregory改历的出版物，1592年原表页未获。本书注109引f16v–17r，Cristini推测旧术者求时选阿方索因操作较易，称Magini的太阳表精度细至秒，仍因Benedetti权威保留对比。只有后一句是他自己的保留理由，前一条是对对手的推测；精度优势不能就此归为实际准确性已证。现代著作的章首概述曾说Benedetti用阿方索算本命，但其后明确f11v本命为Prutenic、f12r年时为Alfonso。以原图题签和逐页记录为准，不将同一作者所有步骤归一表。
+
+此件比1545年四图多出明确下游连接：独立生成时间→按其起宫、位置各作判断→交读者比较，哪套算法被作者首选也明确。不是混成一个折中盘或把某星两个结果平均。在[R5前例DOR-061]阿克巴出生四盘中，官方作者倾向经精密校正的第三盘，仍存其他三盘，第四盘因旧术者声望/表法不同而列图但未给逐宫说明；前三盘对相同问题以不同归属组织评价。Savoy这次则作者在年转阶段保留两法且明说双判。均有保存旧路与优先路的制度理由，但一方是出生史叙述中的多图并行，一方是年度咨询的实用比较，不能认作同一权重或共通历史来源。
+
+### 三、R5新增可区分职责
+
+1. 输入歧义（出生年、出生时间）可以沿下游展开；年度取时算法歧义是独立分叉。若只保留“今年是什么上升区”，既无法反推采用何表，也不能辨出同盘另一个字段或另一个处理支。这说明功能框架的共享不要求每个模块有唯一实现。
+2. 在同一原记录中分开保存：本命输入、年度时刻、依据的表及其用途、位置构造、事项判词、作者偏好和接受者裁定。权威理由与计算理由可同时存在，但不能把其中之一替换为真实观测。
+3. 原书显示有的结果可跨候选保留（f16r摘信的天蝎会合评价），有的受换时/换算法影响（1545年升区），有的须发展为两套判断（1592 f8r明确声明）。这为混合资料恢复提供有据检验，而不是每面对异文就强行修复或证明共同数学式。
+4. 对照DOR-061及主线专题21/22，主张“哪套输入正确”“哪个职责应当进入公式”“最终使用了哪位负责人”各自需要证据；不因身份相同跳过年度字段，也不因同件文书含两图就认定两者均被采用。
+
+后续优先转向另一实盘文化，具体查东亚星曜本命/流年图的传世实例与实际共用、并列解释，先查中国敦煌/明清、韩国、日本的历史图件和既有DOR-029/036/052。也可查西方未涉及的实际手稿如Heidelberg Pal. lat.本命合集或15世纪S. Belle笔记，区别原生资料与现代校录，避免连续只研究欧洲版本。无新天文数值或历史传承定论。
+
 
 ## DOR-108｜1566年实盘：同一行年关系重现却须另查年度状态，完整本命书与完整年度书并非同一产品（2026-12-25）
 
