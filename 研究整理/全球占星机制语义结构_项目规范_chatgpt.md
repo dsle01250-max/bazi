@@ -53,7 +53,7 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 | 时间与层级 | 什么时候重新取值？下层继承哪一项？ | 参照时刻、步长、段界、重置及沿用量。 |
 | 使用与反馈 | 得到的结果交给谁？换一件事还用它吗？ | 被调用的结果、最终用途与下一轮入口。 |
 
-每个体系先按本地原例连起来，再把同题路径放在一起。下列五问是从已有材料中选出的实例。并列表示可以比较，不证明材料之间有传授关系。T 编号可在对照表查到原例和出处。
+每个体系先按本地原例连起来，再把同题路径放在一起。下列六问是从已有材料中选出的实例。并列表示可以比较，不证明材料之间有传授关系。T 编号可在对照表查到原例和出处。
 
 ### 一个位置里有谁，眼下谁在办事？
 
@@ -126,6 +126,14 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 盘面位置、代表对象、发生联系的次序、最终判断依据分别有用。换题能重分职责，先接触与最终采用也会分离。两印度例只共享三颗星的区度。
 
 保留三颗星的空间位置，遮住所问和起点，检查能否唯一反推谁代表发起方。按原例存位置与指派条件。题目和起点同时改变时，单一原因仍待分辨。
+
+### 兼有多项资格，哪些要合计？
+
+先辨别交给下一步的是一份可加分的资格、一个提名理由、一条干支对应、两个量表上的不同值，还是尚未决出的同分名单。若要把同一人再计一次，须指出原书在哪里重新授分。
+
+卡比西按五项所属者累加。同分者在比鲁尼的一种规则下才再比有照与不相见。托勒密校时选出共管者后还要取度数。塔吉卡逐人评分和保留兼任项数可以同时进行。四柱中从酉查辛透、从辛查酉根共用一对干支。另查第几日由谁司令，所需证据不同。
+
+先保留所有原始并列及下一次比较。用原例中各自的题目、单位和合并条件验证，另标模拟输入。见 T271–T286。
 
 ### 用一个反例看清算法需要保留什么
 
@@ -263,17 +271,17 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 ### 当前入口与复核
 
-[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
+[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-专题 30 以萧昭四柱检出盘外禄马同位。十二支正马前后二辰分别与库位、中位同值，换四库飞马即失效。多罗透斯三主通表按组内次序可重建塔吉卡直取表 24 格，另法有 8 格不容该人入选。Kedar 三年仅改分组提名，三次换人、两次改变有照名单、年主表选不变。1955 年表与后文的冲突仍存。
+专题 31 复核白羊第五度太阳七、火星六。固定人员表，交换界与三分权重，720 格中 48 格在并列与独胜之间变化。十万组小整数试权，610 格独胜留 79 种比例，另取三处模拟并列可定一种。Kedar 三年五项提名、五种力量、四项喜力分别核对。1955 年表金文土，三种试算都能复现后文。辛酉可从两头查，未得两次派分的明文。
 
-图谱的“整盘研究”收录五组问题、二十三条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_30_chatgpt.cjs 复核十二支、二十四格和三张年盘。
+图谱的“整盘研究”收录六组问题、二十九条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_31_chatgpt.cjs 复算。
 
-专题 31　同一个人兼有多项资格，这些资格分别算分、只算一次，还是到平手时才使用？
+专题 32　同一个条件何时管准入，何时加力，何时只在平手时用？
 
-先从 Kedar 三年五项与五种力量分表追到具体加分处，再对读《年占宝鉴》与阿拉伯材料的不同次序。另查中国同一干同时透出、通根、得令时原例怎样逐项使用。保留没有数值的判断，检验用同一总分能否重现原判。
+先追“有照”在校时、定主管和选年主三问里的作用。寻找有照而弱、无照而强、同分只有一方有照的实录。对读丙辛合后仍用与失用的原例，区分保留资格、改变力量和恢复作用。优先寻找能区分兼任次数与两表合分的年盘，保留无定量证据的分支。
 
-[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
+[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
 ### 早期应用与版本记录
 

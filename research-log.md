@@ -2035,3 +2035,7 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 ## 2026-12-21　全球占星机制语义结构研究 30　从一个位置到下一次查找
 
 专题 30 以萧昭四柱检出盘外禄马同位。十二支正马前后二辰分别与库位、中位同值，换四库飞马即失效。多罗透斯三主通表按组内次序可重建塔吉卡直取表 24 格，另法有 8 格不容该人入选。Kedar 三年仅改分组提名，三次换人、两次改变有照名单、年主表选不变。1955 年表与后文的冲突仍存。 这一步校算沿用 Gansten 2018 的两法辨析。直取、候选、实任分别核对。原文、组内试算、异书条件实验分列。保留将星起支及 I.4 单数触发者未定。更新 T259–T270 与五组问题中的归组路径。复核程序 工具/gfta_roles_30_chatgpt.cjs。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)、[接续 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)。前驱 2c42f9186794c511d078f9fa141cb006f9f03fb7。专题 31　同一个人兼有多项资格，这些资格分别算分、只算一次，还是到平手时才使用？ GZ1266、A30、A29-EXT-4.7、XVAL-015 独立保留。
+
+## 2026-12-26　全球占星机制语义结构研究 31　兼任、力量与原始并列
+
+专题 31 复核白羊第五度太阳七、火星六。固定人员表，交换界与三分权重，720 格中 48 格在并列与独胜之间变化。十万组小整数试权，610 格独胜留 79 种比例，另取三处模拟并列可定一种。Kedar 三年五项提名、五种力量、四项喜力分别核对。1955 年表金文土，三种试算都能复现后文。辛酉可从两头查，未得两次派分的明文。 卡比西两段例外承 Dykes 注210复核。逆推限于同人相加的模拟实验。保留三盘折分和正文异读。新增 T271–T286、六条整盘路径。复核程序 工具/gfta_roles_31_chatgpt.cjs。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)、[接续 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)。前驱 f7babd46e530ae0046f66a1201dff3d303848985。专题 32　同一个条件何时管准入，何时加力，何时只在平手时用？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
