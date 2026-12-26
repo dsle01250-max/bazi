@@ -53,7 +53,7 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 | 时间与层级 | 什么时候重新取值？下层继承哪一项？ | 参照时刻、步长、段界、重置及沿用量。 |
 | 使用与反馈 | 得到的结果交给谁？换一件事还用它吗？ | 被调用的结果、最终用途与下一轮入口。 |
 
-每个体系先按本地原例连起来，再把同题路径放在一起。下列七问是从已有材料中选出的实例。并列表示可以比较，不证明材料之间有传授关系。T 编号可在对照表查到原例和出处。
+每个体系先按本地原例连起来，再把同题路径放在一起。下列八问是从已有材料中选出的实例。并列表示可以比较，不证明材料之间有传授关系。T 编号可在对照表查到原例和出处。
 
 ### 一个位置里有谁，眼下谁在办事？
 
@@ -142,6 +142,16 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 《年占宝鉴》以白羊5度的月亮照室女15度的火星为例。按所在星座无照，按度数却有二十点。将两端同移二十度，角差仍是一百六十度，按座变成有照。这说明要还原原座关系，至少要能分清相减时有没有借一座。若只求按度的量值，所需资料又不同。
 
 再看徐注甲用辛官。合住癸会让辛失去保护，合住丁则可能使辛恢复作用。这里要追踪合到谁、原来约束谁、哪一条作用因而失效或复起。原盘关系和当下能否使用分别记录。两例并未给这些关系一个固定分值。见 T287–T302。
+
+### 换一层盘，哪些结论可以带过去？
+
+在旧结果旁写上它原来回答的问题。后文如继续称同一个人，核对沿用的是这个人、他原来所管的事项，还是某一项状态。要重新定位，另存新位置。要换主管，查本层取主的依据。要改选，找出重新开列名单或重新比较的句子。没有写明的步骤仍保留为待查项。
+
+Iyer 在原图把木星放在双子，按宫界将它画进第三格。该格只表达宫号。另问三宫谁管，须查第三宫中央点落在哪一座。又问年主落哪宫，卷二允许先按原座选人，再按宫界定位。Valens 卷九从上升度起第一段，Iyer 以该度为第一宫中央点。只说两家“从上升算”会丢掉决定分界的条件。
+
+寅月的支内成员、当日司令和四柱上所见的字分别记录。《滴天髓阐微》戊辰例说戊司令，接着用月透丙。若把《三命通会》首列移来，第六日查到丙，变动的是分日表给出的答案。保留任注的原判和这次试换的结果，读者才能查明丙在两处各做了什么。
+
+同一个答案可能来自几套算法。保留能区分它们的下一例。木星同入第三宫还分不清等宽居中和四角分宫，火星、水星恰好可以。详见 T303–T318。
 
 ### 用一个反例看清算法需要保留什么
 
@@ -279,17 +289,17 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 ### 当前入口与复核
 
-[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
+[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-专题 32 用《年占宝鉴》月火例区分原座无照和按度二十点。10,800 格中只留角差至少错 1,800 格，补相减时是否借座即可复原按座资格。四盘十五人次按原座全合。Iyer 同页先取火、另取土、再用火。徐注行运两句分别解除保护和解除阻碍。
+专题 33 分开原座、主管、所居和画格。Iyer 卷一八个有度位置全部复原，卷二 1962 年例加上主管条件后仍有三种太阳位置。辛日寅月十年干乘十二时位，甲丙同见十六格。
 
-图谱的“整盘研究”收录七组问题、三十五条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_32_chatgpt.cjs 复算。
+图谱的“整盘研究”收录八组问题、四十条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_33_chatgpt.cjs 复算。
 
-专题 33　换一张表或换一层盘，上一层选出的人还算数吗？
+专题 34　恰好落在界线上，下一步怎样取用？
 
-从 Iyer 的原座取年主、转宫位判事追起，分开换照法、换名单、换坐标。另找给出座盘和宫位盘且人选跨界的原图，核对是保留任职、重算强弱还是重新选任。对读四柱同一月支在藏干、月令和分日查法中的后续用法。继续找两者确实同分而仅一方有照的完整判例。
+先查《年占宝鉴》1.9 正界标记、分侧计分及邻文的简法，再追 Valens 同座两处和界限分配的实例。四柱核对交节、分日换人、交时三种边界各自的计数起点和线上的处理。保留同分仅一方有照和年主实际跨入六八十二的原盘缺口。
 
-[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
+[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
 ### 早期应用与版本记录
 
