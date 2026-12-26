@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-26｜DOR-162｜公开仓库研究记录
+作者：Dot｜2026-12-26｜DOR-163｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -10,6 +10,64 @@
 
 ## 历史归档索引（DOR-115容量维护）
 原滚动状态近GitHub Contents API单文件1 MiB界限。为保持持续可读，DOR-080至001的正文原样移存到同目录[历史研究记录 DOR-001至080](DOR-001至080_历史研究记录_dot.md)，本文件继续维护总纲及当前DOR-081以来节点。后续查重时必须同时检索本文件与该历史归档（或固定提交9a39164974798dda3299bb1b71bc6d20cb30320d的完整旧滚动状态）；不得把归档段视为未研究。归档与本轮新增同一原子提交，既有正文未删除、未降级。
+
+## DOR-163｜伊利汗国双纪年、月份内计数与怯薛轮值：同一文书的三个时钟和实际授权（2026-12-26）
+
+延续DOR162“同一动物序可挂载不同换界与任务”的实物证据，转查伊利汗国宫廷文书与元代同职轮值。实时Dot `f5fada02c06d5ea48880d33aad1c9acd584f3b2b`，主线 `069634c19bffd5f2c9bb6e2b7f3725fc5a5206d2`，GFTA R5 blob `fe71d027ccea151d83e8d6b1a8991e22cf700ebb`、专题32 blob `29cac5aeed23b1c36ba8bb510a51b8e1406aa5c4`（同一关系在后文可管资格或量等）重读。双册检伊利汗/回鹘/Melville/怯薛/kesig；DOR065–066、105、161等已有历表及年份索引，DOR072–073已有奥斯曼两种年度图，不重复。主线研究整理1761路径题名查当题无直接命中；默认分支Melville/阿鲁浑/合赞/完者都/伊利汗国文书/怯薛/kesig无命中，Mostaert/Cleaves检索异常，不能说全库无对应。此轮只读文书与古籍已有日名、刊录日期、轮值规则，**无新历日、干支、天象或历元计算**；不以外行统一公式重排历史日期。
+
+### A. 真实文书显示，新增绝对纪元不等于替换旧的月日组织
+
+实下并看Mostaert/Cleaves *Trois documents mongols des Archives secrètes vaticanes*（1952）[印429–430（PDF12–13）](https://altaica.ru/LIBRARY/ilkhan/Mostaert%2C%20Cleaves_Trois%20documents%20mongols%20des%20Archives%20secr%C3%A8tes%20vaticanes_1952.pdf#page=12)、[印470–471（PDF53–54）](https://altaica.ru/LIBRARY/ilkhan/Mostaert%2C%20Cleaves_Trois%20documents%20mongols%20des%20Archives%20secr%C3%A8tes%20vaticanes_1952.pdf#page=53)、原物图III、IV（PDF92–93），及同作者1962年 *Les Lettres de 1289 et 1305 des ilkhan Arγun et Öljeitü à Philippe le Bel* [印15–16（PDF22–23）](https://altaica.ru/LIBRARY/ilkhan/Mostaert%2C%20Cleaves_Les%20Lettres%20de%201289%20et%201305%20des%20ilkhan%20Ar%CE%B3un%20et%20%C3%96ljeit%C3%BC%20%C3%A0%20Philippe%20le%20Bel_1962_OCR.pdf#page=22)、[原物图VI（PDF117）](https://altaica.ru/LIBRARY/ilkhan/Mostaert%2C%20Cleaves_Les%20Lettres%20de%201289%20et%201305%20des%20ilkhan%20Ar%CE%B3un%20et%20%C3%96ljeit%C3%BC%20%C3%A0%20Philippe%20le%20Bel_1962_OCR.pdf#page=117)、[图XI（PDF122）](https://altaica.ru/LIBRARY/ilkhan/Mostaert%2C%20Cleaves_Les%20Lettres%20de%201289%20et%201305%20des%20ilkhan%20Ar%CE%B3un%20et%20%C3%96ljeit%C3%BC%20%C3%A0%20Philippe%20le%20Bel_1962_OCR.pdf#page=122)。本轮实际目视图版，依刊者转写复核末行，不独立声称掌握每个回鹘式蒙古文字形。不同刊者日期解释不应改写原文。
+
+| 公文及档号 | 文末纪年原字段 | 出具时地及用途 |
+|---|---|---|
+| Abaqa通行文书，Vatican A.A. Arm.I–XVIII 1801(1)，1952印430–445 | 兔年、冬初月十六（直接月日数，不带qaγučid） | Aras，授权持书者获沿路供给/保护；两候选绝对年1267/1279保留，非计算得出新日期 |
+| Arγun致法王，Archives nationales J.937，1289，1962印54及图VI | 牛年、夏初月第六qaγučid | Köndelen，国书的出具时地，不等同书中事项约定期 |
+| Arγun致教皇，Vatican 1801(3)，1290，1952印450–451 | 虎年、夏初月新月计日起五 | Urumi，传统纪年，无另列伊历年号 |
+| Ghazan致教皇，Vatican 1801(2)，1302，1952印470行12–14、图III | 701年数（刊者认作伊斯兰迁徙纪元）＋虎年、春末月十四 | Qos Qabuγ（地名位置未确定），文末出具日另起 |
+| Öljeitü致法王，J.937，1305，1962印84行40–42、图XI | 704年数＋蛇年、夏初月第八qaγučid | Aliwan，蒙古语正文记录文书出具时地 |
+| Abū Saʿīd 1320敕书，Musée de Téhéran Document III fig.29最后一残段 | 720年数＋猴年、秋中月第八qaγučid | Sultaniyya，有关宗教基金及职位的具体司法行政命令 |
+
+连续纪元（粗粒度）+传统周期年/季节月名/月内计数（细粒度）组合，正可作为编址接口；不能把701、704、720直接当完整伊历月日，也不能认为传统月名已被伊历月替代。1952/1962刊者明确指出穆斯林伊利汗的数件文书增写伊历年数、仍列蒙古日期；属于同类目实际材料，不从这少数外交件断全部行政制度。早期兔年通行文书不能仅凭年名选唯一起点，正见明确发文人也仍可能跨两个循环；后出文书增纪元而不删除旧细节。Ghazan原信正文行7–8另用boljal指约定日期，未在该处重新给绝对日；末行文书日期不是被约定的事项日期。印470/471/477采近代换算12 April 1302，而[Monumenta目录](https://altaica.ru/monuments/e_ilkhan_gasan_1302.html)采用18 April；并不自行裁定历制、儒略/换算异同，原字段保持不变。
+
+### B. 有可见书写层证据：猴年两字可能在原有文书之后补入
+
+P. Pelliot 1936 *Les documents mongols du Musée de Téhéran* [Document III fig.29，PDF8](https://altaica.ru/LIBRARY/ilkhan/Pelliot_Les%20documents%20mongols%20du%20Musee%20de%20Teheran_1936.pdf#page=8)，本轮下载并旋正目视原照片。图的倒数第三列（图横置作第三行）中可见一段连续文字颜色显著浅于左右。对照F.W. Cleaves 1953 *The Mongolian Documents in the Musée de Téhéran* [印19（PDF20）](https://altaica.ru/LIBRARY/ilkhan/Cleaves_The%20Mongolian%20Documents%20in%20the%20Mus%C3%A9e%20de%20T%C3%A9h%C3%A9ran_1953.pdf#page=20)、[印32–33（PDF33–34）](https://altaica.ru/LIBRARY/ilkhan/Cleaves_The%20Mongolian%20Documents%20in%20the%20Mus%C3%A9e%20de%20T%C3%A9h%C3%A9ran_1953.pdf#page=33)、[印102注57（PDF103）](https://altaica.ru/LIBRARY/ilkhan/Cleaves_The%20Mongolian%20Documents%20in%20the%20Mus%C3%A9e%20de%20T%C3%A9h%C3%A9ran_1953.pdf#page=103)。第17行 transcr.将 *bičin jil*（猴年）置于720年数与秋月字段之间。Cleaves亲验原物后报告这两个词墨色特别淡、疑作成其余文本后加，注57又说看似同一书手。图影本轮已核到局部淡字；具体词释、墨色史以及判断书手仍依据该作者原物报告，并非现代墨迹检测或本轮独立确认。**实际增补候选并不等同于亡佚被近代编辑补造**，也没有资料说明一定是因为某宗教历优先或哪个官员要求补写。
+
+此例提供具体可失项的推断：若暂遮其猴年两词，年号720、秋中月、qaγučid及书写地仍可读；加回猴年是增加独立可辨认标签。原文另有红印、背面副署和事项摘要（Cleaves印25、33，图I/II，PDF108/109），这些字段各自服务确认权利、授权或检索。从图面顺序不能自动推算它们均由发文日计算产生。若比较者把猴年当唯一生成年度的输入，就会漏掉一个很可能后填的字段。先保持原文与候选书写顺序，不把后填推为全部伊利汗文书惯例。
+
+### C. 月内“第八”不能直接当整月第八：甚至同一研究者后来修正解法
+
+Cleaves 1953印19保留Pelliot按第八qaγučid读作八月22日、儒略9月24日1320；Mostaert 1953来函主张应从十六日而非十五日开始该“旧月”段，读23日/9月25日；作者引Frye的对照表日为20 Shaʿbān 720。原文本身并未列此伊历月日。印102注56已陈述蒙古语诸方言“旧”可表示下半月或月底、不同学者提出三旬末段说。**Mostaert/Cleaves 1962印52–54（PDF59–61）**复列实际qaγučid日期，并以Abaqa通行文书恰用直接十六日作反例；现知14条此式日期未见超过十，因而认为末旬的解释更占优势但不足确定。可见1953的从十六日起推不能当伊利汗国全体已证无争议的最终模型。这里原值“8”、区段类词、区段起点候选与具体转换应独立保存。1962刊本其实保留了两封赴法文书的qaγučid，不硬译6日及8日。
+
+另有实际输出产品的改写：Öljeitü国书的意大利语旧翻译（1962重刊原译[印5–7（PDF12–14）](https://altaica.ru/LIBRARY/ilkhan/Mostaert%2C%20Cleaves_Les%20Lettres%20de%201289%20et%201305%20des%20ilkhan%20Ar%CE%B3un%20et%20%C3%96ljeit%C3%BC%20%C3%A0%20Philippe%20le%20Bel_1962_OCR.pdf#page=12)、[印84（PDF91）](https://altaica.ru/LIBRARY/ilkhan/Mostaert%2C%20Cleaves_Les%20Lettres%20de%201289%20et%201305%20des%20ilkhan%20Ar%CE%B3un%20et%20%C3%96ljeit%C3%BC%20%C3%A0%20Philippe%20le%20Bel_1962_OCR.pdf#page=91)）保留in mugiano（蛇年；刊者释moγai），却省伊历704年数、另给基督降生纪元1306-04-05及地名mogano。两者时标并非简单译同一日期。学者明确表示不明差异原因；可能避免受书人知其改宗只是作者假说，不可定为真实译者意图。与DOR162两标签可同日并行不同，此例须保留原文与译本的冲突，不把两个日期混为确定到达日或签发日。
+
+### D. 最强新增：除了年、月、日，另有一套“当值者＋轮内日数”的实际认证入口
+
+Ghazan 1302信[背面原物影印图IV（PDF93）](https://altaica.ru/LIBRARY/ilkhan/Mostaert%2C%20Cleaves_Trois%20documents%20mongols%20des%20Archives%20secr%C3%A8tes%20vaticanes_1952.pdf#page=93)，亲见墨字及小方印；1952印478–481转写：Üjig（副署）、Üred所领kesig的首日、Qutluγ Š-a/Erisidaula/Iramadan三名。此为副署当值日期，而非用前面的虎年取年主之类的占星职责。Cleaves 1951 [印516–521（PDF24–29）](https://altaica.ru/LIBRARY/ilkhan/Cleaves_A%20Chancellery%20Practice%20of%20the%20Mongols%20in%20the%20Thirteenth%20and%20Fourteenth%20Centuries_1951.pdf#page=24)已对比元代中文实际文书，1952印479–480借拉施特史经d'Ohsson译本説明盖皇帝红印与黑印、审查的环节；其推断当值长持黑印、交替时转交印，本轮保留为学者结合材料的解释（未独立核波斯语史本，勿认四人签名必为亲笔或每一公文制度完全相同）。1305信的背面（1962印85、图XII）为书写者及三名副署官，而不写同样“首日”句；1320敕令背面也有副署及摘要。不把缺少值班日期视为一切认证均不存在。
+
+中国独立同职原证：[《元史》卷九十九兵志](https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7099)直接明定四怯薛每三日一更：
+- 申酉戌：博尔忽所领第一，后因其早绝另选别速部；
+- 亥子丑：博尔术第二；
+- 寅卯辰：木华黎第三；
+- 巳午未：赤老温第四，后绝则常由右丞相领。
+同卷另记怯薛长可经亲信、荐举或按序获任，宫中职掌另分，因而三日期块、守值职位、人选变更都必须保留。此为行政宿卫而非断事或天体运行，不从四组三日直接宣称与任何术数同源。
+
+更可直接核对真实调用：[《天目中峰和尚廣錄》第1册国家图书馆NLC892-412004002002-45518原影PDF4左页](https://upload.wikimedia.org/wikipedia/commons/d/d8/NLC892-412004002002-45518_%E5%A4%A9%E7%9B%AE%E4%B8%AD%E5%B3%B0%E5%92%8C%E5%B0%9A%E5%BB%A3%E9%8C%84_%E7%AC%AC1%E5%86%8A.pdf#page=4)写元统二年正月二十六日、篤連帖木兒怯薛第二日、延春阁后咸宁殿等，接入藏刊印及赐国师名号的具体批准。[同本PDF5左页揭傒斯序]( https://upload.wikimedia.org/wikipedia/commons/d/d8/NLC892-412004002002-45518_%E5%A4%A9%E7%9B%AE%E4%B8%AD%E5%B3%B0%E5%92%8C%E5%B0%9A%E5%BB%A3%E9%8C%84_%E7%AC%AC1%E5%86%8A.pdf#page=5)原影清楚载正月庚寅朔十日己亥，初次御览同意；二十六日乙卯再奏，制可、赐名及奉敕作序。**直接给定乙卯不是本轮计算**；卯在元史明列的寅卯辰三日组中处于第二日，与公文所记值班第二日相符。由此有一个实际书面例证明干支日可以指向轮值内位置，并附当班主管名。不是据该班第二日推出某人的出生或星位，也不据此断篤连帖木兒必为木华黎的具体后裔或将中国值班表强行移用于伊朗。
+
+1904 Chavannes [印429（东洋文库影像0089）](https://dsr.nii.ac.jp/toyobunko/III-6-E-6/V-1/page-hr/0089.html.en)实见中文引句及法译同一件文书，注3还列元统三年五月七日另一位阿察赤怯薛第二日。其作用是跨文本核对，不把前一件佛书院札、揭序、法译计为三份独立批准事件；第二例尚待查原本。《廣錄》电子[NTU本印12–13](https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/B/B0145.pdf#page=13)另存五月加印院札、五月二十八日寺僧收札、次年题刊等文字，见正式批准与送达、刻版等不是同一时刻；NLC此处版本与电子本有差别，需另校该收札记所依据见本，不将电子本后段冒充NLC同叶。
+
+### E. R5功能结论：时间标识和当值权限分离，可并置但不能仅凭数同一化
+
+| 实际字段 | 负责的工作 | 缺项后果 |
+|---|---|---|
+| 连续年、动物年、季节月与日次 | 定所涉事件的书写地址 | 缺纪元可能重名；qaγučid缺段起点不能复原整月日 |
+| 书写地、约定期限、事项时间 | 分开出具、计划及执行 | 不能用文末日期补缺约定时间 |
+| 当值名与任内第几日 | 表明审批时处在哪一轮职务配置 | 不能把文件日期直接当合法化记录，或仅以当值名反推出全日期 |
+| 签署/印记/摘要 | 文书身份、程序及下游查阅 | 不从时间周期本身推出权限已通过 |
+| 原件、补入、译件 | 保留字段出处、版次与修正 | 直接丢弃差异会把不同用途、不同时间尺度合并 |
+
+这一轮的核心并非“又发现一个十二周期”，而是连续纪年/周期标记可以增写、翻译和换界，**日期还可以触发另一项真实轮值工作的指派**。元廷日支—怯薛与伊利汗国副署轮值提供跨语、跨区域的同类真实接口；成员组、实际任职和班内日次仍分开。与GFTA中的日/月/年轮值、巡行界、三分性等可在功能上比较，但尚无共同数学机制或历史术数传承的证明。下一轮转查较独立的实际历日配标到分值/候选准入的文书或历书，避免把研究一直停留于纪年；涉及伊利汗历元具体算法，必须先重新核GZ已有研究、历表和近代日期校勘。
 
 ## DOR-162｜双纪年并非同一时间坐标的两种译名：中亚景教墓铭的岁界、双名及校读（2026-12-26）
 
