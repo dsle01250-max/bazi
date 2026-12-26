@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-26｜DOR-177｜公开仓库研究记录
+作者：Dot｜2026-12-26｜DOR-178｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -13,6 +13,60 @@
 
 ## 历史归档补充（DOR-169容量维护）
 DOR-081至120正文原样移存至同目录[历史研究记录 DOR-081至120](DOR-081至120_历史研究记录_dot.md)，固定迁移源为 `3cdf724f27631366fac6d04bc6876fb15574bed5`；共40个节点、404905个UTF-8字节正文，无删改。此前DOR-001至080归档保持不变；本文件继续DOR-121以来的节点。检索须覆盖两份归档和当前滚动记录。此次迁移与DOR169原子保存，核对重构正文与迁移前逐字一致。
+
+## DOR-178｜分盘改造的作者自述：从累加力量到分事项读盘、跨盘同座与局部状态须分开（2026-12-26）
+
+接DOR177的同一结构按任务改变输出，转至南亚明确说明自身改造原因的原书。实时Dot 21ba88b05a8a752ce79990f4131b7ec490cd0091，主线398d677ee1c5bf12adffb2fc70b8c025ebcbf1c8，R5 f57505de503f03fe2b51ed8997d5db33731a86c7。三册按 Iyer、Vargottama、分盘、同座、职业等检索，回看DOR012/113/134/146，主线研究整理1763路径定向筛查并实读GFTA12、13、16、33、34及GZ1077、1079。主线33已研究Iyer宫位图中黄经、宫位及主管分别保留，且引用分盘章印50；专题13已核古义D1/D9同座不等于同主。本轮不重复这些算例，也不接主线35的分期顺序。本轮是原书规则、原印盘表和具体调用关系的校录；没有全库数值预检，没重新推历、分盘、时长、强度、宫序或作应验统计。以下为历史文本用法而非现实预测建议。
+
+### 一、作者为何把力量分区再组织成事项盘：印44–49的明文动机
+
+H.R. Seshadri Iyer《New Techniques of Prediction》II，[卷二PDF来源](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf)，二版序书署Bangalore 1970-12-12，实际读取印44–52、56、58–61、70–72、169–171图像（PDF页=印页减2，链接一基页码）。不据书中所称实验认定现实有效性，只问体系自身为何如此组织。作者在[印44](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=42)说以往分盘主要为评估一曜总力量，而他将每盘用于某方面的性质及程度；举原第四宫同时关教育、快乐、母亲、产业，不必同好或同坏；同一项在不同时间也会改变。[印45–46](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=43)回顾仅本盘可见多擢升及特殊组合却不能说明其见例，提出分盘方法；他自称是经典应用的阐释者而非发明者。这些是**作者明示的改造目标与自我归属**，不是古印度发明史或预测准确性已经确证。
+
+印46–49尤其清楚地区别两种任务。传统Sthāna Bala一层评星，新的Phala Kundali各尝试独立表达事项，并规定后续如何使用相对位置。书列二十种分盘，暂不将D2、D60纳入十八张事项黄道图。其印48将诸法分成五组：原盘；D2/D30/D60；D3/D4/D12；D11/D24/D40/D45/D10；D5/D6/D7/D8/D9/D16/D20/D27。作者自订均匀/对称或连续分布原则，第三组说明均距、整周，第四组则直言为何有这些特殊规则不知，第五组要求由白羊起把各座各分段连续接续。[印49](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=47)明列原书D6白羊六段到室女、金牛继续从天秤到双鱼、双子回白羊，于是把其描述简化为奇白羊起、偶天秤起；另以D7、D8示范。这是作者亲自解释**为何奇偶起点或三类起点可以由另一条生成原则表达**的具体文本，并非本研究进行新的全域同构计算。不可把他列为特殊规则的其他组无条件收入此原则；即使连续分配成立，也不证明与实际时间轮值相同。
+
+### 二、半宫与三十分可以只交局部主管；本作者另外试把这个输出变成可读坐标
+
+[Varāhamihira《Bṛhajjātaka》I.11–12梵文](https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english/d/doc1501574.html)及[异法I.12](https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english/d/doc1501575.html)先后列奇座日/月、偶座月/日之半宫主管和有人采用本座主、十一座主的另一法。这里古语是主管，并未同时说把全盘星投到这些座再另起上升。I.12下半另一三分法梵文次序自、十二、十一，网页英译/词表误写次序，本次仅以原文提示，不开展三分法计算。
+
+Iyer[印50–51](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=48)明确指出：传统两半归日月，并未给足十二座映射；有人把太阳半宫全落狮子、月亮半宫全落巨蟹，便只剩两个座可以安放全部星及上升，此为他认为不满足事项盘读取需求的做法。另述Satyachariar法：前半映回本座、后半移到从本座数十一；印51给1907年Chart1的完整D2图，却明说自己尚不满意该用途，交读者研究。不可用I.12只说主管的原句证明完整D2的后世使用已存在，也不能把后法归为Iyer从头发明或正式认可。保留图例而不重算；现有材料已经能区分**问这半段归谁**和**怎样得到一整张位置图供后续关系读取**。
+
+[印56](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=54)同样明确写D30先依奇偶座取得火、土、木、水、金五段及反序的不等区宽；作者说旧文本只做到配曜，未明给黄道落座，他再提出依原始座奇偶选该主管的奇/偶座。此为在主管输出后追加座位选择的独立步骤，不应把标题1°读成全部三十个等宽区必各产生独立主管。D60在本书则只读取分段名称及类别而无特定黄道座，故未纳入十八张位置图。上述为Iyer自述的一类古文缺口及其方案，不证明所有Parāśara传本没有D30/60落址；将来异本比较须各读本各证明。
+
+| 本书实际路由 | 部件输出 | 有无整盘下游 |
+|---|---|---|
+| 日月horā主管 | 一名类别主管 | 本身尚无全十二座地址 |
+| Satyachariar替代半宫 | 派生座，另排多个对象 | 有图，作者判断仍待研究 |
+| D30前段 | 不等分区的主管星 | 主管不能唯一给出座 |
+| D30后段Iyer方案 | 依原座奇偶选择一座 | 可进一步排盘读取 |
+| 本书D60 | 区名、性质 | 不主张生成十二座图 |
+
+### 三、同座性质的定义扩张，实际下游仍需多个条件
+
+《Phaladīpikā》[III.1、4、6–7、8–10梵文](https://sanskritdocuments.org/doc_z_misc_sociology_astrology/phaladIpika.html)及[Sastri 1950印24–28 OCR](https://www.wisdomlib.org/hinduism/book/phaladeepika-by-mantreswara-text-and-translation/d/doc1621575.html)，实读录文/译文，PDF图像入口未开成功。III.1明定同名九分为vargottama；III.7在十三分层的语境下，另把友座、自座、擢升的符合层数归成有名称的等级，Sastri注以木星射手8-1°25′1″列六层、回给Parāvatāṃśa；这六层为译注原列，未经复算。III.8–9把等级用于一般身份、资源等。它与逐盘明确不同事项的规则有不同输出，不得以Iyer一方自述推定古法从无分事项用途（DOR134已有局部职业引用反例）。更重要的是同书XX.22明确规定同座等级时段在落陷、日下隐没时可混合，不是自动一律有利；相关不利宫主/分期另设例外。古书与现代作者的例外及输出性质不必相等。
+
+Iyer[印61](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=59)将vargottama定义扩为D1与**当下所读的任一分盘**同座时，给这一分盘的对应事项使用；批评只按D9，而非规定所有分盘彼此两两同座均有此名。印50明说通常本垣主管回看基本座盘（分盘上升主是例外）、本座及宿个别属性也回看座盘；友敌、自有、擢升、合照、相对上升和组合可在该分盘重新判，而基本盘日灼性质带入各盘。印59–61规则先取该分盘上升相对位置来分事项性质，再看本盘与分盘的状态决定程度；不利位置即使本盘强、该分盘擢升等亦不能自动转好，另有列明的特殊例外；日灼或行星争斗失败又是一项限制。这不是平等相加，也不是将同座抹去其他字段。本书判作用范围、方向、程度、时间是四项，不可把原作者主张当现代实证。
+
+**文本警戒**：[《Nārada Purāṇa》I.2.55.266梵文](https://www.wisdomlib.org/hinduism/book/narada-purana-sanskrit/d/doc1863178.html)连列uttamāṃśa、dvādaśāṃśa及rāśivat，某[英译266–267](https://www.wisdomlib.org/hinduism/book/narada-purana-english/d/doc1547566.html)却合为“Vargottama Dvādaśāṃśas”。平行《Bṛhajjātaka》XXI.7的[旧Iyer译印198及注](https://www.wilbourhall.org/pdfs/brihatjataka00varaiala.pdf#page=242)文字层、[梵文电子录](https://vedicpupil.in/library/books/brihat-jataka/chapter-21/verse-7)分别给同座九分之性质和十二分度可沿用座的性质，不能凭前者英译证古已有Iyer一切D盘扩展。未取得Nārada该处批校本或旧印本原影，保留合读和并列两种可能，不以一个英语复合名裁定历史优先。古典术语变更的确切最初作者亦未知。
+
+### 四、作者实际读D1与D4、D10的反例；不需要补一个从未公布的D9
+
+下表数字仅转录原书附表行，不以出生时间重新推算；座码按其表头，正文关于宫位/事项的判定直接照录其义。D1和任一指定盘是否同座，与状态、时段和事项分离。
+
+| 具名/编号原例 | 原表与正文核验 | 作者实际调用 |
+|---|---|---|
+| Sir Mirza Ismail，正文[印70](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=68)写Chart-8，附表[印169](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=167)写Chart18，名字一致 | 火星D1=4、D10=4，正文两处均落陷，且D10同计都；D9未列 | 作者以此说明同座落陷不能保证好结果。另以D10月在10、本盘月自座，以及D10金在5擢升、本盘金自座并有方向力，评任职。不同字段实际各有作用 |
+| Chart19 Krishna Murthy，印71及169 | 水星D1、D10均4；金星均3，D9无栏 | 正文分别称D10水在5、金在4同座，金另有方向力。此为实际使用D1/D10的正例，而非从D9同座移植 |
+| Chart20 Wealthy High Officer，印71及169 | 木D1、D4、D10均1，水D1及D4均10 | 资产查D4木、水同座；地位查D10木同座并有方向力，另读太阳。火、水D10不利，正文却说相应时段没有到来于适合的年龄。D4和D10两用不可从一个总强度推出 |
+| Chart22 TGR，[印72](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=70)及[印170](https://storage.yandexcloud.net/j108/library/zp2pyhs3/H.R._Seshadri_Iyer_-_New_Techniques_of_Prediction_%28Vol._II%29.pdf#page=168) | 木D1=8、D10=8、D4=11；土D1=4、D4=4、D10=2；罗睺D1=4、D10=4 | 正文以D10罗睺、木同座及其他条件描述职业，木在D4第8处另述房屋出售，土D4上升同座另述住宅, D10土在3述退职。相同木/土全局身份和同一次时段可被不同事项调用而异向，不需改星本体 |
+
+这些是作者的回顾性解例，非独立核实人生事件或预注册试验，不用于现实判财、任职等，作者的个别解释也不自动成为统计模型。附表Chart18未列D9，因此不能以这张盘证明D9同座或不同座。把D1/D10同座误读为D9也同座，是可直接识别的跨对象错误。
+
+### 五、接回全球结构，而非统一算法
+
+- DOR146的希腊Valens II.21原例同一批星在名位与财力得到不同方向结果；同书并不要求为两个事项投放两张分盘。西亚Abū Maʿshar《年返》本命和回归两盘则需交叉看同一已任年主，保持两时点状态，见DOR146相关原章。Iyer在本命事件不改时另派位置表示给具体事项；三者分别为同盘多任务、同人跨时点状态与同输入多任务表示，不以“多盘”字面合并。
+- DOR113《袁天綱五星三命指南》具体格局读取四位、五位或六位，且胎、命、息来源不同；同样解决是否须调入附加信息，但四柱自身就是表明的盘。不能把胎命柱直接说成一张D9或把干支附加位视为现代十二宫。只有当完整调用的输入输出及附加字段的产生方法均核实，才比较算法。
+- R5可增加一条跨文明的机制候选：**局部分类 → 可选坐标扩充 → 事项范围选择 → 条件评价 → 时段调用**不是必全有的固定流水线。只需要区主时，保留区分和区主即可；要比较跨盘同座则必须保留原始座、派生座、盘种这三个来源；下游要读相对位则另需该盘起点，不能拿区主名替代；要判断效果方向、程度及实效期，另按原书保存状态和资格、所问事项与期次。具体F03/F05/F06、F02/F10、F09/F11/F12连线须由本方相应条文证实，不能用本假说自动填表。
+- 反向判别：在原书某一后世传本仍只有区主输出时，不能要求它运行Iyer完整D30图；若D1与D10同座而D9未知，则Iyer术语下仍可保留该项，古典D1/D9项留空；若同一D1、D10座均落陷，不能把同座指标独立当作方向充分条件。未来找原书完整异本或不同文化同一任务的明文取用例，先核新材料再考虑符号、精度及全域实验。下一轮转至非南亚独立文献，避免只在Iyer内部叠加例子。
 
 ## DOR-177｜宴请问事：上升与月亮两套席位参照、三分主的再分工、界度计数与本地改写（2026-12-26）
 
