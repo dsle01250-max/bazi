@@ -53,7 +53,7 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 | 时间与层级 | 什么时候重新取值？下层继承哪一项？ | 参照时刻、步长、段界、重置及沿用量。 |
 | 使用与反馈 | 得到的结果交给谁？换一件事还用它吗？ | 被调用的结果、最终用途与下一轮入口。 |
 
-每个体系先按本地原例连起来，再把同题路径放在一起。下列六问是从已有材料中选出的实例。并列表示可以比较，不证明材料之间有传授关系。T 编号可在对照表查到原例和出处。
+每个体系先按本地原例连起来，再把同题路径放在一起。下列七问是从已有材料中选出的实例。并列表示可以比较，不证明材料之间有传授关系。T 编号可在对照表查到原例和出处。
 
 ### 一个位置里有谁，眼下谁在办事？
 
@@ -134,6 +134,14 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 卡比西按五项所属者累加。同分者在比鲁尼的一种规则下才再比有照与不相见。托勒密校时选出共管者后还要取度数。塔吉卡逐人评分和保留兼任项数可以同时进行。四柱中从酉查辛透、从辛查酉根共用一对干支。另查第几日由谁司令，所需证据不同。
 
 先保留所有原始并列及下一次比较。用原例中各自的题目、单位和合并条件验证，另标模拟输入。见 T271–T286。
+
+### 哪一步才使用“有照”或“相合”？
+
+保存两端原位和方向，另记是否成立、量值及所回答的问题。候选准入、力量、同等时的优先和另一项作用的存废要分别找到原文依据。若同一页有几次取定，按出现顺序记各次所问和下文实际调用，允许并存。
+
+《年占宝鉴》以白羊5度的月亮照室女15度的火星为例。按所在星座无照，按度数却有二十点。将两端同移二十度，角差仍是一百六十度，按座变成有照。这说明要还原原座关系，至少要能分清相减时有没有借一座。若只求按度的量值，所需资料又不同。
+
+再看徐注甲用辛官。合住癸会让辛失去保护，合住丁则可能使辛恢复作用。这里要追踪合到谁、原来约束谁、哪一条作用因而失效或复起。原盘关系和当下能否使用分别记录。两例并未给这些关系一个固定分值。见 T287–T302。
 
 ### 用一个反例看清算法需要保留什么
 
@@ -271,17 +279,17 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 ### 当前入口与复核
 
-[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
+[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-专题 31 复核白羊第五度太阳七、火星六。固定人员表，交换界与三分权重，720 格中 48 格在并列与独胜之间变化。十万组小整数试权，610 格独胜留 79 种比例，另取三处模拟并列可定一种。Kedar 三年五项提名、五种力量、四项喜力分别核对。1955 年表金文土，三种试算都能复现后文。辛酉可从两头查，未得两次派分的明文。
+专题 32 用《年占宝鉴》月火例区分原座无照和按度二十点。10,800 格中只留角差至少错 1,800 格，补相减时是否借座即可复原按座资格。四盘十五人次按原座全合。Iyer 同页先取火、另取土、再用火。徐注行运两句分别解除保护和解除阻碍。
 
-图谱的“整盘研究”收录六组问题、二十九条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_31_chatgpt.cjs 复算。
+图谱的“整盘研究”收录七组问题、三十五条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_32_chatgpt.cjs 复算。
 
-专题 32　同一个条件何时管准入，何时加力，何时只在平手时用？
+专题 33　换一张表或换一层盘，上一层选出的人还算数吗？
 
-先追“有照”在校时、定主管和选年主三问里的作用。寻找有照而弱、无照而强、同分只有一方有照的实录。对读丙辛合后仍用与失用的原例，区分保留资格、改变力量和恢复作用。优先寻找能区分兼任次数与两表合分的年盘，保留无定量证据的分支。
+从 Iyer 的原座取年主、转宫位判事追起，分开换照法、换名单、换坐标。另找给出座盘和宫位盘且人选跨界的原图，核对是保留任职、重算强弱还是重新选任。对读四柱同一月支在藏干、月令和分日查法中的后续用法。继续找两者确实同分而仅一方有照的完整判例。
 
-[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
+[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
 ### 早期应用与版本记录
 

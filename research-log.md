@@ -2039,3 +2039,7 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 ## 2026-12-26　全球占星机制语义结构研究 31　兼任、力量与原始并列
 
 专题 31 复核白羊第五度太阳七、火星六。固定人员表，交换界与三分权重，720 格中 48 格在并列与独胜之间变化。十万组小整数试权，610 格独胜留 79 种比例，另取三处模拟并列可定一种。Kedar 三年五项提名、五种力量、四项喜力分别核对。1955 年表金文土，三种试算都能复现后文。辛酉可从两头查，未得两次派分的明文。 卡比西两段例外承 Dykes 注210复核。逆推限于同人相加的模拟实验。保留三盘折分和正文异读。新增 T271–T286、六条整盘路径。复核程序 工具/gfta_roles_31_chatgpt.cjs。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)、[接续 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)。前驱 f7babd46e530ae0046f66a1201dff3d303848985。专题 32　同一个条件何时管准入，何时加力，何时只在平手时用？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-26　全球占星机制语义结构研究 32　关系、照分与作用次序
+
+专题 32 用《年占宝鉴》月火例区分原座无照和按度二十点。10,800 格中只留角差至少错 1,800 格，补相减时是否借座即可复原按座资格。四盘十五人次按原座全合。Iyer 同页先取火、另取土、再用火。徐注行运两句分别解除保护和解除阻碍。新增 T287–T302，累计 302 条、594 条连接（90 候选）、171 组比较。七组问题、35 条路径、19 组线索。复算程序 工具/gfta_roles_32_chatgpt.cjs。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)、[接续 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)。前驱 90958a7f29628dacdf0aa13997e56581f784e4ab。专题 33　换一张表或换一层盘，上一层选出的人还算数吗？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
