@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-26｜DOR-169｜公开仓库研究记录
+作者：Dot｜2026-12-26｜DOR-170｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -13,6 +13,48 @@
 
 ## 历史归档补充（DOR-169容量维护）
 DOR-081至120正文原样移存至同目录[历史研究记录 DOR-081至120](DOR-081至120_历史研究记录_dot.md)，固定迁移源为 `3cdf724f27631366fac6d04bc6876fb15574bed5`；共40个节点、404905个UTF-8字节正文，无删改。此前DOR-001至080归档保持不变；本文件继续DOR-121以来的节点。检索须覆盖两份归档和当前滚动记录。此次迁移与DOR169原子保存，核对重构正文与迁移前逐字一致。
+
+## DOR-170｜生肖、七曜数字、史诗人物、四年龄段和八方向能够分别分职：高棉TK480原图、地方异本与老挝婚配/命名（2026-12-26）
+
+承DOR169用实际事项辨别同一表内角色、本体与地址，将视野移向不需要实际天体位置的独立传统。本轮三份Dot档案查Cambodia、Khmer、柬埔寨、高棉、Porée-Maspero、Guimet等，除DOR106有当地巴哈伊仪式一处外，无高棉占法研究；DOR039/040缅甸、DOR166泰国八曜已有用法，DOR167人体表、DOR093姓名入口、DOR023婚配和DOR092宅图可复用。实时Dot `95130a548c3f56f2148c53f8e31be614fb3a9a11`，主线已进专题34至 `398d677ee1c5bf12adffb2fc70b8c025ebcbf1c8`。重读新R5（blob f57505de503f03fe2b51ed8997d5db33731a86c7）和[专题34](https://github.com/dsle01250-max/bazi/blob/chatgpt/astrology-lineage/研究整理/全球占星机制语义结构_34_交界时谁接手哪些量归零_chatgpt.md)（blob d33b94d0ecf8b2de506dcf28d82c5eb772232e57）：497盘逐座重起单度和十度连续面、埃及界不同取整、印度宫界零力和界期零时长、同柱夜子异向，都是现在主线任务的明确不同输出。R5九问46路径；专题35的Valens首任后次序由用户主线继续，不做其穷举。本批在同名星数与不同人物字段、具体事项取用和邻近传统重分角色上增加原证。主线研究整理1763路径题名查Cambodia/Khmer/柬埔寨/高棉/吴哥无；默认分支Cambodia、Khmer、柬埔寨、Bizot、Porée-Maspero无结果，非全库语义预检。只转录原文已有数值和例，不做新历算或数学同构实验，不将传统占辞当成现实效果或建议。
+
+### A. 一件原抄本确有两种不同的图；星曜数字进入史诗角色而不是实星坐标
+
+François Bizot, 2013 [*L'horoscope perdu des devins du Cambodge* 原刊](https://cdn.angkordatabase.asia/libs/docs/publications/the-lost-horoscope-of-cambodias-astrologers/extremeorient-286.pdf)，印171–197。作者1965–2011实地调查，校读TK280/287/300/307/480五本，三本287/307/480直接包含两种技术。各手抄本未纪年，其笔者推测个别可追到18世纪，内容可能更早，不能作为吴哥时代直接原证。特别注意印194列TK480收自**今泰国Surin地区**Achar Rit，仍为高棉文传统，不强按现代国界划分，TK307属Kandal、TK287属Battambang。传承方向另须证据。
+
+本轮**直接目视**原刊印196 [TK480 A23抄本照片](https://cdn.angkordatabase.asia/libs/docs/publications/the-lost-horoscope-of-cambodias-astrologers/extremeorient-286.pdf#page=27)：同一叶有两格书写的四列×八行数字表，第三处为方图，方向和文字标在周围；印197 [TK480 A33抄本照片](https://cdn.angkordatabase.asia/libs/docs/publications/the-lost-horoscope-of-cambodias-astrologers/extremeorient-286.pdf#page=28)实见四条交叉线、两端旧数字及中央纵列，且旁记原文。这是作者照相原物的影像，不是印177、187的现代重绘；Khmer字词未独立逐字校勘，用刊者转写和翻译，保留异本。
+
+1. 原刊印176–177 [男女两张表及用例](https://cdn.angkordatabase.asia/libs/docs/publications/the-lost-horoscope-of-cambodias-astrologers/extremeorient-286.pdf#page=8)：数字1–7为星期与星曜的名号，8为Rāhū。并非将12宫实际经度分8片，也不要求真实星的位置。男与女使用不同的表，印图可见每行在四列重复同一数，但**列表示史诗中角色的童年、青年、成年、老年**，不是咨询者实际处于这个年龄段。年龄计格，依数取八方，再依方找史诗人物dinaṃṅ及该列的情节。故输出须保留「数字/方向/人物/情节阶段」而不只是曜主。两个原刊示例：40岁女性得6在童年列，指北方Hanumān童年；25岁男性得7在老年列，指南西Rāb老年。第一个案例显示现实成人仍可取得英雄童年这一**解释索引**，不可用实际人的年龄分类替换。出版社例为学者按原表说明，并未提供真实两位受询者的姓名、出生时间及应验；不冒称实地个人预测。
+2. TK480 A24–A33的正文是被调用的另一层。[印185–186，§29–32](https://cdn.angkordatabase.asia/libs/docs/publications/the-lost-horoscope-of-cambodias-astrologers/extremeorient-286.pdf#page=16)中同一Hanumān的四情节不同：童年涉及太阳、青年出使、成年送戒指、老年从Laṅkā返回。文中每一条的事项描述不同，礼仪地址均北方，原列仪式物件、种类数量并不全相同。印185、186照片直接核对刊者转写与译文，未转录治疗或预言性建议。**同一个主管/方位仍可分四组下游内容，固定方位可以沿用，配属情节与实际行动字段另查。** 不能把6作为恒定含义一刀切。
+3. 另一个braḥ Rām图在同一抄本A33：原刊印186–187 [Fig.3、4和§33–40](https://cdn.angkordatabase.asia/libs/docs/publications/the-lost-horoscope-of-cambodias-astrologers/extremeorient-286.pdf#page=18)的重绘与上述原影对照，一幅八向数字图，另一幅四条双端符号图。这里同样年龄取数，却不读男女×四年龄列，而读1–8四个成对端点（1/8、2/6、3/7、4/5），头与尾各有定性的相反作用和不同叙事。中央列只见1–8，Bizot文字又说到第九年回1（tous les neuf ans）；未见年龄9/10的原例，不将此直接定为9年周期或8年取模，留两种解释查原文。此处的箭头/尾羽仅是图示和文学情节标签。原文明确该法输出一个二分类判断及相应仪式，不必复原8颗实际星的经纬。§35和38的Dūbhī/Bāli为同一故事名目下的不同叙事立场，不能合成固定吉凶角色；§39/40又是不同故事中的人物。不能据8数字及图线对照中国刑冲或希腊相位就断数学同构。
+4. 同属8数字方位的两个图不共用全部解释规则、且在同一原件的不同位置。不能因数字都在1–8就把年龄格、方向图、两端分类、出生年生肖与本地天文星历并为一个统一“星盘生成算法”。Bizot印175明确声明其史诗技术以数代星而不需要实际天体位置，并论旧术未以12动物历替代；后一点是作者从材料推断的历史保留动机，未见改制者自己的原文自述。印175注14实际另有动物年→人物表的记录，不能由存在这种接口便说它必经两个年龄图。Bizot印194的手稿来源支持地域复用，不能证明古代印度持有同一32格法。
+
+### B. 1962地方调查留下更强的异本控制：同一数字的“代表”甚至可以被替换，同一角色转用于婚配与宅位但并不沿用全部调用
+
+Éveline Porée-Maspero 1962 [*Le cycle des douze animaux dans la vie des Cambodgiens*](https://cdn.angkordatabase.asia/libs/docs/publications/le-cycle-des-douze-animaux-dans-la-vie-des-cambodgiens-the-12-animal-cycle-and-cambodian-daily-life/cycle-douze-animaux-poree-maspero2.pdf)，印311–365，实际目视印314、315、317、320、321、322、323刊页（不是原抄本照片），逐项保留其MCC调查编号及抄本A/B、Ieñ Ros区分。
+
+- [印320（PDF10）](https://cdn.angkordatabase.asia/libs/docs/publications/le-cycle-des-douze-animaux-dans-la-vie-des-cambodgiens-the-12-animal-cycle-and-cambodian-daily-life/cycle-douze-animaux-poree-maspero2.pdf#page=10)抄本A：首个未完整的动物年二合人物表，另有一幅方形花瓣图缺两个三角和五个花瓣数，研究者明说不能解其分布，不能套完整现代模板。该图旁列7 Rāvaṇa、5 Sītā、8 Jaṭāyus、6 Hanumant、1 Vibhiṣaṇa、2 Rāma、3 Jupiter、4 Saturne（各数另重复四次）。但MCC54.043的3、4为Dundubhi和Lakṣmaṇa；同抄A另一组男表则6 Jaṭāyus、8 Hanumant（互换于TK480），另有3 Khara、4 Lakṣmaṇa。女列7 Rāma（原刊注8所记，不能自行改Rāvaṇa）。TK480印177的3/4属Khar/Braḥ Lāks（同时是曜数火/水，不是木/土），可见**神话角色、曜名、数字与人体或方位的映射必须按本表保存**。Porée当年对这些表有推测读法，Bizot原叶及年龄实例只给TK480的具体闭合，不把另一抄本所有缺项补齐。
+- [印321（PDF11）](https://cdn.angkordatabase.asia/libs/docs/publications/le-cycle-des-douze-animaux-dans-la-vie-des-cambodgiens-the-12-animal-cycle-and-cambodian-daily-life/cycle-douze-animaux-poree-maspero2.pdf#page=11)记录MCC48.010地块25格，各为不同人物的宅位且有判定；交叉对角线处中央的Sītā是地块肚脐，不得盖在对角线上，图外再有八方人物。MCC54.043则以长方形代表宅，明确要求尽量符合**妻子的盘**，人物与数字放于八方向。人物仍可从另一出生或占时层提供身份，实际地块地址和建造限制则是新任务。作者无完整每格算法、没有实物图目校，不能称坐标已经可复算，也不把地块中心等同黄道中天。
+- 同一页所记sampŏn năk二蛇图，为两位结婚者按出生动物分别落点，男从蛇头、女从蛇尾，两条蛇各有头、身、尾两点为十二位置。作者原举男鼠/牛，女狗/猪同蛇头合格，异蛇头在MCC39.002不合格；但[印322注1](https://cdn.angkordatabase.asia/libs/docs/publications/le-cycle-des-douze-animaux-dans-la-vie-des-cambodgiens-the-12-animal-cycle-and-cambodian-daily-life/cycle-douze-animaux-poree-maspero2.pdf#page=12)明确Ieñ Ros对异蛇给相反结论。另一文本MCC39.004同头/下颌位置还表示本人的权位/表达属性；故关系图和个体位属性不能等同。两地实际依本地传统使用，不统一裁决。原文关于地方选择属研究者现场记录，未见已实施某场婚姻的个案。
+- 印317以前一批人体关系对照为例：鼠年tonsà为1，太阳→口、月→右臂、火→心、水→左臂、木→右足、金→另一身体部位、土→左足；牛年tonsà为2，月→口，火→右臂，其余按序。这里不是DOR167印度上升三分段选择表，而是用出生年动物的星期/数改变七曜在身体部位里的起配。研究者说另有B本取个人落于Prohmočāt身体的哪个位置，其输出方向不同。仅历史配标，不作人体健康、人格或现实预测。印314的前三月起点还有年首不同导致同一鼠型放在首/末季度的文本异读（MCC39.005与ms.B），不重构实际历日，不能据同生肖名假设该表索引也相同。
+
+### C. 一个明确择婚的原文例显示：日、月、年负责合成星期，星期另驱动实际方向，同一出生年还有另一时间表；需要地方规则处理冲突
+
+Porée-Maspero [印314–316](https://cdn.angkordatabase.asia/libs/docs/publications/le-cycle-des-douze-animaux-dans-la-vie-des-cambodgiens-the-12-animal-cycle-and-cambodian-daily-life/cycle-douze-animaux-poree-maspero2.pdf#page=4)引MCC39.003 Kŏmpŏn Chnàn：新郎生日的星期Sun=1、出生月pissàkh=6、出生年nâga=5，原例合数12，依周数取得星期四。查当天的生气方向为东，入女家前新郎须面向该方向；实际出发/到达时间pélā另取其三类pōn所属（神、人、yăk），新娘在自己的礼仪环节另有其pélā。输出是**婚礼某一步的星期、方位、时段**，不是为整场婚礼排一个新本命盘。例中的出生星期不是月内日号、nâga值是年动物的配标，不能把这些1、6、5当成实际观测位置或年/月/日干。
+
+同页注1给竞争规则的实际反例（作者举例，非新计算）：鼠年1、首月1、周日1，合数3取得周二；但按鼠年自身的固定星期性质表，周二却被判为不合适。原文没有给出遇两条相反时必须选谁，保留冲突；不能平均分或称两规则一样。印322–324同一动物年与寺庙仪礼的关联亦有不同处置：MCC85.018当年与住持生肖一致时要求住持远离听觉范围；MCC83.011则将条件扩大到其他在场人，并禁止与住持年相同的年份举行。这是**调整参与者位置与改变整场事件年度**的不同职责，不能互相替代。原书是地方规约调查，未记录这些古代禁忌的现实效果。
+
+### D. 老挝邻支：同样的五类与三类并不调用同一人的出生资料；姓名查表也不能假设与出生生肖同一
+
+Louis Finot 1917 [*Recherches sur la littérature laotienne* 印137–139](https://scdd.sfo2.digitaloceanspaces.com/uploads/original/3X/9/b/9b810ef7dbfbd119ec08a8effc648b9baf0a172a.pdf#page=145)，以Vat That纸本Horasat（24双叶，tham文，图表俱有）作原书调查报告；实读印137–139电子刊本，原页截图工具失败，未目校原纸本或石刻照片。其择婚规定先取两位拟婚者出生年之五类（鼠猪水，牛虎龙土等）；原例鼠年男子与虎年女子可合而与蛇年女子不可，但**还必须调用双方父亲的出生年来取三类tevada/kon/yak**；父亲一神一yak不合，两父均yak或神/人则允许。最后才从月内三十日的四种图符择合适日期。与高棉取夫妻本人三类不同，不是同一出生输入换语种。把四个有关者简化为二人本命或把标签当统一种族性质将丢失这一关（此三类仅为历史神话配标，非现实社会身份分类或人种判断）。
+
+Finot印138–139另录老挝八动物罗盘、柬埔寨字母八组罗盘，猫/狗、牛/羊及排列不同；老挝Vat Si Muong石板有八动物圈、双数列和中心9，作者明说不知道实际如何调用，不从石图补出算法。他另记高棉七张表按星期选取，不同事项再取哪一个动物的方位（举庭讯与耕田）；印138的高棉字母表和印139这段的动物名存在猫/狗差别，留异本与方法身份，不强行归一。Porée [印323及表X/XI](https://cdn.angkordatabase.asia/libs/docs/publications/le-cycle-des-douze-animaux-dans-la-vie-des-cambodgiens-the-12-animal-cycle-and-cambodian-daily-life/cycle-douze-animaux-poree-maspero2.pdf#page=13)从姓名的首/末字（男用首，女性或地名用末）取另一个八兽字组的tonsà，分别用于合地方和宅屋配置。其原算例Tăk欲住Phnom Pén，ta7+ño3除5余0，另一例Măs与Phum Svày余3，已报道的两个结果；未作新的配标计算。出生12动物的鼠为星期日1，字母表的鼠为唇音/星期五6（表X）。故**同一动物确定的是所在命名表的角色，不是跨表永久持有该数**；姓名及地名各有输入字段，屋内位置又取动物的空间起点（mul），且建筑动作另查季节nâgî朝向。不能从生日生肖一表还原所有姓名取用及宅图。
+
+### E. 可考的现代重组动机与范围
+
+作为不同年代独立见证，[Cambridge Diogenes《The influences of Thai divination on Cambodian fortune-telling practice》](https://www.cambridge.org/core/journals/diogenes/article/influences-of-thai-divination-on-cambodian-fortunetelling-practice/BE787C048BF52C17B31B3F096D16598A)2015起亲访金边从业者的记录：一位受访术者明确用泰国百年历核出生年月日取得年龄，再用另一泰文手册的择时规则解释来咨询的时刻。他自述本地数字术书缺乏、故补用泰文书。官方从业者的本地新年术来自旧纸本，但其现代年度出版物又整合泰式年候及生肖婚配。相关古书来源和传承年代系受访者自述并未独立校勘；不能据现代跨境重组反推TK480在早期也从同一泰文书来，更不能把报告中的自评准确度视为验证。所证是**当一套资料无法提供后续调用时，从业者有意识用另一部历书和另一套解释技术接手**，且可以将原择时规则改作当前问事时间评价。
+
+本批对R5的增量：F02/F04/F06/F07/F10分别容纳年龄格、名号查表、当前方位、同名故事情节、任务关系及跨人层级；具体表允许遗漏。保留同一数字或动物不是保留整条调用链；同一人物可换故事阶段，另一异本可以换数字代表，换任务又可以查夫妻、父亲、姓名或实际地块。三类归组的选任不可脱离主体；选择日期和实施时间、现实朝向仍须独立。查表可不需要天体经度，但这只证本地材料的明示角色机制；不能由此证干支隐藏哪一实际天体、同算法或同历史祖源。下一轮优先转另一文明，不继续重复TK480的表值。如另需核高棉历法天文接口，Faraut 1910《Astronomie cambodgienne》[原刊线索](https://www.aefek.fr/wa_files/faraut_astronomie.pdf)及阿朗松Leclère的[Ms683/8-n/4](https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004b79171415)可查，不能把这些目录性线索当已核。
 
 ## DOR-169｜同一星曜可保留两份不同参照的状态；相位、时间换算及事项主管的调用并不由一张位置表统一决定：Placidus与《星学大成》（2026-12-26）
 
