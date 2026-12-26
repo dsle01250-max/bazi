@@ -53,7 +53,7 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 | 时间与层级 | 什么时候重新取值？下层继承哪一项？ | 参照时刻、步长、段界、重置及沿用量。 |
 | 使用与反馈 | 得到的结果交给谁？换一件事还用它吗？ | 被调用的结果、最终用途与下一轮入口。 |
 
-每个体系先按本地原例连起来，再把同题路径放在一起。下列八问是从已有材料中选出的实例。并列表示可以比较，不证明材料之间有传授关系。T 编号可在对照表查到原例和出处。
+每个体系先按本地原例连起来，再把同题路径放在一起。下列九问是从已有材料中选出的实例。并列表示可以比较，不证明材料之间有传授关系。T 编号可在对照表查到原例和出处。
 
 ### 一个位置里有谁，眼下谁在办事？
 
@@ -152,6 +152,16 @@ Iyer 在原图把木星放在双子，按宫界将它画进第三格。该格只
 寅月的支内成员、当日司令和四柱上所见的字分别记录。《滴天髓阐微》戊辰例说戊司令，接着用月透丙。若把《三命通会》首列移来，第六日查到丙，变动的是分日表给出的答案。保留任注的原判和这次试换的结果，读者才能查明丙在两处各做了什么。
 
 同一个答案可能来自几套算法。保留能区分它们的下一例。木星同入第三宫还分不清等宽居中和四角分宫，火星、水星恰好可以。详见 T303–T318。
+
+### 恰好在交界处，哪些结果要换？
+
+研究一条交界时，先保留原书能给的最细读数和计数单位，再把“记在哪一边”“从谁开始办事”“这一项还剩多少”分开。某一步得到零，要在该量旁注明单位。宫力为零、余时为零和到节的距离为零，后文可用的信息各不相同。
+
+497 年盘的天顶在天蝎 19°22′。单度按第二十度复原为土星，原记埃及界主却是水星。若预先给所有表共用一个取整结果，会丢掉这个分歧。图上四角三分所得的线用作各处的起界，另一本书可以把同样的位置用作宫的中央。能算出同一组数，还要核实作者下一步用数的方法。
+
+按《年占宝鉴》界期算法试算，正好在内界时，先记上段已尽或先记下段初起，删去零时长项之后的时序相同。欲辨原作者如何登记，须找明列界主的文字。袁氏夜子时例保留当天日柱，却按次日干起时。同一时段是否真的相隔零分钟，仍受原书计时精度限制。
+
+沿用这条核对办法，先找让两种算法给出不同答案的输入，再查原书后文调用的是哪个结果。参见 T319–T334。
 
 ### 用一个反例看清算法需要保留什么
 
@@ -289,17 +299,17 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 ### 当前入口与复核
 
-[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
+[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-专题 33 分开原座、主管、所居和画格。Iyer 卷一八个有度位置全部复原，卷二 1962 年例加上主管条件后仍有三种太阳位置。辛日寅月十年干乘十二时位，甲丙同见十六格。
+专题 34 对读位置、时段和计力。497 年盘十二项单度按座主重起全合，跨座连续七步最多合十项。印度界期删去零时长后，两种界点登记给出相同的正时长次序。袁氏同柱夜子例，一顺一逆，逆数同节实历为零。
 
-图谱的“整盘研究”收录八组问题、四十条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_33_chatgpt.cjs 复算。
+图谱的“整盘研究”收录九组问题、四十六条路径和十九组待查线索。运行 python -X utf8 工具/gfta_chatgpt.py --structure --names 查看材料索引，运行 node 工具/gfta_roles_34_chatgpt.cjs 复算。
 
-专题 34　恰好落在界线上，下一步怎样取用？
+专题 35　首位定下来以后，后面按哪套次序走？
 
-先查《年占宝鉴》1.9 正界标记、分侧计分及邻文的简法，再追 Valens 同座两处和界限分配的实例。四柱核对交节、分日换人、交时三种边界各自的计数起点和线上的处理。保留同分仅一方有照和年主实际跨入六八十二的原盘缺口。
+从 Valens IV.26 的火星五年往下追，区分七曜取首、本盘次序与时长分配。对照印度界期和宿期、四柱顺逆排运及起干。优先找同时列第一位、第二位、时长与回头点的原例。保留 497 年天顶界主、柏林纸草水星、寅月分日端点及同分仅一方有照的空缺。
 
-[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
+[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
 ### 早期应用与版本记录
 

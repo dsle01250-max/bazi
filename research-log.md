@@ -2047,3 +2047,7 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 ## 2026-12-26　全球占星机制语义结构研究 33　换盘后的职责和位置
 
 专题 33 分开原座、主管、所居和画格。Iyer 卷一八个有度位置全部复原，卷二 1962 年例加上主管条件后仍有三种太阳位置。辛日寅月十年干乘十二时位，甲丙同见十六格。 新增 T303–T318，累计 318 条、629 条连接（100 候选）、179 组比较。八组问题、40 条路径、19 组线索。工具/gfta_roles_33_chatgpt.cjs 复核双图、表内差异、分宫恒等式、年例反演和寅月约束。原表和规则推值并存。年主落六八十二的同一张原盘仍待补证。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)、[接续 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)。前驱 069634c19bffd5f2c9bb6e2b7f3725fc5a5206d2。专题 34　恰好落在界线上，下一步怎样取用？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-26　全球占星机制语义结构研究 34　交界处的登记、计量和交接
+
+专题 34 对读位置、时段和计力。497 年盘十二项单度按座主重起全合，跨座连续七步最多合十项。印度界期删去零时长后，两种界点登记给出相同的正时长次序。袁氏同柱夜子例，一顺一逆，逆数同节实历为零。 新增 T319–T334，累计 334 条、671 条连接（110 候选）、187 组比较。九组问题、46 条路径、19 组线索。工具/gfta_roles_34_chatgpt.cjs 复核 497 年盘的逐度与分宫读法、近界记录、柏林纸草、界期、六十日序和袁氏四例。保留 497 年天顶的表本分歧，柏林水星及交节精度未决。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)、[接续 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)。前驱 9060347f6bc43177b2e0ed785afda9d66d279af1。专题 35　首位定下来以后，后面按哪套次序走？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
