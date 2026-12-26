@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-27｜DOR-187｜公开仓库研究记录
+作者：Dot｜2026-12-27｜DOR-188｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -13,6 +13,49 @@
 
 ## 历史归档补充（DOR-169容量维护）
 DOR-081至120正文原样移存至同目录[历史研究记录 DOR-081至120](DOR-081至120_历史研究记录_dot.md)，固定迁移源为 `3cdf724f27631366fac6d04bc6876fb15574bed5`；共40个节点、404905个UTF-8字节正文，无删改。此前DOR-001至080归档保持不变；本文件继续DOR-121以来的节点。检索须覆盖两份归档和当前滚动记录。此次迁移与DOR169原子保存，核对重构正文与迁移前逐字一致。
+
+## DOR-188｜同一个“三燧石”可同时是年、日、两个人名；姓名可另派仪礼职能，婚配数规则却有原图反例：米斯特克Ñuu Dzaui（2026-12-27）
+
+为检验DOR187的同标签、同位置与对象身份分离能否用于非欧亚材料，首次专读墨西哥Oaxaca米斯特克的图式历日、命名和婚仪，不把它当作黄道宫盘。实时Dot 1d4c17fb90bafdd5992687d2921cc7ba6d8b2ae8、主线 fc50a0b57f8583320e9941a436956fc86d4976d6、R5 aba1bfb8c0e69827826e4c78a4336d09168cf776、GFTA35 a5519c976b62fc68becce739d67017bc4d2dd22a均核；两归档及滚动正文本组Mixtec、Mixteca、Nuttall、Selden、Tonindeye、Bodley、八鹿等无先行系统研究。主线研究整理1764路径同词及相关中文定向标题无匹配；默认分支代码检索Mixtec/Nuttall/Selden/Tonindeye/Añute无结果，非全库全文查重。复读DOR043/124/135/180/181/187；本批读原图、早期文献、现代解读及具名实际档案的研究记录，仅据原载数字，不换算新历元、绝对生日或周期。本批不认定生日能预测命运、婚配或气象。
+
+### 一、图中同符、同数却至少有四种语义位置
+
+《Codex Zouche-Nuttall》（Tonindeye），BM Add.MSS 39671，约15–16世纪手稿（具体成书时代有争议）。FAMSI保存Graz 1987彩影本，[p16](https://www.famsi.org/research/graz/zouche_nuttall/img_page16.html)、[p17](https://www.famsi.org/research/graz/zouche_nuttall/img_page17.html)、[p26](https://www.famsi.org/research/graz/zouche_nuttall/img_page26.html)三页的图像实际打开。p14、15、19、20整页图未能打开；以下部分用来自同一手稿的独立数字复制的局部图，非另一个历史见证。图分栏、阅读方向及名称用现代专业校读约束，不从图像猜故事为确证。
+
+- p16右半中部的圆形分娩场景，[局部高分辨率图](https://commons.wikimedia.org/wiki/File:Codex_Zouche-Nuttall_-_Lady_3_Flint_the_Elder_gives_birth_to_Lady_3_Flint_the_Younger.png)可目见二人及连接脐带，上左及下沿分别出现燧石形连三个圆点（绿色、红色）。整面及J. Pohl等读法不依颜色孤证；[Hamann等《Painting History, Reading Painted Histories》2011，印165–170，图8.3q–r](https://files.znu.edu.ua/files/Bibliobooks/Inshi76/0056623.pdf#page=194)释其日期为3 Flint年、3 Flint日，母亲及新生女儿又都称Lady 3 Flint。母亲另名Shell Quechquemitl，女儿另名Jeweled/Jade Quechquemitl。图中母、女脐带明确不是同一个人物。这里是起源叙事，不主张可以由原画直接确定公元绝对日期或实际发生史。
+- p17全图沿红框布置多个场景，左上宫内同座组合，[该图高清局部](https://commons.wikimedia.org/wiki/File:Codex_Zouche-Nuttall_-_Lady_3_Flint_the_Younger_ascends_as_queen_beside_her_father.png)可见女子右方燧石加三个点，男子5 Flower图符在两人之间。该局部文件标题已预设是女儿，不直接采用为原文。Hamann等2011印168明确说同日名者不是每幅画都附个人名，因此p17若干图究竟母亲还是女儿不明确。Jansen/Pérez Jiménez《Encounter with the Plumed Serpent》2007 [第四章](https://read.upcolorado.com/read/encounter-with-the-plumed-serpent-drama-and-power-in-the-heart-of-mesoamerica/section/c165b37c-c182-46db-8aab-6971d8a415e9)及2017《Time and the Ancestors》印267–269（[作者公开全文索引](https://www.academia.edu/44375556/Time_and_the_Ancestors_Aztec_and_Mixtec_Ritual_Art)）另读为女儿随父参与仪式等，并指出Williams 2013把玉衣名归到母亲，与p20婚后图不合。本轮不裁决p17所有有争议画面。
+- [p19婚仪局部](https://commons.wikimedia.org/wiki/File:Codex_Zouche-Nuttall_-_Lady_3_Flint_Y_and_Lord_12_Wind_bathe_after_marriage.png)和[p20共座局部](https://commons.wikimedia.org/wiki/File:Codex_Zouche-Nuttall_-_Lady_3_Flint_Y_and_Lord_12_Wind_seated_on_a_throne_(of_Monte_Alb%C3%A1n).png)实际打开：相对两人继续分别标3 Flint、12 Wind，p20衣饰又有区别。学院版本按章图及婚后身份读女儿。p19另一场抬送新娘未标她的日名，仅由关系及上下文识别（Hamann印169）；不是日期遗失，更不是该人的生日更换。**当事人名、发生日、发生年、星/神的称名、后续身份及有争议的图中指代须分别储存。** 同形的3 Flint只按字面合并会把母女归为一个人，同时把事件时间当成名字；删个人名后出现了实际释读竞争，而非抽象可能性。
+
+### 二、实际王系手稿：进一步出现现代转录误把年名当人名的高价值反例
+
+《Codex Selden》（Añute），Oxford MS Arch. Selden A.2，约1556后初殖民期采用当地旧式画法的折页，部分是覆盖旧稿的新画；[Bodleian的IIIF编目](https://iiif.biblissima.fr/collections/manifest/e8e65f2723383b71d92a9cd83490d8a79acdb1a0)。亲见FAMSI/Pohl分场编号图[p2](https://www.famsi.org/research/pohl/jpcodices/selden/selden02.jpg)、[p8](https://www.famsi.org/research/pohl/jpcodices/selden/selden08.jpg)、[p17](https://www.famsi.org/research/pohl/jpcodices/selden/selden17.jpg)，另见[馆方影像p17原滚片转载](https://commons.wikimedia.org/wiki/File:Bodl_Arch.Selden.A.2_roll113E_frame18.jpg)，后者照片含邻页局部，需按馆方标页读。FAMSI的蓝色数字是现代编辑索引，不是原图历数。
+
+- p2（6）树生人物2 Grass，与右方六个小人各自日符并列；[Pohl逐场说明](https://www.famsi.org/research/pohl/jpcodices/selden/scene_by_scene.htm)称同一时代同年出生，绝非六个小人同一个日名。上层（7）另有10 Reed年4 Deer日的婚事、两人各自名称。起源故事与现实王系编年不混。
+- p17第三带（93），FAMSI图与Bodleian影均可见A-O年标、House形（带一点）、另接一点的Deer头在女子左方；另有个人饰物及婚配对象在右，红线与女子联系。Pohl的文本写1 House年1 Deer日，却把女子叫Lady One House；Bodleian图转录说明与[专业图本解读](https://www.bridgemanimages.com/en/pre-columbian/codex-selden-codex-anute-c-1560-manuscript/nomedium/asset/9031242)均读Lady 1 Deer（Quetzalcoatl-Gold Pectoral），并称与Lord 3 Deer成婚。原图的年标和日标确是两个不同项，后者与人物的生日名相配，故Pohl网页的One House很可能是年名误入人物名（待核Caso 1964原注，暂列校读分歧，不擅改原网页或把此例当改名证据）。同页（91）4 Reed年9 Flower日标在第一带的地名旁，Pohl与馆方说明将其关联第二带的先前事件，非所邻的第一带死亡场景；事件连接可跨栏，不可仅按最近人物或逐行排时间。
+- p8上带（40–42）：4 Wind与1 Crocodile的出生有各自年、日及连接，随后（42）4 Wind娶10 Flower。Pohl、Jansen/Pérez Jiménez 2011[印32图1.15](https://admin.library.oapen.org/bitstream/handle/20.500.12657/37842/9789004193581_webready_content_text.pdf?isAllowed=y&sequence=1#page=59)均作此认定。原图左上夫妇相对坐在席上；两侧不同数标及姓名符可见，源文本确认是夫妇。该婚姻不是仅凭同日符配对的推测。
+
+### 三、历日与姓名下游的具体差异：早期西语规则、婚配反例、改名和新入口
+
+Antonio de Herrera《Historia general de los hechos de los castellanos》，第三纪第三卷第XII章，旧印98页[影印电子文字](https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf#page=100)，[UNAM 2017文献选编印309–312](https://historicas.unam.mx/publicaciones/publicadigital/libros/historia_documental/v01/593t1c_04_09_los%20mixtecos.pdf#page=73)可复核同段。旧印图截图失败，正文为数字文本、UNAM为同一来源再刊，不算两个独立目击证词。Herrera是殖民时代历史编者，使用欧洲宗教词汇，非原住民同时代技术手册。
+
+1. 他明确区分以本名数判断可婚资格、家系与政治关系、占者另行取婚事日期；举女4 Rosas男4 Leones（译名按原）相同数字为障碍，还说男子数字须大于女子。此为叙述的规则，不是从20符12或13数字推导的通式。生后20日与满岁出生纪念另有仪式，七岁由宗教职事赋予sobrenombre（个人别名）；之后首嗣的入修经历另行安排。UNAM印311载对已逝首领周年纪念仍取生日而非忌日，证明出生字段能被反复调用到别的任务，而不等同于死亡事件日期。
+2. **反例**：Selden p8的4 Wind男与10 Flower女，数值关系与Herrera所述男子数字更大相反。Nuttall p26右下婚事亦显著：据Jansen/Pérez Jiménez 2011印33图1.16，8 Deer与13 Serpent成婚，图中女方名误写12 Serpent（仍为大于8）；婚事日是13 Serpent，婚日与女方名虽相近不可合并。另书Bodley及Vienna背面VIII亦为该婚配的校读支持（此次未亲看该两页，不作为原影复核）。Pohl Selden p8–9及已知王系亦显示此8 Deer的女儿10 Flower所嫁即4 Wind。不可用两个旧册去断定Herrera必然虚构，仍须保留地区、时代、阶层、王族政治豁免、不同婚配法以及作者转述偏差等竞争解释；目前仅否定普遍强制的同一数字规则。绝不从名字数直接认定真实婚姻适宜。两个同名数字与当次择日也不可互换。
+3. Kevin Terraciano 2001《The Mixtecs of Colonial Oaxaca》[第五章具名档案例](https://dokumen.pub/the-mixtecs-of-colonial-oaxaca-udzahui-history-sixteenth-through-eighteenth-centuries-9781503618473.html)列1623年遗嘱Lucy=Lucía de la Anunciación，相关文书另Lucía Siqhu（10 Lizard），本人遗嘱只写西语名；另Lucía Hernández Ñuquihui（6 Crocodile）在西语文书被冠de，好像地点/姓。作者还举1779次译中的明显字段改写：原Domingo Siyo变为Diego de la Cruz，省略siqui等组织层，并把地方政治单位改译pueblo（该文第五章前地理组织段）。这些是学者整理的原档文本/档案观察，本轮未打开1623原墨；故作为可追的具体二手档案结果，不把文字缺失当作旧日名在生活中停止使用。旧名能入西式姓栏而并非家族承继的姓；同一人因文书任务选择不同名字。此时历日组织日常的权威、姓名识别、官方记录已经可被不同处理方式分担。
+4. Esther Katz 2017 [《Astros, tiempo y ciclo de vida entre los Mixtecos》印123–126](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers19-07/010076293.pdf#page=20)是现代田野，作者在Yosotato亲识一些较老者，以生日当天圣徒名作洗礼名。史料+田野支持**换成新历书和圣徒名也能实现按出生日期取姓名的功能**；古旧260日历起名是否直接演变成这一习惯，作者保留与欧洲惯例结合的解释，不断定历史起源。她还转述Monaghan在Santiago Nuyoo所录kivi（日）与ta’vi（命/份）传统，实际没有证明所有现代姓名仍出自旧历法。该文称260日为venusiano属于作者的历法解释，不据本批证成周期一定是金星物理运动或固定分月方法。
+
+### 四、R5记录：出生标识为什么仍不等于唯一人、资格或事实事件
+
+| 读法层 | 需保留的输出 | 下游可见调用或反例 |
+|---|---|---|
+| 命名的历日层 | 原出生日日符、数字，年另存 | Nuttall母女同名字；Codex Selden p17一日一年的转录错位 |
+| 身份解析 | 个人名、关系与实际人，图指代不定可多候选 | p17缺个人名引发真实竞争；p19无名仍可按婚事上下文识别 |
+| 所问资格与行动 | 读哪些生日字段、社会/礼仪门槛、另选的事件日 | Herrera同数字示禁及男子须较大；Selden与Nuttall实画反例 |
+| 身份的后续改造 | 何时另赋名、哪份记录调用什么名 | 七岁另名；命名礼与出生纪念不同；殖民姓栏、洗礼名取用 |
+| 当年的时间预测与命名 | 可采用不同观察或表、是否延续古规则尚须证据 | Katz田野以圣徒名检索生日；天气预测另取实际观察（下一轮可独立跟踪） |
+
+与DOR043阿坎同母同周名须加长幼、另有公名禁用的田野对照，只共享“按生日得到的标识不足以唯一识别人”这项具体工作；两种社会的取名表及禁令不得互填。与DOR187类比也只在信息角色层：同属性不等于同实体、同名并非同用途。米斯特克这里没有福点/宫主的证据，不从数字日名强译成行星。DOR180萨波特克260日的婚配为另一地域的选择，Herrera文本不能作其同数规则的原证。
+
+下一轮优先追米斯特克地区另一个独立功能变化（年候四向预编 vs 当地实际天气观察及外来cabañuelas），先读Burgoa原文、Katz田野具体段并查DOR156–158/180–181等查重，若仅是同义概括则换传统。仍不做新数值复算、不并入主线。
 
 ## DOR-187｜两个派生点不必同度才能同职，同度也不必同职：伊本·里德万三幅实际本命原影与波斯四论的角色盘（2026-12-27）
 
