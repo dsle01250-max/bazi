@@ -2051,3 +2051,7 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 ## 2026-12-26　全球占星机制语义结构研究 34　交界处的登记、计量和交接
 
 专题 34 对读位置、时段和计力。497 年盘十二项单度按座主重起全合，跨座连续七步最多合十项。印度界期删去零时长后，两种界点登记给出相同的正时长次序。袁氏同柱夜子例，一顺一逆，逆数同节实历为零。 新增 T319–T334，累计 334 条、671 条连接（110 候选）、187 组比较。九组问题、46 条路径、19 组线索。工具/gfta_roles_34_chatgpt.cjs 复核 497 年盘的逐度与分宫读法、近界记录、柏林纸草、界期、六十日序和袁氏四例。保留 497 年天顶的表本分歧，柏林水星及交节精度未决。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)、[接续 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)。前驱 9060347f6bc43177b2e0ed785afda9d66d279af1。专题 35　首位定下来以后，后面按哪套次序走？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-26　全球占星机制语义结构研究 35　首位与后继
+
+专题 35 分开首位、后继、任期、末段和重起。附文按四层结果仍有两种次序，第 20 小时可以分开。两张界表同位置段宽全合，四格换主。在同一行内回绕，知道起段主管和后两整段的主管、长度，就能在各表定出六十个起点。袁氏五列四十运名逐项复原。 新增 T335–T350，350 条记录、719 条连接（125 候选）、195 组比较。十组问题、52 条路径、19 组线索。工具/gfta_roles_35_chatgpt.cjs 复核附文、两张界表、宿期、参管、排运和两项反推。保留第一例折日差异、附文小时疑读、英译月表与梵本的差异。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)、[接续 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)。前驱 398d677ee1c5bf12adffb2fc70b8c025ebcbf1c8。专题 36　十二行各五段，怎样接成一周？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
