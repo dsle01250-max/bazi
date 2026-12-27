@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-27｜DOR-227｜公开仓库研究记录
+作者：Dot｜2026-12-27｜DOR-228｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -16,6 +16,53 @@ DOR-081至120正文原样移存至同目录[历史研究记录 DOR-081至120](DO
 
 ## 历史归档补充（DOR-200容量维护）
 DOR-121至160正文原样移存至同目录[历史研究记录 DOR-121至160](DOR-121至160_历史研究记录_dot.md)，固定迁移源为 `001f5229b4aa4ef6bf5fc5064b26f299343cd87f`；共40个节点、431834个UTF-8字节正文，无删改。前两份归档保持不变；本文件继续DOR-161以来节点。后续查重覆盖三份历史档案与本滚动状态。此迁移和DOR200同一原子提交，重构正文与迁移前逐字一致。
+
+## DOR-228｜爪哇编者明确规定四套历日赋权的使用范围：同一日标签四种地址、养畜付款与入栏另分（2026-12-27）
+
+沿DOR227交易事件拆分，转到爪哇非黄道式petung；此前DOR037已看到同一出生计算总值可读相反及现代实际择时权转移，本轮寻找原书明说为什么有多个赋值法、如何决定调用者，而不是继续收集相似的数字。实时Dot `7f2710141ff42384f925493c1de347f0ace38927`、main `cc553e987e89416fcb90d56283012d9a131545db`、R5 `7dc9b096bf2eff778245bd3f0b722db39f8a3655`；滚动与三归档查Primbon、Sabda Pandita、Tanojo、neptu、tuku kewan等，主线研究整理1767路径题名定向查重未见Tanojo专题。DOR037、038、202已查近代、古爪哇及巴厘若干周期，DOR227印度特殊商品、动作界定，新增是原页四制并列的调用指令及跨版养畜具体入口。本轮抄已刊表值，不作历日、天体或任何新数值推导，不宣称全库数值预检。历史文本语义，非现实财务或农牧建议。
+
+### 一、两部原印
+
+- [R. Tanojo《Primbon Sabda Pandita》Commons原影，Trimurti Surabaya](https://commons.wikimedia.org/wiki/File:Primbon_Sabda_Pandita.pdf)，[全本PDF85页](https://upload.wikimedia.org/wikipedia/commons/f/f4/Primbon_Sabda_Pandita.pdf)，实际下载并核PDF1–7、8–15、68–73（正文中后部印页=PDF+2，早期缺印4、5，其他页号应逐页核）。书名页无印刷年，印8论历日赋值后**署Surakarta 15 Juli 1948**，这是作者自述研究日期而非本影印版印刷日期。[日本国立民族学博物馆馆录BA83458994](https://ci.nii.ac.jp/ncid/BA83458994)亦定Trimurti、出版年19--。网上其他电子文本所称1948印本未经版本对勘，不把所有印本同一化。
+- [《Kitab Primbon Betaljemur Adammakna》2018第63印](https://commons.wikimedia.org/wiki/File:Kitab_Primbon_Betaljemur_Adammakna.pdf)，[全本260页PDF](https://upload.wikimedia.org/wikipedia/commons/7/74/Kitab_Primbon_Betaljemur_Adammakna.pdf)，本轮目验PDF1封面、8（印7）、58（印57）、219–220（印216–217）。标题说明Tjakraningrat原藏本、R. Soemodidjojo纂集；2018重印不证明各条成文年代。Wikisumber录文为同一见证辅助，对印57原例合值12而站内OCR写42应以影像为准。
+
+### 二、同一星期及五日市场日，在一个实际表里同时保存四套数字
+
+Tanojo[印16，PDF14](https://upload.wikimedia.org/wikipedia/commons/f/f4/Primbon_Sabda_Pandita.pdf#page=14)的No.6标题为历日值及各petung的结果，标题下专写“Kanggone petung-petung iki”（这些计算的用处）。按原书说明：
+
+| 体系 | 作者明说的用途 | 本书具体图表 |
+| --- | --- | --- |
+| I Panca-Suda Asli | 可计算各种意愿/事项，不限定仅出生（sabarang karep） | 印9–10六类循环的表 |
+| P Paarasan | 出生计算 | 印14–16按I的合值直接取出生类，并不复用I末分类 |
+| II Panca-Suda ing Pawukon | **仅**用于出生（mung ... kalairan bae） | 印11–12的七类位置以及另一套七日权值 |
+| III Panca-Ringkes（Rakam） | 出生、建屋、结婚 | 印13–14六类、另外一套七日及五日赋值 |
+
+正文四行在每个weton组并排保存各自dina值、pasaran值、合值、分类，而不是四段孤立规则。两组实际原表（只逐格转录原表已有数值、非新计算）：
+
+| 日名 | I 输入→合值→分类 | P 输入→合值→分类 | II 输入→合值→分类 | III 输入→合值→分类 |
+| --- | --- | --- | --- | --- |
+| Ahad Paing（印16首组） | 5,9→14→Tunggak-semi | 5,9→14→Lakuning Rembulan | 6,9→15→Wasesa-segara | 3,3→6→Nuju-pati |
+| Rebo Kliwon（印16第四组） | 7,8→15→Satriya Wibawa | 7,8→15→Lakuning Srengenge | 6,8→14→Lebu-katiyub-angin | 6,1→7→Nuju-padu |
+
+这些表支持三种不同重写：
+1. **I与P**共享同一数表/合值却不共享最终输出。P的14–15是月、日相关性情名，而不是实际日月经度；13名为Lintang（星）亦属该表分类，无独立星盘生成证据。
+2. **I与II**的历日标签未变，赋值函数和类名单改了；II印11的七类在I的原六类间插入Sumur-sinaba。II印12右表可见Ahad和Rebo同为6，Kemis为5；I印10分别5、7、8。绝非所有爪哇neptu都是同一组权值。II还有专门出生用途限制，不能以“同为Panca-Suda”取代一般择时。印17另一组Jum'at Paing，P行显示5、9、合值15，该处与I行6、9以及P从I取值说明不一致，留作印本文字待核，不静默更正。
+3. III印13另以星期和市场日各自的新起序及六类名单组织。印14既给各类别一般评价又给建造**不同部件**：例如Kala-tinantang整体评价不佳，却被指定为畜栏/马棚的建设类；Nuju-padu一般评价不佳，却用于厨房；另当婚礼时书指向Sanggar-waringin或Mantri-sinaroja两类。不把一般评价当所有实务的全域拒绝，更不能根据一列吉凶自动补齐任务分配。
+
+### 三、编者解释了他所理解的改写原因，但不是古代史证
+
+- [印7–8，PDF5–6](https://upload.wikimedia.org/wikipedia/commons/f/f4/Primbon_Sabda_Pandita.pdf#page=5)明确讨论原历日顺序和neptu赋值并不相同，举Selasa为七日中的第3、Wage为五日中的第4，另以旧记点方式解释名称；其泛称neptu源于阿语“Naptu”是其本人说法，语言史未独立核证，不能当真正语源。他标列三项来源：七日、五市场日、六类（原图7×5=35及六类分配），称Panca-Suda Asli所得历日值成为许多不同petung的共同计算基线，并在此段署1948年月日。这里既有明确自述，又不证明其复原的起源是古代实况；不依据其表述新做组合穷举。
+- [印12末](https://upload.wikimedia.org/wikipedia/commons/f/f4/Primbon_Sabda_Pandita.pdf#page=10)明确说Panca-Suda ing Pawukon为Asli的变改，**只把它用作Pawukon的配套**。印14说Panca-Ringkes由Asli与Pawukon两法的衍取/整饰而简化（kawangun ringkes）。这是编者自己对用途和关系的描述，比研究者仅因共同名字/数字猜测强；实际历史上文本之间谁借谁、何时插类，仍需更早文本。 
+- R5允许先恢复具体职责再比算法；此处**一项现代爪哇作者专门组织过的计算接口并存表**是重要增量。Kemis这类日名不自带永久的唯一权数，数值要绑定I/P/II/III；原名“Asli”并不能自动优先于其他文本的不同传统，作者的来源叙事也不等于史证。
+
+### 四、同题回到实际交易动作
+
+- [Tanojo印73–74，PDF71–72](https://upload.wikimedia.org/wikipedia/commons/f/f4/Primbon_Sabda_Pandita.pdf#page=71)，No.43指买四足或二足动物，明确提及付钱、到圈舍以及进入新笼时，以各时日的dina/pasaran值为入口，五个标签Suku、Watu、Gajah、Buta、Ratu，后两者可取。这些动作是否必须同一日，原文未给出明确强制程序，故只证可下分的事件记录。2018《Betaljemur》印216 No.302的简句则明确买动物进入圈舍时计算，直接保留了五类和相同选择，未显写付款。两部作品并不是已知的同一文本长短版，不能说必由一方删减另一方；可比较的是实际入口分辨率的差别。
+- Tanojo No.44紧邻另列Perkutut鸟换新笼、索取/买入等，**换用四类**日、月、年、windu（这些是输出的类名，不是四个日期输入）而仍读取dina与pasaran的neptu。No.46长途旅行五类又有Suku、Watu、Gajah、Baya、Ratu，Gajah在这里可取，动物买入不可取。尤其第4类买动物是Buta、旅行Baya，不能把五字表视为一套固定神灵或普遍吉凶值。以上No.43/44没有明确写I、II、III哪套neptu，不因No.6的一般用途说明直接填I为必选；相比之下2018 No.302由次页No.303注明确回指印7 No.2的具体数表。
+- 2018《Betaljemur》印217 No.303从同一No.2日值求四种作物类别，No.304直接按七日星期而非合值给种植对象。No.93印57又明确使用**出生时**的neptu合值查谋职、经商方向，是个体长期方位而不是购买牲畜那一天的择时。其原例写Kemis Wage合值12、北或西，站内录文误42；不是新计算。同一个数表可以接长期身份、短期行动、作物分类；输入目标、所需要的时间根，以及是否需要合值必须逐任务选择。
+
+**跨文明功能结论：** DOR227 Govinda明确以交易双方的现实动作拆开冲突时钟；爪哇Tanojo明确行动本身可细分为付款、到达场所、新笼，并对不同用途保留不同赋值路径。前者是协调买卖双方择时互斥，后者是为特定对象和事件选择适用规则，不能说同一数学或直接传承。更强的新证是Tanojo原书明确写适用范围，并用实际表保留同名日的不同权数及分类。在R5的共同功能语言中，历日标签、数值编码系统、任务目的、具体动作时间与末级输出必须独立。后续可核更早Pawukon和Rakam具体手稿的历值，检验Tanojo提出的改写史叙述；本轮不作其历史结论。
+
 
 ## DOR-227｜买卖互斥却要成交：印度原注明确拆分实际事件，并允许省略择时、第三状态；现代教材又反转优先权（2026-12-27）
 
