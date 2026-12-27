@@ -2059,3 +2059,7 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 ## 2026-12-27　全球占星机制语义结构研究 36　十二行各五段怎样接成一周
 
 专题 36 查到两种行末交接。多罗修斯例从天蝎进入射手，狮子年界期回本行。六十甲子可由地支和天干五行逐格还原。把司事表的土项先合类，四季三十二段的次序可由同一套规则生成。改写为藏干集合时还需处理阴阳、午与亥的土。 新增 T351–T366，366 条记录、767 条连接（152 候选）、203 组比较。十一组问题、58 条路径、19 组线索。工具/gfta_roles_36_chatgpt.cjs 复核两处行尾、六十柱反查、子丑进位、两表改名、分季司事和藏干改写。保留巳月日数差异、土字异读、上升时间和界期换算。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)、[接续 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)。前驱 fc50a0b57f8583320e9941a436956fc86d4976d6。专题 37　同一套司事次序，日数和土位从哪里来？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-27　全球占星机制语义结构研究 37　司事次序与日数怎样分开
+
+专题 37 换用徐注附表检验四季预测。两表七行同序，完整日数组无一行全合。季末七加五、九加三、主气独领十二日都能接末十八日。寅月早例能分辨，晚例不能。把两表按同类留末，保留非土干，所需改写不同。 新增 T367–T382，382 条记录、813 条连接（179 候选）、211 组比较。十二组问题、64 条路径、19 组线索。工具/gfta_roles_37_chatgpt.cjs 复核三法三百六十日、四个季末、八种日数归属与跨体系落时。未认定古法采用比例换算，保留玉井后列缺额、土项异字、上升时间异读。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)、[接续 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)。前驱 ad85b6a580f4703c3450765cd6cc8e11d832e7dd。专题 38　当值、透出与取用，哪一步发生了替换？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
