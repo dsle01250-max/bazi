@@ -2055,3 +2055,7 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 ## 2026-12-26　全球占星机制语义结构研究 35　首位与后继
 
 专题 35 分开首位、后继、任期、末段和重起。附文按四层结果仍有两种次序，第 20 小时可以分开。两张界表同位置段宽全合，四格换主。在同一行内回绕，知道起段主管和后两整段的主管、长度，就能在各表定出六十个起点。袁氏五列四十运名逐项复原。 新增 T335–T350，350 条记录、719 条连接（125 候选）、195 组比较。十组问题、52 条路径、19 组线索。工具/gfta_roles_35_chatgpt.cjs 复核附文、两张界表、宿期、参管、排运和两项反推。保留第一例折日差异、附文小时疑读、英译月表与梵本的差异。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)、[接续 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)。前驱 398d677ee1c5bf12adffb2fc70b8c025ebcbf1c8。专题 36　十二行各五段，怎样接成一周？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-27　全球占星机制语义结构研究 36　十二行各五段怎样接成一周
+
+专题 36 查到两种行末交接。多罗修斯例从天蝎进入射手，狮子年界期回本行。六十甲子可由地支和天干五行逐格还原。把司事表的土项先合类，四季三十二段的次序可由同一套规则生成。改写为藏干集合时还需处理阴阳、午与亥的土。 新增 T351–T366，366 条记录、767 条连接（152 候选）、203 组比较。十一组问题、58 条路径、19 组线索。工具/gfta_roles_36_chatgpt.cjs 复核两处行尾、六十柱反查、子丑进位、两表改名、分季司事和藏干改写。保留巳月日数差异、土字异读、上升时间和界期换算。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)、[接续 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)。前驱 fc50a0b57f8583320e9941a436956fc86d4976d6。专题 37　同一套司事次序，日数和土位从哪里来？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
