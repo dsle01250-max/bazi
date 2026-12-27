@@ -2063,3 +2063,11 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 ## 2026-12-27　全球占星机制语义结构研究 37　司事次序与日数怎样分开
 
 专题 37 换用徐注附表检验四季预测。两表七行同序，完整日数组无一行全合。季末七加五、九加三、主气独领十二日都能接末十八日。寅月早例能分辨，晚例不能。把两表按同类留末，保留非土干，所需改写不同。 新增 T367–T382，382 条记录、813 条连接（179 候选）、211 组比较。十二组问题、64 条路径、19 组线索。工具/gfta_roles_37_chatgpt.cjs 复核三法三百六十日、四个季末、八种日数归属与跨体系落时。未认定古法采用比例换算，保留玉井后列缺额、土项异字、上升时间异读。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)、[接续 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)。前驱 ad85b6a580f4703c3450765cd6cc8e11d832e7dd。专题 38　当值、透出与取用，哪一步发生了替换？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-27　全球占星机制语义结构研究 38　当值、透出与取用
+
+专题 38 对读十二造。七例明取到单干，月藏与年月时明干的交集仅两例含所取，两例仍各有两人。《魏书》另列十二月六十卦，冬至从十一月第四格起。按原顺序，卦职、干五行、埃及界主的最短复现分别为五、十、六十步。
+
+T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇的六点、塔吉卡月主两条十二组输入。甲子元历两法差十微分，保留余数时四季六万七千四百四十组无异日。删去四立小分有一例换日。未据此指定子平交接时刻。图谱现有400条、5200字段、853连接、218组对读、十四问七十四条路径。运行 node 工具/gfta_roles_38_chatgpt.cjs 复算。
+
+[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[报告38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)、[接续 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)。前驱 a0796d63e64ba88026ee7dfd14ace1d72f3c9b6d。专题 39　同一人已经出现，怎样判定他能做成这件事？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
