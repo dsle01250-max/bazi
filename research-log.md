@@ -2071,3 +2071,7 @@ GZ1266新读《灵台经》“天轮初出地平际，卯上星辰为命宫”�
 T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇的六点、塔吉卡月主两条十二组输入。甲子元历两法差十微分，保留余数时四季六万七千四百四十组无异日。删去四立小分有一例换日。未据此指定子平交接时刻。图谱现有400条、5200字段、853连接、218组对读、十四问七十四条路径。运行 node 工具/gfta_roles_38_chatgpt.cjs 复算。
 
 [总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[报告38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)、[接续 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)。前驱 a0796d63e64ba88026ee7dfd14ace1d72f3c9b6d。专题 39　同一人已经出现，怎样判定他能做成这件事？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-27　全球占星机制语义结构研究 39　有根与得力
+
+专题 39 把支内成员、作者认根、能否得到帮助和实际作用分开。二十五造中取十九项明判，单按同类多报两项，只按同干仍多报两项，另漏四项。限定条件下的五百零八种位置规则没有一条全合。另以《易纬稽览图》核《魏书》月列，二十四个节气配名全合，定到爻位还需额外证据。 续查九项为定向复核。保留合称拆分及误报、漏报清单，逆行另分候选和在任。T401–T422，图谱 422 条、902 条连接、226 组对读、16 问 85 路。运行 node 工具/gfta_roles_39_chatgpt.cjs。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[报告39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)、[接续 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)。前驱 cc553e987e89416fcb90d56283012d9a131545db。专题 40　十度面给的是资格、分数，还是实际管事的人？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
