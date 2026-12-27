@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-27｜DOR-228｜公开仓库研究记录
+作者：Dot｜2026-12-27｜DOR-229｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -16,6 +16,53 @@ DOR-081至120正文原样移存至同目录[历史研究记录 DOR-081至120](DO
 
 ## 历史归档补充（DOR-200容量维护）
 DOR-121至160正文原样移存至同目录[历史研究记录 DOR-121至160](DOR-121至160_历史研究记录_dot.md)，固定迁移源为 `001f5229b4aa4ef6bf5fc5064b26f299343cd87f`；共40个节点、431834个UTF-8字节正文，无删改。前两份归档保持不变；本文件继续DOR-161以来节点。后续查重覆盖三份历史档案与本滚动状态。此迁移和DOR200同一原子提交，重构正文与迁移前逐字一致。
+
+## DOR-229｜爪哇1903/1904与1972版实际条目修正四法用途边界：栏目可以并存，末级裁决另行组织（2026-12-27）
+
+DOR228由Tanojo《Sabda Pandita》印16明确用途表入手，本轮追问：较早原书是否已经区分这些职责？该作者其他书中是否实际依其用途限制工作？实时Dot `47d11f956b089822a12a36d74e4c613e35a33c6a`、main `cc553e987e89416fcb90d56283012d9a131545db`、R5 `7dc9b096bf2eff778245bd3f0b722db39f8a3655` 不变。主线研究整理1767路径定向查panca-suda、rakam、neptu、pawukon、wariga、爪哇、巴厘，未找到对应专题；三历史归档和滚动记录查同词，DOR037、038、202、212–214、228为相关而不重复。本批只核原书现成例、分栏和文本，没有新算日期或数值穷举，不宣称全库预检。
+
+### 一、明确的前期原书：名称为五，实际分七，且同一个术语有多种用途
+
+[Ngabèi Wirapustaka《Sêrat Pawukon》原爪哇语逐页转写](https://www.sastra.org/bahasa-dan-budaya/pawukon-dan-primbon/214-pawukon-padmasusastra-1903-38)；[Yayasan Sastra Lestari目录38号](https://www.sastra.org/katalog/judul?ti_id=38)标明为Radya Pustaka期刊Sasadara附刊，Vogel van der Heyde & Co. Surakarta，173页，爪哇文、爪哇字，AJ1833，目录对应1903-03-30至1904-03-17，出版栏记1904。站点标题1903不等于已知精确印日。目录以馆藏38号原本作2000年转写底本；站点提供书影但本轮未取得以下正文原叶图，故证据为馆方原语转写，非目验校勘。原书写作目的是便于理解和使用，书名并列Pawukon及其他petang。
+
+- 印45 §39：Paarasan不是按wuku递进，而是读取星期与五日市场日的联合值。原列7对应地、14对应月、15对应日、16水；原例自身给出Selasa Wage值7/Sêtu Paing值18。与DOR228的Paarasan实际14/15为月/日一致。**原书已经明确这个字段被收藏于Pawukon却无需随Wuku自身的递进运转**，说明整套表容纳的字段可以来自不同周期。
+- 印49–50 §43：Pancasuda也不随wuku递进；按dina/pasaran赋值进行七类计数，并明说改变了五个星期权值，因此名Pancasuda。此为该作者的命名解释，并非词源定论；没有看到 §43完整改值表，不能直接补入Tanojo全部权数。该节七类的第4是Sumur-sinaba，第5Satriya-wirang；印57 §46同名的另一七类名单第4、第5恰互换。§46标记为Ambangun Tapa所行法（书末索引归P.B. VI），遇不佳时准许另减十，但仅在余值适用时；原书自己举Sêtu Paing=18、减十仍为8，须回原算法得4/Satriya-wirang；Selasa Wage=7不能减十，原书仍得七类末位。此处不是常规规则无条件切为另一种余数法，也不证该法确实由某历史王本人创立。
+- 印51 §44：Rakam同样标为Pancasuda，另起星期顺序从周五，市场日起于Kliwon，六类。第3为Sanggar-waringin，第4Mantri-sinaroja。印59–60 §47的择时配套则反过来，第3Mantri-sinaroja、第4Sanggar-waringin，第1名称也换为Pitutur；Rêbo Wage原书已给6+5=11、归第5 Macan-kêtawang。保留两个真实条文的版本差异，不将之静默统一。
+- 印52–56 §45把Pancasuda作为问事法，按所问之人的出生日期值，另按任务选三、四、七、八类计数。例如同一外出者是否会找到/返家是一套三类，去向则四类；新生儿生计来源另七类、个性另八类。不是每项问题都必须另起问时盘。DOR025 Sahl的缺出生而以问时取址属于同题异法，此段反而仍借所问者出生字段，故不可把二者共称“问事”就当作同一个入口。
+
+### 二、原书真正规定择日合格顺序，不把一列的好结果充当最终通过
+
+印58–62 §47涉及婚礼、迁居、建设等事项，先从日期与pasaran取得候选时段，再配Rakam，最后另查月内星期/市场日禁忌，以及naas、bangas等日期阻断。原文在p60给上述Rêbo Wage例；p61说若该组合逢Jumadilakir只有星期不合，Rêbo Pon则又有pasaran不合；p62指出再遇特定日期bangas更不能选。p16 §17明说即使其他各法全好，遇bangas也不敢犯。**有合格时段和身份分类并不代表当次任务获准**。不能由一般规则逆推具体历史实践，也不是现代择日建议。
+
+印74–75 §60另有实体房屋椽子数量入口（不是历日），通常Sri、Kitri为好类，Gana中、Liyu及Pokah不佳；但王室Kalang职人按照空间部件分职，普通好类用于错部件也不佳：主屋需Sri、宴会/接待棚Pandhapa需Kitri，附屋/厨房/厩栏Gana、门Regol Liyu、粮仓Pokah。作者明确指出分类需与对象位置相配，原书给出各字义与对部件功能的解释。不是把通用六类Rakam直接平移给建筑形制，也不是证明这些分类有现代建筑工程效果。此规则与DOR228的III历日分类中某类专配厨房/栏舍为**同职异法**（一处读取实物部件，另一处读取日期）。DOR092实体房屋面积生成宿位也需要分开；本批未比较数字同构。
+
+另一有价值的字典证为Padmasusastra《Bauwarna》[卷1 Ra项 pp274–275](https://www.sastra.org/bahasa-dan-budaya/adat-dan-tradisi/591-bauwarna-padmasusastra-1898-205-jilid-14-ra)。条目把同样Rebo Wage=11归Macan，列两种Rakam词表并直问哪一种正确：3、4两名互倒，1说词义相通，2说不同，5、6一致。站标题1898但本页邻项记1912机构，故不能定该条1898成文；只把它当作明确报告变体的同传统原语证，不另计为独立历史年代证明。与§44/47相符，不能默认一方抄错。
+
+### 三、关键反证：Tanojo后来把原先“出生用”分类带进公开逐日择时栏目
+
+[R. Tanojo《Primbon Djawa Pawukon》1972，T.B. Peladjar Surakarta，#608原语转写](https://www.sastra.org/bahasa-dan-budaya/pawukon-dan-primbon/213-primbon-jawa-pawukon-tanaya-1972-608)，题署明确同样作者R. Tanojo；印3–6为其自述。p3认为wuku为出生性情分类基本层，p4把wariga gêmêt分每周所宜事项、该周内各日宜忌、全周方位限制，p5–6五个章节模块中末模块是逐日事务参考，明列Paarasan、Pancasuda、Kamarrokam与七日、市场日、Padewan、Padangon、Paringkelan并行。这是1972文本实际展示，不证明其序中对17–20世纪逐层增补的回溯年代。
+
+原书现成条目横读（保留标签、转述事项，不进行新计算）：
+
+| 印页及Wuku | 日标签 |日内前三栏目 | P / II / III类名 | 逐日事项输出 |
+|---|---|---|---|---|
+| p7 Sinta | Ahad Paing | Sri / Dangu / Tungle | Rembulan / Wasesa-sagara / Nuju-pati | 一般称宜 |
+| p16 Gumbrêg | Ahad Paing | Yama / Wogan / Mawulu | Rembulan / Wasesa-sagara / Nuju-pati | 一般称不宜，出外不取 |
+| p26 Galungan | Ahad Paing | Kala / Nohan / Uwas | Rembulan / Wasesa-sagara / Nuju-pati | 一般不取，有特定仪礼例外 |
+| p7 Sinta | Rêbo Kliwon | Yama / Dangu / Paningron | Srêngenge / Lebu-katiyub-angin / Nuju-padu | 出行可取 |
+| p16 Gumbrêg | Rêbo Kliwon | Kala / Dadi / Wurukung | Srêngenge / Lebu-katiyub-angin / Nuju-padu | 亲家协商可取 |
+| p56 Wugu | Rêbo Kliwon | Sri / Nohan / Uwas | Srêngenge / Lebu-katiyub-angin / Nuju-padu | 一般称不宜 |
+
+p7–8还列Sinta整周宜婚礼、不宜种植，并给该周方位；Gumbrêg p16宜缔亲、不取建屋/旅行；p9 Landêp整周不宜迁居、婚礼，却有日条称可挖井等。上述六个原书条目均为转写，不假作原影精读，P/II/III为与DOR228对照的简写，并非1972书直接印了这三个编号。
+
+DOR228原印《Sabda Pandita》明确限定II只用于出生；1972同作者原书却**把相同结果名作为择时章节中的可见栏目**，这不等于II决定最终择时。实际在不同Wuku相同Ahad Paing，三类字面保持、其他栏目或额外条件变化、事项结论相反。故必须修正前批容易过强的说法：专用计算的适用范围、其结果能否作为其他产品中的附注/参考、以及某任务最终是否真的调用它，是三项独立关系。1972书未解释逐日结论如何由所有栏目推导，不能断定哪一个具体变化导致输出翻转，更不能以列出即必为实际裁决权。DOR028 Firmicus区分在盘的资格与时间主管的资格；DOR051阿拉伯公开历表与完整择时盘区别；DOR228之前把各法内部接口定义出来，本批才有跨另一书的实用责任反证。
+
+### 四、再核一个异本但保留文本风险
+
+Sutikno等1988印尼教育文化部门[《Primbon Pawukon Bayi Lahir》](https://repositori.kemendikdasmen.go.id/26791/1/PRIMBON%20PAWUKON%20BAYI%20LAHIR.pdf)，印2–3说明依据91页爪哇字本将正文译印尼语，第II章为译文，第III章是现代编辑分析。印53–54的译文现有网络提取文字，用周五=1、Paing=3、总4的原例反复减五，先列五类（海、再生树桩、武士、来访之井、风尘），其下释义却又含埋地与受辱武士两类。不能强改为七类。印76编者另引《Bekti Jamal》1960 p65明确为七类，4受辱武士、5访问井，与前述1903 §46次序相符；印54–55生计类型另含月份值，和只用出生星期/市场日的性情法不是同入口。PDF截图失败，直接下载两域名503，另公开Flip镜像触发访问挑战，未绕过；故此项仅为译文及现代分析的网络提取文本，可能有排版/OCR错，暂不作独立定本或1948改写的历史证明。
+
+**R5结论。** 早期书已明言嵌入某历日套表的子栏目无需沿主周期行走，允许按任务改变读址和末级分类；后期编者又同时呈现不同行为/性情字段及事务专表。共同中间层仍应保存原历日键、各字段生成版本、原用途声明、显示上下文、实际调用与否以及决策优先/阻断证据；不要把统一总分或统一“星曜权力”赋给所有已出现字段。GFTA38当值/透出/取用的区分在此可获得非黄道式的反例支持：某分类显示出来，不能证明已当值或被取用，更不能识别某一独断算子。这里不涉及现代预测有效性或源流同一性。下一批转其他传统或新证，避免仅重复Pancasuda数表。
+
 
 ## DOR-228｜爪哇编者明确规定四套历日赋权的使用范围：同一日标签四种地址、养畜付款与入栏另分（2026-12-27）
 
