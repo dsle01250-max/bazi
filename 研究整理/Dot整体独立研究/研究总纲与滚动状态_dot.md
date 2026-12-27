@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-28｜DOR-234｜公开仓库研究记录
+作者：Dot｜2026-12-28｜DOR-235｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -19,6 +19,44 @@ DOR-121至160正文原样移存至同目录[历史研究记录 DOR-121至160](DO
 
 ## 历史归档补充（DOR-232容量维护）
 DOR-161至200正文原样移存至同目录[历史研究记录 DOR-161至200](DOR-161至200_历史研究记录_dot.md)，固定迁移源为 `6c48c400ad0e27a99a290e38a973e8b45512a3f6`；共40个节点、473012个UTF-8字节正文，无删改。前三份归档保持不变；本文件继续DOR-201以来节点。后续查重覆盖四份历史档案与本滚动状态。迁移和DOR232同一原子提交，重构正文与迁移前逐字一致。
+
+## DOR-235｜出生文书的明示设计目的与实际取名：命宫、月座、音节编码与九类日选可以分别调用；同一书明确保留28宿而另按27宿映射（2026-12-28）
+
+接DOR234：出生时标、命宫和janma-rāśi有待区分，需实际书写范式和独立填成例。实时Dot `8c5538d818003ecdd76ffc6d5ff4cc8f177614a4`、主线 `e895a3a60c85a912030958af44d07f1460724f83`、GFTA R5 `c32f2aca634daa048035c964280b8ac9680bf1b2` 未变；GFTA39已读。复读DOR065、093、130、134、230、234及DOR028/030/040/043。滚动与四归档查Janmapattralekhanavidhi、A413/27、A1171/24、Avakahaḍa、Hoḍa、Jātakābharaṇa等，仅DOR065的沙贾汗书写范例/DOR093早期命名等是相关独立旧证；主线研究整理1768路径题名无直接命中，默认分支代码检索上述词未获结果（Hoda Chakra报错，非全仓全文无文）。以下新增实际模板、成品、作者明示的编书/名称转换目的及教学原例；只读原例印本数据，不重新算历元、星历、命时、历日或姓名。
+
+### 一、为什么编一本这样的手册？作者明言减轻遍检群书与顺序编写的负担，并承认输入可以由他人报告
+
+Ḍhuṇḍhirāja《Jātakābharaṇa》，Acyutānanda Jhā《Vimalā》印本，[梵语及印地语原刊印2（PDF13）](https://www.ebharatisampat.in/pdfs/ebharati-pdf-1620629093Jatakabharanam-of-Dundi-Raja-Daivjna-with-Vimala-Hindi-Tika-Achutananda-Jha-howkambha.pdf#page=13)，下载442页，目校印2–5（PDF13–16），复核[第一章梵文数字校录](https://nithinpalal.com/granthalaya/jyotisha/jatakabharana/1)。
+- 原书开篇第4、5偈说明依经典书写出生文书需要翻查许多书，因而作者以清楚的形式辑出占星规则，供按次序轻松编写（anukramalekhanārtham），第6偈规定首先写祝词。这里是**原作者明示为何设统一组织**，不是由现代研究者臆想它为了求数学同构而产生。
+- 印3第10–11偈分别祝九曜和出生时tithi、星期、宿、yoga、karaṇa等历日要素；印4还另外祝诸yoga及指示星。祝祷语是文书模块，不等同计算已完成；神格、角色配置与用于解释的天文数据须分开。
+- 印4明确第14偈（网站OCR有误标24，原影可见१४）以第一人称声明，未以水计时装置或晷表实测生时，而由别人告知的时刻作出生解释。用paropadiṣṭa-samaya表达他人所供时刻。第6偈指示将这些开篇语句纳入文书，故这至少是可选择的输入说明格式，不能把通用声明当作每一次出生都无人测量。实际测量者/传递者/排盘者可不同，记录时必须分来源。印4–5后接木星年名求法及六十年表，为刊本扩注部分，不把现代注者例或OCR误数归古作者，亦不做新算法验证。
+
+### 二、尼泊尔明确存在“零值”待填写模板与完成的人名实例；本命上升与月座在同一行不同
+
+Nepalese-German Manuscript Cataloguing Project（NGMCP），[NAK 2/252，Reel A413/27《Janmapattralekhanavidhi／Jātakaparipāṭīprabandha》](https://www-archiv.fdm.uni-hamburg.de/ngmcp/A_413-27_Janmapattralekhanavidhi.html)。原卷为Newari字形，梵语及Newari，目录称完整；影卷1972年7月27日拍摄，2003年12月编目。原影尚未取得，本轮直接依据馆员逐段校录与曝光号，非全本通读。
+- exp.3t1–3，Śaka1666后，从月、tithi、星期、宿、yoga、karaṇa、muhūrta、lagna到horā、dreṣkāṇa、navāṃśa、dvādaśāṃśa、triṃśāṃśa、saptāṃśa、maurāṃśa（原录音形不确定，暂不强译另一分数），反复填0；末另有ghaṭi出生时项。exp.3t3–5转到积日（ahargaṇa）与已过、未过等历日状态，再列Vikrama1801、月法、Jyeṣṭha白半月第十tithi及ghaṭi/vighati、bhukta（已过）。exp.5又以尼泊尔Śaṃkhadhara纪年864、年名、ayana、太阳方位/季节和同月日组织。目录抄写日期也恰为三纪年、同月白半月十。末exp.7t1–4反复用amuka作为人物占位，不能据年度和值零把它当某个实际出生盘。至少这是供书写/替换字段的样式，**0是模板占位的强证而不是0°天空状态**；且日期可能取抄写日作示范，不能把模板使用日期和出生日期并为一条。
+- 同地区另一见证，[NAK4/3272，Reel A1171/24(2)《Janmapatrikālekhana》馆校录镜像](https://tylergneill.github.io/ngmcp-wiki-mirror/A%201171-24%282%29%20%28Janmapatrik%C4%81lekhana%29.html)，exp.3b1–7，Vikrama1970、Śaka1835，Bhādra黑半月第六日，列tithi的ghaṭī16/5、Bharaṇī宿ghaṭī55/2、Vṛddhi yoga ghaṭī23/10、Baba（原录，通常称Bava）karaṇa；关键短句有siṃhalagnodaye（狮子上升）及meṣarāśau（白羊座），随即说是月法，再以日法列Bhādra月第8日与星期六。三组分时量和日号各自保留，不从字段值推准出生钟时，未重算跨历关系。
+- exp.3b12–18从父母身份到出生之子，明确按avakahaḍa-cakra确定姓名首音节li，另说明家庭所定称名。编目报告下端还有计算、exp.4a另画有关图（此图未得）。**这不是仅有音节表的理论文献，而是实际文本把出生数据、两个座址、名字及图画/计算组织在同一件**。但残存摘录未明示Bharaṇī哪一足，不凭现代等分补成生时，也不据最后两名的拼写疑误猜家庭公开名/祕名；编目页面有Needing revisions标记，保留所抄不确定的文字。
+- A1064/12，[NAK4/2204《Jyotiṣagrantha》目录原书索引校录](https://tylergneill.github.io/ngmcp-wiki-mirror/A%201064-12%20%28Jyoti%E1%B9%A3agrantha%29.html)，同一索引分别列janmarāśi、janmalagna，后续十二宫还逐一列bhāva、rāśi、svāmin，再列candrāt grahabhāva一类月起宫位。此只证明本件索引分列，未全文核每个条件。和A1171的实际不同座互验：不能将DOR234所见Kumbha的rāśi词默认翻成上升。后者具体上升仍待原f.17图，不由本例代填。
+
+### 三、一个真正可见的反向姓名接口与其故意不合并的28/27宿使用：Sītārāma Sharma 1932印本
+
+《Ati Bṛhat Avakahaḍā Cakram / Jyotiḥśāstra-sopānam》2版，Jangamwadi Math/eGangotri数字原刊 [印22–32，IA扫描n35–45](https://archive.org/details/nUbq_ati-brihat-avakahada-chakram-or-jyotish-shastra-sopanam-by-pt.-sitarama-sharma-2/page/n35/mode/2up)。下载逐页JPEG并实际目阅报告的11页，扫描n35对应印22，各页页码可见。原书梵颂及印地语解释，以下均据印本实际用法，不是现代软件的后配值。
+
+1. [印22–23](https://archive.org/details/nUbq_ati-brihat-avakahada-chakram-or-jyotish-shastra-sopanam-by-pt.-sitarama-sharma-2/page/n36/mode/2up)明说使用śatapada-cakra中与出生宿足关联音节起名；Bharaṇī四音节 lī、lū、le、lo，其中 lī 与Newar实件的li相合，不能仅据相合决定A1171/24(2)原例具体宿足或证明两本一致。印23作者举Mṛgaśīrṣa第三足选k类名字（列Kamalākānta、Kālīdatta等），说明不是每足唯一一个全名。另列Abhijit四足的音节。
+2. [印24–26](https://archive.org/details/nUbq_ati-brihat-avakahada-chakram-or-jyotish-shastra-sopanam-by-pt.-sitarama-sharma-2/page/n37/mode/2up)记录有人因名首的ṅ、ṇ、ñ罕见而替换为g、ḍ、j。**作者明确反对把另一svara文字表的替换法用于出生名**，因为这样会使Ardrā第三足与Dhaniṣṭhā第一足的g音混淆，主张保留星宿出生名的原首音，而另择日常呼名。这比DOR093中单有祕名/通用名的并行许可多出一个原作者明确理由：名称回读时会失去唯一性。印25随后实际展示名字到宿的反向读法：Gajānana按g为Dhaniṣṭhā第一足；Śrīpati复辅音取首字，并按同字归类为Śatabhiṣaj第二足；特殊首音ṛ另取r，作者另举Citrā第三足例。印26还允许长短/相邻元音类别及b/v、ś/s合并，用Amaranātha与Ādityaprasāda同归Kṛttikā第一足等例说明。**合并许可取决于是否维持这项查询所需的类别区别**，不能用一种普适语音替换表。
+3. [印27–29](https://archive.org/details/nUbq_ati-brihat-avakahada-chakram-or-jyotish-shastra-sopanam-by-pt.-sitarama-sharma-2/page/n41/mode/2up)给宿足到座的具体规则（每座九足），印28是12列、9行首音查rāśi表，个别格内有多个音节。印29明确**计算rāśi时不另数Abhijit**，理由其范围在Uttarāṣāḍhā及Śravaṇa内；前三足jū、je、jo归前者，第四kha归后者，均属Makara。表中列10实际是合并格，从名字直查座能保留额外音节而不用增至第13座或增加每座格数。印23名字宿表保留28宿，印27–29座址表按27宿常规组织并别处容纳Abhijit；原文解释作用本来不同，不需推出历史初始的28→27日期或算法同源。尤其不能把整个28×4无条件当同大小天区，或把12×9当从名字得到的真实上升。
+4. [印30](https://archive.org/details/nUbq_ati-brihat-avakahada-chakram-or-jyotish-shastra-sopanam-by-pt.-sitarama-sharma-2/page/n43/mode/2up)的tārā核验原例不是空泛规定：Śivaśaṅkara去旅行，作者先从名首śi给出出生宿Śatabhiṣaj，再与所选日宿Punarvasu比较，源书明算11及除9余2，以此判第二类。这一顺序是名字→宿址→当前日期的宿→相对九类→择时标签。印31明说部分循环位置或婚礼等任务另有例外，非固定同一九类结果。
+5. [印31–32](https://archive.org/details/nUbq_ati-brihat-avakahada-chakram-or-jyotish-shastra-sopanam-by-pt.-sitarama-sharma-2/page/n45/mode/2up)另一个明确教学例Jagannātha，作者按j取janmarāśi为Makara，用该座至拟定日月亮Taurus的距离得到第5位（已刊原值），在白半月的规则得相应有利标签；黑半月第5又有不同条件。此处从名字给出的是**月亮运行比较的参照座**，原文没有使用生时地平上升。两个例子保留各自不同的人、参考地址及任务；不进行现代历算/应验验证。原书没有说任何日常姓名都可重构真实出生星度，也未明确这两位是实测命例还是教学名字，故只确证规则的应用演示。
+
+### 四、对五星与日月组织分工的作者明文解释
+
+同一1932书印29列十二座主管、动固定双体、阳阴性类及另一标签，印30直接发问：“日月既为主要星，何以各领一座而火等五星各领两座？”其所引旧颂及印地语答复：从狮子顺列六座为太阳主管，从巨蟹逆列六座为月亮主管；二者各把自己的一个座给五星的每一颗，故各余一座，五星各两座。**这是该书明示的制度内解释**，不等于我们已经找到了该颂的最早作者或经证的发明史。
+另核Kalyāṇavarman《Sārāvalī》[3.9–15 梵语录文](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80)、[3.9章句逐项排录](https://indike.org/pramana/in.astro.hora.yavana.saravali.3)及[Santhanam译印16](https://www.sriyamuna.com/s/Saravali-R-Santhanam-Vol-1.pdf#page=15)，现代印本未目校。3.9日月两半圈、3.10直接读取星曜在半圈的分布、3.11各座主管与九分、3.12需要主管参与后续判断、3.14奇偶座内日月horā顺逆、3.15五星不均等三十分。由此两个日月半圈与五曜各宫、座内分度可分别运转，不能把全部统一为日月的一个二值标签。DOR028希腊—拉丁Firmicus亦有五星/日月不同职位资格，但作者在本命主选择处给的是另一理由；DOR223印度D2的改式另用日夜强弱座或原宫主。对用户总纲的意义在于将群组管辖、座级主管、局部界、判词调用分别核对，而非直接把五星与八字五行、日月与阴阳强制等同。
+
+### 五、R5功能校正
+
+DOR093已证阿拉伯姓名取座并启用主管、Agrippa将星主和座址并行，以及印度出生名可另取日常名。本次实件确认印度从出生位置赋名，并在同传统找到名字反向提供宿址/座址，再由具体任务读其相对关系的教学证据；两方向之间需要保留**来自哪个名字字段、是否按规则生成、是否存在音节冲突及此次下游允许哪些规范化**，不是无条件双射。与DOR043阿坎日期命名及公用名排除、DOR230不丹私人出生资料向公共登记/命名的映射共同说明：社会可用名称、出生编码未经改变的字段、后续任务所读代理地址可以并立。DOR234提出的时标歧义仍未解，不用范式某个值替补原盘。GFTA39强调资格与作用分离，此处进一步可见某编码卡口允许一个字母作为社会姓名，却未必允许作为本命位置的唯一逆向索引；保留额外宿足/改变地址粒度，能够在不同任务同时成立。随后换另一传统检查名称/地址如何被实际后续使用，或取西亚非本命术数的完整查询单，避免反复重读这一套材料。以上古代/近代占星文本的判断属于历史规则，不作现实运势、健康或寿命结论。
 
 ## DOR-234｜本命文书的资料入口、排盘成品和事后增补须分别验收：锡克贵族梵文本与欧洲实存预印盘（2026-12-28）
 
