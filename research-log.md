@@ -2105,3 +2105,11 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 总图第十、十一节已把主次与并用放回整盘。八组对读分别核对任职、阅读顺序、分管范围和配合。四类用途各自留下可供后文使用的结论，十九条原始线索可逐一回查。四柱直接成盘，专题 42 与算法细节继续暂停。 辛日寅月甲丙并透，〈论用神变化〉分本格兼格，〈论用神纯杂〉再说财官相得。托勒密论行动时两路异星仍可并用而有先后。Charak 图 VII-1 只取金星任年主，婚事段仍用水星原职。三处可同问“居先以后，另一方还做什么”。 同页癸日未月、壬日未月均有乙己并透，关系方向相同，评价不同。局部条件、完整命例、通则和作者采纳的异说分别记录。未月两例没有给出完整四柱。Kedar 末表保留标题和摘要的异读。比较结果只限所引文本的用法，未推断共同来源、统一权重或应验。
 
 在既有[跨文明整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)内增订。整盘总图第十、十一节与图谱的“主次”收录分书对读、原文定位和保留意见。不新增专题。前驱 0df8265e6a891aa0625b1f086ee9064ae96f523c。下一步　把整盘读到最后，哪些判断应分开保留，哪些有依据合并，哪些只能存疑？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-28　整盘判断怎样合看，哪些仍要分开
+
+总图第十二节完成整体语义框架第一版。四种用途、六个观察面和十九条线索贯通到原文结语。十一则材料区分分项、合看、修正、明确兼有和局部存疑。四柱直接成盘，专题 42 与算法细节继续暂停。 《年占宝鉴》婚姻点条文和归于萨赫勒的问占条文都能表述为“能成，但费力”。前者把两项判断写在一条专论里，后者从两主联系及联系的种类分别说明。由此可以比较同一项工作怎样合写或分担。 作者明确判断两面并见，和研究者还不能判定，必须分开。《星学大成》与《张果星宗》近文轻重有异，Kedar 例的任职依据仍有缺口。复原范围限于所引材料。
+
+[整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)沿用同一入口。图谱“整体框架”下增订“收束”。未扩展技术号。前驱 e1bdf579404bb2f7b6ae993ee3f409272362fb68。
+
+下一步　换到新的本地原例，遮住作者结语后，能否从前文辨出应分别回答哪些问题、哪些条件会改变结论？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
