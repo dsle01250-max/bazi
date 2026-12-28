@@ -2093,3 +2093,9 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 总图第八节已补入同盘换问。四柱同造分论，欧洲一图多问，分别显出换依据与保留代表这两种安排。另分同问的范围、分事项的起点、选任后仍可用的身份及取舍目的。四柱直接成盘，专题 42 与算法细节继续暂停。 徐注同造与 Lilly 一图是同盘分读的例证。萨赫勒与托勒密给出通则，Charak 是同图后文取用，Rao 是一次行动的多层判断。T194 是同题异读，T247 与 T248 同时改变所问和起点，T123 在新时点另取位置。后几种不充作同一原盘仅换所问。 两段共用盘面，不等于后一段用了前一段的结论。徐注论内助无需以子息多少为前提。年盘的婚事第四条却明用已经选出的年主。
 
 在既有[整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)内增订。正文及图谱内列书名、语种、段落和链接。保留 T01–T470、原有问题、证据与比较，未另建专题。前驱 fbdfe4167f52b6fdbb6e70504eb5bfcef2f932e2。下一步　同一项依据被几处采用，怎样分清并列取用和前后依赖？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-28　全球占星机制语义结构　后一问用了前面的什么
+
+总图第九节已补入判断依据的连接。十组材料逐句区分共用资料、沿用前一步结果、合看多项、改查另一途径、经手转交和事后回看。四柱直接成盘，专题 42 与算法细节继续暂停。 卯支藏乙与卯月先甲后乙分属两书，直接借名单会漏甲。托勒密的年位既供取年主，也给月作起点。Charak 图 VII-1 的婚事四条中，暂不知金星任年主会使第一、三、四条各少一项依据，第二条仍可按水星的原职解释。 遮住一项只检查作者给出的理由。缺了一条理由，结论可能另有依据。没见本句引用，也不能据此断言整套方法排除了它。跨书对照各自的用法，先保留各书原表。
+
+在既有[跨文明整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)内增订。原文定位与读法见整盘总图第九节及图谱“整盘研究”下的“整体框架”。保留 T01–T470、原有比较和分歧。前驱 06c297c1f2766ffe60ab375d332e0581aacb94e2。下一步　同一件事由几项依据共同决定时，各家怎样分主次，哪些允许并用？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
