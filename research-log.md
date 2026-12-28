@@ -2087,3 +2087,9 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 ## 2026-12-28　全球占星机制语义结构　跨文明整盘总图第一版
 
 研究主线回到跨文明整盘语义结构。先说所问、原盘与时层，分辨位置、身份、任务、作用和实际用途。六个观察面贯穿本命、年度与分期、问事、择时。四柱自身成盘。专题 42 及细节算法暂缓。 二十问与一百零五条既有路径保留，十九条线索按用途归位。原有 470 条技术、1,012 条连接及 248 组对读均未变更。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)。前驱 55cecfd19ad057789c183988544cac8fd8091052。下一步　同一原局换了所问，哪些职责随之改变？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-28　全球占星机制语义结构　同一张盘如何分答几问
+
+总图第八节已补入同盘换问。四柱同造分论，欧洲一图多问，分别显出换依据与保留代表这两种安排。另分同问的范围、分事项的起点、选任后仍可用的身份及取舍目的。四柱直接成盘，专题 42 与算法细节继续暂停。 徐注同造与 Lilly 一图是同盘分读的例证。萨赫勒与托勒密给出通则，Charak 是同图后文取用，Rao 是一次行动的多层判断。T194 是同题异读，T247 与 T248 同时改变所问和起点，T123 在新时点另取位置。后几种不充作同一原盘仅换所问。 两段共用盘面，不等于后一段用了前一段的结论。徐注论内助无需以子息多少为前提。年盘的婚事第四条却明用已经选出的年主。
+
+在既有[整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)内增订。正文及图谱内列书名、语种、段落和链接。保留 T01–T470、原有问题、证据与比较，未另建专题。前驱 fbdfe4167f52b6fdbb6e70504eb5bfcef2f932e2。下一步　同一项依据被几处采用，怎样分清并列取用和前后依赖？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
