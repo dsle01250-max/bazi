@@ -2121,3 +2121,11 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)沿用同一入口。图谱“整体框架”下增订“复核”。未扩展技术号。前驱 54c7473c22915010333beaa9aa88b4959fedc612。
 
 下一步　换成同一类事情再对读。取得职位、能否履职、能否留任、后来再任和如何交接，各书实际回答了哪几问？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-29　职位同题对读，取得、履职、留任、再任与交接
+
+总图第十四节按“职位”同题对读。十七则材料分别核对取得、履职、留任或离任、再任与交接，六组对读保留两边实际做法。新增的六爻材料单列。四柱直接成盘，专题 42 与算法细节继续暂停。 任注先写入部办事，后写议叙出仕。《增删卜易》一例有得差的追记，却没有实际到任的记录。利利分留原处和改调，Rao 又有政府失利而本人暂留看守的例子。用同一个“得官”或“留任”无法保留这些差别。 六爻独立于四柱。印度《年占宝鉴》第十宫章两段求位问占只见于校者标作 G 的传本。近文及同译本不另算独立证据。次序和用途只按所引原文，未用应验、数学或传播假设补缺。
+
+[整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)沿用同一入口。图谱“整体框架”下增订“职位”。技术号不变。前驱 991aa8a40c07e811c35a604175336d8ee239ff24。
+
+下一步　当文中说得到帮助、受阻或有人经手时，哪一项工作真的变了？沿求职、问婚、求财三类原例，检查能否分开资格、办理途径和实际所得。 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
