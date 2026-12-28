@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-29｜DOR-281｜公开仓库研究记录
+作者：Dot｜2026-12-29｜DOR-282｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -19,6 +19,45 @@ DOR-121至160正文原样移存至同目录[历史研究记录 DOR-121至160](DO
 
 ## 历史归档补充（DOR-232容量维护）
 DOR-161至200正文原样移存至同目录[历史研究记录 DOR-161至200](DOR-161至200_历史研究记录_dot.md)，固定迁移源为 `6c48c400ad0e27a99a290e38a973e8b45512a3f6`；共40个节点、473012个UTF-8字节正文，无删改。前三份归档保持不变；本文件继续DOR-201以来节点。后续查重覆盖四份历史档案与本滚动状态。迁移和DOR232同一原子提交，重构正文与迁移前逐字一致。
+
+## DOR-282｜古埃及同一王权可以反复更新、纪念及另择岁首礼：多种时间地址的职责与校历动机（2026-12-29）
+
+承DOR281缅甸王命明确已冠礼再办专项受礼，此轮跳至古埃及，比较同一王权在即位后由什么时间组织后续礼。实时Dot 1bf34c448c85f5f6c0ad0d5adfa8b8567033efdf、主线991aa8a40c07e811c35a604175336d8ee239ff24，R5及图谱未变；滚动及四册归档查Sed、Osorkon、Canopus、Rosetta等，DOR021/022埃及日段及岁外日，DOR156/251埃及天狼星年候、DOR252双日期契约已有，以下王权纪念、调整节期及三语诏书字段属不同新材料。非全仓全文预检；仅读文献历日，不计算古历、升星实际时点或星盘，不将礼仪当现代预测实证。
+
+### 一、王权更新节不是一个固定30年周期的唯一输出，铭文可能同记某次序号却各纪不同年
+
+Naville 1892《The Festival-Hall of Osorkon II in the Great Temple of Bubastis》[印4–7及图版](https://mc.dlib.nyu.edu/files/books/ifa_egypt000163/ifa_egypt000163_hi.pdf)，[馆藏索引](https://sites.dlib.nyu.edu/viewer/books/ifa_egypt000163/1)，印4的两侧铭文英译列王22年Khoiak月初一从祭祠出席及开始祝圣事项，随后称首个Sed节。Breasted 1906《Ancient Records》IV §750附近[印页电子本](https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Egypt-Libya/EgyptianRecords4-Breasted1906.pdf#page=396)译文有王22年第一季第四月，却未明译初一，故日值须查铭文图版，不能从早期译文定唯一读法。[宾夕法尼亚博物馆残块319075](https://collections.penn.museum/collections/object/319075)、[237562](https://collections.penn.museum/collections/object/237562)馆录确认其为Osorkon II节厅及22年纪念，非两份同日期铭文。
+
+Naville印6特别说明22的数字在石面可辨、缺损位置仍不足以再补一个十，因此不能为满足三十年惯例擅改32；他提出提前举行或另一个计数根的竞争解释。另Pl.XVII.11讨论祝颂用Sed时长12年的读法，以及另一后世铭文50年以上的祝颂，承认与通常三十年观念不一致。这些时长是在神祝颂、许以王权更新的文本，不是实际王在位的完整逐期日历。Naville还指出其部分表述与更早Amenhotep III的Soleb庙残文相近，甚至在不同地区仍出现旧地域词；其残字对读及继承推断未于本轮直接复核图版，不能把两个不同国王同一礼文视为相同实际现场。
+
+Ramesses II则有多份实际届次铭文。Breasted《Ancient Records》III [§552–560，印231–234](https://opusmagnum.org/wp-content/uploads/2018/05/Ancient-Records-of-Egypt-3.pdf#page=257)，第一、二组Gebel Silsila/ Bigeh碑文分别明列30首届、34第二、37第三、40第四；另一Sehel铭文第二届为33年（§553注b），Elkab第五届记41年而Gebel Silsila第五届记42年第二季首月初一。第六届后者又记同季月日而王年为44（Champollion为45，§560注c）。不同史料不能为预设整齐周期消除异读；原刊诸石碑图未作此次人工目验。
+
+关键动词：Breasted英译多处作庆办或启动，另[英国Liverpool大学论文2017印109附近，引KRI II 393.15–394.2及Figure 2.36](https://livrepository.liverpool.ac.uk/3021579/1/200229041_Dec2017.pdf#page=109)转译Elkab王41年文为Khaemwaset返来、在全境宣布各Sed节，碑文是残缺的王及王子图像。另[同校2009论文印84](https://livrepository.liverpool.ac.uk/3176266/1/243258.pdf#page=98)解Gebel Silsila相关记录为宣告王将举行庆典，并列第六届45年。故数字异读至少要区分文本版本、宣告/派遣年与庆办年；当前没有同一届的明文宣告日+实际举行日成对证据，不能说所有跨一年差异都已解释。它也不一定涉及个人星盘。第42与44/45两处同列I prt 1是局部历日相同、官员职责重复的原例，而非证明两次实际天象相同。Khaemwaset与Khay在不同铭文被授全境宣告/庆办职责，王本人不必须承担所有分发与执行。
+
+### 二、Ramesses III同一即位纪念可有两套地址，原行政账记又在不改变起日时延长供祭期限
+
+John Coleman Darnell 2014 [ENIM 7 pp239–276，尤其251及262–263](https://www.enim-egyptologie.fr/revue/2014/11/Darnell_ENIM7_p239-276.swf.pdf#page=24)，引[Medinet Habu III OIP23](https://isac.uchicago.edu/publications/medinet-habu-volume-iii-calendar-slaughterhouse-minor-records) Pl.152行601 List21、Pl.163行1191 List52：拉美西斯三世的即位节名在前者列I šmw 26（实际登位日所对应的纪念），后者把王之显现与Nehebkau礼结合列I prt 1（第二次岁首标记）。Darnell主张这是有政治象征意义的双节而非两次登位。Barta则认为两日期分别反映承位及冠礼；仍有解释竞争。图版原PDF直链返回馆方网页而非可用图，故此次仅以其准确行号、转写和译释为据。两者共同支持同一“王之显现”名称不能单独判定在位计数的根。
+
+[Papyrus Harris I 的Breasted IV §237–238附近录文及按语](https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Egypt-Libya/EgyptianRecords4-Breasted1906.pdf)（纸草原照本轮未取得），同一I šmw 26起头的节，王22至32年改供祭20日，至II šmw 15；编辑对照Medinet Habu较早礼历，称原仅1日。[IV §153，印91附近](https://etana.org/sites/default/files/coretexts/14486.pdf#page=111)亦记录王12年在即位纪念日确立新礼历。这里既有纪念起点、每年重复频率，也有特定在位年以后所适用的供祭持续期。日期不变，期限与资源需求可变。尚未核原账是否所有地区均放假20天。
+
+地方层实证：2009年Deir el-Medina节庆文献研究[《Do Not Celebrate Your Feast without Your Neighbours》2009印184–186](https://helda.helsinki.fi/server/api/core/bitstreams/4ed34849-903b-416b-97d6-a9a76eb1fb1d/content#page=192)分列Deir el-Medina O.DeM55、O.DeM153等，最早可能的实际庆祝证据在王31年，部分年份是否庆办取决于残文和后人归年。另[都灵博物馆57033实物索引](https://collezioni.museoegizio.it/en-GB/material/S_5656)是王24/25换年证据的载体入口，未直接复校其日历字段。该研究区分工作记录的停工、节庆名实际出现与沉默，不将无工作记录直接当全国执行。地方工人庆祝和王庙供祭清单也不是同一产品。
+
+可作保留反例：Darnell同文录波士顿MFA25.632 Usersatet碑王23年IV akhet 1（节庆日；王令副本）。[语料库oraec342藏号及版本登记](https://oraec.github.io/corpus/oraec342.html)，[柏林TLA对象号](https://tla.digital/object/556LAYTEDRE5BPEYSNR6S7RDJA)直开遇验证，故未目验原物。Darnell讨论Amenhotep II另有IV peret 1在位根，解释前者可能属于另一个岁首相关礼。竞争解释为共治的另一根或误写，原碑不是新造本命。本文不裁断古埃及绝对年代或阴阳历具体对齐。
+
+### 三、三语诏书确证保留或改写日期职责的明确决策，并可排除现代译文误差
+
+罗塞塔石碑BM EA24，196 BCE《Memphis法令》[PHI OGIS90,A希腊文](https://epigraphy.packhum.org/text/219002)，头部称在位第9年的托勒密五世为三十年庆典之主（κυρίου τριακονταετηρίδων），并非记录已在位三十年或真实举行过该节。行44–50明分其出生纪念Mesore 30、承位Phaophi 17，设定每月的相应日行礼，另每年Thoth首日开始五天庆礼；冠饰依据其典礼物件的实际样式制成，私人也可在自己住所参与规定的年度/月度礼仪。此处三十年称号、生日/承位月祭、岁首周年礼、物品及宗教职称是不同产品，不是从一个日数或度分统一生成。
+
+较早238 BCE [Canopus法令 OGIS56,A行25–46](https://epigraphy.packhum.org/text/218980)、[另一见证56,B](https://epigraphy.packhum.org/text/218981)、[象形文字英译第17–23行](https://www.attalus.org/egypt/canopus_decree.html)给出非常直接的改造动机：
+
+- 两王室成员的公共节最初以伊西斯星（Sothis）初见为条件，神圣典籍称此为岁首，法令第9年当时对应Payni初一（第三季Shemu的第二月，埃及译序如此，非另建新年第一月）。同月还有Bast礼、收获及河水上涨的季节语境。历日坐标首先由这一真实天文参照给出。
+- 然后明确规定星的初见按四年一日变化时**节日不要跟随改日**，仍取原9年的Payni初一，庆五天；为了避免冬夏祭礼逐渐错季，另规定在岁末五额外日之后每第四年添一天作为新节。这是原文自述目的：既保留指定礼日接口，又改动上游年长以维持时令对应。不把“初见决定当年候选”误说为每年重新择固定节日，不推导新数学。
+- 校勘：Attalus的[OGIS56英译](https://www.attalus.org/docs/ogis/s56.html)把原每月三次节日译1、9、25，且后半漂移物译sun；但两份PHI希腊见证均明写第5、9、25日（πέμπτη及ἐνάτη、πέμπτηἐπ’εἰκάδι），行41是τοῦ ἄστρου（星），象形文字译也为5、9、25和Sothis。因此这是该现代英译的可核偏差，而非古人把月日5改为1或太阳换成天狼星的证据。两刻本有其他字形异读但此处同读。原刻图未目验，不据英文转写填星座。
+- 法令规定与实际执行分别取证。[Sacha Stern 2012 pp140–143附近](https://deadseaquake.info/pdfs/Stern2012.pdf#page=152)讨论后续日期仍漂移，认为该置闰方案未成功普遍实施；短期局部实行是否存在还有研究分歧。不能从王年9的发布直接宣布所有后出表均改365¼日。其更强的原证价值是明示为何保留节期、以及如何设计调整，非证明实际长期运行。
+
+### 四、对GFTA R5的新增判别
+
+对照DOR279–281各地重复登位/受礼：埃及证据指出在位根、时间纪念、礼的次数、宣布、更改持续窗、材料制作/实际执行和发布历法改革均有可能独立。最强的原文“为什么”是Canopus诏书在保留日期、改变历年结构间给出明确理由；它不是只有约数相似的跨文明推断。DOR280泰国两次冠礼局部分类相同而并无选择理由，不能用埃及固定节日的明文直接补齐泰国术者动机。这里的天文入口、历法规则与公共礼仪制度也不等于个人本命占星。下一轮可转使用个人盘或问盘处理重复任职的原例，检验输出从时间/职权区分回到盘内实际关系；或补直接看见埃及实际执行记录的原图，暂不作数学重构。
 
 ## DOR-281｜缅甸再次灌顶不必重新取得王位：专项受礼、择时、材料制作及册立文书分属不同职责（2026-12-29）
 
