@@ -2083,3 +2083,7 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 ## 2026-12-28　全球占星机制语义结构研究 41　接纳与互换禄
 
 专题 41 把位置归属、交付方向与最后得用分开。497 年盘换界表，两边仍各一对，火土换成木水。1956 年水金互入本垣，年主却由月亮担任。《三命通会》戊申乙卯互见正官，丙子癸巳互见本禄。两造日时相同，查全盘各见冲或害。 四盘同表四对，宽查新增六对。卷六四例的七条件合取未找到恰选原例的公式。冲害范围按首例余三十二种，额外令两造共用则余八种。新增 T447–T470，图谱 470 条、1012 条连接、248 组对读、20 问 105 路。运行 node 工具/gfta_roles_41_chatgpt.cjs。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[报告41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)、[接续 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)。前驱 918d5fb96355b9f391081d551aba9cca64814a08。专题 42　原局有冲合，哪一项工作才算被打断？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-28　全球占星机制语义结构　跨文明整盘总图第一版
+
+研究主线回到跨文明整盘语义结构。先说所问、原盘与时层，分辨位置、身份、任务、作用和实际用途。六个观察面贯穿本命、年度与分期、问事、择时。四柱自身成盘。专题 42 及细节算法暂缓。 二十问与一百零五条既有路径保留，十九条线索按用途归位。原有 470 条技术、1,012 条连接及 248 组对读均未变更。[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)。前驱 55cecfd19ad057789c183988544cac8fd8091052。下一步　同一原局换了所问，哪些职责随之改变？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
