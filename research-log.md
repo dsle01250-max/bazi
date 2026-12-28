@@ -2099,3 +2099,9 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 总图第九节已补入判断依据的连接。十组材料逐句区分共用资料、沿用前一步结果、合看多项、改查另一途径、经手转交和事后回看。四柱直接成盘，专题 42 与算法细节继续暂停。 卯支藏乙与卯月先甲后乙分属两书，直接借名单会漏甲。托勒密的年位既供取年主，也给月作起点。Charak 图 VII-1 的婚事四条中，暂不知金星任年主会使第一、三、四条各少一项依据，第二条仍可按水星的原职解释。 遮住一项只检查作者给出的理由。缺了一条理由，结论可能另有依据。没见本句引用，也不能据此断言整套方法排除了它。跨书对照各自的用法，先保留各书原表。
 
 在既有[跨文明整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)内增订。原文定位与读法见整盘总图第九节及图谱“整盘研究”下的“整体框架”。保留 T01–T470、原有比较和分歧。前驱 06c297c1f2766ffe60ab375d332e0581aacb94e2。下一步　同一件事由几项依据共同决定时，各家怎样分主次，哪些允许并用？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-28　全球占星机制语义结构　主次、并用与最后保留的判断
+
+总图第十、十一节已把主次与并用放回整盘。八组对读分别核对任职、阅读顺序、分管范围和配合。四类用途各自留下可供后文使用的结论，十九条原始线索可逐一回查。四柱直接成盘，专题 42 与算法细节继续暂停。 辛日寅月甲丙并透，〈论用神变化〉分本格兼格，〈论用神纯杂〉再说财官相得。托勒密论行动时两路异星仍可并用而有先后。Charak 图 VII-1 只取金星任年主，婚事段仍用水星原职。三处可同问“居先以后，另一方还做什么”。 同页癸日未月、壬日未月均有乙己并透，关系方向相同，评价不同。局部条件、完整命例、通则和作者采纳的异说分别记录。未月两例没有给出完整四柱。Kedar 末表保留标题和摘要的异读。比较结果只限所引文本的用法，未推断共同来源、统一权重或应验。
+
+在既有[跨文明整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)内增订。整盘总图第十、十一节与图谱的“主次”收录分书对读、原文定位和保留意见。不新增专题。前驱 0df8265e6a891aa0625b1f086ee9064ae96f523c。下一步　把整盘读到最后，哪些判断应分开保留，哪些有依据合并，哪些只能存疑？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
