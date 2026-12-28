@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-28｜DOR-251｜公开仓库研究记录
+作者：Dot｜2026-12-28｜DOR-252｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -19,6 +19,58 @@ DOR-121至160正文原样移存至同目录[历史研究记录 DOR-121至160](DO
 
 ## 历史归档补充（DOR-232容量维护）
 DOR-161至200正文原样移存至同目录[历史研究记录 DOR-161至200](DOR-161至200_历史研究记录_dot.md)，固定迁移源为 `6c48c400ad0e27a99a290e38a973e8b45512a3f6`；共40个节点、473012个UTF-8字节正文，无删改。前三份归档保持不变；本文件继续DOR-201以来节点。后续查重覆盖四份历史档案与本滚动状态。迁移和DOR232同一原子提交，重构正文与迁移前逐字一致。
+
+## DOR-252｜同一事件可有两套日期与两个王年，却未必有两次独立观测：象岛契约、节期令和账册的历法字段（2026-12-28）
+
+承DOR249亚述月首申报、DOR250维也纳占书的月名换表、DOR251以天文事件为共同入口：本轮用非占星的实际纪日文书作负控，检验**不同历历名同时出现时，究竟是对同一事件的另译、另一次计算，还是另设一个有权限的时间层**。实时Dot `bbeb28e3cc17f74de879f74e7219d6ce28a85676`，主线 `918d5fb96355b9f391081d551aba9cca64814a08`，R5 `51d769f7e7e1a89f54d078411630962496fd8775`与专题40入口未变。查滚动及四册Elephantine/象岛/Mibtahiah、Passover、双历条，旧DOR204、236、245涉及后世婚书、占族与安息日却未核此案；主线研究整理树题名、默认分支关键词搜索无匹配（非全仓全文检索）。不重算历日、朔见或岁首。现代文献提出的数值仅作带出处的既有解释，不做新历算。
+
+### 一、实际一组前后调用的文书：不是两个日期的两个事件
+
+直接读取[Sayce/Cowley 1906《Aramaic papyri discovered at Assuan》原刊](https://sammlungen.ub.uni-frankfurt.de/freimann/content/titleinfo/5269817)，PDF38–40、47–49等印本译注与逐张图版；以下 Cairo JdE 37106、37114、37113各已取得馆藏原刊图像（非独立校订所有亚兰字）。柏林ELEPHANTINE在线项目网页返回503，但该项目明列的公开TEI文件可直接读取：分别查了原文标记、译文及日期元数据，不把电子补字视作原纸草实际见字。
+
+| 契约（原刊标号、现代号） | 直接记录的入口与关系 | 后文实际调用 |
+| --- | --- | --- |
+| B，Cowley6，TAD B2.2 JdE37107；[原刊印36–37](https://sammlungen.ub.uni-frankfurt.de/freimann/content/pageview/5269856)，[现代项目文字](https://elephantine.smb.museum/objects/object.php?o=309596) | Khwarezmian Dargamana向Mahseiah放弃土地诉求；现代校释首行Kislev18及补读Thoth17，旧王21年与Artaxerxes登位之初并列；1906旧译Thoth6/7及王年20/21存疑 | 誓言、邻界、不能再诉以及若再诉的罚额；交付一件可被后代调用的放弃权利文书 |
+| D，Cowley8，TAD B2.3 JdE37114；[原刊D首段原叶图](https://sammlungen.ub.uni-frankfurt.de/i3f/v20/5269909/full/2000,/0/default.jpg)，[TEI](https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309598.tei.xml) | Artaxerxes6年Kislev21，与Mesore之日并列；父亲赠地给女儿Mibtahiah | l3、8–9自当日拥有、延及后代；l23–27把Dargamana先前放弃权利文书交女儿，有诉时取出该文书应诉。后文指定的是一份旧证据而非重算以前的日期 |
+| C，Cowley9，TAD B2.4 JdE37106；[原刊C首段原叶图](https://sammlungen.ub.uni-frankfurt.de/i3f/v20/5269907/full/2000,/0/default.jpg)，[TEI](https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309595.tei.xml) | 同日同人给女婿Jezaniah的修建、居住权；明确提及已经给女儿的那份地契 | l3–7可营建和居住但不可随意售赠；l8–13将婚姻关系变化、建筑投入及后代承受作为未来分配条件。它不是再作一次同名全产权赠与 |
+| J，Cowley25，TAD B2.10 JdE37113；[原刊J首段原叶图](https://sammlungen.ub.uni-frankfurt.de/i3f/v20/5269922/full/2000,/0/default.jpg)，[TEI](https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308132.tei.xml) | 今校读Kislev3、Darius8年；Thoth12、Darius9年。与先夫家相关权利退出，受益人是Mibtahiah后婚的儿子 | l5–8以母亲受赠房屋为邻界；l8–16规定房屋、后继及不起诉，卷外短题用于识别文书。不是把前述D的整份地契替换 |
+| K，Cowley28；[1906印47–48](https://sammlungen.ub.uni-frankfurt.de/freimann/content/pageview/5269868) | 两兄弟分产，母亲的家产中有一些成员当下未分，现代读Shebat24、Darius13，Hathor9、Darius14（Porten校读） | l13–14待合适/约定时间到来，再分剩余部分并另写新文书；签约时日与未来执行事件并非同一个时间字段 |
+| L，Bodleian MS Aram.c.1(P)，[1906印48](https://sammlungen.ub.uni-frankfurt.de/freimann/content/pageview/5269869) | 开端缺文；古贷款文书 | l2–10有每月到期、逾期另计本金利息及指定Thoth月为一阈值（原刊王年读数带问号）。说明下游有自己的周期及截止字段；不从日期表推该周期必属哪套算法 |
+
+**关键不是把两历换成公历，而是辨认它们在文书中的职责。** 日期头可以供官方、社区、后代辨认一份文件；当前取得权利来自签约/赠与，未来分配来自婚姻、逝世或新行为条件，旧案证据来自附带旧契。日期同样、受理对象和条件可能不同；一事有两种日期地址，未必两次事件，也不必两份权利。原件未说选择双历的作者动机，官方可读性是现代解释（下节），不应称已证其明确目的。
+
+### 二、两件同日文件一致，不等于同一日期有两个独立历源
+
+1906印38（C）注1把C残破的第一行据D及同一交易补为同日，并明示不确定；印39（D）注1也注意日期数前折痕，早期编者仍读Mesore1。图版C首行右侧明显断裂、D首行有折裂，不能凭旧图补一个清晰的20。现代TEI细分更重要：D的原文记录Mesore前的1，附TAD的[20]1注，英译成21；C第一行日期数明确带damaged/supplied标记。故译文一致不能作为两份未损原历日字形的独立验证。
+
+- [Porten 1990印23–25](https://caeno.org/pdf/Porten_Egyptian-Babylonian%20dates.pdf#page=12)据1989年实物检查描述折缝边缘墨迹可能是20（D），相伴C该部分则整块缺失；主张两件误写Kislev，应为Marheshvan21，埃及Mesore21，定位459 BCE。他亦列未置第二Adar这一竞争解释，并认为不大合理。
+- [Stern 2000印167–168](https://uni-koeln.de/phil-fak/ifa/zpe/downloads/2000/130pdf/130159.pdf#page=11)反主张地方获知帝国置闰信息滞后，460/459与417/416两个第二Adar未及时插入可解释C8–9/K8两组差月；且同历名非必然等日，远程月首传递会受现实条件约束。其表格和可见月计算是作者既有研究，不是本轮复制计算。
+- [Moore 2024《Administering Cult at Elephantine》印309–310注11](https://www.researchgate.net/publication/385159366_Administering_Cult_at_Elephantine)重新把D改写日数和C残缺、前引B2.2原本就是Kislev这几项连起来，提出D撰写时参考旧契或公证格式，日期误带，随后C复制；并认为K8是埃及月份算错而非漏闰。B2.2确有Kislev；D确实引旧案、同一书吏写C/D；然而复制的具体操作无古代说明，旧印照片本轮未独立辨清插入20笔迹，故只提升“相关产生/复制误差”模型而不判漏闰必错。D和C两行不能作为两份独立的闰月观察。用[主线专题40](https://github.com/dsle01250-max/bazi/blob/chatgpt/astrology-lineage/研究整理/全球占星机制语义结构_40_十度面的归属与得分_chatgpt.md)的办法分开原字段和派生输出，本例进一步要求登记**多个见证是否共享前驱**，以免把复写结果当额外约束，错误宣告算法唯一。
+
+再取[独立K8／TAD B3.9的TEI](https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309572.tei.xml)：6 Tishri / 22 Payni / Darius8，Syene官员见证的一份解除原支配身份并确认亲属身份的契约，前引另一份文书；这两个日期都在同一行。原作者没有说明哪套月份误差、是否当地置闰、何时接到颁历。无须为两件相伴契约强补一个特殊的月日规则，亦不能把K8不同书吏与C/D算作同一抄写错误。它是真正独立待判的约束。
+
+### 三、两个王年与一天的先后也不同
+
+J的TEI原文首行的两个王年分别8、9，1906原译印46–47却疑读7/8、7/8，且注1认为同年更可能；现代Porten和Stern皆认可J的双王年读法，因埃及Thoth换年与巴比伦Nisan换年不同。既有Porten将其对照公历416 BCE的12月16/17日；项目目录解释可能夜间签约（两历日界不同），但**原件没有签约时刻**。Stern印164则指出若干宗教职业当事人也有同类一日差，另有军士无差，削弱“军士夜间工作”的普遍解释，改提地方月首定界，且承认无法唯一复原其规则。两种解释各须独立证据，不能由一日差反推夜间出生或签约。目录的归一字段甚至把J的Thoth12与Regnal Year08一起显示，但该字段的说明及原文明确9；此处应保留源头两条而非把索引页的单一字段当精确原证。
+
+另[TEI 308118 / Kraeling1](https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308118.tei.xml)第1行以埃及Phamenoth25日**在先**，Sivan20在后；并非所有项目都巴比伦在先。Porten据另一同序例K6的王年争议反驳“单凭月名排列次序判断秋季起年”的推法。双历、双王年、当前日界、记录字段次序至少四个问题，哪一个不同都不自动证明另一个；同一天事件的两个王年不是两位当任者。此处只陈文献和争议，不独立断定古代所有埃及/巴比伦日界。
+
+### 四、节期通知与账册：同一社群也可以只让一套历进入执行
+
+[P.Berlin 13464（TAD A4.1）馆方原物](https://search.smb.museum/object/obj-980034)、[公开正](https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_13464_(recto).tif)、[反面图](https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_13464_(verso).tif)均实际目视。正面上方横条、下方仅余约一侧文字，反面亦有大缺；[馆方TEI](https://p612399.webspaceconfig.de/xml/elephantine_erc_db_100463.tei.xml)可明确区分supplied、gap、damage：
+- 王Darius第五年、王到Arsames的传达、随后计数指令，15至21的日窗口；背面“日落”和Nisan21部分可读，起点Nisan14、终点的第二处日落以及节名都依后人恢复；关入房间及封闭的动作有残字实存。故至少可确认有特定月份里的行动日期和日落边界，并非普通双日期头。
+- 译名“逾越节书信”是现代名。有传统重建为王命遵守节日；Dershowitz主张为置闰而延期；Eskenazi提出宗教休假许可；Moore提出帝国存储/税务命令导致地方如何安排节期的告知，另有Barnea不同解释。见[Moore印308–311](https://www.researchgate.net/publication/385159366_Administering_Cult_at_Elephantine)、[Dershowitz2017](https://thetorah.com/article/darius-ii-delays-the-festival-of-matzot-in-418-bce)、[Eskenazi](https://thetorah.com/article/the-passover-papyrus-orders-a-religious-furlough-for-judean-soldiers)。王的命令究竟是颁历、准假、税务抑或其他事项仍在缺文中，不能拿此件证明自动从中央发节期历。词psḥ缺不等于该群体从来不过节；同时不可把补文当确见命令。
+- 同一社群[P.Berlin 13488A+B / TAD C3.15账册TEI](https://p612399.webspaceconfig.de/xml/elephantine_erc_db_306605.tei.xml)首行只有埃及Phamenoth3年5而无王名，随后人名和款项、小计，末列交收及按神名分配款项。馆方现代日期为400 BCE，Moore及部分旧论则提419 BCE的另一选择，因此不能直接把它当作上面同一年令的执行回执。真实证据是账册调用埃及月份、节期信指Nisan而契约常双历；集资实际起止、政治命令内容与是否同年为三重待核。没有双历不一定是一个月份不存在，可能是该文书只需一种地址。
+
+### 五、回到组织机制
+
+与DOR245犹太后世地方历时、DOR248印度同一历日的礼仪与事件记名差异、DOR243朝鲜润月内节换月作对照。本轮是非占星的输入/日期组织负控，不推它们历史同源。最小通用表达候选：
+
+- **事件身份**（哪一份、何时何地、哪个旧对象）→ **日期地址并列**（记录采用的历、对应王年、日界、当地历表版本）→ **事项条件**（何时生效、未来行为触发、节期窗口及期限）→ **执行/授权**（谁获权、谁确认、旧证何时取出）。
+- 地方日历可以与帝国历同名而不完全同步；相互转换不是必定无损，尤其月首、换年和闰月边界；换出日期标签不等于换事件，也不产生第二次独立观测。若遇多项并列甚至相互矛盾，应按源证、同一公证过程可能复制、校勘标记、地方候选规则分开记录。
+- 本轮直接检出的可证伪情况：C/D同日不同权益；J两王年一位统治者；节期信只给一个可执行窗口而无二历对齐；账册没有王名使绝对年未唯一。若一套统一中间层只收一个日期或机械平均两个输入，会丢掉以上分支或造出虚假的历法精度。古代实际选历动机、漏闰与改写的具体原因继续未知。
+
+后续可把本例的“重复来源权重”用在确有多个抄本的古代占星盘（例如同一事件的希腊/埃及不同历日及同时记录的分盘字段），寻找另一独立可核原件而非继续补象岛历元。
 
 ## DOR-251｜同一岁首可以把观测、星座、地域与多星综合拆成不同调用：埃及天狼星占残叶和希腊原书（2026-12-28）
 
