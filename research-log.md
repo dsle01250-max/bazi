@@ -2139,3 +2139,11 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)沿用原位。图谱“整体框架”下增加“盘内结构”。原应用材料保留。前驱 4f0ccaef8eb4571a537ec464d84f500dbd4c2765。
 
 下一步　分别保持原盘不动，对照四柱、希腊、阿拉伯语、印度本命与塔吉卡、欧洲各自的时序层。逐法核对从原局到本期实际保留的依据，尤其是任主前与任主后各查哪一种力量。 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-29　六组材料的十一项盘内结构与力量用途
+
+以十一项盘内工作横看六组材料。先辨原局留下的位置、职责与关系，再分清本期带来运柱、所到位置、主管、参与者或另一个盘面。力量可以参与择起点、限资格、定先后，也可用于任后评估和关系复查。 托勒密的月层需要年位。法达段内换参管者时保留大段主。Rao 看子期可暂以大期主为上升参照。三种用法各保留了上层的一部分，分别用于起算、共同执掌和重新确定观察起点。
+
+仅限所列书和法门。六十六格中七格注明分支，三格记录本段未述。材料未述不代表传统中没有。对照只承认相同的盘内问题，各法的承担者与次序仍需分别保存。 [总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[总纲 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)、[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)原位增订。图谱“整盘研究”下的“整体框架”增加“十一项对照”。前驱 f28309b19ce99da33cd407e5a5370be77b13c3b5。
+
+下一步　沿原盘内部补全“同一位置可以给出哪些不同结果”。从四柱月支、希腊的界、印度的宿与分盘、塔吉卡的位置资格入手，横看成员、归属、当值、进度与力量各自被哪一步取用。 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
