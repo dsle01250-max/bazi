@@ -2129,3 +2129,13 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)沿用同一入口。图谱“整体框架”下增订“职位”。技术号不变。前驱 991aa8a40c07e811c35a604175336d8ee239ff24。
 
 下一步　当文中说得到帮助、受阻或有人经手时，哪一项工作真的变了？沿求职、问婚、求财三类原例，检查能否分开资格、办理途径和实际所得。 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-29　盘内结构优先，重排总图与研究入口
+
+研究先完成盘内结构。排盘交出对象、位置、归属和关系。行运交出哪段时间加入什么、指定谁或改查哪一层。力量判断分原局与当期，最后说明谁能起什么作用、凭什么、何时有效。四柱直接成盘。 本阶段的“用途”指一项结果交给盘内哪一步使用。默认从排盘、大运与分期、力量判断及三者的联系推进。保留旧事例作旁证，暂停按具体事项展开，暂停吉凶判断、细节算法与历史溯源。
+
+跨文明可比的是怎样让一段时间参与原局。四柱可加入一组干支，达沙可指定本期要查的星，推运可改变所到位置，年入可以另立一盘。一法可以合用几种办法。只有先分清本期带来什么，才能知道力量判断该重看哪一项。 《滴天髓阐微》任注一造先取寅中丙。丙运令它显出，戊辰年又借戊助原局时干制壬，使丙少受制。 取用、显出、减轻制约各改一项。原局寅中丙的依据始终保留。
+
+[整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)沿用原位。图谱“整体框架”下增加“盘内结构”。原应用材料保留。前驱 4f0ccaef8eb4571a537ec464d84f500dbd4c2765。
+
+下一步　分别保持原盘不动，对照四柱、希腊、阿拉伯语、印度本命与塔吉卡、欧洲各自的时序层。逐法核对从原局到本期实际保留的依据，尤其是任主前与任主后各查哪一种力量。 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
