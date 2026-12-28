@@ -2113,3 +2113,11 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)沿用同一入口。图谱“整体框架”下增订“收束”。未扩展技术号。前驱 e1bdf579404bb2f7b6ae993ee3f409272362fb68。
 
 下一步　换到新的本地原例，遮住作者结语后，能否从前文辨出应分别回答哪些问题、哪些条件会改变结论？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
+
+## 2026-12-28　原例复核，一句话实际管到哪里
+
+总图第十三节完成首轮原例复核。七例初读，四例追加，逐句保留二十二条预读与后文的差异。六个观察面沿用，补充每句话适用的时段、事项、对方和明说的例外。四柱直接成盘，专题 42 与算法细节继续暂停。 〈震兑〉初春一造把辛卯、壬辰合说，仲夏一造挑出丙戌，余运另有总说。瓦伦斯第 45 年例把任公职、得赏识和使妾侍获得自由分开交代。同一条金星交木星的关系在两处使用，第二处又加入木星所在的位置。 这是同一读者的分段阅读复核，标题、部分段首和已知事件保留。先后两批材料有同书相邻例，不能据此计算预测准确率或宣称框架已普遍成立。〈震兑〉一处戌、戊异读暂存。
+
+[整盘总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)、[项目规范 R5](<https://docs.google.com/document/d/1fZGsqFJgFzfk_n8xlXnei6J0RPmn8c4_K2mF4scccrk/edit?usp=drivesdk>)和[接续 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)沿用同一入口。图谱“整体框架”下增订“复核”。未扩展技术号。前驱 54c7473c22915010333beaa9aa88b4959fedc612。
+
+下一步　换成同一类事情再对读。取得职位、能否履职、能否留任、后来再任和如何交接，各书实际回答了哪几问？ 保留 GZ1266、A30、A29-EXT-4.7、XVAL-015。
