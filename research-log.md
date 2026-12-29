@@ -2273,3 +2273,15 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [《千里命稿》起运例一、例二](<https://nhqhblog.tech/wp-content/uploads/2025/03/%E5%8D%83%E9%87%8C%E5%91%BD%E7%A8%BF.pdf>)同盘两向。[《三命通会》卷二](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%8C>)甲子年三月戌时安丁卯宫。[袁氏例三](<https://upload.wikimedia.org/wikipedia/commons/4/4a/NCL-000002203_%E6%96%B0%E5%91%BD%E7%90%86%E6%8E%A2%E5%8E%9F.pdf#page=105>)辛日、庚时与原列运序。[托勒密卷四希腊文](<https://cts.perseids.org/read/greekLit/tlg0363/tlg007/perseus-grc2/4.1-4.10b>)年位传给月层，月位传给日层。[梵文第六章](<https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AC_%28%E0%A4%B7%E0%A5%8B%E0%A4%A1%E0%A4%B6%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83%29>)第 15 颂取起座。[Rao 例 70](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=257>)本盘宫主在分盘的位置供排期。另核费尔米库斯、保罗、阿布·马沙尔英译。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 648674c377bcf20a6232c046ff88274030131005。
+
+## 2026-12-30　GFTA 盘内结构　关系与作用
+
+第 11、13 条线索接回排盘、行运和力量判断。用卯酉辰、金火原位与镜位、岁运见子和土金共管，分清找谁、谁还起作用、谁仍然主管。
+
+卯借酉找到辰，所得支对是卯辰。辰合酉能否解冲，所查两端却是卯酉。徐注庚辰年一造还取时申中庚与日卯中乙。多罗修斯例木星先缓和土星的作用，换段后才独管。
+
+先认明两端各在何处，注明明见、支藏或另取。行运时分清新成员加入和推进到一个目标。评力时写明第三者改变了谁对谁的哪一项作用，原有关系是否仍生效，主管有无另行交接。 亥丑拱禄遇子是按条文试读。原位的对点是项目加查。徐注两造按原盘分步讲解，未当作先后交运。能互译的是所问的那一步，未把相害等同镜照。
+
+[《三命通会》卷二](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%8C>)六害末段。[《子平真诠评注》](<https://getziwei.com/library/ziping-zhenquan/6>)两造解冲与复冲。[费尔米库斯卷二拉丁文](<https://monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=4&links=1&rumpfid=Iulius+Firmicus+Maternus%2C+Mathesis%2C+++2%2C++29&tabelle=Iulius_Firmicus_Maternus>)一盘三种位置配法。[利利卷三](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-167/>)年推升点到木星镜位。[《年占宝鉴》](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500909.html>)第三章第 7 节火星夺水星光。[《歌集》阿拉伯传本](<https://zodiac.stream/library/carmen-ar/66-2/>)天蝎到射手。共列十五处原文及对校位置。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 b12af050c3ff459b2e6fbaa644a0485ab349b24e。
