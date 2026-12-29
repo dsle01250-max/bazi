@@ -1,5 +1,5 @@
 # Dot 整体独立研究：总纲与滚动状态
-作者：Dot｜2026-12-29｜DOR-299｜公开仓库研究记录
+作者：Dot｜2026-12-29｜DOR-300｜公开仓库研究记录
 
 ## 工作边界
 在 `dot/whole-project-research` 对整个历法—天文—占星—术数项目独立选题。基线是 `chatgpt/astrology-lineage@a9715aced6d66ee812e8cdc6858ad9386e46d422` 的资产快照，不承接其当前专题、假设优先级或节点编号；也不接管旧 IR 或 XVAL。已有成果是待核证据，不是默认公理。只写本分支的 Dot 目录，不改主线、其他分支、共享引擎或正式发布；不自动合并。只写可公开的研究资产，不写私人对话、账户材料或未授权文件。后续在本文件原位维护滚动状态，只有实质增量才提交。
@@ -22,6 +22,55 @@ DOR-161至200正文原样移存至同目录[历史研究记录 DOR-161至200](DO
 
 ## 历史归档补充（DOR-287容量维护）
 DOR-201至240正文原样移存至同目录[历史研究记录 DOR-201至240](DOR-201至240_历史研究记录_dot.md)，固定迁移源为 `fc58712bd89b9c135e5394854ffee141eb290997`；共40个节点、451226个UTF-8字节正文，无删改。前四份归档保持不变；本文件继续DOR-241以来的节点。后续查重覆盖五份历史档案与本滚动状态。迁移和DOR287同一原子提交，按原边界重构正文与迁移前逐字一致。
+
+## DOR-300｜马达加斯加 vintana：基础类别、时层援助、相对力量与实际重新赋值（2026-12-29）
+
+### 一、研究接续
+
+实时Dot db892c0bb85b5b6a3af664c32bf4a0a5f4181e63、main e4aec9c9c1844f725435adb0df78b20aaab18d2a、R5 ee5ff55da13ab5688cb266491ab02edf905b434e、图谱 d1f41b19d6fa83a720ec278ae52e87a23db4f1d6 回读。DOR299的玛雅日名与数字力量是独立职责，本轮承接R5对得令与受制、当期主责与强弱的比较要求，选非欧亚另一本地法。滚动与五归档定向查Vintana-Andro、Rabedimy、Sibree、Dahle、Kasanga、tononandro、mpamintana、mifanindry；DOR041/042/207/259已涉及月分位、校历、sikidy和姓名，本轮未重复排月或地占算法，而核1980原田野书第5章相对力量、1956当地学者由家族记录整理的具名重定时案例及两类缺省输入。各证据单独归档。此为文献中象征性的层级、支持与对抗概念，非现实人格、能力或伤害判断；历史上的歧视与伤害性旧俗不推演、不复述操作。不做历元复算、天体周期或现代效验检验。
+
+### 二、原生P层：同一词名可以在两个时钟的不同深度出现
+
+1. Jean-François Rabedimy《Vintana-Andro》1980 [印186–189](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf)、[印199–204/PDF212–217](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf#page=212)。直接读IRD电子文本，旧有下载受限且未目验该书页图，不绕过。作者分Antemoro/Sakalava所见的阿语词形分区与Merina/Sihanaka/Betsileo使用头/中/尾的名称；前者引当地Fernand Kasanga《Fanandroana Antemoro (Anakara)》印9所列28位，后者另引Rakotonirainy现代文本。Alahamaly的3个位置名、Asorazo的2个位置名是Kasanga原书经Rabedimy转录，未取得Kasanga1957占星手册整书；[BULAC展签与1957版馆号BR 8 9](https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html)证书的存在而非其中每条法门。现代书将各地月宿、度段和其他国家占星解释并置，作者脚注明有Volguine等现代外来资料。因此不把其全部度值及座主关系当作古本地独立证据。本轮特取当地Rakotonirainy的解释：vintana承载出生根本类别；tononandro或zanakandro另承担较细易变的状态，随日、月宿及个人出生日期查读。二者互补，不是同一固定本命标签。未见一个具出生和本期全部值的实际盘，未还原每日查取算法。
+2. 当地Anakara学者Fernand Kasanga《Tantaran'ny Antemoro-Anakara teto Imerina tamin'ny andron'Andrianampoinimerina sy Ilaidama》（1956原版，[BULAC原书目录/展签](https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html)；[马达加斯加语再版文字层印15–16及23–25](https://pdfcoffee.com/antemoroanakarateto-pdf-free.html)实际阅读，未目验1956版或原sorabe手稿）。印15列家族记事的真实格式：taon-joma 1180（星期五性质之年）、volana nentina Admizana（月）、andro alarobia（周三）、vintana lohan'ny alohotsy（Alohotsy首段）、sata torid（时字段）；为前人离开Vatomasina事的原记录经编著者转写，非本轮计算。注7明确年和sata皆使用七曜日名，但sata顺序为alatsinainy、alarobia、zoma、alahady、talata、alakamisy、asabotsy，并将**一日分七段**如钟转动，各有自身表意。没有说明每段实际等长或任一地今用时界，也没有把周三和日内同名时段合成一个变量；原记sata torid是该例独立字段，未给与此七名单的字形逐项对照，不代填。该书印26同一写法另有taona Alatsinainy 1183、月Adzaoza、andro Talata、vintana lohan'ny Asorotany，未写sata。这是部分字段未写而不是没有日内时钟。
+3. Lars Dahle《Sikidy and Vintana》1886 [SOAS原刊扫描文本印218–221](https://digital.soas.ac.uk/content/LO/AC/00/00/68/00012/PDF.pdf#page=99)明确源自当地资料提供者；原文将出生时的vintana与当前时间的san-andro区别，后者字义时段也泛指当下时刻。其提及12月名、28月内位置及7曜，又明确说自己所知当地术者并不能说明三者的全部天文推导。Sibree 1892已转录此材料，非独立第二证。1887续篇[印321–324](https://digital.soas.ac.uk/content/LO/AC/00/00/68/00013/PDF.pdf#page=66)仍未刊完vintana章节，1888本次未得原刊；不可把Sibree全表直接等于Antemoro七时序。Dahle的语言词源解释与后来的学者不同，不作本轮传承结论。
+
+### 三、S层：力量关系不是好坏同义，不是每个先验级或星曜的绝对分数
+
+Rabedimy[章5.2印331–334/PDF344–347](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf#page=344)、[章5.4印346–348/PDF359–361](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf#page=359)。原语术词、实际例型和作者的阐释分开记录。1982 Mangalaza [Taloha 9:121–130书评](https://www.scribd.com/document/880735860/taloha09-120-129)也逐例复述，属依赖同书，不计为独立田野。以下是书上原举规则例，不是具名双方真实日期与结果。
+
+|原例输入|原书实际组织与判断|不能省略或推定之项|
+|---|---|---|
+|基础分类：Alahamady、Asorotany、Adimizana、Adijady为四renimbintana|相对于8个zanabintana，四母类有先验相对强级；Alahamady与Adaoro/Alohotsy的关系为具体例|不是把每个父类计同一数值；家屋方位的社会等级说明是作者的解释，不是证明古发明动机|
+|同为母类的Alahamady和Adimizana相对|原文先查两者座主Mars、Venus，若是星期三则另引Mercury作为对其中一方的增强；到合适时条件才把静态相对转成作用冲突|原文不明确Mercury究竟增强哪个、无完整时位，不自定胜者；两个对象的先验强级没有因为有额外参与者就被抹去|
+|父与子出生类别相同|原文区别同类相推(mifanindry)与相对冲突；另按人生阶段给持续上升/下降的相对评价，因两者同名不能凭归属决定同强|此为当地模型的龄势假设，不是现代生理规律；无阶段长度/边界，不编为大运曲线|
+|上例有些术者仅取出生类别，另一些同时取出生时对应星曜|同类别下日内角色可能不同，作者明确提示必须复核出生时星曜及二者关系，称sa mandika|未注明出生时的全体真实星位；这是学派或知识深度差别，不能说所有术者都做同一种星盘|
+|tsara/ratsy与mafy/mahery、malemy|前两种是好/不利的评价，被民众用于叙述结果；后几种在作者记录中是专业相对强弱术语，需按对照对象取值|“强”不保证“好”、获名声不保证实际得任，不能改写成一个跨体系总分|
+
+R5横看要求获得的新增：**等级和关系为两个独立字段**，时层提供第三参与对象；同一根类监测到的相对强弱不一定恒定。静态相对位置只说明一种关系候选，当前是否成作用和方向仍由额外条件决定。Rabedimy的1980作品使用现代占星术语，故只确认该作者记录的本地比较方式和相关版本，不将Mars/Venus的具体搭配回推至前近代。其结论还区分只学月日的mpanandro与继续学习星曜关系的mpamintana，实际使用的分工须按具体术者而不按名称补齐。
+
+### 四、具名记录中的重新赋值，不等于从出生根自动排运
+
+Kasanga再版印23–25明确叙述亲属家族记录所载Radama（先称Ikoto）的原来国王Andrianampoinimerina要求历师检查子女vintana以选继承者，历师建议先让国王指定意向人，并说明原来被视为不适当的vintana也可以改造。文中随后明记在taona Alatsinainy 1183、月Alahamady、vintana lohan'ny Alahasaty的选定日期，国王带来其选中的儿子；术者称该工作办完，并赋予IDAMA这一新名，同时提醒本人日后行为与社会认可也是条件。下一个月Adaoro、星期五，国王公开宣布新名与其他事项。印25将此事称为famadihana ny andro sy ny vintan-dRadama，即转换其日期与vintana；不将这几个原语词进一步扩成具体改盘算法。**出生源输入、请求指定角色、另外选择一个工作时点、后来给出的新评价/新名、日后真实承担角色是不同时间状态。** 原件没有给Radama真实生日、原全盘和改后全盘，所以不能用此次工作日期补出生时或断言某颗星移入某宫；也不能称该时点就是后来的即位日。与DOR259里Ellis 1817将公共节日称王生日的记录对读，这是另一部直接出自当地家族编著的叙事线索，加强区别而不证明两个时点的对应关系。
+
+来源性质尤其重要：Kasanga序言印6–7称1913发现父辈先人两本fandraka家族记录，后译写为现代马达加斯加语；原记录1947事件中遗失，译写稿留存。书末印78承认仅得两人的材料，片段不全而未补造。此次实读的是标明第二版的电子文字，并非亲见19世纪原件或1956原刊。官方BULAC馆藏展览还说明编者用家藏手稿撰述这段故事、HB4有另一版相关事件，未获得HB4相应原页，不视为双重独立证据。Kasanga文本自身的年名和值照原记，不换算公历。现代旅游网站复述不增加原证等级。只确认其记录中运行的规则及组织分工，原来占星等级是否改正不作事实判断。
+
+### 五、真实运行的范围负证与时间层边界
+
+Maurice Bloch 1968《Astrology and Writing in Madagascar》（收入1998文集[印142–146](https://letrasindomitas.wordpress.com/wp-content/uploads/2018/11/maurice-e-f-bloch-how-we-think-they-think_-anthropological-approaches-to-cognition-memory-and-literacy-1998-westview-press.pdf#page=156)，读其本人田野论述）明确注意到Merina术者并不总为当前判断追查个人精确出生时，而有时换用其他占问方式；有复杂理论结构未必每次实际运转整套。Vérin与Rajaonarimanana 1991[《Divination in Madagascar》印55–56、61–65](https://www.academia.edu/13081191/DIVINATION_IN_AFRICA)亦记生日不知或术者选择另一法时可用sikidy，并将其作为访问vintana另一入口；保持原法不在、信息不知、另取符式三者，不将另一法输出认作已复原原出生时。该文前半部分已在DOR041引用，本轮只新增后段缺字段时的对读，未取得底层未刊手稿。不据这一地说法泛称整个马达加斯加没有精确时主，更不因P/T层理论共存便假定已找到个人完整大运。
+
+Rabedimy印195–197还有1972年9月7日Bengy Marerano与初学者在场的实际分歧：前者据Alikizizy观测说新月尚待两日、两日期不计入该类序，后者据逐日数；作者说明初学者继续用isa lava，择取者的方法因此与资格有关。此次与DOR042的另两位对月首的植物观察者不同，确证同地不同方法/资格可给不同界时。仅保留当时对话及作者对比，未核1972真实月相。对同名日表不能用一种固定出生界线强取所有版本。
+
+### 六、对整体结构的补充（不增加未经证实的第十三类）
+
+|保留的层|明确局部调用|缺口|
+|---|---|---|
+|P根、月内分位、周日、日内时、年|三类以上时标同存，七名年与时独立；细状态可再用出生根|尚无完整具名本命盘|
+|T当前时间、当前层额外角色、录入或重定时之新参考|相对力量读取周曜/出生时曜；Radama叙事另定工作时点|未见明确个人逐期主星序列、每一段回查规则|
+|S先验相对级、静态关系、当期增强、龄势、适用性|四母级、两对位星主、星期三引入第三角色、同根异龄及同类不同时|原例没有定量裁决、增强方向未明；现代改写与早期原法不可合并|
+|另选入口与权限|若出生时未知或本方选择不同工具，可不依赖完整本命；当事角色仍由社会过程确定|不由另得符式逆补虚构生日|
+
+这为DOR297通用框架、DOR299非欧亚局部支持增加一个非黄道全盘的反例。力量可以凭归属、相对对象、当前协助和阶段状态而变化，各自信息须保留；同一母类只是其中一个条件。传统改造可保留原始钟名、换实际使用逻辑；Kasanga记录还提供旧标签之外另行赋值的线索，但不可外推为整个文明改盘规则。同DOR299一样不把未经证实的本命—长运—力量整链宣告完成。下一轮集中把12类核心的“S原强→受助受制→资格/主责→当期可用性”写成可以被原例反证的结构矩阵，优先查同盘的实际取舍规则，不再沿事项、历史传播或计算技术扩张。
 
 ## DOR-299｜高地玛雅出生十字盘：日名、日数、盘位、复返与年龄段各自任职（2026-12-29）
 
