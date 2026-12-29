@@ -98,6 +98,18 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 原列四柱、顺逆、首运与本研究另按十干表得出的关系分开说明。第十六条补明从出生宿取首期主只限所列常法。不同宿法不同时任职，宫位边界、星座内的界和月内司令也不合表。
 
+### 多层行运　短期从哪里来，作用落在谁身上
+
+看多层行运，先查本期从哪里取，再分辨上一层留下的是起点、任职者、评判的参照还是仍在起作用的一方。合看时逐一写明谁作用于谁、改变什么。不能用时间长短代替作用方向。
+
+《千里命稿》把大运与流年、流年与流月各列十二条。助流月与助克合流月的一方，结果相反。任氏例中，流年戊又可助时戊制壬，使运中显出的丙少受克。《本命年转》区分助星受制与受助处受制。
+
+把《千里命稿》的两层关系与《本命年转》的三盘读法并排，真正可以互译的是“作用落在哪一方，沿着哪条关系改变了什么”。韦氏有时改动中间的克合者，阿布·马沙尔区分提供者与受方。两书都要求指清对象，所用的生克、照射和分盘条件各自保留。
+
+排运次序回答这一段轮到谁。合看原局与当期，才知道这一层带进来的条件究竟改动了谁。顺着年位推月，和流年参与流月判断，是两种可以独立成立的关系。时间由长到短排列，作用却可以由短层回到原局，改变长层已经显出的力量。
+
+韦氏两组相邻时层的判断关系可以对读。大运前后段的读法没有随之移到流年、流月。阿布·马沙尔三盘照射的两组段落各列五种组合，未列的三种留空。各书记法分别保留。
+
 ### 既有用途分类与应用旁证
 
 原局或本命问主次与配合。年度与分期问哪件事在何时由谁承担。问事要辨发起方、所求方和中间经手人。择时从要做的事出发，查看候选时刻能否提供相应条件。四类用途会重复使用相同资料，最终需要的答案各有不同。
@@ -521,11 +533,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-排盘入口已按六组传统的十条读法整理。把原盘已有的资料、同刻可以另取的结果、可预排的运序和指定时段才成立的职责分开。四柱直接成盘，排运和评力各自取用原盘。
+多层行运已按六组传统的九条读法整理。排出时段、确定当值者、查当期作用分别记录。四柱直接作原盘，读到流月仍要查原局哪一方正在起作用。
 
-下一步　沿大运和分期的主线，比较预排次序怎样落实为指定时段的职责，哪些只需查原序，哪些要重取位置、另立时盘或增加一层参与者。
+下一步　收束整盘的力量判断。用同一对象从原局追到当期，核对强弱决定的是候选资格、主次、作用大小，还是能否发挥作用。
 
-先用同一时段内的运、年和更短层次检验原局还保留哪些作用，再把原局评力与当期评力对应起来。维持整盘范围，暂缓具体事项、权数推导和历史溯源。
+优先对读同一对象换时段和同一时段换受助者的例子。再把每项判断接回排盘和大运，标出原判保留、当期改变与资料不足之处。暂缓具体事项、权数推导和历史溯源。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
