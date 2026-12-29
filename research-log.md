@@ -2261,3 +2261,15 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [任注〈性情〉](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)“申在年支遠隔”“甲子流年會成殺局”。[《三命通会》卷二](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%8C>)“歲運並臨”“日年相併”。[《年占宝鉴》§5.7](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500935.html>)两种三分主表。[Kedar 年盘](<https://www.scribd.com/document/104008079/Annual-Horoscopy-Solar-Return-By-M-N-Kedar>)对照行年点、年升点、三分主及年主。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 583e1570c474219bdb36f4babcd7a527bdce802e。
+
+## 2026-12-30　GFTA 盘内结构　月时与分度
+
+第 9、10 条线索从年起月、日起时接到大运、小运与评力。以同盘顺逆、夜子起时、六处丁卯核对四柱，再对读希腊与阿拉伯十二分度、印度 D12 和逐层分期。
+
+《千里命稿》同盘顺排到己巳年交丁卯运，逆排到戊辰年交乙丑运。袁氏夜子例列辛酉日，借壬起庚子时，再用辛判庚为劫财。Rao 例 27 的 D12 参加六盘评力，木星在天蝎未计入。
+
+排盘时分开位置从哪里来、谁给它配名、判断依谁。排运时分开按什么排出先后、何时真正交运。查到派生位置后再追问，后文是用它确定关系、判断力量，还是另定分期起点。 丁卯六处来自不同例子，甲日卯时为项目查表。袁氏夜子读法只限所引版本。D10 例演示分盘排期，未移作 D12 实例。不同十二分度的取法各自保留。
+
+[《千里命稿》起运例一、例二](<https://nhqhblog.tech/wp-content/uploads/2025/03/%E5%8D%83%E9%87%8C%E5%91%BD%E7%A8%BF.pdf>)同盘两向。[《三命通会》卷二](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%8C>)甲子年三月戌时安丁卯宫。[袁氏例三](<https://upload.wikimedia.org/wikipedia/commons/4/4a/NCL-000002203_%E6%96%B0%E5%91%BD%E7%90%86%E6%8E%A2%E5%8E%9F.pdf#page=105>)辛日、庚时与原列运序。[托勒密卷四希腊文](<https://cts.perseids.org/read/greekLit/tlg0363/tlg007/perseus-grc2/4.1-4.10b>)年位传给月层，月位传给日层。[梵文第六章](<https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AC_%28%E0%A4%B7%E0%A5%8B%E0%A4%A1%E0%A4%B6%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83%29>)第 15 颂取起座。[Rao 例 70](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=257>)本盘宫主在分盘的位置供排期。另核费尔米库斯、保罗、阿布·马沙尔英译。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 648674c377bcf20a6232c046ff88274030131005。
