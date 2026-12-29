@@ -14,7 +14,7 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 ### 当前主线　跨文明整盘语义结构
 
-2026 年 12 月 29 日修订。本阶段的“用途”指一项结果交给盘内哪一步使用。默认从排盘、大运与分期、力量判断及三者的联系推进。保留旧事例作旁证，暂停按具体事项展开，暂停吉凶判断、细节算法与历史溯源。 研究先完成盘内结构。排盘交出对象、位置、归属和关系。行运交出哪段时间加入什么、指定谁或改查哪一层。力量判断分原局与当期，最后说明谁能起什么作用、凭什么、何时有效。四柱直接成盘。 专题 42 暂停。
+2026 年 12 月 30 日修订。本阶段的“用途”指一项结果交给盘内哪一步使用。默认从排盘、大运与分期、力量判断及三者的联系推进。保留旧事例作旁证，暂停按具体事项展开，暂停吉凶判断、细节算法与历史溯源。 研究先完成盘内结构。排盘交出对象、位置、归属和关系。行运交出哪段时间加入什么、指定谁或改查哪一层。力量判断分原局与当期，最后说明谁能起什么作用、凭什么、何时有效。四柱直接成盘。 专题 42 暂停。
 
 [跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)
 
@@ -155,6 +155,24 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 第 7 条可对读到局部关系怎样影响力量。十度面给出一段的归属，透干核对原支所藏有没有在明干出现。第 19 条可对读到候选怎样进入取舍。月令取用可主兼并存，年主选任通常择一。两组都要继续问最后评的是谁。
 
 甲与亥一段依国图影印读四干，保留评注网页的四支异读。Kedar 的 1956–57 年按五项明细及后文定位，表头和候选摘要有冲突。1955–56 年选表、后文分歧未决。跨书同位置对读另标为研究设问。
+
+### 年位与三合　原盘怎样进入这一年
+
+中间层保留资料来自哪一柱、哪一层时间、由哪一个点推进、所管哪一路或哪一段。先用同答的例子提出可能译法，再找会分出不同答案的例子。比较三分性与三合时，分别追踪取位、定主、补局和评力。
+
+测试两种译法时，先找一个两者同答的例子，再找一个两者会答得不同的例子。若只看最终选出的年主，两条路径可能已经合流。须回到最早出现分歧的那一栏核对。
+
+任注两造只换年、日柱，申能否生扶时干壬已有差别。后造申运另增生扶，流年子补申子辰又冲午。Kedar 两年同选月亮。1956 年行年点与年升点都在双子，1954 年分在白羊和天蝎，该年三分主按年升点取火星。
+
+这里能分清两种变化。原盘已有申，申运另给壬提供生扶。原盘缺子，甲子年的子既能补齐申子辰，又能对午发生作用。把本年只记成一个强弱等级，两条关系都会丢失。
+
+“有两位”至少要分三种情形。两路各有一位，一路前后各一位，或两位竞争同一职。若省掉所管范围和先后，三种读法就无法区分。
+
+由双子走到巨蟹，可以继续把行年点主从水星换成月亮。此时与本命升点同座。仅凭这个变化，仍不知道新年盘升点、该年三分主或最后谁当年主。即使上一年已经选了月亮，也不能把那次当选当成下一年的依据。
+
+只看双子，两种直取答案相同。换到天秤，昼夜两栏交换。换到宝瓶，一边仍分昼夜，另一边固定木星。共同的地方在按组组织资料，组内成员能否互换，须看下一步的取法。
+
+原书未明确甲子年与申运的起讫重合，保留两层来源。用行年点试换年升点只为核对三分提名。双子再进巨蟹只续推行年点及其座主，未重建下一年整盘。Kedar 年表的转录冲突沿前节保留。
 
 ### 既有用途分类与应用旁证
 
@@ -579,11 +597,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-排盘、大运与力量判断的整体框架已连通。第 7、19 条线索沿三条路径对读十度面、藏干透出和塔吉卡选年主。新增甲与亥的双向查法、康造己未运、同一金星面与两张月亮当选的年盘。
+第 6、8 条线索已接入排盘、大运与力量判断。对读年日互换的两造，分开申运生扶与流年子补局。以两张年盘检验三分主取自哪一个位置，并追踪行年点从双子走到巨蟹。
 
-下一步　沿第 6、8 条线索追查年位、流年和三分主。年度起点如何从本命取得，谁因这个位置得到提名，三分关系何时给出主管，何时只让几方发生联系。
+下一步　将第 9、10 条线索接回四柱明盘。十二分度、年起月和日起时分别保留什么起点，得到的位置或干支又交给哪一步使用。
 
-保留大运与流年的不同层次，比较各家怎样把原盘位置交给本期使用。四柱本身即盘面。暂缓具体事项、算法细节和历史溯源。
+先比较上层条件怎样限制下层排布、层内位置如何回到原盘。继续以排盘、大运和力量判断为主线，暂缓具体事项、算法细节及传承推断。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 

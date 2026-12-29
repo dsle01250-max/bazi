@@ -2249,3 +2249,15 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [《子平真诠》影印](<https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_%E5%AD%90%E5%B9%B3%E7%9C%9F%E8%A9%AE.pdf#page=61>)“统观四干”。[徐注康造](<https://getziwei.com/library/ziping-zhenquan/26>)“己有助煞制刃之功”。[卡比西卷一](<https://abrajak.com/library/al-qabisi-introduction/>)“صاحب الوجه له قوة واحدة”。[《年占宝鉴》第五章](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501016.html>)“pañcādhikāriṇāṃ madhye pañcavargyā”。[Kedar 年盘表](<https://www.scribd.com/document/104008079/Annual-Horoscopy-Solar-Return-By-M-N-Kedar>)核列职和两年月亮。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 66a8a4f407d0f13510564a335177a0a8b05db7b1。
+
+## 2026-12-30　GFTA 盘内结构　年位与三合
+
+第 6、8 条线索已接入排盘、大运与力量判断。对读年日互换的两造，分开申运生扶与流年子补局。以两张年盘检验三分主取自哪一个位置，并追踪行年点从双子走到巨蟹。
+
+任注两造只换年、日柱，申能否生扶时干壬已有差别。后造申运另增生扶，流年子补申子辰又冲午。Kedar 两年同选月亮。1956 年行年点与年升点都在双子，1954 年分在白羊和天蝎，该年三分主按年升点取火星。
+
+中间层保留资料来自哪一柱、哪一层时间、由哪一个点推进、所管哪一路或哪一段。先用同答的例子提出可能译法，再找会分出不同答案的例子。比较三分性与三合时，分别追踪取位、定主、补局和评力。 原书未明确甲子年与申运的起讫重合，保留两层来源。用行年点试换年升点只为核对三分提名。双子再进巨蟹只续推行年点及其座主，未重建下一年整盘。Kedar 年表的转录冲突沿前节保留。
+
+[任注〈性情〉](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)“申在年支遠隔”“甲子流年會成殺局”。[《三命通会》卷二](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%8C>)“歲運並臨”“日年相併”。[《年占宝鉴》§5.7](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500935.html>)两种三分主表。[Kedar 年盘](<https://www.scribd.com/document/104008079/Annual-Horoscopy-Solar-Return-By-M-N-Kedar>)对照行年点、年升点、三分主及年主。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 583e1570c474219bdb36f4babcd7a527bdce802e。
