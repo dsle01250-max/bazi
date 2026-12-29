@@ -2237,3 +2237,15 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [《渊海子平》藏遁歌](<https://zh.wikisource.org/wiki/%E6%B7%B5%E6%B5%B7%E5%AD%90%E5%B9%B3>)“卯宫乙木独相逢”。[《三命通会》首说](<https://zh.wikisource.org/zh-hans/三命通會_(四庫全書本)/卷02>)“甲木用事七日”。[任注〈战局〉](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)“戊土司令”。对读 [497 年星盘第 10、13 条](<https://archive.nyu.edu/bitstream/2451/75616/2/Jones%202026%20Horoscope%20of%20AD%20497%20Attributed%20to%20Eutocius.pdf#page=15>) 与 [《年占宝鉴》月界期](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500969.html>)。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 9a0854b22d988d4b34176925a61f917fa0c53044。
+
+## 2026-12-29　GFTA 盘内结构　显用与选任
+
+排盘、大运与力量判断的整体框架已连通。第 7、19 条线索沿三条路径对读十度面、藏干透出和塔吉卡选年主。新增甲与亥的双向查法、康造己未运、同一金星面与两张月亮当选的年盘。
+
+徐注康造的运干己引出年支午中之己，运支未另与月支卯会合。室女座中面属金星，卡比西的面主资格归金星，《年占宝鉴》该例却在评水星。Kedar 两年都选月亮，一年只有它有照，一年它与金星都有照。
+
+中间层记录每一步从哪里查、补出什么关系、谁能参与、最后保留几项作用，以及力量记在谁身上。能查到名字、得到局部力量、取得提名、担任一职和任后发挥分开写。遇到并用时保留各自的依据。 甲与亥一段依国图影印读四干，保留评注网页的四支异读。Kedar 的 1956–57 年按五项明细及后文定位，表头和候选摘要有冲突。1955–56 年选表、后文分歧未决。跨书同位置对读另标为研究设问。
+
+[《子平真诠》影印](<https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_%E5%AD%90%E5%B9%B3%E7%9C%9F%E8%A9%AE.pdf#page=61>)“统观四干”。[徐注康造](<https://getziwei.com/library/ziping-zhenquan/26>)“己有助煞制刃之功”。[卡比西卷一](<https://abrajak.com/library/al-qabisi-introduction/>)“صاحب الوجه له قوة واحدة”。[《年占宝鉴》第五章](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501016.html>)“pañcādhikāriṇāṃ madhye pañcavargyā”。[Kedar 年盘表](<https://www.scribd.com/document/104008079/Annual-Horoscopy-Solar-Return-By-M-N-Kedar>)核列职和两年月亮。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 66a8a4f407d0f13510564a335177a0a8b05db7b1。
