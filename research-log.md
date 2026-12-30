@@ -2285,3 +2285,15 @@ T383–T400。核四柱原例、四万三千二百个寅月组合、界与相遇
 [《三命通会》卷二](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%8C>)六害末段。[《子平真诠评注》](<https://getziwei.com/library/ziping-zhenquan/6>)两造解冲与复冲。[费尔米库斯卷二拉丁文](<https://monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=4&links=1&rumpfid=Iulius+Firmicus+Maternus%2C+Mathesis%2C+++2%2C++29&tabelle=Iulius_Firmicus_Maternus>)一盘三种位置配法。[利利卷三](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-167/>)年推升点到木星镜位。[《年占宝鉴》](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500909.html>)第三章第 7 节火星夺水星光。[《歌集》阿拉伯传本](<https://zodiac.stream/library/carmen-ar/66-2/>)天蝎到射手。共列十五处原文及对校位置。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 b12af050c3ff459b2e6fbaa644a0485ab349b24e。
+
+## 2026-12-30　GFTA 盘内结构　盘位与分期
+
+第 12、16 条从单度、逐日推进和二十七宿接到大小运。以同一月位换表、同一时点对调大期与子期、四柱分排大运和小运，对读位置归属、交接与评力。
+
+Rao 表 2、39 同用二十七宿，逐宿轮九主或合段归八主。图 23 同一时点可读成水星大期、罗睺子期，也可读成罗睺大期、水星子期。韦氏甲戌运前后换轻重，从时柱起小运另有依据。
+
+先取盘位，再分开查表范围、第一位、剩余时段与继任依据。下层可以从整段内排出，也可以另从时柱起排或另取新盘位置。力量有时先用于选法或选起点，排完还要回原盘看当值者的作用。 宝瓶月亮换八主表为项目试查。图 23 两种层次均由作者列出。单度能选年期首位，逐日法是否转查单度主仍无据。二十七宿可配九主，也可合为八组，增入交点的动机未定。
+
+[Rao 表 2](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=23>)与[表 39](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=238>)对完二十七宿。例 58 与例 60 按大期、子期分列。[袁氏](<https://book.taiyi.me/%E5%91%BD/%E5%91%BD%E7%90%86%E6%8E%A2%E6%BA%90>)核甲子时顺逆，[韦氏](<https://luckclub.cn/bazi/003/013/>)核甲戌前后。[瓦伦斯卷四](<https://www.csus.edu/indiv/r/rileymt/vettius%20valens%20entire.pdf#page=91>)核天秤月亮由单度取火星五年。[阿布·马沙尔](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)卷九核三种日推，卷四核交点独管。[《年占宝鉴》梵文](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501018.html>)对照 7.9–7.11，金星首尾不变，太阳日数留异读。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 576db5a411ebf9e966461018547e6954dbd43219。
