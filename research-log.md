@@ -2335,3 +2335,17 @@ Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68
 原表里有实际接替、上层继续而下层改换，也有单纯叠加新条件。托勒密一行只给取法，Rao 例 53 只给两次观察。两行都能保留，但不能补出材料未给的交接。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 9f7abea53c2c5c69ad52d62282471682a55cc695。
+
+## 2026-12-30　GFTA 盘内结构　界与司令
+
+把界、巡行、藏干和司令放回整盘。逐一对读十二支的藏干与分野，再比两套十二座界表。分开记录位置、当值者和作用在交界后各自怎样改变。
+
+分野与藏遁歌对读，五支多出的首干都与前月末干同名。辰月最初的乙也同名，却本在辰藏之中。埃及界里室女和宝瓶的五星先后相同，座内 15° 却分属金星和木星。 申月戊己合列一段。五个新增首干是否都可用余气解释，仍待逐条核对。任注两造四干同见，年支和时支皆异，不据此断言只因司令而改变。
+
+列出成员、按段取人、推进交接、回盘评力分别记录。需要说明谁的位置、沿哪条次序走，以及谁凭什么影响谁。交界两侧同名，仍要核对是否沿用原来的职权与力量。
+
+[藏遁歌](<https://zh.wikisource.org/wiki/%E6%B7%B5%E6%B5%B7%E5%AD%90%E5%B9%B3>)与[徐注所附分野](<https://www.yiology.mobi/books/%E5%91%BD/%E5%85%AB%E5%AD%97%E5%91%BD%E7%90%86/%E5%AD%90%E5%B9%B3%E7%9C%9F%E8%AF%A0/5>)逐支核对，[《三命通会》](<https://zh.wikisource.org/zh-hans/三命通會_(四庫全書本)/卷02>)首说留作异例。[《四书》埃及界](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=32>)与[《年占宝鉴》2.5](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500896.html>)逐座对读，另核[7.5 实例](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500969.html>)。[任注](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)两造查时干丁能否制辛，[《歌集》](<https://unifiedastrology.wordpress.com/sources/hellenistic-sources/carmen-astrologicum-book-3/>)查金星参与的两种依据。
+
+中间层要分别记位置是否改变、当值者是否改变、作用是否改变。三问的答案可以不同。先记每一步的依据，再判断某一方把哪些工作放在同一张表里，哪些分给月令、原局或行运另办。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。接回 T168、T351–T355、T365、T368、T385，保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 13c70cfa159d1a774bd3069a29832fc506816e43。
