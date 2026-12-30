@@ -2349,3 +2349,17 @@ Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68
 中间层要分别记位置是否改变、当值者是否改变、作用是否改变。三问的答案可以不同。先记每一步的依据，再判断某一方把哪些工作放在同一张表里，哪些分给月令、原局或行运另办。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。接回 T168、T351–T355、T365、T368、T385，保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 13c70cfa159d1a774bd3069a29832fc506816e43。
+
+## 2026-12-30　GFTA 盘内结构　兼任与力量
+
+沿排盘、行运与力量判断，分辨同一干或星兼任几职后，第二条依据究竟改变了起点、人选、某项力量还是当期作用。
+
+两造同为寅月壬日，都见戊庚。一造戊助庚而妨甲，另一造却取庚化煞。塔吉卡两条选法在照应相等、兼职者较弱时可以选出不同年主。另有印度时力条文让同星兼领日项与第一行星时的时项。 四个寅月各有别情。年主对比和同日换时是依文设问。多罗修斯的增力看巡行点归谁，托勒密车驾条看星体自己在哪里。两条不能互相代填位置。
+
+先标出谁的位置和哪一段时间，再问第二条依据改变了什么。明说增力的要注明谁在哪一项上得力。只改变起点或人选的保留这一步。同名而未说明增减的，不自行计数加力。
+
+[《三命通会》](<https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B705>)核藏透、重见和时上助制，[任注](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)四造区分同干、同五行和实取。[《歌集》](<https://unifiedastrology.wordpress.com/sources/hellenistic-sources/carmen-astrologicum-book-3/>)射手首界与《四书》[取度](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=68>)、[车驾](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=37>)、[时限](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=119>)分读。再核[两宫头同座](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)、[塔吉卡年主两说](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500936.html>)和[印度年、月、日、时的时力](<https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf#page=38>)。
+
+同一干或星能不能合并，要看下一步拿它做什么。问“有无甲”可以合答，问“甲从哪里得到帮助”要分柱。问“谁当值”可以只列一星，问“换时后它还剩下哪项依据”就要保留两条来路。能从中间层还原这些区别，才算把整句话译全。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。接回 T183、T351、T352、T386、T41、T73。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 ecc9f0bde41404a03cc1c1b5b3fb1c1c5bd14c29。

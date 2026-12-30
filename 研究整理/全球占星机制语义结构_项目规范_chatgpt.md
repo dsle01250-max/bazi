@@ -320,6 +320,36 @@ Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68
 
 本节回到第 3、4 条线索。四柱本身即原盘。十二支和十二座各按本方资料排列，未逐位配对。实际例文、按表试查及待核解释分开，不推定同源或度日等值。文中的强弱均指原书如何判断。
 
+### 兼任与力量　同一干或星出现两次，第二次改变了什么
+
+先标出谁的位置和哪一段时间，再问第二条依据改变了什么。明说增力的要注明谁在哪一项上得力。只改变起点或人选的保留这一步。同名而未说明增减的，不自行计数加力。
+
+把各家的话译成一句可以回查的话。谁，凭哪两条依据，在什么位置或时段，改变了谁的哪一项判断？先确认两处说的是不是同一个对象，再看后文究竟拿第二条依据做了什么。一条规则也可能同时改变分工和力量。
+
+前两条问的是同一柱里外相应，还是隔柱重见。第三条进一步问谁有力作用于谁。把时柱只译成第四个时间标记，会遗漏它在这里承担的力量判断。
+
+第三、四造同为寅月壬日，都见戊、庚。第三造戊助庚，庚申妨甲。第四造反取庚，戊又能生庚。戊生庚这一步可以保留，庚得到帮助对全局有什么作用却要回看本造取谁。两造并非只换一字的实验。
+
+两条都明说增力，所需条件却不同。只给出“木星是此座、此界之主”，可以读懂《歌集》这一段，仍答不出《四书》车驾一条。还缺木星本身在哪里。
+
+由此可以回查前面的四柱。年甲和时甲在问“盘中有无甲”时可以合答有。再问“甲在年上还是时上”就须答两处。这里比较的是保留位置的必要性，未把宫头配给年柱或时柱。
+
+按原文设问，只有甲星、乙星并列在前，对年升点的照应相等。甲星兼任两职，乙星只占一职。甲、乙只是候选代号。先把乙星设为较强，再分别改成等强和甲星较强。
+
+按《年占宝鉴》5.8 所引 Yādava 7.4，三种情况均取甲。按同节所引《Tājikakaustubha》，依次取乙、甲、甲。两条选法第一次分开，后两次虽选同一人，读法仍不同。
+
+这三行是按两条引文作的比较，没有虚构一张实盘。例中即使甲获选，乙原先较强的判断也没有被抹去。5.10 另查年主在本命与年盘中的位置、力量和交往。选任可以先用力量，任后仍会再查。
+
+把印度两组常被译成“年主”的话分开读。塔吉卡问谁统摄这一年。《Bṛhat Parāśara Horā Śāstra》英译本的时力一节问年、月、日、时的力量各给哪颗星。前者要选任，后者要逐项分配。
+
+日出后的第一行星时，由值日星兼领日项和时项。换到第二时，日项仍在，时项换人。
+
+四柱与这四项可以对读到哪一步？双方都须保留年、月、日、时的出处。四柱接着看各柱的干支怎样互相作用。此处接着问各时力归哪颗星。仅从四个时间名称，推不出日干就是值日星、时干就是行星时主，或两边采用同一套递推。
+
+原文明确增加的，写清增加的是星体的力量、某一分项，还是某段中的作用。原文只改起点或人选的，就止于该步。两处同名而没有比较增减的，记作未说明。这时不填零，也不写翻倍。
+
+同一干或星能不能合并，要看下一步拿它做什么。问“有无甲”可以合答，问“甲从哪里得到帮助”要分柱。问“谁当值”可以只列一星，问“换时后它还剩下哪项依据”就要保留两条来路。能从中间层还原这些区别，才算把整句话译全。
+
 ### 既有用途分类与应用旁证
 
 原局或本命问主次与配合。年度与分期问哪件事在何时由谁承担。问事要辨发起方、所求方和中间经手人。择时从要做的事出发，查看候选时刻能否提供相应条件。四类用途会重复使用相同资料，最终需要的答案各有不同。
@@ -743,11 +773,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-把界、巡行、藏干和司令放回整盘。逐一对读十二支的藏干与分野，再比两套十二座界表。分开记录位置、当值者和作用在交界后各自怎样改变。
+沿排盘、行运与力量判断，分辨同一干或星兼任几职后，第二条依据究竟改变了起点、人选、某项力量还是当期作用。
 
-下一步　以同一干或星兼有几项职责为题，对读月令、透干与取用，座主、界主与时主。
+下一步　沿同一盘追问谁得力、谁能用这份力量、谁实际受到影响。
 
-优先检查职务重合时作用是否随之增加，分清原文明确增力、只改分工与材料未说明三类。继续以排盘、行运和力量判断为主，暂缓细节算法、具体断事与传播推断。
+优先整读原局、大运和较短时段。比较帮助主管、帮助主管所管的一方、解除牵制三种情况，查清换运时哪一层改变。保留各家不同安排，暂缓细节算法、具体断事与传播推断。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
