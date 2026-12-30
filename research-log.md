@@ -2309,3 +2309,15 @@ Rao 表 2、39 同用二十七宿，逐宿轮九主或合段归八主。图 23 �
 [《天文训》](<https://zh.wikisource.org/zh/%E6%B7%AE%E5%8D%97%E5%AD%90/%E5%A4%A9%E6%96%87%E8%A8%93>)核五星与干组。[托勒密卷一](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=27>)核日月半圈、三角与两套界。[《三命通会》卷三](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%B8%89>)和[卷五](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%94>)核禄位、取官和混杂，[《命理探源》](<https://book.taiyi.me/%E5%91%BD/%E5%91%BD%E7%90%86%E6%8E%A2%E6%BA%90>)核同一壬寅月两向排运。[Rao 分盘](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=70>)与[子期例 67](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=250>)分别核落座和顺逆。
 
 修订第 1 条的证据范围。原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 2b7ba68ba016a0e8a9c89d1023a8092c62faa99c。
+
+## 2026-12-30　GFTA 盘内结构　整盘总表
+
+十九条线索汇入整盘总表。四柱分月令和岁运，希腊分巡行和多处起推，另列法达、印度达沙、塔吉卡和欧洲年推运。八行可从本方原盘读到交接与评力。
+
+同一甲戌运前后，韦千里改干支轻重。塔吉卡三时评力可在同一期主下分前后。太阳法达内金星换水星，太阳仍在。利利双鱼转白羊才由木星交给火星。
+
+分开问原来有什么，本期改动什么，谁对谁的作用因此改变。力量可先选起点、方法或主管，也可在任职之后重查。到下一段，逐项说明沿用什么、重取什么。 任注同名的时柱与流年戊辰分列。Rao 两个土星小期不推为连续。《年占宝鉴》7.7 的三时条件未填入 7.9 金星首尾例。八行各有依据，不合成一张假想盘。
+
+[《渊海子平》](<https://zh.wikisource.org/wiki/%E6%B7%B5%E6%B5%B7%E5%AD%90%E5%B9%B3>)核酉支与白露，[任注](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)核丙运戊辰年。[托勒密卷四](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=118>)核五处各自起推。[韦氏](<https://luckclub.cn/bazi/003/013/>)核甲戌运轻重。[《年占宝鉴》梵文](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501018.html>)与[第 7.7 节译文](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500971.html>)对读三时强弱和前后两段。[利利第 168 章](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-168/>)核同一年内的两任。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 cc65220cfdf86ee6a5b39c6294ae0f2764ab4489。
