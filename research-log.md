@@ -2391,3 +2391,17 @@ Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68
 回到整盘，可以双向复核。顺读从原盘找根据，经过运、年、月找新增条件，最后只改有依据的那一项判断。倒读从“减弱”“暂不用”或“恢复”追问，哪一层改变了什么，过去的根据还在不在。说不出这一点，就还不能把两家的结论互译。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 1cfeaa691d4e7fa0d19d2fc4b1a8af028730028d。
+
+## 2026-12-31　GFTA 盘内结构　整盘双向总图
+
+整盘双向总图第一版已经合拢。六家分七行，顺读原盘、取用、分期与评力，倒读结论所需的证据。十九条原问可按位置、取人、分期、评力和交接查阅。
+
+任注与袁氏两例前六运同为癸卯、甲辰、乙巳、丙午、丁未、戊申。第四步虽同，任造原局四干未见丙，袁造时干已有丙。《年占宝鉴》7.3 一法用照力排星，另一法按宫位分期，再看宫主力量。 两造跨书对齐只比较列出的运序，袁例的交运时刻与任造的取用结论都不得移用。7.11 末句的引文与释文分歧保留。六家指所取材料。算法同构、传播方向和设计动机仍待独立证据。
+
+同一类问题排在同一列。每行保留本方顺序。先看前一步交出位置、成员、时段还是强弱依据，再查后一步实际拿它做什么。两边接得上的部分可以互译，需要不同依据的地方各自说明。
+
+[任注壬辰造](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)与[袁氏立春后戌时例](<https://book.taiyi.me/%E5%91%BD/%E5%91%BD%E7%90%86%E6%8E%A2%E6%BA%90>)对齐六步运序，保留两处丙的不同来处。[多罗修斯](<https://unifiedastrology.wordpress.com/sources/hellenistic-sources/carmen-astrologicum-book-3/>)、[法达](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)、[例 53](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=229>)与[利利第 29 年](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-185/>)分别倒查同管、参管、小期与两盘。另对读[塔吉卡同节两种分期](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500967.html>)、[梵文第七章](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501018.html>)和[7.11 译注一](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500991.html>)，保留引文与释文的不同读法。
+
+第一版在排盘、分期和力量判断三个范围内合拢。十九条线索是问题入口，二十个既有专题下的一百零五条路径保留原有证据。数量表示可查范围，不表示各条已经证明等价。
+
+整盘总图前置双向对读，原位更新图谱、规范和两处摘要。保留 T01–T470，独立数学轨未推进。前驱 262ad9d70ace9517466bd1d6df2bf9a5a9ff1056。
