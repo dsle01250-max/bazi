@@ -14,7 +14,7 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 ### 当前主线　跨文明整盘语义结构
 
-2026 年 12 月 30 日修订。本阶段的“用途”指一项结果交给盘内哪一步使用。默认从排盘、大运与分期、力量判断及三者的联系推进。保留旧事例作旁证，暂停按具体事项展开，暂停吉凶判断、细节算法与历史溯源。 研究先完成盘内结构。排盘交出对象、位置、归属和关系。行运交出哪段时间加入什么、指定谁或改查哪一层。力量判断分原局与当期，最后说明谁能起什么作用、凭什么、何时有效。四柱直接成盘。 专题 42 暂停。
+2026 年 12 月 31 日修订。本阶段的“用途”指一项结果交给盘内哪一步使用。默认从排盘、大运与分期、力量判断及三者的联系推进。保留旧事例作旁证，暂停按具体事项展开，暂停吉凶判断、细节算法与历史溯源。 研究先完成盘内结构。排盘交出对象、位置、归属和关系。行运交出哪段时间加入什么、指定谁或改查哪一层。力量判断分原局与当期，最后说明谁能起什么作用、凭什么、何时有效。四柱直接成盘。 专题 42 暂停。
 
 [跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)
 
@@ -379,6 +379,32 @@ Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68
 戊申造说子水和暗会，所列四支、申运与戊辰年均无明子。月推第 78 至 81 段涉及译者校改，不能把两组条文视为原本已经完全对称。各家仅就所引方法比较。
 
 跨体系可以共用的提问是，原有的哪一项作用在何时因谁而变。各家改写的地方包括按原方向加强、依据原盘转为增或减、分别判断施力与受益、另取主管自身的落点，以及再等一个短期条件。每一项都有可以回到本方原句的依据。
+
+### 时间层的继承　换了运、年或月，原来的关系还算不算
+
+排盘保留每一项的出处，行运标明本期新增的条件，评力时把期限写在具体作用旁边。查过而无照、查见离相和作者未写分开处理。用本方材料复核哪一项沿用、何时减力或暂停，不能从没有重现推断全部失效。
+
+翻译时可问“哪一项原有根据，借本段哪项条件，改变了谁的什么作用，换段后还剩什么”。徐注留下的是原盘的两支，利利讨论的是旧作用尚有几分。把两者都译成“原局继续有效”就丢掉了差别。
+
+丁丑、丁未、丁酉、丁未一造，乙巳运借巳会齐酉丑，换甲辰不能沿借前巳，至癸卯另读卯与未。利利可追问旧方向还有几分。《年占宝鉴》木星期全无照则依本命，明见离相本年不取，另条只论期力是否稍减。
+
+乙巳到甲辰，能撤去的是借上一运才成立的那条理由。甲辰到癸卯，能补入的是原注另说的卯与未。两个交接处都无须重排四柱。
+
+同一个“五年”，既不能代替合看整步运，也不能让本来未成立的关系先算五年。把范围写在具体作用旁边，两个问题就能并存。
+
+第 167 章给出可能性，第 185 章一处回顾交接，一处只提可能。旧作用能不能持续、今年能否显明、作者有多大把握，三件事分别记录。
+
+查阅的时间和根据的来源可以不同。两组都能查到“月位”，但一个从本命推来，一个从年转推来。若只设一个“本月力量”，两者将无法分辨。
+
+把“没有入相”当成一种情况，至少会混淆无照、已离相、有照而超限。写明判断对象后，才知道原文是在让人回查、暂不采用，还是衡量程度。
+
+重现可以指间距相同、仍在同一分区，或一组关系再次具备。最后一例说重现时可怎样取用，单凭这段不能推出缺任一项就全盘失效。
+
+同样一个“逆行”，在瓦伦斯这一段改变进程，在《果灯论》这一颂参与判断期主的发挥。两句可共用行星状态的记录，不能共用判断结论。
+
+甲辰有运序和合评，没有逐项解释，撤去前巳是依徐注限期的推读。利利相邻年份按日期定位。瓦伦斯的日月间距法为所引一说。各例只保留本条允许的判断。
+
+回到整盘，可以双向复核。顺读从原盘找根据，经过运、年、月找新增条件，最后只改有依据的那一项判断。倒读从“减弱”“暂不用”或“恢复”追问，哪一层改变了什么，过去的根据还在不在。说不出这一点，就还不能把两家的结论互译。
 
 ### 既有用途分类与应用旁证
 
@@ -803,11 +829,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-沿原盘、大运和短期分段追查力量的去向。分开辨认谁得力、谁的作用改变、受方能否用上，以及这种变化何时成立。
+换运、换年或换月时，分开记录原盘留下的根据、本期才补入的条件、具体作用能延续多久。先看同一四柱的五步运，再对读利利的相邻两年和《本命年转》同名月位的不同来处。
 
-下一步　回到整盘，查上层已有的作用在短期中没有重现时，各家怎样处理。
+下一步　把排盘、大运和力量判断收在一张可以双向回查的整盘总图里。
 
-分别寻找沿用原局、暂时停用、必须再次满足条件的明文。用同一原局跨相邻时段对读，辨明没有重现、明确受阻、材料未写三种情况。继续暂缓细节算法、具体断事与传播推断。
+从年、月、日、时四柱出发，按同样的问题检查各家如何定位置、辨成员、取主管、分时段和评作用。由结论倒推所需条件，标明哪些工作分开、合并或无对应。继续暂缓细节算法、具体断事与传播推断。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 

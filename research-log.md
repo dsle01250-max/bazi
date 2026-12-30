@@ -2377,3 +2377,17 @@ Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68
 跨体系可以共用的提问是，原有的哪一项作用在何时因谁而变。各家改写的地方包括按原方向加强、依据原盘转为增或减、分别判断施力与受益、另取主管自身的落点，以及再等一个短期条件。每一项都有可以回到本方原句的依据。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。接回多层行运、整盘评力、年位与三合及兼任与力量。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 102aa19f628b2ff23595dd89f3ca4df7979189a2。
+
+## 2026-12-31　GFTA 盘内结构　时间层的继承
+
+换运、换年或换月时，分开记录原盘留下的根据、本期才补入的条件、具体作用能延续多久。先看同一四柱的五步运，再对读利利的相邻两年和《本命年转》同名月位的不同来处。
+
+丁丑、丁未、丁酉、丁未一造，乙巳运借巳会齐酉丑，换甲辰不能沿借前巳，至癸卯另读卯与未。利利可追问旧方向还有几分。《年占宝鉴》木星期全无照则依本命，明见离相本年不取，另条只论期力是否稍减。 甲辰有运序和合评，没有逐项解释，撤去前巳是依徐注限期的推读。利利相邻年份按日期定位。瓦伦斯的日月间距法为所引一说。各例只保留本条允许的判断。
+
+排盘保留每一项的出处，行运标明本期新增的条件，评力时把期限写在具体作用旁边。查过而无照、查见离相和作者未写分开处理。用本方材料复核哪一项沿用、何时减力或暂停，不能从没有重现推断全部失效。
+
+[《子平真诠》正文](<https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_%E5%AD%90%E5%B9%B3%E7%9C%9F%E8%A9%AE.pdf#page=61>)、[徐注同盘五运](<https://getziwei.com/library/ziping-zhenquan/27>)与[合看十年](<https://getziwei.com/library/ziping-zhenquan/24>)分读。[利利第 167 章](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-167/>)与[第 185 章](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-185/>)分规则和实读。[《本命年转》](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)卷九第 5 章按月位来处分辨久暂。[塔吉卡木星期](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500938.html>)与[另论期力](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500971.html>)分读。[瓦伦斯卷四](<https://classicalastrologer.com/wp-content/uploads/2012/12/vettius-valens-entire1.pdf#page=82>)和[《果灯论》20.37](<https://www.siva.sh/phaladeepika/20/37>)对读逆行所改的是进程还是力量。
+
+回到整盘，可以双向复核。顺读从原盘找根据，经过运、年、月找新增条件，最后只改有依据的那一项判断。倒读从“减弱”“暂不用”或“恢复”追问，哪一层改变了什么，过去的根据还在不在。说不出这一点，就还不能把两家的结论互译。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 1cfeaa691d4e7fa0d19d2fc4b1a8af028730028d。
