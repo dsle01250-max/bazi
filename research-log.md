@@ -2297,3 +2297,15 @@ Rao 表 2、39 同用二十七宿，逐宿轮九主或合段归八主。图 23 �
 [Rao 表 2](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=23>)与[表 39](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=238>)对完二十七宿。例 58 与例 60 按大期、子期分列。[袁氏](<https://book.taiyi.me/%E5%91%BD/%E5%91%BD%E7%90%86%E6%8E%A2%E6%BA%90>)核甲子时顺逆，[韦氏](<https://luckclub.cn/bazi/003/013/>)核甲戌前后。[瓦伦斯卷四](<https://www.csus.edu/indiv/r/rileymt/vettius%20valens%20entire.pdf#page=91>)核天秤月亮由单度取火星五年。[阿布·马沙尔](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)卷九核三种日推，卷四核交点独管。[《年占宝鉴》梵文](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501018.html>)对照 7.9–7.11，金星首尾不变，太阳日数留异读。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 576db5a411ebf9e966461018547e6954dbd43219。
+
+## 2026-12-30　GFTA 盘内结构　五星与阴阳
+
+第 1、2、14、18 条合看五星与五行、日月与阴阳、昼夜派别与分盘奇偶。核对一星两座、十干取禄、日主所见、运序和评力。
+
+《淮南子》同篇列五星、五行与五对天干。托勒密每星的两座按奇偶重排，两行沿用日月半圈的次序，三行反过来。袁氏同为丁年壬寅月，顺逆使首运不同。Rao 例 67 计都在巨蟹的变例仍从金牛起，第二位才由白羊换双子。
+
+先问成对的是哪两项，再问条件取自谁、选出的是什么、从哪一步开始改变结果。能按星归类，仍须另查实际位置。能从强弱选出一方，还要问该方亲自当值，还是由其主管所在处起排。 中国五星配五行有明文，十干取禄却只落八支。十二座 13°30′ 为项目试查，例 22 的 D2、D30 为同章对读。例 27、65、67 分属评力、大期、子期，不能合成一个命例。
+
+[《天文训》](<https://zh.wikisource.org/zh/%E6%B7%AE%E5%8D%97%E5%AD%90/%E5%A4%A9%E6%96%87%E8%A8%93>)核五星与干组。[托勒密卷一](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=27>)核日月半圈、三角与两套界。[《三命通会》卷三](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%B8%89>)和[卷五](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%94>)核禄位、取官和混杂，[《命理探源》](<https://book.taiyi.me/%E5%91%BD/%E5%91%BD%E7%90%86%E6%8E%A2%E6%BA%90>)核同一壬寅月两向排运。[Rao 分盘](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=70>)与[子期例 67](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=250>)分别核落座和顺逆。
+
+修订第 1 条的证据范围。原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 2b7ba68ba016a0e8a9c89d1023a8092c62faa99c。
