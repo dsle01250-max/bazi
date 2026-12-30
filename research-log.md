@@ -2321,3 +2321,17 @@ Rao 表 2、39 同用二十七宿，逐宿轮九主或合段归八主。图 23 �
 [《渊海子平》](<https://zh.wikisource.org/wiki/%E6%B7%B5%E6%B5%B7%E5%AD%90%E5%B9%B3>)核酉支与白露，[任注](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)核丙运戊辰年。[托勒密卷四](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=118>)核五处各自起推。[韦氏](<https://luckclub.cn/bazi/003/013/>)核甲戌运轻重。[《年占宝鉴》梵文](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501018.html>)与[第 7.7 节译文](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500971.html>)对读三时强弱和前后两段。[利利第 168 章](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-168/>)核同一年内的两任。
 
 原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 cc65220cfdf86ee6a5b39c6294ae0f2764ab4489。
+
+## 2026-12-30　GFTA 盘内结构　另例复核
+
+另取六组材料中的八个例子，再把结果逐行带回原总表。分别查短期起点、实际接手者和可以沿用的力量依据。原总表八行保留，便于对读。
+
+Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68 的水星两段都擢升，相对当期上升的位置却变了。任注甲申运仍是同一步，申起作用时庚辛由无根转为通根。
+
+把顺序和实际时段分开。短期先查从哪里起，再查这一层由谁负责。强弱要注明用在哪一步，换参照时只沿用依据仍成立的判断。 瓦伦斯的四层同时保留。塔吉卡三例分别示算。首月两图为译者说明。把未入选、本轮零年、任内无作用、资料未给和本段无此步骤分开。
+
+[任注](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)核甲申运与另一造己巳年。[瓦伦斯卷四](<https://classicalastrologer.com/wp-content/uploads/2012/12/vettius-valens-entire1.pdf#page=76>)核四层任期。[阿布·马沙尔卷九](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)与 Dykes 两幅示意图分列。[Rao 例 71](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=258>)查首轮零年，[例 68](<https://www.vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=252>)查换参照。[《年占宝鉴》7.3](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500967.html>)查各层重新入选，另对读 7.7。[利利第 185 章](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-185/>)核同年的两盘分职。
+
+原表里有实际接替、上层继续而下层改换，也有单纯叠加新条件。托勒密一行只给取法，Rao 例 53 只给两次观察。两行都能保留，但不能补出材料未给的交接。
+
+原位更新整盘总图、图谱、规范和两处接续摘要。保留 T01–T470、十九条线索、二十问与一百零五条路径。未改独立数学轨。前驱 9f7abea53c2c5c69ad52d62282471682a55cc695。

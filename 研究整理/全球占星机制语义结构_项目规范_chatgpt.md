@@ -270,6 +270,30 @@ D2 和 D24 的木星都在巨蟹。六盘中只用前者，十六盘中两者都
 
 任注同名的时柱与流年戊辰分列。Rao 两个土星小期不推为连续。《年占宝鉴》7.7 的三时条件未填入 7.9 金星首尾例。八行各有依据，不合成一张假想盘。
 
+### 另例复核　换了哪一层，哪些判断还成立
+
+把顺序和实际时段分开。短期先查从哪里起，再查这一层由谁负责。强弱要注明用在哪一步，换参照时只沿用依据仍成立的判断。
+
+Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68 的水星两段都擢升，相对当期上升的位置却变了。任注甲申运仍是同一步，申起作用时庚辛由无根转为通根。
+
+可以把“主管”译成一句完整的话。谁依据哪一张盘，在何种时间层次，对哪一段或哪一个位置负责。若原法只写两者的作用，就直接写谁怎样改变了谁。
+
+可通译的是“这一层用什么确定当前作用者”。实现办法至少有从上层当前位继续分、换本层盘重取、把另一时间序列并入，以及保留多路再合看。只有先分清来源，才知道哪些对象能上下相接。
+
+判断缺项时先查原文有没有这一道工作，再问是否给了答案。明说不入选、列为零时长或任内无作用，都有各自的证据。
+
+排盘　先写清原盘与当前参照。位置、所掌和强弱判断都要带上各自依据。Rao 例 68 的水星没有移动。利利的天蝎和金牛分别属于两张盘。
+
+大运与短期　分别记次序、实占时段和交接层次。换层还要说明起点是接上层、另取，还是多路并看。Rao 例 71 跨过零年。瓦伦斯四层在同一时点并存。
+
+力量判断　先说强弱参与哪一步。它可以选起点、定先后、影响段长，也可以改变在任时的作用。换参照时重查依赖该参照的判断。甲申运通根要见申。塔吉卡 7.3 照力参与排期，7.7 另论任内表现。
+
+原表里有实际接替、上层继续而下层改换，也有单纯叠加新条件。托勒密一行只给取法，Rao 例 53 只给两次观察。两行都能保留，但不能补出材料未给的交接。
+
+可沿用一项判断的条件，是支撑它的盘、位置、关系与时段仍然适用。把原先的依据逐项保留下来，就能看出同一张原盘怎样在不同阶段产生不同判断。
+
+这是对用法的比较。四柱直接以年月日时为原盘。本文不增排另一张盘，不求统一强弱分值，也不推断历史同源。
+
 ### 既有用途分类与应用旁证
 
 原局或本命问主次与配合。年度与分期问哪件事在何时由谁承担。问事要辨发起方、所求方和中间经手人。择时从要做的事出发，查看候选时刻能否提供相应条件。四类用途会重复使用相同资料，最终需要的答案各有不同。
@@ -693,11 +717,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-十九条线索汇入整盘总表。四柱分月令和岁运，希腊分巡行和多处起推，另列法达、印度达沙、塔吉卡和欧洲年推运。八行可从本方原盘读到交接与评力。
+另取六组材料中的八个例子，再把结果逐行带回原总表。分别查短期起点、实际接手者和可以沿用的力量依据。原总表八行保留，便于对读。
 
-下一步　用总表以外的本方原例复读整盘，优先核对短期从哪里另起、何时重取主管、哪一项力量判断可沿用。
+下一步　把界与藏干、巡行与司令放回整盘，比较同一位置如何给出成员、当值者和实际作用。
 
-整体框架已合表。按实际例证检验能否从原盘读到当期，资料不足和本法无此步骤分开。四柱直接作为原盘，暂缓细节算法、具体断事与传播推断。
+用“保留什么、改写什么、缺哪一步”对读排盘、行运和评力，优先查同一对象在不同层次的用法。暂缓细节算法、具体断事与传播推断。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
