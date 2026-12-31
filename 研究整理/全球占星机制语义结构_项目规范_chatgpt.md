@@ -18,11 +18,11 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 [跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)
 
-### 体系架构　从原盘到当期，各家怎样组织同一套工作
+### 体系架构　原盘如何分工，时间和力量从哪里接入
 
-先各自重建完整方法，再逐项对照。按基础构成、坐标、原盘、内部组织、多层盘面、关系、时间、力量、整体运行记录。九项是对照问题，各书顺序可异，也可用同一结构承担多项工作。
+先各自重建完整方法，再用九个问题对照基础构成、坐标、原盘、内部组织、多层盘面、关系、时间、力量和整体运行。九项没有固定先后。先按所读文本还原盘面，再说明各位置在不同工作中承担的职责。
 
-以整套方法为比较单位。每次推进须说明它改变了哪一项整体认识，例如一项工作换了载体、被拆开，或移到了另一层。若只核清一种条件、一个例外或一条交接，留在复核材料中。
+以整套方法为单位。每次推进说明某项资料在哪里被复用，哪些工作被合并、分开或移到其他层。结论若只涉及局部条件，放入复核材料。文献未说明的联系留空，暂停逐例断事、公式推导和传播推论。
 
 ### 本命层与年度层分开比较
 
@@ -42,9 +42,19 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 各列只代表所引文本。欧麦尔的卷次依据译者重编说明，波斯文写本只按已核范围列证。术语的近似、结构的相似、算法的一致和历史传播分别取证。保留原始猜想与空白。
 
-先看“体系架构”的本命对照，按列读一家的组织，再按行比较同一项工作。接着单看年度方法，最后读结构改写和证据缺口。旧总图的七行是技术样本，供回查。
+先看“分工总览”，再按“中国三书”和“印度与希腊”的九行逐列回读。需要查年度和波斯材料时转入对应表。旧技法留在原位供复核。
 
-接续研究先在同一传统内比较不同整书的功能安排，再检查哪些结论具有跨传统的适用范围。
+### 同一传统内怎样分工
+
+四柱本身成盘。《渊海子平》等所选篇章按年、月、日、时列位。若另一文本列法有异，按原文分别记录哪些位置称为四柱，哪些另作参照。年在所列四位之外仍能承担工作，日为主也不必兼作起运依据。
+
+年为本、日为主、生月为运源可以并存。不同读法可用指定位置、强弱比较或考察范围选择起点。从一处起推、由谁主管、回查谁的处境，需要分别说明。
+
+检验一项改写时，先说明哪一步的结果会改变。名称互换而推排依据相同，先记作称谓差异。若换了起点会改变后续时序，或一处可兼管原由两处承担的工作，才记录相应的组织变化。
+
+只归纳所见文本。今本的四柱列法不外推到唐代。Rao 的月宿常法与变式分列，瓦伦斯的兼管条件不代入托勒密。复用同一书不增加独立证据。各组的功能相近不证明算法或历史来源相同。
+
+[分工总览和七列整盘对照](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)
 
 ### 前期技法与例证　按需复核
 
@@ -917,11 +927,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-主线已改为跨文明的整体架构比较。先把一部书或一种明确的整套读法从排盘读到当期，再把承担同一范围工作的版本并列。年法另列，单项技术和命例回到原书作证。
+同一传统内部也会重排职责。先并读《李虚中命书》今本、《渊海子平》和《三命通会》，再并读印度两种本命安排与希腊两部著作。按原盘列位、关系参照、起期依据、当期分工和评力用途逐项比较。
 
-下一步　在同一传统内并读两套完整本命方法，检验哪些差异来自派别，哪些差异能够跨传统重现。
+下一步　把本命、长时段和年度合在一张表上，比较各家每到一层沿用什么、增加什么、重新确定什么。
 
-先从中国四柱的年本与日主、印度本命体系的不同整书安排着手。按九项对照重建各自的整体组织，明确同一功能是否移位、合并或另有承担者。原书未连通的部分留空。暂停单条岁运、局部强弱、逐例反证、具体断事和公式推导。
+先看四柱、希腊、印度和利利各自从原盘进入当期的全程。再用阿布·马沙尔和塔吉卡整套年法，检查哪些年度工作已有本命依据，哪些须重立盘面。各家没有单列的层次保留空白，不把不同书拼成一个传统。暂停局部算法、单项岁运和具体断事。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
