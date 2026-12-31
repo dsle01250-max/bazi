@@ -2453,3 +2453,61 @@ Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68
 [〔11〕《本命年转》卷三第一章　图 65](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)　同译本第 288 至 293 页。第 15、16 段说明同管，第 19 至 45 段列例，第 47 至 50 段回顾。参译注 20、30、36。
 
 保留六例反证、双向总图、十九条线索、二十问和一百零五条路径。规范、图谱与活动摘要原位更新。T01–T470 与独立数学轨保持。前序 462c6ffdc50ddb914ad1255beadac13698493ded。
+
+## 2027-01-01　GFTA 跨文明整体架构　本命与年度分层对照
+
+主线已改为跨文明的整体架构比较。先把一部书或一种明确的整套读法从排盘读到当期，再把承担同一范围工作的版本并列。年法另列，单项技术和命例回到原书作证。
+
+先各自重建完整方法，再逐项对照。按基础构成、坐标、原盘、内部组织、多层盘面、关系、时间、力量、整体运行记录。九项是对照问题，各书顺序可异，也可用同一结构承担多项工作。
+
+以整套方法为比较单位。每次推进须说明它改变了哪一项整体认识，例如一项工作换了载体、被拆开，或移到了另一层。若只核清一种条件、一个例外或一条交接，留在复核材料中。
+
+同一原盘可以承载多路时间。瓦伦斯与托勒密都用多个起点，取用范围有别。四柱可直接加入运岁，Rao 分开同刻分盘和分期，利利把本命、年推和回归分开再合读。
+
+各列只代表所引文本。欧麦尔的卷次依据译者重编说明，波斯文写本只按已核范围列证。术语的近似、结构的相似、算法的一致和历史传播分别取证。保留原始猜想与空白。
+
+同一传统的两部书已显示出组织差异。瓦伦斯与托勒密都允许从本命中的不同位置建立时间联系。前者在所引段落中按考察范围选点，后者明确讨论几处同时运行的必要性。是否承认多个起点与是否要求同时使用，必须分开记录。
+
+从结构上看，时间至少有三种进入方式。可以添加有时限的成员，可以从原盘中选择当期要读的对象，也可以另取时刻组织一张新图。同一方法可能合用几种。时段怎样排出、时段到了要看什么、凭什么判断力量，三问须各自有答案。
+
+原有六家七种读法、十九条线索、二十问和一百零五条路径继续供查证。界、藏干、司令、分盘、法达等分别放回所属体系。前次拟查的岁运交叠转入旁证，暂不沿个别命例扩展。
+
+总图正文、规范 R5、技术图谱及活动摘要更新。保留原有材料、T01–T470 和独立数学轨。前序 e1012bb31513358d2759bf4ac7c78bfd0c2e6ce1。
+
+[〔1〕《三命通会》卷二](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%8C>)　〈论年月日时〉〈论大运〉〈论太岁〉〈总论岁运〉。看排柱、根基、生月与岁运分工。
+
+[〔2〕《三命通会》卷五](<https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%94>)　〈论古人立印食官财名义〉及〈论正官〉开头。日干参照、月令与四柱配合。
+
+[〔3〕瓦伦斯《选集》](<https://classicalastrologer.com/wp-content/uploads/2012/12/vettius-valens-entire1.pdf#page=71>)　Riley 英译，卷一论星与位置，卷四第 4、10 节。比较不同起点、长短时段、本命处境与过境。
+
+[〔4〕托勒密《四书》](<https://qhpastrology.co.uk/wp-content/uploads/2017/10/Ptolemy-Claudius-1940-Tetrabiblos-Robbins-Edition.pdf#page=118>)　Robbins 英译，卷三第 2 至 3 章，卷四第 10 章。上升和角点、同时取多处、总时限与年月日。
+
+[〔5〕P. V. R. Narasimha Rao《Vedic Astrology》](<https://vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=11>)　副题 An Integrated Approach。目录第 1 至 4 部，第 6、13、15 章与达沙总论。区分分盘、评力、分期、过境及年度法。
+
+[〔6〕Rao 同书第 16 章](<https://vedicastrologer.org/articles/vedic_astro_textbook.pdf#page=229>)　例 53、图 18，PDF 第 229 至 230 页。查分盘和多级达沙在同一段解释中怎样相接。
+
+[〔7〕利利《基督教占星术》卷三](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-102/>)　第 101、102 章，印页 519 至 524。立本命图后先查各星处境、强弱及彼此关系。链接从第 102 章回看前章。
+
+[〔8〕利利卷三的年法](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-172/>)　第 168、172、174 章。年推与本命对读，太阳回归另取时刻，过境回查本命位置。链接定位第 172 章。
+
+[〔9〕利利卷三合读例](<https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-185/>)　第 185 章后段，印页 783 至 785 等。以同年并读推运、回归及年推为证。
+
+[〔10〕阿布·马沙尔《本命年转》](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)　Dykes 英译，卷一第 1 章分卷总述及第 2 章起首，卷九第 4 章。年转、年位与原有位置的联系。
+
+[〔11〕《本命年转》英译本说明](<https://bendykes.com/product/pn4-on-the-revolutions-of-the-years-of-nativities/>)　出版方列明年推、分配、法达、过境与年月回归的收录范围。限于全书范围，具体联系据前条正文。
+
+[〔12〕巴拉巴德拉《年占宝鉴》8.15](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1501007.html>)　Gansten 英译，完整年盘文书的编排。对读入年、力量、年主、宫位、分期与月日图。
+
+[〔13〕《年占宝鉴》7.3](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500967.html>)　比较本节按星与按宫的分期。照力参与先后的范围限于相应方法。
+
+[〔14〕《年占宝鉴》7.7](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500971.html>)　查本命、入年与期至三时的力量，不将之等同于分期的先后。
+
+[〔15〕欧麦尔《本命三书》编译说明](<https://bendykes.com/wp-content/uploads/2016/08/PN2-intro.pdf#page=6>)　Dykes，Persian Nativities II 导言第 4 节，印页 xvi 至 xviii。分开作者、写作语言、卷次重编与三种时间安排。
+
+[〔16〕Wellcome 馆藏 MS Persian 474](<https://wellcomecollection.org/works/ua87equq>)　《伊斯坎达尔诞生书》馆藏说明。只用来确认写本对象、类型与馆藏身份。
+
+[〔17〕Esmaeilyfar 对诞生书盘图的研究](<https://dergipark.org.tr/tr/download/article-file/5872362#page=14>)　Art-Sanat 第 25 期，2026 年，图 6 附近及第 8 节。采用其对上升、十二宫和逐宫论述的描述。
+
+下一步　在同一传统内并读两套完整本命方法，检验哪些差异来自派别，哪些差异能够跨传统重现。
+
+先从中国四柱的年本与日主、印度本命体系的不同整书安排着手。按九项对照重建各自的整体组织，明确同一功能是否移位、合并或另有承担者。原书未连通的部分留空。暂停单条岁运、局部强弱、逐例反证、具体断事和公式推导。
