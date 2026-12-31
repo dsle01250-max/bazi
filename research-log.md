@@ -2419,3 +2419,37 @@ Rao 例 71 的射手排在摩羯后，首轮零年，天蝎实际接手。例 68
 本轮修订落在两项工作怎样衔接。读两条判断时，先核是否分属两说，再分辨哪一项资料被后一步取用、哪几路仍然同时有效、哪些话已经换到下一段。五项功能继续沿用。
 
 双向总图及原有十九条、二十问、一百零五条路径保留。六例作为整体框架复核写入同一总图及图谱，规范与活动摘要原位更新。T01–T470 和独立数学轨保持。前序 ef26e9ef50e7e2bf7408701e6f6766d508554c88。
+
+## 2026-12-31　GFTA 盘内结构　同处与取舍
+
+整盘总图补入同处与取舍。先分清几方共用的是一个职务、一项数值、一个位置还是一段时间。再由后文核验，谁获任，谁先到，谁还在，哪一项作用改变了。
+
+塔吉卡同度排期时强者先行，弱者还有后一期。金牛上升例水星交木星，月亮仍管原来两点。任注壬午、壬辰两造同列六运，后造辰酉合后酉仍助杀，癸丑运又明说合去子印。 《年占宝鉴》以梵本与英译对读。《本命年转》据 Dykes 英译，图 65 只核书中交接。四柱限任注相邻两造。保留异说与空白，未推算期长、共同算法、历史同源或现实应验。
+
+比较力量之前，先说明要决定的是一个职名、时段先后还是共同作用的偏重。追到后文仍然调用的对象，分别标明原职、时段及作用去向。换了一项，逐列查看其余各项。
+
+可回译的最短一句是“在这一段，哪几方因何共同参与，比较或相合后，下一句仍用谁做什么”。只写谁最强，无法把排期、合评和继续任职分别译回去。
+
+[〔1〕《年占宝鉴》5.8　选年主](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500936.html>)　Gansten 英译。分别读 Yādava、Tājikakaustubha 与 Vāmana，特别看照相等时。
+
+[〔2〕《年占宝鉴》梵本第五章](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501016.html>)　检索 tājikakaustubhe 及 dṛksāmye，前后分列有照、照同和力同。
+
+[〔3〕《年占宝鉴》5.10　其他原职](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500938.html>)　Gansten 英译。Tejaḥsiṃha 引文开头并列年主与另外三职。
+
+[〔4〕《年占宝鉴》7.1　排期先后](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500965.html>)　Gansten 英译。先看反驳后星无期的一段，再看 Hillāja 引文及月、日、水、金、土五项表。
+
+[〔5〕《年占宝鉴》梵本第七章](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501018.html>)　检索 nirbalasyānantaraṃ 及 sūryabudhaśukrasaurīṇāṃ。分辨 hīnāṃśa 和 pātyāṃśa。
+
+[〔6〕《年占宝鉴》6.1　同宫合评](<https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500951.html>)　Gansten 英译。混合、偏重、相当后比力，接读与宫主的友敌关系。
+
+[〔7〕《年占宝鉴》梵本第六章](<https://www.wisdomlib.org/hinduism/book/hayanaratna-by-balabhadra-sanskrit/d/doc1501017.html>)　检索 miśraphalaṃ、tulyatve 和 balābalavivekena。与英译属同一文本。
+
+[〔8〕阿布·马沙尔《本命年转》卷六第三章](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)　Dykes 英译第 436 至 437 页，第 4、5 段所引赫尔墨斯及译注 43 至 45。
+
+[〔9〕《本命年转》卷二第二十二章](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)　同译本第 264 至 265 页，第 1 至 5 段。月亮任年主，分段、空行及月亮作证。
+
+[〔10〕《滴天髓阐微》任注　壬午与壬辰两造](<https://zh.wikisource.org/zh-hant/%E6%BB%B4%E5%A4%A9%E9%AB%93%E9%97%A1%E5%BE%AE>)　检索“甲申戊寅”下壬午年、壬辰年两造，接读“合者有去有不去”与末尾癸丑运。
+
+[〔11〕《本命年转》卷三第一章　图 65](<https://www.scribd.com/document/808899203/Book-B-N-Dykes-Persian-Nativities-IV-2019-On-the-Revolutions-of-the-Years-of-Nativities>)　同译本第 288 至 293 页。第 15、16 段说明同管，第 19 至 45 段列例，第 47 至 50 段回顾。参译注 20、30、36。
+
+保留六例反证、双向总图、十九条线索、二十问和一百零五条路径。规范、图谱与活动摘要原位更新。T01–T470 与独立数学轨保持。前序 462c6ffdc50ddb914ad1255beadac13698493ded。
