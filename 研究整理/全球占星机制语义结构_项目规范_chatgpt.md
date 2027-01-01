@@ -12,13 +12,27 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 四柱直接作为一张明示的盘。年、月、日、时各保留所在列、干、支、支内成员和它们的关系。另记当下所问、时间推进和据此才成立的职责。研究八字无需另排一张行星盘，也不预设每个干支都代指一颗星。
 
-### 当前主线　先完成各传统的整体架构
+### 当前主线　由年月日时研究四柱、胎命身和十二宫
 
-2027 年 1 月 1 日修订。四柱直接成盘。本阶段的“用途”指每一项结果实际被谁使用。按原盘、运期和评力合读各家，记录主次与并用、时间与位置、受助与受制的区别。只做足以检验整体架构的排列。暂缓断事、权重公式和传承推论。
+2027 年 1 月 1 日修订。按出生资料、四柱及胎命身、十二位、运期和评力的次序研究。允许同一资料承担多项工作，也允许某一层不需要某个位置。先完成宏观架构，暂缓具体断事、权重和历史传承推论。
 
 [跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)
 
-### 体系架构　原盘强弱、当期职责与得助受制
+### 宏观架构　四柱如何展开十二位，胎命身如何参与成盘
+
+查明从年月日时到十二位的过程中，哪些资料直接保留，哪些被用来定起点、排列或选位，哪些还须另取。以八字为起点，对读斗数、星命和各地占星。区分十二支坐标、十二个有名目的宫、黄道十二座与占星十二宫。
+
+胎元先按胎月与四柱的参照关系研究。命宫先查如何立位、配干和看三方。身宫先查采用哪一种月、时及推进方向，继而找它在原局、运期或评力中被实际调用的例子。明确区分胎元、胎息、身宫、身主和日主。保留原称“胎宫”的材料，逐条辨义。
+
+同一未月酉时，农历五月换六月，节月法身宫仍在辰，斗数身宫从卯移辰。反过来，同为六月酉时且八字相同，农历初四与十五仍可把紫微安到两处。能排出位置和能复原全盘要分开验证。
+
+删去一项资料再复排。若位置不变，继续查配干、成员、起运、取主与强弱是否改变。若只见排法而未找到后续用法，注明缺的是哪一段原例。共同点按实际工作认定。
+
+四柱与三方四正分别记录。前者保留四个时间身份，后者从一个本宫取关系。轮流以四支为中心只是本项目的覆盖试验。胎命身用法的传承和普及程度待查，不据软件有列项推定古法统一，也不推断已无人会用。
+
+[从原盘核对月序、命身和行运](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)
+
+### 前期整盘研究　原盘强弱、当期职责与得助受制
 
 在一张表内比较四种从原盘进入当期的做法。读出某位有哪些成员、谁能实际参与、谁在当期有职责，再看它得到什么帮助或牵制。允许先分期再评力，也允许先比较再定主。
 
@@ -86,7 +100,7 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 先各自重建完整方法，再用九个问题对照基础构成、坐标、原盘、内部组织、多层盘面、关系、时间、力量和整体运行。九项没有固定先后。先按所读文本还原盘面，再说明各位置在不同工作中承担的职责。
 
-每次推进先交代比较对象、所处位置和时间，再说明谁能参与、谁承担职责、什么条件改变其作用。区别原文与控制例，核查月干、时干等依赖能否同时成立。同一名称和相同数量只作线索。保留异法及不能互译的部分。
+每次推进都从一张完整的盘出发。先分清历日、四柱、胎命身和十二位，再查每一项用什么资料、定了什么、下一步由谁使用。分列原典、当代排法和研究试验，取法与用法各自取证。不同派别保留异法。
 
 ### 本命层与年度层分开比较
 
@@ -106,7 +120,7 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 各列只代表所引文本。欧麦尔的卷次依据译者重编说明，波斯文写本只按已核范围列证。术语的近似、结构的相似、算法的一致和历史传播分别取证。保留原始猜想与空白。
 
-从“整盘对读”纵览四种做法，再看“力量总览”。读“生克与职责”，再在“四柱复排”里试换日干和时支。最后用“一位几主”区别按段查主、主兼并存和多人择一。前期行运、十二位及六十界诸表保留。
+先读整盘总图开篇的四个输入和胎命身，再读换月、同柱异日两组对照。回到原有十二位、行运及主兼表，逐项标出哪些信息仍须保留。六十甲子、六十界、三合与三分性用于复核，暂缓追踪局部算法。
 
 ### 同一传统内怎样分工
 
@@ -991,11 +1005,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-以原书对例分开原有强弱、当期主事和实际得助受制。把壬癸日未月的乙己同透复排到年月日时，再看希腊界主分权与塔吉卡选主能对应到哪一步。
+宏观架构主线改为从出生年月日时追到最终盘面。四柱直接成盘，把胎元、命宫、身宫一起放回排盘研究，检验四柱与十二宫如何衔接，再接大运和力量判断。
 
-下一步　验证四柱展开十二位以后，哪些职责还能从盘上读回来。
+下一步　先找胎元、命宫、身宫在成盘后各被哪一步实际使用。
 
-固定一张四柱，依次保留十二支位置、各位配干、主及实际所在，核对各家在起运、取主和评力时能沿用到哪一步。以补回年干或日干、另给实际度数或另起年盘为对照。先查资料是否足够，暂缓权重与断事。
+按各家原书或实盘，把三项逐一保留、撤去，比较安宫、取主、起运、运岁回读和评力所需的资料。优先找八字身宫参与后续判断的完整例子，与斗数身宫、星命身度分开。先补用途证据，再考虑细部算法。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
