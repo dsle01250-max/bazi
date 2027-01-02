@@ -22,6 +22,22 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 查明从年月日时到十二位的过程中，哪些资料直接保留，哪些被用来定起点、排列或选位，哪些还须另取。以八字为起点，对读斗数、星命和各地占星。区分十二支坐标、十二个有名目的宫、黄道十二座与占星十二宫。
 
+### L1-12　怎样读回原盘
+
+从年月日时到盘面，先记每项资料产生了什么，保留各笔的身份与位置。若还要求相对位置，再交代从哪里起、怎样数、用哪套宫名。读回时只回答资料够用的那一问。
+
+先写一句能核对的话　“用哪些资料，确定谁在哪个位置，接下来用这个位置做什么？”若还要读宫次，再补一句　“这次从谁所在的位置起，按哪种顺序，读谁的第几位？”每一问可以到不同地方为止。
+
+比较时把“资料从哪来”“哪一笔落在哪里”“这一问选谁作参照”分开。原列属于资料身份，支或座是位置，第一宫是相对读法的起点。相同名称在一句话里也可能承担两项工作。
+
+Rao 练习中，月亮始终在金牛。从巨蟹上升数，月亮在第十一宫。从月亮本身数，它在第一宫，同盘太阳、火星也随之改读。四柱中的年甲与时庚同落辰，按支重排后仍须各归原列。
+
+再遮去宫序　两法都把命放在亥，从命逆走一位都是戌。斗数把戌称为兄弟，星命却称为财帛。若只问第二位在哪，已知起点和方向就够。若还问这一位叫什么，须取本书的宫序。〔38、48〕
+
+四柱本身可以逐列读回。给胎、命、身时另注各自取法。主张还可展开成一整套有名称的十二宫，须另说明从哪一位起、按何序布名、各柱是保留原位还是另有分派。所引子平附宫段落还不足以唯一回答这些问题。〔83–85、89、116〕
+
+本轮能读回选定的原柱、落宫和相对宫次。只给成盘星位的例子不倒推生日，未列宫序的段落不移借他法。共同描述不证明各法算法相同或存在传承。
+
 ### L1-11　怎样比较一项工作的改写
 
 同一项资料可以承担几项工作，几项资料也能合成一个位置。比较两张盘时，依次查清用什么确定起点、怎样排宫、成员落在哪里。即使同名宫落在同一支，前两步也可能各有不同。
@@ -116,7 +132,7 @@ L1-02　｜　各家怎样使用输入　｜　首表已列　｜　五家已标
 
 L1-03　｜　十二位怎样建立　｜　五家已列　｜　子平取命宫一段未给全套宫序。瓦伦斯限所引例。
 
-L1-04　｜　阴阳与日月　｜　已有线索　｜　区分分类依据、可定位的天体和昼夜条件。
+L1-04　｜　阴阳与日月　｜　优先补齐　｜　区分阴阳分类、日月位置、昼夜条件及另取参照，查哪一步用到。
 
 L1-05　｜　五行与五星　｜　已有线索　｜　查分配的是属性、位置还是成员。
 
@@ -132,7 +148,7 @@ L1-10　｜　本命盘生成总图　｜　五家已合图　｜　同列原始
 
 L1-11　｜　各家怎样改写　｜　已比较六项　｜　已分资料合用、分用及起点与宫序。局部重合不能代表整盘一致。
 
-L1-12　｜　语义中间层　｜　优先补齐　｜　汇总可互译的职责、单方保留项和反例。检验能否按各家原义读回。
+L1-12　｜　语义中间层　｜　已有首版　｜　五家六例可读回指定结果。补入阴阳、五行和分区后仍须复核。
 
 ### 前期材料　以下按需回查
 
@@ -278,7 +294,7 @@ L1-12　｜　语义中间层　｜　优先补齐　｜　汇总可互译的职
 
 各列只代表所引文本。欧麦尔的卷次依据译者重编说明，波斯文写本只按已核范围列证。术语的近似、结构的相似、算法的一致和历史传播分别取证。保留原始猜想与空白。
 
-接续先读最高目标、锁定阶段和十二项缺口。由五家职责对照查哪些步骤能够互译，再回查成盘总图与原例。旧专题不自动续做。
+接续先读最高目标、锁定阶段和十二项缺口。先看五家语义中间层能读回哪一步，再用当前缺口检验它。各家原例由生成总图、胎命身表和输入表回查。
 
 ### 同一传统内怎样分工
 
@@ -1163,11 +1179,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-同一项资料可以承担几项工作，几项资料也能合成一个位置。比较两张盘时，依次查清用什么确定起点、怎样排宫、成员落在哪里。即使同名宫落在同一支，前两步也可能各有不同。
+从年月日时到盘面，先记每项资料产生了什么，保留各笔的身份与位置。若还要求相对位置，再交代从哪里起、怎样数、用哪套宫名。读回时只回答资料够用的那一问。
 
-下一步　L1-12　从五家成盘职责提取语义中间层
+下一步　L1-04　阴阳与日月在成盘时各做什么？
 
-把各法写成能读回原盘的描述，保留所需资料、产生的结果和后续用途。用同柱异盘、同支异宫和换参照三类反例检验。阴阳日月、五行五星、六十甲子与界仍有缺口，阶段保持 L1。
+用已建立的中间层查清哪些地方要取日月的位置，哪些只用分类或昼夜条件，哪些另把日月当作起点。按年月日时的去向比较，保留无对应。L1-05、07 仍待补，阶段保持 L1。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
