@@ -22,6 +22,20 @@ GFTA 1.0　Global Functional Taxonomy of Astrology　项目研究规范 R5
 
 查明从年月日时到十二位的过程中，哪些资料直接保留，哪些被用来定起点、排列或选位，哪些还须另取。以八字为起点，对读斗数、星命和各地占星。区分十二支坐标、十二个有名目的宫、黄道十二座与占星十二宫。
 
+### L1-07　同一套配干怎样从月柱转用于命宫
+
+固定年干，可以给十二个月支逐一配干。固定日干，也可以给十二个时支逐一配干。出生月支和时支各从中取一项。由此能展开两列十二位，但要给它们排出宫名，仍须交代从哪里起、依什么次序排。
+
+两例都在甲辰年癸酉月。庚日与乙日共用同一行时干表，两例展开的月表和时表逐位相同。实取酉时与辰时后，斗数用农历八月配生时，分别安命在子、巳。
+
+移到斗数　《紫微斗数全书》卷二〈起五行寅例〉同样按年干分五组，从寅起的干与月表的五组起干逐组相同。取命时先用生月和生时选支，再从年干所定的排列中取命宫干支。甲年酉月的四柱取癸酉。按斗数起命，两例分别在子、巳取丙子、己巳。同一套配干次序，因选支依据不同，得到月柱或命宫干支。〔123、139〕
+
+六十甲子同支有五种配干。所引埃及界每座有五段，各归一星。两边都能列成十二组，每组五项。前者在月、时两列按上一级天干和本支取值，后者按盘中某一点在座内的位置取值。只给座名时，界主留空。
+
+以酉为例　六十表中依次可遇癸酉、乙酉、丁酉、己酉、辛酉。酉按所引支座表对应金牛。金牛整座由金星守护，五界依次为金、水、木、土、火五星。癸属水，若按首次出现配第一界会得到金星，若按同名五行会得到水星。两种配法都能填满表，结论却不同。〔131、134、135、139、140〕
+
+中间层保留四件事　谁的哪一笔资料，能列出哪些选择，凭什么取其中一项，取到后交给谁用。四柱按原列保留。两组十二位作为可展开的资料另存。命身定位、宫名排列和星曜实位各记本方依据。
+
 ### L1-05　怎样区分属性、宫主与实际星位
 
 同一个“金”，可以是干支的属性、一柱的纳音，也可以指负责某一座的金星。比较时分开问谁属于哪一类、哪颗星管哪一座、它在本盘实际落在哪里。再看哪项结果被用来安排下一笔。
@@ -168,7 +182,7 @@ L1-05　｜　五行与五星　｜　已分职责　｜　分开干、支、纳
 
 L1-06　｜　干支与列位　｜　已验回读　｜　保留原列可复原四柱。复原历日与建立宫序仍须分别查证。
 
-L1-07　｜　六十甲子与六十界　｜　优先补齐　｜　比较一柱的组合与一座内的分段各接收什么、产生什么，另记整座主星。
+L1-07　｜　六十甲子与六十界　｜　已分用法　｜　同支五干与一座五界已逐位核对。月、时两列能展开，须保留实取的月支与时支。
 
 L1-08　｜　胎元、命宫与身宫　｜　分法已对读　｜　已分附加干支、定位和起宫。仍须核对各书能接出的宫序。
 
@@ -178,7 +192,7 @@ L1-10　｜　本命盘生成总图　｜　五家已合图　｜　同列原始
 
 L1-11　｜　各家怎样改写　｜　已比较六项　｜　已分资料合用、分用及起点与宫序。局部重合不能代表整盘一致。
 
-L1-12　｜　语义中间层　｜　已有首版　｜　五家六例可读回指定结果。补入阴阳、五行和分区后仍须复核。
+L1-12　｜　语义中间层　｜　优先补齐　｜　已有五家六例。补核十二位如何取得起点、宫序与成员，标出不能由原盘单独读出的部分。
 
 ### 前期材料　以下按需回查
 
@@ -324,7 +338,7 @@ L1-12　｜　语义中间层　｜　已有首版　｜　五家六例可读回
 
 各列只代表所引文本。欧麦尔的卷次依据译者重编说明，波斯文写本只按已核范围列证。术语的近似、结构的相似、算法的一致和历史传播分别取证。保留原始猜想与空白。
 
-接续先读最高目标、锁定阶段和十二项缺口。由五行与五星对照进入，先辨认输入属于哪一层，再回查成盘中间层。保留年月日时原列，旧专题不自动续做。
+接续先读最高目标、阶段锁定和十二项缺口。先分清年月日时提供的原始资料、可列出的全部位置与本盘实际取用的位置，逐家查明什么条件能把十二位变成十二宫。
 
 ### 同一传统内怎样分工
 
@@ -1209,11 +1223,11 @@ R5 取代 R4 中要求先译成统一句式、遮名对照或逐段双向试换�
 
 [当前主线 · 跨文明整盘语义总图](<https://docs.google.com/document/d/1qJVqST5liCohJlB-ScutanpZ_-Mt6aNIrwwjs6WP-ZM/edit?usp=drivesdk>)　[接续索引 R57](<https://docs.google.com/document/d/1c05eA8CC53O01VAqDxDscBsZ6QvYNICHvfPxbTYAnEk/edit?usp=drivesdk>)　[协作日志 06](<https://docs.google.com/document/d/1R9yGLoLQ_aAmRuO1kegF4eAgMZK1RK-joutk3oLeKZY/edit>)
 
-同一个“金”，可以是干支的属性、一柱的纳音，也可以指负责某一座的金星。比较时分开问谁属于哪一类、哪颗星管哪一座、它在本盘实际落在哪里。再看哪项结果被用来安排下一笔。
+固定年干，可以给十二个月支逐一配干。固定日干，也可以给十二个时支逐一配干。出生月支和时支各从中取一项。由此能展开两列十二位，但要给它们排出宫名，仍须交代从哪里起、依什么次序排。
 
-下一步　L1-07　六十甲子与六十界给盘面增加了什么？
+下一步　L1-12　从十二个位置到十二个有名目的宫，还要补什么？
 
-先查一柱怎样取得一个干支组合，一座内的位置怎样选出界主。分清位置的标签、整座的主星和座内分段的主星。比较各自保留哪些原始信息，不以总数相等决定对应。仍限 L1。
+回到五家整盘总图，逐家列明出生资料、可展开的十二位、本盘所取、起宫依据、宫序和成员。检验哪些能从共同记录读回，哪些要另取资料。仍限 L1。
 
 前序材料　[专题 41](<https://docs.google.com/document/d/1CXksKtPHvr-MLA6Ch3oMHT9adOun7GKi3HKcIB3sdYs/edit?usp=drivesdk>)　[接续索引 R56](<https://docs.google.com/document/d/1dXRPUI5vEQiFdMuRwZUbPPksXzvNW7C2868-2DfXhKs/edit?usp=drivesdk>)　[专题 40](<https://docs.google.com/document/d/1txNzCT-aMd8t17UmNBV_f4NnzYNQtO2t2ADxp_zXzHs/edit?usp=drivesdk>)　[接续索引 R55](<https://docs.google.com/document/d/1IStRf7csVbNtdgLfYh7M0gb6tCGglloLEq6VIe6U-fc/edit?usp=drivesdk>)　[专题 39](<https://docs.google.com/document/d/19k4hhNY7ywkzW6XcbQ1R7lyGtXk3WHc3hefO6Ysxu9A/edit?usp=drivesdk>)　[接续索引 R54](<https://docs.google.com/document/d/1bx9ZGyn88eFXWK8rqDiYO64t6knjZSf1TVOySN6srG8/edit?usp=drivesdk>)　[专题 38](<https://docs.google.com/document/d/1Tv3yLFgLFLy9BvCMHPViHFWIHLfJ_CVQJgbFBmcnic0/edit?usp=drivesdk>)　[接续索引 R53](<https://docs.google.com/document/d/1KIYT5rI7eRvFWKHlnwc498tLt0f3Wzu_kOJ63E4lPiA/edit?usp=drivesdk>)　[专题 37](<https://docs.google.com/document/d/1Yd_a02xQoHgARPdNg1eowc1UunnCDi33pVyP2jt3gj4/edit?usp=drivesdk>)　[接续索引 R52](<https://docs.google.com/document/d/17nVtbm7pw4acJBYvmef5mER8Zxt0lzMvOSpoKJmN7I4/edit?usp=drivesdk>)　[专题 36](<https://docs.google.com/document/d/1Xw9_43tq61j4qnZ1pHzgRM97dMwhKShIPLs3dIu4aaw/edit?usp=drivesdk>)　[接续索引 R51](<https://docs.google.com/document/d/1DqzCKs-aeC5NFc1ZoiD9ztmKsQ2KdlH0AsAarshExC4/edit?usp=drivesdk>)　[专题 35](<https://docs.google.com/document/d/13TbPN6vNbhV56DN_zLccOGLthylbMriHKaXb4FrIOeQ/edit?usp=drivesdk>)　[接续索引 R50](<https://docs.google.com/document/d/1PQf1grtfJX3JIH8xOhGNMOAiOKNtMN-71-bk2jYJY04/edit?usp=drivesdk>)　[专题 34](<https://docs.google.com/document/d/1I_6GD880naMcj1G18W5Buk9wazjls8vFPSxhuZnwZu8/edit?usp=drivesdk>)　[接续索引 R49](<https://docs.google.com/document/d/1ggPc4_rPGlufWXVZ1fbYEVDH6gZsbAWWX7dl0wUIS80/edit?usp=drivesdk>)　[专题 33](<https://docs.google.com/document/d/1htNcYedR5cqEF6WrCUScds83AG6oOIQO1HqpydMtDxU/edit?usp=drivesdk>)　[接续索引 R48](<https://docs.google.com/document/d/1gEG-Wh3zQuGH5i2iYiup89SNpycR17pp_ZRUxEuuS4w/edit?usp=drivesdk>)　[专题 32](<https://docs.google.com/document/d/1y3nJMKN9IHjvCOVRte2FRPmQKVK-F-oMXogHFAZpSuA/edit?usp=drivesdk>)　[接续索引 R47](<https://docs.google.com/document/d/1kJRx5dGk5A43_nDCOuXntbpG_8iE2KKODWEbRuqDM9g/edit?usp=drivesdk>)　[专题 31](<https://docs.google.com/document/d/16rNvG6EuIsS_-FQ66jutl5Zw3wQ5wcQuUYgEzRvh9PY/edit?usp=drivesdk>)　[接续索引 R46](<https://docs.google.com/document/d/1nMfzLr6SWSTmtMee_ofxqSNlwDPOgZfxNX-C--6FW0Q/edit?usp=drivesdk>)　[专题 30](<https://docs.google.com/document/d/1A7Z7LkDeJ2RmolVHTrWJKgcZiBzJy91XS5VBqyEINWU/edit?usp=drivesdk>)　[接续索引 R45](<https://docs.google.com/document/d/1H0gw7rpo1LNRnw5zDyfguX4X5ZHciHI7wRVeS70SpnY/edit?usp=drivesdk>)　[专题 29 增订](<https://docs.google.com/document/d/1IgDk3d44pwFunvnzf7_8whrCHC6fwvjnwTK7hVsL08s/edit?usp=drivesdk>)　[接续索引 R44 增订](<https://docs.google.com/document/d/1AOvgvlSfsZaRK3D2RDnzAH9dN7TLCfLeaNP-3lC7QcE/edit?usp=drivesdk>)
 
